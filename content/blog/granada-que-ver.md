@@ -46,6 +46,8 @@ Hay ciudades bonitas y luego está **Granada**: un palacio nazarí colgado sobre
 
 En este post te cuento todo lo que necesitas: cómo conseguir entradas para la Alhambra (que es lo que más quebraderos de cabeza da), qué ver en el Albaicín y el Sacromonte, los mejores miradores, dónde aparcar sin llevarte una multa y qué hacer si te sobra un día 👇
 
+<div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Las luces se encienden el 2 de diciembre en Puerta Real. Horarios, el abeto de Plaza Nueva y los belenes en mi post de <a href="/blog/navidad-en-granada.html">Navidad en Granada 2026</a>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕌</b><span>Alhambra</span></div><div><b>🏘️</b><span>Albaicín</span></div><div><b>🌄</b><span>Mirador de San Nicolás</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🍢</b><span>Tapas gratis</span></div></div>
 
