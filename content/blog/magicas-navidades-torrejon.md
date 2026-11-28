@@ -41,6 +41,8 @@ actividades:
     u: "https://www.getyourguide.es/madrid-l46/madrid-tour-privado-del-alumbrado-navideno-en-eco-tuk-tuk-t432703/"
 faqTitulo: "Dudas sobre las Mágicas Navidades"
 faq:
+  - q: "¿Qué horario tienen las Mágicas Navidades de Torrejón 2026?"
+    a: "Abren a las 16:00 todos los días que hay apertura. Cierran a las 00:00 los viernes, los sábados y el 7 de diciembre, y a las 23:00 el resto de días. El 25 de diciembre y el 1 de enero abren de 16:00 a 00:00. Están cerradas el 24 y el 31 de diciembre y el 5 y el 7 de enero."
   - q: "¿Cuándo son los Días de la Familia de 2026?"
     a: "El 19 y el 26 de noviembre y el 3, 10, 17 y 22 de diciembre de 2026. Esos días la entrada general cuesta 5 € y el parque abre de 16:00 a 23:00."
   - q: "¿Qué días cuesta 10 € la entrada?"
