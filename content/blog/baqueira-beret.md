@@ -1,7 +1,7 @@
 ---
 title: 'Baqueira Beret: la estación de esquí más grande de España (temporada 2026-2027)'
 seoTitle: 'Baqueira Beret 2026-2027: apertura, forfait (71,50 €) y cómo llegar'
-seoDescription: 'Baqueira Beret, en el Valle de Arán (Lleida): apertura prevista el 28 de noviembre de 2026, forfait de día a 71,50 €, sus cuatro zonas (Baqueira, Beret, Bonaigua y Baciver), el nuevo aparcamiento de pago y cómo llegar.'
+seoDescription: 'Baqueira Beret, en el Valle de Arán (Lleida): apertura aplazada por falta de nieve (iba a ser el 28 de noviembre de 2026), forfait de día a 71,50 €, sus cuatro zonas (Baqueira, Beret, Bonaigua y Baciver), el nuevo aparcamiento de pago y cómo llegar.'
 date: 2026-11-19T14:00:00.000Z
 lugar: 'Baqueira Beret'
 provincia: 'Lleida'
@@ -23,7 +23,7 @@ actividadesTitulo: 'Clases en Baqueira Beret'
 faqTitulo: "Dudas sobre Baqueira Beret"
 faq:
   - q: "¿Cuándo abre Baqueira Beret en la temporada 2026-2027?"
-    a: "La estación quiere abrir el 28 de noviembre de 2026 y cerrar el 4 de abril de 2027, siempre que haya nieve y el tiempo lo permita."
+    a: "Iba a abrir el 28 de noviembre de 2026, pero el 24 de noviembre aplazó el inicio de temporada por falta de nieve y dará una nueva fecha según cómo evolucione. El cierre previsto es el 4 de abril de 2027."
   - q: "¿Cuánto cuesta el forfait de un día en Baqueira en 2026-2027?"
     a: "71,50 € el día suelto para adulto. Si compras el fin de semana, sale a 66,50 € por día. El forfait de temporada general cuesta 1.400 € para adultos."
   - q: "¿Hay que pagar el aparcamiento en Baqueira?"
@@ -44,7 +44,7 @@ Te cuento las fechas de esta temporada, cuánto cuesta y cómo organizarte 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Temporada 2026-2027</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📅 Fechas</h3><p>Apertura prevista el <strong>28 de noviembre de 2026</strong> y cierre el <strong>4 de abril de 2027</strong>, si la nieve lo permite. Mira las <a href="/blog/apertura-estaciones-esqui-2026.html">fechas de apertura de todas las estaciones</a>.</p></div>
+<div class="guide__tip"><h3>📅 Fechas</h3><p>La apertura del <strong>28 de noviembre</strong> se ha <strong>aplazado por falta de nieve</strong>; la estación dará nueva fecha cuando nieve. Cierre previsto el <strong>4 de abril de 2027</strong>. Mira las <a href="/blog/apertura-estaciones-esqui-2026.html">fechas de apertura de todas las estaciones</a>.</p></div>
 <div class="guide__tip"><h3>🎟️ Forfait</h3><ul class="guide__prices"><li><span>Día (adulto)</span><b>71,50 €</b></li><li><span>Fin de semana (por día)</span><b>66,50 €</b></li><li><span>Temporada (adulto)</span><b>1.400 €</b></li></ul></div>
 <div class="guide__tip"><h3>🅿️ Novedad</h3><p>El aparcamiento de la <strong>cota 1500</strong> pasa a ser de pago (hasta unos 12 € al día), y hay un <strong>telesilla nuevo</strong> en la cota 1800.</p></div>
 </div>
