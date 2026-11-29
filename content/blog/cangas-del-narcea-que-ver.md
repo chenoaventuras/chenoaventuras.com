@@ -41,6 +41,7 @@ La capital del **concejo más grande de Asturias** (más de 800 km²), con un **
 
 Te cuento qué ver, qué comer y qué fiestas no te puedes perder 👇
 
+<div class="article__callout">🏛️ <strong>¿Vas al Monasterio de Corias?</strong> Historia, cómo visitarlo y la cata en su bodega en mi post del <a href="/blog/monasterio-de-corias.html">Monasterio de Corias</a>.</div>
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Monasterio de Corias</span></div><div><b>🌳</b><span>Reserva de Muniellos</span></div><div><b>🎉</b><span>Fiestas</span></div><div><b>🏞️</b><span>Dos ríos</span></div><div><b>🍲</b><span>Gastronomía</span></div></div>
 
