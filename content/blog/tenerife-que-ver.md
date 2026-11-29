@@ -95,6 +95,8 @@ El **norte** es verde y fresco; el **sur**, seco y soleado. Te dejo mis impresci
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Tenerife en 4 días</h2><ul><li><b>Día 1 · Teide</b>: Teleférico o ruta por la mañana, Roques de García y atardecer en el Mirador de Chipeque.</li><li><b>Día 2 · Noreste</b>: La Laguna, Anaga y atardecer en la Playa de Benijo.</li><li><b>Día 3 · Norte y oeste</b>: La Orotava, Puerto de la Cruz, el Drago de Icod, Garachico y Masca.</li><li><b>Día 4 · Sur</b>: Los Gigantes en barco y tarde en Siam Park (o el Barranco del Infierno con reserva), y Candelaria y Güímar de vuelta.</li></ul></div>
 
+<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

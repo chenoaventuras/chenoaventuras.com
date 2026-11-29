@@ -90,6 +90,8 @@ Está a menos de una hora en ferry desde Tenerife, así que se puede ver incluso
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Gomera en 2 días</h2><ul><li><b>Día 1 · Norte</b>: San Sebastián, Hermigua, Agulo, Vallehermoso y los Chorros de Epina.</li><li><b>Día 2 · Centro y oeste</b>: Roque de Agando, ruta por Garajonay y tarde en Valle Gran Rey (barco a Los Órganos).</li><li><b>Si solo tienes un día</b>: Garajonay, Agando, Agulo y un mirador sobre Valle Gran Rey.</li><li><b>Mi consejo</b>: las carreteras tienen muchas curvas: calcula el doble de tiempo.</li></ul></div>
 
+<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

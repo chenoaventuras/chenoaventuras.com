@@ -91,6 +91,8 @@ Es **Reserva de la Biosfera** y se recorre de norte a sur en unas dos horas de c
 
 <p>🕳️ <strong>No te pierdas:</strong> las <a href="/blog/cuevas-de-ajuy.html">cuevas de Ajuy</a>, con las rocas más antiguas de Canarias.</p>
 
+<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
