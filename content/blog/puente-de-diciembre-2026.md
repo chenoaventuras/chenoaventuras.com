@@ -58,6 +58,18 @@ Te cuento dónde es festivo cada día según el BOE y seis escapadas para aprove
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-palma/portada.webp" alt="Paseo del Born de Palma con luces de Navidad" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Una ciudad con luces y belenes</h3><p><a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-bilbao.html">Bilbao</a>, <a href="/blog/navidad-en-sevilla.html">Sevilla</a>, <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-granada.html">Granada</a>, <a href="/blog/navidad-en-valencia.html">Valencia</a> o <a href="/blog/luces-navidad-vigo.html">Vigo</a>: todas tienen ya las luces encendidas o a punto, con mercados y belenes.</p></div></li>
 </ol>
 
+<div class="guide__head"><span class="eyebrow">Agenda del puente</span><h2>Qué pasa en España del 4 al 8 de diciembre</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Encendido de luces de <strong><a href="/blog/navidad-en-granada.html">Granada</a></strong> (Puerta Real)</span><b>mié 2, 19:30</b></li>
+<li><span>Abre <strong><a href="/blog/getavoli-getafe-2026.html">Getávoli</a></strong>, con belén de Playmobil de 12 m (Getafe)</span><b>jue 3</b></li>
+<li><span>Encendido de <strong><a href="/blog/navidad-en-cordoba.html">Córdoba</a></strong> y espectáculo de Cruz Conde</span><b>jue 3, 19:00</b></li>
+<li><span>Encendido de <strong>Avilés</strong> y abre el mercado de Doña Casilda en <a href="/blog/navidad-en-bilbao.html">Bilbao</a></span><b>vie 4</b></li>
+<li><span>Abren <strong>Formigal-Panticosa</strong> (día 4) y <strong>Cerler</strong> (día 5): <a href="/blog/apertura-estaciones-esqui-2026.html">esquí</a></span><b>4 y 5</b></li>
+<li><span><strong>120 drones</strong> en el Puente Romano de Cangas de Onís (<a href="/blog/navidad-en-asturias-2026.html">Asturias</a>)</span><b>sáb 5, 19:00</b></li>
+<li><span>Primer <strong><a href="/blog/belenes-vivientes-madrid-2026.html">belén viviente de Madrid</a></strong>: Pezuela de las Torres</span><b>dom 6</b></li>
+<li><span>Drones en la Ribera de <a href="/blog/navidad-en-cordoba.html">Córdoba</a></span><b>lun 7, 19:00 y 20:00</b></li>
+</ul></div>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para aprovechar el puente</h2><ul><li><b>Reserva ya</b>: es uno de los fines de semana con más demanda del año.</li><li><b>Sal el viernes por la tarde</b> o el sábado temprano para evitar los atascos de salida.</li><li><b>Vuelve el lunes</b> si en tu comunidad solo es festivo el martes: el martes por la tarde hay mucho tráfico de vuelta.</li><li><b>Si vas a la nieve</b>, lleva cadenas y mira el parte de la estación antes de salir.</li></ul></div>
