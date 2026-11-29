@@ -1,6 +1,6 @@
 ---
 title: 'Barranco de las Vacas: las tobas de colores de Gran Canaria, cómo llegar y cuándo ir'
-seoTitle: 'Tobas de colores del Barranco de las Vacas: cómo llegar'
+seoTitle: 'Barranco de las Vacas (Gran Canaria): tobas de colores y cómo llegar'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Barranco de las Vacas'
 lat: 27.9128
