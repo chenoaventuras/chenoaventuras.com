@@ -92,6 +92,8 @@ Te cuento cómo fue y qué se ve cuando baja el agua 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el nivel del embalse</b>: a finales de verano es más fácil ver los restos.</li><li><b>Escalera de entrada</b>: la escalinata que sube del puente al pueblo es la foto clásica.</li><li><b>Cañón del Sil</b>: a 1 hora, para ver la Ribeira Sacra.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> a unos 56 km está Ourense. Te cuento todo lo que ver en mi <a href="/blog/ourense-que-ver.html">guía de Ourense</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

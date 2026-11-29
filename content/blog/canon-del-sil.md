@@ -97,6 +97,8 @@ La mejor forma de verlo es desde dos sitios: **desde el río, en catamarán**, y
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz catamarán y miradores</b>: son dos experiencias complementarias: no elijas, haz las dos.</li><li><b>Reserva el barco en verano</b>: las plazas se agotan.</li><li><b>Ven en vendimia</b>: entre septiembre y octubre, el paisaje y el ambiente son únicos.</li><li><b>Prueba el vino mencía</b>: de la Denominación de Origen Ribeira Sacra.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> a unos 18 km está Ourense. Te cuento todo lo que ver en mi <a href="/blog/ourense-que-ver.html">guía de Ourense</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -78,6 +78,8 @@ Te cuento qué ver y cómo vivir este rincón de las Terres de l'Ebre 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Cruza el Ebro en la barca</b>: es una experiencia única y dura pocos minutos.</li><li><b>Haz kayak por el Ebro</b>: hay empresas que organizan descensos tranquilos frente al pueblo.</li><li><b>Sube al castillo a primera hora</b>: en verano el calor aprieta.</li><li><b>Combínalo con el Delta del Ebro</b>: está a una hora en coche río abajo.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> a unos 56 km está Tarragona. Te cuento todo lo que ver en mi <a href="/blog/tarragona-que-ver.html">guía de Tarragona</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

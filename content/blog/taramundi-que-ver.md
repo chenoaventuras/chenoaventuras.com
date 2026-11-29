@@ -90,6 +90,8 @@ Te cuento qué ver, qué comprar y cómo organizar la visita 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Taramundi en un día</h2><ul><li><b>Mañana</b>: Villa y taller de navajas.</li><li><b>Mediodía</b>: Comida en una casa rural.</li><li><b>Tarde</b>: Mazonovo y Os Teixois.</li><li><b>Consejo</b>: Reserva con antelación en fin de semana.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> a unos 53 km está Lugo. Te cuento todo lo que ver en mi <a href="/blog/lugo-que-ver.html">guía de Lugo</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

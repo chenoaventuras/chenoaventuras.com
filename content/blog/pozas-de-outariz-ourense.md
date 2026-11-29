@@ -65,6 +65,8 @@ Te cuento cómo llegar, cuándo ir y cómo evitar sorpresas 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve entre semana o a primera hora</b>: en verano y fines de semana se llenan.</li><li><b>Lleva toalla y chanclas</b>: y una bolsa para la ropa.</li><li><b>Comprueba el estado del río</b>: si ha llovido mucho, pueden estar cerradas.</li><li><b>Hidrátate</b>: el agua caliente deshidrata.</li><li><b>Combínalo con el Cañón del Sil</b>: está en la misma provincia: <a href="/blog/canon-del-sil.html">leer</a>.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> a unos 5 km está Ourense. Te cuento todo lo que ver en mi <a href="/blog/ourense-que-ver.html">guía de Ourense</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

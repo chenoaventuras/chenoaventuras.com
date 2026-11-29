@@ -81,6 +81,8 @@ El **Cañón del Río Lobos** es uno de los rincones más mágicos de Soria 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva linterna</b>: para asomarte a la Cueva Grande.</li><li><b>Ve en otoño</b>: los chopos del río se ponen amarillos y el cañón está precioso.</li><li><b>Prismáticos</b>: para ver de cerca a los buitres en las paredes.</li><li><b>Come en El Burgo de Osma</b>: a 15 minutos, famoso por su matanza y sus torreznos.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> a unos 47 km está Soria. Te cuento todo lo que ver en mi <a href="/blog/soria-que-ver.html">guía de Soria</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -94,6 +94,8 @@ Fui a principios de noviembre, con el bosque en plena explosión de otoño, y te
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube por la Senda del Bosque</b>: aunque puedas llegar en coche, deja el coche abajo y haz los 2,2 km. Es la mitad de la experiencia.</li><li><b>Evita la temporada alta si puedes</b>: entre semana en otoño o primavera no pagas aparcamiento, no hay colas y tienes la laguna casi para ti.</li><li><b>Otoño es su mejor momento</b>: pinos, hayas amarillas, serbales rojos y niebla. Finales de octubre y principios de noviembre son ideales.</li><li><b>No te quedes en la orilla</b>: acércate a la cascada y sube al mirador. Son 15 minutos más y las mejores vistas.</li><li><b>Abrígate y lleva calzado de montaña</b>: a 1.750 metros hace fresco incluso en verano y las rocas junto a la cascada resbalan.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> a unos 40 km está Soria. Te cuento todo lo que ver en mi <a href="/blog/soria-que-ver.html">guía de Soria</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

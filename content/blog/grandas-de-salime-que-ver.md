@@ -79,6 +79,8 @@ Te cuento qué ver, cómo llegar y cuándo ir 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Grandas en medio día</h2><ul><li><b>Mañana</b>: Museo Etnográfico.</li><li><b>Mediodía</b>: Comida local.</li><li><b>Tarde</b>: Embalse y mirador.</li><li><b>Consejo</b>: Revisa el tiempo: hay niebla y curvas.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> a unos 60 km está Lugo. Te cuento todo lo que ver en mi <a href="/blog/lugo-que-ver.html">guía de Lugo</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

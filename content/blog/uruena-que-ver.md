@@ -85,6 +85,8 @@ Además, desde su muralla tienes una de las vistas más amplias de Tierra de Cam
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve en fin de semana</b>: es cuando abren más librerías.</li><li><b>Sube a la muralla al atardecer</b>: el sol se pone sobre Tierra de Campos.</li><li><b>Visita la Fundación Joaquín Díaz</b>: una de las mejores colecciones de cultura tradicional de Castilla.</li><li><b>Llévate un libro de recuerdo</b>: es la mejor forma de apoyar el proyecto.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> a unos 51 km está Zamora. Te cuento todo lo que ver en mi <a href="/blog/zamora-que-ver.html">guía de Zamora</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

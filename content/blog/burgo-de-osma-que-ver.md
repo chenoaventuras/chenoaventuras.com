@@ -111,6 +111,8 @@ El pueblo está en la provincia de Soria, en Castilla y León. Puedes consultar 
 
 Con 2-3 horas puedes recorrer con calma todo el casco histórico, y la dificultad es baja salvo la pequeña subida al castillo. Si quieres alargar el día, a solo 20 minutos en coche tienes el [**Parque Natural del Cañón del Río Lobos**](/blog/canon-del-rio-lobos.html), y también puedes combinar la ruta con otros pueblos con encanto de la zona como [**Calatañazor**](/blog/calatanazor-que-ver.html).
 
+<p>📍 <strong>Cerca:</strong> a unos 53 km está Soria. Te cuento todo lo que ver en mi <a href="/blog/soria-que-ver.html">guía de Soria</a>.</p>
+
 <!--faq-->
 
 
