@@ -2,7 +2,7 @@
 title: 'Cueva de Tito Bustillo (Ribadesella): cómo visitarla, entradas y horario'
 seoTitle: 'Cueva de Tito Bustillo: entradas, horario y cómo visitarla'
 seoDescription: 'Cueva de Tito Bustillo en Ribadesella: Patrimonio Mundial, abre de marzo a octubre (miércoles a domingo), solo 15 personas por pase, entrada desde 4,14 € y gratis los miércoles. El Centro de Arte Rupestre abre también en invierno.'
-date: 2026-11-29T22:00:00.000Z
+date: 2026-11-29T20:15:00.000Z
 lugar: 'Cueva de Tito Bustillo'
 lat: 43.4585
 lng: -5.0680

@@ -2,7 +2,7 @@
 title: 'Castillo de Coca (Segovia): horario, precio y cómo es la visita'
 seoTitle: 'Castillo de Coca: horario, precio (3 €) y cómo llegar'
 seoDescription: 'Castillo de Coca (Segovia), joya del mudéjar en ladrillo del siglo XV: horario de visitas (11:00-13:00 y 16:30-18:00, cerrado el primer martes de mes), entrada a 3 €, teléfono para reservar y cómo llegar desde Segovia, Valladolid o Madrid.'
-date: 2026-11-29T23:00:00.000Z
+date: 2026-11-29T20:45:00.000Z
 lugar: 'Castillo de Coca'
 lat: 41.2186
 lng: -4.5233

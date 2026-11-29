@@ -2,7 +2,7 @@
 title: 'Monasterio de Corias, el «Escorial asturiano»: qué ver, visita y bodega'
 seoTitle: 'Monasterio de Corias (Asturias): qué ver, visita y bodega'
 seoDescription: 'Monasterio de Corias, el «Escorial asturiano» en Cangas del Narcea: su historia desde 1032, el incendio de 1763, cómo visitar el claustro a través del Parador, la iglesia herreriana y la bodega con cata de vinos de Cangas (20 €).'
-date: 2026-11-29T22:30:00.000Z
+date: 2026-11-29T20:30:00.000Z
 lugar: 'Monasterio de Corias'
 lat: 43.1950
 lng: -6.5441
