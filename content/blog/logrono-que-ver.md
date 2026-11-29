@@ -46,6 +46,7 @@ Hay ciudades a las que vas a ver monumentos, y luego está **Logroño**, a la qu
 
 Te cuento qué ver, cómo ir de pinchos como un local, sus fiestas del vino y las mejores escapadas por La Rioja 👇
 
+<div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Encendido el 3 de diciembre, árbol giratorio en el Espolón y belén en mi post de <a href="/blog/navidad-en-logrono.html">Navidad en Logroño 2026</a>.</div>
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Calle Laurel</span></div><div><b>⛪</b><span>Concatedral de la Redonda</span></div><div><b>⛪</b><span>San Bartolomé</span></div><div><b>🌉</b><span>Puente de Piedra</span></div><div><b>🍢</b><span>Pinchos</span></div></div>
 
