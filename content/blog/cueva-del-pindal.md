@@ -82,6 +82,8 @@ Te cuento qué se ve, cómo visitarla y qué hay cerca 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>El Pindal en medio día</h2><ul><li><b>Antes de ir</b>: Consulta aforo, horarios y reservas.</li><li><b>Calzado</b>: Cómodo, hay un camino.</li><li><b>Normas</b>: No se toca ni se fotografía con flash.</li><li><b>Combínalo</b>: con Llanes y Colombres.</li></ul></div>
 
+<p>¿Te quedas con ganas de más arte rupestre? A media hora tienes la <a href="/blog/cueva-de-tito-bustillo.html">Cueva de Tito Bustillo</a>, en Ribadesella.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
