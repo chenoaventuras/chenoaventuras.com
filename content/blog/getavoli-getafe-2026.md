@@ -1,0 +1,89 @@
+---
+title: 'Getávoli 2026: el parque de Navidad de Getafe, con belén de Playmobil de 12 metros y pista de hielo'
+seoTitle: 'Getávoli Getafe 2026: fechas, precios y belén de Playmobil'
+seoDescription: 'Getávoli, el nuevo parque de Navidad de Getafe: del 3 de diciembre al 10 de enero en el Recinto Ferial. Entrada gratis, belén gigante de Playmobil de 12 m, pista de hielo natural y precios de cada atracción.'
+date: 2026-11-29T18:00:00.000Z
+evento: true
+lugar: 'Recinto Ferial de Getafe'
+lat: 40.3057
+lng: -3.7329
+provincia: Madrid
+excerpt: 'Getávoli 2026, el parque temático de Navidad de Getafe: abre el 3 de diciembre en el Recinto Ferial con entrada gratis, un belén de Playmobil de 12 metros, pista de hielo natural, Casa de Papá Noel y atracciones. Precios y descuentos.'
+cover: /assets/img/blog/getavoli-getafe-2026/portada.webp
+tags:
+  - Actividades
+  - Madrid
+wide: true
+eventoInfo:
+  nombre: 'Getávoli 2026, parque temático de la Navidad de Getafe'
+  inicio: '2026-12-03T17:00:00+01:00'
+  fin: '2027-01-10T22:00:00+01:00'
+  lugar: 'Recinto Ferial de Getafe'
+  localidad: 'Getafe'
+  cp: '28901'
+  region: 'Comunidad de Madrid'
+  organizador: 'Ayuntamiento de Getafe'
+  web: 'https://getafe.es/getafe-se-prepara-para-vivir-la-magia-del-parque-tematico-de-la-navidad-getavoli/'
+  precioMin: 0
+faqTitulo: "Dudas sobre Getávoli"
+faq:
+  - q: "¿Cuándo abre Getávoli 2026?"
+    a: "Del jueves 3 de diciembre de 2026 al domingo 10 de enero de 2027, en el Recinto Ferial de Getafe. Es la primera edición."
+  - q: "¿Cuánto cuesta la entrada a Getávoli?"
+    a: "Entrar al recinto es gratis, igual que ver el belén gigante de Playmobil. Se pagan las atracciones: la pista de hielo cuesta 12 € (10 € para empadronados en Getafe) y la Casa de Papá Noel, 8 € por familia (6 € empadronados)."
+  - q: "¿Qué horario tiene Getávoli?"
+    a: "El Ayuntamiento de Getafe todavía no ha publicado el horario diario. Lo añadiré en cuanto salga."
+  - q: "¿Cómo es el belén de Playmobil de Getávoli?"
+    a: "Un belén gigante de 12 metros hecho con figuras de Playmobil. Su visita es gratuita."
+  - q: "¿La pista de hielo de Getávoli es de hielo de verdad?"
+    a: "Sí, el Ayuntamiento la anuncia como pista de hielo natural, para todos los públicos y con los patines incluidos en el precio."
+  - q: "¿Hay descuentos en Getávoli?"
+    a: "Sí: las personas con discapacidad igual o superior al 65 % entran gratis a las actividades; las familias numerosas tienen descuento (el Ayuntamiento habla del 20 % al 30 % según la categoría); los empadronados tienen un 15 % al comprar tres o más actividades, y habrá seis jornadas con un 50 % para menores de 12 años."
+  - q: "¿Hay horario sin ruido para personas con autismo?"
+    a: "Sí, habrá dos jornadas sin ruido, de 17:30 a 19:30, para personas con trastorno del espectro autista. Las fechas aún no se han publicado."
+---
+Getafe estrena este año su propio parque de Navidad: **Getávoli**. Abre el **3 de diciembre** en el **Recinto Ferial**, la **entrada es gratis** y su gran reclamo es un **belén gigante de Playmobil de 12 metros**. Además, hay **pista de hielo natural**, Casa de Papá Noel y carpas de juegos.
+
+Te cuento qué hay, cuánto cuesta cada cosa y los descuentos 👇
+
+<div class="article__callout">🎄 <strong>Del 3 de diciembre al 10 de enero</strong> en el Recinto Ferial de Getafe. Entrar y ver el belén es gratis; las atracciones cuestan entre 3 y 12 €. El horario diario aún no se ha publicado.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🧸</b><span>Belén Playmobil 12 m</span></div><div><b>⛸️</b><span>Hielo natural</span></div><div><b>🎅</b><span>Casa de Papá Noel</span></div><div><b>🎮</b><span>Carpa Arcade</span></div><div><b>🆓</b><span>Entrada gratis</span></div><div><b>🍫</b><span>Casa del chocolate</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Qué hay</span><h2>Qué ver y hacer en Getávoli</h2><p>Las fotos son de otros lugares, para que te hagas una idea: todavía no hay imágenes del parque.</p></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/getavoli-getafe-2026/playmobil.webp" alt="Detalle de un belén hecho con figuras de Playmobil, con casas blancas y palmeras" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El belén gigante de Playmobil</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">12 metros</span></p><p>La estrella del parque: un belén de <strong>12 metros</strong> montado con figuras de Playmobil. Ideal para ir con niños y buscar detalles. (En la foto, uno de Miranda de Ebro).</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/getavoli-getafe-2026/pista.webp" alt="Pista de patinaje sobre hielo al aire libre con patinadores" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Pista de hielo natural</h3><p class="gcard__meta"><span class="gcard__price">12 € (10 € empadronados)</span><span class="gcard__age">Patines incluidos</span></p><p>Una pista de <strong>hielo de verdad</strong>, no sintética, para todos los públicos y con los patines incluidos en el precio.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/getavoli-getafe-2026/catedral.webp" alt="Catedral de Santa María Magdalena en el centro de Getafe" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Y de paso, el centro de Getafe</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Catedral de la Magdalena</span></p><p>Si vas en transporte público o te sobra tiempo, acércate al centro: la <strong>catedral de Santa María Magdalena</strong> y sus calles comerciales se adornan también en Navidad.</p></div></li>
+</ol>
+
+<div class="guide__head"><span class="eyebrow">Precios</span><h2>Precios de Getávoli 2026</h2><p>Empadronados en Getafe / público general.</p></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Entrada al recinto y <strong>belén de Playmobil</strong></span><b>Gratis</b></li>
+<li><span><strong>Pista de hielo</strong> (con patines)</span><b>10 € / 12 €</b></li>
+<li><span><strong>Casa de Papá Noel</strong> (por familia)</span><b>6 € / 8 €</b></li>
+<li><span><strong>Carpa Mundo Juego</strong> (menores de 12; el adulto entra gratis)</span><b>4,50 € / 8 €</b></li>
+<li><span><strong>Zona Arcade</strong> (mayores de 12: recreativas, futbolines, ping-pong, Scalextric)</span><b>5 € / 8 €</b></li>
+<li><span><strong>Tiovivo</strong> y <strong>tren navideño</strong></span><b>4 € / 5 €</b></li>
+<li><span><strong>Casetas de juegos tradicionales</strong></span><b>3 € / 4 €</b></li>
+</ul><p><strong>Descuentos:</strong> gratis con discapacidad igual o superior al 65 %; descuento para familias numerosas (del 20 % al 30 % según la categoría); 15 % para empadronados que compren tres o más actividades, y seis jornadas con un 50 % para menores de 12 años (fechas por anunciar).</p></div>
+
+<div class="guide__tips guide__tips--2">
+<div class="guide__tip"><h3>🎅 Casa de Papá Noel</h3><p>Visita en familia con <strong>foto y regalo</strong>: 8 € (6 € empadronados). Según avance la Navidad llegan también los <strong>Pajes Reales</strong>.</p></div>
+<div class="guide__tip"><h3>🎮 Carpas de juego</h3><p><strong>Mundo Juego</strong> para menores de 12 (construcción, talleres, Scalextric) y <strong>Zona Arcade</strong> para mayores de 12, con recreativas y torneos.</p></div>
+<div class="guide__tip"><h3>🍫 Para comer algo</h3><p>Hay una <strong>casa del chocolate</strong>, un quiosco de bebidas calientes y <strong>foodtrucks</strong> con terrazas de madera, alrededor de un gran árbol de luces LED.</p></div>
+<div class="guide__tip"><h3>🤫 Jornadas sin ruido</h3><p>Dos tardes de <strong>17:30 a 19:30</strong> pensadas para personas con <strong>autismo</strong>, sin música ni ruido. Las fechas están por confirmar. El recinto está adaptado para movilidad reducida.</p></div>
+</div>
+
+<div class="guide__howto"><p><strong>Dónde está:</strong> en el <strong>Recinto Ferial de Getafe</strong>, al sur de Madrid.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+de+Getafe" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para aprovechar Getávoli</h2><ul><li><b>Si eres de Getafe</b>, lleva el empadronamiento: casi todo sale más barato.</li><li><b>Combina actividades</b>: comprando tres o más tienes un 15 % menos.</li><li><b>Guantes</b> para la pista de hielo: el hielo natural está muy frío.</li><li><b>¿Buscas algo más grande?</b> Las <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> tienen Papá Noel volador y noria; y en <a href="/blog/navidad-en-madrid.html">Madrid</a>, Cortylandia y las luces son gratis.</li></ul></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Información del <a href="https://getafe.es/getafe-se-prepara-para-vivir-la-magia-del-parque-tematico-de-la-navidad-getavoli/" target="_blank" rel="noopener">Ayuntamiento de Getafe</a> (20 de octubre de 2026) y de El Diario de Madrid (20 de noviembre de 2026), consultada el 29 de noviembre. El horario y la venta de entradas están por publicar. Las fotos no son de Getávoli: muestran un belén de Playmobil de Miranda de Ebro, una pista de hielo de otra ciudad y la catedral de Getafe. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Miranda_de_Ebro_-_Bel%C3%A9n_de_Playmobil_(enero_2024)_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Miranda_de_Ebro_-_Bel%C3%A9n_de_Playmobil_(enero_2024)_2.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Getafe_-_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Magdalena_01.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Pista_de_patinaje_sobre_hielo_01.jpg" target="_blank" rel="noopener">CarlosVdeHabsburgo</a> (CC BY-SA 4.0).</p>
