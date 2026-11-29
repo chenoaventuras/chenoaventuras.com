@@ -1,0 +1,75 @@
+---
+title: 'Navidad en Salamanca 2026: árbol de 23 metros, videomapping de la rana y jardines de luz'
+seoTitle: 'Navidad en Salamanca 2026: luces, rana y jardines gratis'
+seoDescription: 'Navidad en Salamanca 2026: luces encendidas desde el 26 de noviembre, árbol de 23 m en la Plaza Mayor, videomapping «La rana que detuvo la Navidad», Jardín de los Deseos en el Huerto de Calixto y Melibea, belenes, conciertos y Cabalgata.'
+date: 2026-11-29T15:00:00.000Z
+evento: true
+lugar: 'Plaza Mayor de Salamanca'
+lat: 40.9650
+lng: -5.6640
+provincia: Salamanca
+excerpt: 'Navidad en Salamanca 2026: el árbol de 23 metros de la Plaza Mayor, el videomapping de la rana de la Universidad, los jardines gratuitos de Calixto y Melibea, Santo Domingo y la plaza de los Leones, la ruta de belenes, los conciertos y la Cabalgata.'
+cover: /assets/img/blog/navidad-en-salamanca/portada.webp
+tags:
+  - Actividades
+  - Castilla y León
+wide: true
+eventoInfo:
+  nombre: 'Salamanca es Navidad 2026'
+  inicio: '2026-11-26T18:30:00+01:00'
+  fin: '2027-01-05T22:00:00+01:00'
+  lugar: 'Plaza Mayor y centro histórico de Salamanca'
+  localidad: 'Salamanca'
+  cp: '37002'
+  region: 'Castilla y León'
+  organizador: 'Ayuntamiento de Salamanca'
+  web: 'https://www.aytosalamanca.es/'
+  precioMin: 0
+faqTitulo: "Dudas sobre la Navidad en Salamanca"
+faq:
+  - q: "¿Cuándo se encendieron las luces de Navidad de Salamanca en 2026?"
+    a: "El jueves 26 de noviembre de 2026 a las 18:30 en la Plaza Mayor, con la Banda Municipal de Música y corales de la ciudad. Hay más de mil adornos en más de un centenar de calles y plazas."
+  - q: "¿Qué horario tienen las luces de Navidad de Salamanca?"
+    a: "De lunes a jueves, desde que anochece hasta las 23:00; viernes, sábados, domingos y festivos, hasta las 00:00."
+  - q: "¿Qué es «La rana que detuvo la Navidad»?"
+    a: "Un espectáculo de luz, sonido y videomapping protagonizado por la famosa rana de la fachada de la Universidad, en la Plaza Mayor. Se puede ver todos los días hasta el 5 de enero, salvo el 17 de diciembre, y es gratis. Las horas de los pases no se han publicado."
+  - q: "¿Dónde está el Jardín de los Deseos de Salamanca?"
+    a: "En el Huerto de Calixto y Melibea, con unas diez instalaciones de luz. Abre todos los días de 18:30 a 22:00 (el 24 y el 31 de diciembre, hasta las 20:30) y la entrada es gratis hasta el 5 de enero."
+  - q: "¿Hay belén en Salamanca en Navidad?"
+    a: "Sí: la aldea de Belén con un nacimiento a tamaño natural en la plaza de los Bandos, un nacimiento de 7 metros en el Patio Chico y belenes en la Torre de los Anaya, la Fonda Veracruz (de los cinco continentes) y el Palacio de Garcigrande (napolitano)."
+  - q: "¿Cuándo es la Cabalgata de Reyes de Salamanca 2027?"
+    a: "El 5 de enero de 2027 a las 19:00, sin parada en la Plaza Mayor. Ese día a las 13:00 los Reyes son recibidos en el Ayuntamiento. Antes, el domingo 20 de diciembre a las 18:30, hay Cabalgaza con Papá Noel."
+---
+Salamanca ha preparado una de sus Navidades más ambiciosas: un **árbol de 23 metros** en la Plaza Mayor, un **videomapping protagonizado por la rana** de la Universidad, un **cielo de estalactitas** en los soportales y jardines de luz gratuitos. Las luces se encendieron el **26 de noviembre**.
+
+Te cuento qué ver, horarios y fechas clave 👇
+
+<div class="article__callout">🐸 <strong>No te lo pierdas:</strong> «<strong>La rana que detuvo la Navidad</strong>», luz y sonido en la Plaza Mayor todos los días hasta el 5 de enero (excepto el 17 de diciembre), y el <strong>Jardín de los Deseos</strong> en el Huerto de Calixto y Melibea, de 18:30 a 22:00. Todo gratis.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🎄</b><span>Árbol de 23 m</span></div><div><b>🐸</b><span>Videomapping de la rana</span></div><div><b>✨</b><span>Jardines de luz</span></div><div><b>⭐</b><span>Ruta de belenes</span></div><div><b>🎶</b><span>14 conciertos</span></div><div><b>🆓</b><span>Casi todo gratis</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en Salamanca</h2><p>Fotos de Navidades anteriores.</p></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-salamanca/arbol.webp" alt="Árbol de Navidad de luces en la Plaza Mayor de Salamanca de noche" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Plaza Mayor: árbol y estalactitas</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Desde el 26 nov</span></p><p>Un <strong>árbol iluminado de 23 metros</strong> en el centro y las cuatro galerías convertidas en un <strong>cielo de estalactitas</strong> de luz cálida. Del 27 de noviembre al 23 de diciembre hay 14 conciertos de 19:45 a 20:30.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-salamanca/ayuntamiento.webp" alt="Fachada del Ayuntamiento en la Plaza Mayor de Salamanca iluminada por Navidad" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>«La rana que detuvo la Navidad»</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Hasta el 5 ene</span></p><p>Videomapping, iluminación de 360 grados y sonido con la <strong>rana de la Universidad</strong> como protagonista, en la Plaza Mayor. Todos los días salvo el 17 de diciembre.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/salamanca-que-ver/huerto-calixto.webp" alt="Huerto de Calixto y Melibea con la catedral de Salamanca al fondo" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Jardín de los Deseos y las Estrellas</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">18:30 – 22:00</span></p><p>El <strong>Huerto de Calixto y Melibea</strong> se llena de instalaciones de luz. Muy cerca, en la plaza de los Leones, un jardín encantado con nenúfares, flamencos y ranas, y en los jardines de Santo Domingo, un taller de Navidad con casas de galleta.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/salamanca-que-ver/casa-conchas.webp" alt="Fachada de la Casa de las Conchas de Salamanca" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La Casa de las Conchas</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Cada tarde</span></p><p>Su fachada se convierte en un <strong>cielo de estrellas</strong> y las conchas se encienden y se apagan al ritmo de canciones navideñas.</p></div></li>
+</ol>
+
+<div class="guide__tips guide__tips--2">
+<div class="guide__tip"><h3>⭐ Ruta de belenes</h3><p>Aldea de Belén en la <strong>plaza de los Bandos</strong>, nacimiento de 7 metros en el <strong>Patio Chico</strong> y belenes en la Torre de los Anaya, la Fonda Veracruz y el Palacio de Garcigrande.</p></div>
+<div class="guide__tip"><h3>🛍️ Mercado de Anaya</h3><p>Casetas navideñas y carrusel en la <strong>plaza de Anaya</strong>, junto a la Catedral. Las fechas y horarios concretos no se han publicado.</p></div>
+<div class="guide__tip"><h3>🎅 Cabalgaza y Reyes</h3><p>Papá Noel el <strong>20 de diciembre</strong> a las 18:30. Cartero Real el 2 de enero y Cabalgata de Reyes el <strong>5 de enero a las 19:00</strong>.</p></div>
+<div class="guide__tip"><h3>🕛 Campanadas infantiles</h3><p>El <strong>31 de diciembre a las 12:00</strong>, con pasacalles y animación en la Plaza Mayor.</p></div>
+</div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Salamanca</h2><ul><li><b>18:30</b>: abre el Jardín de los Deseos en el Huerto de Calixto y Melibea.</li><li><b>19:15</b>: sube por la calle Libreros y la Rúa Mayor, pasando por la Casa de las Conchas.</li><li><b>19:45</b>: concierto en la Plaza Mayor (hasta el 23 de diciembre) y el videomapping de la rana.</li><li><b>Para cenar</b>: tapas por la calle Van Dyck o el centro. De día, todo en mi guía de <a href="/blog/salamanca-que-ver.html">qué ver en Salamanca</a>.</li></ul></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/puente-de-diciembre-2026.html">Puente de diciembre 2026</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/navidad-en-toledo.html">Toledo</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-alicante.html">Alicante</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-santander.html">Santander</a> · <a href="/blog/navidad-en-valladolid.html">Valladolid</a> · <a href="/blog/navidad-en-leon.html">León</a> · <a href="/blog/navidad-en-bilbao.html">Bilbao</a> · <a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a> · <a href="/blog/navidad-en-pamplona.html">Pamplona</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-murcia.html">Murcia</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">Mercadillos navideños</a> · <a href="/blog/pistas-de-hielo-navidad-2026.html">Pistas de hielo</a> · <a href="/blog/encendido-luces-navidad-2026.html">Encendidos de luces</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Programa «Salamanca es Navidad» del Ayuntamiento, recogido por <a href="https://salamancartvaldia.es/noticia/2026-11-19-la-rana-de-la-universidad-un-jardin-encantado-y-otras-novedades-salamanca-presenta-su-programacion-de-navidad-401107" target="_blank" rel="noopener">Salamanca RTV al Día</a> (19 y 25 de noviembre de 2026) y <a href="https://www.salamancahoy.es/salamanca/ciudad/cielo-estalactitas-rana-plaza-mayor-navidad-ambiciosa-20261119105030-nt.html" target="_blank" rel="noopener">Salamancahoy</a> (19 de noviembre). Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Salamanca_-_Plaza_Mayor,_nocturno_4.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0, Navidades anteriores) · <a href="https://commons.wikimedia.org/wiki/File:Huerto_de_Calixto_y_Melibea_con_la_catedral_al_fondo.jpg" target="_blank" rel="noopener">Ensalman</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_Casa_de_las_Conchas_(Salamanca),_Espa%C3%B1a,_2016_01.jpg" target="_blank" rel="noopener">Benjamín Núñez González</a> (CC BY-SA 4.0).</p>
