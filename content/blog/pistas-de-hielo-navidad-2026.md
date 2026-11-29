@@ -26,17 +26,19 @@ faq:
 Patinar sobre hielo es uno de los planes más navideños que hay, y este año muchas ciudades vuelven a montar su **pista de hielo**, algunas de **hielo natural**. Te dejo las de **2026** ciudad por ciudad, con **fechas y precios**.
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>⛸️</b><span>12 ciudades</span></div><div><b>🧊</b><span>2 de hielo natural</span></div><div><b>💶</b><span>De 9 a 12 €</span></div><div><b>🧤</b><span>Lleva guantes</span></div></div>
+<div class="etiles"><div><b>⛸️</b><span>14 ciudades</span></div><div><b>🧊</b><span>2 de hielo natural</span></div><div><b>💶</b><span>De 9 a 12 €</span></div><div><b>🧤</b><span>Lleva guantes</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Calendario</span><h2>Pistas de hielo de Navidad 2026</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span><strong><a href="/blog/navidad-en-valladolid.html">Valladolid</a></strong> · Campo Grande (sesiones de 45 min)</span><b>desde 26 nov · 9 €</b></li>
+<li><span><strong><a href="/blog/navidad-en-burgos.html">Burgos</a></strong> · plaza de San Juan (con carpa)</span><b>20 nov – 10 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-alicante.html">Alicante</a></strong> · patio de la Plaza de Toros</span><b>28 nov – 6 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-valencia.html">Valencia</a></strong> · plaza del Ayuntamiento (sesiones de 30 min)</span><b>28 nov – 6 ene · 10 €</b></li>
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Gijón</a></strong> · Inverland, en el Solarón</span><b>27 nov – 7 ene · 9 €/h</b></li>
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Oviedo</a></strong> · paseo del Bombé (cubierta)</span><b>27 nov – 6 ene · hasta 9 €</b></li>
 <li><span><strong><a href="/blog/navidad-en-bilbao.html">Bilbao</a></strong> · muelle del Arenal (hielo natural)</span><b>hasta 10 ene · 8,50–10 €/h</b></li>
 <li><span><strong><a href="/blog/getavoli-getafe-2026.html">Getafe</a></strong> · Getávoli (hielo natural)</span><b>3 dic – 10 ene · 12 € (10 €)</b></li>
+<li><span><strong><a href="/blog/navidad-en-toledo.html">Toledo</a></strong> · paseo de Sisebuto (sesiones de 45 min)</span><b>unos 7 €</b></li>
 <li><span><strong><a href="/blog/navidad-en-madrid.html">Madrid</a></strong> · Matadero</span><b>4 dic – 6 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-sevilla.html">Sevilla</a></strong> · Xtmas Ice, en Fibes (30 x 40 m)</span><b>desde 4 dic</b></li>
 <li><span><strong><a href="/blog/navidad-en-madrid.html">Madrid</a></strong> · Cibeles sobre Hielo</span><b>13 dic – 6 ene</b></li>
