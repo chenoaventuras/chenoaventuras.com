@@ -2,7 +2,7 @@
 title: 'Encendido de luces de Navidad 2026: fechas y horas en cada ciudad de España'
 seoTitle: 'Encendido luces de Navidad 2026: calendario por ciudades'
 seoDescription: 'Calendario del encendido de las luces de Navidad 2026 en España: Vigo, Madrid, Barcelona, Valladolid, Málaga, Sevilla, Zaragoza, Gijón y Oviedo ya encendidas; Bilbao y Pamplona el 30 de noviembre, Granada el 2, Córdoba el 3 y San Sebastián, Avilés y Santander el 4 de diciembre.'
-date: 2026-11-30T09:00:00.000Z
+date: 2026-11-29T09:00:00.000Z
 evento: true
 lugar: 'España'
 lat: 40.4155
@@ -12,7 +12,7 @@ cover: /assets/img/blog/navidad-en-asturias-2026/portada.webp
 tags:
   - Actividades
 wide: true
-updated: 2026-11-30
+updated: 2026-11-29
 faqTitulo: "Dudas sobre el encendido de las luces de Navidad"
 faq:
   - q: "¿Qué ciudad enciende antes las luces de Navidad en España?"

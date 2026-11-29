@@ -2,7 +2,7 @@
 title: 'Getávoli 2026: el parque de Navidad de Getafe, con belén de Playmobil de 12 metros y pista de hielo'
 seoTitle: 'Getávoli Getafe 2026: fechas, precios y belén de Playmobil'
 seoDescription: 'Getávoli, el nuevo parque de Navidad de Getafe: del 3 de diciembre al 10 de enero en el Recinto Ferial. Entrada gratis, belén gigante de Playmobil de 12 m, pista de hielo natural y precios de cada atracción.'
-date: 2026-11-29T18:00:00.000Z
+date: 2026-11-29T02:00:00.000Z
 evento: true
 lugar: 'Recinto Ferial de Getafe'
 lat: 40.3057

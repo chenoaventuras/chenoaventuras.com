@@ -2,7 +2,7 @@
 title: 'Navidad en Murcia 2026: luces, Gran Árbol de la plaza Circular, Cortylandia y Navilandia'
 seoTitle: 'Navidad en Murcia 2026: Gran Árbol, luces y Cortylandia'
 seoDescription: 'Navidad en Murcia 2026: luces encendidas desde el 21 de noviembre, el Gran Árbol de la plaza Circular (previsto el 6 de diciembre), pases de Cortylandia, Muestra de Artesanía del 3 de diciembre, Navilandia en La Fica y belenes.'
-date: 2026-11-30T10:00:00.000Z
+date: 2026-11-29T10:00:00.000Z
 evento: true
 lugar: 'Murcia'
 lat: 37.9838

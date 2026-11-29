@@ -2,7 +2,7 @@
 title: 'Navidad en Pamplona 2026: encendido de luces el 30 de noviembre, horarios y Olentzero'
 seoTitle: 'Luces de Navidad Pamplona 2026: encendido el 30 de noviembre'
 seoDescription: 'Encendido de las luces de Navidad de Pamplona 2026: lunes 30 de noviembre a las 18:30 en la plaza Consistorial, con Argiluna desde los balcones. Horario de las luces cada día, belén del Ayuntamiento, Plaza del Castillo y Olentzero el 24.'
-date: 2026-11-29T23:00:00.000Z
+date: 2026-11-29T06:00:00.000Z
 evento: true
 lugar: 'Plaza Consistorial, Pamplona'
 lat: 42.8183

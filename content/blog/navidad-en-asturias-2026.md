@@ -2,7 +2,7 @@
 title: 'Navidad en Asturias 2026: luces de Gijón y Oviedo, drones en Cangas de Onís y mercados'
 seoTitle: 'Navidad en Asturias 2026: luces de Gijón, Oviedo y Avilés'
 seoDescription: 'Navidad en Asturias 2026: luces de Gijón (árbol de 18 m y laberinto de luz) y Oviedo ya encendidas, Avilés el 4 de diciembre, 120 drones en Cangas de Onís el 5, mercados Brilla Gijón y Oviedo Antiguo, pistas de hielo y belenes.'
-date: 2026-11-29T20:00:00.000Z
+date: 2026-11-29T03:00:00.000Z
 evento: true
 lugar: 'Asturias'
 lat: 43.5357

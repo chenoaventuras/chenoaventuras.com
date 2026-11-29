@@ -2,7 +2,7 @@
 title: 'Navidad en Valladolid 2026: espectáculo de luz y sonido, árbol de 28 metros y mercado de la Plaza Mayor'
 seoTitle: 'Navidad en Valladolid 2026: luces, horarios del espectáculo y mercado'
 seoDescription: 'Navidad en Valladolid 2026: luces encendidas desde el 26 de noviembre, pases del espectáculo de luz y sonido de la calle Santiago y Portugalete, árbol de 28 m en la Plaza Mayor, mercado navideño, pista de hielo del Campo Grande, belenes y Cabalgata.'
-date: 2026-11-29T21:00:00.000Z
+date: 2026-11-29T04:00:00.000Z
 evento: true
 lugar: 'Plaza Mayor de Valladolid'
 lat: 41.6523

@@ -2,7 +2,7 @@
 title: 'Mercadillos navideños de España 2026: fechas y horarios de los mejores'
 seoTitle: 'Mercadillos navideños 2026 en España: fechas y horarios'
 seoDescription: 'Los mercadillos de Navidad de España en 2026 con fechas, horarios y número de casetas: Santa Llúcia (Barcelona), Plaza Mayor de Madrid, Feria del Belén de Sevilla, Oviedo, Gijón, Valladolid, Bilbao, San Sebastián, Zaragoza, Palma y Vigo.'
-date: 2026-11-30T07:00:00.000Z
+date: 2026-11-29T07:00:00.000Z
 evento: true
 lugar: 'España'
 lat: 40.4155

@@ -2,7 +2,7 @@
 title: 'Navidad en San Sebastián 2026: 1.000 drones sobre La Concha, mercado y noria'
 seoTitle: 'Navidad en San Sebastián 2026: encendido con 1.000 drones el 4 dic'
 seoDescription: 'Navidad en San Sebastián (Donostia) 2026: encendido el viernes 4 de diciembre a las 19:30 con láser y 1.000 drones sobre la bahía de La Concha. Mercado de 67 casetas, noria de 32 m, Bola de Navidad del Kursaal, Santo Tomás y Olentzero.'
-date: 2026-11-29T22:00:00.000Z
+date: 2026-11-29T05:00:00.000Z
 evento: true
 lugar: 'Bahía de La Concha, San Sebastián'
 lat: 43.3183

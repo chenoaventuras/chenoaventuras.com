@@ -2,7 +2,7 @@
 title: 'Pistas de hielo de Navidad 2026 en España: fechas y precios por ciudad'
 seoTitle: 'Pistas de hielo Navidad 2026: fechas y precios en España'
 seoDescription: 'Pistas de hielo de Navidad 2026 en España: Madrid (Matadero y Cibeles), Bilbao (hielo natural en el Arenal), Oviedo, Gijón, Valladolid, Zaragoza, Sevilla, Getafe y Torrejón. Fechas, precios y cuáles son de hielo de verdad.'
-date: 2026-11-30T08:00:00.000Z
+date: 2026-11-29T08:00:00.000Z
 evento: true
 lugar: 'España'
 lat: 40.4155

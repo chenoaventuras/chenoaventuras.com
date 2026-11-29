@@ -2,7 +2,7 @@
 title: 'Navidad en Bilbao 2026: encendido de luces el 30 de noviembre, pista de hielo y mercado de Doña Casilda'
 seoTitle: 'Luces de Navidad Bilbao 2026: encendido el 30 de noviembre'
 seoDescription: 'Encendido de las luces de Navidad de Bilbao 2026: lunes 30 de noviembre a las 20:00 en la Gran Vía, con música desde las 19:00. Horario de las luces (18:00 a 22:00), pista de hielo natural del Arenal y mercado de Doña Casilda.'
-date: 2026-11-29T10:00:00.000Z
+date: 2026-11-29T12:00:00.000Z
 evento: true
 lugar: 'Gran Vía de Bilbao'
 lat: 43.2627

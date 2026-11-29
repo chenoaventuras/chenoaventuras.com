@@ -2,7 +2,7 @@
 title: 'Belenes vivientes en Madrid 2026: fechas y horarios de los 13 pueblos'
 seoTitle: 'Belenes vivientes Madrid 2026: fechas y horarios por pueblo'
 seoDescription: 'Belenes vivientes en la Comunidad de Madrid en Navidad 2026: Buitrago, Colmenar de Oreja, El Molar, Mataelpino, El Berrueco, Pezuela de las Torres, Alalpardo y más, con fechas, horarios y cuáles son gratis.'
-date: 2026-11-29T16:00:00.000Z
+date: 2026-11-29T01:00:00.000Z
 evento: true
 lugar: 'Comunidad de Madrid'
 lat: 40.9317
