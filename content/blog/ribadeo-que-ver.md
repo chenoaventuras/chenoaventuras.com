@@ -69,6 +69,8 @@ Te cuento qué ver, en qué orden y cómo combinarlo con As Catedrais 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Ribadeo en medio día</h2><ul><li><b>Mañana</b>: Casco antiguo y Torre de los Moreno.</li><li><b>Mediodía</b>: Comida en el puerto con pescado y marisco.</li><li><b>Tarde</b>: Cargadero, castillo de San Damián y Isla Pancha.</li><li><b>Si tienes la marea baja</b>: Playa de las Catedrales, con acceso reservado.</li><li><b>Evita</b>: los fines de semana de verano si no tienes reserva para la playa.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> Si sigues por la Mariña lucense, a unos 63 km tienes <a href="/blog/viveiro-que-ver.html">Viveiro</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

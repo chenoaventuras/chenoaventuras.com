@@ -100,6 +100,8 @@ Además, en temporada alta **hay que reservar**. Te explico cómo organizar la v
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Elige bien la hora</b>: la web de reservas te dice la bajamar del día: ve un poco antes.</li><li><b>Calzado que se pueda mojar</b>: hay charcos y rocas con algas que resbalan.</li><li><b>No te alejes de la salida</b>: cuando sube la marea, el agua avanza rápido.</li><li><b>Come en Ribadeo</b>: está a 10 minutos y tiene buen marisco; si la bajamar es a mediodía, deja la comida para después.</li><li><b>Fuera de temporada, mejor</b>: en otoño o primavera no hace falta reservar y hay mucha menos gente.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> A unos 54 km, siguiendo la costa hacia el oeste, está <a href="/blog/viveiro-que-ver.html">Viveiro</a>, con su Porta de Carlos V y la ría.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
