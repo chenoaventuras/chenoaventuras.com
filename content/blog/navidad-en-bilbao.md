@@ -1,0 +1,97 @@
+---
+title: 'Navidad en Bilbao 2026: encendido de luces el 30 de noviembre, pista de hielo y mercado de Doña Casilda'
+seoTitle: 'Luces de Navidad Bilbao 2026: encendido el 30 de noviembre'
+seoDescription: 'Encendido de las luces de Navidad de Bilbao 2026: lunes 30 de noviembre a las 20:00 en la Gran Vía, con música desde las 19:00. Horario de las luces (18:00 a 22:00), pista de hielo natural del Arenal y mercado de Doña Casilda.'
+date: 2026-11-29T10:00:00.000Z
+evento: true
+lugar: 'Gran Vía de Bilbao'
+lat: 43.2627
+lng: -2.9365
+provincia: Bizkaia
+excerpt: 'Navidad en Bilbao 2026: las luces se encienden el lunes 30 de noviembre a las 20:00 en la Gran Vía. Este año lucen de 18:00 a 22:00 hasta el 8 de enero. Pista de hielo natural en el Arenal, mercado en Doña Casilda y planes.'
+cover: /assets/img/blog/navidad-en-bilbao/portada.webp
+tags:
+  - Actividades
+  - País Vasco
+wide: true
+eventoInfo:
+  nombre: 'Encendido de las luces de Navidad de Bilbao 2026'
+  inicio: '2026-11-30T19:00:00+01:00'
+  fin: '2027-01-08T22:00:00+01:00'
+  lugar: 'Gran Vía de Bilbao'
+  localidad: 'Bilbao'
+  cp: '48001'
+  region: 'País Vasco'
+  organizador: 'Ayuntamiento de Bilbao'
+  web: 'https://www.bilbao.eus/'
+  precioMin: 0
+actividadesTitulo: 'Planes en Bilbao para estas Navidades'
+actividades:
+  - t: "Free tour por Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/"
+  - t: "Paseo en barco por Bilbao y Portugalete"
+    u: "https://www.civitatis.com/es/bilbao/paseo-barco-bilbao-portugalete/"
+  - t: "Excursión a San Juan de Gaztelugatxe, Guernica y Bermeo desde Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe/"
+faqTitulo: "Dudas sobre la Navidad en Bilbao"
+faq:
+  - q: "¿Cuándo se encienden las luces de Navidad de Bilbao en 2026?"
+    a: "El lunes 30 de noviembre de 2026 a las 20:00, en la Gran Vía (a la altura del número 37). Desde las 19:00 hay música y villancicos, y a las 21:00 música en el árbol de la plaza Elíptica."
+  - q: "¿A qué hora se encienden las luces de Bilbao cada día?"
+    a: "Este año, de 18:00 a 22:00 todos los días hasta el 8 de enero de 2027. Es un horario más corto que el del año pasado, cuando se apagaban a medianoche."
+  - q: "¿Hasta cuándo están las luces de Navidad en Bilbao?"
+    a: "Hasta el 8 de enero de 2027."
+  - q: "¿Qué novedades tienen las luces de Bilbao en 2026?"
+    a: "Los 153 árboles de la Gran Vía lucen ahora en tono champán en lugar de azul, y las luces azules se reparten por los distritos."
+  - q: "¿Hay pista de hielo en Bilbao en Navidad?"
+    a: "Sí, en el muelle del Arenal, y este año es de hielo natural (unos 702 m²), con un tobogán en el muelle de Ripa. Abre hasta el 10 de enero de 11:00 a 15:00 y de 16:00 a 22:00. La prensa da precios de entre 8,50 y 10 € la hora; los guantes son obligatorios."
+  - q: "¿Cuándo es el mercado navideño de Bilbao?"
+    a: "Las bases municipales lo sitúan en el parque de Doña Casilda del 4 de diciembre de 2026 al 5 de enero de 2027, con hasta 35 casetas. La entrada es libre."
+  - q: "¿Qué es la feria de Santo Tomás?"
+    a: "Es la gran feria del 21 de diciembre en Bilbao: puestos de productos del campo, txistorra con talo y sidra. Se celebra cada año ese día en el centro de la villa."
+---
+Bilbao enciende la Navidad el **lunes 30 de noviembre de 2026** a las **20:00** en la **Gran Vía**. Este año hay novedades: los árboles de la Gran Vía cambian el azul por el **tono champán** y las luces se encienden **de 18:00 a 22:00**, menos horas que el año pasado.
+
+Te cuento el programa del encendido, dónde patinar sobre hielo y cuándo abre el mercado 👇
+
+<div class="article__callout">🎄 <strong>Encendido:</strong> lunes <strong>30 de noviembre</strong>, Gran Vía 37. Música desde las <strong>19:00</strong>, villancicos a las 19:30 y encendido a las <strong>20:00</strong>. Las luces siguen hasta el <strong>8 de enero</strong>, de 18:00 a 22:00.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>💡</b><span>Encendido 30 nov</span></div><div><b>🌳</b><span>Gran Vía champán</span></div><div><b>⛸️</b><span>Hielo natural</span></div><div><b>🛍️</b><span>Mercado Doña Casilda</span></div><div><b>🌭</b><span>Santo Tomás</span></div><div><b>🕙</b><span>Hasta las 22:00</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">30 de noviembre</span><h2>Programa del encendido de luces</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Concierto del grupo <strong>RockTronics</strong></span><b>19:00</b></li>
+<li><span>Conexión con la <strong>EITB Maratoia</strong></span><b>19:20</b></li>
+<li><span><strong>Villancicos</strong> con RockTronics y los niños de Kodály Musika Eskola</span><b>19:30</b></li>
+<li><span>Saludo navideño del alcalde</span><b>19:50</b></li>
+<li><span><strong>Encendido de las luces</strong></span><b>20:00</b></li>
+<li><span>Música en el árbol de la <strong>plaza Elíptica</strong></span><b>21:00</b></li>
+</ul><p>El mismo día, El Corte Inglés enciende también la iluminación de su fachada, en la propia Gran Vía.</p></div>
+
+<div class="guide__head"><span class="eyebrow">Ruta de luces</span><h2>Qué ver en la Navidad de Bilbao</h2><p>Fotos de la Navidad de 2025: aún no hay fotos libres del alumbrado de este año.</p></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-bilbao/granvia.webp" alt="Árboles iluminados con luces cálidas en el centro de Bilbao de noche" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La Gran Vía</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">18:00 – 22:00</span></p><p>Es el eje de la Navidad: aquí se hace el encendido y aquí están los <strong>153 árboles iluminados</strong>, que este año cambian el azul por un <strong>tono champán</strong>. Recórrela de la plaza Circular a la plaza Elíptica.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-bilbao/eliptica.webp" alt="Gran árbol de Navidad de luces rosas en una plaza del centro de Bilbao" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Los árboles de luz</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Plaza Elíptica y Arriaga</span></p><p>El árbol de la <strong>plaza Elíptica</strong> (Moyúa) tiene música el día del encendido a las 21:00. Otro de los más fotografiados suele ponerse frente al <strong>Teatro Arriaga</strong>, como el de la portada.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-bilbao/arenal.webp" alt="La ría de Bilbao de noche con la carpa de la pista de hielo del Arenal iluminada" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Pista de hielo del Arenal</h3><p class="gcard__meta"><span class="gcard__price">8,50–10 €/hora</span><span class="gcard__age">Hasta el 10 ene</span></p><p>Este año vuelve el <strong>hielo natural</strong>, unos 702 m² junto a la ría, con un <strong>tobogán</strong> en el muelle de Ripa. Abre de <strong>11:00 a 15:00 y de 16:00 a 22:00</strong>. Los <strong>guantes son obligatorios</strong> (los venden allí).</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-bilbao/casco.webp" alt="Calle del Casco Viejo de Bilbao con adornos de Navidad al anochecer" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Casco Viejo y Santo Tomás</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">21 de diciembre</span></p><p>Las Siete Calles se adornan y el <strong>21 de diciembre</strong> llega la <strong>feria de Santo Tomás</strong>, con puestos del campo, <strong>talo con txistorra</strong> y sidra. Es uno de los días con más ambiente del año.</p></div></li>
+</ol>
+
+<div class="guide__tips guide__tips--2">
+<div class="guide__tip"><h3>🛍️ Mercado de Doña Casilda</h3><p>Según las bases municipales, del <strong>4 de diciembre al 5 de enero</strong> en el parque de Doña Casilda, con hasta <strong>35 casetas</strong>. Entrada libre.</p></div>
+<div class="guide__tip"><h3>🎅 Olentzero y Reyes</h3><p>En Bilbao los regalos los trae también el <strong>Olentzero</strong>, que baja el 24 de diciembre. La <strong>Cabalgata de Reyes</strong> es la tarde del 5 de enero; el horario de 2027 aún no está publicado.</p></div>
+</div>
+
+<!--actividades-->
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Bilbao</h2><ul><li><b>17:00</b>: pincho y café por el Casco Viejo, antes de que anochezca.</li><li><b>18:00</b>: se encienden las luces; cruza el puente del Arenal y mira la pista de hielo junto a la ría.</li><li><b>18:30</b>: sube por la Gran Vía hasta la plaza Elíptica.</li><li><b>19:30</b>: acércate al <a href="/blog/museo-guggenheim-bilbao.html">Guggenheim</a> para verlo iluminado.</li><li><b>Ojo</b>: a las 22:00 se apagan las luces, así que no lo dejes para tarde. Más ideas en <a href="/blog/bilbao-que-ver.html">qué ver en Bilbao</a>.</li></ul></div>
+
+<div class="guide__howto"><p><strong>Cómo llegar:</strong> en tren, la <strong>estación de Abando</strong> te deja en la misma Gran Vía, donde cada Navidad ponen un árbol junto a su gran vidriera. En coche, mejor aparcamientos subterráneos del centro y luego a pie o en metro (paradas de Abando y Moyua).</p><img src="/assets/img/blog/navidad-en-bilbao/abando.webp" alt="Árbol de Navidad en el vestíbulo de la estación de Abando de Bilbao, con su vidriera" loading="lazy" decoding="async" /></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Programa del encendido y horario de las luces según <a href="https://bilbaohiria.com/bilbao/encendido-luces-navidad-bilbao-2026-programa" target="_blank" rel="noopener">Bilbao Hiria</a> (27 de noviembre de 2026). Pista de hielo según <a href="https://www.ondavasca.com/navidad-bilbao-consulta-los-precios-y-horarios-de-la-pista-de-hielo-y-el-tobogan-del-arenal/" target="_blank" rel="noopener">Onda Vasca</a> y Bilbao Hiria (los precios publicados no coinciden: confírmalo antes de ir). Mercado según las bases municipales recogidas por la prensa. Las fotos son de las Navidades de 2023 y 2025. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Bilbao_-_Navidad_2025_(04).jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Bilbao_-_Navidad_2025_(08).jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Bilbao_-_Navidad_2025_(10).jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Bilbao_-_Navidad_2025_(16).jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Bilbao_-_Estaci%C3%B3n_de_Abando,_Navidad_2023.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Bilbao_-_Navidad_2025_(02).jpg" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>
