@@ -1,0 +1,66 @@
+---
+title: 'Pistas de hielo de Navidad 2026 en España: fechas y precios por ciudad'
+seoTitle: 'Pistas de hielo Navidad 2026: fechas y precios en España'
+seoDescription: 'Pistas de hielo de Navidad 2026 en España: Madrid (Matadero y Cibeles), Bilbao (hielo natural en el Arenal), Oviedo, Gijón, Valladolid, Zaragoza, Sevilla, Getafe y Torrejón. Fechas, precios y cuáles son de hielo de verdad.'
+date: 2026-11-30T08:00:00.000Z
+evento: true
+lugar: 'España'
+lat: 40.4155
+lng: -3.7074
+excerpt: 'Las pistas de hielo de Navidad 2026 en España, ciudad por ciudad: fechas, precios y cuáles son de hielo natural. Madrid, Bilbao, Oviedo, Gijón, Valladolid, Zaragoza, Sevilla, Getafe y Torrejón.'
+cover: /assets/img/blog/getavoli-getafe-2026/pista.webp
+tags:
+  - Actividades
+wide: true
+faqTitulo: "Dudas sobre las pistas de hielo de Navidad"
+faq:
+  - q: "¿Cuánto cuesta patinar sobre hielo en Navidad?"
+    a: "En 2026 la mayoría cuesta entre 9 y 12 € con los patines incluidos: 9 € la sesión en Valladolid y Gijón, hasta 9 € en Oviedo, 12 € en Getávoli (10 € para empadronados en Getafe) y en Bilbao la prensa da entre 8,50 y 10 € la hora."
+  - q: "¿Qué pistas de hielo son de hielo natural?"
+    a: "La del muelle del Arenal de Bilbao, que vuelve a ser de hielo natural en 2026, y la de Getávoli en Getafe, que el Ayuntamiento anuncia como pista de hielo natural."
+  - q: "¿Cuándo abren las pistas de hielo de Madrid?"
+    a: "La de Matadero, del 4 de diciembre al 6 de enero, y Cibeles sobre Hielo, en la Galería de Cristal del Palacio de Cibeles, del 13 de diciembre al 6 de enero."
+  - q: "¿Hace falta llevar guantes para patinar?"
+    a: "En muchas son obligatorios, como en Bilbao o en Inverland de Gijón. Si no los llevas, suelen venderlos allí mismo."
+---
+Patinar sobre hielo es uno de los planes más navideños que hay, y este año muchas ciudades vuelven a montar su **pista de hielo**, algunas de **hielo natural**. Te dejo las de **2026** ciudad por ciudad, con **fechas y precios**.
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>⛸️</b><span>10 ciudades</span></div><div><b>🧊</b><span>2 de hielo natural</span></div><div><b>💶</b><span>De 9 a 12 €</span></div><div><b>🧤</b><span>Lleva guantes</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Calendario</span><h2>Pistas de hielo de Navidad 2026</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span><strong><a href="/blog/navidad-en-valladolid.html">Valladolid</a></strong> · Campo Grande (sesiones de 45 min)</span><b>desde 26 nov · 9 €</b></li>
+<li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Gijón</a></strong> · Inverland, en el Solarón</span><b>27 nov – 7 ene · 9 €/h</b></li>
+<li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Oviedo</a></strong> · paseo del Bombé (cubierta)</span><b>27 nov – 6 ene · hasta 9 €</b></li>
+<li><span><strong><a href="/blog/navidad-en-bilbao.html">Bilbao</a></strong> · muelle del Arenal (hielo natural)</span><b>hasta 10 ene · 8,50–10 €/h</b></li>
+<li><span><strong><a href="/blog/getavoli-getafe-2026.html">Getafe</a></strong> · Getávoli (hielo natural)</span><b>3 dic – 10 ene · 12 € (10 €)</b></li>
+<li><span><strong><a href="/blog/navidad-en-madrid.html">Madrid</a></strong> · Matadero</span><b>4 dic – 6 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-sevilla.html">Sevilla</a></strong> · Xtmas Ice, en Fibes (30 x 40 m)</span><b>desde 4 dic</b></li>
+<li><span><strong><a href="/blog/navidad-en-madrid.html">Madrid</a></strong> · Cibeles sobre Hielo</span><b>13 dic – 6 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-zaragoza.html">Zaragoza</a></strong> · plaza del Pilar (cubierta)</span><b>en Navidad</b></li>
+<li><span><strong><a href="/blog/magicas-navidades-torrejon.html">Torrejón de Ardoz</a></strong> · Ice Festival, en Mágicas Navidades</span><b>hasta 10 ene · aparte</b></li>
+</ul><p>Precios con patines incluidos cuando así se indica. Santander tendrá pista en la plaza Porticada, pero sus fechas aún no son oficiales. Detalles y fuentes en el post de cada ciudad.</p></div>
+
+<div class="guide__head"><span class="eyebrow">Las mejores</span><h2>Pistas de hielo que merecen el viaje</h2></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-bilbao/arenal.webp" alt="La ría de Bilbao de noche con la carpa de la pista de hielo del Arenal iluminada" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Bilbao: hielo de verdad junto a la ría</h3><p class="gcard__meta"><span class="gcard__price">8,50–10 €/h</span><span class="gcard__age">Hasta el 10 ene</span></p><p>Vuelve el <strong>hielo natural</strong> al muelle del Arenal, con un <strong>tobogán</strong> de trineos en el muelle de Ripa. Abre de 11:00 a 15:00 y de 16:00 a 22:00, y los guantes son obligatorios.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/valladolid-que-ver/campo-grande.webp" alt="Parque del Campo Grande de Valladolid iluminado en Navidad" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Valladolid: en el Campo Grande</h3><p class="gcard__meta"><span class="gcard__price">9 €</span><span class="gcard__age">Sesiones de 45 min</span></p><p>En el paseo central del parque, con patines incluidos y un bazar navideño al lado. Combínala con el espectáculo de luz y sonido de la calle Santiago.</p></div></li>
+</ol>
+
+<div class="guide__tips guide__tips--2">
+<div class="guide__tip"><h3>🎢 Gijón: Inverland</h3><p>Además de la pista (9 € la hora, guantes obligatorios) hay una <strong>rampa de trineos de 35 metros</strong>: 7 € tres bajadas.</p></div>
+<div class="guide__tip"><h3>🧸 Getafe: Getávoli</h3><p>Pista de hielo natural junto a un <strong>belén de Playmobil de 12 metros</strong>. La entrada al recinto es gratis.</p></div>
+<div class="guide__tip"><h3>🏛️ Madrid: Cibeles sobre Hielo</h3><p>Patinar bajo la cúpula de cristal del <strong>Palacio de Cibeles</strong>, del 13 de diciembre al 6 de enero.</p></div>
+<div class="guide__tip"><h3>⛪ Zaragoza: frente al Pilar</h3><p>Pista cubierta en la <strong>plaza del Pilar</strong>, al lado del belén gigante y del mercado navideño.</p></div>
+</div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para patinar sin agobios</h2><ul><li><b>Ve por la mañana</b> en vacaciones: por la tarde hay colas.</li><li><b>Guantes y calcetines gordos</b>: los patines de alquiler aprietan y el hielo moja.</li><li><b>Compra online</b> si se puede: en puentes se agotan las sesiones.</li><li><b>Y luego, a ver luces</b>: casi todas están en el centro, junto a los <a href="/blog/mercadillos-navidenos-espana-2026.html">mercadillos navideños</a>.</li></ul></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">Mercadillos navideños</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Datos de los programas municipales y de la prensa local de cada ciudad (noviembre de 2026); las fuentes concretas están en el post de cada una. Los precios pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Bilbao_-_Navidad_2025_(10).jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Pista_de_patinaje_sobre_hielo_01.jpg" target="_blank" rel="noopener">CarlosVdeHabsburgo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Valladolid_Campo_Grande_Navidad_ni.JPG" target="_blank" rel="noopener">Nicolás Pérez</a> (CC BY-SA 4.0).</p>
