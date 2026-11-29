@@ -1,0 +1,63 @@
+---
+title: 'Navidad en Vitoria-Gasteiz 2026: árbol de luz de 13 metros, noria de la Virgen Blanca y carrusel'
+seoTitle: 'Navidad en Vitoria 2026: noria, árbol de 13 m y horarios'
+seoDescription: 'Navidad en Vitoria-Gasteiz 2026: luces encendidas desde el 26 de noviembre, nuevo árbol luminoso de 13 metros en la plaza de España, noria de 30 m en la Virgen Blanca (5,50 €, horarios) y carrusel de época hasta el 6 de enero.'
+date: 2026-11-29T16:00:00.000Z
+evento: true
+lugar: 'Plaza de la Virgen Blanca, Vitoria-Gasteiz'
+lat: 42.8467
+lng: -2.6728
+provincia: Álava
+excerpt: 'Navidad en Vitoria-Gasteiz 2026: el nuevo árbol de luz de 13 metros de la plaza de España, la noria de 30 metros de la Virgen Blanca con sus horarios y precio, el carrusel de época y qué ver en el centro iluminado.'
+cover: /assets/img/blog/navidad-en-vitoria/portada.webp
+tags:
+  - Actividades
+  - País Vasco
+wide: true
+faqTitulo: "Dudas sobre la Navidad en Vitoria"
+faq:
+  - q: "¿Cuándo se encendieron las luces de Navidad de Vitoria en 2026?"
+    a: "El jueves 26 de noviembre de 2026 a las 18:00 en la plaza de España (la plaza Nueva), tras un espectáculo de más de 300 voces y con chocolate caliente para el público."
+  - q: "¿Dónde está el árbol de Navidad de Vitoria?"
+    a: "En la plaza de España, también llamada plaza Nueva. Este año estrena un árbol luminoso de 13 metros."
+  - q: "¿Cuánto cuesta la noria de Vitoria?"
+    a: "5,50 € por persona. Está en la plaza de la Virgen Blanca, mide 30 metros y tiene 24 cabinas cerradas y climatizadas para seis personas."
+  - q: "¿Qué horario tiene la noria de la Virgen Blanca?"
+    a: "Hasta el 6 de enero: de lunes a jueves de 11:00 a 14:00 y de 16:00 a 22:00; los viernes, hasta las 23:00; los sábados de 11:00 a 23:00 y los domingos de 11:00 a 22:00 sin cerrar a mediodía. El 24 y el 31 de diciembre cierra a las 20:00."
+  - q: "¿Cuánto cuesta el carrusel de Vitoria?"
+    a: "4 € el viaje o 14 € cuatro viajes. Es un tiovivo de madera de estilo 1900, junto a la noria. Abre por las tardes de 17:30 a 21:00 y, los fines de semana, también de 12:00 a 14:30."
+---
+Vitoria ya está iluminada: el **26 de noviembre** encendió sus luces en la **plaza de España** y estrenó un **árbol luminoso de 13 metros**. En la **Virgen Blanca** vuelven la **noria de 30 metros** y un **carrusel de época**, hasta el 6 de enero.
+
+Te dejo horarios, precios y qué ver 👇
+
+<div class="article__callout">🎡 <strong>Noria de la Virgen Blanca:</strong> <strong>5,50 €</strong> por persona, hasta el <strong>6 de enero</strong>. De lunes a jueves de 11:00 a 14:00 y de 16:00 a 22:00; los sábados, de 11:00 a 23:00 seguido.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🎄</b><span>Árbol de 13 m</span></div><div><b>🎡</b><span>Noria de 30 m</span></div><div><b>🎠</b><span>Carrusel 1900</span></div><div><b>💡</b><span>Luces desde el 26 nov</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en Vitoria</h2><p>Fotos de la Navidad pasada.</p></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-vitoria/plaza-espana.webp" alt="Plaza de España de Vitoria iluminada por Navidad de noche" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Plaza de España</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Árbol nuevo de 13 m</span></p><p>La plaza porticada del Ayuntamiento, también llamada <strong>plaza Nueva</strong>, estrena un <strong>árbol luminoso de 13 metros</strong> que sustituye al árbol natural de otros años.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-vitoria/noria-carrusel.webp" alt="Carrusel de época y noria iluminados en la plaza de la Virgen Blanca de Vitoria" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Noria y carrusel de la Virgen Blanca</h3><p class="gcard__meta"><span class="gcard__price">5,50 € / 4 €</span><span class="gcard__age">Hasta el 6 ene</span></p><p>Una <strong>noria de 30 metros</strong> con 24 cabinas climatizadas y, al lado, un <strong>tiovivo de madera estilo 1900</strong> con 36 figuras (4 € el viaje, 14 € cuatro viajes).</p></div></li>
+</ol>
+
+<div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario de la noria de Vitoria</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Lunes a jueves</span><b>11:00–14:00 y 16:00–22:00</b></li>
+<li><span>Viernes</span><b>11:00–14:00 y 16:00–23:00</b></li>
+<li><span>Sábados</span><b>11:00–23:00</b></li>
+<li><span>Domingos</span><b>11:00–22:00</b></li>
+<li><span>24 y 31 de diciembre</span><b>11:00–14:00 y 16:00–20:00</b></li>
+<li><span>7, 25 de diciembre y 1 y 5 de enero</span><b>11:00–23:00</b></li>
+</ul><p>Abre desde el 28 de noviembre según el horario publicado.</p></div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Vitoria</h2><ul><li><b>17:30</b>: carrusel y noria en la Virgen Blanca, con la ciudad iluminada desde arriba.</li><li><b>18:30</b>: paseo bajo los soportales de la plaza de España y su árbol.</li><li><b>19:30</b>: pintxos por la calle Dato y el casco medieval. De día, todo en mi guía de <a href="/blog/vitoria-gasteiz-que-ver.html">qué ver en Vitoria-Gasteiz</a>.</li><li><b>Y en el puente</b>: a una hora tienes la <a href="/blog/navidad-en-bilbao.html">Navidad de Bilbao</a> y los drones de <a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a> (4 de diciembre).</li></ul></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/puente-de-diciembre-2026.html">Puente de diciembre 2026</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/navidad-en-toledo.html">Toledo</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-alicante.html">Alicante</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-santander.html">Santander</a> · <a href="/blog/navidad-en-valladolid.html">Valladolid</a> · <a href="/blog/navidad-en-leon.html">León</a> · <a href="/blog/navidad-en-salamanca.html">Salamanca</a> · <a href="/blog/navidad-en-burgos.html">Burgos</a> · <a href="/blog/navidad-en-bilbao.html">Bilbao</a> · <a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a> · <a href="/blog/navidad-en-pamplona.html">Pamplona</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-murcia.html">Murcia</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">Mercadillos navideños</a> · <a href="/blog/pistas-de-hielo-navidad-2026.html">Pistas de hielo</a> · <a href="/blog/encendido-luces-navidad-2026.html">Encendidos de luces</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Información de <a href="https://www.gasteizhoy.com/navidad-arbol-vitoria/" target="_blank" rel="noopener">Gasteiz Hoy</a> (encendido, 26 de noviembre de 2026) y <a href="https://www.gasteizhoy.com/horarios-y-precio-de-la-noria-de-la-virgen-blanca-navidad-2026/" target="_blank" rel="noopener">Gasteiz Hoy</a> (horarios y precios de la noria y el carrusel, 28 de noviembre). El mercado navideño, el Olentzero y la Cabalgata aún no tienen datos de 2026: los añadiré cuando se publiquen. Fotos de Wikimedia Commons de la Navidad 2025-2026: <a href="https://commons.wikimedia.org/wiki/User:Zarateman" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>
