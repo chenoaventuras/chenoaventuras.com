@@ -1,6 +1,6 @@
 ---
 title: 'Qué ver en Xàtiva: el castillo, los Borja y el rey colgado boca abajo'
-seoTitle: 'Qué ver en Xàtiva: castillo, precio y el cuadro de Felipe V'
+seoTitle: 'Qué ver en Xàtiva (Játiva): castillo, precio y Felipe V'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Xàtiva'
 lat: 38.985
@@ -12,6 +12,8 @@ tags:
   - Comunidad Valenciana
 wide: true
 faq:
+  - q: "¿Es lo mismo Xàtiva que Játiva?"
+    a: "Sí. Xàtiva es el nombre oficial, en valenciano, y Játiva su forma tradicional en castellano. Su castillo es uno de los más visitados de la Comunitat Valenciana."
   - q: "¿Por qué el retrato de Felipe V está del revés en Xàtiva?"
     a: "Como recuerdo de la quema de la ciudad en 1707, en la guerra de Sucesión."
   - q: "¿Cuánto cuesta entrar al castillo de Xàtiva?"

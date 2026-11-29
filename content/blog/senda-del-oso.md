@@ -1,6 +1,6 @@
 ---
 title: 'Senda del Oso: ruta en bici o a pie por el antiguo tren minero entre Proaza, Teverga y Quirós'
-seoTitle: 'Senda del Oso: ruta, tramos y cómo hacerla'
+seoTitle: 'Senda del Oso (Ruta del Oso, Asturias): tramos y cómo hacerla'
 seoDescription: 'Ruta de la Senda del Oso (Asturias): 25 km por el antiguo tren minero, tramos, túneles, cómo hacerla a pie o en bici y qué ver en Proaza, Teverga y Quirós.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Senda del Oso'
@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/"
 faqTitulo: "Dudas sobre la Senda del Oso"
 faq:
+  - q: "¿Es lo mismo la Senda del Oso que la Ruta del Oso?"
+    a: "Sí. Mucha gente la llama Ruta del Oso, pero su nombre es Senda del Oso: la vía verde que sigue el trazado del antiguo tren minero entre Tuñón y Entrago, en Asturias."
   - q: "¿Qué es la Senda del Oso?"
     a: "Una vía verde sobre un antiguo tren minero."
   - q: "¿Cuánto mide?"
