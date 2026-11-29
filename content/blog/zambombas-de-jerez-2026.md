@@ -1,0 +1,88 @@
+---
+title: 'Zambombas de Jerez 2026: calendario, días fuertes y dónde ir'
+seoTitle: 'Zambombas de Jerez 2026: calendario y dónde ir cada día'
+seoDescription: 'Zambombas de Jerez 2026: del 20 de noviembre al 25 de diciembre. Calendario del puente (unas 18 zambombas el sábado 5 de diciembre), la Zambomba BIC del 12 en la plaza de la Asunción, dónde ir y las normas de este año.'
+date: 2026-11-29T17:30:00.000Z
+evento: true
+lugar: 'Jerez de la Frontera'
+lat: 36.6866
+lng: -6.1372
+provincia: Cádiz
+excerpt: 'Las zambombas de Jerez 2026, del 20 de noviembre al 25 de diciembre: los días con más zambombas (el puente de diciembre, el 12 y el 19), la Zambomba BIC del 12 de diciembre, en qué plazas y a qué hora, y lo que hay que saber antes de ir.'
+cover: /assets/img/blog/zambombas-de-jerez-2026/portada.webp
+tags:
+  - Actividades
+  - Andalucía
+wide: true
+eventoInfo:
+  nombre: 'Zambombas de Jerez 2026'
+  inicio: '2026-11-20T11:00:00+01:00'
+  fin: '2026-12-25T23:00:00+01:00'
+  lugar: 'Centro histórico de Jerez de la Frontera'
+  localidad: 'Jerez de la Frontera'
+  cp: '11403'
+  region: 'Andalucía'
+  organizador: 'Ayuntamiento de Jerez y hermandades, peñas y asociaciones'
+  web: 'https://www.jerez.es/navidad/zambombas'
+  precioMin: 0
+faqTitulo: "Dudas sobre las zambombas de Jerez"
+faq:
+  - q: "¿Cuándo son las zambombas de Jerez en 2026?"
+    a: "El periodo oficial va del viernes 20 de noviembre al viernes 25 de diciembre de 2026. Los días con más zambombas son los sábados y el puente de diciembre."
+  - q: "¿Qué día hay más zambombas en Jerez?"
+    a: "Según el calendario publicado por Jerez Cofrade, el sábado 5 de diciembre, con unas 18 zambombas de hermandades y peñas, casi todas a partir de las 14:00. También hay muchas el domingo 6, el lunes 7, el sábado 12 y el sábado 19."
+  - q: "¿Qué es la Zambomba BIC?"
+    a: "Una zambomba que organizan el Ayuntamiento y la Junta para celebrar que la zambomba de Jerez es Bien de Interés Cultural desde 2015. En 2026 es el sábado 12 de diciembre a las 13:00 en la plaza de la Asunción."
+  - q: "¿Hay que pagar para ir a una zambomba en Jerez?"
+    a: "La mayoría de las zambombas de hermandades y peñas en la calle son gratis: solo pagas lo que consumes en sus barras. Algunas en bodegas o salas cobran entrada, como la «Zambomba Por Jerez» de la Bodega Plaza del Cubo (5 €) el 11 y el 12 de diciembre."
+  - q: "¿Qué es una zambomba?"
+    a: "Una fiesta navideña jerezana en la que se cantan villancicos flamencos alrededor de una candela, al ritmo de la zambomba (un instrumento de fricción), panderetas y botellas de anís, con dulces y copas. Es Fiesta de Interés Turístico de Andalucía."
+---
+Si hay una Navidad única en España es la de **Jerez**: villancicos flamencos alrededor de una candela, en patios, plazas y bodegas, con anís y pestiños. Las **zambombas de 2026** van del **20 de noviembre al 25 de diciembre**, y el día grande es el **sábado 5 de diciembre**.
+
+Te dejo los días fuertes, dónde ir y lo que hay que saber 👇
+
+<div class="article__callout">🔥 <strong>Los mejores días:</strong> el <strong>puente de diciembre</strong> (sábado 5, domingo 6 y lunes 7), el <strong>sábado 12</strong> (con la Zambomba BIC a las 13:00 en la plaza de la Asunción) y el <strong>sábado 19</strong>. La mayoría empiezan a las <strong>14:00</strong>.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🔥</b><span>Villancicos y candela</span></div><div><b>📅</b><span>20 nov – 25 dic</span></div><div><b>🎉</b><span>18 zambombas el 5 dic</span></div><div><b>🏛️</b><span>Zambomba BIC</span></div><div><b>🆓</b><span>Casi todas gratis</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Qué es</span><h2>Así es una zambomba jerezana</h2></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zambombas-de-jerez-2026/candela.webp" alt="Zambomba en una calle de Jerez con gente cantando alrededor de una candela" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Villancicos alrededor de la candela</h3><p>Una hoguera en un bidón, gente cantando villancicos por bulerías y el sonido de la <strong>zambomba</strong>, la pandereta y la botella de anís. Es una fiesta abierta: te paras, escuchas y acabas cantando.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zambombas-de-jerez-2026/plaza.webp" alt="Plaza de Jerez llena de gente en una zambomba navideña" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Hermandades y peñas, en la calle</h3><p>Las organizan sobre todo <strong>hermandades</strong> y <strong>peñas flamencas</strong> en sus plazas: San Miguel, San Lucas, las Angustias, el Arenal, la Alameda del Banco o la Alameda Cristina. Tienen barra con copas y dulces.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zambombas-de-jerez-2026/catedral.webp" alt="Zambomba multitudinaria con la catedral de Jerez al fondo" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Bien de Interés Cultural</h3><p>La zambomba de Jerez es <strong>Bien de Interés Cultural</strong> desde 2015 y Fiesta de Interés Turístico de Andalucía. Para celebrarlo, el 12 de diciembre hay una Zambomba BIC en la plaza de la Asunción.</p></div></li>
+</ol>
+
+<div class="guide__head"><span class="eyebrow">Calendario</span><h2>Zambombas en el puente de diciembre</h2><p>Según el calendario de Jerez Cofrade (13 de noviembre). Confirma cada una con la hermandad o peña.</p></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span><strong>Sábado 5</strong> · Peña La Bulería (calle Empedrada), Angustias (plaza de las Angustias), Tres Caídas (plaza de San Lucas), Santo Crucifijo (plaza de San Miguel), Vera-Cruz (plaza del Arenal), Cristo de la Sed (Alameda del Banco)…</span><b>14:00</b></li>
+<li><span><strong>Sábado 5</strong> · Peña Fernando Terremoto (calle Terremoto de Jerez)</span><b>18:00</b></li>
+<li><span><strong>Domingo 6</strong> · Cinco Llagas (plaza Doña Blanca), Humildad y Paciencia (plaza de las Angustias), Santo Crucifijo (plaza de San Miguel), Barrio de San Miguel…</span><b>14:00</b></li>
+<li><span><strong>Domingo 6</strong> · Peña La Bulería (calle Empedrada)</span><b>16:00</b></li>
+<li><span><strong>Lunes 7</strong> · Luis de la Pica (calle Carpinteros), Tres Caídas, Humildad y Paciencia, Hermandad de las Viñas (Alameda del Banco)…</span><b>14:00</b></li>
+</ul></div>
+
+<div class="guide__head"><span class="eyebrow">Más fechas</span><h2>Otras citas destacadas</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span><strong>Zambomba BIC</strong> · plaza de la Asunción</span><b>sáb 12 dic · 13:00</b></li>
+<li><span>Hermandades y peñas por el centro (calle Carpinteros, Alameda Cristina, calle Ancha…)</span><b>sáb 12 dic · 14:00</b></li>
+<li><span>«Zambomba Por Jerez» · Bodega Plaza del Cubo (5 €)</span><b>11 y 12 dic · 17:30</b></li>
+<li><span>Hermandades por el centro y peñas por la noche</span><b>sáb 19 dic · 14:00 y 22:00</b></li>
+<li><span>«Jerez Flamenca Navidad» (programa municipal)</span><b>sáb 19 dic · 17:30</b></li>
+</ul></div>
+
+<div class="guide__tips guide__tips--2">
+<div class="guide__tip"><h3>📏 Normas de 2026</h3><p>Las zambombas en la calle solo las pueden hacer entidades sin ánimo de lucro, con permiso y <strong>sin altavoces</strong>. En bares, villancicos a capela o con instrumentos tradicionales, sin escenario.</p></div>
+<div class="guide__tip"><h3>🍷 Qué tomar</h3><p>Anís, una copa de fino o de oloroso y <strong>pestiños</strong>, mantecados o tortas de Navidad. Muchas hermandades venden comida para financiarse.</p></div>
+</div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutar las zambombas</h2><ul><li><b>Llega a las 14:00</b>: las de hermandades se llenan pronto y el mejor ambiente es a primera hora de la tarde.</li><li><b>Ve sin coche</b>: el centro se corta y aparcar es imposible esos días.</li><li><b>Aprende un par de villancicos</b>: «Los peces en el río» o «Pastores venid» suenan en todas.</li><li><b>Combínalo</b> con la <a href="/blog/navidad-en-cadiz.html">Navidad de Cádiz</a> o la de <a href="/blog/navidad-en-sevilla.html">Sevilla</a>.</li></ul></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/puente-de-diciembre-2026.html">Puente de diciembre 2026</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/navidad-en-toledo.html">Toledo</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-cadiz.html">Cádiz</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-alicante.html">Alicante</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-santander.html">Santander</a> · <a href="/blog/navidad-en-valladolid.html">Valladolid</a> · <a href="/blog/navidad-en-leon.html">León</a> · <a href="/blog/navidad-en-salamanca.html">Salamanca</a> · <a href="/blog/navidad-en-burgos.html">Burgos</a> · <a href="/blog/navidad-en-bilbao.html">Bilbao</a> · <a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a> · <a href="/blog/navidad-en-vitoria.html">Vitoria</a> · <a href="/blog/navidad-en-pamplona.html">Pamplona</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-logrono.html">Logroño</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-murcia.html">Murcia</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">Mercadillos navideños</a> · <a href="/blog/pistas-de-hielo-navidad-2026.html">Pistas de hielo</a> · <a href="/blog/encendido-luces-navidad-2026.html">Encendidos de luces</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Calendario oficial en la <a href="https://www.jerez.es/navidad/zambombas" target="_blank" rel="noopener">web del Ayuntamiento de Jerez</a>; zambombas de hermandades y peñas con lugar y hora según <a href="https://www.jerezcofrade.tv/2026/11/07/zambombas-jerez-2026-calendario-horarios-lugares/" target="_blank" rel="noopener">Jerez Cofrade</a> (13 de noviembre de 2026); periodo y normas del bando según <a href="https://www.elmira.es/articulo/jerez/zambombas-jerez-tienen-fechas-20-noviembre-25-diciembre-concurso-normas-bares/20261004172312619399.html" target="_blank" rel="noopener">El MIRA</a> (4 de octubre). Algunas horas no coinciden entre fuentes: confírmalas antes de ir. Fotos de Wikimedia Commons: El Pantera (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Zambombas_Jerez-IMG_20251213_165816.jpg" target="_blank" rel="noopener">1</a>, <a href="https://commons.wikimedia.org/wiki/File:Zambomba_El_Nazareno_-_Jerez_20141206_165407.jpg" target="_blank" rel="noopener">2</a>, <a href="https://commons.wikimedia.org/wiki/File:Zambombas_Jerez-IMG_20251213_164154.jpg" target="_blank" rel="noopener">3</a>, <a href="https://commons.wikimedia.org/wiki/File:Zambombas_Jerez-IMG_20251213_163319.jpg" target="_blank" rel="noopener">4</a>.</p>
