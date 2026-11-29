@@ -43,6 +43,7 @@ Una ciudad amurallada sobre un meandro del Tajo, con **catedral gótica, un alc�
 
 Te cuento qué ver, en qué orden hacerlo en un día (o en dos) y cómo ahorrar tiempo y dinero 👇
 
+<div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Videomapping en la Puerta de Bisagra (4 y 5 de diciembre), luz y sonido en Zocodover y belenes en mi post de <a href="/blog/navidad-en-toledo.html">Navidad en Toledo 2026</a>.</div>
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral Primada</span></div><div><b>🏰</b><span>Alcázar</span></div><div><b>🕍</b><span>Sinagogas</span></div><div><b>🎨</b><span>El Greco</span></div><div><b>🗡️</b><span>Mazapán</span></div></div>
 
