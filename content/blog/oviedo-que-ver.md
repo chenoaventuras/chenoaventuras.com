@@ -44,6 +44,8 @@ Una ciudad limpia y elegante, con calles peatonales llenas de esculturas, una ca
 
 Te cuento qué ver, el prerrománico del Naranco (Patrimonio de la Humanidad), la Cámara Santa, dónde tomar sidra y qué comer 👇
 
+<div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Luces, mercados, pistas de hielo y belenes en mi post de <a href="/blog/navidad-en-asturias-2026.html">Navidad en Asturias 2026</a>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Santa María del Naranco</span></div><div><b>⛪</b><span>San Miguel de Lillo</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏛️</b><span>Cámara Santa</span></div><div><b>🍎</b><span>Sidra</span></div></div>
 
