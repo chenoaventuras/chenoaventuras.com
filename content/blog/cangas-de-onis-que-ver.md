@@ -31,7 +31,7 @@ faq:
   - q: "¿Por qué es importante Cangas de Onís?"
     a: "Fue capital del Reino de Asturias hasta el año 774, tras la batalla de Covadonga."
   - q: "¿A qué distancia está de Oviedo?"
-    a: "A unos 71 km."
+    a: "A unos 75 km por carretera, aproximadamente una hora en coche. Desde Gijón hay unos 70 km y desde Santander, unos 135 km."
   - q: "¿Cuánto tiempo hace falta?"
     a: "Un par de horas para la villa; es mejor base para Covadonga y los Picos."
   - q: "¿Cuándo es la Fiesta del Pastor?"
@@ -49,7 +49,7 @@ Te cuento qué ver, su historia y qué hacer alrededor 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Cangas de Onís: lo básico</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🏛️ Historia</h3><p>Fue capital del Reino de Asturias hasta el año 774. Pelayo se estableció aquí y la batalla de Covadonga (722) tuvo lugar dentro de su término municipal.</p></div>
-<div class="guide__tip"><h3>🚗 Distancias</h3><p>Está a unos 71 km de Oviedo. Es el punto de partida para subir a Covadonga y a los lagos.</p></div>
+<div class="guide__tip"><h3>🚗 Distancias</h3><p>Está a unos 75 km de Oviedo (1 h en coche) y a 11 km de Covadonga. Es el punto de partida para subir a Covadonga y a los lagos.</p></div>
 <div class="guide__tip"><h3>🧀 Qué probar</h3><p>Quesos de los Picos de Europa, miel y sidra. En octubre se celebran el Certamen del Queso de los Picos y la Feria de la Miel (confirma fechas).</p></div>
 </div>
 
@@ -74,8 +74,17 @@ Te cuento qué ver, su historia y qué hacer alrededor 👇
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Cuándo ir</h2></div>
 <p>La fiesta de <strong>San Antonio</strong> (junio) es la del patrón de la villa; el <strong>8 de septiembre</strong> es el día de Nuestra Señora de Covadonga, patrona de Asturias, con gran afluencia de peregrinos; y el <strong>25 de julio</strong> se celebra la Fiesta del Pastor en la Vega de Enol. <strong>Confirma fechas</strong> en el ayuntamiento.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> está en la AS-114 y la N-634, a unos 71 km de Oviedo.</p><p><strong>Sin coche:</strong> hay autobuses desde Oviedo y desde otras localidades de Asturias; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cangas+de+Onís" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Cangas de Onís</h2><p>Distancias y tiempos aproximados en coche.</p></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Desde <strong>Covadonga</strong></span><b>11 km · 15 min</b></li>
+<li><span>Desde <strong><a href="/blog/ribadesella-que-ver.html">Ribadesella</a></strong></span><b>25 km · 20 min</b></li>
+<li><span>Desde <strong>Gijón</strong></span><b>70 km · 1 h</b></li>
+<li><span>Desde <strong>Oviedo</strong></span><b>75 km · 1 h</b></li>
+<li><span>Desde el <strong>aeropuerto de Asturias</strong></span><b>110 km · 1 h 30 min</b></li>
+<li><span>Desde <strong>Santander</strong></span><b>135 km · 1 h 40 min</b></li>
+<li><span>Desde <strong>León</strong></span><b>180 km · 2 h 20 min</b></li>
+<li><span>Desde <strong>Madrid</strong></span><b>500 km · 5 h</b></li>
+</ul><p><strong>En coche:</strong> desde Oviedo, Gijón o Santander se va por la autovía del Cantábrico (A-8) hasta Arriondas o Ribadesella y desde allí por la N-634 o la AS-263. Cangas está en el cruce con la <strong>AS-114</strong>, la carretera que sigue hacia Covadonga y Panes.</p><p><strong>Sin coche:</strong> hay autobuses desde Oviedo y desde otras localidades de Asturias; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cangas+de+Onís" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cangas de Onís en medio día</h2><ul><li><b>Mañana</b>: Puente, capilla de la Santa Cruz y centro.</li><li><b>Mediodía</b>: Comida asturiana en la villa.</li><li><b>Tarde</b>: Covadonga y los lagos si el tráfico lo permite.</li><li><b>Dónde dormir</b>: Cangas es buena base para los Picos y para la costa de Ribadesella y Llanes.</li></ul></div>
 
