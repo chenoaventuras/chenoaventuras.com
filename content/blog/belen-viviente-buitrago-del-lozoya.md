@@ -52,6 +52,8 @@ En Navidad, el pueblo amurallado de **Buitrago del Lozoya** se convierte en Bel�
 
 Te cuento las fechas de 2026, cómo conseguir entrada y cómo organizar la visita 👇
 
+<div class="article__callout">🎟️ <strong>Aviso a 29 de noviembre:</strong> según la web de turismo de la Comunidad de Madrid, las entradas de 2026 están <strong>agotadas</strong>. Si te has quedado sin ellas, mira los otros <a href="/blog/belenes-vivientes-madrid-2026.html">belenes vivientes de Madrid 2026</a>: casi todos son gratis y El Berrueco está a 20 minutos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌟</b><span>Casi 40 escenas</span></div><div><b>🏰</b><span>Dentro de la muralla</span></div><div><b>👪</b><span>200 vecinos actores</span></div><div><b>🔥</b><span>Antorchas y hogueras</span></div><div><b>🎟️</b><span>Entradas que vuelan</span></div></div>
 
@@ -82,7 +84,7 @@ Te cuento las fechas de 2026, cómo conseguir entrada y cómo organizar la visit
 
 <!--actividades-->
 
-<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-bilbao.html">Bilbao</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a>.</p>
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-bilbao.html">Bilbao</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a>.</p>
 
 <!--faq-->
 
