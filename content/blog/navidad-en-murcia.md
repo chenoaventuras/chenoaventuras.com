@@ -1,0 +1,61 @@
+---
+title: 'Navidad en Murcia 2026: luces, Gran Árbol de la plaza Circular, Cortylandia y Navilandia'
+seoTitle: 'Navidad en Murcia 2026: Gran Árbol, luces y Cortylandia'
+seoDescription: 'Navidad en Murcia 2026: luces encendidas desde el 21 de noviembre, el Gran Árbol de la plaza Circular (previsto el 6 de diciembre), pases de Cortylandia, Muestra de Artesanía del 3 de diciembre, Navilandia en La Fica y belenes.'
+date: 2026-11-30T10:00:00.000Z
+evento: true
+lugar: 'Murcia'
+lat: 37.9838
+lng: -1.1280
+provincia: Murcia
+excerpt: 'Navidad en Murcia 2026: luces encendidas desde el 21 de noviembre, el Gran Árbol de la plaza Circular con su estrella a 35 metros, los pases de Cortylandia, la Muestra de Artesanía, Navilandia en La Fica y el Museo Casa del Belén.'
+cover: /assets/img/blog/navidad-en-murcia/portada.webp
+tags:
+  - Actividades
+  - Murcia
+wide: true
+faqTitulo: "Dudas sobre la Navidad en Murcia"
+faq:
+  - q: "¿Cuándo se encendieron las luces de Navidad de Murcia en 2026?"
+    a: "El sábado 21 de noviembre de 2026 a las 19:00, en la plaza del Cardenal Belluga, a la vez que en barrios y pedanías. El lema de este año es «La luz que compartimos»."
+  - q: "¿Cuándo se enciende el Gran Árbol de Murcia en 2026?"
+    a: "Está previsto para el domingo 6 de diciembre de 2026 a partir de las 17:00 en la plaza Circular, pero a 29 de noviembre el Ayuntamiento aún no lo ha confirmado oficialmente. Tendrá una réplica de la estrella de la Sagrada Família a 35 metros de altura."
+  - q: "¿Qué horario tiene Cortylandia en Murcia?"
+    a: "En la avenida de la Libertad, del 20 de noviembre al 5 de enero, con pases a las 12:30, 13:30, 17:30, 18:30, 19:30 y 20:30. Cada pase dura unos 15 minutos y es gratis. El 24 y el 31 de diciembre y el 5 de enero el último pase es a las 19:30; el 25 de diciembre y el 1 de enero no hay."
+  - q: "¿Cuándo es la Muestra de Artesanía de Navidad de Murcia?"
+    a: "Del 3 de diciembre de 2026 al 5 de enero de 2027 en la avenida Alfonso X el Sabio, con un centenar de artesanos, de 11:00 a 14:00 y de 17:00 a 21:00. El 24 y el 31 de diciembre solo por la mañana; cerrada el 25 de diciembre y el 1 de enero."
+  - q: "¿Qué es Navilandia?"
+    a: "El parque de atracciones navideño del recinto ferial de La Fica, del 4 de diciembre de 2026 al 10 de enero de 2027, desde las 17:00. El día de la inauguración las atracciones cuestan 2 € por viaje."
+---
+Murcia vive la Navidad a lo grande. Las luces se encendieron el **21 de noviembre** en la plaza de Belluga, **Cortylandia** ya funciona frente a El Corte Inglés y el plato fuerte llega en el puente: el **Gran Árbol de la plaza Circular**, previsto para el **6 de diciembre**.
+
+Te cuento qué hay, con horarios, y lo que aún falta por confirmar 👇
+
+<div class="article__callout">🎄 <strong>Gran Árbol:</strong> previsto el <strong>domingo 6 de diciembre a partir de las 17:00</strong> en la plaza Circular, con una estrella de 20 puntas a 35 metros y tres espectáculos audiovisuales. El Ayuntamiento aún no lo ha confirmado: lo actualizaré en cuanto lo haga.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🎄</b><span>Gran Árbol</span></div><div><b>💡</b><span>Luces desde el 21 nov</span></div><div><b>🎶</b><span>Cortylandia</span></div><div><b>🛍️</b><span>Muestra de Artesanía</span></div><div><b>🎡</b><span>Navilandia</span></div><div><b>⭐</b><span>Casa del Belén</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en Murcia</h2><p>Fotos de Navidades anteriores.</p></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-murcia/gran-arbol.webp" alt="Interior del Gran Árbol de Navidad de la plaza Circular de Murcia con sus adornos" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El Gran Árbol de la plaza Circular</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Previsto 6 dic</span></p><p>El símbolo de la Navidad murciana. Este año lleva una <strong>réplica de la estrella de la Sagrada Família</strong> a 35 metros, tres espectáculos audiovisuales con dos pases al día, belén, mercadillo y food trucks.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-murcia/corte-ingles.webp" alt="Fachada de El Corte Inglés de Murcia iluminada de Navidad" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Cortylandia Express</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">20 nov – 5 ene</span></p><p>En la fachada de El Corte Inglés de la avenida de la Libertad: pases a las <strong>12:30, 13:30, 17:30, 18:30, 19:30 y 20:30</strong>, de unos 15 minutos. Al lado hay mercado navideño hasta el 5 de enero.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-murcia/centro.webp" alt="Árbol de luces y adornos navideños en el centro de Murcia" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Belluga y el centro</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Desde el 21 nov</span></p><p>Nueve árboles iluminados en la plaza de Belluga, frente a la Catedral, y más de 5,5 km de guirnaldas. En el Jardín de Centrofama hay un <strong>cono de luz transitable de 20 metros</strong>.</p></div></li>
+</ol>
+
+<div class="guide__tips guide__tips--2">
+<div class="guide__tip"><h3>🛍️ Muestra de Artesanía</h3><p>La 42.ª edición, del <strong>3 de diciembre al 5 de enero</strong> en la avenida Alfonso X el Sabio, con un centenar de artesanos: 11:00–14:00 y 17:00–21:00.</p></div>
+<div class="guide__tip"><h3>🎡 Navilandia</h3><p>Atracciones en el recinto ferial de <strong>La Fica</strong>, del <strong>4 de diciembre al 10 de enero</strong>, desde las 17:00. El día de la inauguración, a 2 € el viaje.</p></div>
+<div class="guide__tip"><h3>⭐ Museo Casa del Belén</h3><p>El Belén Monumental Peña Martín, en Puente Tocinos (calle Olivo, 2): martes a viernes 10:00–14:00 y 17:00–20:00, sábados por la mañana.</p></div>
+<div class="guide__tip"><h3>⏳ Por confirmar</h3><p>La Casa de Papá Noel, el Jardín de los Sueños, el Cuento de Navidad del Relojero en el Ayuntamiento y la Cabalgata aún no tienen fechas de 2026.</p></div>
+</div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Murcia</h2><ul><li><b>17:30</b>: Cortylandia en la avenida de la Libertad.</li><li><b>18:30</b>: paseo por la calle Trapería y la Platería hasta la Catedral.</li><li><b>19:30</b>: la plaza de Belluga iluminada y la Muestra de Artesanía.</li><li><b>Para cenar</b>: tapas murcianas por el centro, con un zarangollo o un pastel de carne.</li><li><b>Si vas el 6 de diciembre</b>: no te pierdas el encendido del Gran Árbol, si se confirma.</li></ul></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">Mercadillos navideños</a> · <a href="/blog/pistas-de-hielo-navidad-2026.html">Pistas de hielo</a> · <a href="/blog/encendido-luces-navidad-2026.html">Encendidos de luces</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Programa recogido por <a href="https://www.laguiago.com/murcia/navidad-murcia-2026-programacion-completa/" target="_blank" rel="noopener">La Guía GO! Murcia</a> (28 de noviembre de 2026). La fecha del Gran Árbol está pendiente de confirmación oficial: compruébala antes de ir. Fotos de Wikimedia Commons de Navidades anteriores: <a href="https://commons.wikimedia.org/wiki/File:Calle_Traper%C3%ADa._Murcia_en_Navidad.jpg" target="_blank" rel="noopener">J VC</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File:Plaza_Circular,_Murcia._Navidad_2018.jpg" target="_blank" rel="noopener">Julien Pedragosa</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File:El_Corte_Ingl%C3%A9s_Murcia_2023-12_Christmas-Navidad.jpg" target="_blank" rel="noopener">Keizers</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Centro_de_navidad_(Murcia,_diciembre_2016).jpg" target="_blank" rel="noopener">glow_net</a> (CC BY 2.0).</p>
