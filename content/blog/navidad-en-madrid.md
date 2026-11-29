@@ -29,7 +29,7 @@ faq:
   - q: "¿Qué planes de Navidad hay en Madrid con niños?"
     a: "Cortylandia y las luces (gratis), las Mágicas Navidades de Torrejón, el Circo Price en Navidad (desde 14 €), el recorrido de luces Naturaleza Encendida en el Botánico de Ciudad Universitaria y la Navidad de Parque Warner. Y los belenes del Ayuntamiento, la Puerta del Sol y el Palacio Real, que son gratis."
   - q: "¿Cuándo se encienden las luces de Navidad de Madrid en 2026?"
-    a: "El sábado 21 de noviembre de 2026, con un espectáculo inaugural en la plaza de Cibeles. Estarán encendidas hasta el 6 de enero de 2027."
+    a: "Ya están encendidas: se encendieron el sábado 21 de noviembre de 2026 con un espectáculo en la plaza de Cibeles, y siguen hasta el 6 de enero de 2027."
   - q: "¿A qué hora se encienden las luces de Navidad en Madrid?"
     a: "Según Turismo de Madrid (horarios por confirmar): de domingo a jueves, de 18:00 a 00:00; viernes, sábados y el 7 de diciembre, hasta la 01:00; el 24 de diciembre y el 5 de enero, hasta las 03:00; y el 31 de diciembre, hasta las 06:00."
   - q: "¿Cuándo empieza Cortylandia 2026?"
