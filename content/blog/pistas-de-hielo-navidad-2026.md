@@ -1,7 +1,7 @@
 ---
 title: 'Pistas de hielo de Navidad 2026 en España: fechas y precios por ciudad'
 seoTitle: 'Pistas de hielo Navidad 2026: fechas y precios en España'
-seoDescription: 'Pistas de hielo de Navidad 2026 en España: Madrid (Matadero y Cibeles), Bilbao (hielo natural en el Arenal), Oviedo, Gijón, Valladolid, Zaragoza, Sevilla, Getafe y Torrejón. Fechas, precios y cuáles son de hielo de verdad.'
+seoDescription: 'Pistas de hielo de Navidad 2026 en España: Madrid (Matadero y Cibeles), Bilbao (hielo natural en el Arenal), Valencia, Oviedo, Gijón, Valladolid, Zaragoza, Sevilla, Getafe y Torrejón. Fechas, precios y cuáles son de hielo de verdad.'
 date: 2026-11-29T08:00:00.000Z
 evento: true
 lugar: 'España'
@@ -15,7 +15,7 @@ wide: true
 faqTitulo: "Dudas sobre las pistas de hielo de Navidad"
 faq:
   - q: "¿Cuánto cuesta patinar sobre hielo en Navidad?"
-    a: "En 2026 la mayoría cuesta entre 9 y 12 € con los patines incluidos: 9 € la sesión en Valladolid y Gijón, hasta 9 € en Oviedo, 12 € en Getávoli (10 € para empadronados en Getafe) y en Bilbao la prensa da entre 8,50 y 10 € la hora."
+    a: "En 2026 la mayoría cuesta entre 9 y 12 € con los patines incluidos: 9 € la sesión en Valladolid y Gijón, 10 € la media hora en Valencia, hasta 9 € en Oviedo, 12 € en Getávoli (10 € para empadronados en Getafe) y en Bilbao la prensa da entre 8,50 y 10 € la hora."
   - q: "¿Qué pistas de hielo son de hielo natural?"
     a: "La del muelle del Arenal de Bilbao, que vuelve a ser de hielo natural en 2026, y la de Getávoli en Getafe, que el Ayuntamiento anuncia como pista de hielo natural."
   - q: "¿Cuándo abren las pistas de hielo de Madrid?"
@@ -26,11 +26,12 @@ faq:
 Patinar sobre hielo es uno de los planes más navideños que hay, y este año muchas ciudades vuelven a montar su **pista de hielo**, algunas de **hielo natural**. Te dejo las de **2026** ciudad por ciudad, con **fechas y precios**.
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>⛸️</b><span>10 ciudades</span></div><div><b>🧊</b><span>2 de hielo natural</span></div><div><b>💶</b><span>De 9 a 12 €</span></div><div><b>🧤</b><span>Lleva guantes</span></div></div>
+<div class="etiles"><div><b>⛸️</b><span>11 ciudades</span></div><div><b>🧊</b><span>2 de hielo natural</span></div><div><b>💶</b><span>De 9 a 12 €</span></div><div><b>🧤</b><span>Lleva guantes</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Calendario</span><h2>Pistas de hielo de Navidad 2026</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span><strong><a href="/blog/navidad-en-valladolid.html">Valladolid</a></strong> · Campo Grande (sesiones de 45 min)</span><b>desde 26 nov · 9 €</b></li>
+<li><span><strong><a href="/blog/navidad-en-valencia.html">Valencia</a></strong> · plaza del Ayuntamiento (sesiones de 30 min)</span><b>28 nov – 6 ene · 10 €</b></li>
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Gijón</a></strong> · Inverland, en el Solarón</span><b>27 nov – 7 ene · 9 €/h</b></li>
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Oviedo</a></strong> · paseo del Bombé (cubierta)</span><b>27 nov – 6 ene · hasta 9 €</b></li>
 <li><span><strong><a href="/blog/navidad-en-bilbao.html">Bilbao</a></strong> · muelle del Arenal (hielo natural)</span><b>hasta 10 ene · 8,50–10 €/h</b></li>

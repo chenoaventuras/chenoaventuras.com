@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Valencia 2026: encendido de luces, fechas clave y planes'
 seoTitle: 'Navidad en Valencia 2026: encendido de luces el 4 de diciembre'
-seoDescription: 'Navidad en Valencia 2026: encendido de luces el 4 de diciembre en la plaza del Ayuntamiento, días con cortes de tráfico, Nochevieja, San Silvestre, Cabalgata de Reyes y planes como el barco navideño.'
+seoDescription: 'Navidad en Valencia 2026: encendido de luces el 4 de diciembre en la plaza del Ayuntamiento, pista de hielo ya abierta (10 €), pirotecnia «Espurnes de Nadal» los sábados a las 20:30, castillo de Nochevieja, Cabalgata y cortes de tráfico.'
 date: 2026-11-23T22:00:00.000Z
 evento: true
 lugar: 'Navidad en Valencia'
@@ -45,6 +45,10 @@ faq:
     a: "Según el bando municipal, desde dos horas antes no se puede entrar en la plaza y su entorno con bicicletas, patinetes u otros vehículos de movilidad personal, objetos voluminosos, botellas de vidrio, latas, objetos que se puedan lanzar ni material pirotécnico. Lo mismo rige en Nochevieja."
   - q: "¿Qué días hay cortes de tráfico en el centro de Valencia por Navidad?"
     a: "El día del encendido, el 27 y 28 de noviembre, el 5, 12 y 13 de diciembre y del 18 de diciembre al 6 de enero, de 17:00 a 22:00. El 31 de diciembre, desde las 10:00. Ese horario coincide con los días de más ambiente en el centro."
+  - q: "¿Cuánto cuesta la pista de hielo de Valencia?"
+    a: "10 € por persona y sesión de 30 minutos, con los patines incluidos (con un Divertivale, el vale más 7 €). Está en la plaza del Ayuntamiento del 28 de noviembre al 6 de enero, de 11:00 a 22:00; del 30 de noviembre al 4 de diciembre, solo de 15:00 a 22:00. Los guantes son obligatorios."
+  - q: "¿Cuándo hay fuegos artificiales en Valencia en Navidad?"
+    a: "Las «Espurnes de Nadal» se disparan en la plaza del Ayuntamiento a las 20:30 los sábados 5, 12, 19 y 26 de diciembre y el 2 de enero, con un disparo especial el 5 de enero. En Nochevieja, el castillo «Vulcano Magia» sale justo después de las campanadas."
   - q: "¿Cuándo es la Cabalgata de Reyes de Valencia 2027?"
     a: "La tarde del 5 de enero de 2027. El bando municipal recoge restricciones de 14:00 a 22:00 en calles como Navarro Reverter, la plaza de la Porta de la Mar, General Palanca, General Tovar, Paz y San Vicente Mártir."
   - q: "¿Cuándo es la San Silvestre de Valencia?"
@@ -59,7 +63,7 @@ Un árbol gigante frente al Ayuntamiento, calles llenas de luces y el puerto con
 Te cuento las fechas clave, qué tener en cuenta y los mejores planes 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>💡</b><span>Encendido 4 dic</span></div><div><b>🎄</b><span>Árbol del Ayuntamiento</span></div><div><b>⛵</b><span>Barco navideño</span></div><div><b>🏃</b><span>San Silvestre 30 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
+<div class="etiles"><div><b>💡</b><span>Encendido 4 dic</span></div><div><b>🎄</b><span>Árbol del Ayuntamiento</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🎆</b><span>Pirotecnia los sábados</span></div><div><b>⛵</b><span>Barco navideño</span></div><div><b>🏃</b><span>San Silvestre 30 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Navidad en Valencia</h2></div>
 <div class="guide__tips guide__tips--2">
@@ -80,9 +84,11 @@ Te cuento las fechas clave, qué tener en cuenta y los mejores planes 👇
 <div class="guide__head"><span class="eyebrow">Fechas clave</span><h2>Calendario de la Navidad en Valencia 2026-2027</h2></div>
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>💡 4 de diciembre</h3><p><strong>Encendido de luces</strong> y del árbol en la plaza del Ayuntamiento.</p></div>
+<div class="guide__tip"><h3>⛸️ Desde el 28 de noviembre</h3><p><strong>Pista de hielo</strong> en la plaza del Ayuntamiento, hasta el 6 de enero: 10 € la sesión de 30 minutos, con patines (guantes obligatorios). Del 30 de noviembre al 4 de diciembre abre solo de 15:00 a 22:00; el resto de días, de 11:00 a 22:00.</p></div>
+<div class="guide__tip"><h3>🎆 Sábados a las 20:30</h3><p>Disparos pirotécnicos <strong>«Espurnes de Nadal»</strong> en la plaza del Ayuntamiento los sábados <strong>5, 12, 19 y 26 de diciembre</strong> y el <strong>2 de enero</strong>, más uno especial el 5 de enero con la Cabalgata.</p></div>
 <div class="guide__tip"><h3>⛵ Desde el 4 de diciembre</h3><p><a href="https://www.civitatis.com/es/valencia/barco-navidad-valencia/?aid=110968" target="_blank" rel="noopener sponsored">Barco navideño</a> en el puerto, desde 10 €: Papá Noel hasta el 25 de diciembre y el rey <strong>Melchor</strong> del 26 de diciembre al 4 de enero.</p></div>
 <div class="guide__tip"><h3>🏃 30 de diciembre</h3><p><strong>San Silvestre</strong>, con paso por San Vicente Mártir hasta la plaza del Ayuntamiento.</p></div>
-<div class="guide__tip"><h3>🥂 31 de diciembre</h3><p><strong>Nochevieja</strong> en la plaza del Ayuntamiento. Ese día los cortes empiezan a las 10:00, porque por la mañana hay <strong>campanadas infantiles</strong>.</p></div>
+<div class="guide__tip"><h3>🥂 31 de diciembre</h3><p><strong>Nochevieja</strong> en la plaza del Ayuntamiento, con el castillo de fuegos <strong>«Vulcano Magia»</strong> justo después de las campanadas, desde varios puntos de la ciudad. Ese día los cortes empiezan a las 10:00, porque por la mañana hay <strong>campanadas infantiles</strong>.</p></div>
 <div class="guide__tip"><h3>👑 5 de enero</h3><p><strong>Cabalgata de Reyes</strong> por la tarde, por Navarro Reverter, la Porta de la Mar, la calle de la Paz y San Vicente Mártir.</p></div>
 <div class="guide__tip"><h3>📍 Días de más ambiente</h3><p>27 y 28 de noviembre, 5, 12 y 13 de diciembre y del <strong>18 de diciembre al 6 de enero</strong>: son los días con cortes de tráfico en el centro.</p></div>
 </div>
@@ -99,4 +105,4 @@ Te cuento las fechas clave, qué tener en cuenta y los mejores planes 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en noviembre de 2026: fecha y hora del encendido en prensa local (El Español, Valencia Extra, El Periòdic), que cita al Ayuntamiento; cortes de tráfico, Nochevieja, San Silvestre y Cabalgata, en el <a href="https://www.valencia.es/cas/actualidad/-/content/bando-de-navidad-2026-valencia" target="_blank" rel="noopener">bando municipal de Navidad 2026</a> (Ayuntamiento de València, 19-11-2026). El Ayuntamiento aún no ha publicado el programa completo: confirma fechas y horarios antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Valencia_en_Navidad_(2008).jpg" target="_blank" rel="noopener">Alberto Ceballos</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Valencia_Christmas_-_Flickr_-_treegrow.jpg" target="_blank" rel="noopener">Katja Schulz</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Valencia_Christmas_-_Flickr_-_treegrow_(1).jpg" target="_blank" rel="noopener">Katja Schulz</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Decoraciones_navide%C3%B1as_diversas_en_Valencia_Ciudad_11.jpg" target="_blank" rel="noopener">19Tarrestnom65</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en noviembre de 2026 (actualizada el 29): pista de hielo según <a href="https://www.valenciaextra.com/valencia/pista-gel-valencia-ja-ha-obert-horari-preus-fins-quan-es-podra-patinar_605616_102.html" target="_blank" rel="noopener">Valencia Extra</a> (28 de noviembre) y pirotecnia según <a href="https://www.elperiodicvalencia.com/valencia-omplira-de-polvora-i-llum-el-nadal-amb-espectacles-pirotecnics-tots-els-dissabtes/" target="_blank" rel="noopener">El Periòdic</a> (29 de noviembre); fecha y hora del encendido en prensa local (El Español, Valencia Extra, El Periòdic), que cita al Ayuntamiento; cortes de tráfico, Nochevieja, San Silvestre y Cabalgata, en el <a href="https://www.valencia.es/cas/actualidad/-/content/bando-de-navidad-2026-valencia" target="_blank" rel="noopener">bando municipal de Navidad 2026</a> (Ayuntamiento de València, 19-11-2026). El Ayuntamiento aún no ha publicado el programa completo: confirma fechas y horarios antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Valencia_en_Navidad_(2008).jpg" target="_blank" rel="noopener">Alberto Ceballos</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Valencia_Christmas_-_Flickr_-_treegrow.jpg" target="_blank" rel="noopener">Katja Schulz</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Valencia_Christmas_-_Flickr_-_treegrow_(1).jpg" target="_blank" rel="noopener">Katja Schulz</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Decoraciones_navide%C3%B1as_diversas_en_Valencia_Ciudad_11.jpg" target="_blank" rel="noopener">19Tarrestnom65</a> (CC BY-SA 4.0).</p>

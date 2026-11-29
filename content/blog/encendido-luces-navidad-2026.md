@@ -22,7 +22,7 @@ faq:
   - q: "¿Cuándo es el encendido de San Sebastián?"
     a: "El viernes 4 de diciembre de 2026 a las 19:30, con un espectáculo de láser y 1.000 drones sobre la bahía de La Concha."
   - q: "¿Qué encendidos hay en el puente de diciembre?"
-    a: "San Sebastián, Avilés, Santander y A Coruña encienden el viernes 4 de diciembre, y Cangas de Onís el sábado 5 con 120 drones junto al Puente Romano. Valencia también lo hace el día 4, según la prensa."
+    a: "San Sebastián, Avilés, Santander y A Coruña encienden el viernes 4 de diciembre, y Cangas de Onís el sábado 5 con 120 drones junto al Puente Romano. Valencia también lo hace el día 4, entre las 19:00 y las 20:00."
 ---
 ¿Cuándo se encienden las luces de Navidad en tu ciudad? Aquí tienes el **calendario de encendidos de 2026** en España, con **fecha, hora y lugar**. Lo voy actualizando a medida que los ayuntamientos confirman sus programas.
 
@@ -41,7 +41,7 @@ faq:
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Avilés</a></strong> · plaza de España</span><b>vie 4 dic · 18:45</b></li>
 <li><span><strong><a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a></strong> · bahía de La Concha, con 1.000 drones</span><b>vie 4 dic · 19:30</b></li>
 <li><span><strong>A Coruña</strong> · plaza de María Pita</span><b>vie 4 dic · hora por confirmar</b></li>
-<li><span><strong><a href="/blog/navidad-en-valencia.html">Valencia</a></strong> · plaza del Ayuntamiento (según la prensa)</span><b>vie 4 dic</b></li>
+<li><span><strong><a href="/blog/navidad-en-valencia.html">Valencia</a></strong> · plaza del Ayuntamiento</span><b>vie 4 dic · 19:00-20:00</b></li>
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Cangas de Onís</a></strong> · Puente Romano, con 120 drones</span><b>sáb 5 dic · 19:00</b></li>
 <li><span><strong><a href="/blog/navidad-en-murcia.html">Murcia</a></strong> · Gran Árbol de la plaza Circular (previsto)</span><b>dom 6 dic · 17:00</b></li>
 <li><span><strong>Teruel</strong> · plaza del Torico</span><b>principios de diciembre</b></li>
