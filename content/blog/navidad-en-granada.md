@@ -17,7 +17,7 @@ wide: true
 eventoInfo:
   nombre: 'Encendido de las luces de Navidad de Granada 2026'
   inicio: '2026-12-02T18:30:00+01:00'
-  fin: '2027-01-06T23:59:00+01:00'
+  fin: '2027-01-06'
   lugar: 'Puerta Real y centro de Granada'
   localidad: 'Granada'
   cp: '18009'

@@ -17,7 +17,7 @@ wide: true
 eventoInfo:
   nombre: 'Encendido de la Navidad de Burgos 2026'
   inicio: '2026-12-04T18:00:00+01:00'
-  fin: '2027-01-06T23:59:00+01:00'
+  fin: '2027-01-06'
   lugar: 'Plaza Mayor de Burgos'
   localidad: 'Burgos'
   cp: '09003'

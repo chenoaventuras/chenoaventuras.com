@@ -17,7 +17,7 @@ wide: true
 eventoInfo:
   nombre: 'Salamanca es Navidad 2026'
   inicio: '2026-11-26T18:30:00+01:00'
-  fin: '2027-01-05T22:00:00+01:00'
+  fin: '2027-01-05'
   lugar: 'Plaza Mayor y centro histórico de Salamanca'
   localidad: 'Salamanca'
   cp: '37002'

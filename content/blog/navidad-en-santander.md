@@ -17,7 +17,7 @@ wide: true
 eventoInfo:
   nombre: 'Encendido de las luces de Navidad de Santander 2026'
   inicio: '2026-12-04T18:30:00+01:00'
-  fin: '2027-01-08T22:00:00+01:00'
+  fin: '2027-01-08'
   lugar: 'Plaza del Ayuntamiento, Santander'
   localidad: 'Santander'
   cp: '39002'
