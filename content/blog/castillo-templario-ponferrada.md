@@ -1,6 +1,6 @@
 ---
 title: 'Castillo de los Templarios de Ponferrada: historia y visita'
-seoTitle: 'Castillo de Ponferrada: horario, precio e historia templaria'
+seoTitle: 'Castillo de los Templarios de Ponferrada: horario, precio e historia'
 seoDescription: 'Castillo de los Templarios de Ponferrada: horario, precio (miércoles gratis), su historia desde 1211, la leyenda de la Virgen de la Encina y la Noche Templaria.'
 date: 2026-10-11T09:00:00.000Z
 lugar: 'Ponferrada'
