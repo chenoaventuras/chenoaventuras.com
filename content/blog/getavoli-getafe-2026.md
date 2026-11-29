@@ -16,8 +16,8 @@ tags:
 wide: true
 eventoInfo:
   nombre: 'Getávoli 2026, parque temático de la Navidad de Getafe'
-  inicio: '2026-12-03T17:00:00+01:00'
-  fin: '2027-01-10T22:00:00+01:00'
+  inicio: '2026-12-03'
+  fin: '2027-01-10'
   lugar: 'Recinto Ferial de Getafe'
   localidad: 'Getafe'
   cp: '28901'
