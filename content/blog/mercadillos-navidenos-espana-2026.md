@@ -30,7 +30,7 @@ Pocas cosas huelen más a Navidad que un **mercadillo**: castañas asadas, figur
 Ojo: los de **Barcelona** y la **Feria del Belén de Sevilla** cierran antes de Navidad, y casi todos los del norte siguen hasta Reyes 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🎄</b><span>12 mercadillos</span></div><div><b>📅</b><span>Fechas 2026</span></div><div><b>🕓</b><span>Horarios</span></div><div><b>🆓</b><span>Entrada libre</span></div><div><b>⭐</b><span>Belenes y caganers</span></div></div>
+<div class="etiles"><div><b>🎄</b><span>14 mercadillos</span></div><div><b>📅</b><span>Fechas 2026</span></div><div><b>🕓</b><span>Horarios</span></div><div><b>🆓</b><span>Entrada libre</span></div><div><b>⭐</b><span>Belenes y caganers</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Calendario</span><h2>Fechas de los mercadillos navideños 2026</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
