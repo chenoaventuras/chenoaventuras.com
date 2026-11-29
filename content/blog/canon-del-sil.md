@@ -18,7 +18,7 @@ faq:
   - q: "¿Cuánto cuesta el catamarán por el Cañón del Sil?"
     a: "Las rutas de la Diputación de Lugo cuestan unos 9 € la entrada general, con descuentos. Hay otras rutas desde embarcaderos de Ourense con precios distintos: reserva con antelación."
   - q: "¿Cuál es el mejor mirador del Cañón del Sil?"
-    a: "Los Balcones de Madrid, en Parada de Sil, son los más famosos, pero Cabezoás o Souto Chao también tienen vistas espectaculares."
+    a: "Los Balcones de Madrid, en Parada de Sil, son los más famosos. También merecen la pena Cabezoás (junto a la carretera, frente al meandro de Coto das Boedas), Vilouxe (a unos 800 m andando desde el pueblo) y, en el lado de Lugo, Pena do Castelo."
   - q: "¿Qué es la viticultura heroica?"
     a: "El cultivo de la vid en bancales de pendientes muy pronunciadas, donde casi todo el trabajo se hace a mano."
   - q: "¿Cuándo es mejor visitar la Ribeira Sacra?"
@@ -83,6 +83,14 @@ La mejor forma de verlo es desde dos sitios: **desde el río, en catamarán**, y
 
 
 <!--actividades-->
+
+<div class="guide__head"><span class="eyebrow">Miradores</span><h2>Los mejores miradores del Cañón del Sil</h2><p>Casi todos están en Parada de Sil (Ourense) y se llega en coche.</p></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span><strong>Balcones de Madrid</strong> · Parada de Sil, a unos 500 m de altura. Desde la OU-0605, pista a la zona recreativa de Os Torgás y unos metros a pie</span><b>el más famoso</b></li>
+<li><span><strong>Cabezoás</strong> · Parada de Sil, junto a la carretera, frente al meandro de Coto das Boedas</span><b>sin caminar</b></li>
+<li><span><strong>Vilouxe</strong> · cerca de Parada de Sil: se deja el coche a la entrada del pueblo, junto a la capilla, y se camina unos 800 m</span><b>paseo corto</b></li>
+<li><span><strong>Pena do Castelo</strong> · en el lado de Sober (Lugo), a unos 400 m de altura, con pasarela</span><b>otra orilla</b></li>
+</ul><p>Los Balcones de Madrid deben su nombre a las mujeres que se asomaban a despedir a los hombres que emigraban; Madrid, claro, no se ve desde allí. Ve a última hora de la tarde, cuando la luz entra en el cañón.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Cañón del Sil</h2></div>
 <div class="guide__howto"><p>Desde <strong>Ourense</strong>, unos 30-45 minutos en coche hacia Nogueira de Ramuín (Santo Estevo) o Parada de Sil. Desde <strong>Lugo</strong> se llega por Monforte de Lemos y Sober.</p><p>Las carreteras son estrechas y con muchas curvas: tómatelo con calma y para en cada mirador.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Mosteiro+de+Santo+Estevo+de+Ribas+de+Sil" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Santo Estevo en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://www.google.com/maps/dir/?api=1&destination=Balcones+de+Madrid+Parada+de+Sil" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Balcones de Madrid</a></div></div>
