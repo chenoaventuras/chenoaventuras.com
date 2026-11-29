@@ -83,6 +83,8 @@ Un **puente romano** con cinco arcos, una catedral con un pórtico que recuerda 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Ourense en un día</h2><ul><li><b>Mañana</b>: Puente Romano, catedral y casco antiguo.</li><li><b>Mediodía</b>: As Burgas y comida en Os Viños.</li><li><b>Tarde</b>: Praza Maior, Praza do Trigo y paseo por el río.</li><li><b>Atardecer</b>: Baño en unas termas del Miño.</li><li><b>Si tienes más días</b>: Pozas de Outariz y Cañón del Sil.</li></ul></div>
 
+<p>📍 <strong>Cerca:</strong> A unos 46 km tienes <a href="/blog/monforte-de-lemos-que-ver.html">Monforte de Lemos</a>, con su «Escorial gallego» y dos cuadros de El Greco.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

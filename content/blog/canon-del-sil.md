@@ -99,6 +99,8 @@ La mejor forma de verlo es desde dos sitios: **desde el río, en catamarán**, y
 
 <p>📍 <strong>Cerca:</strong> a unos 18 km está Ourense. Te cuento todo lo que ver en mi <a href="/blog/ourense-que-ver.html">guía de Ourense</a>.</p>
 
+<p>📍 <strong>Cerca:</strong> A unos 44 km de Parada de Sil está <a href="/blog/monforte-de-lemos-que-ver.html">Monforte de Lemos</a>, la capital de la Ribeira Sacra, con dos cuadros de El Greco.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
