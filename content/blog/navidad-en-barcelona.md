@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Barcelona 2026: luces, Fira de Santa Llúcia y mercados navideños'
 seoTitle: 'Navidad en Barcelona 2026: luces, mercados y fechas clave'
-seoDescription: 'Navidad en Barcelona 2026: encendido de luces el 26 de noviembre, horarios, Fira de Santa Llúcia, mercado de la Sagrada Família, Sant Jaume y planes gratis.'
+seoDescription: 'Navidad en Barcelona 2026: luces encendidas desde el 26 de noviembre, horarios, Fira de Santa Llúcia, mercado de la Sagrada Família, Sant Jaume y planes gratis.'
 date: 2026-11-21T18:00:00.000Z
 evento: true
 lugar: 'Navidad en Barcelona'
@@ -36,7 +36,7 @@ actividades:
 faqTitulo: "Dudas sobre la Navidad en Barcelona"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Barcelona en 2026?"
-    a: "El jueves 26 de noviembre de 2026, con un acto a las 18:00 en el paseo de Gràcia (entre Rosselló y Provença), según el Ayuntamiento. Se quedan encendidas hasta el 6 de enero de 2027."
+    a: "Ya están encendidas: se encendieron el jueves 26 de noviembre de 2026, con un acto a las 18:00 en el paseo de Gràcia. Se quedan encendidas hasta el 6 de enero de 2027."
   - q: "¿A qué hora se encienden las luces de Navidad en Barcelona?"
     a: "Según la Guía de Barcelona del Ayuntamiento: de domingo a jueves, de 17:30 a 01:00; viernes y sábados, de 17:30 a 02:00. El 24, 25 y 31 de diciembre y el 5 de enero, también hasta las 02:00."
   - q: "¿Cuándo es la Fira de Santa Llúcia 2026?"

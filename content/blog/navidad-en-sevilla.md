@@ -38,7 +38,7 @@ actividades:
 faqTitulo: "Dudas sobre la Navidad en Sevilla"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Sevilla en 2026?"
-    a: "El 27 de noviembre de 2026, con la «Noche de la luz» en la Avenida de la Constitución y la actuación de Niña Pastori, según el Ayuntamiento. Las luces duran hasta el 5 de enero de 2027."
+    a: "Ya están encendidas: se encendieron el 27 de noviembre de 2026 con la «Noche de la luz» en la Avenida de la Constitución y la actuación de Niña Pastori. Duran hasta el 5 de enero de 2027, de 18:30 a 01:00."
   - q: "¿A qué hora se encienden las luces de Navidad en Sevilla?"
     a: "Todos los días de 18:30 a 01:00. En Nochevieja se quedan encendidas hasta las 08:00 del 1 de enero."
   - q: "¿A qué hora es el mapping de la plaza de San Francisco?"
