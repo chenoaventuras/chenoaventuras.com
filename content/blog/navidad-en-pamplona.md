@@ -1,0 +1,73 @@
+---
+title: 'Navidad en Pamplona 2026: encendido de luces el 30 de noviembre, horarios y Olentzero'
+seoTitle: 'Luces de Navidad Pamplona 2026: encendido el 30 de noviembre'
+seoDescription: 'Encendido de las luces de Navidad de Pamplona 2026: lunes 30 de noviembre a las 18:30 en la plaza Consistorial, con Argiluna desde los balcones. Horario de las luces cada día, belén del Ayuntamiento, Plaza del Castillo y Olentzero el 24.'
+date: 2026-11-29T23:00:00.000Z
+evento: true
+lugar: 'Plaza Consistorial, Pamplona'
+lat: 42.8183
+lng: -1.6440
+provincia: Navarra
+excerpt: 'Navidad en Pamplona 2026: las luces se encienden el lunes 30 de noviembre a las 18:30 en la plaza Consistorial. Programa del encendido, horario de las luces hasta el 6 de enero, por dónde pasear, el belén y el Olentzero.'
+cover: /assets/img/blog/navidad-en-pamplona/portada.webp
+tags:
+  - Actividades
+  - Navarra
+wide: true
+eventoInfo:
+  nombre: 'Encendido de la iluminación navideña de Pamplona 2026'
+  inicio: '2026-11-30T17:50:00+01:00'
+  fin: '2027-01-06T23:00:00+01:00'
+  lugar: 'Plaza Consistorial, Pamplona'
+  localidad: 'Pamplona'
+  cp: '31001'
+  region: 'Navarra'
+  organizador: 'Ayuntamiento de Pamplona'
+  web: 'https://www.pamplona.es/actualidad/eventos/navidad-2026-iluminacion-navidena'
+  precioMin: 0
+faqTitulo: "Dudas sobre la Navidad en Pamplona"
+faq:
+  - q: "¿Cuándo se encienden las luces de Navidad de Pamplona en 2026?"
+    a: "El lunes 30 de noviembre de 2026 a las 18:30, en la plaza Consistorial. Antes hay música desde las 17:50 y, a las 18:20, el espectáculo Argiluna desde los balcones del Ayuntamiento."
+  - q: "¿Qué horario tienen las luces de Navidad de Pamplona?"
+    a: "Se encienden cada día a las 17:45. Se apagan a las 23:00 de domingo a jueves y a la 1:00 los viernes y sábados. El 24 y el 31 de diciembre y el 5 de enero siguen encendidas hasta las 4:00."
+  - q: "¿Hasta cuándo están las luces en Pamplona?"
+    a: "Del 30 de noviembre de 2026 al 6 de enero de 2027."
+  - q: "¿Cuándo baja el Olentzero en Pamplona?"
+    a: "El 24 de diciembre por la tarde, con su recorrido tradicional hasta la plaza Consistorial. La hora y el recorrido de 2026 aún no se han publicado; el año pasado salió a las 18:00 de la Escuela de Artes y Oficios."
+  - q: "¿Dónde ver el belén en Pamplona?"
+    a: "En el zaguán del Ayuntamiento se inaugura un belén el 30 de noviembre por la tarde, visitable hasta el 6 de enero."
+---
+Pamplona enciende la Navidad el **lunes 30 de noviembre de 2026** a las **18:30** en la **plaza Consistorial**. Antes hay música y **Argiluna**, un espectáculo con violonchelo, txalaparta y voces desde los balcones del Ayuntamiento.
+
+Te cuento el programa, el horario de las luces y lo que hay hasta Reyes 👇
+
+<div class="article__callout">💡 <strong>Encendido:</strong> lunes <strong>30 de noviembre</strong>, plaza Consistorial. Música desde las <strong>17:50</strong>, Argiluna a las <strong>18:20</strong> y encendido a las <strong>18:30</strong>. Gratis y al aire libre.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>💡</b><span>Encendido 30 nov</span></div><div><b>🎻</b><span>Argiluna</span></div><div><b>🕓</b><span>Desde las 17:45</span></div><div><b>⭐</b><span>Belén del Ayuntamiento</span></div><div><b>🎅</b><span>Olentzero 24 dic</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Horario</span><h2>Horario de las luces de Navidad de Pamplona</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>De <strong>domingo a jueves</strong></span><b>17:45 – 23:00</b></li>
+<li><span><strong>Viernes y sábados</strong></span><b>17:45 – 01:00</b></li>
+<li><span><strong>24 y 31 de diciembre y 5 de enero</strong></span><b>17:45 – 04:00</b></li>
+</ul><p>Del 30 de noviembre al 6 de enero, según el Ayuntamiento de Pamplona.</p></div>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en Pamplona</h2><p>Fotos de la Navidad de 2025.</p></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-pamplona/ayuntamiento.webp" alt="Fachada del Ayuntamiento de Pamplona iluminada por Navidad" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Plaza Consistorial</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Encendido 30 nov</span></p><p>La fachada barroca del Ayuntamiento, la de los Sanfermines, se ilumina entera. En su <strong>zaguán</strong> se abre un belén el mismo día 30, visitable hasta Reyes.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-pamplona/plaza-castillo.webp" alt="Casetas navideñas y guirnaldas de luces en la Plaza del Castillo de Pamplona" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Plaza del Castillo</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">El corazón de la Navidad</span></p><p>El quiosco y las guirnaldas que salen de él forman la imagen más bonita de la Navidad pamplonesa. El año pasado hubo casetas y patinaje; las fechas de 2026 aún no se han publicado.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-pamplona/olentzero.webp" alt="Figura del Olentzero sentado en su cabaña de madera en Pamplona" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El Olentzero</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">24 de diciembre</span></p><p>El carbonero que trae los regalos en Navarra y Euskadi baja la tarde del <strong>24 de diciembre</strong> y recorre el centro hasta la plaza Consistorial. Es de los días con más ambiente.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-pamplona/belen.webp" alt="Belén con figuras de los Reyes Magos en camello en Pamplona" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Belenes</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Hasta el 6 ene</span></p><p>Además del belén del Ayuntamiento, en Navidad se montan belenes en iglesias y edificios del Casco Antiguo. El 5 de enero por la tarde llega la <strong>Cabalgata de Reyes</strong>.</p></div></li>
+</ol>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Pamplona</h2><ul><li><b>17:45</b>: se encienden las luces; empieza en la <strong>plaza del Castillo</strong>.</li><li><b>Después</b>: baja por Chapitela y Mercaderes hasta la plaza Consistorial y mira el belén del zaguán.</li><li><b>Para cenar</b>: pintxos por la calle Estafeta y San Nicolás.</li><li><b>Vuelta</b>: por la avenida de Carlos III, una de las calles más iluminadas. De día, todo lo que ver en mi guía de <a href="/blog/pamplona-que-ver.html">Pamplona</a>.</li></ul></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Encendido y horario de las luces según la <a href="https://www.pamplona.es/actualidad/eventos/navidad-2026-iluminacion-navidena" target="_blank" rel="noopener">web del Ayuntamiento de Pamplona</a>; belén y Olentzero según <a href="https://clickandplan.es/blog/luces-navidad-pamplona" target="_blank" rel="noopener">Click and Plan</a> (25 de noviembre de 2026). El programa completo de Navidad aún no se ha publicado: lo iré añadiendo. Fotos de Wikimedia Commons de la Navidad de 2025: <a href="https://commons.wikimedia.org/wiki/File:Pamplona_-_Plaza_del_Castillo,_decoraci%C3%B3n_navide%C3%B1a_(diciembre_2025)_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Pamplona_-_El_Ayuntamiento,_engalanado_por_Navidad_(diciembre_2025)_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Pamplona_-_Plaza_del_Castillo,_ambiente_navide%C3%B1o_(diciembre_2025)_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Pamplona_-_Olentzero_del_Palacio_de_Navarra_(diciembre_2025).jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Bel%C3%A9n_en_Pamplona_2025_02.jpg" target="_blank" rel="noopener">JLVwiki</a> (CC BY-SA 4.0).</p>

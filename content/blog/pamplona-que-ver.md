@@ -46,6 +46,7 @@ Todo el mundo conoce Pamplona por una semana al año: la de los mozos vestidos d
 
 Te cuento qué ver, cómo recorrer el camino del encierro (con o sin toros), todo sobre los Sanfermines y dónde comer 👇
 
+<div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Luces desde el 30 de noviembre, horarios y Olentzero en mi post de <a href="/blog/navidad-en-pamplona.html">Navidad en Pamplona 2026</a>.</div>
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐂</b><span>Encierro</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🏘️</b><span>Plaza del Castillo</span></div><div><b>🍢</b><span>Pinchos</span></div><div><b>⛪</b><span>Catedral</span></div></div>
 
