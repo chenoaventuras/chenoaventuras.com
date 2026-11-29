@@ -65,6 +65,8 @@ Y el monte existe: está al otro lado del Duero, y cada año la ciudad celebra *
 
 <p>📍 <strong>Muy cerca:</strong> lo tienes al lado de Soria. Te cuento todo lo que ver en mi <a href="/blog/soria-que-ver.html">guía de Soria</a>.</p>
 
+<p>🛡️ <strong>Cerca:</strong> Si te quedas con ganas de historia, a unos 8 km de Soria está <a href="/blog/numancia.html">Numancia</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te atreves con más lugares de miedo?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

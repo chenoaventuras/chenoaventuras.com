@@ -94,6 +94,8 @@ Una **ermita que se esconde en una cueva** sobre el río Duero, una plaza mayor 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Soria en un día</h2><ul><li><b>Mañana</b>: Paseo por el Duero hasta la ermita de San Saturio, con la visita al interior.</li><li><b>Mediodía</b>: Comida en el centro: torreznos de Soria, cordero o productos de la zona.</li><li><b>Tarde</b>: Plaza Mayor, estatua de Leonor, Concatedral de San Pedro y San Juan de Rabanera.</li><li><b>Atardecer</b>: Alameda de Cervantes o el paseo del Mirón.</li><li><b>Si tienes más días</b>: Monte de las Ánimas, San Juan de Duero y los pueblos de la provincia.</li></ul></div>
 
+<p>🛡️ <strong>Cerca:</strong> A unos 8 km está <a href="/blog/numancia.html">Numancia</a>, la ciudad celtíbera que resistió a Roma veinte años: horario y precio en su post.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
