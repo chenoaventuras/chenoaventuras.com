@@ -40,6 +40,7 @@ Una catedral que parece hecha más de cristal que de piedra, un panteón de reye
 
 Te cuento qué ver, cuánto cuestan los monumentos (y cuándo son gratis), cómo funciona el tapeo en el Barrio Húmedo y qué ver cerca 👇
 
+<div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Horario de las luces, atracciones y el ramo leonés en mi post de <a href="/blog/navidad-en-leon.html">Navidad en León 2026</a>.</div>
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🌈</b><span>Vidrieras</span></div><div><b>⚰️</b><span>Panteón de los Reyes</span></div><div><b>🏛️</b><span>Casa Botines</span></div><div><b>🍢</b><span>Tapas</span></div></div>
 
