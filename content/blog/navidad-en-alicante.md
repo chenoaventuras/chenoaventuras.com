@@ -1,0 +1,60 @@
+---
+title: 'Navidad en Alicante 2026: árbol de 19 metros, Belén Gigante y pista de hielo'
+seoTitle: 'Navidad en Alicante 2026: Belén Gigante, árbol y pista de hielo'
+seoDescription: 'Navidad en Alicante 2026: luces encendidas desde el 20 de noviembre (2,5 millones de LED y árbol de 19 m en la avenida de la Constitución), espectáculo del Belén Gigante el 4 de diciembre, pista de hielo en la Plaza de Toros y mercados.'
+date: 2026-11-29T13:00:00.000Z
+evento: true
+lugar: 'Alicante'
+lat: 38.3452
+lng: -0.4810
+provincia: Alicante
+excerpt: 'Navidad en Alicante 2026: luces encendidas desde el 20 de noviembre con un árbol de 19 metros, el Belén Gigante de la plaza del Ayuntamiento y su espectáculo de luz del 4 de diciembre, la pista de hielo en la Plaza de Toros, mercados y la Casita de San Nicolás.'
+cover: /assets/img/blog/navidad-en-alicante/portada.webp
+tags:
+  - Actividades
+  - Comunidad Valenciana
+wide: true
+faqTitulo: "Dudas sobre la Navidad en Alicante"
+faq:
+  - q: "¿Cuándo se encendieron las luces de Navidad de Alicante en 2026?"
+    a: "El viernes 20 de noviembre de 2026 a las 19:00, junto al árbol de 19 metros de la avenida de la Constitución. Son más de 2,5 millones de luces LED en unas 130 calles y plazas, con 542 arcos y 421 motivos en farolas."
+  - q: "¿Dónde está el árbol de Navidad de Alicante?"
+    a: "En la avenida de la Constitución, junto al cruce con la calle Artilleros, cerca del Mercado Central. Mide 19 metros, tiene 37.620 luces LED y lleva al lado una gran estrella y un photocall."
+  - q: "¿Cuándo se inaugura el Belén Gigante de Alicante?"
+    a: "Según las guías locales, el jueves 4 de diciembre a las 20:00 hay un espectáculo de luz y sonido para inaugurarlo en la plaza del Ayuntamiento. El Ayuntamiento no ha publicado aún el horario de visita."
+  - q: "¿Dónde está la pista de hielo de Alicante en 2026?"
+    a: "Este año se traslada del puerto al patio de la Plaza de Toros. Abre del 28 de noviembre al 6 de enero: los laborables de 17:00 a 21:00 y los fines de semana, festivos y del 22 de diciembre al 6 de enero, de 12:00 a 22:00. El precio no se ha publicado."
+  - q: "¿Hay mercadillo navideño en Alicante?"
+    a: "Sí, el Mercado de Artesanía de Navidad en el paseo de Federico Soto, del 1 de diciembre al 6 de enero, y del 20 al 24 de diciembre el mercado de cascaruja y porrat en el mismo paseo, según las guías locales."
+---
+Alicante ya está iluminada: el **20 de noviembre** encendió más de **2,5 millones de luces** y un **árbol de 19 metros** en la avenida de la Constitución. Y en diciembre llega su gran símbolo navideño: el **Belén Gigante** de la plaza del Ayuntamiento.
+
+Te cuento qué ver, fechas y lo que aún falta por confirmar 👇
+
+<div class="article__callout">⭐ <strong>No te lo pierdas:</strong> el <strong>jueves 4 de diciembre a las 20:00</strong>, espectáculo de luz y sonido para inaugurar el <strong>Belén Gigante</strong> en la plaza del Ayuntamiento, según las guías locales.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🎄</b><span>Árbol de 19 m</span></div><div><b>⭐</b><span>Belén Gigante</span></div><div><b>💡</b><span>2,5 millones de luces</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🛍️</b><span>Mercado de Artesanía</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en Alicante</h2><p>Fotos de Navidades anteriores.</p></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-alicante/belen.webp" alt="Figuras gigantes del belén en la plaza del Ayuntamiento de Alicante" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El Belén Gigante</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Plaza del Ayuntamiento</span></p><p>Figuras de la Virgen, San José y los Reyes Magos tan altas como los edificios de la plaza. Es la foto navideña de Alicante, y de noche se ilumina.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-alicante/luces.webp" alt="Árboles de luces de Navidad entre ficus en un parque de Alicante" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Luces y árbol de la Constitución</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Desde el 20 nov</span></p><p>El árbol de 19 metros, con 37.620 luces, está en la avenida de la Constitución. Hay una gran bola y un regalo gigante en la <strong>Explanada</strong>, otro regalo en la plaza de la Montañeta y una bola en la avenida Pintor Xavier Soler.</p></div></li>
+</ol>
+
+<div class="guide__tips guide__tips--2">
+<div class="guide__tip"><h3>⛸️ Alicante On Ice</h3><p>La pista de hielo se muda al patio de la <strong>Plaza de Toros</strong>, del 28 de noviembre al 6 de enero (laborables 17:00–21:00; festivos 12:00–22:00).</p></div>
+<div class="guide__tip"><h3>🛍️ Mercado de Artesanía</h3><p>En el paseo de <strong>Federico Soto</strong>, del 1 de diciembre al 6 de enero, y del 20 al 24 de diciembre el tradicional mercado de cascaruja y porrat.</p></div>
+<div class="guide__tip"><h3>🎡 Árbol mecánico</h3><p>Una atracción con forma de árbol de 13 metros en el <strong>parque de Canalejas</strong>, del 27 de noviembre al 7 de enero.</p></div>
+<div class="guide__tip"><h3>🎅 Casita de San Nicolás</h3><p>En la plaza Séneca, del 27 de noviembre al 24 de diciembre. Es gratis, pero hay que reservar cita en la web del Ayuntamiento.</p></div>
+</div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Alicante</h2><ul><li><b>17:30</b>: paseo por la Explanada al atardecer.</li><li><b>18:30</b>: Belén Gigante en la plaza del Ayuntamiento.</li><li><b>19:30</b>: Rambla y avenida de la Constitución hasta el árbol.</li><li><b>Para cenar</b>: tapas por el barrio de Santa Cruz o el Mercado Central. Y de día, todo lo que ver en mi guía de <a href="/blog/alicante-que-ver.html">Alicante</a>.</li></ul></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-murcia.html">Murcia</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">Mercadillos navideños</a> · <a href="/blog/pistas-de-hielo-navidad-2026.html">Pistas de hielo</a> · <a href="/blog/encendido-luces-navidad-2026.html">Encendidos de luces</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Encendido, luces y árbol según <a href="https://www.eldebate.com/espana/comunidad-valenciana/20261119/alicante-enciende-navidad-2026-este-viernes-25-millones-luces-led-130-calles-plazas_482829.html" target="_blank" rel="noopener">El Debate</a> y <a href="https://www.elperiodic.com/alicante/alicante-enciende-navidad-este-viernes-millones-luces-arbol-metros_1103509" target="_blank" rel="noopener">El Periòdic</a> (19 de noviembre de 2026). Belén, pista de hielo, mercados y Casita de San Nicolás según la guía de <a href="https://comiviajeros.com/alicante-en-navidad/" target="_blank" rel="noopener">Comiviajeros</a> (20 de noviembre): confírmalos en la web del Ayuntamiento antes de ir. Fotos de Wikimedia Commons de Navidades anteriores: <a href="https://commons.wikimedia.org/wiki/File:Bel%C3%A9n_Gigante_11.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Bel%C3%A9n_Gigante_04.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:La_luz_de_la_Navidad_(Alicante,enero_2016).jpg" target="_blank" rel="noopener">Jesús Alenda</a> (CC BY 2.0).</p>
