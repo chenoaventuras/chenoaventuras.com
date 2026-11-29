@@ -30,7 +30,7 @@ faq:
   - q: "¿Cuándo funcionan?"
     a: "Con marea alta y oleaje fuerte."
   - q: "¿Dónde están los Bufones de Pría?"
-    a: "En Llames de Pría, Llanes."
+    a: "En Llames de Pría, en el concejo de Llanes (Asturias), en la costa entre Ribadesella y Llanes: a unos 9 km de Ribadesella y 26 km de Llanes por carretera."
   - q: "¿Qué altura alcanza el chorro?"
     a: "Puede superar los diez metros."
   - q: "¿Son peligrosos?"
@@ -75,8 +75,15 @@ Te cuento qué son, cuándo funcionan y cómo verlos sin riesgos 👇
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Llanes:</strong> <a href='/blog/llanes-que-ver.html'>villa marinera</a> a pocos minutos.</li><li><strong>Gulpiyuri:</strong> <a href='/blog/playa-de-gulpiyuri.html'>la playa sin mar</a>.</li><li><strong>Otros bufones:</strong> en el concejo de Llanes también están los de Arenillas, Santiuste y Santa Clara.</li><li><strong>Seguridad:</strong> No te acerques al borde y vigila a los niños.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> desde Llanes hasta Pría y de ahí a Llames; sigue las indicaciones. Aparca donde se indique.</p><p><strong>Sin coche:</strong> el transporte público es limitado; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Bufones+de+Pría" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a los Bufones de Pría</h2><p>Distancias aproximadas por carretera.</p></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Desde <strong><a href="/blog/ribadesella-que-ver.html">Ribadesella</a></strong></span><b>unos 9 km</b></li>
+<li><span>Desde <strong>Llanes</strong></span><b>unos 26 km</b></li>
+<li><span>Desde <strong><a href="/blog/cangas-de-onis-que-ver.html">Cangas de Onís</a></strong></span><b>unos 31 km</b></li>
+<li><span>Desde <strong>Gijón</strong></span><b>unos 70 km</b></li>
+<li><span>Desde <strong>Oviedo</strong></span><b>unos 91 km</b></li>
+<li><span>Desde <strong>Santander</strong></span><b>unos 114 km</b></li>
+</ul><p><strong>En coche:</strong> por la autovía del Cantábrico (A-8) hasta la zona de Pría, entre Ribadesella y Llanes, y de ahí al pueblo de <strong>Llames de Pría</strong>. Desde el pueblo se llega andando por la rasa costera hasta los acantilados. Aparca solo donde esté permitido: los caminos son estrechos.</p><p><strong>Sin coche:</strong> el transporte público es limitado; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Bufones+de+Pría" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Los bufones con cabeza</h2><ul><li><b>Mejor momento</b>: Marea alta y mar fuerte.</li><li><b>Seguridad</b>: No te acerques a los orificios ni al borde.</li><li><b>Calzado</b>: Con suela, el terreno es rocoso.</li><li><b>Combínalo</b>: con Llanes y Gulpiyuri.</li></ul></div>
 
