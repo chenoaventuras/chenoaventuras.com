@@ -1,6 +1,7 @@
 ---
 title: 'Territorio Artlanza: el pueblo castellano en miniatura hecho a mano en Burgos'
 date: 2026-05-31T17:40:55.000Z
+updated: 2026-11-30
 destino: burgos
 lugar: 'Quintanilla del Agua'
 seoTitle: 'Territorio Artlanza: el pueblo en miniatura de Burgos'
@@ -67,7 +68,7 @@ Puedes verlo en [este reel de Instagram](https://www.instagram.com/reel/DZAwD6ds
 ## Lo básico
 
 - **Dónde:** en **Quintanilla del Agua** (Burgos), entre **Lerma y Covarrubias**, en el valle del Arlanza.
-- **Precio:** como referencia, **10 € adultos** y **5 € niños** de 5 a 14 años (consulta tarifas actualizadas).
+- **Precio:** como referencia, **10 € adultos** y **5 € niños** de 5 a 14 años (dato de noviembre de 2026; consulta tarifas actualizadas).
 - **Horario:** abre **todos los días del año** salvo Navidad, Año Nuevo y Reyes. De abril a octubre, por turnos de mañana y tarde.
 - **Duración:** entre **2 y 3 horas** si te paras en los detalles.
 - **Aparcamiento:** gratuito, junto a la entrada.
@@ -100,8 +101,8 @@ Quintanilla del Agua está a unos **45 minutos de Burgos** por la A-1 hasta Lerm
 
 Territorio Artlanza es la parada perfecta para un día por la comarca:
 
-- **Lerma**, con su enorme Palacio Ducal (hoy Parador) y su plaza.
-- **Covarrubias**, uno de los pueblos más bonitos de Burgos, con casas de entramado y la torre de Doña Urraca.
+- [**Lerma**](/blog/lerma-que-ver.html), con su enorme Palacio Ducal (hoy Parador) y su plaza.
+- [**Covarrubias**](/blog/covarrubias-que-ver.html), uno de los pueblos más bonitos de Burgos, con casas de entramado y la torre de Doña Urraca.
 - **Santo Domingo de Silos**, con su claustro románico y los monjes del canto gregoriano.
 - **Las ruinas de San Pedro de Arlanza**, un monasterio abandonado junto al río.
 - Más ideas en mi [guía de Burgos](/destinos/burgos.html).
