@@ -7,7 +7,7 @@ lugar: 'Cazorla'
 lat: 37.9115
 lng: -3.0032
 provincia: 'Jaén'
-excerpt: 'Qué ver en el pueblo de Cazorla, candidato al pueblo de la Navidad de Ferrero Rocher 2026: el castillo de la Yedra con el Museo de Artes y Costumbres Populares, las ruinas de Santa María sobre el río Cerezuelo, la plaza de Santa María, sus palacios, vistas de noche y visitas guiadas.'
+excerpt: 'Qué ver en el pueblo de Cazorla, semifinalista del pueblo de la Navidad de Ferrero Rocher 2026: el castillo de la Yedra con el Museo de Artes y Costumbres Populares, las ruinas de Santa María sobre el río Cerezuelo, la plaza de Santa María, sus palacios, vistas de noche y visitas guiadas.'
 cover: /assets/img/blog/cazorla-que-ver/portada.webp
 tags:
   - Pueblos
@@ -65,7 +65,7 @@ Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía d
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Cazorla representa a <strong>Andalucía</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Cazorla</strong> representa a <strong>Andalucía</strong> y es uno de los 5 semifinalistas de «Juntos Brillamos Más». Se puede votar hasta el 6 de diciembre a las 23:59; los 2 finalistas se conocen el 7 y el ganador el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira los 5 semifinalistas y cómo votar</a>.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: el pueblo es todo cuestas.</li><li><b>Llama antes al museo</b> para confirmar el horario.</li><li><b>Prueba el aceite</b> con una <a href="https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/?aid=110968" target="_blank" rel="noopener sponsored">visita con cata de aceite</a>.</li><li><b>Sigue por la</b> <a href="/blog/sierra-de-cazorla.html">Sierra de Cazorla</a>: la Cerrada del Utrero o el nacimiento del Guadalquivir.</li></ul></div>
 

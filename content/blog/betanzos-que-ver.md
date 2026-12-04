@@ -7,7 +7,7 @@ lugar: 'Betanzos'
 lat: 43.2800
 lng: -8.2125
 provincia: 'A Coruña'
-excerpt: 'Betanzos, candidato al pueblo de la Navidad de Ferrero Rocher 2026: su casco histórico, las iglesias góticas de San Francisco y Santa María do Azougue, la Torre del Reloj, el Parque del Pasatempo, el globo de San Roque, la tortilla de Betanzos y cómo llegar.'
+excerpt: 'Betanzos, semifinalista del pueblo de la Navidad de Ferrero Rocher 2026: su casco histórico, las iglesias góticas de San Francisco y Santa María do Azougue, la Torre del Reloj, el Parque del Pasatempo, el globo de San Roque, la tortilla de Betanzos y cómo llegar.'
 cover: /assets/img/blog/betanzos-que-ver/portada.webp
 tags:
   - Pueblos
@@ -66,7 +66,7 @@ Te cuento qué ver, sus tradiciones y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>Una ciudad que fue capital</h2></div>
 <p>En <strong>1219</strong>, el rey Alfonso IX trasladó la población desde «Betanzos O Vello» a su emplazamiento actual. La ciudad fue capital de una de las <strong>siete provincias del antiguo Reino de Galicia</strong> hasta 1834, cuando se integró en la de A Coruña. En <strong>1569</strong> un gran incendio destruyó más de 600 casas.</p>
-<div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Betanzos representa a <strong>Galicia</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Betanzos</strong> representa a <strong>Galicia</strong> y es uno de los 5 semifinalistas de «Juntos Brillamos Más». Se puede votar hasta el 6 de diciembre a las 23:59; los 2 finalistas se conocen el 7 y el ganador el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira los 5 semifinalistas y cómo votar</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Betanzos</h2></div>
 <div class="guide__tips guide__tips--2">

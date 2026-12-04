@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Ciudad Rodrigo: murallas, catedral con cañonazos y Carnaval del Toro'
 seoTitle: 'Qué ver en Ciudad Rodrigo y Carnaval del Toro 2027 (fechas)'
-seoDescription: 'Qué ver y qué hacer en Ciudad Rodrigo (Salamanca) en un día: la muralla para pasear, la catedral con marcas de cañonazos, el castillo, la Plaza Mayor, los palacios y el Carnaval del Toro. Candidato a pueblo Ferrero Rocher 2026.'
+seoDescription: 'Qué ver y qué hacer en Ciudad Rodrigo (Salamanca) en un día: la muralla para pasear, la catedral con marcas de cañonazos, el castillo, la Plaza Mayor, los palacios y el Carnaval del Toro. Semifinalista del pueblo de Ferrero Rocher 2026.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Ciudad Rodrigo'
 lat: 40.599
@@ -58,7 +58,7 @@ Te cuento qué ver y por qué su carnaval es de los más especiales de España �
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla de 2 km</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🐂</b><span>Carnaval del Toro</span></div><div><b>🥩</b><span>Gastronomía</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo de la Navidad 2026</h3><p><strong>Ciudad Rodrigo</strong> es uno de los 17 pueblos que compiten en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026. El ganador se conoce el 14 de diciembre: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">aquí tienes los candidatos y cómo votar</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Ciudad Rodrigo</strong> representa a <strong>Castilla y León</strong> y es uno de los 5 semifinalistas de «Juntos Brillamos Más». Se puede votar hasta el 6 de diciembre a las 23:59; los 2 finalistas se conocen el 7 y el ganador el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira los 5 semifinalistas y cómo votar</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ciudad Rodrigo</h2></div>

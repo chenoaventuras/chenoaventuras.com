@@ -1,7 +1,7 @@
 ---
 title: 'Potes y Santo Toribio de Liébana: qué ver en el corazón de Liébana'
 seoTitle: 'Qué ver en Potes y Santo Toribio de Liébana (Lignum Crucis)'
-seoDescription: 'Qué ver en Potes y Santo Toribio de Liébana: los puentes y la Torre del Infantado, el barrio de la Solana, el monasterio con el Lignum Crucis, cómo ir de Potes a Santo Toribio y qué ver cerca. Candidato a pueblo Ferrero Rocher 2026.'
+seoDescription: 'Qué ver en Potes y Santo Toribio de Liébana: los puentes y la Torre del Infantado, el barrio de la Solana, el monasterio con el Lignum Crucis, cómo ir de Potes a Santo Toribio y qué ver cerca. Semifinalista del pueblo de Ferrero Rocher 2026.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Potes'
 provincia: Cantabria
@@ -60,7 +60,7 @@ A solo 3 km está el **Monasterio de Santo Toribio**, uno de los cinco lugares s
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puentes de Potes</span></div><div><b>⛪</b><span>Santo Toribio</span></div><div><b>✝️</b><span>Año Jubilar</span></div><div><b>🥃</b><span>Orujo</span></div><div><b>🏔️</b><span>Picos de Europa</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo de la Navidad 2026</h3><p><strong>Potes</strong> es uno de los 17 pueblos que compiten en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026. El ganador se conoce el 14 de diciembre: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">aquí tienes los candidatos y cómo votar</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Potes</strong> representa a <strong>Cantabria</strong> y es uno de los 5 semifinalistas de «Juntos Brillamos Más». Se puede votar hasta el 6 de diciembre a las 23:59; los 2 finalistas se conocen el 7 y el ganador el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira los 5 semifinalistas y cómo votar</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Potes y Liébana</h2></div>
