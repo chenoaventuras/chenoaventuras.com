@@ -1,7 +1,7 @@
 ---
 title: 'Mágicas Navidades Torrejón 2026: fechas, precios y Papá Noel volador'
-seoTitle: 'Mágicas Navidades Torrejón de Ardoz 2026: horario, precios y mapa'
-seoDescription: 'Navidad en Torrejón de Ardoz 2026, abierta hasta el 10 de enero: horario de cada día, entradas de 5 a 10 €, Días de la Familia, Vuelo de Santa a las 20:00, mapa con accesos, parking gratis y El viaje de Noel.'
+seoTitle: 'Mágicas Navidades Torrejón 2026: horario, precios y mapa'
+seoDescription: 'Horario Mágicas Navidades Torrejón 2026: abre a las 16:00 y cierra a las 23:00 (00:00 viernes y sábados). Entradas de 5 a 10 €, mapa con accesos, Vuelo de Santa y parking gratis.'
 eventoInfo:
   nombre: 'Mágicas Navidades de Torrejón de Ardoz 2026'
   inicio: '2026-11-14T16:00:00+01:00'
@@ -21,7 +21,7 @@ lugar: 'Mágicas Navidades de Torrejón'
 lat: 40.4497
 lng: -3.4749
 provincia: 'Madrid'
-updated: 2026-11-21
+updated: 2026-12-04
 excerpt: 'Navidad en Torrejón de Ardoz 2026: del 14 de noviembre al 10 de enero. Entrada de 5 a 10 €, días de la Familia, Papá Noel volando, calendario y cómo llegar.'
 cover: /assets/img/blog/magicas-navidades-torrejon/portada.webp
 tags:
@@ -89,6 +89,8 @@ faq:
     a: "Según los precios de venta de 2026, incluye la entrada al parque. Adultos: 17 € los días de 10 €, 16 € los de 7 € y 8,50 € los Días de la Familia. Niños de 2 a 12 años: 15, 14 y 7,50 €. Confirma el precio al comprar."
   - q: "¿Cuánto cuesta la entrada VIP?"
     a: "55 € por persona, se vende de dos en dos y el precio es el mismo cualquier día. Incluye el parque, el Ice Festival, parking VIP, zona de descanso, Fast Pass y primera fila en la Puerta Mágica. El Viaje de Noel, la pista de hielo y las atracciones se pagan aparte."
+  - q: "¿Hay bonos para las atracciones?"
+    a: "Sí. La web oficial vende un bono de atracciones válido toda la temporada y recargable online, con hasta un 20 % de regalo para canjear en las atracciones. Compruébalo en la web del parque antes de comprar."
   - q: "¿Qué se paga aparte?"
     a: "El viaje de Noel, la noria gigante, la pista de hielo, el Ice Festival y las atracciones."
   - q: "¿Cómo llegar en transporte público?"
@@ -108,7 +110,9 @@ Las **Mágicas Navidades de Torrejón de Ardoz**, que el parque presenta como **
 
 Aquí tienes todo: fechas, horarios, precios, qué incluye la entrada, qué se paga aparte, cómo llegar y trucos para no perderte nada 👇
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Mágicas Navidades de Torrejón: lo básico</h2></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el parque abre a las <strong>16:00</strong> y cierra a las <strong>23:00</strong> (a las <strong>00:00</strong> los viernes, los sábados y el 7 de diciembre). La entrada cuesta <strong>5, 7 o 10 €</strong> según el día, los <strong>menores de 2 años entran gratis</strong> y el aparcamiento es <strong>gratuito</strong>. Cierra el 24 y el 31 de diciembre. <a href="#mapa-de-las-magicas-navidades">Ver el mapa de accesos ↓</a></div>
+
+<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Horario, precio y fechas de las Mágicas Navidades de Torrejón 2026</h2></div>
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>📅 Fechas</h3><p>Del <strong>14 de noviembre de 2026 al 10 de enero de 2027</strong>. No abre todos los días: mira el calendario más abajo.</p></div>
 <div class="guide__tip"><h3>📍 Dónde</h3><p>En el <strong>Recinto Ferial de Torrejón de Ardoz</strong> (Madrid): más de 100.000 m² de luces, espectáculos y atracciones.</p></div>
@@ -141,7 +145,7 @@ Aquí tienes todo: fechas, horarios, precios, qué incluye la entrada, qué se p
 
 <div class="article__callout article__callout--booking">🎟️ <strong>¿Ya sabes qué día vas a ir?</strong> Reserva la entrada para esa fecha: solo vale para el día indicado. <a class="btn" href="https://www.civitatis.com/es/torrejon-de-ardoz/entrada-magicas-navidades-torrejon-ardoz/?aid=110968" target="_blank" rel="noopener sponsored">Comprar entradas</a></div>
 
-<div class="guide__head"><span class="eyebrow">Mapa</span><h2>Mapa de las Mágicas Navidades: accesos y zonas</h2><p>El recinto tiene cinco accesos. Entra por el que te quede más cerca de lo que quieras ver primero.</p></div>
+<div class="guide__head" id="mapa-de-las-magicas-navidades"><span class="eyebrow">Mapa</span><h2>Mapa de las Mágicas Navidades: accesos y zonas</h2><p>El recinto tiene cinco accesos. Entra por el que te quede más cerca de lo que quieras ver primero.</p></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Acceso A1 (Cercanías):</strong> el de la estación de tren y los autobuses, junto al parking P1.</li><li><strong>Acceso A2 (Puerta Mágica):</strong> el escenario de los espectáculos y el mejor sitio para ver el <strong>Vuelo de Santa</strong>.</li><li><strong>Acceso A3 (Zona Atracciones):</strong> la feria con las atracciones para niños y mayores.</li><li><strong>Acceso A4 (Linternas de Asia):</strong> el paseo de linternas gigantes y el <strong>Mercado de Navidad</strong>, junto al parking P2.</li><li><strong>Acceso A5:</strong> junto al parking P3 (C/ Margarita Salas).</li></ul>
 <p>Dentro también están la <strong>noria gigante</strong>, la <strong>pista de hielo</strong> sobre el lago, el <strong>Ice Festival</strong>, el <strong>Camino de Belén</strong>, el <strong>Laberinto mitológico</strong>, el rincón <strong>Love Christmas</strong> y la zona VIP (Igloo VIP). El mapa completo, con todos los puntos, está en el apartado «Mapa y horarios» de la web oficial.</p>
 
