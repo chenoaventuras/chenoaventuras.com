@@ -62,7 +62,7 @@ faq:
   - q: "¿Qué gana el pueblo?"
     a: "Según Ferrero Rocher, el pueblo más votado vive en diciembre una gran iluminación navideña, se queda en propiedad todas las luces para futuras Navidades y recibe el distintivo de «Pueblo ganador Ferrero Rocher 2026»."
 ---
-Cada Navidad, **Ferrero Rocher** elige un pueblo de España para llenarlo de luces con su campaña **«Juntos Brillamos Más»**. En 2026 empezaron **34 candidatos**, dos por comunidad autónoma, y quedan **5 semifinalistas**: **Cazorla, Potes, Olivenza, Betanzos y Ciudad Rodrigo**. Los 2 finalistas se conocen el **7 de diciembre**, el ganador el **14** y las luces se encienden el **16**.
+Cada Navidad, **Ferrero Rocher** elige un pueblo de España para llenarlo de luces con su campaña **«Juntos Brillamos Más»**. En 2026 empezaron **34 candidatos**, dos por comunidad autónoma, y quedan **5 semifinalistas**: **[Cazorla](/blog/cazorla-que-ver.html), [Potes](/blog/potes-santo-toribio-de-liebana.html), [Olivenza](/blog/olivenza-que-ver.html), [Betanzos](/blog/betanzos-que-ver.html) y [Ciudad Rodrigo](/blog/ciudad-rodrigo-que-ver.html)**. Los 2 finalistas se conocen el **7 de diciembre**, el ganador el **14** y las luces se encienden el **16**.
 
 <div class="article__callout">🗳️ <strong>Aún puedes votar:</strong> la votación de la <strong>tercera fase</strong> está abierta en la web oficial de Ferrero Rocher <strong>hasta el domingo 6 de diciembre a las 23:59</strong>. Se vota <strong>a un solo pueblo</strong> y los dos más votados pasan a la final, que se anuncia el <strong>7 de diciembre</strong>. <a href="#como-votar">Cómo votar paso a paso ↓</a> <em>Actualizado el 4 de diciembre de 2026.</em></div>
 

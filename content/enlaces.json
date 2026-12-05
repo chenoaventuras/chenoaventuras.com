@@ -413,6 +413,12 @@
   "ciudad-encantada-cuenca": [
     "Ciudad Encantada"
   ],
+  "cazorla-que-ver": [
+    "Cazorla"
+  ],
+  "betanzos-que-ver": [
+    "Betanzos"
+  ],
   "ciudad-rodrigo-que-ver": [
     "Ciudad Rodrigo"
   ],
@@ -1501,7 +1507,6 @@
   ],
   "sierra-de-cazorla": [
     "Sierra de Cazorla",
-    "Cazorla",
     "Cerrada del Utrero"
   ],
   "sierra-de-gredos": [
