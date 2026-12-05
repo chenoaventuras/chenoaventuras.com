@@ -40,7 +40,7 @@ faq:
 guia: /assets/guias/guia-jaen-chenoaventuras.pdf
 guiaTitulo: 'Guía Jaén en PDF'
 ---
-Casas blancas apiñadas en la ladera, un castillo con su torre vigilando desde arriba y la sierra justo detrás. **Cazorla** es la puerta de entrada al mayor espacio protegido de España, pero el pueblo en sí merece una visita sin prisas: su **casco antiguo es Bien de Interés Cultural** y este año compite por ser el **pueblo de la Navidad de Ferrero Rocher**.
+Casas blancas apiñadas en la ladera, un castillo con su torre vigilando desde arriba y la sierra justo detrás. **Cazorla** es la puerta de entrada a la [Sierra de Cazorla](/blog/sierra-de-cazorla.html), el mayor espacio protegido de España, pero el pueblo en sí merece una visita sin prisas: su **casco antiguo es Bien de Interés Cultural** y este año es **semifinalista del [pueblo de la Navidad de Ferrero Rocher](/blog/pueblo-navidad-ferrero-rocher-2026.html)**.
 
 Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía de la [Sierra de Cazorla](/blog/sierra-de-cazorla.html)).
 
