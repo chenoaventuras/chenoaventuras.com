@@ -5,6 +5,7 @@ export const ZONE_GUIDES = {
   "aeropuerto-ciudad-real": {"title": "Guía Ciudad Real", "file": "/assets/guias/guia-ciudad-real-chenoaventuras.pdf"},
   "aguilar-de-campoo-que-ver": {"title": "Guía Palencia", "file": "/assets/guias/guia-palencia-chenoaventuras.pdf"},
   "aiguestortes": {"title": "Guía Lleida", "file": "/assets/guias/guia-lleida-chenoaventuras.pdf"},
+  "alba-de-tormes-que-ver": {"title": "Guía Salamanca", "file": "/assets/guias/guia-salamanca-chenoaventuras.pdf"},
   "albarracin-que-ver": {"title": "Guía Teruel", "file": "/assets/guias/guia-teruel-chenoaventuras.pdf"},
   "albufera-valencia": {"title": "Guía Valencia", "file": "/assets/guias/guia-valencia-chenoaventuras.pdf"},
   "alcala-del-jucar": {"title": "Guía Albacete", "file": "/assets/guias/guia-albacete-chenoaventuras.pdf"},
