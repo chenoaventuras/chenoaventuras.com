@@ -1,8 +1,9 @@
 ---
 title: 'Mercadillos navideños de España 2026: fechas y horarios de los mejores'
 seoTitle: 'Mercadillos navideños 2026 en España: fechas y horarios'
-seoDescription: 'Los mercadillos de Navidad de España en 2026 con fechas, horarios y número de casetas: Santa Llúcia (Barcelona), Plaza Mayor de Madrid, Feria del Belén de Sevilla, Oviedo, Gijón, Valladolid, Bilbao, San Sebastián, Zaragoza, Palma y Vigo.'
+seoDescription: 'Los mercadillos de Navidad de España en 2026 con fechas, horarios y número de casetas: Santa Llúcia (Barcelona), Plaza Mayor de Madrid, Feria del Belén de Sevilla, Oviedo, Gijón, Valladolid, Bilbao, San Sebastián, Zaragoza, Palma, Vigo, Badajoz, Segovia, Santiago, Girona, Cuenca, Lugo y Ourense.'
 date: 2026-11-29T07:00:00.000Z
+updated: 2026-12-06
 evento: true
 lugar: 'España'
 lat: 40.4155
@@ -30,7 +31,7 @@ Pocas cosas huelen más a Navidad que un **mercadillo**: castañas asadas, figur
 Ojo: los de **Barcelona** y la **Feria del Belén de Sevilla** cierran antes de Navidad, y casi todos los del norte siguen hasta Reyes 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🎄</b><span>15 mercadillos</span></div><div><b>📅</b><span>Fechas 2026</span></div><div><b>🕓</b><span>Horarios</span></div><div><b>🆓</b><span>Entrada libre</span></div><div><b>⭐</b><span>Belenes y caganers</span></div></div>
+<div class="etiles"><div><b>🎄</b><span>23 mercadillos</span></div><div><b>📅</b><span>Fechas 2026</span></div><div><b>🕓</b><span>Horarios</span></div><div><b>🆓</b><span>Entrada libre</span></div><div><b>⭐</b><span>Belenes y caganers</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Calendario</span><h2>Fechas de los mercadillos navideños 2026</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
@@ -38,16 +39,24 @@ Ojo: los de **Barcelona** y la **Feria del Belén de Sevilla** cierran antes de 
 <li><span><strong><a href="/blog/navidad-en-barcelona.html">Barcelona</a></strong> · Sagrada Família</span><b>21 nov – 23 dic</b></li>
 <li><span><strong><a href="/blog/navidad-en-palma.html">Palma</a></strong> · Parc de les Estacions, Plaça Major y La Rambla</span><b>21 nov – 6 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-valladolid.html">Valladolid</a></strong> · Plaza Mayor (72 casetas)</span><b>26 nov – 5 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-badajoz.html">Badajoz</a></strong> · Paseo de San Francisco (50 casetas) y Plaza Alta (10)</span><b>26 nov – 5 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-barcelona.html">Barcelona</a></strong> · Fira de Santa Llúcia (211 puestos)</span><b>27 nov – 23 dic</b></li>
 <li><span><strong><a href="/blog/navidad-en-madrid.html">Madrid</a></strong> · Plaza Mayor</span><b>27 nov – 31 dic</b></li>
 <li><span><strong>Alcalá de Henares</strong> · plaza de Cervantes</span><b>27 nov – 6 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Oviedo</a></strong> · Oviedo Antiguo (112 casetas)</span><b>27 nov – 6 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Gijón</a></strong> · Brilla Gijón, paseo de Begoña</span><b>27 nov – 5 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-zaragoza.html">Zaragoza</a></strong> · Winter Garden, Parque Grande</span><b>27 nov – 5 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-segovia.html">Segovia</a></strong> · Plaza Mayor (21 casetas)</span><b>27 nov – 6 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-santiago-de-compostela.html">Santiago de Compostela</a></strong> · Carreira do Conde</span><b>27 nov – 5 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-girona.html">Girona</a></strong> · plaça de la Independència</span><b>27 nov – 5 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-alicante.html">Alicante</a></strong> · Mercado de Artesanía, paseo de Federico Soto</span><b>1 dic – 6 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-bilbao.html">Bilbao</a></strong> · parque de Doña Casilda</span><b>4 dic – 5 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a></strong> · paseo de Francia y Ramón M.ª Labayen (67 casetas)</span><b>4 dic – 6 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-cuenca.html">Cuenca</a></strong> · Carretería (51 puestos)</span><b>4 dic – 6 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-lugo.html">Lugo</a></strong> · Praza Maior</span><b>4 dic – 5 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-ourense.html">Ourense</a></strong> · parque de San Lázaro</span><b>4 dic – 7 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-zaragoza.html">Zaragoza</a></strong> · plaza Aragón</span><b>5 dic – 6 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-santiago-de-compostela.html">Santiago de Compostela</a></strong> · Área Central</span><b>21 dic – 5 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-sevilla.html">Sevilla</a></strong> · Feria del Belén, junto a la Catedral</span><b>hasta el 22-23 dic</b></li>
 </ul><p>Fechas publicadas por cada ayuntamiento o recogidas por la prensa local; más detalles y fuentes en el post de cada ciudad.</p></div>
 
