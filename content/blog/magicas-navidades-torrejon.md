@@ -120,14 +120,14 @@ Aquí tienes todo: fechas, horarios, precios, qué incluye la entrada, qué se p
 
 <div class="guide__head" id="horarios-espectaculos"><span class="eyebrow">Espectáculos</span><h2>Horarios de los espectáculos: Elfo Travieso, Vuelo de Santa y Rocking Christmas</h2><p>Los pases cambian según la hora de cierre del parque: 23:00 o 00:00 (mira el calendario más abajo).</p></div>
 <p><img src="/assets/img/blog/magicas-navidades-torrejon/horarios-espectaculos.webp" alt="Horarios de los espectáculos de las Mágicas Navidades de Torrejón 2026: Elfo Travieso, Vuelo de Santa y Rocking Christmas" loading="lazy" decoding="async" style="width:100%;max-width:560px;display:block;margin:0 auto 1rem;border-radius:16px" /></p>
-<div class="guide__howto"><ul class="guide__prices">
-<li><span><strong>El Elfo Travieso</strong> · artistas en directo (Puerta Mágica) · cierre a las 23:00</span><b>18:00 · 19:00 · 21:00</b></li>
-<li><span><strong>El Elfo Travieso</strong> · cierre a las 00:00</span><b>18:00 · 19:00 · 20:30 · 21:30</b></li>
-<li><span><strong>El Vuelo de Santa</strong> · cierre a las 23:00</span><b>20:00</b></li>
-<li><span><strong>El Vuelo de Santa</strong> · cierre a las 00:00</span><b>20:00-22:00</b></li>
-<li><span><strong>Rocking Christmas</strong> · fuegos artificiales (Puerta Mágica) · cierre a las 23:00</span><b>21:45</b></li>
-<li><span><strong>Rocking Christmas</strong> · cierre a las 00:00</span><b>22:30</b></li>
-</ul><p>Horarios del plano oficial de la temporada 2026. El Elfo Travieso y el Vuelo de Santa son novedad de este año. El Vuelo de Santa se ve desde todo el parque; el Elfo y el Rocking Christmas, desde la Puerta Mágica.</p></div>
+<div style="overflow-x:auto;margin:0 0 1rem"><table style="width:100%;border-collapse:collapse;border:2px solid #26397a;border-radius:12px;overflow:hidden">
+<thead><tr><th style="padding:.6rem .5rem;text-align:center;background:#26397a;color:#F4C70F;font-weight:700;text-align:left">Espectáculo</th><th style="padding:.6rem .5rem;text-align:center;background:#26397a;color:#F4C70F;font-weight:700;border-right:3px solid #F4C70F">El parque cierra a las 23:00<br><span style="font-weight:400;font-size:.8em;color:#c9d3f2">(la mayoría de los días)</span></th><th style="padding:.6rem .5rem;text-align:center;background:#26397a;color:#F4C70F;font-weight:700;">El parque cierra a las 00:00<br><span style="font-weight:400;font-size:.8em;color:#c9d3f2">(viernes, sábados y algunos festivos)</span></th></tr></thead>
+<tbody>
+<tr><td style="padding:.7rem .5rem;text-align:center;font-weight:700;color:#26397a;border-top:1px solid #d9dcea;text-align:left;color:inherit"><strong>El Elfo Travieso</strong><br><span style="font-weight:400;font-size:.85em">Artistas en directo · Puerta Mágica</span></td><td style="padding:.7rem .5rem;text-align:center;font-weight:700;color:#26397a;border-top:1px solid #d9dcea;border-right:3px solid #F4C70F">18:00 · 19:00 · 21:00</td><td style="padding:.7rem .5rem;text-align:center;font-weight:700;color:#26397a;border-top:1px solid #d9dcea;">18:00 · 19:00 · 20:30 · 21:30</td></tr>
+<tr><td style="padding:.7rem .5rem;text-align:center;font-weight:700;color:#26397a;border-top:1px solid #d9dcea;text-align:left;color:inherit"><strong>El Vuelo de Santa</strong><br><span style="font-weight:400;font-size:.85em">Desde todo el parque</span></td><td style="padding:.7rem .5rem;text-align:center;font-weight:700;color:#26397a;border-top:1px solid #d9dcea;border-right:3px solid #F4C70F">20:00</td><td style="padding:.7rem .5rem;text-align:center;font-weight:700;color:#26397a;border-top:1px solid #d9dcea;">De 20:00 a 22:00</td></tr>
+<tr><td style="padding:.7rem .5rem;text-align:center;font-weight:700;color:#26397a;border-top:1px solid #d9dcea;text-align:left;color:inherit"><strong>Rocking Christmas</strong><br><span style="font-weight:400;font-size:.85em">Fuegos artificiales · Puerta Mágica</span></td><td style="padding:.7rem .5rem;text-align:center;font-weight:700;color:#26397a;border-top:1px solid #d9dcea;border-right:3px solid #F4C70F">21:45</td><td style="padding:.7rem .5rem;text-align:center;font-weight:700;color:#26397a;border-top:1px solid #d9dcea;">22:30</td></tr>
+</tbody></table></div>
+<p>Horarios del plano oficial de la temporada 2026. El Elfo Travieso y el Vuelo de Santa son novedad de este año.</p>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Horario, precio y fechas de las Mágicas Navidades de Torrejón 2026</h2></div>
 <div class="guide__tips guide__tips--2">
