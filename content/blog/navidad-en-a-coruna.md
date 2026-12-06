@@ -1,0 +1,94 @@
+---
+title: 'Navidad en A Coruña 2026: Praza do Nadal en María Pita, luces, belén y feria de artesanía'
+seoTitle: 'Navidad en A Coruña 2026: luces, Praza do Nadal y planes'
+seoDescription: 'Navidad en A Coruña 2026: encendido el 4 de diciembre, la nueva Praza do Nadal en María Pita con árbol gigante, Casa de Papá Noel, tren polar y carrusel, belén municipal y feria de artesanía.'
+date: 2026-12-06T12:00:00.000Z
+evento: true
+eventoInfo:
+  nombre: 'Navidad en A Coruña 2026'
+  inicio: '2026-12-04T12:00:00+01:00'
+  fin: '2027-01-05T23:59:00+01:00'
+  lugar: 'Plaza de María Pita y centro de A Coruña'
+  localidad: 'A Coruña'
+  cp: '15001'
+  region: 'Galicia'
+  organizador: 'Concello da Coruña'
+  web: 'https://www.coruna.gal/nadal'
+  precioMin: 0
+lugar: 'A Coruña'
+lat: 43.3713
+lng: -8.396
+provincia: 'A Coruña'
+excerpt: 'Navidad en A Coruña 2026: el encendido del 4 de diciembre, la nueva Praza do Nadal en María Pita con árbol gigante, Casa de Papá Noel, tren polar y carrusel, el belén municipal y la Feira Artesá do Nadal.'
+cover: /assets/img/blog/coruna-que-ver/mariapita.webp
+tags:
+  - Actividades
+  - Galicia
+wide: true
+actividadesTitulo: 'Planes en A Coruña para estas Navidades'
+actividades:
+  - t: "Free tour por A Coruña"
+    u: "https://www.civitatis.com/es/la-coruna/free-tour-coruna/"
+  - t: "Free tour por la Torre de Hércules"
+    u: "https://www.civitatis.com/es/la-coruna/free-tour-torre-hercules/"
+  - t: "Paseo en barco por la ría de A Coruña"
+    u: "https://www.civitatis.com/es/la-coruna/paseo-barco-coruna/"
+  - t: "Tour gastronómico por A Coruña"
+    u: "https://www.civitatis.com/es/la-coruna/tour-coruna-comida-gallega/"
+  - t: "Excursión a Finisterre y la Costa da Morte"
+    u: "https://www.civitatis.com/es/la-coruna/excursion-finisterre-costa-morte/"
+faqTitulo: "Dudas sobre la Navidad en A Coruña"
+faq:
+  - q: "¿Cuándo se encienden las luces de Navidad de A Coruña en 2026?"
+    a: "El 4 de diciembre de 2026. Ese día el Concello abrió también la Praza do Nadal en la plaza de María Pita, con la actuación de Chorus, un proyecto musical y educativo con cientos de escolares de A Coruña y su área metropolitana."
+  - q: "¿Qué es la Praza do Nadal de María Pita?"
+    a: "La gran novedad de 2026: un espacio temático en la plaza de María Pita, pensado para recuperar la Navidad tradicional. Tiene un gran árbol de Navidad, la Casa de Papá Noel, el Palco da Música, un tren polar, un carrusel y una zona gastronómica con productos típicos, además de espectáculos y actividades cada día."
+  - q: "¿Dónde está el belén municipal de A Coruña?"
+    a: "El Belén Municipal es uno de los clásicos de la Navidad coruñesa. En 2026 añade figuras de los últimos alcaldes de la ciudad a las de otros ya presentes. El programa y la ubicación están en la web del Concello."
+  - q: "¿Hay mercadillo de artesanía en A Coruña?"
+    a: "Sí: la Feira Artesá do Nadal abrió el sábado 5 de diciembre de 2026 en los Jardines de Méndez Núñez, con una amplia representación de artesanía gallega."
+  - q: "¿Dónde ver el programa completo de la Navidad en A Coruña?"
+    a: "En la web oficial del Concello, www.coruna.gal/nadal, donde se puede descargar el programa de actividades de Nadal 2026."
+  - q: "¿Cuál es el lema de la Navidad 2026 en A Coruña?"
+    a: "«Un Nadal moi noso» («Una Navidad muy nuestra»). La imagen oficial es obra del artista coruñés Manu Viqueira, una gran postal con fotografías históricas y recreaciones de la ciudad de principios del siglo XX."
+  - q: "¿Qué espectáculo del Cirque du Soleil hay en A Coruña esta Navidad?"
+    a: "El Concello incluye entre las grandes citas la estancia de OVO, del Cirque du Soleil, en el Coliseum. El Corte Inglés lo lista del 30 de diciembre de 2026 al 3 de enero de 2027, pero compruébalo en la web oficial de Cirque du Soleil antes de comprar."
+  - q: "¿Qué más puedo hacer en A Coruña con niños en Navidad?"
+    a: "El Concello programa actividades infantiles en los centros cívicos, una nueva edición de la Casa dos Xoguetes, conciertos, espectáculos familiares y programación en los museos municipales."
+---
+**A Coruña** estrena este año una **Praza do Nadal** en la plaza de María Pita, con árbol gigante, Casa de Papá Noel, tren polar y carrusel. La Navidad arrancó el **4 de diciembre** con el encendido de las luces y sigue con **belén municipal, feria de artesanía y espectáculos** casi cada día.
+
+Te cuento qué hay, dónde está cada cosa y cómo combinarlo con lo mejor de la ciudad 👇
+
+<div class="article__callout">💡 <strong>La gran novedad de 2026:</strong> la <strong>Praza do Nadal de María Pita</strong>, un espacio temático con <strong>árbol gigante, Casa de Papá Noel, Palco da Música, tren polar, carrusel y zona gastronómica</strong>. El programa completo está en <a href="https://www.coruna.gal/nadal" target="_blank" rel="noopener">coruna.gal/nadal</a>.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🎄</b><span>Praza do Nadal</span></div><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>🚂</b><span>Tren polar y carrusel</span></div><div><b>🎅</b><span>Casa de Papá Noel</span></div><div><b>🧺</b><span>Feira Artesá</span></div><div><b>🎪</b><span>OVO, Cirque du Soleil</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en A Coruña</h2></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/coruna-que-ver/mariapita.webp" alt="Plaza de María Pita de A Coruña, donde se instala la Praza do Nadal" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Praza do Nadal en María Pita</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Desde el 4 dic</span></p><p>El corazón de la Navidad coruñesa en 2026: <strong>gran árbol, Casa de Papá Noel, tren polar, carrusel</strong> y una zona gastronómica con productos típicos, frente al Ayuntamiento. (Foto de otra época del año).</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/coruna-que-ver/marina.webp" alt="Galerías acristaladas de la Avenida de la Marina en A Coruña" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Avenida de la Marina</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Paseo</span></p><p>Las galerías acristaladas de la ciudad de cristal son el mejor sitio para pasear al caer la tarde, con la bahía de fondo. (Foto de otra época del año).</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/coruna-que-ver/torre.webp" alt="Torre de Hércules, faro romano de A Coruña" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Torre de Hércules</h3><p class="gcard__meta"><span class="gcard__price">Patrimonio Mundial</span><span class="gcard__age">Todo el año</span></p><p>El faro romano más antiguo del mundo que sigue en funcionamiento, a unos 3 km del centro. Combínalo con un paseo por el borde del mar.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/coruna-que-ver/orzan.webp" alt="Playa del Orzán en A Coruña" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Orzán y paseo marítimo</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Invierno</span></p><p>En diciembre la playa del Orzán se ve con otra luz y es perfecta para estirar las piernas tras las compras. El paseo marítimo rodea toda la península.</p></div></li>
+</ol>
+
+<div class="guide__head"><span class="eyebrow">Más planes</span><h2>Belén, feria de artesanía y circo</h2></div>
+<div class="guide__tips guide__tips--2">
+<div class="guide__tip"><h3>🕊️ Belén Municipal</h3><p>Un clásico de la ciudad. En 2026 suma figuras de los <strong>últimos alcaldes</strong> de A Coruña a las que ya tenía.</p></div>
+<div class="guide__tip"><h3>🧺 Feira Artesá do Nadal</h3><p>Abrió el <strong>sábado 5 de diciembre</strong> en los <strong>Jardines de Méndez Núñez</strong>, con artesanía gallega.</p></div>
+<div class="guide__tip"><h3>🎪 OVO, del Cirque du Soleil</h3><p>En el <strong>Coliseum</strong>. El Corte Inglés lo lista del <strong>30 de diciembre al 3 de enero</strong>: confírmalo en la web oficial.</p></div>
+<div class="guide__tip"><h3>🧸 Casa dos Xoguetes</h3><p>Nueva edición, junto a talleres y actividades infantiles en los <strong>centros cívicos</strong> y los museos municipales.</p></div>
+</div>
+
+<!--actividades-->
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en A Coruña</h2><ul><li><b>17:00</b>: Feira Artesá en Méndez Núñez, con la última luz del día.</li><li><b>18:30</b>: Paseo por la Marina hasta la plaza de María Pita.</li><li><b>19:30</b>: Praza do Nadal con los niños: tren polar, carrusel y Casa de Papá Noel.</li><li><b>Para cenar</b>: Zona gastronómica de la plaza o tapas por la Ciudad Vieja. Más en mi guía de <a href="/blog/coruna-que-ver.html">qué ver en A Coruña</a>.</li></ul></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/puente-de-diciembre-2026.html">Puente de diciembre 2026</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/navidad-en-toledo.html">Toledo</a> · <a href="/blog/navidad-en-segovia.html">Segovia</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-cadiz.html">Cádiz</a> · <a href="/blog/zambombas-de-jerez-2026.html">Zambombas de Jerez</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-alicante.html">Alicante</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-santander.html">Santander</a> · <a href="/blog/navidad-en-valladolid.html">Valladolid</a> · <a href="/blog/navidad-en-leon.html">León</a> · <a href="/blog/navidad-en-salamanca.html">Salamanca</a> · <a href="/blog/navidad-en-burgos.html">Burgos</a> · <a href="/blog/navidad-en-bilbao.html">Bilbao</a> · <a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a> · <a href="/blog/navidad-en-vitoria.html">Vitoria</a> · <a href="/blog/navidad-en-pamplona.html">Pamplona</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-logrono.html">Logroño</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-murcia.html">Murcia</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/navidad-en-santiago-de-compostela.html">Santiago de Compostela</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">Mercadillos navideños</a> · <a href="/blog/pistas-de-hielo-navidad-2026.html">Pistas de hielo</a> · <a href="/blog/encendido-luces-navidad-2026.html">Encendidos de luces</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Datos del programa oficial «Nadal 2026» del <a href="https://www.coruna.gal/web/gl/actualidade/nadal-2026" target="_blank" rel="noopener">Concello da Coruña</a> (consultado el 6 de diciembre de 2026) y de vivirEdiciones (4 de diciembre de 2026). Fechas y horarios pueden cambiar: consúltalos en la web oficial. Las fotos son las de la guía de qué ver en A Coruña (con sus créditos en ese post).</p>
