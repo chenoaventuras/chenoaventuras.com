@@ -35,6 +35,8 @@ faq:
     a: "Porque fue el pueblo ganador de la campaña «Juntos Brillamos Más» de Ferrero Rocher en 2025, con su iluminación navideña."
   - q: "¿Cuánto tiempo hace falta para ver Tejeda?"
     a: "Con medio día ves el pueblo y los miradores; con un día, añade el Roque Nublo o el Roque Bentayga."
+guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
+guiaTitulo: 'Guía Gran Canaria en PDF'
 ---
 **Tejeda** es uno de los pueblos más espectaculares de **Gran Canaria**: casas blancas entre montañas, el **Roque Nublo** como telón de fondo y **almendros en flor** en febrero. Fue el **pueblo ganador de Ferrero Rocher en 2025**.
 

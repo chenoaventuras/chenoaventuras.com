@@ -31,6 +31,8 @@ faq:
     a: "Las guías dan unos 7-8 € por la entrada conjunta, a veces con el museo. Confírmalo antes de ir."
   - q: "¿Por qué es famoso Valderrobres en Navidad?"
     a: "Porque fue el primer pueblo elegido por Ferrero Rocher para su iluminación navideña, en 2013, en el origen de la campaña «Juntos Brillamos Más»."
+guia: /assets/guias/guia-teruel-chenoaventuras.pdf
+guiaTitulo: 'Guía Teruel en PDF'
 ---
 **Valderrobres** es uno de los pueblos más bonitos de Aragón: un **puente medieval** sobre el **Matarraña**, un **castillo-palacio** y una **iglesia gótica** con un rosetón triangular. Está en el corazón de la comarca del **Matarraña** (Teruel), y fue el **primer pueblo** de la campaña navideña de Ferrero Rocher, en 2013.
 
