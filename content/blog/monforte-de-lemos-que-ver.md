@@ -24,6 +24,8 @@ faq:
     a: "Una exposición interactiva sobre el vino de la Ribeira Sacra en un edificio del siglo XVIII, con vinoteca. Visitas guiadas a las 12:30 y a las 18:00; la entrada cuesta 3 € con un vino o 7,50 € con tres. También funciona como oficina de turismo de la comarca."
   - q: "¿A cuánto está Monforte de Lemos del Cañón del Sil?"
     a: "A unos 45 km de Parada de Sil, donde están los Balcones de Madrid, y a unos 46 km de Ourense y 63 km de Lugo por carretera."
+guia: /assets/guias/guia-lugo-ourense-chenoaventuras.pdf
+guiaTitulo: 'Guía Lugo y Ourense en PDF'
 ---
 **Monforte de Lemos** es la puerta de la **Ribeira Sacra** y una de las villas con más patrimonio de Galicia: un colegio tan grande que lo llaman el **«Escorial gallego»**, con **dos cuadros de El Greco** dentro, una **torre medieval** en lo alto de un monte y un **puente de piedra** sobre el río Cabe.
 

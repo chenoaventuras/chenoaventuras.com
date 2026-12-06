@@ -24,6 +24,8 @@ faq:
     a: "20 € los adultos, con cata comentada de vinos de uvas autóctonas como albarín negro y verdejo negro y degustación de chosco de Tineo. Hay pases de lunes a viernes a las 12:00 y a las 18:00 y los sábados a las 12:00, con reserva previa obligatoria."
   - q: "¿Dónde está el Monasterio de Corias?"
     a: "En Courias, en el concejo de Cangas del Narcea (Asturias), en la orilla del río Narcea, a muy poca distancia de la villa de Cangas."
+guia: /assets/guias/guia-asturias-chenoaventuras.pdf
+guiaTitulo: 'Guía Asturias en PDF'
 ---
 En el suroccidente de Asturias, junto al río Narcea, se levanta un edificio tan grande que lo llaman el **«Escorial asturiano»**: el **Monasterio de Corias**. Tiene casi mil años de historia, hoy es **Parador** y en sus bajos se hace **vino de Cangas**.
 

@@ -22,6 +22,8 @@ faq:
     a: "En el monte de San Roque, sobre la villa, donde está la ermita del santo, uno de los patronos de Viveiro. Desde allí se ve toda la ría y se sube en coche."
   - q: "¿A cuánto está Viveiro de la playa de las Catedrales?"
     a: "A unos 54 km por carretera, en dirección a Ribadeo. Desde Lugo hay unos 98 km y desde A Coruña, unos 113 km."
+guia: /assets/guias/guia-lugo-ourense-chenoaventuras.pdf
+guiaTitulo: 'Guía Lugo y Ourense en PDF'
 ---
 **Viveiro** es una de las villas más bonitas de la **Mariña lucense**: un casco histórico amurallado que se abre a una **ría** tranquila, con una puerta renacentista que parece un castillo de cuento y un monte desde el que se ve toda la costa.
 

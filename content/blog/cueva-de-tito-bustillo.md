@@ -34,6 +34,8 @@ faq:
     a: "Por Celestino «Tito» Fernández Bustillo, uno de los jóvenes que la descubrieron en 1968 y que murió en un accidente de montaña poco después."
   - q: "¿Se pueden hacer fotos dentro?"
     a: "No: están prohibidas las fotos y los vídeos, igual que comer, beber o entrar con mascotas. Tampoco hay taquillas, así que mejor no llevar mochila."
+guia: /assets/guias/guia-asturias-chenoaventuras.pdf
+guiaTitulo: 'Guía Asturias en PDF'
 ---
 En la orilla del Sella, en plena **Ribadesella**, está una de las cuevas con arte rupestre más importantes de Europa: **Tito Bustillo**. Sus pinturas de caballos y ciervos tienen **más de 15.000 años** y es **Patrimonio Mundial** desde 2008.
 

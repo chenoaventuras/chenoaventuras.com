@@ -26,6 +26,8 @@ faq:
     a: "Es la mayor expresión de la arquitectura militar en ladrillo de España: dos recintos cuadrados con torres poligonales en las esquinas, todo en ladrillo mudéjar, rodeado por un foso profundo."
   - q: "¿A cuánto está Coca de Segovia y de Madrid?"
     a: "A unos 52 km de Segovia, 65 km de Valladolid y 143 km de Madrid por carretera."
+guia: /assets/guias/guia-segovia-chenoaventuras.pdf
+guiaTitulo: 'Guía Segovia en PDF'
 ---
 Un castillo de **ladrillo rosado**, con decenas de torres y almenas que parecen de encaje, rodeado por un **foso enorme**. El **Castillo de Coca**, en Segovia, es la gran joya del **mudéjar militar** en España y uno de los castillos más fotogénicos que vas a ver.
 

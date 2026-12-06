@@ -192,6 +192,9 @@
   "betancuria-que-ver": [
     "Betancuria"
   ],
+  "betanzos-que-ver": [
+    "Betanzos"
+  ],
   "bilbao-que-ver": [
     "Guggenheim",
     "Bilbao"
@@ -286,6 +289,9 @@
   ],
   "caminito-del-rey": [
     "Caminito del Rey"
+  ],
+  "candelario-que-ver": [
+    "Candelario"
   ],
   "cangas-de-onis-que-ver": [
     "Cangas de Onís"
@@ -388,6 +394,9 @@
     "catedral de Sevilla",
     "Giralda"
   ],
+  "cazorla-que-ver": [
+    "Cazorla"
+  ],
   "ceuta-que-ver": [
     "Ceuta"
   ],
@@ -412,12 +421,6 @@
   ],
   "ciudad-encantada-cuenca": [
     "Ciudad Encantada"
-  ],
-  "cazorla-que-ver": [
-    "Cazorla"
-  ],
-  "betanzos-que-ver": [
-    "Betanzos"
   ],
   "ciudad-rodrigo-que-ver": [
     "Ciudad Rodrigo"
@@ -994,8 +997,14 @@
   "mirambel-que-ver": [
     "Mirambel"
   ],
+  "miranda-del-castanar-que-ver": [
+    "Miranda del Castañar"
+  ],
   "miravet": [
     "Miravet"
+  ],
+  "mogarraz-que-ver": [
+    "Mogarraz"
   ],
   "mojacar-que-ver": [
     "Mojácar"
@@ -1077,11 +1086,41 @@
   "naufragio-del-sirio": [
     "Sirio"
   ],
+  "navidad-en-a-coruna": [
+    "Navidad en A Coruña"
+  ],
+  "navidad-en-almeria": [
+    "Navidad en Almería"
+  ],
+  "navidad-en-badajoz": [
+    "Navidad en Badajoz"
+  ],
+  "navidad-en-caceres": [
+    "Navidad en Cáceres"
+  ],
+  "navidad-en-huelva": [
+    "Navidad en Huelva"
+  ],
+  "navidad-en-jaen": [
+    "Navidad en Jaén"
+  ],
+  "navidad-en-las-palmas-de-gran-canaria": [
+    "Navidad en Las Palmas de Gran Canaria"
+  ],
   "navidad-en-madrid": [
     "Navidad en Madrid"
   ],
   "navidad-en-malaga": [
     "luces de Navidad de Málaga"
+  ],
+  "navidad-en-santiago-de-compostela": [
+    "Navidad en Santiago de Compostela"
+  ],
+  "navidad-en-segovia": [
+    "Navidad en Segovia"
+  ],
+  "navidad-en-tarragona": [
+    "Navidad en Tarragona"
   ],
   "nido-ciguena-mas-famoso-espana": [
     "nido de cigüeña más famoso de España"
@@ -1189,6 +1228,9 @@
   "pena-de-arias-montano-alajar": [
     "Peña de Arias Montano",
     "Alájar"
+  ],
+  "pena-de-francia": [
+    "Peña de Francia"
   ],
   "penafiel-que-ver": [
     "Peñafiel",
@@ -1427,6 +1469,9 @@
   ],
   "san-juan-de-la-pena": [
     "San Juan de la Peña"
+  ],
+  "san-martin-del-castanar-que-ver": [
+    "San Martín del Castañar"
   ],
   "san-millan-de-la-cogolla": [
     "San Millán de la Cogolla",

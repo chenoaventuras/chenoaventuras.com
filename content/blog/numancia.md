@@ -26,6 +26,8 @@ faq:
     a: "Fue una ciudad celtíbera que resistió a Roma durante unos veinte años. En el 153 a.C. derrotó al ejército del cónsul Quinto Fulvio, y en el 133 a.C. Escipión la rodeó con una muralla hasta dejarla sin provisiones. Sobre sus ruinas se levantó después una ciudad romana."
   - q: "¿Merece la pena el Museo Numantino?"
     a: "Sí: en el paseo del Espolón de Soria guarda las piezas de Numancia y de otros yacimientos de la provincia. Cuesta 1 € y abre de martes a domingo (lunes cerrado)."
+guia: /assets/guias/guia-soria-chenoaventuras.pdf
+guiaTitulo: 'Guía Soria en PDF'
 ---
 En un cerro junto al Duero, a las afueras de Soria, está uno de los lugares más simbólicos de la historia de España: **Numancia**, la ciudad celtíbera que **resistió a Roma durante veinte años** y prefirió desaparecer antes que rendirse.
 
