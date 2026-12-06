@@ -1,18 +1,18 @@
 ---
 title: 'Encendido de luces de Navidad 2026: fechas y horas en cada ciudad de España'
 seoTitle: 'Encendido luces de Navidad 2026: calendario por ciudades'
-seoDescription: 'Calendario del encendido de las luces de Navidad 2026 en España: Vigo, Madrid, Barcelona, Valladolid, Málaga, Sevilla, Zaragoza, Gijón y Oviedo ya encendidas; Bilbao y Pamplona el 30 de noviembre, Granada el 2, Córdoba el 3 y San Sebastián, Avilés y Santander el 4 de diciembre.'
+seoDescription: 'Calendario del encendido de las luces de Navidad 2026 en España, ciudad por ciudad: Vigo, Madrid, Barcelona, Sevilla, Valencia, Bilbao, San Sebastián, A Coruña, Santiago, Segovia, Cáceres, Almería, Jaén y más, con fecha, hora y lugar.'
 date: 2026-11-29T09:00:00.000Z
 evento: true
 lugar: 'España'
 lat: 40.4155
 lng: -3.7074
-excerpt: 'Cuándo se encienden las luces de Navidad 2026 en cada ciudad de España, con la hora y el lugar del encendido: las que ya están encendidas y las que faltan, de Bilbao y Pamplona (30 de noviembre) a San Sebastián con 1.000 drones (4 de diciembre).'
+excerpt: 'Cuándo se encienden las luces de Navidad 2026 en cada ciudad de España, con la hora y el lugar del encendido: de Vigo (14 de noviembre) a San Sebastián con 1.000 drones (4 de diciembre) y el Gran Árbol de Murcia (6 de diciembre).'
 cover: /assets/img/blog/navidad-en-asturias-2026/portada.webp
 tags:
   - Actividades
 wide: true
-updated: 2026-11-29
+updated: 2026-12-06
 faqTitulo: "Dudas sobre el encendido de las luces de Navidad"
 faq:
   - q: "¿Qué ciudad enciende antes las luces de Navidad en España?"
@@ -26,27 +26,15 @@ faq:
 ---
 ¿Cuándo se encienden las luces de Navidad en tu ciudad? Aquí tienes el **calendario de encendidos de 2026** en España, con **fecha, hora y lugar**. Lo voy actualizando a medida que los ayuntamientos confirman sus programas.
 
-<div class="article__callout">💡 <strong>Próximos encendidos:</strong> Bilbao y Pamplona el <strong>lunes 30 de noviembre</strong> · Granada el <strong>2 de diciembre</strong> · Córdoba el <strong>3</strong> · San Sebastián, Avilés y Santander el <strong>4</strong> · Cangas de Onís el <strong>5</strong>.</div>
+<div class="article__callout">💡 <strong>Casi todas las ciudades ya están encendidas.</strong> Hoy, <strong>domingo 6 de diciembre</strong>, se enciende el <strong>Gran Árbol de Murcia</strong> a las 19:00. Aquí tienes la fecha y la hora de cada una.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📅</b><span>Calendario 2026</span></div><div><b>🕖</b><span>Hora y lugar</span></div><div><b>🚁</b><span>Encendidos con drones</span></div><div><b>🔗</b><span>Guía de cada ciudad</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Próximamente</span><h2>Encendidos que faltan</h2></div>
+<div class="guide__head"><span class="eyebrow">Hoy y próximos días</span><h2>Los que faltan por encender</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
-<li><span><strong><a href="/blog/navidad-en-pamplona.html">Pamplona</a></strong> · plaza Consistorial</span><b>lun 30 nov · 18:30</b></li>
-<li><span><strong><a href="/blog/navidad-en-bilbao.html">Bilbao</a></strong> · Gran Vía</span><b>lun 30 nov · 20:00</b></li>
-<li><span><strong><a href="/blog/navidad-en-granada.html">Granada</a></strong> · Puerta Real</span><b>mié 2 dic · 19:30</b></li>
-<li><span><strong><a href="/blog/navidad-en-logrono.html">Logroño</a></strong> · plaza del Mercado</span><b>jue 3 dic · 19:00</b></li>
-<li><span><strong><a href="/blog/navidad-en-cordoba.html">Córdoba</a></strong> · calle Cruz Conde</span><b>jue 3 dic · 19:00</b></li>
-<li><span><strong><a href="/blog/navidad-en-burgos.html">Burgos</a></strong> · Gamonal (18:00) y Plaza Mayor</span><b>vie 4 dic · 19:30</b></li>
-<li><span><strong><a href="/blog/navidad-en-santander.html">Santander</a></strong> · plaza del Ayuntamiento</span><b>vie 4 dic · 18:30</b></li>
-<li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Avilés</a></strong> · plaza de España</span><b>vie 4 dic · 18:45</b></li>
-<li><span><strong><a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a></strong> · bahía de La Concha, con 1.000 drones</span><b>vie 4 dic · 19:30</b></li>
-<li><span><strong>A Coruña</strong> · plaza de María Pita</span><b>vie 4 dic · hora por confirmar</b></li>
-<li><span><strong><a href="/blog/navidad-en-valencia.html">Valencia</a></strong> · plaza del Ayuntamiento</span><b>vie 4 dic · 19:00-20:00</b></li>
-<li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Cangas de Onís</a></strong> · Puente Romano, con 120 drones</span><b>sáb 5 dic · 19:00</b></li>
-<li><span><strong><a href="/blog/navidad-en-murcia.html">Murcia</a></strong> · Gran Árbol de la plaza Circular (previsto)</span><b>dom 6 dic · 17:00</b></li>
-<li><span><strong>Teruel</strong> · plaza del Torico</span><b>principios de diciembre</b></li>
+<li><span><strong><a href="/blog/navidad-en-murcia.html">Murcia</a></strong> · Gran Árbol de la plaza Circular (10.º aniversario)</span><b>hoy dom 6 dic · 19:00</b></li>
+<li><span><strong>Teruel</strong> · plaza del Torico</span><b>por confirmar</b></li>
 </ul></div>
 
 <div class="guide__head"><span class="eyebrow">Ya encendidas</span><h2>Ciudades que ya tienen las luces encendidas</h2></div>
@@ -57,17 +45,35 @@ faq:
 <li><span><strong><a href="/blog/navidad-en-palma.html">Palma</a></strong></span><b>21 nov</b></li>
 <li><span><strong><a href="/blog/navidad-en-murcia.html">Murcia</a></strong> · plaza de Belluga</span><b>21 nov · 19:00</b></li>
 <li><span><strong><a href="/blog/navidad-en-barcelona.html">Barcelona</a></strong> · paseo de Gràcia</span><b>26 nov · 18:00</b></li>
-<li><span><strong><a href="/blog/navidad-en-valladolid.html">Valladolid</a></strong> · calle Santiago</span><b>26 nov · 19:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-vitoria.html">Vitoria</a></strong> · plaza de España</span><b>26 nov · 18:00</b></li>
 <li><span><strong><a href="/blog/navidad-en-salamanca.html">Salamanca</a></strong> · Plaza Mayor</span><b>26 nov · 18:30</b></li>
 <li><span><strong><a href="/blog/navidad-en-leon.html">León</a></strong> · plaza de Santo Domingo</span><b>26 nov · 18:30</b></li>
-<li><span><strong><a href="/blog/navidad-en-vitoria.html">Vitoria</a></strong> · plaza de España</span><b>26 nov · 18:00</b></li>
-<li><span><strong><a href="/blog/navidad-en-malaga.html">Málaga</a></strong> · calle Larios</span><b>27 nov · 18:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-badajoz.html">Badajoz</a></strong> · Plaza de España</span><b>26 nov · 18:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-valladolid.html">Valladolid</a></strong> · calle Santiago</span><b>26 nov · 19:00</b></li>
 <li><span><strong><a href="/blog/navidad-en-sevilla.html">Sevilla</a></strong> · avenida de la Constitución</span><b>27 nov</b></li>
 <li><span><strong><a href="/blog/navidad-en-cadiz.html">Cádiz</a></strong> · plaza de San Juan de Dios</span><b>27 nov</b></li>
-<li><span><strong><a href="/blog/navidad-en-toledo.html">Toledo</a></strong> · plaza de Zocodover</span><b>28 nov · 18:30</b></li>
 <li><span><strong><a href="/blog/navidad-en-zaragoza.html">Zaragoza</a></strong> · plaza Aragón</span><b>27 nov</b></li>
-<li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Gijón</a></strong> · plaza Mayor</span><b>27 nov · 18:30</b></li>
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Oviedo</a></strong> · calle Uría</span><b>27 nov</b></li>
+<li><span><strong><a href="/blog/navidad-en-malaga.html">Málaga</a></strong> · calle Larios</span><b>27 nov · 18:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Gijón</a></strong> · plaza Mayor</span><b>27 nov · 18:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-almeria.html">Almería</a></strong> · Puerta de Purchena</span><b>27 nov · 19:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-caceres.html">Cáceres</a></strong> · Plaza Mayor</span><b>27 nov · 19:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-toledo.html">Toledo</a></strong> · plaza de Zocodover</span><b>28 nov · 18:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-pamplona.html">Pamplona</a></strong> · plaza Consistorial</span><b>30 nov · 18:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-bilbao.html">Bilbao</a></strong> · Gran Vía</span><b>30 nov · 20:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-santiago-de-compostela.html">Santiago de Compostela</a></strong> · praza do Obradoiro</span><b>1 dic · 19:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-granada.html">Granada</a></strong> · Puerta Real</span><b>2 dic · 19:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-logrono.html">Logroño</a></strong> · plaza del Mercado</span><b>3 dic · 19:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-cordoba.html">Córdoba</a></strong> · calle Cruz Conde</span><b>3 dic · 19:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-a-coruna.html">A Coruña</a></strong> · plaza de María Pita y Praza do Nadal</span><b>4 dic</b></li>
+<li><span><strong><a href="/blog/navidad-en-santander.html">Santander</a></strong> · plaza del Ayuntamiento</span><b>4 dic · 18:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Avilés</a></strong> · plaza de España</span><b>4 dic · 18:45</b></li>
+<li><span><strong><a href="/blog/navidad-en-valencia.html">Valencia</a></strong> · plaza del Ayuntamiento</span><b>4 dic · 19:00-20:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-segovia.html">Segovia</a></strong> · avenida del Acueducto</span><b>4 dic · 19:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-jaen.html">Jaén</a></strong> · calle Bernabé Soriano</span><b>4 dic · 19:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-burgos.html">Burgos</a></strong> · Gamonal (18:00) y Plaza Mayor</span><b>4 dic · 19:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a></strong> · bahía de La Concha, con 1.000 drones</span><b>4 dic · 19:30</b></li>
+<li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Cangas de Onís</a></strong> · Puente Romano, con 120 drones</span><b>5 dic · 19:00</b></li>
 </ul><p>Horas y lugares según cada ayuntamiento o la prensa local; las fuentes están en el post de cada ciudad.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Los más especiales</span><h2>Encendidos que merecen el viaje</h2></div>
@@ -78,7 +84,7 @@ faq:
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-valladolid/portada.webp" alt="Fuentes iluminadas y luces de Navidad en el centro de Valladolid" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Valladolid, con luz y sonido</h3><p>Ya encendida: cada tarde hay espectáculo de luz y sonido en la calle Santiago (19:30 y 20:45) y en la plaza de Portugalete.</p></div></li>
 </ol>
 
-<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/puente-de-diciembre-2026.html">Puente de diciembre 2026</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/navidad-en-toledo.html">Toledo</a> · <a href="/blog/navidad-en-segovia.html">Segovia</a> · <a href="/blog/navidad-en-caceres.html">Cáceres</a> · <a href="/blog/navidad-en-badajoz.html">Badajoz</a> · <a href="/blog/navidad-en-almeria.html">Almería</a> · <a href="/blog/navidad-en-jaen.html">Jaén</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-cadiz.html">Cádiz</a> · <a href="/blog/zambombas-de-jerez-2026.html">Zambombas de Jerez</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-alicante.html">Alicante</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-santander.html">Santander</a> · <a href="/blog/navidad-en-valladolid.html">Valladolid</a> · <a href="/blog/navidad-en-leon.html">León</a> · <a href="/blog/navidad-en-salamanca.html">Salamanca</a> · <a href="/blog/navidad-en-burgos.html">Burgos</a> · <a href="/blog/navidad-en-bilbao.html">Bilbao</a> · <a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a> · <a href="/blog/navidad-en-vitoria.html">Vitoria</a> · <a href="/blog/navidad-en-pamplona.html">Pamplona</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-logrono.html">Logroño</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-murcia.html">Murcia</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/navidad-en-a-coruna.html">A Coruña</a> · <a href="/blog/navidad-en-santiago-de-compostela.html">Santiago de Compostela</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">Mercadillos navideños</a> · <a href="/blog/pistas-de-hielo-navidad-2026.html">Pistas de hielo</a>.</p>
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/puente-de-diciembre-2026.html">Puente de diciembre 2026</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/navidad-en-toledo.html">Toledo</a> · <a href="/blog/navidad-en-segovia.html">Segovia</a> · <a href="/blog/navidad-en-caceres.html">Cáceres</a> · <a href="/blog/navidad-en-badajoz.html">Badajoz</a> · <a href="/blog/navidad-en-almeria.html">Almería</a> · <a href="/blog/navidad-en-jaen.html">Jaén</a> · <a href="/blog/navidad-en-huelva.html">Huelva</a> · <a href="/blog/navidad-en-las-palmas-de-gran-canaria.html">Las Palmas</a> · <a href="/blog/navidad-en-tarragona.html">Tarragona</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-cadiz.html">Cádiz</a> · <a href="/blog/zambombas-de-jerez-2026.html">Zambombas de Jerez</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-alicante.html">Alicante</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-santander.html">Santander</a> · <a href="/blog/navidad-en-valladolid.html">Valladolid</a> · <a href="/blog/navidad-en-leon.html">León</a> · <a href="/blog/navidad-en-salamanca.html">Salamanca</a> · <a href="/blog/navidad-en-burgos.html">Burgos</a> · <a href="/blog/navidad-en-bilbao.html">Bilbao</a> · <a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a> · <a href="/blog/navidad-en-vitoria.html">Vitoria</a> · <a href="/blog/navidad-en-pamplona.html">Pamplona</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-logrono.html">Logroño</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-murcia.html">Murcia</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/navidad-en-a-coruna.html">A Coruña</a> · <a href="/blog/navidad-en-santiago-de-compostela.html">Santiago de Compostela</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">Mercadillos navideños</a> · <a href="/blog/pistas-de-hielo-navidad-2026.html">Pistas de hielo</a>.</p>
 
 <!--faq-->
 
