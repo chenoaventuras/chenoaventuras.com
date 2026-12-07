@@ -11,7 +11,7 @@ cover: /assets/img/blog/monasterio-de-piedra/portada.webp
 tags:
   - Spots
   - Aragón
-updated: 2026-11-21
+updated: 2026-12-07
 wide: true
 faqTitulo: "Dudas sobre el Monasterio de Piedra"
 faq:
@@ -46,6 +46,8 @@ guiaTitulo: 'Guía Zaragoza en PDF'
 Imagina un parque lleno de **cascadas**, lagos, cuevas y pasarelas, donde el agua aparece por todas partes, y en medio, un **monasterio cisterciense del siglo XII**. Eso es el **Monasterio de Piedra**, en Zaragoza, uno de los paisajes de agua más espectaculares de España.
 
 Y lo mejor: bajas por dentro de una gruta para ver una cascada de 50 metros desde atrás. Te cuento cómo es la visita 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada al <strong>Monasterio de Piedra</strong> cuesta <strong>20 € los adultos</strong> y <strong>14,20 €</strong> (niños de 4 a 11 años y mayores de 65), e incluye parque y monasterio. El parque abre de <strong>9:00 a 17:45</strong> (último acceso 16:30); del <strong>10 de noviembre al 6 de enero</strong> cierra a las 17:30 y el último acceso es a las 16:00. Calcula <strong>3-4 horas</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Cola de Caballo</span></div><div><b>🕳️</b><span>Gruta Iris</span></div><div><b>🌊</b><span>Cascadas</span></div><div><b>⛪</b><span>Monasterio</span></div><div><b>🍫</b><span>Primer chocolate</span></div></div>

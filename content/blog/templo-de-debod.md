@@ -54,11 +54,13 @@ comer:
     t: "Restaurante italiano"
     d: "C. del Espíritu Santo, 16"
 comerFecha: "octubre de 2026"
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 Tiene más de **2.000 años**, viene de las orillas del **Nilo** y está en pleno centro de **Madrid**. El **Templo de Debod** es un templo egipcio auténtico, piedra a piedra, y su atardecer es uno de los más famosos de la ciudad.
 
 Te cuento su historia y cómo visitarlo (también por dentro) 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Templo de Debod</strong> es <strong>gratis</strong> (interior y exterior). El interior abre de <strong>martes a domingo de 10:00 a 20:00</strong> (última entrada 19:30; en verano, hasta las 19:00) y cierra los lunes; se recomienda <strong>reservar gratis</strong> en madrid.es/debodreservas. El exterior está abierto siempre y se ve iluminado de noche.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛩️</b><span>Templo egipcio</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>💧</b><span>Estanque</span></div><div><b>🌙</b><span>De noche</span></div><div><b>🏙️</b><span>Vistas</span></div></div>

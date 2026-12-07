@@ -52,11 +52,13 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-sevilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Sevilla en PDF'
-updated: 2026-10-31
+updated: 2026-12-07
 ---
 Hay sitios que salen en todas las fotos de Sevilla, y la **Plaza de España** es el número uno. Un semicírculo enorme de ladrillo y azulejo, con torres, puentes, un canal donde puedes remar en barca… y tanto aire de palacio de cuento que **hasta Star Wars la eligió para rodar**.
 
 Te cuento sus curiosidades, qué no te puedes perder y lo que tienes que saber antes de ir 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Plaza de España de Sevilla</strong> es de <strong>entrada libre</strong> y abre todos los días, normalmente de <strong>8:00 a 22:00</strong>. Aquí se rodó <strong>«Star Wars: Episodio II – El ataque de los clones»</strong> (2002), donde aparece como un palacio de Naboo. Con una hora recorres el semicírculo, los puentes y los bancos de provincias.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Cuatro puentes</span></div><div><b>🚣</b><span>Barcas</span></div><div><b>🪐</b><span>Star Wars</span></div><div><b>🖼️</b><span>Bancos de provincias</span></div><div><b>🏛️</b><span>Galería</span></div></div>

@@ -3,6 +3,7 @@ title: 'Monasterio de Yuste: donde el emperador Carlos V pasó sus últimos día
 seoTitle: 'Yuste, donde murió Carlos V: horario, qué ver y dónde está enterrado'
 seoDescription: 'Monasterio de Yuste: dónde murió Carlos V (1558) y por qué está enterrado en El Escorial. Su historia, qué ver dentro y cómo llegar a La Vera.'
 date: 2026-10-10T09:00:00.000Z
+updated: 2026-12-07
 lugar: 'Monasterio de Yuste'
 lat: 40.1142
 lng: -5.7389
@@ -51,6 +52,8 @@ guiaTitulo: 'Guía Norte de Cáceres en PDF'
 Gobernó medio mundo: España, Alemania, los Países Bajos, Italia y América. Y para sus últimos años eligió un rincón tranquilo de **La Vera** (Cáceres): el **Monasterio de Yuste**. Aquí vivió **Carlos V** entre 1557 y 1558, y aquí murió.
 
 Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> en el <strong>Monasterio de Yuste</strong> (Cuacos de Yuste, La Vera, Cáceres) se retiró <strong>Carlos V</strong> en 1557 y <strong>murió en 1558</strong>. Hoy <strong>está enterrado en El Escorial</strong>, adonde se trasladó su cuerpo en 1574. Lo gestiona <strong>Patrimonio Nacional</strong> (entrada de pago) y la visita dura <strong>una hora</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Carlos V</span></div><div><b>🏛️</b><span>Monasterio</span></div><div><b>🌳</b><span>Jardines</span></div><div><b>🏠</b><span>Casa del emperador</span></div><div><b>⚰️</b><span>Cementerio alemán</span></div></div>

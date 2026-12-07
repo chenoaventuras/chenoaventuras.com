@@ -3,6 +3,7 @@ title: 'Qué ver en Mahón (Maó): el gran puerto natural de Menorca, su herenci
 seoTitle: 'Qué ver en Mahón (Menorca): puerto, ginebra y fortalezas'
 seoDescription: 'Qué ver en Mahón y alrededores (Menorca): el paseo en barco por el puerto, la Illa del Rei, La Mola, Santa María, la ginebra Xoriguer, Es Castell y calas.'
 date: 2026-10-12T13:00:00.000Z
+updated: 2026-12-07
 lugar: 'Mahón'
 provincia: Islas Baleares
 lat: 39.8885
@@ -40,6 +41,8 @@ guiaTitulo: 'Guía Menorca en PDF'
 Un fiordo mediterráneo de cinco kilómetros, salpicado de islotes con hospitales y fortalezas, casas con ventanas de guillotina inglesas sobre un acantilado y una destilería de ginebra en el muelle. **Mahón** (Maó), la capital de Menorca, es una ciudad tranquila con una historia de película: británicos, franceses y españoles se pelearon durante un siglo por su puerto.
 
 Te cuento qué ver, cómo recorrer el puerto, la herencia británica que se nota en cada esquina, la historia de la mayonesa y qué hay cerca 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>Mahón</strong> (Menorca) con un día ves el <strong>casco antiguo</strong> (Santa María y el ayuntamiento), el <strong>mercado del Claustre del Carme</strong>, el <strong>puerto</strong> (de unos 5 km, a pie o en barco), la <strong>destilería de ginebra Xoriguer</strong> y, por la tarde, <strong>Es Castell</strong> o la fortaleza de La Mola. A la <strong>Illa del Rei</strong> se llega en barco desde el puerto.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Puerto natural</span></div><div><b>⛵</b><span>Paseo en barco</span></div><div><b>🎹</b><span>Órgano de Santa María</span></div><div><b>🛒</b><span>Mercados</span></div><div><b>🥚</b><span>Mayonesa</span></div></div>

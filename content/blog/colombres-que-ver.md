@@ -1,7 +1,9 @@
 ---
 title: 'Qué ver en Colombres: el pueblo de los indianos, la Quinta Guadalupe y el Archivo de Indianos'
 seoTitle: 'Qué ver en Colombres: Quinta Guadalupe y Archivo de Indianos'
+seoDescription: 'Qué ver en Colombres (Asturias): la Quinta Guadalupe, sede del Archivo de Indianos, y las casas de indianos. Qué es un indiano, quién construyó la quinta y qué ver cerca: la Cueva del Pindal y Llanes.'
 date: 2026-10-24T10:00:00.000Z
+updated: 2026-12-07
 lugar: 'Colombres'
 lat: 43.3918
 lng: -4.5239
@@ -33,6 +35,8 @@ guiaTitulo: 'Guía Asturias en PDF'
 El pueblo de las **casas de indianos**, los asturianos que volvieron ricos de América y levantaron palacetes de colores. **Colombres**, capital del concejo de Ribadedeva, tiene un museo dedicado a la emigración en una de esas casas: la **Quinta Guadalupe**.
 
 Te cuento qué ver y cómo organizar la visita 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> lo mejor de <strong>Colombres</strong> (Asturias) es la <strong>Quinta Guadalupe</strong>, que construyó <strong>Íñigo Noriega Laso en 1906</strong> y hoy es la sede del <strong>Archivo de Indianos</strong>. Un <strong>indiano</strong> es un emigrante que volvió de América con fortuna. Cerca están la <strong>Cueva del Pindal</strong> y <strong>Llanes</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Quinta Guadalupe</span></div><div><b>🌴</b><span>Palmeras indianas</span></div><div><b>📚</b><span>Archivo de Indianos</span></div><div><b>🏘️</b><span>Pueblo Ejemplar</span></div><div><b>🧳</b><span>Historia de emigrantes</span></div></div>
