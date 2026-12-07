@@ -1,8 +1,9 @@
 ---
 title: 'Nacimiento del Ebro: Fontibre, donde empieza el río más caudaloso de España'
-seoTitle: 'Nacimiento del Ebro en Fontibre: cómo llegar y qué ver'
-seoDescription: 'El Nacimiento del Ebro, en Fontibre (Cantabria), a pocos minutos de Reinosa: la poza de La Fuentona con la columna de la Virgen del Pilar, el paseo junto al río, la iglesia románica de San Félix y por qué el Ebro «nace» en realidad un poco más arriba.'
+seoTitle: 'Dónde nace el Ebro: Fontibre (Cantabria), cómo llegar y qué ver'
+seoDescription: 'El Ebro nace en La Fuentona de Fontibre, a pocos minutos de Reinosa (Cantabria). La visita es gratis y dura unos 30 minutos. Por qué el nacimiento real está un poco más arriba.'
 date: 2026-11-19T12:00:00.000Z
+updated: 2026-12-07
 lugar: 'Fontibre'
 provincia: 'Cantabria'
 lat: 43.0081
@@ -36,6 +37,8 @@ guiaTitulo: 'Guía Cantabria en PDF'
 Uno de los ríos más importantes de España empieza aquí, en una **poza verde** rodeada de árboles. En **Fontibre**, a pocos minutos de **Reinosa**, brota el **Ebro**, que recorrerá unos **910 kilómetros** hasta el Mediterráneo. Es un paseo corto y bonito, con un pequeño misterio incluido: ¿nace de verdad aquí?
 
 Te lo cuento 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Ebro nace en La Fuentona de Fontibre</strong>, a pocos minutos en coche de <strong>Reinosa</strong> (Cantabria). Ver el nacimiento es <strong>gratis</strong>, no tiene horario y lleva unos <strong>30 minutos</strong> (una hora con el paseo). El río mide unos <strong>910 km</strong> hasta el Delta del Ebro, en Tarragona.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>La Fuentona</span></div><div><b>🗿</b><span>Columna de la Virgen</span></div><div><b>🌳</b><span>Paseo junto al río</span></div><div><b>⛪</b><span>Iglesia románica</span></div><div><b>📏</b><span>910 km de río</span></div></div>

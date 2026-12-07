@@ -1,7 +1,9 @@
 ---
 title: 'Búnkers del Carmel: las mejores vistas de Barcelona'
+seoDescription: 'Los Búnkers del Carmel son gratis y solo abren de día desde 2023. Cómo llegar en autobús (15 minutos andando cuesta arriba), qué son realmente y mejor hora para subir.'
 seoTitle: 'Búnkers del Carmel: horario, cómo llegar y mejor hora'
 date: 2026-10-10T09:40:00.000Z
+updated: 2026-12-07
 lugar: 'Búnkers del Carmel'
 lat: 41.4192
 lng: 2.1617
@@ -50,6 +52,8 @@ guiaTitulo: 'Guía Barcelona en PDF'
 Toda **Barcelona** a tus pies: la Sagrada Familia, el mar, Montjuïc y el Tibidabo, en 360 grados. Los **Búnkers del Carmel** son el mirador favorito de los barceloneses, y además son **gratis**.
 
 Pero no son búnkeres, y tienen horario. Te lo cuento 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> los <strong>Búnkers del Carmel</strong> (Turó de la Rovira, Barcelona) son <strong>gratis</strong> y, desde mayo de 2023, <strong>la zona vallada solo abre de día</strong>. Se llega en autobús hasta el barrio del Carmel y unos <strong>15 minutos andando cuesta arriba</strong>. En realidad son los restos de una batería antiaérea de la Guerra Civil.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌇</b><span>Vistas de 360º</span></div><div><b>🏙️</b><span>Barcelona</span></div><div><b>💥</b><span>Antiaéreos</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🆓</b><span>Gratis</span></div></div>

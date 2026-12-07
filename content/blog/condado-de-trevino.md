@@ -1,7 +1,7 @@
 ---
 title: 'Condado de Treviño: un trozo de Burgos rodeado por Álava'
-seoTitle: 'Condado de Treviño: el enclave de Burgos en Álava (mapa)'
-seoDescription: 'Condado de Treviño: por qué este trozo de Burgos está rodeado por Álava, mapa del enclave, cómo es vivir allí y qué ver, con el pueblo maldito de Ochate.'
+seoTitle: 'Condado de Treviño: por qué es de Burgos si está en Álava (mapa)'
+seoDescription: 'El Condado de Treviño es de Burgos (Castilla y León) pero está rodeado por Álava (País Vasco). Mapa del enclave, por qué es burgalés, municipios y distancia a Vitoria (15 km).'
 date: 2026-10-10T11:30:00.000Z
 lugar: 'Condado de Treviño'
 lat: 42.7339
@@ -48,7 +48,7 @@ comer:
     o: 704
     t: "Bar restaurante"
     d: "C. Mayor, 30"
-updated: 2026-11-21
+updated: 2026-12-07
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
@@ -56,6 +56,8 @@ guiaTitulo: 'Guía Burgos en PDF'
 Si miras un **mapa** de Álava verás un agujero en medio: no es Álava, es **Burgos**. El **Condado de Treviño** es un trozo de Castilla y León completamente rodeado por el País Vasco, a 15 km de **Vitoria** y a más de 100 de la ciudad de Burgos.
 
 Te cuento por qué pasa esto y qué ver allí 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> el Condado de Treviño pertenece a la <strong>provincia de Burgos</strong> (Castilla y León), aunque está <strong>totalmente rodeado por Álava</strong> (País Vasco). Son dos municipios (Condado de Treviño y La Puebla de Arganzón) y está a unos <strong>15 km de Vitoria-Gasteiz</strong>; desde la ciudad de Burgos hay más de 100 km.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗺️</b><span>Enclave de Burgos</span></div><div><b>🏘️</b><span>Pueblo de Ochate</span></div><div><b>🏛️</b><span>Palacio de los Condes</span></div><div><b>🌾</b><span>Campos</span></div><div><b>🧭</b><span>Rareza geográfica</span></div></div>

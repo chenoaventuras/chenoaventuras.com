@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Balmaseda: la villa más antigua de Bizkaia, el Puente Viejo y la putxera'
-seoTitle: 'Balmaseda (Bizkaia): qué ver, Puente Viejo y cómo llegar'
-seoDescription: 'Qué ver en Balmaseda: el Puente Viejo, el casco histórico, sus iglesias, la putxera y la Pasión Viviente de Semana Santa. Cómo llegar desde Bilbao y plan.'
+seoTitle: 'Qué ver en Balmaseda: Puente Viejo, putxera y cómo llegar'
+seoDescription: 'Balmaseda, la villa más antigua de Bizkaia (1199), está a 30-40 minutos de Bilbao en Cercanías. Qué ver: el Puente Viejo, el casco histórico, San Severino y la putxera.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Balmaseda'
 lat: 43.1944
@@ -37,11 +37,13 @@ faq:
     a: "La representación de la Pasión de Cristo con vecinos de Balmaseda en Semana Santa. La edición de 2026 fue la 52ª."
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
-updated: 2026-10-31
+updated: 2026-12-07
 ---
 La **villa más antigua de Bizkaia**, con puente medieval con torreón, un casco histórico de calles de piedra y balcones de madera, y la **putxera**, su famoso cocido de alubias. **Balmaseda** está en las Encartaciones, a media hora de Bilbao, y es una escapada perfecta de medio día.
 
 Te cuento qué ver, qué comer y cuándo ir 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Balmaseda</strong> es la <strong>villa más antigua de Bizkaia</strong> (fundada en 1199) y está a unos <strong>30-40 minutos de Bilbao</strong> en Cercanías o en coche. Lo imprescindible: el <strong>Puente Viejo</strong> con su torreón, el casco histórico, la iglesia de San Severino, los palacios de Urrutia y Horcasitas y la <strong>putxera</strong>, su cocido de alubias.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente Viejo</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🍲</b><span>Putxera</span></div><div><b>🏞️</b><span>Paseo fluvial</span></div><div><b>⛪</b><span>Iglesias</span></div></div>

@@ -1,7 +1,9 @@
 ---
 title: 'Parque Europa de Torrejón de Ardoz: réplicas de monumentos, horarios, actividades y cómo llegar'
-seoTitle: 'Parque Europa Torrejón: réplicas, horarios y cómo llegar'
+seoDescription: 'Parque Europa de Torrejón de Ardoz: entrada gratuita, horario de invierno de 9:00 a 20:00 (21:00 viernes, sábados y vísperas), réplicas de la Torre Eiffel, Brandeburgo y el Atomium, y cómo llegar desde Madrid.'
+seoTitle: 'Parque Europa Torrejón: horario, precio (gratis) y cómo llegar'
 date: 2026-10-25T12:00:00.000Z
+updated: 2026-12-07
 lugar: 'Parque Europa'
 lat: 40.4439
 lng: -3.4555
@@ -42,7 +44,9 @@ faq:
 ---
 Viajar por **Europa sin salir de Madrid**: la **Torre Eiffel**, la **Puerta de Brandeburgo**, la **Fontana di Trevi**, el **Atomium**, la **Torre de Belém** y hasta un trozo del auténtico **Muro de Berlín**, todo junto en un parque de **23 hectáreas** con lagos, cascadas, barcas y una fuente cibernética. El **Parque Europa de Torrejón de Ardoz** es **gratis** y se recorre en una tarde. Te cuento todo: qué ver, horarios, actividades, cómo llegar y trucos para sacarle partido 👇
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Parque Europa de Torrejón de Ardoz es gratis</strong>. De noviembre a marzo abre de <strong>9:00 a 20:00</strong> (hasta las 21:00 viernes, sábados y vísperas). Tiene réplicas de la Torre Eiffel, la Puerta de Brandeburgo, el Atomium, la Fontana di Trevi y más. Se llega en <strong>Cercanías C-2 o C-7</strong> hasta Torrejón y autobús urbano (L1, L2 o L5).</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Torre Eiffel</span></div><div><b>🏛️</b><span>Puerta de Brandeburgo</span></div><div><b>🌉</b><span>Puente de Londres</span></div><div><b>🌍</b><span>Réplicas de capitales</span></div><div><b>🎢</b><span>Atracciones</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Parque Europa: lo básico</h2></div>

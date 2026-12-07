@@ -53,12 +53,14 @@ comer:
     o: 857
     t: "Restaurante especializado en tapas"
     d: "C. de Pedro Rico, 41"
-updated: 2026-11-21
+updated: 2026-12-07
 comerFecha: "octubre de 2026"
 ---
 Al norte de la Castellana hay cuatro gigantes que se ven desde casi todo Madrid. El más alto es la **Torre de Cristal**: **249 metros** y **50 plantas**. Es el **edificio más alto de España** y uno de los más altos de la Unión Europea.
 
 Te cuento sus curiosidades y dónde hacer las mejores fotos de las Cuatro Torres 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Torre de Cristal</strong> mide <strong>249 metros</strong> y tiene <strong>50 plantas</strong>: es el <strong>edificio más alto de España</strong>. Está en las Cuatro Torres, junto a Chamartín, y <strong>no se puede subir</strong> (son oficinas privadas, sin mirador público). Le sigue la Torre Cepsa (hoy Moeve), con unos 248 m.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏢</b><span>Rascacielos más alto</span></div><div><b>🪟</b><span>Reflejos</span></div><div><b>🌙</b><span>De noche</span></div><div><b>📏</b><span>Récord</span></div><div><b>🏙️</b><span>Cuatro Torres</span></div></div>

@@ -1,6 +1,6 @@
 ---
 title: 'Setenil de las Bodegas: qué ver en el pueblo construido bajo la roca'
-seoTitle: 'Setenil de las Bodegas: cómo llegar y qué ver'
+seoTitle: 'Setenil de las Bodegas: cómo llegar, aparcar y qué ver'
 seoDescription: 'Cómo llegar a Setenil de las Bodegas desde Sevilla, Málaga o Ronda y dónde aparcar. Qué ver: sus calles bajo la roca, el castillo y miradores.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Setenil de las Bodegas'
@@ -47,11 +47,13 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-cadiz-chenoaventuras.pdf
 guiaTitulo: 'Guía Cádiz en PDF'
-updated: 2026-10-31
+updated: 2026-12-07
 ---
 Hay pueblos blancos bonitos… y luego está **Setenil de las Bodegas**. Aquí, en vez de construir casas en una ladera, la gente aprovechó el tajo que abrió el río Trejo y **metió las casas debajo de la roca**: la propia piedra hace de tejado. Pasear por algunas calles es literalmente caminar por debajo de una montaña.
 
 Te cuento qué ver, el origen de su curioso nombre y cómo llegar 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Setenil de las Bodegas</strong> está en la <strong>provincia de Cádiz</strong>, en el límite con Málaga y a unos <strong>20 minutos de Ronda</strong> en coche. Con <strong>2-3 horas</strong> recorres el pueblo, famoso por sus <strong>casas construidas bajo la roca</strong> que excavó el río Trejo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏠</b><span>Casas bajo la roca</span></div><div><b>🕳️</b><span>Cuevas de la Sombra</span></div><div><b>☀️</b><span>Cuevas del Sol</span></div><div><b>🗼</b><span>Torre del Homenaje</span></div><div><b>🌄</b><span>Miradores</span></div></div>

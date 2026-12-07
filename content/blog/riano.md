@@ -1,8 +1,9 @@
 ---
 title: 'Riaño: los «fiordos leoneses» y los pueblos que se tragó el embalse'
-seoTitle: 'Riaño: fiordos leoneses, miradores y qué ver en el embalse'
+seoTitle: 'Qué ver en Riaño: fiordos leoneses, miradores y pueblos inundados'
 seoDescription: 'Qué ver en Riaño (León), los «fiordos leoneses»: el embalse entre picos de la Montaña de Riaño, los miradores de Las Hazas y Valcayo, las iglesias trasladadas piedra a piedra y la historia de los 9 pueblos inundados en 1987.'
 date: 2026-11-19T11:00:00.000Z
+updated: 2026-12-07
 lugar: 'Riaño'
 provincia: 'León'
 lat: 42.9773
@@ -36,6 +37,8 @@ guiaTitulo: 'Guía León en PDF'
 En el norte de León, entre picos calizos de más de 2.000 metros, un embalse de agua azul se mete por varios valles a la vez. Desde los miradores parece **Noruega**, y por eso lo llaman los **«fiordos leoneses»**. Pero bajo esa postal hay una historia dura: en **1987**, para llenar el pantano, se desalojaron e inundaron **nueve pueblos**, entre ellos el Riaño antiguo.
 
 Te cuento qué ver, dónde están los mejores miradores y lo que pasó con los pueblos sumergidos 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Riaño</strong> (León) es famoso por los <strong>«fiordos leoneses»</strong>, el embalse entre picos calizos. Lo mejor: el <strong>mirador de Las Hazas</strong> (junto al pueblo) y el del <strong>Alto de Valcayo</strong>, las iglesias trasladadas y los paseos en barco o kayak en temporada. En <strong>1987</strong> el embalse inundó <strong>nueve pueblos</strong>, entre ellos el Riaño antiguo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏞️</b><span>Fiordos leoneses</span></div><div><b>🏔️</b><span>Picos de 2.000 m</span></div><div><b>👀</b><span>Miradores</span></div><div><b>⛪</b><span>Iglesias trasladadas</span></div><div><b>🚣</b><span>Barco y kayak</span></div></div>

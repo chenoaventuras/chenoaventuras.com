@@ -1,7 +1,7 @@
 ---
 title: 'Isla de los Faisanes: la isla que cambia de país cada 6 meses'
-seoTitle: 'Isla de los Faisanes: la isla que cambia de país cada 6 meses'
-seoDescription: 'La isla de los Faisanes es de España 6 meses y de Francia otros 6. Por qué, si tiene habitantes, si se puede visitar y dónde verla en el Bidasoa.'
+seoTitle: 'Isla de los Faisanes: a quién pertenece, habitantes y cómo verla'
+seoDescription: 'La Isla de los Faisanes es de España de febrero a julio y de Francia de agosto a enero. No tiene habitantes, no se puede pisar y se ve desde Behobia (Irun). Historia y cómo llegar.'
 date: 2026-10-10T10:00:00.000Z
 lugar: 'Isla de los Faisanes'
 lat: 43.3428
@@ -55,11 +55,13 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-gipuzkoa-chenoaventuras.pdf
 guiaTitulo: 'Guía Gipuzkoa en PDF'
-updated: 2026-10-31
+updated: 2026-12-07
 ---
 En el río Bidasoa, entre **Irun** y **Hendaya**, hay una isla diminuta que **cambia de país cada seis meses**: de febrero a julio es española y de agosto a enero, francesa. Es la **Isla de los Faisanes**, el condominio más pequeño del mundo.
 
 Y aquí se firmó la paz entre España y Francia en 1659. Te lo cuento 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> la Isla de los Faisanes es un <strong>condominio de España y Francia</strong>: la administra España del <strong>1 de febrero al 31 de julio</strong> y Francia del <strong>1 de agosto al 31 de enero</strong>. <strong>No tiene habitantes</strong> y <strong>no se puede visitar por libre</strong>: se ve desde la orilla del Bidasoa, en <strong>Behobia (Irun)</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗺️</b><span>Cambia de país</span></div><div><b>🌉</b><span>Río Bidasoa</span></div><div><b>👑</b><span>Boda real</span></div><div><b>🗿</b><span>Monumento</span></div><div><b>🏘️</b><span>Hondarribia y Hendaya</span></div></div>

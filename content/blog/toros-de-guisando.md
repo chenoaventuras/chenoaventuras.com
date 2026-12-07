@@ -1,8 +1,9 @@
 ---
 title: 'Toros de Guisando: los verracos de piedra donde Isabel la Católica se convirtió en heredera'
 seoTitle: 'Toros de Guisando (Ávila): qué son, historia y cómo llegar'
-seoDescription: 'Los Toros de Guisando, en El Tiemblo (Ávila): cuatro esculturas prehistóricas de granito, verracos vetones, y el lugar donde en 1468 Enrique IV reconoció a su hermana Isabel como heredera de Castilla. Qué ver, historia y cómo llegar desde Madrid.'
+seoDescription: 'Los Toros de Guisando son cuatro verracos de granito en El Tiemblo (Ávila), de época vetona. Gratis, a algo más de una hora de Madrid. En 1468 Enrique IV reconoció aquí a Isabel como heredera.'
 date: 2026-11-20T12:00:00.000Z
+updated: 2026-12-07
 lugar: 'El Tiemblo'
 provincia: 'Ávila'
 lat: 40.3545
@@ -38,6 +39,8 @@ guiaTitulo: 'Guía Ávila en PDF'
 En un prado de **El Tiemblo**, en Ávila, hay **cuatro animales de granito** en fila, tallados hace más de dos mil años. Son los **Toros de Guisando**, y no solo son de lo más curioso de la prehistoria española: junto a ellos, en **1468**, se firmó el pacto que convirtió a **Isabel** —la futura Isabel la Católica— en heredera de Castilla.
 
 Te cuento qué ver 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> los <strong>Toros de Guisando</strong> son <strong>cuatro verracos de granito</strong> (esculturas prehistóricas asociadas a los vetones) en <strong>El Tiemblo (Ávila)</strong>, a algo más de una hora de Madrid. Se ven <strong>gratis</strong>, al aire libre, en unos 20-30 minutos. Junto a ellos, en <strong>1468</strong>, Enrique IV reconoció a su hermanastra Isabel como heredera de Castilla.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐂</b><span>Cuatro verracos</span></div><div><b>🪨</b><span>Granito</span></div><div><b>👑</b><span>Isabel la Católica</span></div><div><b>📜</b><span>Pacto de 1468</span></div><div><b>🆓</b><span>Gratis</span></div></div>

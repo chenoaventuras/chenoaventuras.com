@@ -1,8 +1,10 @@
 ---
 title: 'Medusa huevo frito: ¿pica o es peligrosa? Guía completa'
+seoDescription: 'La medusa huevo frito (Cotylorhiza tuberculata) casi no pica y no es peligrosa. Por qué es amarilla, cuánto mide (30-40 cm) y qué hacer si te roza.'
+seoTitle: 'Medusa huevo frito: ¿pica? Peligrosidad, nombre y tamaño'
 date: 2026-09-16T18:46:23.000Z
 destino: cabo-de-palos
-updated: 2026-10-07
+updated: 2026-12-07
 lugar: 'Cabo de Palos'
 lat: 37.6313
 lng: -0.6948
@@ -31,6 +33,8 @@ actividades:
     u: "https://www.civitatis.com/es/cabo-de-palos/kayak-snorkel-cabo-palos/"
 ---
 Buceando por [Cabo de Palos](/blog/snorkel-cabo-de-palos.html) es fácil cruzarte con una medusa que parece sacada de una sartén: centro amarillo brillante rodeado de un cuerpo blanquecino, flotando tranquila cerca de la superficie. No es casualidad que la conozcan como medusa huevo frito. Y aunque la primera vez que la ves de cerca impone (puede rozar los 40 centímetros), es de las medusas más tranquilas que te vas a encontrar en el Mediterráneo.
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>medusa huevo frito</strong> (<em>Cotylorhiza tuberculata</em>, también llamada aguacuajada) <strong>casi no pica</strong> y <strong>no es peligrosa</strong>: su veneno es de los más suaves. Mide entre <strong>30 y 40 cm</strong> y es amarilla por las microalgas que viven dentro de ella.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪼</b><span>Medusa huevo frito</span></div><div><b>🍳</b><span>Centro amarillo</span></div><div><b>⚠️</b><span>¿Pica?</span></div><div><b>🩹</b><span>Si te roza</span></div><div><b>🌊</b><span>Mediterráneo</span></div></div>
