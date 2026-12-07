@@ -49,11 +49,13 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 Agua de color **rosa chicle**, montañas de sal blanca y flamencos al fondo. La **Laguna Rosa de Torrevieja** es uno de esos sitios que parecen editados... y no lo están.
 
 Lo primero que todo el mundo pregunta es si se puede bañar. Te lo cuento 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Laguna Rosa de Torrevieja</strong> es rosa por la microalga <em>Dunaliella salina</em>, que en agua muy salada produce pigmentos rojizos. <strong>Se ve gratis</strong> desde los caminos del Parque Natural, con 30-45 minutos basta, y <strong>bañarse está prohibido</strong> (multas de 60 a 600 €). Está más rosa con sol fuerte y en verano.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🩷</b><span>Agua rosa</span></div><div><b>🧂</b><span>Salinas</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🚫</b><span>Baño</span></div></div>

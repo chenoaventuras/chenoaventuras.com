@@ -3,6 +3,7 @@ title: 'Cueva del Tesoro (Málaga): la cueva que se formó bajo el mar'
 seoTitle: 'Cueva del Tesoro: entradas, horario y la leyenda del tesoro'
 seoDescription: 'Cueva del Tesoro en Rincón de la Victoria (Málaga): una de las tres cuevas de origen marino conocidas en el mundo. Precio (6 €), horario, reserva obligatoria y la leyenda del tesoro almorávide.'
 date: 2026-11-11T13:00:00.000Z
+updated: 2026-12-07
 lugar: 'Cueva del Tesoro'
 provincia: 'Málaga'
 lat: 36.7198
@@ -43,6 +44,8 @@ guiaTitulo: 'Guía Málaga en PDF'
 La mayoría de las cuevas se forman cuando el agua de lluvia va disolviendo la roca. La **Cueva del Tesoro** no: se formó **bajo el mar**, y por eso sus paredes parecen esculpidas por las olas. Es una de las **tres cuevas de origen marino** que se conocen en el mundo; las otras dos están en Asia y en Centroamérica. Y encima tiene leyenda: dicen que aquí dentro sigue escondido un tesoro almorávide.
 
 Está en **Rincón de la Victoria**, a 15 minutos de Málaga. Te cuento cómo es por dentro, cuánto cuesta, cómo reservar y la historia del tesoro 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada a la <strong>Cueva del Tesoro</strong> (Rincón de la Victoria, Málaga) cuesta <strong>6 € los adultos</strong> y <strong>4 € los niños de 4 a 14 años</strong> (menores de 4, gratis). La <strong>reserva previa es obligatoria</strong>, en la web de turismo del municipio o en el 952 40 61 62. De octubre a abril abre de 10:00 a 14:00 y de 15:00 a 18:00.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌊</b><span>Origen marino</span></div><div><b>💰</b><span>Leyenda del tesoro</span></div><div><b>💧</b><span>Lagos interiores</span></div><div><b>🦴</b><span>Prehistoria</span></div><div><b>🎟️</b><span>6 €</span></div></div>

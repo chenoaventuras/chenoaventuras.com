@@ -3,6 +3,7 @@ title: 'Numancia (Soria): cómo visitar el yacimiento, horario y precio'
 seoTitle: 'Numancia: horario, precio y cómo visitar el yacimiento'
 seoDescription: 'Visitar Numancia, en Garray (Soria): horario de invierno y verano (cerrado los lunes), entrada a 8 € (6 € reducida), la historia del cerco del 133 a.C. y el Museo Numantino de Soria, a 8 km, por 1 €.'
 date: 2026-11-29T21:15:00.000Z
+updated: 2026-12-07
 lugar: 'Yacimiento de Numancia'
 lat: 41.8118
 lng: -2.4441
@@ -32,6 +33,8 @@ guiaTitulo: 'Guía Soria en PDF'
 En un cerro junto al Duero, a las afueras de Soria, está uno de los lugares más simbólicos de la historia de España: **Numancia**, la ciudad celtíbera que **resistió a Roma durante veinte años** y prefirió desaparecer antes que rendirse.
 
 Te cuento cómo visitarla, horarios, precio y qué ver 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Numancia</strong> (Garray, a unos 8 km de Soria) cuesta <strong>8 €</strong> (6 € reducida). De octubre a febrero abre de martes a sábado de 10:00 a 14:00 y de 16:00 a 18:00, y domingos y festivos solo por la mañana; <strong>los lunes cierra</strong>. Es la ciudad celtíbera que resistió a Roma hasta el cerco de Escipión en el 133 a.C.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛡️</b><span>Celtíberos contra Roma</span></div><div><b>🏛️</b><span>Ciudad romana encima</span></div><div><b>🎟️</b><span>Entrada 8 €</span></div><div><b>🚫</b><span>Lunes cerrado</span></div><div><b>🏺</b><span>Museo Numantino</span></div></div>

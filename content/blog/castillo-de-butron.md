@@ -1,7 +1,7 @@
 ---
 title: 'Castillo de Butrón: el castillo de cuento escondido en Bizkaia'
 seoTitle: 'Castillo de Butrón: cómo llegar, horarios y si se puede entrar'
-seoDescription: 'Castillo de Butrón (Bizkaia): si está abierto, horarios, si se puede entrar o solo verlo por fuera, precio, cómo llegar y dónde aparcar. Datos de 2026.'
+seoDescription: 'El Castillo de Butrón (Gatika, Bizkaia) se ve gratis por fuera y sin horario: el interior es privado y no se visita. Cómo llegar desde Bilbao (Bizkaibus A3225), dónde aparcar y qué ver.'
 date: 2026-10-10T10:50:00.000Z
 lugar: 'Castillo de Butrón'
 lat: 43.3596
@@ -58,11 +58,13 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
-updated: 2026-10-31
+updated: 2026-12-07
 ---
 Torres con almenas, un puente sobre el agua y un bosque centenario a su alrededor: el **Castillo de Butrón** parece sacado de un cuento, pero es **el único castillo romántico de Euskadi**. Tiene más de **siete siglos de historia**, estuvo abandonado, se convirtió en restaurante, en sede de estudios de cine y en escenario de películas, y hoy es una propiedad privada en obras. Te cuento su historia, qué se puede ver ahora, cómo llegar y qué hacer por la zona 👇
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Castillo de Butrón</strong> (Gatika, Bizkaia) <strong>se puede ver por fuera, gratis y sin horario</strong>, pero <strong>el interior es privado y no se visita</strong> (se vendió en 2021 a un particular). Está a 20-30 minutos en coche de Bilbao o en el <strong>Bizkaibus A3225</strong> desde la plaza Moyúa hasta la parada Butroe, a cinco minutos andando.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo romántico</span></div><div><b>📜</b><span>Siete siglos de historia</span></div><div><b>🎬</b><span>Escenario de cine</span></div><div><b>🌳</b><span>Parque con 70 especies</span></div><div><b>🚌</b><span>Bus desde Bilbao</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Castillo de Butrón</h2></div>

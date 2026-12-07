@@ -59,11 +59,13 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
-updated: 2026-11-09
+updated: 2026-12-07
 ---
 Un pueblo de piedra encajado bajo unas peñas gigantes, en pleno cañón del Ebro… y una **cascada que nace en una cueva y baja atravesando el pueblo** hasta el río. **Orbaneja del Castillo** parece sacado de un cuento, y es uno de los pueblos más fotografiados de Burgos.
 
 Te cuento qué ver, cuándo ir para pillar la cascada en su mejor momento y cómo llegar 👇 Y si quieres verla en movimiento, la tienes en [este reel de Instagram](https://www.instagram.com/reel/DTdpjjYDDI8/).
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Orbaneja del Castillo</strong> (Burgos) se visita <strong>gratis</strong> y la cascada, de unos 25 metros, nace de la <strong>Cueva del Agua</strong>, un manantial kárstico en lo alto del pueblo. Lleva más agua en <strong>primavera, otoño y tras la lluvia</strong>; en verano baja bastante. Con un par de horas ves el pueblo y la cascada.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Cascada bajo el pueblo</span></div><div><b>🏘️</b><span>Calles</span></div><div><b>🧱</b><span>Peñas</span></div><div><b>💧</b><span>Pozas de toba</span></div><div><b>🏞️</b><span>Ciudad de roca</span></div></div>

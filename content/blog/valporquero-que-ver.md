@@ -36,11 +36,13 @@ faq:
     a: "Del 1 de marzo al 13 de diciembre. De marzo a abril y de octubre a diciembre solo abre de jueves a domingo y festivos; de mayo a septiembre, todos los días. Confirma los horarios en la web oficial."
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
-updated: 2026-11-09
+updated: 2026-12-07
 ---
 Una cueva con **salas enormes llenas de estalactitas**, un recorrido iluminado a unos **7 grados** todo el año y un paisaje de montaña en la Reserva de la Biosfera de los Argüellos. La **Cueva de Valporquero**, en León, es una de las cuevas turísticas más espectaculares del norte de España y se visita en **un par de horas**.
 
 Te cuento los recorridos, los horarios (orientativos) y cómo organizar el día 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Cuevas de Valporquero</strong> (León) se visitan <strong>solo en grupo y con guía</strong>, con reserva online recomendada. El recorrido normal dura <strong>1 hora</strong> (1.300 metros, seis salas) y dentro hay unos <strong>7 ºC</strong> todo el año. Según la web oficial, la <strong>temporada 2026 va del 1 de marzo al 13 de diciembre</strong>. Desde León son unos 45-50 km (alrededor de una hora en coche).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cueva</span></div><div><b>✨</b><span>Salas iluminadas</span></div><div><b>🪨</b><span>Formaciones de roca</span></div><div><b>🧥</b><span>Abrígate</span></div><div><b>🎟️</b><span>Reserva online</span></div></div>
