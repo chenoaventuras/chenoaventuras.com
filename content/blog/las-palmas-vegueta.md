@@ -33,7 +33,7 @@ faq:
   - q: "¿Por qué hay perros en la plaza de Santa Ana?"
     a: "Son esculturas de bronce que aluden a una de las teorías sobre el origen del nombre de Canarias, que relaciona las islas con los perros (canes) que encontraron los primeros exploradores."
   - q: "¿Cuándo es el Carnaval de Las Palmas?"
-    a: "Entre febrero y marzo, según el año. Es uno de los más famosos de España, con la gala de la Reina, la Drag Queen y el entierro de la sardina."
+    a: "Cambia cada año porque va con el calendario del Carnaval. En 2027, el Ayuntamiento lo ha fijado del 22 de enero al 28 de febrero, con la temática «La música»: Gala de la Reina el lunes 8 de febrero, Gala Drag Queen el viernes 19 y Gran Cabalgata el sábado 20. Es uno de los más famosos de España."
   - q: "¿Cómo moverse por Las Palmas?"
     a: "En guagua urbana: hay líneas que unen Vegueta, Triana y Las Canteras en unos 20-30 minutos. También se puede ir andando por el paseo marítimo o en bici."
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf

@@ -21,7 +21,7 @@ faq:
   - q: "¿Por qué la catedral de Ciudad Rodrigo tiene marcas de disparos?"
     a: "Son impactos de los cañones durante los asedios de la Guerra de la Independencia, en 1810 y 1812."
   - q: "¿Cuándo es el Carnaval del Toro?"
-    a: "En 2027 será del 5 al 9 de febrero, según las fechas que ha publicado el Ayuntamiento de Ciudad Rodrigo. Se celebra cada año coincidiendo con el Carnaval y es Fiesta de Interés Turístico Internacional."
+    a: "En 2027 será del 5 al 9 de febrero, según las fechas que ha publicado el Ayuntamiento de Ciudad Rodrigo. Se celebra cada año coincidiendo con el Carnaval y es Fiesta de Interés Turístico Nacional."
   - q: "¿Qué ver cerca de Ciudad Rodrigo?"
     a: "La Sierra de Francia con La Alberca y Mogarraz, y los pueblos fronterizos con Portugal."
   - q: "¿A cuánto está Ciudad Rodrigo de Salamanca?"
@@ -66,7 +66,7 @@ Te cuento qué ver y por qué su carnaval es de los más especiales de España �
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el oeste de <strong>Salamanca</strong>, a una hora de la capital por la A-62 y a menos de media hora de Portugal.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para la muralla, la catedral y la Plaza Mayor. Un día si entras en los museos y paseas junto al río Águeda.</p></div>
-<div class="guide__tip"><h3>🎭 Carnaval del Toro 2027</h3><p><strong>Del 5 al 9 de febrero de 2027</strong>, la Plaza Mayor se cierra con talanqueras de madera para los encierros y capeas del <strong>Carnaval del Toro</strong>, de Interés Turístico Internacional.</p></div>
+<div class="guide__tip"><h3>🎭 Carnaval del Toro 2027</h3><p><strong>Del 5 al 9 de febrero de 2027</strong>, la Plaza Mayor se cierra con talanqueras de madera para los encierros y capeas del <strong>Carnaval del Toro</strong>, de Interés Turístico Nacional. <a href="/blog/carnaval-del-toro-ciudad-rodrigo-2027.html">Fechas y guía del Carnaval del Toro 2027 →</a></p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Una ciudad que resistió dos asedios</h2></div>

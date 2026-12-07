@@ -13,6 +13,8 @@ tags:
   - Pueblos
 wide: true
 updated: 2026-12-07
+guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
+guiaTitulo: 'Guías gratis de Ciudad Rodrigo y Cazorla'
 actividadesTitulo: 'Visitas guiadas en los pueblos candidatos'
 actividades:
   - t: "Visita guiada por Cazorla + cata de aceite"
@@ -69,6 +71,8 @@ Cada Navidad, **Ferrero Rocher** elige un pueblo de España para llenarlo de luc
 Ferrero publicó los 5 semifinalistas el 30 de noviembre, tras cerrar la segunda fase el día 29, y el 7 de diciembre confirmó los dos que pasan a la final. El miércoles 2 de diciembre, en el Círculo de Bellas Artes de Madrid, los alcaldes de los cinco pueblos subieron al escenario con sus banderas en un encuentro presentado por **Jesús Vázquez**, embajador de la campaña. Aquí tienes los finalistas, los que se quedaron a las puertas, qué ver en cada uno y cómo votar 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<p class="article__callout">📲 <strong>¿Te gustan estos pueblos?</strong> Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas de pueblos con encanto cada semana, y este invierno toca nieve, Carnaval y rutas de montaña.</p>
+
 <div class="etiles"><div><b>🥈</b><span>2 finalistas</span></div><div><b>🗳️</b><span>Vota hasta el 13 dic</span></div><div><b>🏆</b><span>Ganador el 14 dic</span></div><div><b>✨</b><span>Encendido el 16 dic</span></div></div>
 
 <div class="guide__head" id="semifinalistas"><span class="eyebrow">Tercera fase</span><h2>Los 5 semifinalistas: Ciudad Rodrigo y Cazorla, a la final</h2><p>Uno por comunidad. Pincha en cada uno para ver qué visitar y cómo llegar.</p></div>
@@ -115,6 +119,8 @@ Ferrero publicó los 5 semifinalistas el 30 de noviembre, tras cerrar la segunda
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>Los pueblos que ya han ganado</h2></div>
 <p>La iniciativa empezó en 2013 en <a href="/blog/valderrobres-que-ver.html">Valderrobres</a> (Teruel). Los últimos ganadores: <strong>2025</strong>, <a href="/blog/tejeda-que-ver.html">Tejeda</a> (Gran Canaria); <strong>2024</strong>, <a href="/blog/ribadavia-que-ver.html">Ribadavia</a> (Ourense); <strong>2023</strong>, <a href="/blog/la-alberca-que-ver.html">La Alberca</a> (Salamanca); <strong>2022</strong>, <a href="/blog/mojacar-que-ver.html">Mojácar</a> (Almería); y <strong>2021</strong>, <a href="/blog/peniscola-que-ver.html">Peñíscola</a> (Castellón).</p>
 <div class="guide__legend"><h3>🎄 Aunque no gane tu favorito</h3><p>Todos estos pueblos se visten de Navidad a su manera y son una escapada perfecta en diciembre. Además, en temporada baja hay menos gente y el alojamiento es más barato.</p></div>
+
+<div class="guide__legend"><h3>❄️ Y después de Navidad</h3><p>Ciudad Rodrigo vuelve a llenarse del <strong>5 al 9 de febrero de 2027</strong> con el <a href="/blog/carnaval-del-toro-ciudad-rodrigo-2027.html">Carnaval del Toro</a>. Si buscas planes para enero y febrero, mira las <a href="/blog/carnavales-espana-2027.html">fechas del Carnaval 2027</a> (Cádiz, Tenerife, Las Palmas…), <a href="/blog/apertura-estaciones-esqui-2026.html">qué estaciones de esquí están abiertas</a> o dónde <a href="/blog/nieve-cerca-de-madrid.html">ver nieve cerca de Madrid</a>.</p></div>
 
 <p>Si buscas más planes de estas fechas, mira mi guía de <a href="/blog/navidad-en-madrid.html">Navidad en Madrid</a>, las <a href="/blog/luces-navidad-vigo.html">luces de Navidad de Vigo</a> o las <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a>.</p>
 
