@@ -3,6 +3,7 @@ title: 'Qué ver en Olivenza: el pueblo español que fue portugués'
 seoTitle: 'Qué ver en Olivenza: historia portuguesa, iglesias y castillo'
 seoDescription: 'Qué ver en Olivenza (Badajoz), el pueblo que fue portugués: la iglesia manuelina de Santa María Magdalena, el castillo y su torre, los azulejos, la muralla y la técula mécula. Semifinalista del pueblo de Ferrero Rocher 2026.'
 date: 2026-10-10T08:00:00.000Z
+updated: 2026-12-07
 lugar: 'Olivenza'
 lat: 38.686
 lng: -7.1
@@ -52,7 +53,7 @@ Te cuento su curiosa historia y qué ver en uno de los pueblos más bonitos de E
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🇵🇹</b><span>Pasado portugués</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>⛪</b><span>Santa María Magdalena</span></div><div><b>🖼️</b><span>Azulejos</span></div><div><b>🍊</b><span>Naranjas</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Olivenza</strong> representa a <strong>Extremadura</strong> y es uno de los 5 semifinalistas de «Juntos Brillamos Más». Se puede votar hasta el 6 de diciembre a las 23:59; los 2 finalistas se conocen el 7 y el ganador el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira los 5 semifinalistas y cómo votar</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Olivenza</strong> representó a <strong>Extremadura</strong> y fue uno de los 5 semifinalistas de «Juntos Brillamos Más», aunque se quedó a las puertas de la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo va el concurso</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Olivenza</h2></div>

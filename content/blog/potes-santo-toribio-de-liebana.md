@@ -51,7 +51,7 @@ actividades:
     u: "https://www.civitatis.com/es/la-hermida/via-ferrata-hermida/"
 guia: /assets/guias/guia-liebana-chenoaventuras.pdf
 guiaTitulo: 'Guía Picos de Europa en PDF'
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 Puentes de piedra sobre el río Quiviesa, una torre medieval en mitad de la plaza y los Picos de Europa asomando al fondo. **Potes** es la capital de la comarca de **Liébana** y uno de los pueblos más bonitos de Cantabria.
 
@@ -60,7 +60,7 @@ A solo 3 km está el **Monasterio de Santo Toribio**, uno de los cinco lugares s
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puentes de Potes</span></div><div><b>⛪</b><span>Santo Toribio</span></div><div><b>✝️</b><span>Año Jubilar</span></div><div><b>🥃</b><span>Orujo</span></div><div><b>🏔️</b><span>Picos de Europa</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Potes</strong> representa a <strong>Cantabria</strong> y es uno de los 5 semifinalistas de «Juntos Brillamos Más». Se puede votar hasta el 6 de diciembre a las 23:59; los 2 finalistas se conocen el 7 y el ganador el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira los 5 semifinalistas y cómo votar</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Potes</strong> representó a <strong>Cantabria</strong> y fue uno de los 5 semifinalistas de «Juntos Brillamos Más», aunque se quedó a las puertas de la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo va el concurso</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Potes y Liébana</h2></div>

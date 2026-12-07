@@ -3,6 +3,7 @@ title: 'Qué ver en Cazorla (Jaén): el pueblo blanco bajo el castillo de la Yed
 seoTitle: 'Qué ver en Cazorla, el pueblo andaluz candidato a Ferrero Rocher 2026'
 seoDescription: 'Qué ver en el pueblo de Cazorla (Jaén), candidato a pueblo Ferrero Rocher 2026: el castillo de la Yedra y su museo, las ruinas de Santa María, la plaza de Santa María, sus palacios, el río Cerezuelo y visitas guiadas.'
 date: 2026-11-23T11:00:00.000Z
+updated: 2026-12-07
 lugar: 'Cazorla'
 lat: 37.9115
 lng: -3.0032
@@ -65,7 +66,7 @@ Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía d
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Cazorla</strong> representa a <strong>Andalucía</strong> y es uno de los 5 semifinalistas de «Juntos Brillamos Más». Se puede votar hasta el 6 de diciembre a las 23:59; los 2 finalistas se conocen el 7 y el ganador el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira los 5 semifinalistas y cómo votar</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Finalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Cazorla</strong> representa a <strong>Andalucía</strong> y es uno de los 2 finalistas de «Juntos Brillamos Más», junto a Ciudad Rodrigo. Se puede votar en la web oficial hasta el 13 de diciembre y el ganador se anuncia el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo votar y los demás pueblos</a>.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: el pueblo es todo cuestas.</li><li><b>Llama antes al museo</b> para confirmar el horario.</li><li><b>Prueba el aceite</b> con una <a href="https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/?aid=110968" target="_blank" rel="noopener sponsored">visita con cata de aceite</a>.</li><li><b>Sigue por la</b> <a href="/blog/sierra-de-cazorla.html">Sierra de Cazorla</a>: la Cerrada del Utrero o el nacimiento del Guadalquivir.</li></ul></div>
 

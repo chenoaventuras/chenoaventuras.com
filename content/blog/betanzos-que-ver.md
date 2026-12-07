@@ -3,6 +3,7 @@ title: 'Qué ver en Betanzos: iglesias góticas, el Pasatempo y el globo de San 
 seoTitle: 'Qué ver en Betanzos: casco histórico, iglesias y tortilla'
 seoDescription: 'Qué ver en Betanzos (A Coruña), candidato a pueblo Ferrero Rocher 2026: iglesias góticas de San Francisco y Santa María do Azougue, el Pasatempo, el globo de San Roque y la tortilla.'
 date: 2026-11-23T10:00:00.000Z
+updated: 2026-12-07
 lugar: 'Betanzos'
 lat: 43.2800
 lng: -8.2125
@@ -66,7 +67,7 @@ Te cuento qué ver, sus tradiciones y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>Una ciudad que fue capital</h2></div>
 <p>En <strong>1219</strong>, el rey Alfonso IX trasladó la población desde «Betanzos O Vello» a su emplazamiento actual. La ciudad fue capital de una de las <strong>siete provincias del antiguo Reino de Galicia</strong> hasta 1834, cuando se integró en la de A Coruña. En <strong>1569</strong> un gran incendio destruyó más de 600 casas.</p>
-<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Betanzos</strong> representa a <strong>Galicia</strong> y es uno de los 5 semifinalistas de «Juntos Brillamos Más». Se puede votar hasta el 6 de diciembre a las 23:59; los 2 finalistas se conocen el 7 y el ganador el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira los 5 semifinalistas y cómo votar</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Betanzos</strong> representó a <strong>Galicia</strong> y fue uno de los 5 semifinalistas de «Juntos Brillamos Más», aunque se quedó a las puertas de la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo va el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Betanzos</h2></div>
 <div class="guide__tips guide__tips--2">
