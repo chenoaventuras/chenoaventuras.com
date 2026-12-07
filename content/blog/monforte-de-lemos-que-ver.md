@@ -12,6 +12,14 @@ cover: /assets/img/blog/monforte-de-lemos-que-ver/portada.webp
 tags:
   - Pueblos
   - Galicia
+actividadesTitulo: "Reserva actividades cerca de Monforte"
+actividades:
+  - t: "Excursión a la Ribeira Sacra"
+    u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
+  - t: "Free tour por Lugo"
+    u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
+  - t: "Visita guiada a la catedral de Lugo"
+    u: "https://www.civitatis.com/es/lugo/visita-guiada-catedral-lugo/"
 faqTitulo: "Dudas sobre Monforte de Lemos"
 faq:
   - q: "¿Qué ver en Monforte de Lemos?"

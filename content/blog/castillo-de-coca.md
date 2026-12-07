@@ -12,6 +12,14 @@ cover: /assets/img/blog/castillo-de-coca/portada.webp
 tags:
   - Spots
   - Castilla y León
+actividadesTitulo: "Planes cerca de Coca"
+actividades:
+  - t: "Free tour por Segovia"
+    u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
+  - t: "Visita guiada por Segovia, catedral y Alcázar"
+    u: "https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/"
+  - t: "Excursión a Segovia desde Madrid"
+    u: "https://www.civitatis.com/es/madrid/excursion-segovia/"
 faqTitulo: "Dudas sobre el Castillo de Coca"
 faq:
   - q: "¿Qué horario tiene el Castillo de Coca?"

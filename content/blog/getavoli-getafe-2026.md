@@ -25,6 +25,14 @@ eventoInfo:
   organizador: 'Ayuntamiento de Getafe'
   web: 'https://getafe.es/getafe-se-prepara-para-vivir-la-magia-del-parque-tematico-de-la-navidad-getavoli/'
   precioMin: 0
+actividadesTitulo: "Más planes de Navidad en Madrid"
+actividades:
+  - t: "Tour navideño por Madrid: Plaza Mayor, Cortylandia y luces"
+    u: "https://www.civitatis.com/es/madrid/tour-navidad-madrid/"
+  - t: "Tour en el Navibús: las luces de Navidad de Madrid en autobús"
+    u: "https://www.civitatis.com/es/madrid/tour-navibus-madrid/"
+  - t: "Free tour por Madrid"
+    u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
 faqTitulo: "Dudas sobre Getávoli"
 faq:
   - q: "¿Cuándo abre Getávoli 2026?"
