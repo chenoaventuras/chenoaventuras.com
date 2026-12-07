@@ -31,6 +31,8 @@ faq:
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
 guiaTitulo: 'Guía Región de Murcia en PDF'
 ---
+<div class="article__callout"><strong>🎄 ¿Vas en Navidad?</strong> Mira el programa de <a href="/blog/navidad-en-cartagena.html">Navidad en Cartagena 2026</a>: drones, mercadillos, belenes y Cabalgata de Reyes.</div>
+
 Un **teatro romano** que apareció bajo las casas, una **muralla púnica** que habla de cartagineses, un castillo con vistas y un puerto con más de dos mil años. **Cartagena** es una de las ciudades con más historia de la costa mediterránea y se ve bien en **un día**, aunque merece más. Te lo cuento **por franjas del día**, con qué ver, curiosidades, dónde comer y **actividades para reservar**.
 
 <div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
