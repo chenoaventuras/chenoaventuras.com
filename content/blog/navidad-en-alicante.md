@@ -1,8 +1,9 @@
 ---
 title: 'Navidad en Alicante 2026: árbol de 19 metros, Belén Gigante y pista de hielo'
 seoTitle: 'Navidad en Alicante 2026: Belén Gigante, árbol y pista de hielo'
-seoDescription: 'Navidad en Alicante 2026: luces encendidas desde el 20 de noviembre (2,5 millones de LED y árbol de 19 m en la avenida de la Constitución), espectáculo del Belén Gigante el 4 de diciembre, pista de hielo en la Plaza de Toros y mercados.'
+seoDescription: 'Navidad en Alicante 2026: luces encendidas desde el 20 de noviembre (2,5 millones de LED y árbol de 19 m en la avenida de la Constitución), Belén Gigante inaugurado el 4 de diciembre, pista de hielo en la Plaza de Toros y mercados.'
 date: 2026-11-29T13:00:00.000Z
+updated: 2026-12-07
 evento: true
 lugar: 'Alicante'
 lat: 38.3452
@@ -20,8 +21,16 @@ faq:
     a: "El viernes 20 de noviembre de 2026 a las 19:00, junto al árbol de 19 metros de la avenida de la Constitución. Son más de 2,5 millones de luces LED en unas 130 calles y plazas, con 542 arcos y 421 motivos en farolas."
   - q: "¿Dónde está el árbol de Navidad de Alicante?"
     a: "En la avenida de la Constitución, junto al cruce con la calle Artilleros, cerca del Mercado Central. Mide 19 metros, tiene 37.620 luces LED y lleva al lado una gran estrella y un photocall."
-  - q: "¿Cuándo se inaugura el Belén Gigante de Alicante?"
-    a: "Según las guías locales, el jueves 4 de diciembre a las 20:00 hay un espectáculo de luz y sonido para inaugurarlo en la plaza del Ayuntamiento. El Ayuntamiento no ha publicado aún el horario de visita."
+  - q: "¿Cuándo se inauguró el Belén Gigante de Alicante?"
+    a: "El viernes 4 de diciembre de 2026 a las 20:00, con un espectáculo de luz y sonido en la plaza del Ayuntamiento. El Belén Monumental está reconocido por el Libro Guinness de los Récords. La instalación lleva restricciones de tráfico en la plaza los fines de semana. Confirma el horario de visita en el Ayuntamiento: las fuentes no coinciden."
+  - q: "¿Qué es el espectáculo holográfico de San Nicolás en Alicante?"
+    a: "La novedad de 2026: «El asombroso viaje de San Nicolás», proyecciones holográficas en 3D en el fondo de saco de la Rambla, junto a la Explanada, del 8 al 12 de diciembre, con diez pases de seis minutos entre las 19:00 y las 22:00."
+  - q: "¿Dónde está la Casa de San Nicolás de Alicante?"
+    a: "En la plaza Séneca, del 27 de noviembre al 24 de diciembre, y este año se visita sin cita previa."
+  - q: "¿Cuándo es la Cabalgata de Reyes de Alicante?"
+    a: "El 5 de enero a las 19:00. Los Reyes llegan antes al puerto, a las 17:00, y saludan a los niños en la plaza de toros antes del desfile."
+  - q: "¿Cuándo es la feria de Navidad de Alicante?"
+    a: "La feria de Navidad del recinto ferial de Rabasa está abierta del 27 de noviembre al 24 de enero de 2027, y la feria infantil de la plaza Séneca, hasta el 18 de enero."
   - q: "¿Dónde está la pista de hielo de Alicante en 2026?"
     a: "Este año se traslada del puerto al patio de la Plaza de Toros. Abre del 28 de noviembre al 6 de enero: los laborables de 17:00 a 21:00 y los fines de semana, festivos y del 22 de diciembre al 6 de enero, de 12:00 a 22:00. El precio no se ha publicado."
   - q: "¿Hay mercadillo navideño en Alicante?"
@@ -31,7 +40,7 @@ Alicante ya está iluminada: el **20 de noviembre** encendió más de **2,5 mill
 
 Te cuento qué ver, fechas y lo que aún falta por confirmar 👇
 
-<div class="article__callout">⭐ <strong>No te lo pierdas:</strong> el <strong>jueves 4 de diciembre a las 20:00</strong>, espectáculo de luz y sonido para inaugurar el <strong>Belén Gigante</strong> en la plaza del Ayuntamiento, según las guías locales.</div>
+<div class="article__callout">⭐ <strong>Ya abierto:</strong> el <strong>Belén Monumental (récord Guinness)</strong> se inauguró el <strong>viernes 4 de diciembre a las 20:00</strong> en la plaza del Ayuntamiento, con espectáculo de luz y sonido. Del <strong>8 al 12 de diciembre</strong>, el espectáculo holográfico <strong>«El asombroso viaje de San Nicolás»</strong> en la Rambla (10 pases de 6 minutos entre las 19:00 y las 22:00). La <strong>Cabalgata de Reyes</strong> es el <strong>5 de enero a las 19:00</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>Árbol de 19 m</span></div><div><b>⭐</b><span>Belén Gigante</span></div><div><b>💡</b><span>2,5 millones de luces</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🛍️</b><span>Mercado de Artesanía</span></div></div>

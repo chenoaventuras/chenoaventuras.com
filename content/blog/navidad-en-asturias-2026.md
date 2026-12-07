@@ -3,6 +3,7 @@ title: 'Navidad en Asturias 2026: luces de Gijón y Oviedo, drones en Cangas de 
 seoTitle: 'Navidad en Asturias 2026: luces de Gijón, Oviedo y Avilés'
 seoDescription: 'Navidad en Asturias 2026: luces de Gijón (árbol de 18 m y laberinto de luz) y Oviedo ya encendidas, Avilés el 4 de diciembre, 120 drones en Cangas de Onís el 5, mercados Brilla Gijón y Oviedo Antiguo, pistas de hielo y belenes.'
 date: 2026-11-29T03:00:00.000Z
+updated: 2026-12-07
 evento: true
 lugar: 'Asturias'
 lat: 43.5357
@@ -41,7 +42,7 @@ Asturias ya está iluminada. **Gijón** y **Oviedo** encendieron sus luces el **
 
 Te cuento qué ver en cada sitio, horarios, mercados y pistas de hielo 👇
 
-<div class="article__callout">🎄 <strong>Fechas clave:</strong> Gijón y Oviedo, ya encendidas (desde el 27 de noviembre) · Avilés, <strong>4 de diciembre a las 18:45</strong> · Cangas de Onís, <strong>5 de diciembre a las 19:00</strong> con drones · Villaviciosa, 4 de diciembre.</div>
+<div class="article__callout">🎄 <strong>Fechas clave:</strong> Gijón y Oviedo, ya encendidas (desde el 27 de noviembre) · Avilés, encendida el <strong>4 de diciembre</strong> · Cangas de Onís, encendida el <strong>5 de diciembre</strong> con 120 drones · Villaviciosa, el 4 de diciembre. Las luces siguen hasta Reyes en las cuatro.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>Árbol de 18 m</span></div><div><b>✨</b><span>Laberinto de luz</span></div><div><b>🛍️</b><span>Dos grandes mercados</span></div><div><b>⛸️</b><span>Pistas de hielo</span></div><div><b>🚁</b><span>120 drones</span></div><div><b>⭐</b><span>Belenes</span></div></div>
