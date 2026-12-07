@@ -1,0 +1,91 @@
+---
+title: 'Navidad en Alcobendas 2026: Brilla Navibendas, pista de hielo, zambomba con David DeMaría y Cabalgata'
+seoTitle: 'Navidad en Alcobendas 2026: Navibendas, hielo y Cabalgata'
+seoDescription: 'Navidad en Alcobendas 2026: Navibendas y su pista de hielo (hasta el 10 ene), Brilla Navibendas con 8.000 guirnaldas LED, zambomba gratis el 20 dic con David DeMaría y Cabalgata de Reyes el 5 de enero.'
+date: 2026-12-06T12:00:00.000Z
+evento: true
+eventoInfo:
+  nombre: 'Navidad en Alcobendas 2026'
+  inicio: '2026-12-04T11:00:00+01:00'
+  fin: '2027-01-10T21:00:00+01:00'
+  lugar: 'Navibendas (Ciudad Deportiva Valdelasfuentes) y centro de Alcobendas'
+  localidad: 'Alcobendas'
+  cp: '28100'
+  region: 'Comunidad de Madrid'
+  organizador: 'Ayuntamiento de Alcobendas'
+  web: 'https://www.alcobendas.org/'
+  precioMin: 0
+lugar: 'Alcobendas'
+lat: 40.5475
+lng: -3.642
+provincia: Madrid
+excerpt: 'Navidad en Alcobendas 2026: Navibendas con pista de hielo hasta el 10 de enero, el recorrido de luz Brilla Navibendas, ocho osos luminosos, zambomba gratuita el 20 de diciembre y Cabalgata de Reyes con 21 carrozas.'
+cover: /assets/img/blog/navidad-en-alcobendas/portada.webp
+tags:
+  - Actividades
+  - Madrid
+wide: true
+actividadesTitulo: 'Planes en Alcobendas para estas Navidades'
+actividades:
+  - t: "Tour navideño por Madrid: Plaza Mayor, Cortylandia y luces"
+    u: "https://www.civitatis.com/es/madrid/tour-navidad-madrid/"
+  - t: "Tour en el Navibús: las luces de Navidad de Madrid en autobús"
+    u: "https://www.civitatis.com/es/madrid/tour-navibus-madrid/"
+faqTitulo: "Dudas sobre la Navidad en Alcobendas"
+faq:
+  - q: "¿Qué es Navibendas?"
+    a: "Es el espacio navideño de Alcobendas junto a la Ciudad Deportiva Valdelasfuentes. Abrió el 4 de diciembre, este año al aire libre y con el doble de espacio. Tiene sillas voladoras, tiovivo, camas elásticas, scalextric, tren de renos, tobogán de nieve, puestos navideños y cinco espectáculos infantiles gratuitos."
+  - q: "¿Hasta cuándo está abierta la pista de hielo de Alcobendas?"
+    a: "Hasta el 10 de enero. Es una pista de 600 metros cuadrados dentro de Navibendas."
+  - q: "¿Qué es Brilla Navibendas?"
+    a: "Una instalación gratuita de luz, arte y tecnología en los Jardines de la Memoria, con 8.000 guirnaldas LED en los árboles, esculturas luminosas y faroles flotantes sobre el agua del lago. Se puede visitar libremente durante las fiestas."
+  - q: "¿Dónde están los osos luminosos de Alcobendas?"
+    a: "Hay una ruta con ocho osos luminosos en la Plaza Mayor, la esquina de las calles Constitución y Oviedo, la entrada del Centro de Arte, el Espacio Miguel Delibes, el Centro Cultural Anabel Segura, la Glorieta de la Menina, la explanada de la Ciudad Deportiva Valdelasfuentes y la Ermita de Nuestra Señora del Pilar."
+  - q: "¿Cuándo es la zambomba con David DeMaría y Nuria Fergó?"
+    a: "El 20 de diciembre a partir de las 18:00 en la Plaza Mayor, junto al Ayuntamiento. Es gratuita: «Zambomba de Jerez en Alcobendas», con David DeMaría, Juan Peña y Nuria Fergó."
+  - q: "¿Cuándo y dónde son las preúvas de Alcobendas?"
+    a: "El 27 de diciembre a las 11:15 en la Plaza del Pueblo, con campanadas a las 12:00; hay que llevar las uvas, y el Ayuntamiento reparte cotillón y pone animación y DJ. Las preúvas infantiles son el 31 de diciembre a las 11:30 en Navibendas."
+  - q: "¿Dónde está el Belén municipal de Alcobendas?"
+    a: "En el Patio de Encuentros del Ayuntamiento hasta el 6 de enero. Este año está dedicado al Agnus Dei y al Árbol de los Deseos. También hay nacimientos de asociaciones y un Belén Viviente en el Centro de Mayores Pedro González Guerra."
+  - q: "¿A qué hora es la Cabalgata de Reyes de Alcobendas?"
+    a: "El 5 de enero a las 18:00, en el Bulevar Salvador Allende, con 21 carrozas (cinco más que el año pasado)."
+---
+**Alcobendas** tiene este año más de **350 actividades** navideñas bajo el lema «La Navidad que compartimos»: **Navibendas** (con **pista de hielo** y atracciones), el nuevo recorrido de luz **Brilla Navibendas**, una **ruta de ocho osos luminosos**, una **zambomba gratuita** con David DeMaría, Juan Peña y Nuria Fergó y una **Cabalgata de Reyes** con 21 carrozas.
+
+Te dejo lo más importante, con fechas y lugares 👇
+
+<div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>Navibendas</strong> abierto del 4 de diciembre al 5 de enero (pista de hielo hasta el <strong>10 de enero</strong>); <strong>zambomba</strong> gratis el <strong>20 de diciembre</strong> a las 18:00; <strong>preúvas</strong> el 27 de diciembre a las 11:15; <strong>Cabalgata</strong> el 5 de enero a las 18:00.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🎡</b><span>Navibendas</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>💡</b><span>Brilla Navibendas</span></div><div><b>🐻</b><span>8 osos luminosos</span></div><div><b>🎶</b><span>Zambomba 20 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué hacer en Alcobendas esta Navidad</h2></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-alcobendas/portada.webp" alt="Parque de Andalucía en Alcobendas" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Parques de Alcobendas</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Paseo</span></p><p>Alcobendas tiene muchos parques para pasear entre actividad y actividad. (Foto de otra época del año).</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-alcobendas/menina.webp" alt="Escultura de la Menina en Alcobendas" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Glorieta de la Menina</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Ruta de osos</span></p><p>Una de las paradas de la ruta de ocho osos luminosos de esta Navidad. (Foto de otra época del año).</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-alcobendas/muncyt.webp" alt="Museo Nacional de Ciencia y Tecnología (MUNCYT) en Alcobendas" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>MUNCYT</h3><p class="gcard__meta"><span class="gcard__price">Plan de interior</span><span class="gcard__age">Consulta horarios</span></p><p>Un plan de interior para los días de frío: el Museo Nacional de Ciencia y Tecnología está en Alcobendas. (Foto de otra época del año).</p></div></li>
+</ol>
+
+<div class="guide__head"><span class="eyebrow">Programa</span><h2>Fechas clave de la Navidad en Alcobendas</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Navibendas: atracciones y talleres en los tipis</span><b>4 dic-5 ene</b></li>
+<li><span>Pista de hielo (600 m²)</span><b>Hasta el 10 ene</b></li>
+<li><span>Brilla Navibendas (Jardines de la Memoria)</span><b>Gratis, libre</b></li>
+<li><span>Gran Belén Municipal (Patio de Encuentros)</span><b>Hasta el 6 ene</b></li>
+<li><span>Zambomba de Jerez con David DeMaría, Juan Peña y Nuria Fergó (Plaza Mayor)</span><b>20 dic · 18:00</b></li>
+<li><span>Preúvas (Plaza del Pueblo)</span><b>27 dic · 11:15</b></li>
+<li><span>Preúvas infantiles (Navibendas)</span><b>31 dic · 11:30</b></li>
+<li><span>Cabalgata de Reyes (Bulevar Salvador Allende)</span><b>5 ene · 18:00</b></li>
+</ul></div>
+
+<!--actividades-->
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un plan familiar en Alcobendas</h2><ul><li><b>Tarde</b>: Navibendas: atracciones, talleres y pista de hielo.</li><li><b>Al anochecer</b>: Brilla Navibendas en los Jardines de la Memoria.</li><li><b>Después</b>: Ruta de los osos luminosos por el centro.</li><li><b>Sábado 20 dic</b>: Zambomba gratuita en la Plaza Mayor.</li></ul></div>
+
+<p class="navhub">🎄 <strong>Más Navidad en España:</strong> <a href="/blog/navidad-en-madrid.html">Madrid</a> · <a href="/blog/navidad-en-alcala-de-henares.html">Alcalá de Henares</a> · <a href="/blog/navidad-en-aranjuez.html">Aranjuez</a> · <a href="/blog/navidad-en-fuenlabrada.html">Fuenlabrada</a> · <a href="/blog/belenes-de-madrid-2026.html">Belenes de Madrid</a> · <a href="/blog/planes-gratis-madrid-navidad-2026.html">Planes gratis en Madrid</a> · <a href="/blog/navidad-en-espana-2026.html">Navidad en España</a> · <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027</a> · <a href="/blog/puente-de-diciembre-2026.html">Puente de diciembre 2026</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/navidad-en-toledo.html">Toledo</a> · <a href="/blog/navidad-en-segovia.html">Segovia</a> · <a href="/blog/navidad-en-avila.html">Ávila</a> · <a href="/blog/navidad-en-cuenca.html">Cuenca</a> · <a href="/blog/navidad-en-ciudad-real.html">Ciudad Real</a> · <a href="/blog/navidad-en-guadalajara.html">Guadalajara</a> · <a href="/blog/navidad-en-albacete.html">Albacete</a> · <a href="/blog/navidad-en-palencia.html">Palencia</a> · <a href="/blog/navidad-en-teruel.html">Teruel</a> · <a href="/blog/navidad-en-huesca.html">Huesca</a> · <a href="/blog/navidad-en-soria.html">Soria</a> · <a href="/blog/navidad-en-zamora.html">Zamora</a> · <a href="/blog/navidad-en-caceres.html">Cáceres</a> · <a href="/blog/navidad-en-badajoz.html">Badajoz</a> · <a href="/blog/navidad-en-almeria.html">Almería</a> · <a href="/blog/navidad-en-jaen.html">Jaén</a> · <a href="/blog/navidad-en-huelva.html">Huelva</a> · <a href="/blog/navidad-en-las-palmas-de-gran-canaria.html">Las Palmas</a> · <a href="/blog/navidad-en-tarragona.html">Tarragona</a> · <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a> · <a href="/blog/getavoli-getafe-2026.html">Getávoli (Getafe)</a> · <a href="/blog/navidad-en-barcelona.html">Barcelona</a> · <a href="/blog/navidad-en-girona.html">Girona</a> · <a href="/blog/navidad-en-lleida.html">Lleida</a> · <a href="/blog/navidad-en-sevilla.html">Sevilla</a> · <a href="/blog/navidad-en-cadiz.html">Cádiz</a> · <a href="/blog/zambombas-de-jerez-2026.html">Zambombas de Jerez</a> · <a href="/blog/navidad-en-valencia.html">Valencia</a> · <a href="/blog/navidad-en-alicante.html">Alicante</a> · <a href="/blog/navidad-en-castellon.html">Castellón</a> · <a href="/blog/navidad-en-palma.html">Palma</a> · <a href="/blog/navidad-en-asturias-2026.html">Asturias</a> · <a href="/blog/navidad-en-santander.html">Santander</a> · <a href="/blog/navidad-en-valladolid.html">Valladolid</a> · <a href="/blog/navidad-en-leon.html">León</a> · <a href="/blog/navidad-en-salamanca.html">Salamanca</a> · <a href="/blog/navidad-en-burgos.html">Burgos</a> · <a href="/blog/navidad-en-bilbao.html">Bilbao</a> · <a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a> · <a href="/blog/navidad-en-vitoria.html">Vitoria</a> · <a href="/blog/navidad-en-pamplona.html">Pamplona</a> · <a href="/blog/navidad-en-zaragoza.html">Zaragoza</a> · <a href="/blog/navidad-en-logrono.html">Logroño</a> · <a href="/blog/navidad-en-malaga.html">Málaga</a> · <a href="/blog/navidad-en-cordoba.html">Córdoba</a> · <a href="/blog/navidad-en-murcia.html">Murcia</a> · <a href="/blog/navidad-en-granada.html">Granada</a> · <a href="/blog/luces-navidad-vigo.html">luces de Vigo</a> · <a href="/blog/navidad-en-pontevedra.html">Pontevedra</a> · <a href="/blog/navidad-en-lugo.html">Lugo</a> · <a href="/blog/navidad-en-ourense.html">Ourense</a> · <a href="/blog/navidad-en-a-coruna.html">A Coruña</a> · <a href="/blog/navidad-en-santiago-de-compostela.html">Santiago de Compostela</a> · <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Belén viviente de Buitrago</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">Belenes vivientes de Madrid</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo Navidad Ferrero Rocher</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">Mercadillos navideños</a> · <a href="/blog/pistas-de-hielo-navidad-2026.html">Pistas de hielo</a> · <a href="/blog/encendido-luces-navidad-2026.html">Encendidos de luces</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Datos del programa presentado por el Ayuntamiento de Alcobendas (4 de diciembre de 2026). Puede haber cambios: consúltalo en alcobendas.org. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Alcobendas_-_Parque_de_Andaluc%C3%ADa_02.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Alcobendas_-_Menina_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT)_03.jpg" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 4.0)</p>
