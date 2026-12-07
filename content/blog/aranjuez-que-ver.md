@@ -31,7 +31,7 @@ actividades:
     u: "https://www.civitatis.com/es/aranjuez/free-tour-aranjuez/"
   - t: "Paseo en barco por Aranjuez"
     u: "https://www.civitatis.com/es/aranjuez/paseo-barco-aranjuez/"
-updated: 2026-11-23
+updated: 2026-12-07
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
@@ -51,6 +51,8 @@ comer:
     d: "C. de la Florida, nº 4"
 comerFecha: "octubre de 2026"
 ---
+<div class="article__callout"><strong>🎄 ¿Vas en Navidad?</strong> Mira el programa de <a href="/blog/navidad-en-aranjuez.html">Navidad en Aranjuez 2026</a>: luces, pista de hielo, drones y Cabalgata de Reyes.</div>
+
 Un palacio real rodeado de jardines, fuentes y bosques junto al río Tajo, a menos de una hora de Madrid. **Aranjuez** fue durante siglos la residencia de primavera de los reyes de España, y hoy su paisaje cultural es **Patrimonio de la Humanidad**.
 
 Y para llegar hay una forma de cuento: el **Tren de la Fresa**, un tren histórico de madera que sale de Madrid. Te cuento qué ver 👇
