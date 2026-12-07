@@ -14,6 +14,16 @@ tags:
 wide: true
 sinGuia: true
 coche: true
+actividadesTitulo: "Reserva actividades en Asturias"
+actividades:
+  - t: "Free tour por Gijón"
+    u: "https://www.civitatis.com/es/gijon/free-tour-gijon/"
+  - t: "Excursión a Covadonga y Cangas de Onís"
+    u: "https://www.civitatis.com/es/gijon/excursion-covadonga-cangas-lastres/"
+  - t: "Picos de Europa y cueva de queso Cabrales"
+    u: "https://www.civitatis.com/es/gijon/picos-europa-cueva-queso-cabrales/"
+  - t: "Visita a un llagar de sidra"
+    u: "https://www.civitatis.com/es/gijon/visita-llagar-sidra-jr/"
 faqTitulo: "Dudas sobre Asturias en 4 días"
 faq:
   - q: "¿Cuántos días hacen falta para Asturias?"

@@ -13,6 +13,14 @@ cover: /assets/img/blog/numancia/portada.webp
 tags:
   - Spots
   - Castilla y León
+actividadesTitulo: "Planes en Soria"
+actividades:
+  - t: "Free tour por Soria"
+    u: "https://www.civitatis.com/es/soria/free-tour-soria/"
+  - t: "Tour completo por Soria"
+    u: "https://www.civitatis.com/es/soria/tour-soria-completo/"
+  - t: "Free tour por el río Duero"
+    u: "https://www.civitatis.com/es/soria/free-tour-rio-duero/"
 faqTitulo: "Dudas sobre Numancia"
 faq:
   - q: "¿Qué horario tiene Numancia en invierno?"

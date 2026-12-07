@@ -15,6 +15,16 @@ tags:
   - Actividades
   - Comunidad Valenciana
 wide: true
+actividadesTitulo: "Planes en Alicante para estas Navidades"
+actividades:
+  - t: "Free tour por Alicante"
+    u: "https://www.civitatis.com/es/alicante/free-tour-alicante/"
+  - t: "Visita guiada al Castillo de Santa Bárbara"
+    u: "https://www.civitatis.com/es/alicante/visita-guiada-castillo-santa-barbara/"
+  - t: "Ferry a la isla de Tabarca"
+    u: "https://www.civitatis.com/es/alicante/ferry-isla-tabarca/"
+  - t: "Excursión a Guadalest y Altea"
+    u: "https://www.civitatis.com/es/alicante/excursion-guadalest-altea/"
 faqTitulo: "Dudas sobre la Navidad en Alicante"
 faq:
   - q: "¿Cuándo se encendieron las luces de Navidad de Alicante en 2026?"

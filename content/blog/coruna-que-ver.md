@@ -12,6 +12,16 @@ tags:
   - Spots
   - Galicia
 wide: true
+actividadesTitulo: "Reserva actividades en A Coruña"
+actividades:
+  - t: "Free tour por A Coruña"
+    u: "https://www.civitatis.com/es/la-coruna/free-tour-coruna/"
+  - t: "Free tour de la Torre de Hércules"
+    u: "https://www.civitatis.com/es/la-coruna/free-tour-torre-hercules/"
+  - t: "Paseo en barco por A Coruña"
+    u: "https://www.civitatis.com/es/la-coruna/paseo-barco-coruna/"
+  - t: "Tour de comida gallega"
+    u: "https://www.civitatis.com/es/la-coruna/tour-coruna-comida-gallega/"
 faqTitulo: "Dudas sobre A Coruña"
 faq:
   - q: "¿Quién fue María Pita?"

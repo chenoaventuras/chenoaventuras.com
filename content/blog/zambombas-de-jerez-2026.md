@@ -25,6 +25,14 @@ eventoInfo:
   organizador: 'Ayuntamiento de Jerez y hermandades, peñas y asociaciones'
   web: 'https://www.jerez.es/navidad/zambombas'
   precioMin: 0
+actividadesTitulo: "Planes cerca de Jerez"
+actividades:
+  - t: "Free tour por Cádiz"
+    u: "https://www.civitatis.com/es/cadiz/free-tour-cadiz/"
+  - t: "Excursión a Vejer y Medina Sidonia"
+    u: "https://www.civitatis.com/es/cadiz/excursion-vejer-medina-sidonia/"
+  - t: "Paseo en catamarán por la bahía de Cádiz"
+    u: "https://www.civitatis.com/es/cadiz/paseo-catamaran-bahia-cadiz/"
 faqTitulo: "Dudas sobre las zambombas de Jerez"
 faq:
   - q: "¿Cuándo son las zambombas de Jerez en 2026?"

@@ -12,6 +12,16 @@ tags:
   - Spots
   - Comunidad de Madrid
 wide: true
+actividadesTitulo: "Reserva actividades en Madrid"
+actividades:
+  - t: "Free tour por Madrid"
+    u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
+  - t: "Visita guiada al Palacio Real"
+    u: "https://www.civitatis.com/es/madrid/visita-guiada-palacio-real/"
+  - t: "Entrada al Museo del Prado"
+    u: "https://www.civitatis.com/es/madrid/entrada-museo-prado/"
+  - t: "Excursión a Toledo y Segovia"
+    u: "https://www.civitatis.com/es/madrid/excursion-toledo-segovia/"
 faqTitulo: "Dudas sobre Madrid"
 faq:
   - q: "¿Desde cuándo es Madrid la capital de España?"

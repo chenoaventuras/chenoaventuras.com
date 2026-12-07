@@ -15,6 +15,14 @@ tags:
   - Actividades
   - Murcia
 wide: true
+actividadesTitulo: "Planes cerca de Murcia para estas Navidades"
+actividades:
+  - t: "Free tour por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
+  - t: "Entrada a la Muralla, Museo, Foro y Teatro Romano de Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/entrada-muralla-museo-foro-teatro-romano/"
+  - t: "Paseo en barco por la bahía de Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
 faqTitulo: "Dudas sobre la Navidad en Murcia"
 faq:
   - q: "¿Cuándo se encendieron las luces de Navidad de Murcia en 2026?"
