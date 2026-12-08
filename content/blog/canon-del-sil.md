@@ -2,6 +2,7 @@
 title: 'Cañón del Sil: catamarán, miradores y viñedos imposibles en la Ribeira Sacra'
 seoTitle: 'Cañón del Sil: catamarán, miradores y qué ver en la Ribeira Sacra'
 date: 2026-10-10T08:00:00.000Z
+updated: 2026-12-08
 lugar: 'Cañón del Sil'
 lat: 42.406
 lng: -7.665
@@ -27,6 +28,14 @@ faq:
     a: "En la Ribeira Sacra, entre las provincias de Ourense y Lugo, a unos 30-45 minutos de Ourense ciudad y de Monforte de Lemos."
   - q: "¿Es buen plan el Cañón del Sil con niños?"
     a: "Sí: el paseo en catamarán es tranquilo y los miradores tienen acceso fácil en coche."
+  - q: "¿Desde qué embarcaderos salen los catamaranes del Cañón del Sil?"
+    a: "Los principales son Ponte do Sil (Doade, Monforte de Lemos, operado por la Diputación de Lugo), Santo Estevo (Nogueira de Ramuín), A Abeleda (Castro Caldelas) y Os Chancís (Sober). Cada uno tiene operadores y precios distintos."
+  - q: "¿Cuánto dura el paseo en catamarán por el Cañón del Sil?"
+    a: "Depende del embarcadero: unos 60 minutos desde Os Chancís, 1 hora y 15 minutos desde Santo Estevo, 1 hora y 30 desde A Abeleda y unas 2 horas desde Ponte do Sil, que llega hasta el monasterio de Santa Cristina de Ribas de Sil."
+  - q: "¿A qué hora salen los catamaranes de Santo Estevo?"
+    a: "Según una fuente, las salidas principales son a las 12:00 y a las 16:30 (16:00 en invierno), con otras a las 10:30, 13:30, 15:00 y 18:00. Los horarios dependen de la temporada y los billetes de ciertas horas se agotan días antes en temporada alta."
+  - q: "¿Cuándo operan los catamaranes del Sil?"
+    a: "Según una fuente, el de Ponte do Sil funciona desde mediados de marzo hasta octubre. En invierno, desde A Abeleda hay salidas de viernes a domingo y festivos a las 11:00. Confirma siempre con cada operador."
 actividades:
   - t: "Paseo en barco por los cañones del Sil (Castro Caldelas)"
     u: "https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/"
@@ -91,6 +100,11 @@ La mejor forma de verlo es desde dos sitios: **desde el río, en catamarán**, y
 <li><span><strong>Vilouxe</strong> · cerca de Parada de Sil: se deja el coche a la entrada del pueblo, junto a la capilla, y se camina unos 800 m</span><b>paseo corto</b></li>
 <li><span><strong>Pena do Castelo</strong> · en el lado de Sober (Lugo), a unos 400 m de altura, con pasarela</span><b>otra orilla</b></li>
 </ul><p>Los Balcones de Madrid deben su nombre a las mujeres que se asomaban a despedir a los hombres que emigraban; Madrid, claro, no se ve desde allí. Ve a última hora de la tarde, cuando la luz entra en el cañón.</p></div>
+
+<div class="guide__head"><span class="eyebrow">Catamarán</span><h2>Embarcaderos, precios y duración del paseo</h2></div>
+<p>El paseo en catamarán se puede hacer desde <strong>cuatro embarcaderos</strong>, con precios y duración distintos. Las fuentes no coinciden del todo, así que lo siguiente es orientativo:</p>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Ponte do Sil (Doade, Monforte de Lemos):</strong> lo opera la Diputación de Lugo; según su web, <strong>9 € el adulto</strong>, con tarifas reducidas para niños de 4 a 12 años, mayores de 65 y carnet joven. Dura unas <strong>2 horas</strong> y llega hasta el monasterio de Santa Cristina de Ribas de Sil. Según una fuente, funciona de mediados de marzo a octubre.</li><li><strong>Santo Estevo:</strong> varias empresas; una da <strong>12 € adultos</strong> (18-65 años), 6 € de 5 a 17 años, 3 € los menores de 5 y 10 € los mayores de 65, con unas <strong>1 h 15 min</strong> de travesía. Según una fuente, salidas principales a las 12:00 y 16:30 (16:00 en invierno), con otras a las 10:30, 13:30, 15:00 y 18:00.</li><li><strong>A Abeleda (Castro Caldelas):</strong> unos <strong>13 € adultos</strong> y 1 h 30 min; en invierno, salidas a las 11:00 de viernes a domingo y festivos.</li><li><strong>Os Chancís (Sober):</strong> una empresa cobra <strong>20 € por persona</strong> por 60 minutos, con salidas a las 13:00 de marzo a octubre y alquiler privado del barco.</li></ul>
+<p>El acceso principal es por la <strong>N-120</strong>, con salida hacia Os Peares o Monforte de Lemos. En temporada alta los billetes de ciertas horas <strong>se agotan días antes</strong>: reserva con antelación.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Cañón del Sil</h2></div>
 <div class="guide__howto"><p>Desde <strong>Ourense</strong>, unos 30-45 minutos en coche hacia Nogueira de Ramuín (Santo Estevo) o Parada de Sil. Desde <strong>Lugo</strong> se llega por Monforte de Lemos y Sober.</p><p>Las carreteras son estrechas y con muchas curvas: tómatelo con calma y para en cada mirador.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Mosteiro+de+Santo+Estevo+de+Ribas+de+Sil" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Santo Estevo en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://www.google.com/maps/dir/?api=1&destination=Balcones+de+Madrid+Parada+de+Sil" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Balcones de Madrid</a></div></div>

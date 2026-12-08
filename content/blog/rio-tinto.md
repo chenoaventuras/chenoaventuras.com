@@ -3,6 +3,7 @@ title: 'Río Tinto: el río rojo de Huelva que parece Marte'
 seoTitle: 'Río Tinto: mapa, tren minero y qué ver en Minas de Riotinto'
 seoDescription: 'Río Tinto (Huelva), el río rojo que la NASA estudia para buscar vida en Marte: cómo visitarlo, el tren minero, Corta Atalaya y Peña de Hierro.'
 date: 2026-10-10T11:00:00.000Z
+updated: 2026-12-08
 lugar: 'Río Tinto'
 lat: 37.6955
 lng: -6.5927
@@ -27,6 +28,14 @@ faq:
     a: "No es recomendable: el agua es muy ácida y tiene metales."
   - q: "¿Dónde ver el Río Tinto?"
     a: "En la comarca de Riotinto (Huelva): desde el Tren Minero que sale de Minas de Riotinto, en la Corta Atalaya o en Peña de Hierro, cerca de Nerva."
+  - q: "¿Cuánto cuesta el Parque Minero de Riotinto?"
+    a: "Según la página de entradas del parque, el pase con Museo Minero, Casa 21, Ferrocarril, Peña de Hierro y Corta Atalaya cuesta 26 € adultos y 22 € reducida, con 3 € para bebés. Otras guías dan entre 27 y 30 € por el pase completo; el tren solo ronda los 11 € para adultos según Turismo en Huelva. Confirma los precios actuales en la web del parque."
+  - q: "¿Qué horario tiene el Museo Minero de Riotinto?"
+    a: "El mapa oficial, con más de dos años, indica de 10:30 a 15:00 y de 16:00 a 19:00 todos los días, con el museo cerrado de 15:00 a 16:00. Los horarios cambian: consúltalos en la web del parque."
+  - q: "¿A qué hora salen el tren minero y la visita a Peña de Hierro?"
+    a: "Según las fuentes, el tren sale a las 13:00 entre semana y a las 13:30 y 16:30 los fines de semana, y la visita a la mina de Peña de Hierro tiene salidas a las 11:00, 14:30, 16:00 y 18:30. Si combinas ambas hay que dejar al menos dos horas entre el inicio de cada actividad. Las fuentes no coinciden en la longitud del trayecto del tren (12 o 22 km)."
+  - q: "¿Qué es el Tren de la Luna de Riotinto?"
+    a: "Un paseo en tren por la noche en fines de semana cercanos a la luna llena en verano, de aforo limitado y con entradas solo en la web del parque. Una fuente cita el 3 y 4 de julio y el 28 y 29 de agosto de 2026."
 comer:
   - n: "La Fábrica"
     r: 4.5
@@ -71,6 +80,10 @@ Te cuento por qué es así y cómo verlo de cerca 👇
 </ol>
 
 <div class="guide__howto"><h3>El Museo Minero</h3><p>En <strong>Minas de Riotinto</strong> está el Museo Minero, con una reconstrucción de una mina romana y el vagón del maharajá, un lujoso vagón de tren de época. Es el punto de partida del Parque Minero.</p></div>
+
+<div class="guide__head"><span class="eyebrow">Visita</span><h2>Entradas y horarios del Parque Minero de Riotinto</h2></div>
+<p>Según la <strong>página de entradas del parque</strong>, el pase que reúne <strong>Museo Minero, Casa 21, Ferrocarril, Peña de Hierro y Corta Atalaya</strong> cuesta <strong>26 € los adultos y 22 € la tarifa reducida</strong> (3 € para bebés); otras guías hablan de 27 a 30 €, y el <strong>tren solo</strong> ronda los 11 € para adultos. Los precios cambian: confírmalos en la web del parque, que además es la única forma de reservar plaza en actividades con aforo limitado.</p>
+<p>Los horarios varían según la fuente. El mapa oficial, de hace más de dos años, da el <strong>Museo Minero de 10:30 a 15:00 y de 16:00 a 19:00</strong> (cerrado de 15:00 a 16:00); una página sitúa las salidas de <strong>Peña de Hierro</strong> a las 11:00, 14:30, 16:00 y 18:30, y otra las del <strong>tren</strong> a las 13:00 entre semana y a las 13:30 y 16:30 los fines de semana. Si combinas el tren con Peña de Hierro, deja <strong>al menos dos horas</strong> entre el inicio de cada actividad. Una guía recomienda empezar por el museo, seguir con Peña de Hierro y terminar con el tren. En verano, los fines de semana cercanos a luna llena hay un <strong>Tren de la Luna</strong> nocturno de aforo limitado (según una fuente, el 3 y 4 de julio y el 28 y 29 de agosto de 2026).</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Río Tinto</h2></div>
 <div class="guide__howto"><p>Desde <strong>Huelva</strong> o <strong>Sevilla</strong> hay algo más de 1 hora en coche hasta <strong>Minas de Riotinto</strong> (por la A-461 desde la A-66 o la N-435).</p><p>Las actividades del Parque Minero (tren, Corta Atalaya, Peña de Hierro) se reservan con antelación.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Parque%20Minero%20de%20Riotinto" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
