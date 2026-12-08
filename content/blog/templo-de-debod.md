@@ -1,7 +1,7 @@
 ---
 title: 'Templo de Debod: un templo egipcio de verdad en Madrid'
-seoTitle: 'Templo de Debod: precio de la entrada (gratis), horario y atardecer'
-seoDescription: 'Templo de Debod (Madrid): horario del interior 2026, entrada gratuita y cómo reservar, cuándo ver el atardecer y por qué hay un templo egipcio en Madrid.'
+seoTitle: 'Templo de Debod: entrada gratis, horario 2026 y cómo reservar'
+seoDescription: 'Templo de Debod (Madrid): entrada gratuita, horario del interior en 2026, cómo reservar y la mejor hora para ver el atardecer.'
 date: 2026-10-10T10:10:00.000Z
 lugar: 'Templo de Debod'
 lat: 40.424
@@ -54,7 +54,7 @@ comer:
     t: "Restaurante italiano"
     d: "C. del Espíritu Santo, 16"
 comerFecha: "octubre de 2026"
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 Tiene más de **2.000 años**, viene de las orillas del **Nilo** y está en pleno centro de **Madrid**. El **Templo de Debod** es un templo egipcio auténtico, piedra a piedra, y su atardecer es uno de los más famosos de la ciudad.
 

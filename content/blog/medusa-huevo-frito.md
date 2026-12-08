@@ -1,10 +1,10 @@
 ---
 title: 'Medusa huevo frito: ¿pica o es peligrosa? Guía completa'
-seoDescription: 'La medusa huevo frito (Cotylorhiza tuberculata) casi no pica y no es peligrosa. Por qué es amarilla, cuánto mide (30-40 cm) y qué hacer si te roza.'
-seoTitle: 'Medusa huevo frito: ¿pica? Peligrosidad, nombre y tamaño'
+seoDescription: '¿Pica la medusa huevo frito? Casi no pica y no es peligrosa. Mide 30-40 cm, por qué es amarilla, dónde se ve y qué hacer si te roza.'
+seoTitle: 'Medusa huevo frito: ¿pica? Qué hacer si te roza y si es peligrosa'
 date: 2026-09-16T18:46:23.000Z
 destino: cabo-de-palos
-updated: 2026-12-07
+updated: 2026-12-08
 lugar: 'Cabo de Palos'
 lat: 37.6313
 lng: -0.6948
