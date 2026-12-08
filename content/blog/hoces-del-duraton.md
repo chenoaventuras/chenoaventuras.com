@@ -97,6 +97,9 @@ A una hora y media de Madrid, es uno de los paisajes más bestias del centro de 
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/lagunas-de-villafafila.html">Lagunas de Villafáfila: gansos y aves invernantes</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Consulta sendas abiertas y restricciones temporales en la Casa del Parque de las Hoces del Río Duratón, en Sepúlveda. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cuchillada_de_San_Frutos.jpg" target="_blank" rel="noopener">Marlene VD (derivado: Rabanus Flavus)</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3AMeandroDelDurat%C3%B3nCercaDeSanMiguelDeBernuy-rectangular.jpg" target="_blank" rel="noopener">Rowanwindwhistler</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3A20240606_155524_DSCN0788_Buitres_leonados_en_su_refugio_de_la_Hoz_del_Durat%C3%B3n.jpg" target="_blank" rel="noopener">Juan Arrago</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3APiragua_en_el_pantano.jpg" target="_blank" rel="noopener">Amanita Muscaria 2020</a> (CC BY-SA 4.0).</p>

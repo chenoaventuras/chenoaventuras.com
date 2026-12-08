@@ -69,6 +69,9 @@ Y el monte existe: está al otro lado del Duero, y cada año la ciudad celebra *
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/laguna-negra-de-urbion.html">la Laguna Negra de Urbión</a></div>
+
 <div class="guide__cta"><h2>¿Te atreves con más lugares de miedo?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Consulta el programa del Festival de las Ánimas y los horarios de San Juan de Duero en la web del Ayuntamiento de Soria. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AErmita_de_San_Saturio%2C_Soria%2C_Espa%C3%B1a%2C_2017-05-26%2C_DD_34.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AEl_monte_de_las_%C3%A1nimas_y_San_Juan_de_Duero.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AClaustro_de_San_Juan_de_Duero._Arcos_t%C3%BAmidos.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASoria_-_Antiguo_Monasterio_de_San_Polo_2.JPG" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3APaseo_del_Duero_a_la_sombra_-_panoramio.jpg" target="_blank" rel="noopener">Wamba Wambez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AErmita_de_San_Saturio%2C_Soria%2C_Espa%C3%B1a%2C_2017-05-26%2C_DD_32.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0).</p>

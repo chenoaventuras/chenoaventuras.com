@@ -67,6 +67,9 @@ Te cuento cómo subir, horarios y qué ver 👇
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/candelario-que-ver.html">Candelario: batipuertas y regaderas</a> · <a href="/blog/san-martin-del-castanar-que-ver.html">San Martín del Castañar</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en diciembre de 2026 en fuentes locales y turísticas. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Altitud y horarios según Turismo de Castilla y León y guías locales; las cifras varían entre fuentes. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Santuario_de_Nuestra_Se%C3%B1ora_de_la_Pe%C3%B1a_de_Francia.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Plaza_del_Santuario_de_Nuestra_Se%C3%B1ora_de_la_Pe%C3%B1a_de_Francia.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Capilla_de_San_Andr%C3%A9s,_Santuario_de_Nuestra_Se%C3%B1ora_de_la_Pe%C3%B1a_de_Francia.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Santuario_de_Nuestra_Se%C3%B1ora_de_la_Pe%C3%B1a_de_Francia_02.JPG" target="_blank" rel="noopener">Superchilum</a> (CC BY-SA 3.0 es)</p>

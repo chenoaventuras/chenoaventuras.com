@@ -86,6 +86,9 @@ Te dejo los **horarios**, las fechas y cómo organizar la ruta 👇
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/casa-museo-raton-perez.html">la Casa Museo del Ratón Pérez</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de la Comunidad de Madrid y el Ayuntamiento recogidos por Madrid es Noticia (4 de diciembre de 2026) y aquímadriZ. Los horarios pueden cambiar: consúltalos en las webs oficiales. Fotos de otras ediciones, de las guías de Madrid y del Palacio Real en este blog.</p>

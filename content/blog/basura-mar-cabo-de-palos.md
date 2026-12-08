@@ -68,3 +68,7 @@ La próxima vez que hagas snorkel en Cabo de Palos —o en cualquier otra cala�
 <!--faq-->
 
 Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) si quieres ver más de estas inmersiones (y de estos hallazgos, para bien y para mal), y date una vuelta por el blog para descubrir más rincones del Mediterráneo que merece la pena cuidar.
+
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/pecio-naranjito-cabo-de-palos.html">el pecio del Naranjito</a></div>
+

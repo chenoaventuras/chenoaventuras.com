@@ -91,6 +91,9 @@ Te cuento qué ver, desde el pórtico que conserva sus colores medievales hasta 
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/cascada-de-gujuli.html">la Cascada de Gujuli (Goiuri)</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Consulta horarios de visitas al pórtico y a las bodegas en la Oficina de Turismo de Laguardia. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ATorre_Abacial_%28Laguardia-%C3%81lava%29.jpg" target="_blank" rel="noopener">JnCrlsMG</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALaguardia%2C_%C3%81lava..jpg" target="_blank" rel="noopener">Pabernosmatao</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASanta_Mar%C3%ADa_de_los_Reyes%2C_Laguardia_%28%C3%81lava%29.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACity_walls_of_Laguardia_%281%29.jpg" target="_blank" rel="noopener">Krzysztof Golik</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALaguardia_-_Carralogro%C3%B1o_aintzira.jpg" target="_blank" rel="noopener">Ondare Lagunak</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALaguardia_-_Dolmen_El_Sotillo_01.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALooking_out_from_Laguardia%2C_Spain_-_panoramio.jpg" target="_blank" rel="noopener">Tim Tregenza</a> (CC BY-SA 3.0).</p>

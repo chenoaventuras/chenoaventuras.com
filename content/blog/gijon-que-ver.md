@@ -79,6 +79,9 @@ Una escultura de **500 toneladas** frente al mar, un barrio de pescadores sobre 
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/pueblos-mas-bonitos-de-asturias.html">los pueblos más bonitos de Asturias</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos gratuitos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Elogio_del_Horizonte,_Gij%C3%B3n_2021A.jpg" target="_blank" rel="noopener">Fernando</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n-Elogio_del_Horizonte_2.jpg" target="_blank" rel="noopener">Valencian</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Cimadevilla_3.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Cimadevilla_2.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Playa_de_San_Lorenzo_Gij%C3%B3n.jpg" target="_blank" rel="noopener">MorMarta</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Playa_de_San_Lorenzo_en_Gij%C3%B3n_2.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Laboral_Ciudad_de_la_Cultura_(ex_Universidad_Laboral)_02.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>

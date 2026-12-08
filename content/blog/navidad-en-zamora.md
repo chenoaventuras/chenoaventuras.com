@@ -75,6 +75,9 @@ Te cuento los horarios, qué ver y cómo combinar la Navidad con el románico de
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/lagunas-de-villafafila.html">Lagunas de Villafáfila: gansos y aves invernantes</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de ZamoraNews (23 de noviembre de 2026, actualizado el 26) y de COPE Zamora. Fechas y horarios pueden cambiar: consúltalos en la web del Ayuntamiento. Las fotos son las de la guía de qué ver en Zamora (con sus créditos en ese post).</p>

@@ -103,6 +103,9 @@ Te cuento su historia y cómo visitarlo (también por dentro) 👇
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/miradores-de-madrid.html">los mejores miradores de Madrid</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Consulta el horario del interior en la web del Ayuntamiento de Madrid. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ATemplo_de_Debod%2C_Madrid%2C_Espa%C3%B1a%2C_2023-01-03%2C_DD_89-91_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATemplo_de_Debod_-_Madrid_02.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATemplo_de_Debod_de_noche_-_Madrid_07.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AInterior_view_on_relief%2C_Templo_de_Debod%2C_Madrid.jpg" target="_blank" rel="noopener">Gryffindor</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File%3ATemplo_de_Debod_-_07.jpg" target="_blank" rel="noopener">Carlos Delgado</a> (CC BY-SA 3.0).</p>

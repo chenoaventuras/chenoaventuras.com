@@ -89,6 +89,9 @@ Te cuento dónde está cada uno y su historia 👇
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/alba-de-tormes-que-ver.html">Alba de Tormes: la tumba de Santa Teresa</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026.  Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AThe_astronaut_in_the_Salamanca_cathedral_-_El_astronauta_en_la_catedral_de_Salamanca.jpg" target="_blank" rel="noopener">Fernando Prada Sanroman</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File%3AAstronauta_Salamanca-Catedral.jpg" target="_blank" rel="noopener">Tamorlan</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3APuerta_de_Ramos_de_la_Catedral_Nueva_de_Salamanca_02.JPG" target="_blank" rel="noopener">Joseolgon</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ARanita_fachada-Universidad.JPG" target="_blank" rel="noopener">Tamorlan</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASalamanca_-_Universidad%2C_Escuelas_Mayores%2C_fachada_09.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>

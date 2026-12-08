@@ -71,6 +71,9 @@ Te cuento qué ver, los horarios del convento y cómo llegar 👇
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/candelario-que-ver.html">Candelario: batipuertas y regaderas</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en diciembre de 2026 en las webs del monasterio de las Carmelitas de Alba de Tormes, de Turismo de Castilla y León y de fuentes locales. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Alba_de_Tormes_(28744982662).jpg" target="_blank" rel="noopener">Frayle from Salamanca, España</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File:Fachada_principal_de_la_Bas%C3%ADlica_de_Santa_Teresa_de_Jes%C3%BAs_(8015699061).jpg" target="_blank" rel="noopener">Jorge González from Prague, Czech Republic</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_del_homenaje_Alba_de_Tormes.JPG" target="_blank" rel="noopener">Alicia Rodríguez Vicente</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Alba_de_Tormes_-_014_(31039638900).jpg" target="_blank" rel="noopener">Luis Rogelio HM</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:20060706-Alba_de_Tormes.jpg" target="_blank" rel="noopener">Luidger</a> (CC BY-SA 3.0)</p>

@@ -90,6 +90,9 @@ Te dejo lo que necesitas saber, con fechas y horarios 👇
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/cala-salada-ibiza.html">Cala Salada y Cala Saladeta</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del programa municipal del Ajuntament d'Eivissa publicado el 28 de noviembre de 2026 (recogido por La Voz de Ibiza). Puede haber cambios: consúltalo en eivissa.es. Fotos de Wikimedia Commons; créditos en <a href="/blog/dalt-vila-ibiza.html">Dalt Vila</a>.</p>

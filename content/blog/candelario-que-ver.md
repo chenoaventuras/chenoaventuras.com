@@ -68,6 +68,9 @@ Te cuento qué ver, qué son las batipuertas y cómo llegar 👇
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/alba-de-tormes-que-ver.html">Alba de Tormes: la tumba de Santa Teresa</a> · <a href="/blog/san-martin-del-castanar-que-ver.html">San Martín del Castañar</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en diciembre de 2026 en fuentes locales y turísticas. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Candelario_-_Casas_01.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Candelario_Batipuerta_02.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Candelario_-_Regadera_01.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Candelario_-_Fuente_de_Perales_01.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0)</p>

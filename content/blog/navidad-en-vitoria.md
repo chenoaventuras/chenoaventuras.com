@@ -66,6 +66,9 @@ Te dejo horarios, precios y qué ver 👇
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/cascada-de-gujuli.html">la Cascada de Gujuli (Goiuri)</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información de <a href="https://www.gasteizhoy.com/navidad-arbol-vitoria/" target="_blank" rel="noopener">Gasteiz Hoy</a> (encendido, 26 de noviembre de 2026) y <a href="https://www.gasteizhoy.com/horarios-y-precio-de-la-noria-de-la-virgen-blanca-navidad-2026/" target="_blank" rel="noopener">Gasteiz Hoy</a> (horarios y precios de la noria y el carrusel, 28 de noviembre). El mercado navideño, el Olentzero y la Cabalgata aún no tienen datos de 2026: los añadiré cuando se publiquen. Fotos de Wikimedia Commons de la Navidad 2025-2026: <a href="https://commons.wikimedia.org/wiki/User:Zarateman" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>

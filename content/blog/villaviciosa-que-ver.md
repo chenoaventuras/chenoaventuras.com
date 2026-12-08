@@ -81,6 +81,9 @@ Te cuento qué ver, cómo organizarlo y qué probar 👇
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/pueblos-mas-bonitos-de-asturias.html">los pueblos más bonitos de Asturias</a> · <a href="/blog/valdedios-que-ver.html">Valdediós: el monasterio cisterciense</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Playa_de_Rodiles.jpg" target="_blank" rel="noopener">Adolfobrigido</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Playa_de_Rodiles_,_Villaviciosa._-_panoramio.jpg" target="_blank" rel="noopener">McBodes</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Villaviciosa_-_Santa_Mar%C3%ADa_de_la_Oliva_01.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Villaviciosa_-_Santa_Mar%C3%ADa_de_la_Oliva_07.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:F%C3%A1brica_de_Sidra_El_Gaitero_en_Villaviciosa,_Asturias,_en_agosto_de_2012_02.jpg" target="_blank" rel="noopener">Ecemaml</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Monte_Rodiles,_Villaviciosa.JPG" target="_blank" rel="noopener">Ecemaml</a> (CC BY-SA 3.0).</p>

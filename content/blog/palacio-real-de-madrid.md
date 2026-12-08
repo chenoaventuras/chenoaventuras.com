@@ -84,6 +84,9 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué no te puedes perd
 
 <!--faq-->
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/miradores-de-madrid.html">los mejores miradores de Madrid</a> · <a href="/blog/monasterio-san-placido-madrid.html">el Monasterio de San Plácido</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en noviembre de 2026 en la web de Patrimonio Nacional. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_-_13.jpg" target="_blank" rel="noopener">Carlos Delgado</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid._Escalera_principal.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Sal%C3%B3n_del_Trono._Palacio_Real_de_Madrid.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Real_Armer%C3%ADa_de_Madrid_02.jpg" target="_blank" rel="noopener">Joseolgon</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Madrid_May_2014-35a.jpg" target="_blank" rel="noopener">Alvesgaspar</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Campo_del_Moro_(Madrid)_04.jpg" target="_blank" rel="noopener">Bjaglin</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Palacio_Real,_Madrid,_Espa%C3%B1a,_2014-12-27,_DD_09.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0).</p>
