@@ -1,11 +1,13 @@
 ---
 title: 'Illán de Vacas: el pueblo más pequeño de España'
 seoTitle: 'Illán de Vacas: el pueblo con menos habitantes de España'
+seoDescription: 'Illán de Vacas (Toledo) es el municipio con menos habitantes de España. Cuántos vecinos tiene según el INE, por qué sigue siendo municipio, qué ver y cómo llegar desde Talavera y Madrid.'
 date: 2026-10-10T08:50:00.000Z
+updated: 2026-12-08
 lugar: 'Illán de Vacas'
 lat: 39.9694
 lng: -4.5575
-excerpt: 'Illán de Vacas (Toledo) es el municipio con menos habitantes de España: apenas 8 vecinos censados. Historia, qué ver y cómo llegar a este pueblo de Toledo.'
+excerpt: 'Illán de Vacas (Toledo) es el municipio con menos habitantes de España: apenas unos pocos vecinos censados (entre 1 y 3 según el INE). Historia, qué ver y cómo llegar a este pueblo de Toledo.'
 cover: /assets/img/blog/illan-de-vacas/portada.webp
 tags:
   - Pueblos
@@ -13,7 +15,7 @@ tags:
 wide: true
 faq:
   - q: "¿Cuál es el pueblo más pequeño de España?"
-    a: "Por habitantes, Illán de Vacas (Toledo), con 8 vecinos censados en 2025 según el INE."
+    a: "Por habitantes, Illán de Vacas (Toledo). El INE lo ha contado con entre 1 y 3 vecinos censados en los últimos años, según la fuente y la fecha; el alcalde ha hablado de unos 7 u 8 personas que viven de hecho. Otros núcleos tienen menos gente, pero no son municipios y por eso no entran en el ranking."
   - q: "¿Dónde está Illán de Vacas?"
     a: "En la provincia de Toledo, a 23 km de Talavera de la Reina y 88 km de Madrid."
   - q: "¿Qué ver en Illán de Vacas?"
@@ -43,21 +45,21 @@ actividades:
   - t: "Entrada a Puy du Fou España + El Sueño de Toledo"
     u: "https://www.civitatis.com/es/toledo/entrada-puy-fou-sueno-toledo/"
 ---
-Tiene ayuntamiento, alcalde, iglesia y fiestas... y **8 vecinos**. **Illán de Vacas**, en Toledo, es el **municipio con menos habitantes de España** según el INE.
+Tiene ayuntamiento, alcalde, iglesia y fiestas... y **muy pocos vecinos**. **Illán de Vacas**, en Toledo, es el **municipio con menos habitantes de España**: el INE lo ha contado con entre **1 y 3** censados en los últimos años (las cifras cambian de un año a otro y de una fuente a otra).
 
 Te cuento cómo ha llegado a esto y qué te vas a encontrar si vas 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🏘️</b><span>El pueblo más pequeño</span></div><div><b>👥</b><span>8 vecinos</span></div><div><b>🗳️</b><span>Elecciones en miniatura</span></div><div><b>⛪</b><span>Iglesia</span></div><div><b>🪦</b><span>Cementerio</span></div></div>
+<div class="etiles"><div><b>🏘️</b><span>El pueblo más pequeño</span></div><div><b>👥</b><span>Muy pocos vecinos</span></div><div><b>🗳️</b><span>Elecciones en miniatura</span></div><div><b>⛪</b><span>Iglesia</span></div><div><b>🪦</b><span>Cementerio</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Illán de Vacas</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la comarca de <strong>Torrijos (Toledo)</strong>, a 23 km de <strong>Talavera de la Reina</strong> y 46 de Toledo.</p></div>
-<div class="guide__tip"><h3>👥 Vecinos</h3><p><strong>8 habitantes</strong> censados (INE, 2025).</p></div>
+<div class="guide__tip"><h3>👥 Vecinos</h3><p><strong>Entre 1 y 3 censados</strong> según el INE (varía por año y fuente). El alcalde ha hablado de unos 7-8 vecinos reales. Consulta la cifra actual en el INE.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Se recorre en <strong>15 minutos</strong>. Es una parada curiosa de camino a Talavera.</p></div>
 </div>
 
-<div class="guide__head"><span class="eyebrow">La historia</span><h2>De pueblo con estación de tren a 8 vecinos</h2></div>
+<div class="guide__head"><span class="eyebrow">La historia</span><h2>De pueblo con estación de tren a un puñado de vecinos</h2></div>
 <p>Illán de Vacas aparece en los documentos desde <strong>1210</strong>. En el siglo XVII tenía 37 familias y llegó a tener <strong>estación de tren</strong> desde 1876, desde la que se mandaban grano y vino. Con el éxodo rural del siglo XX la gente se fue marchando, la estación cerró y se derribó en los años 90.</p><p>Hoy es un pueblo de unas pocas casas en mitad del campo, pero sigue siendo <strong>municipio</strong>: tiene su ayuntamiento y sus elecciones, con un censo que cabe en una mesa.</p><div class="guide__legend"><h3>🗳️ Elecciones en miniatura</h3><p>En cada elección municipal, Illán de Vacas sale en las noticias: se decide con un puñado de votos. Uno de sus alcaldes, Julián Renilla, estuvo en el cargo casi 24 años.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Illán de Vacas</h2></div>
