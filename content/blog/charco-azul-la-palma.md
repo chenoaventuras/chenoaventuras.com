@@ -13,6 +13,14 @@ tags:
   - Spots
   - Canarias
 wide: true
+actividadesTitulo: 'Planes en La Palma'
+actividades:
+  - t: "Free tour por Santa Cruz de La Palma"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/free-tour-santa-cruz-palma/"
+  - t: "Excursión al volcán Tajogaite"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-volcan-tajogaite/"
+  - t: "Excursión al Roque de los Muchachos y Caldera de Taburiente"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-roque-muchachos-caldera-taburiente/"
 faqTitulo: "Dudas sobre el Charco Azul"
 faq:
   - q: "¿Dónde está el Charco Azul?"
@@ -71,6 +79,8 @@ Te cuento cómo llegar, cuándo bañarte con seguridad y qué ver por los alrede
 <div class="guide__howto"><p><strong>En coche:</strong> desde Santa Cruz de La Palma, por la <strong>LP-1</strong> hacia el norte hasta San Andrés y Sauces (unos 35-40 minutos), y de ahí hacia la costa, siguiendo los carteles del Charco Azul. Hay aparcamiento cerca.</p><p><strong>A pie:</strong> desde el aparcamiento, unos cinco minutos por un camino cuidado hasta las piscinas.</p><p><strong>Combínalo:</strong> con el <a href="/blog/bosque-de-los-tilos.html">Bosque de Los Tilos</a>, a unos minutos tierra adentro, para un día completo en San Andrés y Sauces.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Charco%20Azul%2C%20San%20Andr%C3%A9s%20y%20Sauces%2C%20La%20Palma" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>Más planes de la isla en <a href="/blog/que-hacer-en-la-palma.html">qué hacer en La Palma</a>, junto al cercano <a href="/blog/bosque-de-los-tilos.html">Bosque de Los Tilos</a> y la <a href="/blog/playa-de-nogales-la-palma.html">playa de Nogales</a>.</p>
+
+<!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Revisa el mar</b> antes de ir: si hay oleaje, déjalo para otro día.</li><li><b>Escarpines:</b> la roca volcánica resbala y corta.</li><li><b>Sin comida ni alcohol</b> dentro del recinto, como indican las normas.</li><li><b>Hazlo temprano:</b> hay menos gente y mejor luz.</li><li><b>Lleva agua:</b> tendrás que ir al pueblo para comer o beber.</li></ul></div>
 

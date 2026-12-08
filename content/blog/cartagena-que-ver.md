@@ -12,6 +12,16 @@ tags:
   - Spots
   - Región de Murcia
 wide: true
+actividadesTitulo: 'Planes en Cartagena'
+actividades:
+  - t: "Free tour por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
+  - t: "Entrada a la Muralla, Museo, Foro y Teatro Romano"
+    u: "https://www.civitatis.com/es/cartagena/entrada-muralla-museo-foro-teatro-romano/"
+  - t: "Paseo en barco por la bahía de Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
+  - t: "Entrada al Museo Refugio de la Guerra Civil"
+    u: "https://www.civitatis.com/es/cartagena/entrada-museo-refugio-guerra-civil/"
 faqTitulo: "Dudas sobre Cartagena"
 faq:
   - q: "¿Quién fundó Cartagena?"
@@ -71,6 +81,8 @@ Un **teatro romano** que apareció bajo las casas, una **muralla púnica** que h
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En tren o autobús:</strong> hay conexiones con Murcia y otras ciudades; la estación queda a pocos minutos del centro histórico.</p><p><strong>En coche:</strong> deja el coche en un parking y recorre el casco histórico a pie, porque tiene calles peatonales y cuestas.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cartagena" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
+<!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cartagena en un día</h2><ul><li><b>Mañana</b>: Teatro Romano y Muralla Púnica con la entrada combinada.</li><li><b>Mediodía</b>: Museo del Foro Romano Molinete y comida en el centro.</li><li><b>Tarde</b>: Parque de la Cornisa y Castillo de la Concepción.</li><li><b>Atardecer</b>: Paseo por el puerto.</li><li><b>Si tienes más tiempo</b>: ARQVA y la Batería de Castillitos.</li></ul></div>
 
