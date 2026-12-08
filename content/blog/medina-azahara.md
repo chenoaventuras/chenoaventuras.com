@@ -2,6 +2,7 @@
 title: 'Medina Azahara: la ciudad perdida de los califas de Córdoba'
 seoTitle: 'Medina Azahara: entradas, autobús lanzadera y qué ver'
 date: 2026-10-10T10:20:00.000Z
+updated: 2026-12-08
 lugar: 'Medina Azahara'
 lat: 37.8877
 lng: -4.8673
@@ -22,6 +23,14 @@ faq:
     a: "Los lunes."
   - q: "¿Cómo llegar a Medina Azahara desde Córdoba?"
     a: "Está a unos 8 km de Córdoba. En coche no se llega hasta la puerta: se aparca en el museo y desde allí sube un autobús lanzadera."
+  - q: "¿Cuánto cuesta el autobús de Córdoba a Medina Azahara?"
+    a: "Las fuentes dan entre 9 y 10 € ida y vuelta para adultos, con medio precio para niños de 5 a 12 años. La lanzadera desde el centro de visitantes al yacimiento cuesta entre 2,50 € y 3 € ida y vuelta según la fuente. Confirma los precios actuales."
+  - q: "¿A qué hora sale el autobús a Medina Azahara?"
+    a: "Según un operador, hay salidas a las 10:00 y a las 10:45, con regresos a las 13:30 y 14:15. Otras fuentes dan 2 salidas al día de martes a domingo, así que consulta la oficina de turismo."
+  - q: "¿Qué horario tiene Medina Azahara?"
+    a: "Según una fuente, de octubre a marzo abre de martes a domingo de 9:00 a 18:00, y de abril a septiembre hasta las 21:00. Los lunes suele estar cerrado. Las guías consultadas no son oficiales: confirma en la web del conjunto."
+  - q: "¿Es obligatoria la lanzadera de Medina Azahara?"
+    a: "Sí: el yacimiento está a unos 2 km del museo y la zona de parking y no se permite la entrada a vehículos particulares."
 actividades:
   - t: "Visita guiada por Medina Azahara"
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-medina-azahara/"
@@ -73,6 +82,10 @@ Te cuento su historia y cómo organizar la visita (ojo, que no se llega en coche
 
 
 <!--actividades-->
+
+<div class="guide__head"><span class="eyebrow">Autobús</span><h2>Autobús desde Córdoba, lanzadera y horarios</h2></div>
+<p>La <strong>entrada es gratuita para ciudadanos de la UE</strong> y, según varias guías, de 1,50 € para el resto. Lo que se paga es el transporte. El <strong>autobús desde Córdoba</strong> cuesta entre <strong>9 y 10 € ida y vuelta</strong> (medio precio para niños de 5 a 12 años), con salidas, según un operador, a las <strong>10:00 y 10:45</strong> y regresos a las 13:30 y 14:15; otras fuentes hablan de dos salidas al día de martes a domingo, así que confírmalo en la oficina de turismo. Una guía indica que hay que reservar el día anterior si vas con el bus desde el centro o en visita guiada.</p>
+<p>Una vez en el Centro de Visitantes, la <strong>lanzadera es obligatoria</strong>: el yacimiento está a unos 2 km y no se permite la entrada a vehículos particulares. Cuesta unos <strong>2,50-3 € ida y vuelta</strong> según la fuente. El horario del conjunto, según una guía, es de <strong>martes a domingo de 9:00 a 18:00 de octubre a marzo</strong> y hasta las 21:00 de abril a septiembre, con los lunes cerrados. Las guías consultadas no son oficiales, por lo que conviene confirmar horarios y reservas antes de ir.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Medina Azahara</h2></div>
 <div class="guide__howto"><p>Desde <strong>Córdoba</strong> sale un <strong>autobús turístico</strong> hasta el Centro de Visitantes. Si vas en coche, aparcas en el Centro de Visitantes y desde allí subes al yacimiento en el <strong>autobús lanzadera</strong>: no se puede llegar en coche hasta las ruinas.</p><p>Desde el centro de Córdoba son unos 20 minutos.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Centro%20de%20Visitantes%20Medina%20Azahara" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
