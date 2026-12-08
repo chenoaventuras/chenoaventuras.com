@@ -3,6 +3,7 @@ title: 'Playa de Cuevas del Mar (Nueva, Llanes): cómo llegar, mareas y qué ver
 seoTitle: 'Playa de Cuevas del Mar: cómo llegar y mareas (Llanes)'
 seoDescription: 'Cómo llegar a la playa de Cuevas del Mar (Llanes, Asturias), cuándo ir según la marea para ver sus cuevas y arcos de roca y qué ver cerca.'
 date: 2026-10-24T10:00:00.000Z
+updated: 2026-12-08
 lugar: 'Playa de Cuevas del Mar'
 lat: 43.443
 lng: -4.936
@@ -32,6 +33,14 @@ faq:
     a: "Por las cavidades que el oleaje talló en los acantilados."
   - q: "¿Qué ver cerca?"
     a: "Llanes, Torimbia y los bufones de Pría."
+  - q: "¿Dónde se aparca para ir a la playa de Cuevas del Mar?"
+    a: "Hay un aparcamiento junto a la playa de unas 100 plazas según las guías consultadas. Se llena pronto en verano (a veces antes de las 11:00 o las 12:00), así que conviene llegar a primera hora o a última de la tarde. Las fuentes no coinciden en si es gratuito o cuesta unos 2,5 €, y aparcar en el borde de la carretera de acceso puede conllevar multa."
+  - q: "¿Cómo se llega a Cuevas del Mar desde Llanes?"
+    a: "En coche, desde Llanes por la N-634 hasta Nueva y después las indicaciones hacia la playa; según una guía, el último tramo pasa por una cueva natural. No hay autobús directo hasta la playa. Desde la estación de tren de Nueva, según una guía, hay unos 2 km a pie."
+  - q: "¿Cuándo es mejor ir a Cuevas del Mar?"
+    a: "Con marea baja: es cuando se ven las cuevas y los arcos y, según algunas guías, a veces se puede pasar a una cala cercana. Con marea alta la playa casi desaparece. Consulta la tabla de mareas antes de ir."
+  - q: "¿Tiene servicios la playa de Cuevas del Mar?"
+    a: "En verano hay socorrismo y duchas según las guías. Según una de ellas no tiene acceso adaptado para personas con movilidad reducida."
 guia: /assets/guias/guia-asturias-chenoaventuras.pdf
 guiaTitulo: 'Guía Asturias en PDF'
 ---
@@ -67,6 +76,10 @@ Te cuento cómo llegar, cómo cambia con la marea y qué ver cerca 👇
 <div class="guide__head"><span class="eyebrow">Más datos</span><h2>Una playa tallada por el mar</h2></div>
 <p>El nombre de <strong>Cuevas del Mar</strong> viene de lo que se ve: el oleaje ha ido excavando durante miles de años las paredes de caliza hasta dejar <strong>cuevas, túneles y rocas perforadas</strong>, un paisaje <strong>kárstico</strong> típico del oriente de Asturias. La playa, de unos 125 metros, está en la desembocadura de un pequeño río junto al pueblo de Nueva, y forma parte del <strong>Paisaje Protegido de la Costa Oriental de Asturias</strong>.</p>
 <p>Es una de las playas más fotografiadas de Llanes y muy concurrida en verano, así que conviene ir temprano. Además de bañarse, es un sitio donde se practica buceo y escalada en los acantilados.</p>
+
+<div class="guide__head"><span class="eyebrow">Aparcar</span><h2>Dónde aparcar y a qué hora ir</h2></div>
+<p>El problema de Cuevas del Mar no es llegar, sino <strong>aparcar</strong>. El aparcamiento junto a la playa tiene <strong>unas 100 plazas</strong> y en verano se llena pronto, a veces antes de las 11:00 o las 12:00. Lo más práctico es ir <strong>a primera hora de la mañana o a última de la tarde</strong>, y si coincide con marea baja, mejor. Las guías no coinciden en el precio (hay quien lo da gratuito y quien habla de unos 2,5 €), así que lleva suelto por si acaso. Aparcar en el borde de la carretera de acceso puede acabar en multa.</p>
+<p>Desde <strong>Llanes</strong> se llega por la N-634 hasta <strong>Nueva</strong> y de ahí a la playa. No hay autobús directo. Si vienes en tren, la estación de Nueva queda a unos 2 km a pie según una de las guías. En temporada alta hay <strong>socorrismo y duchas</strong>; no hay acceso adaptado según una de las fuentes.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> por la A-8 hasta Nueva (Llanes) y las indicaciones a la playa.</p><p><strong>Sin coche:</strong> el transporte público es limitado; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa+de+Cuevas+del+Mar" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

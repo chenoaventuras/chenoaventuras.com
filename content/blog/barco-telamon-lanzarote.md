@@ -1,7 +1,9 @@
 ---
 title: 'Barco Telamon: el barco fantasma de Lanzarote'
 seoTitle: 'Barco Telamon (Temple Hall): el barco encallado de Lanzarote'
+seoDescription: 'El Telamon, el barco encallado de Lanzarote desde 1981: su historia (antes Temple Hall), dónde está en Las Caletas, cómo verlo y qué se sabe de su desguace.'
 date: 2026-10-10T09:00:00.000Z
+updated: 2026-12-08
 lugar: 'Barco Telamon, Costa Teguise'
 lat: 28.9758
 lng: -13.5226
@@ -23,6 +25,12 @@ faq:
     a: "No, es peligroso y no está permitido."
   - q: "¿Cómo llegar al barco Telamon?"
     a: "Ve a la costa de Las Caletas, entre Arrecife y Costa Teguise. Desde la Avenida de los Corales lo ves desde la orilla."
+  - q: "¿Van a retirar el barco Telamon?"
+    a: "Lanzarote.com informa de que el Ministerio de Defensa y la Autoridad Portuaria de Las Palmas autorizaron la retirada en noviembre de 2021 porque el casco se había vuelto inseguro, con trabajos de desmantelamiento por partes. No he encontrado una fecha cerrada de retirada completa, y prensa de 2025 todavía lo describe varado, así que confirma su estado antes de ir."
+  - q: "¿Qué llevaba el Telamon cuando encalló?"
+    a: "Según Lanzarote.com, troncos de madera que iban de San Pedro (Costa de Marfil) a Tesalónica (Grecia). Medía unos 139,6 metros y había recalado en Canarias para repostar, pero no llegó al puerto de Los Mármoles."
+  - q: "¿Dónde aparco para ver el Telamon?"
+    a: "Según las guías, junto a la entrada del Puerto de Los Mármoles, a pocos metros, hay un paseo peatonal y ciclista desde donde se ve. También se puede llegar andando por la costa desde Costa Teguise (un visitante tardó alrededor de una hora)."
 actividades:
   - t: "Excursión a La Graciosa + paseo en velero"
     u: "https://www.civitatis.com/es/orzola/excursion-isla-graciosa/"
@@ -73,6 +81,10 @@ Te cuento su historia y dónde hacer la mejor foto del «barco fantasma» 👇
 
 
 <!--actividades-->
+
+<div class="guide__head"><span class="eyebrow">Hoy</span><h2>¿Sigue allí el Telamon? Lo que se sabe del desguace</h2></div>
+<p>El Telamon fue durante años una de las imágenes más conocidas de Lanzarote, pero el casco se fue deteriorando y la gente se jugaba la vida para hacerse una foto encima. Por eso, en <strong>noviembre de 2021</strong>, el Ministerio de Defensa decidió desmantelarlo y retirarlo, según <strong>Lanzarote.com</strong>, que indica que Defensa y la Autoridad Portuaria de Las Palmas autorizaron la retirada y que los trabajos consistían en desmontar y sacar piezas del barco. No hay una fecha cerrada de retirada completa en las fuentes que he podido consultar, y alguna noticia de 2025 lo sigue describiendo varado. <strong>Antes de ir, comprueba qué queda a la vista</strong>.</p>
+<p>La zona exacta, según la web oficial de turismo de la isla, es <strong>Las Caletas (Arrecife)</strong>, frente a los depósitos de combustible de DISA y entre el puerto de Los Mármoles y la refinería de Endesa, en una pequeña playa de arena negra entre Arrecife y Costa Teguise. Las guías recomiendan aparcar en la entrada del puerto de Los Mármoles y mirar desde el paseo, <strong>sin bañarte ni acercarte al casco</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Telamon</h2></div>
 <div class="guide__howto"><p>Desde <strong>Arrecife</strong>, unos 10 minutos en coche hacia Costa Teguise. Aparca en la zona de Las Caletas o en la Avenida de los Corales.</p><p>Se ve desde el paseo y las rocas de la costa.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Barco%20Telamon%2C%20Costa%20Teguise%2C%20Lanzarote" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

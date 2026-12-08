@@ -3,6 +3,7 @@ title: 'Qué ver en Cehegín: el casco histórico de los cien escudos y Begastri
 seoTitle: 'Qué ver en Cehegín: casco antiguo, Begastri y Ferrero 2026'
 seoDescription: 'Qué ver en Cehegín (Murcia), candidato a pueblo Ferrero Rocher 2026: su casco antiguo con más de cien escudos, la iglesia de la Magdalena, el Museo Arqueológico, Begastri y el Santuario de la Virgen de las Maravillas.'
 date: 2026-11-23T17:00:00.000Z
+updated: 2026-12-08
 lugar: 'Cehegín'
 lat: 38.0925
 lng: -1.7986
@@ -33,6 +34,12 @@ faq:
     a: "En coche por la autovía del Noroeste (RM-15) desde Murcia. Está junto a Caravaca de la Cruz, a pocos kilómetros."
   - q: "¿Cehegín es candidato a pueblo Ferrero Rocher 2026?"
     a: "Sí, representa a la Región de Murcia entre los 17 pueblos que siguen en el concurso de la Navidad de Ferrero Rocher."
+  - q: "¿Es gratis el Museo Arqueológico de Cehegín?"
+    a: "Según las guías consultadas, la entrada es gratuita. Está en el antiguo ayuntamiento y el Palacio de los Fajardo y reúne fósiles y restos íberos y romanos, sobre todo de Begastri."
+  - q: "¿Qué horario tiene el Museo Arqueológico de Cehegín?"
+    a: "La web de turismo de la Región de Murcia da de lunes a viernes de 09:00 a 14:30, sábados de 11:00 a 14:00 y de 17:00 a 19:00 y domingos de 11:00 a 14:00. Otra guía indica de 10:30 a 13:30 todos los días, así que confírmalo con el Ayuntamiento o la oficina de turismo."
+  - q: "¿Qué edificios ver en el casco histórico de Cehegín?"
+    a: "El casco está declarado conjunto histórico-artístico (1982). Destacan el Palacio de Villar de Felices, la Casa de Jaspe (hoy ayuntamiento), la Casa del Conde de Campillos y la iglesia de la Magdalena, que preside la plaza del Castillo junto al Palacio de los Fajardo."
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
 guiaTitulo: 'Guía Murcia en PDF'
 ---
@@ -62,6 +69,10 @@ Te cuento qué ver, sus fiestas y cómo llegar 👇
 <!--actividades-->
 
 <div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Cehegín representa a la <strong>Región de Murcia</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+
+<div class="guide__head"><span class="eyebrow">Paseo</span><h2>El casco histórico y el Museo Arqueológico</h2></div>
+<p>El casco antiguo de Cehegín fue declarado <strong>conjunto histórico-artístico en 1982</strong> y mezcla arquitectura popular de los siglos XII al XIX. Entre sus edificios destacan el <strong>Palacio de Villar de Felices</strong>, la <strong>Casa de Jaspe</strong> (hoy ayuntamiento) y la <strong>Casa del Conde de Campillos</strong>. El punto de partida habitual es la <strong>iglesia de la Magdalena</strong>, que fue parroquia mayor de la villa en tiempos de la Orden de Santiago y preside la plaza del Castillo, junto al <strong>Palacio de los Fajardo</strong>.</p>
+<p>El <strong>Museo Arqueológico Municipal</strong> ocupa el antiguo ayuntamiento y el Palacio de los Fajardo; reúne fósiles y restos íberos y romanos, sobre todo de <strong>Begastri</strong>, y según las guías la entrada es <strong>gratuita</strong>. Los horarios difieren entre fuentes (la web oficial de turismo de la Región de Murcia da de lunes a viernes de 09:00 a 14:30, sábados de 11:00 a 14:00 y de 17:00 a 19:00 y domingos de 11:00 a 14:00), así que confírmalos antes de ir.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: el casco es de cuestas.</li><li><b>Busca los escudos</b> en las fachadas: hay más de cien.</li><li><b>En septiembre</b> (del 8 al 14) son las fiestas de la Virgen de las Maravillas, cuyo santuario está en el pueblo.</li><li><b>Ve en fin de semana</b> para visitar Begastri.</li><li><b>Combínalo con</b> <a href="/blog/caravaca-de-la-cruz.html">Caravaca de la Cruz</a> o el <a href="/blog/rafting-canon-de-almadenes.html">Cañón de Almadenes</a>.</li></ul></div>
 

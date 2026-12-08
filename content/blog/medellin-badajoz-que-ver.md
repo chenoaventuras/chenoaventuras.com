@@ -3,6 +3,7 @@ title: 'Medellín (Badajoz): un teatro romano a los pies de un castillo junto al
 seoTitle: 'Qué ver en Medellín (Badajoz): teatro romano y castillo'
 seoDescription: 'Qué ver en Medellín, en Badajoz: el teatro romano de Metellinum, excavado entre 2007 y 2011 y premiado por Europa Nostra, el castillo medieval sobre el cerro, el puente del siglo XVII sobre el Guadiana y la estatua de Hernán Cortés.'
 date: 2026-11-19T15:00:00.000Z
+updated: 2026-12-08
 lugar: 'Medellín'
 provincia: 'Badajoz'
 lat: 38.9667
@@ -32,6 +33,14 @@ faq:
     a: "Nació aquí. En la plaza que lleva su nombre hay una estatua suya, y allí está también la oficina de turismo."
   - q: "¿Cuánto cuesta visitar el teatro?"
     a: "La entrada es barata, de pocos euros, y cierra los lunes. Los precios y horarios cambian: confírmalos en la oficina de turismo de Medellín antes de ir."
+  - q: "¿Qué horario tiene el teatro romano y el castillo de Medellín?"
+    a: "Las fuentes no coinciden: una indica de martes a domingo de 10:00 a 14:00 y de 16:00 a 19:00 y otra de 09:30 a 13:30 y de 18:30 a 21:00. Lo más repetido es que cierra los lunes y que el horario de verano cambia. Confírmalo con la oficina de turismo (plaza de Hernán Cortés, 33; teléfono 924 822 914)."
+  - q: "¿Cuánto cuesta la entrada al teatro romano de Medellín?"
+    a: "Las guías dan entre 2 y 5 euros por la entrada general (algunas incluyen el castillo). Los menores de 6 años, los vecinos de Medellín y los grupos escolares de infantil y primaria suelen entrar gratis. Confirma el precio actual en la oficina de turismo."
+  - q: "¿Hay visitas guiadas en Medellín?"
+    a: "Según una fuente, se hacen visitas guiadas al teatro romano con un informador turístico a las 11:00, 12:00, 17:00 y 18:00, de unos 30 minutos, durante las cuales la taquilla permanece cerrada. Los horarios pueden variar."
+  - q: "¿Cuánto se tarda en ver Medellín?"
+    a: "Entre dos y tres horas para el teatro, el castillo y el entorno, según una guía de viajes."
 guia: /assets/guias/guia-badajoz-chenoaventuras.pdf
 guiaTitulo: 'Guía Badajoz en PDF'
 ---
@@ -57,6 +66,10 @@ Te cuento qué ver 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/medellin-badajoz-que-ver/puente.webp" alt="Vista aérea del río Guadiana con el puente viejo de Medellín" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El puente sobre el Guadiana</h3><p>Un puente de piedra del <strong>siglo XVII</strong>, de la época de Felipe IV, con una lápida que lo recuerda.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/medellin-badajoz-que-ver/vistas.webp" alt="El cerro del castillo de Medellín y el pueblo junto al río" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El pueblo y la vega</h3><p>Casas blancas a los pies del cerro y el río al lado. En la plaza está la <strong>estatua de Hernán Cortés</strong>, que nació aquí.</p></div></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">Visita</span><h2>Horario, entradas y visitas guiadas</h2></div>
+<p>En Medellín los datos prácticos <strong>cambian según la fuente</strong>, y por eso conviene confirmarlos en la <strong>oficina de turismo (plaza de Hernán Cortés, 33; 924 822 914)</strong>. Lo que se repite en las guías consultadas: el teatro romano <strong>cierra los lunes</strong>; hay dos tramos, mañana y tarde, y el de verano puede ser distinto del de invierno (unas guías dan de 10:00 a 14:00 y de 16:00 a 19:00 y otras de 09:30 a 13:30 y de 18:30 a 21:00). La entrada general se mueve <strong>entre 2 y 5 euros</strong> según la fuente, y los menores de 6 años, los vecinos y los grupos escolares de infantil y primaria suelen entrar gratis.</p>
+<p>Hay <strong>visitas guiadas al teatro</strong> con un informador turístico (según una fuente, a las 11:00, 12:00, 17:00 y 18:00; duran unos 30 minutos y la taquilla cierra durante ese tiempo). Para ver el teatro, subir al castillo y recorrer el entorno calcula <strong>entre dos y tres horas</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Medellín</h2></div>
 <div class="guide__howto"><p>En coche, a unos <strong>40 minutos de Mérida</strong> y unos 10 de Don Benito. Desde Badajoz, alrededor de una hora y cuarto por la A-5 y la EX-206. Se aparca en el pueblo.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=38.9667,-5.9578" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

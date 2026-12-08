@@ -3,6 +3,7 @@ title: 'Molina de Aragón: el castillo gigante de Guadalajara y su puente viejo 
 seoTitle: 'Qué ver en Molina de Aragón: castillo, puente y visitas'
 seoDescription: 'Qué ver en Molina de Aragón (Guadalajara): uno de los castillos más grandes de España, con doble recinto y la torre de Aragón, el puente viejo sobre el río Gallo y el casco histórico. Visitas, cómo llegar y planes cerca.'
 date: 2026-11-19T18:00:00.000Z
+updated: 2026-12-08
 lugar: 'Molina de Aragón'
 provincia: 'Guadalajara'
 lat: 40.8455
@@ -32,6 +33,14 @@ faq:
     a: "Una torre de planta pentagonal, separada del castillo y unida a él por murallas. La que se ve hoy fue reconstruida en el siglo XIX."
   - q: "¿Cuánto se tarda en llegar desde Madrid?"
     a: "Unas dos horas y cuarto en coche, por la A-2 y la carretera de Alcolea del Pinar."
+  - q: "¿Cuánto cuesta entrar al castillo de Molina de Aragón?"
+    a: "Las cifras de las guías no coinciden: una de 2026 da 5 € la visita libre y 7 € la guiada (reducida de 4 € y 6 €, y gratis para menores de 7 años), y otra habla de 7 € el castillo y 5 € la torre. También se citan entradas combinadas con el castillo, la torre y el museo por unos 10 € (9 € reducida). Confirma el precio en la oficina de turismo."
+  - q: "¿Qué horario tiene el castillo de Molina de Aragón?"
+    a: "Según una guía, de lunes a jueves de 10:00 a 14:00, viernes y sábado también de 16:00 a 17:30 y los domingos de 10:00 a 13:30. Otras fuentes remiten a llamar al Museo Comarcal (949 83 11 02), porque el horario cambia con la temporada. Las visitas guiadas las organiza la oficina de turismo (una fuente da las 11:30 y las 16:00)."
+  - q: "¿Qué hay en la Torre de Aragón?"
+    a: "Es la parte más alta del conjunto y alberga el Museo del Castillo; desde su azotea hay una panorámica de 360 grados de la comarca."
+  - q: "¿Qué más se puede ver en Molina de Aragón?"
+    a: "El Museo Comarcal, en el antiguo convento de San Francisco; la iglesia de Santa Clara, del siglo XIII, con portada románica de influencia francesa; la iglesia de San Pedro y el yacimiento del Prao de los Judíos, cerca de la fortaleza."
 guia: /assets/guias/guia-guadalajara-chenoaventuras.pdf
 guiaTitulo: 'Guía Guadalajara en PDF'
 ---
@@ -59,6 +68,10 @@ Te cuento qué ver 👇
 </ol>
 
 <div class="guide__legend"><h3>🗺️ El Señorío de Molina</h3><p>Durante siglos, Molina fue la capital de un <strong>señorío</strong> con mucha independencia, en la frontera entre Castilla y Aragón. Por eso tiene un castillo tan grande y tanta historia.</p></div>
+
+<div class="guide__head"><span class="eyebrow">Visita</span><h2>Precios, horarios y qué incluye la visita</h2></div>
+<p>Los precios del castillo <strong>no coinciden entre guías</strong>, así que confírmalos antes de ir con la oficina de turismo o el Museo Comarcal (949 83 11 02). Lo que dicen las más recientes: una da <strong>5 € la visita libre y 7 € la guiada</strong> (reducida de 4 € y 6 €, y <strong>gratis los menores de 7 años</strong>); otra habla de 7 € el castillo y 5 € la <strong>Torre de Aragón</strong>, y se citan <strong>entradas combinadas</strong> con castillo, torre y museo por unos 10 €. Las visitas guiadas las organiza la oficina de turismo (según una fuente, a las 11:30 y a las 16:00). En horarios, una guía da de lunes a jueves de 10:00 a 14:00, viernes y sábado también de 16:00 a 17:30 y domingo de 10:00 a 13:30; en invierno hay menos pases.</p>
+<p>La <strong>Torre de Aragón</strong>, la parte más alta, alberga el <strong>Museo del Castillo</strong> y una azotea con panorámica de 360 grados. En el pueblo, completa con el <strong>Museo Comarcal</strong> (antiguo convento de San Francisco), la <strong>iglesia de Santa Clara</strong> (siglo XIII, portada románica de influencia francesa), la de <strong>San Pedro</strong> y el yacimiento del <strong>Prao de los Judíos</strong>, junto a la fortaleza.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Molina de Aragón</h2></div>
 <div class="guide__howto"><p>En coche, a unas <strong>dos horas y cuarto de Madrid</strong> por la A-2. Desde <strong>Teruel</strong> o <strong>Albarracín</strong>, alrededor de una hora y media. Hay aparcamiento junto al casco histórico.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=40.8455,-1.8885" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
