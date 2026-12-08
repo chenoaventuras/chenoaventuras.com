@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Madrid 2026: luces, Cortylandia, mercados y Mágicas Navidades'
-seoTitle: 'Navidad en Madrid 2026: luces, horarios de Cortylandia y mercados'
-seoDescription: 'Navidad en Madrid 2026: luces desde el 21 de noviembre, Cortylandia, Plaza Mayor, belenes, Circo Price, Naturaleza Encendida, pistas de hielo y fechas clave.'
+seoTitle: 'Navidad en Madrid 2026: luces, Cortylandia hasta el 5 de enero y mercados'
+seoDescription: 'Navidad en Madrid 2026: luces desde el 21 de noviembre, Cortylandia (20 nov-5 ene, gratis), Plaza Mayor, belenes, Circo Price, Naturaleza Encendida y pistas de hielo.'
 date: 2026-11-02T12:00:00.000Z
 evento: true
 lugar: 'Navidad en Madrid'
@@ -46,7 +46,7 @@ faq:
     a: "El martes 5 de enero de 2027 a las 18:00. Sale de la plaza de San Juan de la Cruz y baja por la Castellana y Recoletos hasta la plaza de Cibeles."
 guia: /assets/guias/guia-navidad-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Navidad en Madrid 2026 en PDF'
-updated: 2026-11-29
+updated: 2026-12-08
 ---
 Madrid en Navidad tiene **más de 14 millones de bombillas**, muñecos que cantan en la fachada de unos grandes almacenes, un mercado de belenes en la Plaza Mayor y, a media hora en tren, un parque donde **Papá Noel vuela cada noche**.
 

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Sevilla 2026: luces, mapping de San Francisco y Feria del Belén'
-seoTitle: 'Navidad en Sevilla 2026: luces, horarios del mapping y belenes'
-seoDescription: 'Navidad en Sevilla 2026: encendido de luces el 27 de noviembre, horario, mapping de la plaza de San Francisco, belén gigante de la Avenida de Roma, Feria del Belén y pista de hielo.'
+seoTitle: 'Mapping Sevilla 2026: horarios de los pases, luces y belenes'
+seoDescription: 'Navidad en Sevilla 2026: 6 pases diarios del mapping de San Francisco (18:30-22:15), luces del 27 de noviembre al 5 de enero, belén gigante, Feria del Belén y pista de hielo.'
 date: 2026-11-21T19:00:00.000Z
 evento: true
 lugar: 'Navidad en Sevilla'
