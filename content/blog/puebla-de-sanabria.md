@@ -3,6 +3,7 @@ title: 'Lago de Sanabria y Puebla de Sanabria: qué ver y qué hacer'
 seoTitle: 'Lago de Sanabria y Puebla de Sanabria: qué ver y playas'
 seoDescription: 'Qué ver en Puebla de Sanabria y el Lago de Sanabria en un día: el castillo, el casco antiguo, las playas del lago, rutas y la leyenda de Valverde de Lucerna.'
 date: 2026-10-10T08:00:00.000Z
+updated: 2026-12-08
 lugar: 'Lago de Sanabria'
 lat: 42.12
 lng: -6.72
@@ -30,6 +31,12 @@ faq:
     a: "Una leyenda que cuenta que bajo el lago hay un pueblo hundido cuyas campanas se oyen la noche de San Juan. Inspiró a Unamuno en «San Manuel Bueno, mártir»."
   - q: "¿Cómo llegar al Lago de Sanabria?"
     a: "Desde Puebla de Sanabria (Zamora) son unos 15 km por carretera, 15-20 minutos en coche."
+  - q: "¿Qué horario tiene el castillo de Puebla de Sanabria?"
+    a: "Las guías dan horarios distintos: una indica todos los días de 11:00 a 14:00 y de 17:00 a 21:00 en verano; otras, de 11:00 a 14:00 y de 16:00 a 20:00. Confírmalo en la Oficina de Turismo, que está dentro del castillo."
+  - q: "¿Cuánto cuesta entrar al castillo de Puebla de Sanabria?"
+    a: "Una guía reciente da 4 € (3 € reducida), con la entrada conjunta al Museo de Gigantes y la Escuela Micológica por el mismo precio. Otra habla de 3 €. El patio de armas se puede ver gratis. Calcula unos 40 minutos y sube a la torre del homenaje por las vistas."
+  - q: "¿Se puede entrar en la iglesia de Santa María del Azogue?"
+    a: "Una guía indica viernes y sábados de 10:00 a 13:00 y de 17:00 a 20:00 y domingos solo por la mañana, y que permanece cerrada del 10 de diciembre al 22 de marzo, así que en invierno puede estar cerrada. Confírmalo en la oficina de turismo."
 comer:
   - n: "Restaurante la Terraza"
     r: 4.5
@@ -69,6 +76,10 @@ Te cuento qué ver, dónde bañarte y qué rutas hacer 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/puebla-de-sanabria/pueblo.webp" alt="Vista de Puebla de Sanabria con su castillo" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Puebla de Sanabria</h3><p>Un pueblo medieval de piedra y pizarra en lo alto de un cerro, con el castillo de los Condes de Benavente.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/puebla-de-sanabria/plaza.webp" alt="Plaza Mayor de Puebla de Sanabria" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Su casco histórico</h3><p>Calles empedradas, casas blasonadas y balcones de madera. Sube hasta la plaza Mayor y el castillo.</p></div></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">Visita</span><h2>Castillo e iglesia: horarios y precios</h2></div>
+<p>El <strong>castillo de los Condes de Benavente</strong> aloja la <strong>Oficina de Turismo</strong>, y desde la torre del homenaje hay vistas de toda la comarca. Las guías dan <strong>horarios distintos</strong> (una indica de 11:00 a 14:00 y de 17:00 a 21:00 en verano; otras, de 11:00 a 14:00 y de 16:00 a 20:00), así que confírmalo en la oficina. La entrada ronda los <strong>3-4 €</strong> (una guía reciente da 4 €, 3 € reducida, con entrada conjunta al Museo de Gigantes y la Escuela Micológica); el <strong>patio de armas se visita gratis</strong>. Calcula unos 40 minutos.</p>
+<p>La <strong>iglesia de Santa María del Azogue</strong> tiene horario limitado: según una guía, viernes y sábados de 10:00 a 13:00 y de 17:00 a 20:00 y domingos por la mañana, <strong>y permanece cerrada del 10 de diciembre al 22 de marzo</strong>, así que ahora mismo puede estar cerrada. Lo más bonito del pueblo es recorrer sus calles empedradas con casas de piedra y escudos hasta la zona alta, con la Plaza Mayor, las iglesias y el castillo.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Sanabria</h2></div>
 <div class="guide__howto"><p>Puebla de Sanabria está junto a la autovía <strong>A-52</strong>, a algo más de una hora de Zamora y a unas tres horas de Madrid. Muy cerca está la estación de <strong>alta velocidad Sanabria AV</strong>, en la línea Madrid-Galicia.</p><p>Del pueblo al lago hay unos 15 km por carretera. En verano los aparcamientos de las playas se llenan: ve pronto.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Lago+de+Sanabria" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Lago de Sanabria en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://www.google.com/maps/dir/?api=1&destination=Puebla+de+Sanabria" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Puebla de Sanabria</a></div></div>

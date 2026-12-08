@@ -1,7 +1,7 @@
 ---
 title: 'Barco Telamon: el barco fantasma de Lanzarote'
 seoTitle: 'Barco Telamon (Temple Hall): el barco encallado de Lanzarote'
-seoDescription: 'El Telamon, el barco encallado de Lanzarote desde 1981: su historia (antes Temple Hall), dónde está en Las Caletas, cómo verlo y qué se sabe de su desguace.'
+seoDescription: 'El Telamon, el barco encallado de Lanzarote desde 1981: su historia (antes Temple Hall), dónde está en Las Caletas, cómo verlo y por qué sigue allí en 2026.'
 date: 2026-10-10T09:00:00.000Z
 updated: 2026-12-08
 lugar: 'Barco Telamon, Costa Teguise'
@@ -25,8 +25,8 @@ faq:
     a: "No, es peligroso y no está permitido."
   - q: "¿Cómo llegar al barco Telamon?"
     a: "Ve a la costa de Las Caletas, entre Arrecife y Costa Teguise. Desde la Avenida de los Corales lo ves desde la orilla."
-  - q: "¿Van a retirar el barco Telamon?"
-    a: "Lanzarote.com informa de que el Ministerio de Defensa y la Autoridad Portuaria de Las Palmas autorizaron la retirada en noviembre de 2021 porque el casco se había vuelto inseguro, con trabajos de desmantelamiento por partes. No he encontrado una fecha cerrada de retirada completa, y prensa de 2025 todavía lo describe varado, así que confirma su estado antes de ir."
+  - q: "¿Sigue el barco Telamon en Lanzarote?"
+    a: "Sí, en diciembre de 2026 sigue varado frente a Las Caletas, entre Arrecife y Costa Teguise. Desde 2021 hay autorización para retirarlo porque el casco es inseguro, pero la retirada completa no se ha hecho y no hay fecha cerrada. Mira siempre desde la orilla y no te acerques al casco."
   - q: "¿Qué llevaba el Telamon cuando encalló?"
     a: "Según Lanzarote.com, troncos de madera que iban de San Pedro (Costa de Marfil) a Tesalónica (Grecia). Medía unos 139,6 metros y había recalado en Canarias para repostar, pero no llegó al puerto de Los Mármoles."
   - q: "¿Dónde aparco para ver el Telamon?"
@@ -82,8 +82,8 @@ Te cuento su historia y dónde hacer la mejor foto del «barco fantasma» 👇
 
 <!--actividades-->
 
-<div class="guide__head"><span class="eyebrow">Hoy</span><h2>¿Sigue allí el Telamon? Lo que se sabe del desguace</h2></div>
-<p>El Telamon fue durante años una de las imágenes más conocidas de Lanzarote, pero el casco se fue deteriorando y la gente se jugaba la vida para hacerse una foto encima. Por eso, en <strong>noviembre de 2021</strong>, el Ministerio de Defensa decidió desmantelarlo y retirarlo, según <strong>Lanzarote.com</strong>, que indica que Defensa y la Autoridad Portuaria de Las Palmas autorizaron la retirada y que los trabajos consistían en desmontar y sacar piezas del barco. No hay una fecha cerrada de retirada completa en las fuentes que he podido consultar, y alguna noticia de 2025 lo sigue describiendo varado. <strong>Antes de ir, comprueba qué queda a la vista</strong>.</p>
+<div class="guide__head"><span class="eyebrow">Hoy</span><h2>¿Sigue allí el Telamon? Sí: en diciembre de 2026 sigue varado</h2></div>
+<p><strong>El Telamon sigue allí en diciembre de 2026</strong>, varado y muy inclinado frente a Las Caletas, y se puede ver desde la orilla. Es verdad que desde hace años se habla de retirarlo: según <strong>Lanzarote.com</strong>, en <strong>noviembre de 2021</strong> el Ministerio de Defensa decidió desmantelarlo porque el casco se había vuelto inseguro (la gente se jugaba la vida por una foto), y Defensa y la Autoridad Portuaria de Las Palmas autorizaron la retirada. Pero la retirada completa no se ha hecho: <strong>no hay fecha cerrada</strong> y el barco continúa ahí, así que no te dejes engañar por las noticias antiguas. Aun así, conviene mirar antes de ir, porque el casco se deteriora y podría cambiar.</p>
 <p>La zona exacta, según la web oficial de turismo de la isla, es <strong>Las Caletas (Arrecife)</strong>, frente a los depósitos de combustible de DISA y entre el puerto de Los Mármoles y la refinería de Endesa, en una pequeña playa de arena negra entre Arrecife y Costa Teguise. Las guías recomiendan aparcar en la entrada del puerto de Los Mármoles y mirar desde el paseo, <strong>sin bañarte ni acercarte al casco</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Telamon</h2></div>

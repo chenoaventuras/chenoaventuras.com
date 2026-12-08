@@ -2,6 +2,7 @@
 title: 'Reserva de Muniellos: cómo visitar el mayor robledal de España (permiso, rutas y consejos)'
 seoTitle: 'Muniellos: permiso, rutas y cómo visitar la reserva'
 date: 2026-10-24T10:00:00.000Z
+updated: 2026-12-08
 lugar: 'Reserva de Muniellos'
 lat: 43.0356
 lng: -6.6817
@@ -34,6 +35,16 @@ faq:
     a: "Sí, es hábitat del oso pardo, pero es difícil verlos."
   - q: "¿Cuánto mide?"
     a: "Unas 5.970 hectáreas."
+  - q: "¿Cómo se pide el permiso para Muniellos?"
+    a: "Se solicita en la web oficial del Gobierno del Principado de Asturias o por teléfono (012, o 985 279 100 desde fuera de Asturias), indicando nombre, apellidos y DNI de cada miembro del grupo; el responsable debe ser mayor de edad. Una vez confirmada la reserva se imprime el permiso y en la entrada se pide el DNI."
+  - q: "¿Cuándo se abre el plazo para reservar Muniellos?"
+    a: "Según las guías consultadas, el plazo para el año siguiente se abre el 15 de diciembre (para 2027, el 15 de diciembre de 2026). Los fines de semana y los meses buenos se agotan pronto. Confírmalo en la web del Principado. Además hay que confirmar la reserva entre 23 y 15 días antes, o se anula."
+  - q: "¿Cuántos kilómetros tiene la ruta de Muniellos?"
+    a: "Solo se puede hacer una ruta circular de unos 20 km, que se puede completar entera o regresar en cualquier momento. Es de montaña, con tramos de mucho desnivel y sin elementos de sujeción, y se desaconseja para niños o personas sin buena preparación física."
+  - q: "¿Qué hay en el Centro de Interpretación de Muniellos?"
+    a: "Está en Oubacho: tiene una exposición sobre la reserva y un mirador con vistas a Muniellos y a sus vallinas, y es buena parada si no consigues permiso."
+  - q: "¿Se puede ir con perro a Muniellos?"
+    a: "Según una guía reciente, no se admiten mascotas. Las visitas pueden cancelarse por mal tiempo o riesgo de incendio."
 guia: /assets/guias/guia-asturias-chenoaventuras.pdf
 guiaTitulo: 'Guía Asturias en PDF'
 ---
@@ -71,6 +82,12 @@ Te cuento cómo conseguir el permiso, qué ver y cómo prepararte 👇
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Cangas del Narcea:</strong> villa base para la visita.</li><li><strong>Parque Natural de Fuentes del Narcea:</strong> entorno protegido.</li><li><strong>Somiedo:</strong> <a href='/blog/somiedo-que-ver.html'>otro parque</a> con oso pardo.</li><li><strong>Consejo:</strong> Reserva alojamiento en Cangas del Narcea.</li></ul>
+
+<div class="guide__head"><span class="eyebrow">Permiso</span><h2>Cómo conseguir el permiso para Muniellos paso a paso</h2></div>
+<p>El acceso a la Reserva Natural Integral está limitado a <strong>20 personas al día</strong> y hay que reservar con antelación en la <strong>web oficial del Gobierno del Principado de Asturias</strong> (también por teléfono, en el 012 o en el 985 279 100 desde fuera de Asturias). Pides la plaza indicando <strong>nombre, apellidos y DNI</strong> de cada persona; el responsable del grupo tiene que ser mayor de edad. Después hay que <strong>confirmar la reserva entre 23 y 15 días antes</strong>, o se anula, y el día de la visita llevas el permiso impreso y el DNI.</p>
+<p><strong>Ojo con las fechas:</strong> según las guías, el plazo para pedir plaza del año siguiente abre el <strong>15 de diciembre</strong>, así que para visitar en 2027 empieza en estos días. Los fines de semana y los meses de otoño, cuando el bosque está más bonito, se agotan pronto. Confirma el calendario en la web del Principado. Algunas guías dicen que, si quedan plazas libres el mismo día, se puede preguntar en el centro de recepción de Tablizas.</p>
+<p>La visita es una <strong>ruta circular de unos 20 km</strong> desde el centro de recepción de Tablizas (se llega por un camino desde Moal). Es exigente, con tramos de mucho desnivel y sin elementos de seguridad, y no es recomendable con niños ni sin buena condición física. Si no consigues plaza, no te quedas sin nada: el <strong>Centro de Interpretación de Oubacho</strong> tiene exposición y un mirador sobre Muniellos.</p>
+<p>Muniellos es el mayor robledal de España y fue Reserva de la Biosfera de la UNESCO en 2000 (ampliada en 2003 a todo el Parque Natural). Entre 1768 y principios de los años 70 sufrió una fuerte explotación maderera; los edificios del centro de recepción fueron aserradero, oficinas y albergue de los trabajadores. Hoy solo se usa para investigación, programas educativos y visitas autorizadas.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> hasta Cangas del Narcea y de ahí al punto de acceso que figure en tu autorización (<strong>confírmalo</strong>).</p><p><strong>Sin coche:</strong> el transporte público es limitado.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cangas+del+Narcea" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

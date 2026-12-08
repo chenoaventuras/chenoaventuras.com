@@ -2,6 +2,7 @@
 title: 'Castillo de Colomares: el castillo «loco» dedicado a Colón'
 seoTitle: 'Castillo de Colomares: entradas, horario y cómo llegar'
 date: 2026-10-10T11:10:00.000Z
+updated: 2026-12-08
 lugar: 'Castillo de Colomares'
 lat: 36.5932
 lng: -4.5507
@@ -25,6 +26,14 @@ faq:
     a: "Está en una colina de Benalmádena, a unos 20 km de Málaga. Lo más cómodo es ir en coche."
   - q: "¿Cuánto se tarda en visitar el Castillo de Colomares?"
     a: "Unos 45 minutos."
+  - q: "¿Cuánto cuesta la entrada al Castillo de Colomares?"
+    a: "Según las guías más recientes, 3 € los adultos y 2 € los niños y pensionistas; otras más antiguas hablan de 2,50 €. Confírmalo en la web del castillo."
+  - q: "¿Qué horario tiene el Castillo de Colomares?"
+    a: "Varía con la temporada. Según una guía, en verano abre de martes a domingo de 10:00 a 14:00 y de 17:00 a 21:00, y en otoño e invierno de 10:00 a 18:00. En primavera cierra a las 19:00 o a las 20:00 según la fuente. Todas coinciden en que los lunes está cerrado."
+  - q: "¿Cómo llegar al Castillo de Colomares en transporte público?"
+    a: "No hay transporte público hasta la puerta. Según las guías, se puede llegar con el autobús M-121 (parada de Las Mimosas) o en cercanías desde Fuengirola hasta Arroyo de la Miel y enlazar con esa línea. Está en la Finca La Carraca, carretera de la Costa del Sol, y a unos 5 minutos de Benalmádena pueblo."
+  - q: "¿Cuándo se construyó el Castillo de Colomares?"
+    a: "Se levantó entre 1987 y 1994 y está dedicado a la vida y las aventuras de Cristóbal Colón."
 actividades:
   - t: "Benalmádena: tour por el Castillo de Colomares con entrada"
     u: "https://www.getyourguide.es/benalmadena-l429/zamek-colomares-wejscie-i-interpretacja-t470967/"
@@ -72,6 +81,10 @@ Te cuento su historia y cómo visitarlo 👇
 
 
 <!--actividades-->
+
+<div class="guide__head"><span class="eyebrow">Visita</span><h2>Entradas, horario y cómo llegar sin coche</h2></div>
+<p>Las guías más recientes dan la entrada en <strong>3 € los adultos y 2 € los niños y pensionistas</strong> (guías más antiguas hablan de 2,50 €). El <strong>horario cambia con la temporada</strong>: según una guía, en verano abre de martes a domingo de <strong>10:00 a 14:00 y de 17:00 a 21:00</strong>, y en otoño e invierno de <strong>10:00 a 18:00</strong>; en primavera cierra a las 19:00 o a las 20:00 según la fuente. <strong>Los lunes está cerrado</strong>. Confirma siempre el horario antes de ir.</p>
+<p>No hay transporte público hasta la puerta. Las guías proponen el <strong>autobús M-121</strong> (parada de Las Mimosas) o el cercanías desde Fuengirola hasta Arroyo de la Miel, con enlace a esa línea. El castillo está en la <strong>Finca La Carraca</strong>, junto a la carretera de la Costa del Sol, a unos 5 minutos de Benalmádena pueblo. Se construyó entre <strong>1987 y 1994</strong> como homenaje a la vida y las aventuras de Colón.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Castillo de Colomares</h2></div>
 <div class="guide__howto"><p>Desde <strong>Málaga</strong>, por la A-7 hasta Benalmádena y luego hacia Benalmádena Pueblo. El castillo está en la carretera que sube al pueblo, con aparcamiento cerca.</p><p>Desde la costa (Arroyo de la Miel) son 10 minutos en coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Castillo%20Monumento%20Colomares%2C%20Benalm%C3%A1dena" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

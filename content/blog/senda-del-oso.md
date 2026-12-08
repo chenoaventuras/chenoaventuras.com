@@ -3,6 +3,7 @@ title: 'Senda del Oso: ruta en bici o a pie por el antiguo tren minero entre Pro
 seoTitle: 'Senda del Oso (Ruta del Oso, Asturias): tramos y cómo hacerla'
 seoDescription: 'Ruta de la Senda del Oso (Asturias): 25 km por el antiguo tren minero, tramos, túneles, cómo hacerla a pie o en bici y qué ver en Proaza, Teverga y Quirós.'
 date: 2026-10-24T10:00:00.000Z
+updated: 2026-12-08
 lugar: 'Senda del Oso'
 lat: 43.2406
 lng: -6.0125
@@ -32,6 +33,12 @@ faq:
     a: "Más de treinta."
   - q: "¿Dónde empieza?"
     a: "En Tuñón (Santo Adriano)."
+  - q: "¿Cuánto cuesta alquilar una bici en la Senda del Oso?"
+    a: "Según los operadores consultados, desde unos 28 € al día la de adulto, unos 50 € la eléctrica y entre 15 y 28 € la infantil; en 2026 algunos solo alquilan por día completo. La senda en sí es gratuita. Los precios cambian: compáralos antes de reservar."
+  - q: "¿Cuánto se tarda en bici por la Senda del Oso?"
+    a: "El descenso clásico de Entrago a Tuñón (unos 20-22 km, casi todo en suave bajada) se hace en unas 2 horas y media; calcula medio día con paradas. Como las cifras de longitud varían según la fuente, mira el mapa del operador."
+  - q: "¿Dónde se coge la bici para la Senda del Oso?"
+    a: "En Entrago (Teverga) y en Tuñón (Santo Adriano) hay empresas de alquiler. Muchas ofrecen el servicio de recoger la bici en el otro extremo; confírmalo al reservar."
 guia: /assets/guias/guia-asturias-chenoaventuras.pdf
 guiaTitulo: 'Guía Asturias en PDF'
 ---
@@ -69,6 +76,10 @@ Te cuento el trazado, los tramos y cómo organizarla 👇
 <!--cuando-->
 <div class="guide__head"><span class="eyebrow">Cuándo ir</span><h2>Mejor época y qué llevar</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Época:</strong> todo el año; en primavera y otoño hay menos calor y menos gente.</li><li><strong>Qué llevar:</strong> una luz (linterna o la de la bici) por si algún túnel está oscuro, agua y algo de abrigo.</li><li><strong>Ojo:</strong> los túneles son frescos y algo húmedos incluso en verano.</li></ul>
+
+<div class="guide__head"><span class="eyebrow">En bici</span><h2>Alquiler de bicis, precios y cuánto se tarda</h2></div>
+<p>La Senda del Oso es una vía verde gratuita: <strong>no se paga entrada</strong>. Lo que cuesta es el alquiler de la bici, y los operadores de la zona mueven estos precios: desde <strong>unos 28 € al día la bici de adulto</strong>, <strong>unos 50 € la eléctrica</strong> y <strong>de 15 a 28 € el equipo infantil</strong>. En 2026 algunos solo alquilan por <strong>día completo</strong>, sin tarifa por horas. Los precios cambian en temporada alta: reserva y compara.</p>
+<p>La senda tiene forma de <strong>«Y»</strong> y sus extremos están en <strong>Entrago (Teverga)</strong>, <strong>Tuñón (Santo Adriano)</strong> y <strong>Santa Marina (Quirós)</strong>. El tramo más popular es el descenso de <strong>Entrago a Tuñón</strong>, de unos <strong>20-22 km</strong> casi todo en suave bajada (las fuentes varían en la cifra exacta), que se hace en unas <strong>2 horas y media</strong>; calcula medio día con paradas. Un tramo corto habitual es Entrago–Buyera, de unos 16 a 18 km según el operador.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Oviedo hasta Tuñón o Proaza (menos de una hora).</p><p><strong>Sin coche:</strong> hay autobuses a Proaza desde Oviedo; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Proaza" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
