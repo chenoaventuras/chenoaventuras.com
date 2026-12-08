@@ -1,7 +1,7 @@
 ---
 title: 'Mágicas Navidades Torrejón 2026: fechas, precios y Papá Noel volador'
-seoTitle: 'Mágicas Navidades Torrejón 2026: horarios, shows y precios'
-seoDescription: 'Horario de las Mágicas Navidades de Torrejón 2026 y de los shows: Vuelo de Santa a las 20:00, Rocking Christmas a las 21:45 o 22:30, Elfo Travieso desde las 18:00. Entradas de 5 a 10 €.'
+seoTitle: 'Mágicas Navidades Torrejón 2026: horarios, mapa y precios'
+seoDescription: 'Horario y mapa de las Mágicas Navidades de Torrejón 2026 y de los shows: Vuelo de Santa a las 20:00, Rocking Christmas a las 21:45 o 22:30, Elfo Travieso desde las 18:00. Entradas de 5 a 10 €.'
 eventoInfo:
   nombre: 'Mágicas Navidades de Torrejón de Ardoz 2026'
   inicio: '2026-11-14T16:00:00+01:00'

@@ -1,7 +1,7 @@
 ---
 title: 'Luces de Navidad de Vigo 2026: encendido, horarios, noria y qué ver'
-seoTitle: 'Luces de Navidad de Vigo 2026: ya encendidas, horarios y noria'
-seoDescription: 'Navidad de Vigo 2026: las luces están encendidas desde el sábado 14 de noviembre. Horarios, el árbol gigante, la noria (6 €), el Cíes Market, dónde aparcar y tours.'
+seoTitle: 'Luces de Vigo 2026: hora de encendido, noria (horario y precio)'
+seoDescription: 'Luces de Navidad de Vigo 2026: se encienden cada día desde las 18:00. Noria en Vialia: 6 €, abierta hasta las 22:30 entre semana. Árbol gigante, Cíes Market, aparcar y tours.'
 date: 2026-11-09T12:00:00.000Z
 evento: true
 lugar: 'Luces de Navidad de Vigo'
