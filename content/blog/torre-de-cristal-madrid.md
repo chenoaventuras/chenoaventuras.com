@@ -36,6 +36,8 @@ faq:
     a: "Al final del Paseo de la Castellana, junto a la estación de Chamartín."
   - q: "¿Dónde está la Torre de Cristal?"
     a: "En las Cuatro Torres, al norte del Paseo de la Castellana (Madrid). La parada de metro más cercana es Begoña."
+  - q: "¿Dónde subir a un mirador en Madrid si no se puede subir a la Torre de Cristal?"
+    a: "Una opción es el Mirador Madrid, en el Palacio de Cibeles (CentroCentro): se sube con entrada de pago (pases desde unos 4,50 € según Madrid Destino) y hay visitas guiadas gratuitas de 30 minutos con reserva previa (martes y jueves a las 11:30 y miércoles y viernes a las 17:00, según CentroCentro). Confirma horarios y precios en su web. Tienes más opciones en nuestro post de miradores de Madrid."
 guia: /assets/guias/guia-madrid-curioso-chenoaventuras.pdf
 guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:
@@ -53,7 +55,7 @@ comer:
     o: 857
     t: "Restaurante especializado en tapas"
     d: "C. de Pedro Rico, 41"
-updated: 2026-12-07
+updated: 2026-12-08
 comerFecha: "octubre de 2026"
 ---
 Al norte de la Castellana hay cuatro gigantes que se ven desde casi todo Madrid. El más alto es la **Torre de Cristal**: **249 metros** y **50 plantas**. Es el **edificio más alto de España** y uno de los más altos de la Unión Europea.
@@ -85,6 +87,9 @@ Te cuento sus curiosidades y dónde hacer las mejores fotos de las Cuatro Torres
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/torre-de-cristal-madrid/reflejo.webp" alt="Otras torres reflejadas en la Torre de Cristal" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Los reflejos</h3><p>En su fachada se reflejan las torres vecinas. Juega con el reflejo para una foto distinta.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/torre-de-cristal-madrid/noche.webp" alt="Las Cuatro Torres de Madrid de noche" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>De noche</h3><p>Iluminadas son otra cosa. Las avenidas cercanas dan buenas fotos con estelas de coches.</p></div></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">Alternativa</span><h2>¿Dónde subir a ver Madrid desde arriba?</h2></div>
+<p>La Torre de Cristal <strong>no tiene mirador público</strong>, así que si buscabas subir a lo alto, hay otras opciones. Una de las más conocidas es el <strong>Mirador Madrid</strong>, en el <strong>Palacio de Cibeles</strong> (CentroCentro): se sube con entrada de pago (pases desde unos <strong>4,50 €</strong> según Madrid Destino) y hay <strong>visitas guiadas gratuitas</strong> de 30 minutos, con aforo de 9 personas y reserva previa (martes y jueves a las 11:30, miércoles y viernes a las 17:00, según CentroCentro). Confirma precios y horarios en su web antes de ir. Tienes más ideas, gratis y de pago, en <a href="/blog/miradores-de-madrid.html">los mejores miradores de Madrid</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a las Cuatro Torres</h2></div>
 <div class="guide__howto"><p>En metro, parada <strong>Begoña</strong> (línea 10) o <strong>Chamartín</strong>. En tren de Cercanías, estación de Chamartín.</p><p>Desde allí, la Torre de Cristal está a unos minutos a pie por la Castellana.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Torre%20de%20Cristal%2C%20Paseo%20de%20la%20Castellana%20259C%2C%20Madrid" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
