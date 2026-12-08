@@ -1321,6 +1321,43 @@ ${cards}
   });
 }
 
+/* ---------- llms.txt (para que los asistentes de IA entiendan y citen la web) ---------- */
+function renderLlms(posts) {
+  const vis = posts.filter((p) => !p.noindex);
+  const grupos = new Map();
+  for (const p of vis) {
+    const k = REGION_LABEL[regionOf(p)] || regionOf(p) || "Otros";
+    if (!grupos.has(k)) grupos.set(k, []);
+    grupos.get(k).push(p);
+  }
+  const clean = (t) => String(t || "").replace(/\s+/g, " ").trim();
+  const out = [
+    "# Chenoaventuras",
+    "",
+    "> Guías de viajes por España hechas por Cheno (Chenoaventuras): qué ver, rutas, pueblos, naturaleza, curiosidades, planes de Navidad y actividades reservables. Datos revisados con fuentes oficiales; cada post indica la fecha de actualización.",
+    "",
+    "Web: " + SITE + "/ · Instagram: @chenoaventuras · Idioma: español",
+    "",
+    "## Páginas principales",
+    "",
+    `- [Blog con todos los posts](${SITE}/blog.html)`,
+    `- [Mapa de lugares](${SITE}/mapa.html)`,
+    `- [Guías PDF gratuitas por provincia](${SITE}/guias.html)`,
+    `- [Navidad en España 2026](${SITE}/blog/navidad-en-espana-2026.html): programas oficiales por ciudades`,
+    `- [Cabalgata de Reyes 2027 por ciudades](${SITE}/blog/cabalgata-de-reyes-2027.html)`,
+    `- [Pueblo de Navidad Ferrero Rocher 2026](${SITE}/blog/pueblo-navidad-ferrero-rocher-2026.html)`,
+    "",
+  ];
+  for (const [k, ps] of [...grupos].sort((a, b) => a[0].localeCompare(b[0], "es"))) {
+    out.push(`## ${k}`, "");
+    for (const p of ps.sort((a, b) => a.title.localeCompare(b.title, "es"))) {
+      out.push(`- [${clean(p.title)}](${p.url}): ${clean(p.excerpt).slice(0, 200)}`);
+    }
+    out.push("");
+  }
+  return out.join("\n");
+}
+
 /* ---------- sitemap ---------- */
 function renderSitemap(posts, destinos = []) {
   // Solo se pone lastmod donde es verdad: el blog y el mapa cambian cuando
@@ -1419,6 +1456,7 @@ mkdirSync(join(ROOT, "assets", "data"), { recursive: true });
 writeFileSync(join(ROOT, "mapa.html"), renderMap(posts, destinos));
 writeFileSync(join(ROOT, "guias.html"), await renderGuias(posts));
 writeFileSync(join(ROOT, "sitemap.xml"), renderSitemap(posts, destinos));
+writeFileSync(join(ROOT, "llms.txt"), renderLlms(posts));
 
 console.log(`Blog compilado: ${posts.length} artículo(s), ${destinos.length} destino(s).`);
 for (const p of posts) console.log(`  /blog/${p.slug}.html  ·  ${p.title}`);
