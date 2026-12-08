@@ -3168,3 +3168,6 @@ main::after { height: 44px; }
   .article__body .gcard__body p { font-size: .88rem; line-height: 1.5; }
   .gcard__n { top: 8px; left: 8px; font-size: .8rem; }
 }
+
+/* aviso suave de afiliados bajo el bloque de actividades (4 o más enlaces) */
+.article__body .actbox__aviso { max-width: 68ch; margin: -4px auto 18px; font-size: .78rem; line-height: 1.45; color: #9a9a9a; }

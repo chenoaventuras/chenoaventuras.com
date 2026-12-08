@@ -536,7 +536,7 @@ function activitiesBox(p) {
       (a) => `<li><a href="${esc(a.href)}" target="_blank" rel="sponsored noopener"><span class="actbox__plat actbox__plat--${a.plat === "Civitatis" ? "civ" : "gyg"}">${esc(a.plat)}</span><span class="actbox__name">${esc(a.t)}</span><span class="actbox__go" aria-hidden="true">Ver &rarr;</span></a></li>`
     )
     .join("")}</ul>
-${hasGyg ? `<p class="actbox__code">🎟️ En GetYourGuide usa el código <strong>${GYG_CODE}</strong> y llévate un 5% de descuento.</p>\n` : ""}
+${hasGyg ? `<p class="actbox__code">🎟️ En GetYourGuide usa el código <strong>${GYG_CODE}</strong> y llévate un 5% de descuento.</p>\n` : ""}${items.length >= 4 ? `<p class="actbox__aviso">Algunos de estos enlaces son de afiliado: si reservas desde ellos recibo una pequeña comisión, sin coste extra para ti, y en algunos casos te llevas un descuento.</p>\n` : ""}
 `;
 }
 
