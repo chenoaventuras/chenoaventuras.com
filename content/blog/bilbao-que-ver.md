@@ -97,6 +97,9 @@ Te cuento qué ver, cuánto cuesta el Guggenheim, dónde comer pintxos, cómo su
 
 <p>🏛️ <strong>Todo sobre el museo:</strong> precio, horario y qué ver gratis por fuera en <a href="/blog/museo-guggenheim-bilbao.html">Museo Guggenheim Bilbao</a>.</p>
 
+<!--te-puede-interesar-->
+<div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/balmaseda-que-ver.html">Balmaseda: la villa más antigua de Bizkaia, a 40 minutos de Bilbao</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Consulta horarios y precios del Guggenheim y del funicular de Artxanda antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Puppy_de_Jeff_Koons_--_2021_--_Bilbao,_Espa%C3%B1a.jpg" target="_blank" rel="noopener">José Ligero Loarte</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Casco_Viejo,_Bilbao,_Biscay,_Spain_-_panoramio_(19).jpg" target="_blank" rel="noopener">Andrzej Harassek</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Plaza_Nueva,_Bilbao.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Bilbao_-_Ribera.jpg" target="_blank" rel="noopener">PA</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Bilbao_-_Zubizuri_07.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Vista_de_Bilbao_(1).jpg" target="_blank" rel="noopener">aherrero</a> (CC BY 2.0).</p>
