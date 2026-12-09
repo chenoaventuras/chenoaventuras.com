@@ -67,7 +67,7 @@ Una bahía considerada de las más bonitas del mundo, un palacio inglés en una 
 
 Te cuento qué ver, la historia del gran incendio que cambió la ciudad, sus playas, dónde comer rabas y qué escapadas hacer por Cantabria 👇
 
-<div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Encendido el 4 de diciembre, Navilia y pista de hielo en mi post de <a href="/blog/navidad-en-santander.html">Navidad en Santander 2026</a>.</div>
+<div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Luces, pista de hielo en la Porticada y mercado navideño en mi post de <a href="/blog/navidad-en-santander.html">Navidad en Santander 2026</a>.</div>
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio de la Magdalena</span></div><div><b>🏖️</b><span>El Sardinero</span></div><div><b>🎨</b><span>Centro Botín</span></div><div><b>🚶</b><span>Paseo de Pereda</span></div><div><b>⚓</b><span>Bahía</span></div></div>
 

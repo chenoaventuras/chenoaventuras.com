@@ -77,7 +77,7 @@ Patinar sobre hielo es uno de los planes más navideños que hay, y este año mu
 <li><span><strong><a href="/blog/navidad-en-cadiz.html">Cádiz</a></strong> · parque navideño de la plaza de San Antonio</span><b>hasta 8 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-las-palmas-de-gran-canaria.html">Las Palmas de Gran Canaria</a></strong> · plaza de Canarias, con 415 pares de patines</span><b>Navidad</b></li>
 <li><span><strong><a href="/blog/navidad-en-huelva.html">Huelva</a></strong> · Isla Chica</span><b>Navidad</b></li>
-<li><span><strong><a href="/blog/navidad-en-santander.html">Santander</a></strong> · plaza Porticada, máx. 9 € con patines</span><b>fechas por confirmar</b></li>
+<li><span><strong><a href="/blog/navidad-en-santander.html">Santander</a></strong> · plaza Porticada, 10:00-22:00, máx. 9 € con patines</span><b>hasta 6 ene</b></li>
 </ul></div>
 
 <div class="guide__head"><span class="eyebrow">Las mejores</span><h2>Pistas de hielo que merecen el viaje</h2></div>
