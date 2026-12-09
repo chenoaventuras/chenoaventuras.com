@@ -16,14 +16,18 @@ tags:
   - Aragón
 guia: /assets/guias/guia-pirineo-aragones-chenoaventuras.pdf
 guiaTitulo: 'Guía del Pirineo Aragonés en PDF'
-actividadesTitulo: 'Más aventura cerca de Ordesa'
+actividadesTitulo: 'Otras actividades por la zona'
 actividades:
-  - t: "Excursión de un día al Parque Nacional de Ordesa y Monte Perdido desde Zaragoza"
-    u: "https://www.civitatis.com/es/zaragoza/excursion-ordesa-monte-perdido/"
-  - t: "Vía ferrata del Sorrosal desde Torla-Ordesa"
-    u: "https://www.civitatis.com/es/torla-ordesa/via-ferrata-sorrosal/"
-  - t: "Vuelo en parapente biplaza en el Pirineo"
-    u: "https://www.getyourguide.es/panticosa-l188186/vuelo-en-parapente-biplaza-en-el-pirineo-t1398071/"
+  - t: "Barranquismo en el Pirineo aragonés desde Torla-Ordesa"
+    u: "https://www.civitatis.com/es/torla-ordesa/barranquismo-pirineo-aragones/"
+  - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido desde Huesca"
+    u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
+  - t: "Paseo con raquetas de nieve por Ordesa y Monte Perdido"
+    u: "https://www.civitatis.com/es/torla-ordesa/raquetas-nieve-ordesa-monte-perdido/"
+  - t: "Rafting familiar en el Pirineo (Aínsa)"
+    u: "https://www.getyourguide.es/ainsa-l2806/rafting-familiar-en-el-pirineo-t951740/"
+  - t: "Barranquismo de 3 horas en los Pirineos y la Sierra de Guara"
+    u: "https://www.getyourguide.es/huesca-l101520/huesca-experiencia-de-barranquismo-de-3-horas-en-los-pirineos-t380269/"
 faqTitulo: "Dudas sobre la Tirolina Ordesa Pirineos"
 faq:
   - q: "¿Dónde está la Tirolina Ordesa Pirineos?"
