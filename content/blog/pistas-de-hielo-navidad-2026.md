@@ -67,7 +67,7 @@ Patinar sobre hielo es uno de los planes más navideños que hay, y este año mu
 <div class="guide__head"><span class="eyebrow">Más ciudades</span><h2>Otras pistas de hielo de Navidad 2026</h2><p>Más pistas por ciudades, con los datos de cada programa municipal. En el post de cada ciudad tienes horarios y la fuente.</p></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span><strong><a href="/blog/navidad-en-pamplona.html">Pamplona</a></strong> · plaza del Castillo, 11:00-15:00 y 16:00-22:00</span><b>30 nov-6 ene · 9 €/h</b></li>
-<li><span><strong><a href="/blog/navidad-en-vitoria.html">Vitoria-Gasteiz</a></strong> · parque de La Florida, hielo natural</span><b>11 dic-6 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-vitoria.html">Vitoria-Gasteiz</a></strong> · parque de La Florida, hielo natural</span><b>11 dic-6 ene · 7 €</b></li>
 <li><span><strong><a href="/blog/navidad-en-girona.html">Girona</a></strong> · Fira de Girona, cubierta de 800 m² con tobogán</span><b>22 dic-6 ene · 12 €/h</b></li>
 <li><span><strong><a href="/blog/navidad-en-avila.html">Ávila</a></strong> · plaza de Santa Teresa, sesiones de 45 min</span><b>en Navidad</b></li>
 <li><span><strong><a href="/blog/navidad-en-soria.html">Soria</a></strong> · horario de tarde; mañanas en fines de semana y vacaciones</span><b>hasta 7 ene</b></li>

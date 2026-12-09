@@ -30,7 +30,7 @@ faq:
   - q: "¿Cuándo es el Olentzero en Vitoria?"
     a: "El jueves 24 de diciembre: por la mañana (10:00-15:00) Olentzero y Mari Domingi reciben a los niños en el Ayuntamiento, y a las 18:00 sale el desfile desde la plaza de Bilbao hasta la Virgen Blanca."
   - q: "¿Hay pista de hielo en Vitoria?"
-    a: "Sí, de hielo natural en el parque de La Florida, del 11 de diciembre al 6 de enero, de 10:30 a 14:30 y de 16:00 a 22:00. Este año no hay tobogán."
+    a: "Sí, de hielo natural en el parque de La Florida, del 11 de diciembre al 6 de enero, de 10:30 a 14:30 y de 16:00 a 22:00. Cuesta 7 € (6 € los menores de 16, con patines y casco) por sesión de al menos una hora. El 24 y el 31 cierra a las 20:00, y el 19 y 26 de diciembre y el 2 de enero hay sesión nocturna de 22:00 a 24:00. Este año no hay tobogán."
   - q: "¿A qué hora es la Cabalgata de Reyes de Vitoria?"
     a: "El martes 5 de enero a las 19:00, desde la plaza de Bilbao hasta la avenida Gasteiz. Es 100 % eléctrica y tiene un tramo final con sonido atenuado para personas con TEA."
   - q: "¿Cuándo se encendieron las luces de Navidad de Vitoria en 2026?"
@@ -73,7 +73,7 @@ Te dejo horarios, precios y qué ver 👇
 <div class="guide__howto"><ul class="guide__prices">
 <li><span><strong>Belén Monumental</strong> · parque de La Florida, 10:00-14:30 y 16:00-21:30, gratis</span><b>4 dic-6 ene</b></li>
 <li><span><strong>Bosque mágico «Horra!» de Olentzero</strong> · Jardín de Zulueta, desde las 18:00</span><b>4-27 dic</b></li>
-<li><span><strong>Pista de hielo natural</strong> · parque de La Florida, 10:30-14:30 y 16:00-22:00</span><b>11 dic-6 ene</b></li>
+<li><span><strong>Pista de hielo natural</strong> · parque de La Florida, 10:30-14:30 y 16:00-22:00; 7 € (6 € menores de 16, con casco)</span><b>11 dic-6 ene</b></li>
 <li><span><strong>Feria de artesanía Lan ta Lan</strong> · plaza de la Provincia, 11:00-14:00 y 17:00-21:00</span><b>14 dic-5 ene</b></li>
 <li><span><strong>Mercado Navideño municipal</strong> · calle Independencia y plaza Celedones de Oro, 10:30-14:30 y 17:00-21:00</span><b>15 dic-6 ene</b></li>
 <li><span><strong>Mercado Agrícola de Navidad</strong> · Plaza Nueva, 9:00-16:00</span><b>17 dic</b></li>
@@ -94,4 +94,4 @@ Te dejo horarios, precios y qué ver 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información de <a href="https://www.gasteizhoy.com/navidad-arbol-vitoria/" target="_blank" rel="noopener">Gasteiz Hoy</a> (encendido, 26 de noviembre de 2026) y <a href="https://www.gasteizhoy.com/horarios-y-precio-de-la-noria-de-la-virgen-blanca-navidad-2026/" target="_blank" rel="noopener">Gasteiz Hoy</a> (horarios y precios de la noria y el carrusel, 28 de noviembre). Mercados, belén, pista de hielo, Olentzero y Cabalgata según la <a href="https://www.noticiasdealava.eus/gasteiz/2026/11/26/guia-navidad-2026-vitoria-gasteiz-11793741.html" target="_blank" rel="noopener">guía de Noticias de Álava</a> (26 de noviembre de 2026). Fotos de Wikimedia Commons de la Navidad 2025-2026: <a href="https://commons.wikimedia.org/wiki/User:Zarateman" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>
+<p class="guide__note">Información de <a href="https://www.gasteizhoy.com/navidad-arbol-vitoria/" target="_blank" rel="noopener">Gasteiz Hoy</a> (encendido, 26 de noviembre de 2026) y <a href="https://www.gasteizhoy.com/horarios-y-precio-de-la-noria-de-la-virgen-blanca-navidad-2026/" target="_blank" rel="noopener">Gasteiz Hoy</a> (horarios y precios de la noria y el carrusel, 28 de noviembre). Mercados, belén, pista de hielo, Olentzero y Cabalgata según la <a href="https://www.noticiasdealava.eus/gasteiz/2026/11/26/guia-navidad-2026-vitoria-gasteiz-11793741.html" target="_blank" rel="noopener">guía de Noticias de Álava</a> (26 de noviembre de 2026); precios de la pista según <a href="https://www.gasteizhoy.com/pista-hielo-florida-navidad-2026/" target="_blank" rel="noopener">Gasteiz Hoy</a> (1 de diciembre). Fotos de Wikimedia Commons de la Navidad 2025-2026: <a href="https://commons.wikimedia.org/wiki/User:Zarateman" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>
