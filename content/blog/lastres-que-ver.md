@@ -36,11 +36,13 @@ faq:
     a: "Por la A-8 hasta Colunga y de ahí a Lastres."
 guia: /assets/guias/guia-asturias-chenoaventuras.pdf
 guiaTitulo: 'Guía Asturias en PDF'
-updated: 2026-10-31
+updated: 2026-12-09
 ---
 Un pueblo colgado sobre el mar, con calles empinadas, casas que bajan hasta el puerto y un mirador con vistas a la costa y a la **Sierra del Sueve**. **Lastres** fue elegido **Pueblo Ejemplar de Asturias** en 2010 y es uno de **Los Pueblos Más Bonitos de España**.
 
 Te cuento qué ver, de qué es famoso y cómo organizar la visita 👇
+
+<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Lastres está a 7 km de Colunga, 40 km de Gijón y 60 km de Oviedo: se llega por la A-8 hasta Colunga. Sin coche, hay autobuses desde Oviedo y Gijón.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Puerto</span></div><div><b>⛪</b><span>Capilla de San Roque</span></div><div><b>📺</b><span>Doctor Mateo</span></div><div><b>🌄</b><span>Miradores</span></div><div><b>🐟</b><span>Pescado</span></div></div>
@@ -74,7 +76,7 @@ Te cuento qué ver, de qué es famoso y cómo organizar la visita 👇
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Iglesia de Santa María de Sábada:</strong> bien de interés cultural, barroco neoclásico del siglo XVIII.</li><li><strong>Palacio de Luces:</strong> palacio del siglo XVI en la población de Luces, cerca.</li><li><strong>Sierra del Sueve:</strong> se ve desde el pueblo y es otra buena excursión.</li><li><strong>Cerca:</strong> <a href='/blog/ribadesella-que-ver.html'>Ribadesella</a>, <a href='/blog/llanes-que-ver.html'>Llanes</a> y <a href='/blog/villaviciosa-que-ver.html'>Villaviciosa</a>.</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> por la A-8 hasta Colunga y de ahí a Lastres (a pocos kilómetros).</p><p><strong>Sin coche:</strong> hay autobuses desde Oviedo y Gijón; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Lastres" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde Colunga</span><b>7 km</b></li><li><span>Desde Ribadesella</span><b>30 km</b></li><li><span>Desde Gijón</span><b>40 km</b></li><li><span>Desde Cangas de Onís</span><b>49 km</b></li><li><span>Desde Oviedo</span><b>60 km</b></li><li><span>Desde Santander</span><b>145 km</b></li></ul><p>Distancias en coche hasta el pueblo.</p><p><strong>En coche:</strong> por la A-8 hasta Colunga y de ahí a Lastres (a pocos kilómetros).</p><p><strong>Sin coche:</strong> hay autobuses desde Oviedo y Gijón; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Lastres" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Lastres en medio día</h2><ul><li><b>Mañana</b>: Puerto y calles bajas.</li><li><b>Mediodía</b>: Pescado fresco en una sidrería o restaurante del puerto.</li><li><b>Tarde</b>: Subida al mirador de San Roque.</li><li><b>Combínalo</b>: con Ribadesella o Villaviciosa.</li></ul></div>
 

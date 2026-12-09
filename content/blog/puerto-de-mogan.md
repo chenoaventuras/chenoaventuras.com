@@ -38,11 +38,13 @@ faq:
     a: "En coche por el suroeste de la isla, aparcando en las afueras, o en barco con excursiones desde Puerto Rico."
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
-updated: 2026-10-31
+updated: 2026-12-09
 ---
 Casas blancas con balcones de colores, buganvillas en cascada, canales con puentes y barcas de pesca mezcladas con yates. **Puerto de Mogán**, en el suroeste de Gran Canaria, es conocido como la **«pequeña Venecia» de Canarias** y es uno de los pueblos más fotogénicos de la isla.
 
 Te cuento qué ver y cuándo ir 👇
+
+<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Puerto de Mogán está en el suroeste de Gran Canaria, a unos 55 km del aeropuerto (30-45 min por la GC-1) y 24 km de Maspalomas. Sin coche, llegan las guaguas 1 y 91 de Global. El centro es peatonal: aparca a la entrada.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Puerto</span></div><div><b>🌸</b><span>Calles con flores</span></div><div><b>🛍️</b><span>Mercadillo</span></div><div><b>🏘️</b><span>Casas blancas</span></div><div><b>🚤</b><span>Pequeña Venecia</span></div></div>

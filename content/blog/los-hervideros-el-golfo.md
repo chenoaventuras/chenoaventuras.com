@@ -18,6 +18,7 @@ actividades:
   - t: "Tour en velero por las playas de Papagayo"
     u: "https://www.civitatis.com/es/playa-blanca/excursion-velero-playas-papagayo/"
 faqTitulo: "Dudas sobre Los Hervideros y El Golfo"
+updated: 2026-12-09
 faq:
   - q: "¿Por qué se llama Los Hervideros?"
     a: "Porque el agua que entra en las cuevas de lava forma espuma y parece que hierve."
@@ -37,6 +38,8 @@ guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
 Una costa de lava donde el mar **entra y revienta en cuevas y túneles**, y a pocos minutos una **laguna verde** dentro de un cráter medio hundido en el mar. **Los Hervideros** y **El Golfo** (con su **Charco de los Clicos**, también llamado Charco Verde o Laguna Verde) están en el suroeste de **Lanzarote** y se pueden ver en una misma parada de media mañana.
 
 Te cuento cómo llegar y qué se puede (y qué no) hacer 👇
+
+<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Los Hervideros están en el suroeste de Lanzarote, a unos 11 km de Yaiza y 35 km de Arrecife, por la carretera costera LZ-703. Tienen aparcamiento propio, y El Golfo y el Charco de los Clicos quedan unos kilómetros más al norte.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌊</b><span>Olas contra la lava</span></div><div><b>🕳️</b><span>Cuevas</span></div><div><b>🟢</b><span>Charco de los Clicos</span></div><div><b>🏖️</b><span>Playa de El Golfo</span></div><div><b>🌋</b><span>Costa de lava</span></div></div>

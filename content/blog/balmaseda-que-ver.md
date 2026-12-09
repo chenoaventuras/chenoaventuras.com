@@ -37,7 +37,7 @@ faq:
     a: "La representación de la Pasión de Cristo con vecinos de Balmaseda en Semana Santa. La edición de 2026 fue la 52ª."
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 La **villa más antigua de Bizkaia**, con puente medieval con torreón, un casco histórico de calles de piedra y balcones de madera, y la **putxera**, su famoso cocido de alubias. **Balmaseda** está en las Encartaciones, a media hora de Bilbao, y es una escapada perfecta de medio día.
 
@@ -71,7 +71,7 @@ Te cuento qué ver, qué comer y cuándo ir 👇
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Iglesia de San Severino:</strong> gótica, del siglo XV, en la plaza del mismo nombre.</li><li><strong>Palacios de Urrutia y Horcasitas</strong> y el <strong>convento de Santa Clara</strong>.</li><li><strong>Boinas La Encartada:</strong> una fábrica del siglo XIX convertida en museo, con su aspecto y su maquinaria originales.</li><li><strong>Monte Kolitza:</strong> una de las rutas más populares, hasta una cumbre de 879 m.</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
-<div class="guide__howto"><p><strong>En tren:</strong> Cercanías desde Bilbao hasta Balmaseda. Es la opción más cómoda, sobre todo en Semana Santa, cuando se refuerza el servicio.</p><p><strong>En coche:</strong> desde Bilbao son unos 30-40 minutos hacia las Encartaciones. Aparca fuera del casco y camina.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Balmaseda" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde Bilbao</span><b>35 km</b></li><li><span>Desde Castro Urdiales</span><b>36 km</b></li><li><span>Desde Vitoria-Gasteiz</span><b>71 km</b></li><li><span>Desde Santander</span><b>97 km</b></li></ul><p>Distancias en coche hasta el casco histórico.</p><p><strong>En tren:</strong> Cercanías desde Bilbao hasta Balmaseda. Es la opción más cómoda, sobre todo en Semana Santa, cuando se refuerza el servicio.</p><p><strong>En coche:</strong> desde Bilbao son unos 30-40 minutos hacia las Encartaciones. Aparca fuera del casco y camina.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Balmaseda" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Pasea sin prisa</b>: el casco histórico se ve en 1-2 horas.</li><li><b>Prueba la putxera</b>: en un restaurante de la villa, con alubias.</li><li><b>Si vas en Semana Santa</b>: reserva con tiempo: la Pasión Viviente atrae a miles de personas.</li><li><b>Sube al Kolitza</b>: si te apetece caminar, con buen tiempo.</li><li><b>Visita el museo de las boinas</b>: para ver una industria tradicional.</li></ul></div>
 

@@ -35,11 +35,13 @@ faq:
     a: "No: hoy es el Parador de Olite y solo se conservan sus murallas y torres."
 guia: /assets/guias/guia-navarra-chenoaventuras.pdf
 guiaTitulo: 'Guía Navarra en PDF'
-updated: 2026-11-21
+updated: 2026-12-09
 ---
 Un **castillo-palacio de cuento**, calles empedradas medievales y buen vino. **Olite**, en la Ribera de **Navarra**, fue residencia de reyes en la Edad Media y hoy es uno de los pueblos más visitados de la comunidad, a unos 35 minutos de Pamplona.
 
 Te cuento qué ver y cómo organizar la visita 👇
+
+<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Olite está a unos 45 km de Pamplona (35 min por la AP-15, salida de Olite), 135 km de Zaragoza y 100 km de Logroño. También hay tren regional y autobús desde Pamplona. Aparca en las afueras y entra a pie.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Palacio Real</span></div><div><b>🏰</b><span>Palacio Viejo</span></div><div><b>🗼</b><span>Torres</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🍷</b><span>Vinos</span></div></div>

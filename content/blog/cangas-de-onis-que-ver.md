@@ -19,6 +19,7 @@ actividades:
   - t: "Barranquismo en Arriondas"
     u: "https://www.civitatis.com/es/arriondas/barranquismo-arriondas/"
 faqTitulo: "Dudas sobre Cangas de Onís"
+updated: 2026-12-09
 faq:
   - q: "¿Cuánto tiempo fue capital Cangas de Onís?"
     a: "Según varias fuentes, hasta el año 774, cuando la corte se trasladó a Pravia; después Oviedo se convertiría en la capital definitiva. Los historiadores recuerdan que la corte fue itinerante en los primeros tiempos."
@@ -42,6 +43,8 @@ guiaTitulo: 'Guía Asturias en PDF'
 La **primera capital del reino de Asturias**, con un puente en arco sobre el río Sella que todo el mundo llama «romano», una capilla del siglo VIII sobre un dolmen y la puerta de entrada a **Covadonga** y los Picos de Europa. **Cangas de Onís** se visita en un par de horas y es la mejor base para la zona.
 
 Te cuento qué ver, su historia y qué hacer alrededor 👇
+
+<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Cangas de Onís está a 25 km de Ribadesella, 70 km de Gijón y 75 km de Oviedo (alrededor de 1 h por la A-8 hasta Arriondas y luego la N-634). Desde aquí, Covadonga queda a 11 km por la AS-114.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente «romano»</span></div><div><b>⛪</b><span>Capilla de la Santa Cruz</span></div><div><b>🏞️</b><span>Río Sella</span></div><div><b>🏔️</b><span>Picos de Europa</span></div><div><b>🍎</b><span>Sidra</span></div></div>
