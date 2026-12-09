@@ -3,7 +3,7 @@ title: 'Navidad en Alicante 2026: árbol de 19 metros, Belén Gigante y pista de
 seoTitle: 'Navidad en Alicante 2026: Belén Gigante, árbol y pista de hielo'
 seoDescription: 'Navidad en Alicante 2026: luces encendidas desde el 20 de noviembre (2,5 millones de LED y árbol de 19 m en la avenida de la Constitución), Belén Gigante inaugurado el 4 de diciembre, pista de hielo en la Plaza de Toros y mercados.'
 date: 2026-11-29T13:00:00.000Z
-updated: 2026-12-07
+updated: 2026-12-09
 evento: true
 lugar: 'Alicante'
 lat: 38.3452
@@ -42,7 +42,7 @@ faq:
   - q: "¿Cuándo es la feria de Navidad de Alicante?"
     a: "La feria de Navidad del recinto ferial de Rabasa está abierta del 27 de noviembre al 24 de enero de 2027, y la feria infantil de la plaza Séneca, hasta el 18 de enero."
   - q: "¿Dónde está la pista de hielo de Alicante en 2026?"
-    a: "Este año se traslada del puerto al patio de la Plaza de Toros. Abre del 28 de noviembre al 6 de enero: los laborables de 17:00 a 21:00 y los fines de semana, festivos y del 22 de diciembre al 6 de enero, de 12:00 a 22:00. El precio no se ha publicado."
+    a: "Este año se traslada del puerto al patio de la Plaza de Toros. Abre del 28 de noviembre al 6 de enero: los laborables de 17:00 a 21:00 y los fines de semana, festivos y del 22 de diciembre al 6 de enero, de 12:00 a 22:00. La entrada general cuesta 8 € con patines incluidos, según Todo Alicante (3 de diciembre); otras webs hablan de 10 € la media hora, así que confírmalo al comprar."
   - q: "¿Hay mercadillo navideño en Alicante?"
     a: "Sí, el Mercado de Artesanía de Navidad en el paseo de Federico Soto, del 1 de diciembre al 6 de enero, y del 20 al 24 de diciembre el mercado de cascaruja y porrat en el mismo paseo, según las guías locales."
 ---
