@@ -1,7 +1,7 @@
 ---
 title: 'Pistas de hielo de Navidad 2026 en España: fechas y precios por ciudad'
 seoTitle: 'Pistas de hielo Navidad 2026: fechas y precios en España'
-seoDescription: 'Pistas de hielo de Navidad 2026 en España: Madrid (Matadero y Cibeles), Bilbao (hielo natural en el Arenal), Valencia, Oviedo, Gijón, Valladolid, Zaragoza, Sevilla, Getafe y Torrejón. Fechas, precios y cuáles son de hielo de verdad.'
+seoDescription: 'Pistas de hielo de Navidad 2026 en España: Madrid (Matadero y Cibeles), Bilbao (hielo natural en el Arenal), Valencia, Oviedo, Gijón, Valladolid, Zaragoza, Sevilla, Getafe, Girona, Ávila, Soria y más. Fechas, precios y cuáles son de hielo de verdad.'
 date: 2026-11-29T08:00:00.000Z
 evento: true
 lugar: 'España'
@@ -11,7 +11,7 @@ excerpt: 'Las pistas de hielo de Navidad 2026 en España, ciudad por ciudad: fec
 cover: /assets/img/blog/getavoli-getafe-2026/pista.webp
 tags:
   - Actividades
-updated: 2026-12-06
+updated: 2026-12-09
 wide: true
 actividadesTitulo: 'Planes navideños en las grandes ciudades'
 actividades:
@@ -27,6 +27,8 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/barco-navidad-valencia/"
 faqTitulo: "Dudas sobre las pistas de hielo de Navidad"
 faq:
+  - q: "¿Dónde hay pista de hielo en Girona en Navidad 2026?"
+    a: "En la Fira de Girona (Palau de Fires), del 22 de diciembre al 6 de enero: una pista cubierta de 800 m² con tobogán de hielo. Cuesta 12 € la hora con patines y abre de 10:00 a 21:00 (el 24 y el 31, hasta las 19:00)."
   - q: "¿Cuánto cuesta patinar sobre hielo en Navidad?"
     a: "En 2026 la mayoría cuesta entre 9 y 12 € con los patines incluidos: 9 € la sesión en Valladolid y Gijón, 10 € la media hora en Valencia, hasta 9 € en Oviedo, 12 € en Getávoli (10 € para empadronados en Getafe) y en Bilbao la prensa da entre 8,50 y 10 € la hora."
   - q: "¿Qué pistas de hielo son de hielo natural?"
@@ -60,6 +62,23 @@ Patinar sobre hielo es uno de los planes más navideños que hay, y este año mu
 <li><span><strong><a href="/blog/navidad-en-zaragoza.html">Zaragoza</a></strong> · plaza del Pilar (cubierta)</span><b>en Navidad</b></li>
 <li><span><strong><a href="/blog/magicas-navidades-torrejon.html">Torrejón de Ardoz</a></strong> · Ice Festival, en Mágicas Navidades</span><b>hasta 10 ene · aparte</b></li>
 </ul><p>Precios con patines incluidos cuando así se indica. Santander tendrá pista en la plaza Porticada, pero sus fechas aún no son oficiales. Detalles y fuentes en el post de cada ciudad.</p></div>
+
+<div class="guide__head"><span class="eyebrow">Más ciudades</span><h2>Otras pistas de hielo de Navidad 2026</h2><p>Más pistas por ciudades, con los datos de cada programa municipal. En el post de cada ciudad tienes horarios y la fuente.</p></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span><strong><a href="/blog/navidad-en-girona.html">Girona</a></strong> · Fira de Girona, cubierta de 800 m² con tobogán</span><b>22 dic-6 ene · 12 €/h</b></li>
+<li><span><strong><a href="/blog/navidad-en-avila.html">Ávila</a></strong> · plaza de Santa Teresa, sesiones de 45 min</span><b>en Navidad</b></li>
+<li><span><strong><a href="/blog/navidad-en-soria.html">Soria</a></strong> · horario de tarde; mañanas en fines de semana y vacaciones</span><b>hasta 7 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-fuenlabrada.html">Fuenlabrada</a></strong> · plaza de España</span><b>gratis · hasta 6 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-alcobendas.html">Alcobendas</a></strong> · 600 m² dentro de Navibendas</span><b>hasta 10 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-las-rozas.html">Las Rozas</a></strong> · dos pistas: bulevar Camilo José Cela y calle Real</span><b>hasta 9-10 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-majadahonda.html">Majadahonda</a></strong> · plaza de los Jardinillos (gratis con compras en comercios)</span><b>18 dic-5 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-aranjuez.html">Aranjuez</a></strong> · calle de las Infantas, 16:00-20:00</span><b>18 dic-5 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-pontevedra.html">Pontevedra</a></strong> · Praza de España, con tobogán de hielo</span><b>desde 4 dic</b></li>
+<li><span><strong><a href="/blog/navidad-en-cadiz.html">Cádiz</a></strong> · parque navideño de la plaza de San Antonio</span><b>hasta 8 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-las-palmas-de-gran-canaria.html">Las Palmas de Gran Canaria</a></strong> · plaza de Canarias, con 415 pares de patines</span><b>Navidad</b></li>
+<li><span><strong><a href="/blog/navidad-en-huelva.html">Huelva</a></strong> · Isla Chica</span><b>Navidad</b></li>
+<li><span><strong><a href="/blog/navidad-en-santander.html">Santander</a></strong> · plaza Porticada, máx. 9 € con patines</span><b>fechas por confirmar</b></li>
+</ul></div>
 
 <div class="guide__head"><span class="eyebrow">Las mejores</span><h2>Pistas de hielo que merecen el viaje</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
