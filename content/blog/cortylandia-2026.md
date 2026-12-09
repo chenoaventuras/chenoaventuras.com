@@ -34,6 +34,7 @@ actividades:
   - t: "Tour navideño a pie con belén"
     u: "https://www.getyourguide.es/madrid-l46/madrid-tour-navideno-a-pie-con-belen-t1146287/"
 faqTitulo: "Dudas sobre Cortylandia 2026"
+updated: 2026-12-09
 faq:
   - q: "¿Cuándo empieza Cortylandia 2026?"
     a: "Se estrenó el viernes 20 de noviembre de 2026 a las 20:00 y se puede ver hasta el 5 de enero de 2027, en la fachada de El Corte Inglés de Preciados (calle del Maestro Victoria, junto a Sol y Callao)."
@@ -53,6 +54,8 @@ faq:
 Una estación de esquí con telecabinas, patinadores y un hotel de montaña bajo la luna llena: así es **Cortylandia 2026**, que se llama **«Estación Invernal»**. Se estrenó el **20 de noviembre** en la fachada de El Corte Inglés de Preciados y estará hasta el **5 de enero**. Es gratis y dura unos 11 minutos.
 
 Te cuento los horarios de los pases, los días sin función y cómo verlo sin agobios con niños 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> Cortylandia 2026 («Estación Invernal») tiene pases <strong>todos los días a las 12:00, 13:00, 14:00, 17:00, 18:00, 19:00, 20:00 y 21:00</strong> en El Corte Inglés de Preciados, hasta el <strong>5 de enero</strong>. Es gratis y dura unos 11 minutos. El 24 y el 31 de diciembre y el 5 de enero solo hay pases de mañana, y el 25 de diciembre y el 1 de enero no hay.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎿</b><span>Estación Invernal</span></div><div><b>🕛</b><span>8 pases al día</span></div><div><b>⏱️</b><span>11 minutos</span></div><div><b>🆓</b><span>Gratis</span></div><div><b>📅</b><span>Hasta el 5 de enero</span></div></div>

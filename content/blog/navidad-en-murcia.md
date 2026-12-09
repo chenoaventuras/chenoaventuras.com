@@ -3,7 +3,7 @@ title: 'Navidad en Murcia 2026: luces, Gran Árbol de la plaza Circular, Cortyla
 seoTitle: 'Cortylandia Murcia 2026: pases, Gran Árbol y luces de Navidad'
 seoDescription: 'Navidad en Murcia 2026: horario de Cortylandia (pases de 12:30 a 20:30, gratis), Gran Árbol de la plaza Circular (6 de diciembre, 19:00), luces, Navilandia y belenes.'
 date: 2026-11-29T10:00:00.000Z
-updated: 2026-12-08
+updated: 2026-12-09
 evento: true
 lugar: 'Murcia'
 lat: 37.9838
@@ -40,7 +40,7 @@ Murcia vive la Navidad a lo grande. Las luces se encendieron el **21 de noviembr
 
 Te cuento qué hay, con horarios 👇
 
-<div class="article__callout">🎄 <strong>Gran Árbol, décimo aniversario:</strong> encendido el <strong>domingo 6 de diciembre a partir de las 19:00</strong> en la plaza Circular, con el campeón del mundo de Moto3 <strong>Máximo Quiles</strong>, la Coral San Buenaventura y Fernandisco, una estrella de 20 puntas a 35 metros y <strong>más de 460 actividades</strong> en torno al árbol. Se puede seguir en seis pantallas en la plaza.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cortylandia Murcia</strong> está en la avenida de la Libertad hasta el <strong>5 de enero</strong>, con pases gratis a las <strong>12:30, 13:30, 17:30, 18:30, 19:30 y 20:30</strong> (unos 15 minutos). El 24 y el 31 de diciembre y el 5 de enero el último es a las 19:30; el 25 de diciembre y el 1 de enero no hay. El <strong>Gran Árbol de la plaza Circular</strong> (10.º aniversario) ya está encendido desde el 6 de diciembre.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>Gran Árbol</span></div><div><b>💡</b><span>Luces desde el 21 nov</span></div><div><b>🎶</b><span>Cortylandia</span></div><div><b>🛍️</b><span>Muestra de Artesanía</span></div><div><b>🎡</b><span>Navilandia</span></div><div><b>⭐</b><span>Casa del Belén</span></div></div>

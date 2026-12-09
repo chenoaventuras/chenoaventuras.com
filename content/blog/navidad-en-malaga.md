@@ -21,6 +21,7 @@ actividades:
     u: "https://www.civitatis.com/es/rincon-de-la-victoria/entrada-cueva-tesoro/"
 actividadesTitulo: 'Más planes en Málaga'
 faqTitulo: "Dudas sobre la Navidad en Málaga"
+updated: 2026-12-09
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Málaga en 2026?"
     a: "Ya están encendidas: el encendido fue el viernes 27 de noviembre de 2026 a las 18:30 en calle Larios, con el periodista Matías Prats y un concierto gratuito de El Kanka. Desde entonces hay espectáculo de luces cada día a las 18:30, 20:30 y 22:00."
@@ -35,9 +36,11 @@ faq:
   - q: "¿Cuál es el mejor momento para verlas?"
     a: "Entre semana y en el último pase (22:00), cuando hay menos gente. Los fines de semana y el puente de diciembre calle Larios se llena muchísimo."
 ---
-Cada Navidad, **calle Larios** se convierte en uno de los sitios más visitados de España: miles de personas esperan a que las luces se enciendan al ritmo de la música. En 2026 el **encendido es el viernes 27 de noviembre a las 18:30**, con un **concierto gratis de El Kanka**, y al día siguiente se estrena un **videomapping nuevo en la Catedral**. En total, **2,8 millones de luces LED** repartidas por unas 500 calles.
+Cada Navidad, **calle Larios** se convierte en uno de los sitios más visitados de España: miles de personas esperan a que las luces se enciendan al ritmo de la música. En 2026 el **encendido fue el viernes 27 de noviembre a las 18:30**, con un **concierto gratis de El Kanka**, y al día siguiente se estrenó un **videomapping nuevo en la Catedral**. En total, **2,8 millones de luces LED** repartidas por unas 500 calles.
 
 Te cuento los horarios de cada espectáculo y cómo verlo sin agobios 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> el espectáculo de luz y música de <strong>calle Larios</strong> tiene tres pases diarios, a las <strong>18:30, 20:30 y 22:00</strong>, hasta el 4 de enero (el 24 y el 31 de diciembre y el 5 de enero las luces se encienden sin música). El <strong>videomapping de la Catedral</strong> es a las <strong>19:00, 20:30 y 22:00</strong>, salvo el 24 y el 31. Las luces están encendidas de 18:30 a 24:00 de domingo a miércoles y hasta las 2:00 de jueves a sábado. Todo gratis.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Encendido el 27 nov</span></div><div><b>🎶</b><span>Luz y música</span></div><div><b>⛪</b><span>Videomapping</span></div><div><b>🎄</b><span>Abeto de 18 m</span></div><div><b>🆓</b><span>Gratis</span></div></div>
