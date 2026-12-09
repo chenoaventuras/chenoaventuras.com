@@ -23,7 +23,8 @@ eventoInfo:
   cp: '28901'
   region: 'Comunidad de Madrid'
   organizador: 'Ayuntamiento de Getafe'
-  web: 'https://getafe.es/getafe-se-prepara-para-vivir-la-magia-del-parque-tematico-de-la-navidad-getavoli/'
+  web: 'https://www.getavoli.com/'
+  entradas: 'https://www.getavoli.com/#reservas'
   precioMin: 0
 actividadesTitulo: "Más planes de Navidad en Madrid"
 actividades:
@@ -34,13 +35,16 @@ actividades:
   - t: "Free tour por Madrid"
     u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
 faqTitulo: "Dudas sobre Getávoli"
+updated: 2026-12-09
 faq:
   - q: "¿Cuándo abre Getávoli 2026?"
     a: "Del jueves 3 de diciembre de 2026 al domingo 10 de enero de 2027, en el Recinto Ferial de Getafe. Es la primera edición."
   - q: "¿Cuánto cuesta la entrada a Getávoli?"
-    a: "Entrar al recinto es gratis, igual que ver el belén gigante de Playmobil. Se pagan las atracciones: la pista de hielo cuesta 12 € (10 € para empadronados en Getafe) y la Casa de Papá Noel, 8 € por familia (6 € empadronados)."
+    a: "Entrar al recinto es gratis, igual que ver el belén gigante de Playmobil. Se pagan las atracciones: la pista de hielo cuesta 12 € la sesión de 30 minutos con patines (10 € para empadronados en Getafe) y la Casa de Papá Noel, 8 € por familia (6 € empadronados)."
   - q: "¿Qué horario tiene Getávoli?"
-    a: "El Ayuntamiento de Getafe todavía no ha publicado el horario diario. Lo añadiré en cuanto salga."
+    a: "Según la web oficial: los lunes a jueves lectivos (hasta el 21 de diciembre), de 16:45 a 21:30; los viernes lectivos, de 16:00 a 23:00; fines de semana, festivos y vacaciones (desde el 22 de diciembre), de 10:45 a 23:00. El 24 y el 31 de diciembre, de 10:45 a 18:30; el 25 de diciembre y el 1 de enero, de 18:15 a 23:00, y el 6 de enero, de 10:45 a 14:00 y de 16:45 a 23:00."
+  - q: "¿Qué horario tiene la Casa de Papá Noel de Getávoli?"
+    a: "Papá Noel está del 3 al 24 de diciembre y, del 26 de diciembre al 5 de enero, recibe el Paje Real. Los días lectivos hasta el 22 de diciembre, de 17:00 a 21:00; fines de semana, festivos y vacaciones, de 12:00 a 14:00 y de 16:30 a 21:00. Las visitas son en franjas de 45 minutos con reserva online (6 € por familia los vecinos de Getafe y 8 € el resto, con foto impresa)."
   - q: "¿Cómo es el belén de Playmobil de Getávoli?"
     a: "Un belén gigante de 12 metros hecho con figuras de Playmobil. Su visita es gratuita."
   - q: "¿La pista de hielo de Getávoli es de hielo de verdad?"
@@ -54,7 +58,7 @@ Getafe estrena este año su propio parque de Navidad: **Getávoli**. Abre el **3
 
 Te cuento qué hay, cuánto cuesta cada cosa y los descuentos 👇
 
-<div class="article__callout">🎄 <strong>Del 3 de diciembre al 10 de enero</strong> en el Recinto Ferial de Getafe. Entrar y ver el belén es gratis; las atracciones cuestan entre 3 y 12 €. El horario diario aún no se ha publicado.</div>
+<div class="article__callout">🎄 <strong>Del 3 de diciembre al 10 de enero</strong> en el Recinto Ferial de Getafe. Entrar y ver el belén es gratis; las atracciones cuestan entre 3 y 12 €. Abre todos los días: entre semana desde las 16:45 (viernes desde las 16:00) y en vacaciones desde las 10:45, hasta las 21:30-23:00. Reserva la pista y la Casa de Papá Noel en <a href="https://www.getavoli.com/" target="_blank" rel="noopener">getavoli.com</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧸</b><span>Belén Playmobil 12 m</span></div><div><b>⛸️</b><span>Hielo natural</span></div><div><b>🎅</b><span>Casa de Papá Noel</span></div><div><b>🎮</b><span>Carpa Arcade</span></div><div><b>🆓</b><span>Entrada gratis</span></div><div><b>🍫</b><span>Casa del chocolate</span></div></div>
