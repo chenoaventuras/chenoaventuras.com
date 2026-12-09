@@ -11,7 +11,7 @@ cover: /assets/img/blog/monasterio-de-piedra/portada.webp
 tags:
   - Spots
   - Aragón
-updated: 2026-12-07
+updated: 2026-12-09
 wide: true
 faqTitulo: "Dudas sobre el Monasterio de Piedra"
 faq:
@@ -24,7 +24,7 @@ faq:
   - q: "¿Es verdad que aquí se tomó el primer chocolate de Europa?"
     a: "Es la tradición que cuenta el monasterio: en 1534 un monje que estuvo en México habría enviado el cacao y la receta. No hay un documento de la época que lo confirme."
   - q: "¿Cuánto cuesta la entrada al Monasterio de Piedra en 2026?"
-    a: "20 € para adultos (a octubre de 2026, según la web oficial). Niños de 4 a 11 años y mayores de 65 pagan 14,20 €. La entrada incluye parque y monasterio."
+    a: "En taquilla, 20 € los adultos y 14,20 € los niños de 4 a 11 años y mayores de 65. Comprando online en la web oficial hay un 5 % de descuento: 19 € y 13,50 €. Los menores de 4 años entran gratis y la entrada incluye parque y monasterio (precios revisados en diciembre de 2026)."
   - q: "¿Qué horario tiene el Monasterio de Piedra?"
     a: "El parque abre de 9:00 a 17:45 (último acceso a las 16:30) y el monasterio de 10:00 a 18:00. Del 10 de noviembre al 6 de enero de 2027 el parque cierra a las 17:30 y el último acceso es a las 16:00."
   - q: "¿Cuánto se tarda en recorrer el Monasterio de Piedra?"
@@ -47,7 +47,7 @@ Imagina un parque lleno de **cascadas**, lagos, cuevas y pasarelas, donde el agu
 
 Y lo mejor: bajas por dentro de una gruta para ver una cascada de 50 metros desde atrás. Te cuento cómo es la visita 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada al <strong>Monasterio de Piedra</strong> cuesta <strong>20 € los adultos</strong> y <strong>14,20 €</strong> (niños de 4 a 11 años y mayores de 65), e incluye parque y monasterio. El parque abre de <strong>9:00 a 17:45</strong> (último acceso 16:30); del <strong>10 de noviembre al 6 de enero</strong> cierra a las 17:30 y el último acceso es a las 16:00. Calcula <strong>3-4 horas</strong>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada al <strong>Monasterio de Piedra</strong> cuesta <strong>20 € los adultos</strong> y <strong>14,20 €</strong> (niños de 4 a 11 años y mayores de 65) en taquilla, o <strong>19 €</strong> y <strong>13,50 €</strong> comprando online, e incluye parque y monasterio. El parque abre de <strong>9:00 a 17:45</strong> (último acceso 16:30); del <strong>10 de noviembre al 6 de enero</strong> cierra a las 17:30 y el último acceso es a las 16:00. Calcula <strong>3-4 horas</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Cola de Caballo</span></div><div><b>🕳️</b><span>Gruta Iris</span></div><div><b>🌊</b><span>Cascadas</span></div><div><b>⛪</b><span>Monasterio</span></div><div><b>🍫</b><span>Primer chocolate</span></div></div>
@@ -55,7 +55,7 @@ Y lo mejor: bajas por dentro de una gruta para ver una cascada de 50 metros desd
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Monasterio de Piedra: precio y horario</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Entrada 2026</h3><p>La entrada incluye parque y monasterio. Precios a octubre de 2026 según la web oficial.</p>
-<ul class="guide__prices"><li><span>Adultos</span><b>20 €</b></li><li><span>Niños 4-11 y mayores de 65</span><b>14,20 €</b></li></ul>
+<ul class="guide__prices"><li><span>Adultos (12-64 años), en taquilla</span><b>20 €</b></li><li><span>Adultos, comprando online</span><b>19 €</b></li><li><span>Niños 4-11 y mayores de 65, en taquilla</span><b>14,20 €</b></li><li><span>Niños 4-11 y mayores de 65, online</span><b>13,50 €</b></li><li><span>Menores de 4 años</span><b>Gratis</b></li></ul>
 </div>
 <div class="guide__tip"><h3>🕒 Horario</h3><p>El parque abre a las <strong>9:00</strong> y el monasterio a las <strong>10:00</strong>. El último acceso al parque es a las <strong>16:30</strong> (el parque cierra a las 17:45 y el monasterio a las 18:00). <strong>Del 10 de noviembre al 6 de enero de 2027</strong> el último acceso al parque es a las <strong>16:00</strong>. En días de eventos puede cambiar: consulta el horario del día en la web.</p></div>
 <div class="guide__tip"><h3>🥾 La ruta</h3><p>Un recorrido señalizado de unos <strong>5 km</strong>, de unas <strong>2 horas</strong>. Hay escaleras y tramos húmedos: calzado cómodo.</p></div>
