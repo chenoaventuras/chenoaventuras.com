@@ -12,7 +12,7 @@ cover: /assets/img/blog/navidad-en-asturias-2026/portada.webp
 tags:
   - Actividades
 wide: true
-updated: 2026-12-06
+updated: 2026-12-09
 actividadesTitulo: 'Tours navideños para ver las luces'
 actividades:
   - t: "Tour navideño por Madrid: Plaza Mayor, Cortylandia y luces"
@@ -32,25 +32,24 @@ actividades:
 faqTitulo: "Dudas sobre el encendido de las luces de Navidad"
 faq:
   - q: "¿Qué ciudad enciende antes las luces de Navidad en España?"
-    a: "Vigo, que en 2026 las encendió el sábado 14 de noviembre a las 20:00 en Porta do Sol. Le siguieron Madrid y Palma el 21 de noviembre."
+    a: "Vigo, que en 2026 las encendió el sábado 14 de noviembre a las 20:00 en Porta do Sol. Le siguieron Alicante el 20 de noviembre y Madrid y Palma el 21."
   - q: "¿Cuándo se encienden las luces de Navidad de Bilbao y Pamplona?"
-    a: "Las dos el lunes 30 de noviembre de 2026: Pamplona a las 18:30 en la plaza Consistorial y Bilbao a las 20:00 en la Gran Vía."
+    a: "Se encendieron las dos el lunes 30 de noviembre de 2026: Pamplona a las 18:30 en la plaza Consistorial y Bilbao a las 20:00 en la Gran Vía."
   - q: "¿Cuándo es el encendido de San Sebastián?"
-    a: "El viernes 4 de diciembre de 2026 a las 19:30, con un espectáculo de láser y 1.000 drones sobre la bahía de La Concha."
+    a: "Fue el viernes 4 de diciembre de 2026 a las 19:30, con un espectáculo de láser y 1.000 drones sobre la bahía de La Concha."
   - q: "¿Qué encendidos hay en el puente de diciembre?"
-    a: "San Sebastián, Avilés, Santander y A Coruña encienden el viernes 4 de diciembre, y Cangas de Onís el sábado 5 con 120 drones junto al Puente Romano. Valencia también lo hace el día 4, entre las 19:00 y las 20:00."
+    a: "San Sebastián, Avilés, Santander y A Coruña encendieron el viernes 4 de diciembre, y Cangas de Onís el sábado 5 con 120 drones junto al Puente Romano. Valencia también lo hizo el día 4, y el Gran Árbol de Murcia, el domingo 6."
 ---
 ¿Cuándo se encienden las luces de Navidad en tu ciudad? Aquí tienes el **calendario de encendidos de 2026** en España, con **fecha, hora y lugar**. Lo voy actualizando a medida que los ayuntamientos confirman sus programas.
 
-<div class="article__callout">💡 <strong>Casi todas las ciudades ya están encendidas.</strong> Hoy, <strong>domingo 6 de diciembre</strong>, se enciende el <strong>Gran Árbol de Murcia</strong> a las 19:00. Aquí tienes la fecha y la hora de cada una.</div>
+<div class="article__callout">💡 <strong>Ya están encendidas todas las grandes ciudades.</strong> La última fue el <strong>Gran Árbol de Murcia</strong>, el 6 de diciembre. Queda un encendido especial: el del <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">pueblo ganador de Ferrero Rocher</a> (Ciudad Rodrigo o Cazorla), previsto para el <strong>miércoles 16 de diciembre</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📅</b><span>Calendario 2026</span></div><div><b>🕖</b><span>Hora y lugar</span></div><div><b>🚁</b><span>Encendidos con drones</span></div><div><b>🔗</b><span>Guía de cada ciudad</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Hoy y próximos días</span><h2>Los que faltan por encender</h2></div>
+<div class="guide__head"><span class="eyebrow">Lo que queda</span><h2>El último encendido de 2026</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
-<li><span><strong><a href="/blog/navidad-en-murcia.html">Murcia</a></strong> · Gran Árbol de la plaza Circular (10.º aniversario)</span><b>hoy dom 6 dic · 19:00</b></li>
-<li><span><strong>Teruel</strong> · plaza del Torico</span><b>por confirmar</b></li>
+<li><span><strong><a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo ganador de Ferrero Rocher</a></strong> · Ciudad Rodrigo o Cazorla (se anuncia el 14 de diciembre)</span><b>mié 16 dic</b></li>
 </ul></div>
 
 <div class="guide__head"><span class="eyebrow">Ya encendidas</span><h2>Ciudades que ya tienen las luces encendidas</h2></div>
@@ -81,6 +80,7 @@ faq:
 <li><span><strong><a href="/blog/navidad-en-granada.html">Granada</a></strong> · Puerta Real</span><b>2 dic · 19:30</b></li>
 <li><span><strong><a href="/blog/navidad-en-logrono.html">Logroño</a></strong> · plaza del Mercado</span><b>3 dic · 19:00</b></li>
 <li><span><strong><a href="/blog/navidad-en-cordoba.html">Córdoba</a></strong> · calle Cruz Conde</span><b>3 dic · 19:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-teruel.html">Teruel</a></strong> · plaza del Torico</span><b>3 dic</b></li>
 <li><span><strong><a href="/blog/navidad-en-a-coruna.html">A Coruña</a></strong> · plaza de María Pita y Praza do Nadal</span><b>4 dic</b></li>
 <li><span><strong><a href="/blog/navidad-en-santander.html">Santander</a></strong> · plaza del Ayuntamiento</span><b>4 dic · 18:30</b></li>
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Avilés</a></strong> · plaza de España</span><b>4 dic · 18:45</b></li>
@@ -90,6 +90,7 @@ faq:
 <li><span><strong><a href="/blog/navidad-en-burgos.html">Burgos</a></strong> · Gamonal (18:00) y Plaza Mayor</span><b>4 dic · 19:30</b></li>
 <li><span><strong><a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a></strong> · bahía de La Concha, con 1.000 drones</span><b>4 dic · 19:30</b></li>
 <li><span><strong><a href="/blog/navidad-en-asturias-2026.html">Cangas de Onís</a></strong> · Puente Romano, con 120 drones</span><b>5 dic · 19:00</b></li>
+<li><span><strong><a href="/blog/navidad-en-murcia.html">Murcia</a></strong> · Gran Árbol de la plaza Circular (10.º aniversario)</span><b>6 dic · 19:00</b></li>
 </ul><p>Horas y lugares según cada ayuntamiento o la prensa local; las fuentes están en el post de cada ciudad.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Los más especiales</span><h2>Encendidos que merecen el viaje</h2></div>
