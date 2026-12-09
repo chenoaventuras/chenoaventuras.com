@@ -21,6 +21,7 @@ actividades:
   - t: "Tour en el Navibús: las luces de Navidad de Madrid en autobús"
     u: "https://www.civitatis.com/es/madrid/tour-navibus-madrid/"
 faqTitulo: "Dudas sobre los belenes vivientes de Madrid"
+updated: 2026-12-09
 faq:
   - q: "¿Qué belenes vivientes hay en Madrid en 2026?"
     a: "Según la web de turismo de la Comunidad de Madrid, hay belén viviente en Pezuela de las Torres, Buitrago del Lozoya, Anchuelo, Mataelpino, El Molar, Valdepiélagos, Colmenar de Oreja, El Berrueco, Colmenar Viejo, Villalbilla, Alalpardo, Serranillos del Valle y Chapinería."
@@ -41,12 +42,14 @@ Aquí tienes todos ordenados por fecha, con horario y lo que hay que saber de ca
 
 <div class="article__callout">⭐ <strong>Lo más importante:</strong> el de <strong>Buitrago del Lozoya</strong>, el más famoso, ya tiene las entradas <strong>agotadas</strong>. El mejor día para ver otros es el <strong>sábado 19 de diciembre</strong>, cuando coinciden siete pueblos.</div>
 
+<p>🏛️ <strong>¿Buscas los belenes de Madrid capital</strong> (Real Casa de Correos en Sol, CentroCentro en Cibeles, Palacio Real…)? Los tienes con horarios en <a href="/blog/belenes-de-madrid-2026.html">belenes de Madrid 2026</a>. Aquí van los <strong>vivientes</strong>, con actores, en los pueblos de la Comunidad.</p>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⭐</b><span>13 belenes</span></div><div><b>🆓</b><span>Casi todos gratis</span></div><div><b>📅</b><span>Del 6 dic al 5 ene</span></div><div><b>🍷</b><span>Uno en bodegas</span></div><div><b>🎟️</b><span>Buitrago, agotado</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Calendario</span><h2>Belenes vivientes de Madrid 2026 por fecha</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
-<li><span><strong>Pezuela de las Torres</strong> · plaza de la Picota</span><b>6 dic · 18:15 y 19:15</b></li>
+<li><span><strong>Pezuela de las Torres</strong> · plaza de la Picota (ya celebrado)</span><b>6 dic · 18:15 y 19:15</b></li>
 <li><span><strong><a href="/blog/belen-viviente-buitrago-del-lozoya.html">Buitrago del Lozoya</a></strong> · agotado</span><b>12, 13, 19 y 20 dic</b></li>
 <li><span><strong>Anchuelo</strong> · centro histórico</span><b>18 dic 19:00 · 19 dic 18:00</b></li>
 <li><span><strong>Mataelpino</strong> · plaza del pueblo</span><b>18 y 19 dic · 18:30–21:30</b></li>
