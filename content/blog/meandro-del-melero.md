@@ -11,6 +11,7 @@ tags:
   - Spots
   - Extremadura
 wide: true
+updated: 2026-12-09
 faq:
   - q: "¿Cómo se formó el Meandro del Melero?"
     a: "Por la erosión del río Alagón sobre rocas paleozoicas muy plegadas y fracturadas, que obligan al río a cambiar de dirección."
@@ -76,7 +77,7 @@ Está en **Las Hurdes**, en la frontera con Salamanca, y se ve desde un mirador 
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Meandro del Melero</h2></div>
-<div class="guide__howto"><p>Ve hasta <strong>Riomalo de Abajo</strong>: desde Plasencia o desde Salamanca, algo más de una hora en coche. Desde allí, una pista sube hasta el mirador de La Antigua.</p><p>La pista es estrecha y de tierra en algunos tramos: si no te convence, súbela andando (unos 3 km, con subida).</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Mirador+de+La+Antigua+Meandro+del+Melero" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al mirador</a></div></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde Plasencia</span><b>61 km</b></li><li><span>Desde Béjar</span><b>56 km</b></li><li><span>Desde Ciudad Rodrigo</span><b>60 km</b></li><li><span>Desde Salamanca</span><b>129 km</b></li><li><span>Desde Cáceres</span><b>133 km</b></li><li><span>Desde Madrid</span><b>271 km</b></li></ul><p>Distancias en coche hasta el mirador de La Antigua; los últimos kilómetros son de carretera de montaña, así que calcula con calma.</p><p>Ve hasta <strong>Riomalo de Abajo</strong>: desde Plasencia o desde Salamanca, algo más de una hora en coche. Desde allí, una pista sube hasta el mirador de La Antigua.</p><p>La pista es estrecha y de tierra en algunos tramos: si no te convence, súbela andando (unos 3 km, con subida).</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Mirador+de+La+Antigua+Meandro+del+Melero" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al mirador</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve al atardecer</b>: la luz lateral resalta la isla de pinos.</li><li><b>Lleva agua y gorra</b>: si subes andando: en verano hace mucho calor.</li><li><b>Báñate en Las Hurdes</b>: la comarca está llena de piscinas naturales.</li><li><b>Combínalo con La Alberca</b>: y la Sierra de Francia, al otro lado del río, en Salamanca.</li></ul></div>
 
