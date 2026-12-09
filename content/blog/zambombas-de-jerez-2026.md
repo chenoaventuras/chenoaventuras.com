@@ -33,8 +33,11 @@ actividades:
     u: "https://www.civitatis.com/es/cadiz/excursion-vejer-medina-sidonia/"
   - t: "Paseo en catamarán por la bahía de Cádiz"
     u: "https://www.civitatis.com/es/cadiz/paseo-catamaran-bahia-cadiz/"
+updated: 2026-12-09
 faqTitulo: "Dudas sobre las zambombas de Jerez"
 faq:
+  - q: "¿Hasta cuándo hay zambombas en Jerez?"
+    a: "El periodo oficial termina el viernes 25 de diciembre de 2026. Los últimos fines de semana con muchas zambombas son el sábado 12 (con la Zambomba BIC a las 13:00 en la plaza de la Asunción) y el sábado 19 de diciembre."
   - q: "¿Cuándo son las zambombas de Jerez en 2026?"
     a: "El periodo oficial va del viernes 20 de noviembre al viernes 25 de diciembre de 2026. Los días con más zambombas son los sábados y el puente de diciembre."
   - q: "¿Qué día hay más zambombas en Jerez?"
@@ -46,7 +49,7 @@ faq:
   - q: "¿Qué es una zambomba?"
     a: "Una fiesta navideña jerezana en la que se cantan villancicos flamencos alrededor de una candela, al ritmo de la zambomba (un instrumento de fricción), panderetas y botellas de anís, con dulces y copas. Es Fiesta de Interés Turístico de Andalucía."
 ---
-Si hay una Navidad única en España es la de **Jerez**: villancicos flamencos alrededor de una candela, en patios, plazas y bodegas, con anís y pestiños. Las **zambombas de 2026** van del **20 de noviembre al 25 de diciembre**, y el día grande es el **sábado 5 de diciembre**.
+Si hay una Navidad única en España es la de **Jerez**: villancicos flamencos alrededor de una candela, en patios, plazas y bodegas, con anís y pestiños. Las **zambombas de 2026** van del **20 de noviembre al 25 de diciembre**, y el día con más zambombas fue el **sábado 5 de diciembre**. Aún quedan dos sábados fuertes: el **12**, con la **Zambomba BIC** en la plaza de la Asunción, y el **19 de diciembre**.
 
 Te dejo los días fuertes, dónde ir y lo que hay que saber 👇
 
