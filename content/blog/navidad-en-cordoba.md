@@ -50,7 +50,7 @@ faq:
   - q: "¿Abren los patios de Córdoba en Navidad?"
     a: "Sí: según el Ayuntamiento, 39 patios abren del 4 de diciembre a Nochebuena, con actividades, música y baile."
 ---
-Arcos de luces, villancicos sonando entre las calles y la Mezquita-Catedral iluminada sobre el río. La **Navidad en Córdoba 2026** arranca el **jueves 3 de diciembre** con la inauguración del **Belén Municipal** y el **encendido de luces** en la calle **Cruz Conde**, con su famoso espectáculo de luz y sonido. Hay más de 400 actividades hasta Reyes.
+Arcos de luces, villancicos sonando entre las calles y la Mezquita-Catedral iluminada sobre el río. La **Navidad en Córdoba 2026** arrancó el **jueves 3 de diciembre** con la inauguración del **Belén Municipal** y el **encendido de luces** en la calle **Cruz Conde**, con su famoso espectáculo de luz y sonido. Hay más de 400 actividades hasta Reyes.
 
 Te cuento las fechas del programa oficial y qué no perderte 👇
 

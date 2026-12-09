@@ -36,7 +36,7 @@ faq:
   - q: "¿Qué es Navilandia?"
     a: "El parque de atracciones navideño del recinto ferial de La Fica, del 4 de diciembre de 2026 al 10 de enero de 2027, desde las 17:00. El día de la inauguración las atracciones cuestan 2 € por viaje."
 ---
-Murcia vive la Navidad a lo grande. Las luces se encendieron el **21 de noviembre** en la plaza de Belluga, **Cortylandia** ya funciona frente a El Corte Inglés y el plato fuerte llega en el puente: el **Gran Árbol de la plaza Circular**, que celebra su **décimo aniversario** y se enciende el **6 de diciembre a las 19:00**.
+Murcia vive la Navidad a lo grande. Las luces se encendieron el **21 de noviembre** en la plaza de Belluga, **Cortylandia** ya funciona frente a El Corte Inglés y el plato fuerte llegó en el puente: el **Gran Árbol de la plaza Circular**, que celebra su **décimo aniversario** y se encendió el **6 de diciembre a las 19:00**.
 
 Te cuento qué hay, con horarios 👇
 

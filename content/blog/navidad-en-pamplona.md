@@ -8,7 +8,7 @@ lugar: 'Plaza Consistorial, Pamplona'
 lat: 42.8183
 lng: -1.6440
 provincia: Navarra
-excerpt: 'Navidad en Pamplona 2026: las luces se encienden el lunes 30 de noviembre a las 18:30 en la plaza Consistorial. Programa del encendido, horario de las luces hasta el 6 de enero, por dónde pasear, el belén y el Olentzero.'
+excerpt: 'Navidad en Pamplona 2026: las luces se encendieron el lunes 30 de noviembre a las 18:30 en la plaza Consistorial. Programa del encendido, horario de las luces hasta el 6 de enero, por dónde pasear, el belén y el Olentzero.'
 cover: /assets/img/blog/navidad-en-pamplona/portada.webp
 tags:
   - Actividades

@@ -8,7 +8,7 @@ lugar: 'Gran Vía de Bilbao'
 lat: 43.2627
 lng: -2.9365
 provincia: Bizkaia
-excerpt: 'Navidad en Bilbao 2026: las luces se encienden el lunes 30 de noviembre a las 20:00 en la Gran Vía. Este año lucen de 18:00 a 22:00 hasta el 8 de enero. Pista de hielo natural en el Arenal, mercado en Doña Casilda y planes.'
+excerpt: 'Navidad en Bilbao 2026: las luces se encendieron el lunes 30 de noviembre a las 20:00 en la Gran Vía. Este año lucen de 18:00 a 22:00 hasta el 8 de enero. Pista de hielo natural en el Arenal, mercado en Doña Casilda y planes.'
 cover: /assets/img/blog/navidad-en-bilbao/portada.webp
 tags:
   - Actividades

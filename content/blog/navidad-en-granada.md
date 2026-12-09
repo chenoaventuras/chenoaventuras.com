@@ -8,7 +8,7 @@ lugar: 'Puerta Real, Granada'
 lat: 37.1717
 lng: -3.5988
 provincia: Granada
-excerpt: 'Navidad en Granada 2026: las luces se encienden el miércoles 2 de diciembre a las 19:30 en Puerta Real. Más de 2,7 millones de LED, un abeto de 16,8 metros en Plaza Nueva, un bosque de luz en Ángel Ganivet y horarios de cada noche.'
+excerpt: 'Navidad en Granada 2026: las luces se encendieron el miércoles 2 de diciembre a las 19:30 en Puerta Real. Más de 2,7 millones de LED, un abeto de 16,8 metros en Plaza Nueva, un bosque de luz en Ángel Ganivet y horarios de cada noche.'
 cover: /assets/img/blog/navidad-en-granada/portada.webp
 tags:
   - Actividades
@@ -52,7 +52,7 @@ faq:
   - q: "¿Cuándo es la Cabalgata de Reyes de Granada?"
     a: "Como cada año, la tarde del 5 de enero. El recorrido y el horario de 2027 todavía no se han publicado."
 ---
-Granada ya tiene fecha: las **luces de Navidad se encienden el miércoles 2 de diciembre de 2026** en **Puerta Real**. Son más de **2,7 millones de luces LED**, un **abeto gigante nuevo en Plaza Nueva** y un **bosque de luz** en la calle Ángel Ganivet.
+En Granada las **luces de Navidad se encendieron el miércoles 2 de diciembre de 2026** en **Puerta Real**. Son más de **2,7 millones de luces LED**, un **abeto gigante nuevo en Plaza Nueva** y un **bosque de luz** en la calle Ángel Ganivet.
 
 Te cuento a qué hora es el encendido, qué calles merecen la pena y cómo combinarlo con la Alhambra 👇
 

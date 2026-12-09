@@ -42,7 +42,7 @@ faq:
   - q: "¿Cuántas luces tiene Albacete en Navidad 2026?"
     a: "310 arcos luminosos y alumbrado ornamental en más de 190 árboles: 250 arcos y 150 árboles en la capital, y 60 arcos y 40 árboles en las pedanías."
   - q: "¿Cuándo se encienden las luces de la Feria de Albacete?"
-    a: "El alumbrado de la Feria se enciende el 28 de noviembre a las 19:00 en el Recinto Ferial."
+    a: "El alumbrado de la Feria se encendió el 28 de noviembre a las 19:00 en el Recinto Ferial."
   - q: "¿Qué ver en Albacete en Navidad?"
     a: "El Altozano, la calle Ancha con el túnel de luz, la Catedral de San Juan Bautista y el centro peatonal iluminado."
 ---

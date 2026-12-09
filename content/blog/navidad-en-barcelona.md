@@ -54,7 +54,7 @@ faq:
 guia: /assets/guias/guia-barcelona-chenoaventuras.pdf
 guiaTitulo: 'Guía Barcelona en PDF'
 ---
-Barcelona en Navidad huele a castañas asadas, tiene un mercado de belenes con **240 años** de historia junto a la Catedral y unos personajes que no verás en ningún otro sitio: el **caganer** y el **Tió**. Las luces del **paseo de Gràcia** se encienden el **26 de noviembre**.
+Barcelona en Navidad huele a castañas asadas, tiene un mercado de belenes con **240 años** de historia junto a la Catedral y unos personajes que no verás en ningún otro sitio: el **caganer** y el **Tió**. Las luces del **paseo de Gràcia** se encendieron el **26 de noviembre**.
 
 Te cuento las fechas oficiales de 2026, los horarios y qué ver 👇
 

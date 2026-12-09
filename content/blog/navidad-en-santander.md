@@ -8,7 +8,7 @@ lugar: 'Plaza del Ayuntamiento, Santander'
 lat: 43.4647
 lng: -3.8044
 provincia: Cantabria
-excerpt: 'Navidad en Santander 2026: las luces se encienden el viernes 4 de diciembre en la plaza del Ayuntamiento. Navilia Light Park en los Jardines de Pereda, pista de hielo en la Porticada, mercado navideño y lo que falta por confirmar.'
+excerpt: 'Navidad en Santander 2026: las luces se encendieron el viernes 4 de diciembre en la plaza del Ayuntamiento. Navilia Light Park en los Jardines de Pereda, pista de hielo en la Porticada, mercado navideño y lo que falta por confirmar.'
 cover: /assets/img/blog/navidad-en-santander/portada.webp
 tags:
   - Actividades
