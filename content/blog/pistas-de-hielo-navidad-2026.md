@@ -1,7 +1,7 @@
 ---
 title: 'Pistas de hielo de Navidad 2026 en España: fechas y precios por ciudad'
 seoTitle: 'Pistas de hielo Navidad 2026: fechas y precios en España'
-seoDescription: 'Pistas de hielo de Navidad 2026 en España: Madrid (Matadero y Cibeles), Bilbao (hielo natural en el Arenal), Valencia, Oviedo, Gijón, Valladolid, Zaragoza, Sevilla, Getafe, Girona, Ávila, Soria y más. Fechas, precios y cuáles son de hielo de verdad.'
+seoDescription: 'Pistas de hielo de Navidad 2026 en España: Madrid (Matadero, Cibeles y Plaza de España), Bilbao (hielo natural en el Arenal), Valencia, Oviedo, Gijón, Valladolid, Zaragoza, Sevilla, Getafe, Girona, Ávila, Soria y más. Fechas, precios y cuáles son de hielo de verdad.'
 date: 2026-11-29T08:00:00.000Z
 evento: true
 lugar: 'España'
@@ -34,7 +34,7 @@ faq:
   - q: "¿Qué pistas de hielo son de hielo natural?"
     a: "La del muelle del Arenal de Bilbao, que vuelve a ser de hielo natural en 2026, y la de Getávoli en Getafe, que el Ayuntamiento anuncia como pista de hielo natural."
   - q: "¿Cuándo abren las pistas de hielo de Madrid?"
-    a: "La de Matadero, del 4 de diciembre al 6 de enero, y Cibeles sobre Hielo, en la Galería de Cristal del Palacio de Cibeles, del 13 de diciembre al 6 de enero."
+    a: "La de Matadero, del 4 de diciembre al 6 de enero; Cibeles sobre Hielo, en la Galería de Cristal del Palacio de Cibeles, del 13 de diciembre al 6 de enero; y la de hielo natural de La Navideña, en Plaza de España, del 21 de noviembre al 7 de enero (desde 9,50 € con patines)."
   - q: "¿Hace falta llevar guantes para patinar?"
     a: "En muchas son obligatorios, como en Bilbao o en Inverland de Gijón. Si no los llevas, suelen venderlos allí mismo."
 ---
@@ -59,6 +59,7 @@ Patinar sobre hielo es uno de los planes más navideños que hay, y este año mu
 <li><span><strong><a href="/blog/navidad-en-madrid.html">Madrid</a></strong> · Matadero</span><b>4 dic – 6 ene</b></li>
 <li><span><strong><a href="/blog/navidad-en-sevilla.html">Sevilla</a></strong> · Xtmas Ice, en Fibes (30 x 40 m)</span><b>desde 4 dic</b></li>
 <li><span><strong><a href="/blog/navidad-en-madrid.html">Madrid</a></strong> · Cibeles sobre Hielo</span><b>13 dic – 6 ene</b></li>
+<li><span><strong><a href="/blog/navidad-en-madrid.html">Madrid</a></strong> · Plaza de España (La Navideña), hielo natural de 600 m²</span><b>21 nov – 7 ene · desde 9,50 €</b></li>
 <li><span><strong><a href="/blog/navidad-en-zaragoza.html">Zaragoza</a></strong> · plaza del Pilar (cubierta)</span><b>en Navidad</b></li>
 <li><span><strong><a href="/blog/magicas-navidades-torrejon.html">Torrejón de Ardoz</a></strong> · Ice Festival, en Mágicas Navidades</span><b>hasta 10 ene · aparte</b></li>
 </ul><p>Precios con patines incluidos cuando así se indica. Santander tendrá pista en la plaza Porticada, pero sus fechas aún no son oficiales. Detalles y fuentes en el post de cada ciudad.</p></div>

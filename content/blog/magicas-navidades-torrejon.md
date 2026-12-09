@@ -21,7 +21,7 @@ lugar: 'Mágicas Navidades de Torrejón'
 lat: 40.4497
 lng: -3.4749
 provincia: 'Madrid'
-updated: 2026-12-06
+updated: 2026-12-09
 excerpt: 'Navidad en Torrejón de Ardoz 2026: del 14 de noviembre al 10 de enero. Entrada de 5 a 10 €, días de la Familia, Papá Noel volando, calendario y cómo llegar.'
 cover: /assets/img/blog/magicas-navidades-torrejon/portada.webp
 tags:
@@ -82,7 +82,7 @@ faq:
   - q: "¿Se puede entrar con perros?"
     a: "No se admiten mascotas, salvo perros guía. Tampoco bicicletas ni patinetes, y no hay consigna."
   - q: "¿Estarán Los Guachis en 2026?"
-    a: "Todavía no hay programación de 2026 publicada. En 2025, la Plaza de los Guachis abrió el 15 de noviembre en la Plaza Mayor de Torrejón, con un espectáculo y un videomapping, y era gratis para empadronados. Consulta el programa del Ayuntamiento cuando se publique."
+    a: "Sí. La Plaza de los Guachis abrió el sábado 21 de noviembre de 2026 en la Plaza Mayor de Torrejón y sigue hasta el 6 de enero. Es gratis: espectáculo, videomapping en la iglesia de San Juan Evangelista, villancicos, casetas de comercios y atracciones infantiles. Para la Casa de los Guachis hay que pedir invitación gratuita en la web municipal, que se abre cada viernes. Algunos días no abre (entre ellos el 24 y el 31 de diciembre): consulta el calendario del Ayuntamiento."
   - q: "¿Cuándo abren las Mágicas Navidades de Torrejón 2026?"
     a: "Abrieron el 14 de noviembre de 2026 y siguen hasta el 10 de enero de 2027, con algunos días cerrados (mira el calendario)."
   - q: "¿Dónde se celebran?"
