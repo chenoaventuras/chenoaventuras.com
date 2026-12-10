@@ -44,6 +44,8 @@ Casas blancas con balcones de colores, buganvillas en cascada, canales con puent
 
 Te cuento qué ver y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Puerto de Mogán</strong> está en el suroeste de Gran Canaria, a unos 55 km del aeropuerto y 24 km de Maspalomas. Con un paseo corto por el puerto, los canales y las calles con buganvillas tienes lo esencial. El centro es peatonal, así que aparca a la entrada. Los <strong>viernes</strong> hay un mercadillo muy conocido (confirma el horario).</div>
+
 <div class="article__callout"><strong>Cómo llegar, en corto:</strong> Puerto de Mogán está en el suroeste de Gran Canaria, a unos 55 km del aeropuerto (30-45 min por la GC-1) y 24 km de Maspalomas. Sin coche, llegan las guaguas 1 y 91 de Global. El centro es peatonal: aparca a la entrada.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

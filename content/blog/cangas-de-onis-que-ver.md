@@ -44,6 +44,8 @@ La **primera capital del reino de Asturias**, con un puente en arco sobre el rí
 
 Te cuento qué ver, su historia y qué hacer alrededor 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cangas de Onís</strong> se visita en un par de horas: el puente «romano» (medieval en realidad), la capilla de la Santa Cruz sobre un dolmen y el casco antiguo. Está a 11 km de Covadonga, 25 km de Ribadesella, 70 km de Gijón y 75 km de Oviedo, por lo que es la mejor base para los Picos de Europa.</div>
+
 <div class="article__callout"><strong>Cómo llegar, en corto:</strong> Cangas de Onís está a 25 km de Ribadesella, 70 km de Gijón y 75 km de Oviedo (alrededor de 1 h por la A-8 hasta Arriondas y luego la N-634). Desde aquí, Covadonga queda a 11 km por la AS-114.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

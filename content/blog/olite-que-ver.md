@@ -41,6 +41,8 @@ Un **castillo-palacio de cuento**, calles empedradas medievales y buen vino. **O
 
 Te cuento qué ver y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Olite</strong> está a unos 45 km de Pamplona (35 min por la AP-15) y se visita bien en una mañana o una tarde. Lo principal es el <strong>Palacio Real</strong> (entrada individual de adulto: 4,40 €, según su web oficial; confirma precio y horario), las murallas y las calles medievales. Aparca en las afueras y entra a pie.</div>
+
 <div class="article__callout"><strong>Cómo llegar, en corto:</strong> Olite está a unos 45 km de Pamplona (35 min por la AP-15, salida de Olite), 135 km de Zaragoza y 100 km de Logroño. También hay tren regional y autobús desde Pamplona. Aparca en las afueras y entra a pie.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
