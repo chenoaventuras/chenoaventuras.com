@@ -32,8 +32,12 @@ faq:
   - q: "¿Cómo llegar a Broto?"
     a: "Está en el Pirineo de Huesca, a unos 5 km de Torla, en la carretera hacia el Parque Nacional de Ordesa."
 actividades:
-  - t: "Vía ferrata del Sorrosal desde Torla-Ordesa"
-    u: "https://www.civitatis.com/es/torla-ordesa/via-ferrata-sorrosal/"
+  - t: "Barranquismo en el Pirineo aragonés desde Torla-Ordesa"
+    u: "https://www.civitatis.com/es/torla-ordesa/barranquismo-pirineo-aragones/"
+  - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido desde Huesca"
+    u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
+  - t: "Rafting familiar en el Pirineo (Aínsa)"
+    u: "https://www.getyourguide.es/ainsa-l2806/rafting-familiar-en-el-pirineo-t951740/"
 comer:
   - n: "Pizzería la Tea de Broto"
     r: 4.7
@@ -75,6 +79,8 @@ Y si quieres verla desde dentro, tiene una **vía ferrata** pegada al agua que y
 
 <div class="guide__head"><span class="eyebrow">Aventura</span><h2>La vía ferrata del Sorrosal</h2></div>
 <p>La <strong>vía ferrata de la Cascada del Sorrosal</strong> sube literalmente junto a la cascada, con el agua cayendo a tu lado. Es de dificultad media (<strong>K3</strong>), dura entre <strong>2 y 3 horas</strong> y tiene de todo: escaleras metálicas, pasamanos, un <strong>puente colgante</strong> y hasta un túnel excavado en la roca. Es apta para principiantes con buena forma física, siempre con el material adecuado o con guía.</p>
+<p><strong>Aviso:</strong> en diciembre de 2026 la vía ferrata está cerrada. Confirma con la empresa si ha reabierto antes de planificarla.</p>
+<!-- REVISAR EN MAYO 2027: si la vía ferrata del Sorrosal ha reabierto, quitar este aviso y volver a poner la actividad de Civitatis (https://www.civitatis.com/es/torla-ordesa/via-ferrata-sorrosal/) en las actividades de este post, Cola de Caballo, Senda de los Cazadores, Pirineo Aragonés, Panillo y Alquézar. -->
 <p>Yo la hice con guía y fue de lo mejor del viaje. Puedes reservarla <a href="https://gyg.me/yTLuLVWW" target="_blank" rel="noopener"><strong>aquí</strong></a> con mi código de descuento <strong>CHENOAVENTURAS5</strong>.</p>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/pirineo/sorrosal-barranco.webp" alt="Barranco del Sorrosal en Broto" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La cascada</h3><p>Unos <strong>80 metros</strong> en dos saltos, a 5 minutos andando desde el pueblo de Broto.</p></div></li>

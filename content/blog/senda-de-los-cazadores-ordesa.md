@@ -27,8 +27,12 @@ faq:
   - q: "¿Se puede hacer circular con la Cola de Caballo?"
     a: "Sí: Senda de los Cazadores, Faja de Pelay, Cola de Caballo y vuelta por el río Arazas. Calcula unas 7 horas."
 actividades:
-  - t: "Vía ferrata del Sorrosal desde Torla-Ordesa"
-    u: "https://www.civitatis.com/es/torla-ordesa/via-ferrata-sorrosal/"
+  - t: "Barranquismo en el Pirineo aragonés desde Torla-Ordesa"
+    u: "https://www.civitatis.com/es/torla-ordesa/barranquismo-pirineo-aragones/"
+  - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido desde Huesca"
+    u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
+  - t: "Rafting familiar en el Pirineo (Aínsa)"
+    u: "https://www.getyourguide.es/ainsa-l2806/rafting-familiar-en-el-pirineo-t951740/"
 comer:
   - n: "Restaurante Balcón del Pirineo Aragonés"
     r: 4.7

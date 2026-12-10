@@ -42,8 +42,8 @@ actividadesTitulo: 'Actividades cerca de Alquézar'
 actividades:
   - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido desde Huesca"
     u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
-  - t: "Vía ferrata del Sorrosal desde Torla-Ordesa"
-    u: "https://www.civitatis.com/es/torla-ordesa/via-ferrata-sorrosal/"
+  - t: "Barranquismo de 3 horas en los Pirineos y la Sierra de Guara"
+    u: "https://www.getyourguide.es/huesca-l101520/huesca-experiencia-de-barranquismo-de-3-horas-en-los-pirineos-t380269/"
   - t: "Visita guiada por Huesca"
     u: "https://www.civitatis.com/es/huesca/visita-guiada-huesca/"
 ---

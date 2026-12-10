@@ -33,8 +33,12 @@ faq:
   - q: "¿Qué hacer en el Pirineo Aragonés con niños?"
     a: "Las Pasarelas de Panticosa, la Cascada del Sorrosal en Broto, pasear por Aínsa o Lanuza y rutas fáciles como la del Ibón de Anayet en verano."
 actividades:
-  - t: "Vía ferrata del Sorrosal desde Torla-Ordesa"
-    u: "https://www.civitatis.com/es/torla-ordesa/via-ferrata-sorrosal/"
+  - t: "Barranquismo en el Pirineo aragonés desde Torla-Ordesa"
+    u: "https://www.civitatis.com/es/torla-ordesa/barranquismo-pirineo-aragones/"
+  - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido desde Huesca"
+    u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
+  - t: "Rafting familiar en el Pirineo (Aínsa)"
+    u: "https://www.getyourguide.es/ainsa-l2806/rafting-familiar-en-el-pirineo-t951740/"
   - t: "Vuelo en parapente biplaza en el Pirineo"
     u: "https://www.getyourguide.es/panticosa-l188186/vuelo-en-parapente-biplaza-en-el-pirineo-t1398071/"
 comer:

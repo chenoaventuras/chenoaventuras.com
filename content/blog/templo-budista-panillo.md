@@ -17,8 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
   - t: "Alquiler de kayak en el Congost de Mont-rebei"
     u: "https://www.getyourguide.es/barcelona-l45/barcelona-kayak-rental-in-the-mont-rebei-gorge-t1017662/"
-  - t: "Vía ferrata del Sorrosal desde Torla-Ordesa"
-    u: "https://www.civitatis.com/es/torla-ordesa/via-ferrata-sorrosal/"
+  - t: "Barranquismo de 3 horas en los Pirineos y la Sierra de Guara"
+    u: "https://www.getyourguide.es/huesca-l101520/huesca-experiencia-de-barranquismo-de-3-horas-en-los-pirineos-t380269/"
 faqTitulo: "Dudas sobre el templo budista de Panillo"
 faq:
   - q: "¿El templo budista de Panillo está en Zaragoza?"
