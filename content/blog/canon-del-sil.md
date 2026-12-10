@@ -63,6 +63,8 @@ Paredes de granito de cientos de metros cayendo al río, laderas cubiertas de **
 
 La mejor forma de verlo es desde dos sitios: **desde el río, en catamarán**, y desde lo alto, en sus miradores. Te cuento cómo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Cañón del Sil</strong> está en la Ribeira Sacra, entre Ourense y Lugo, a 30-45 minutos de Ourense ciudad y de Monforte de Lemos. Se ve de dos formas: <strong>en catamarán</strong> por el río (la ruta general de la Diputación de Lugo ronda los 9 €; en temporada alta, reserva) y desde sus <strong>miradores</strong>. Otoño, con los viñedos rojos y dorados, es muy buena época.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛴️</b><span>Catamarán</span></div><div><b>📸</b><span>Miradores</span></div><div><b>🍇</b><span>Viñedos en terrazas</span></div><div><b>🪨</b><span>Paredes de granito</span></div><div><b>🍷</b><span>Ribeira Sacra</span></div></div>
 

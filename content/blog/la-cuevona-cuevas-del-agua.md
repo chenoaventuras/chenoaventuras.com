@@ -42,6 +42,8 @@ Un pueblo al que solo se entra **atravesando una cueva**: la carretera pasa por 
 
 Te cuento cómo llegar, qué ver y qué hacer en el pueblo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>La Cuevona</strong> es una cueva natural de unos 300 m por la que pasa la carretera de acceso a Cuevas del Agua, a pocos kilómetros de Ribadesella. Se cruza <strong>a pie o en bici</strong>: el paso en coche está reservado a los vecinos. Al otro lado hay un pueblo muy pequeño donde probar sidra y queso.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cueva de 300 m</span></div><div><b>🛣️</b><span>Carretera por la cueva</span></div><div><b>🏘️</b><span>Pueblo</span></div><div><b>🍎</b><span>Sidra</span></div><div><b>🏞️</b><span>Entorno</span></div></div>
 
