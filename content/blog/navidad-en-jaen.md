@@ -71,6 +71,9 @@ Te cuento qué hay, las fechas de la Cabalgata y qué ver en la ciudad del Santo
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/sierra-de-cazorla.html">Sierra de Cazorla</a> · <a href="/blog/ubeda-baeza-que-ver.html">Úbeda y Baeza, Patrimonio de la Humanidad</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de Teleprensa (19 de noviembre de 2026), Andalucía Información y Hora Jaén (3 y 4 de diciembre de 2026). Fechas y horarios pueden cambiar: consúltalos en la web del Ayuntamiento. Las fotos son las de la guía de qué ver en Jaén (con sus créditos en ese post).</p>

@@ -72,6 +72,9 @@ Te cuento fechas, qué ver y cómo combinarlo con la sierra de Guara y el Pirine
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/raquetas-de-nieve-pirineo.html">Raquetas de nieve en el Pirineo</a> · <a href="/blog/ainsa-que-ver.html">Aínsa, la villa medieval del Pirineo</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del Ayuntamiento de Huesca (23 de noviembre de 2026) y de la prensa local (Aragón Digital, Onda Aragonesa). Fechas y horarios pueden cambiar: consúltalos en la web municipal. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Huesca_-_Plaza_Luis_L%C3%B3pez_Allu%C3%A9.jpg" target="_blank" rel="noopener">Ecelan</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:T%C3%ADmpano_de_la_portada_de_la_Catedral_de_Huesca.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Huesca_San_Pedro_el_Viejo_Claustro_75.jpg" target="_blank" rel="noopener">GFreihalter</a> (CC BY-SA 3.0)</p>

@@ -82,6 +82,9 @@ Te cuento la fecha del encendido, los horarios, qué ver y cómo organizarte �
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/islas-cies.html">Islas Cíes, para la primavera</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada el 9 de noviembre de 2026 en la prensa local (Atlántico Diario) y en la agenda de OcioVigo, a partir de lo anunciado por el Concello de Vigo; precios y horarios de la noria revisados el 28 de noviembre en <a href="https://metropolitano.gal/que-hacer/la-gran-atraccion-de-la-navidad-de-vigo-se-estrena-en-su-nueva-ubicacion-precios-y-horarios-de-la-noria/" target="_blank" rel="noopener">Metropolitano</a> y El Español. Revísalos antes de ir. Fotos de Wikimedia Commons de otras Navidades: <a href="https://commons.wikimedia.org/wiki/File:2024_Christmas_in_Vigo_(12).jpg" target="_blank" rel="noopener">Joseolgon</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:2024_Christmas_in_Vigo_(11).jpg" target="_blank" rel="noopener">Joseolgon</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:2024_Christmas_in_Vigo_(10).jpg" target="_blank" rel="noopener">Joseolgon</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:2024_Christmas_in_Vigo_(5).jpg" target="_blank" rel="noopener">Joseolgon</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:2024_Christmas_in_Vigo_(4).jpg" target="_blank" rel="noopener">Joseolgon</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Vigo-_Luces_de_Navidad_2017.jpg" target="_blank" rel="noopener">Contando Estrelas</a> (CC BY-SA 2.0)</p>

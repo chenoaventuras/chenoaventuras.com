@@ -71,6 +71,9 @@ Te cuento qué hay, con horarios 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/cartagena-que-ver.html">Qué ver en Cartagena</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Programa recogido por <a href="https://www.laguiago.com/murcia/navidad-murcia-2026-programacion-completa/" target="_blank" rel="noopener">La Guía GO! Murcia</a> (28 de noviembre de 2026). La fecha del Gran Árbol está pendiente de confirmación oficial: compruébala antes de ir. Fotos de Wikimedia Commons de Navidades anteriores: <a href="https://commons.wikimedia.org/wiki/File:Calle_Traper%C3%ADa._Murcia_en_Navidad.jpg" target="_blank" rel="noopener">J VC</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File:Plaza_Circular,_Murcia._Navidad_2018.jpg" target="_blank" rel="noopener">Julien Pedragosa</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File:El_Corte_Ingl%C3%A9s_Murcia_2023-12_Christmas-Navidad.jpg" target="_blank" rel="noopener">Keizers</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Centro_de_navidad_(Murcia,_diciembre_2016).jpg" target="_blank" rel="noopener">glow_net</a> (CC BY 2.0). Programa de Navidad 2026-2027 según <a href="https://rommurcia.es/programa-de-navidad-murcia-2026-2027-con-mercados-espectaculos-musica-y-actividades-para-toda-la-familia/" target="_blank" rel="noopener">Región Online Murcia</a> (30 de noviembre de 2026).</p>

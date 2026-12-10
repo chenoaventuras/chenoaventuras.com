@@ -194,6 +194,9 @@ Aquí tienes todo: fechas, horarios, precios, qué incluye la entrada, qué se p
 
 <!--actividades-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/parque-europa-torrejon.html">Parque Europa de Torrejón, para ir después de las fiestas</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en la web oficial y en fiestasdetorrejon.es (actualizada el 21 de noviembre de 2026). Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Magicas_Navidades_2024_-_Torrejon_de_Ardoz_-_Madrid_05.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Magicas_Navidades_2024_-_Torrejon_de_Ardoz_-_Madrid_01.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Magicas_Navidades_2024_-_Torrejon_de_Ardoz_-_Madrid_14.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torrej%C3%B3n_de_Ardoz,_Navidad_2018_01.jpg" target="_blank" rel="noopener">juandiazhidalgo</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Torrej%C3%B3n_de_Ardoz,_Navidad_2018_02.jpg" target="_blank" rel="noopener">juandiazhidalgo</a> (CC BY-SA 2.0).</p>

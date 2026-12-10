@@ -85,6 +85,9 @@ Aquí tienes todos ordenados por fecha, con horario y lo que hay que saber de ca
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/nieve-cerca-de-madrid.html">Dónde ver nieve cerca de Madrid este invierno</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas y horarios de la guía de Navidad de <a href="https://www.visitmadrid.es/navidad-madrid-2026-belenes-vivientes-planes-navidenos-comunidad" target="_blank" rel="noopener">Visit Madrid</a>, la web de turismo de la Comunidad de Madrid, consultada el 29 de noviembre de 2026. Pueden cambiar: confírmalos con cada ayuntamiento. Las fotos muestran los pueblos, no los belenes de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Escena_de_El_Lagar.JPG" target="_blank" rel="noopener">BelenVivienteBuitrago</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Colmenar_de_Oreja_-_Plaza_Mayor_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Vista_General_de_Mataelpino.jpg" target="_blank" rel="noopener">Pablets99</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Colmenar_Viejo_-_Bas%C3%ADlica_de_la_Asunci%C3%B3n_de_Nuestra_Se%C3%B1ora_03.JPG" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_El_Berrueco.jpg" target="_blank" rel="noopener">Dirección General de Turismo. Consejería de Economía e Innovación Tecnológica. Comunidad de Madrid</a> (CC BY 3.0 es).</p>

@@ -82,6 +82,9 @@ Te cuento qué hay, qué ver en la Ciudad Monumental y cómo organizarlo 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/trujillo-que-ver.html">Trujillo, a media hora de Cáceres</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de COPE Cáceres (13 de noviembre de 2026), Radio Interior y vivirEdiciones sobre el encendido del 27 de noviembre. Horarios y precios pueden cambiar: consúltalos en la web del Ayuntamiento. Las fotos son las de la guía de qué ver en Cáceres (con sus créditos en ese post).</p>

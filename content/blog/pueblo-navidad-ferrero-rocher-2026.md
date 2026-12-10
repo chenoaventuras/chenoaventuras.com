@@ -128,6 +128,9 @@ Ferrero publicó los 5 semifinalistas el 30 de noviembre, tras cerrar la segunda
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/sierra-de-cazorla.html">La Sierra de Cazorla, para cuando pasen las fiestas</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Semifinalistas, fechas de votación y encuentro del 2 de diciembre publicados por Ferrero Rocher y recogidos por Marketing Directo (30 de noviembre de 2026) e idealista/news (3 de diciembre de 2026); finalistas y votación final, según la información del 7 de diciembre de 2026 (Noticias Ciudad Rodrigo, La Gaceta de Salamanca, Hoy); fases y reglas, de la web oficial de la campaña. Las fechas pueden cambiar: consúltalas en la web oficial. Las fotos son las de la guía de cada pueblo en este blog (con sus créditos en cada post).</p>

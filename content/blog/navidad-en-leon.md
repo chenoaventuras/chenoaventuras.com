@@ -54,6 +54,9 @@ Te dejo el horario de cada día, dónde están las atracciones y qué ver en el 
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/valporquero-que-ver.html">Cuevas de Valporquero, una escapada de invierno desde León</a></div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Encendido, horarios y atracciones según <a href="https://ileon.eldiario.es/sociedad-y-vida/ciudad-leon-enciende-navidad-jueves-horarios-conciertos-cortes-trafico_1_13694833.html" target="_blank" rel="noopener">iLeón</a> (26 de noviembre de 2026). Posible traslado del mercado según Diario de León (noviembre de 2026). Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:SanMart%C3%ADnPlaza.jpg" target="_blank" rel="noopener">Arturo Castro</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Arbol_de_navidad_en_Le%C3%B3n_(diciembre_2006).jpg" target="_blank" rel="noopener">Emilio del Prado</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Ramo_Leon%C3%A9s._Plaza_de_las_Cortes_Leones,_Le%C3%B3n.jpg" target="_blank" rel="noopener">Mpozod</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Hostal_de_San_Marcos_(Le%C3%B3n).jpg" target="_blank" rel="noopener">Julianrejasdecastro</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:(Le%C3%B3n)_Plaza_Mayor.jpg" target="_blank" rel="noopener">Daniel Lobo</a> (CC0).</p>
