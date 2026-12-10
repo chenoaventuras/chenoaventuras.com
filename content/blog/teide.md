@@ -50,6 +50,8 @@ Con sus **3.715 metros**, el **Teide** es el pico más alto de España y uno de 
 
 Pero llegar al cráter no es tan simple como coger el teleférico: hace falta un **permiso** (y desde 2026, pagar una tasa si no eres residente). Te lo explico todo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Teide</strong> mide 3.715 m. El teleférico sube a 3.555 m en unos 8 minutos (unos 42 € ida y vuelta para no residentes), pero <strong>no incluye el permiso</strong> para el último tramo hasta el cráter. Ese permiso hay que reservarlo con antelación (el cupo se agota con semanas) y, desde 2026, el acceso al pico tiene una tasa de 15 € para no residentes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚠</b><span>Teleférico</span></div><div><b>🌋</b><span>Cráter</span></div><div><b>🎟️</b><span>Permiso al pico</span></div><div><b>🌅</b><span>Sombra del Teide</span></div><div><b>☁️</b><span>Mar de nubes</span></div></div>
 

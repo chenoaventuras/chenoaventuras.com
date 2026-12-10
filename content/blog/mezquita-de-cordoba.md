@@ -52,6 +52,8 @@ Entras y, de repente, estás en un **bosque de columnas** con arcos rojos y blan
 
 Te cuento cuánto cuesta, cómo entrar gratis y las curiosidades que no te puedes perder 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada general a la <strong>Mezquita-Catedral de Córdoba</strong> cuesta 15 € (12 € reducida, gratis para menores de 10 años). Se puede entrar <strong>gratis de lunes a sábado de 8:30 a 9:30</strong>, llegando con tiempo porque 10 minutos antes se cierra el acceso. La torre campanario cuesta 4 € más.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕌</b><span>Mezquita-Catedral</span></div><div><b>🌲</b><span>Bosque de columnas</span></div><div><b>🕌</b><span>Mihrab</span></div><div><b>🎟️</b><span>Entradas</span></div><div><b>🆓</b><span>Visita gratis</span></div></div>
 

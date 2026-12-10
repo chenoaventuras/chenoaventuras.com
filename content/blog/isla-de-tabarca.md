@@ -66,6 +66,8 @@ Una isla pequeñita, plana, con un pueblo amurallado, un faro y unas aguas tan c
 
 Te cuento cómo llegar, dónde meterte al agua y qué ver en la isla 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> a <strong>Tabarca</strong> se llega en barco; el trayecto más corto sale de <strong>Santa Pola</strong> y dura unos 25-30 minutos (también hay barcos desde Alicante y, en temporada, desde Torrevieja o Benidorm). La isla mide menos de 2 km, así que un día da para recorrerla, hacer snorkel en la reserva marina y comer un caldero.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛴️</b><span>Barco</span></div><div><b>🤿</b><span>Snorkel</span></div><div><b>🐠</b><span>Reserva marina</span></div><div><b>🧱</b><span>Pueblo amurallado</span></div><div><b>🏖️</b><span>Calas</span></div></div>
 

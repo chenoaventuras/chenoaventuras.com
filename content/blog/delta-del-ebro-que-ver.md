@@ -42,6 +42,8 @@ updated: 2026-11-21
 
 Te cuento qué ver, cuándo ir y cómo moverte por el delta 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Delta del Ebro</strong> (Tarragona) tiene unas 22.000 hectáreas de arrozales y unos 80 km de senderos llanos sobre los diques, ideales <strong>en bici</strong>. Hay flamencos todo el año (mejor por la tarde). Primavera, con los campos inundados, y otoño, con el arroz amarillo, son buenas épocas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌾</b><span>Arrozales</span></div><div><b>🦩</b><span>Flamencos</span></div><div><b>🚲</b><span>En bici</span></div><div><b>🏖️</b><span>Riumar</span></div><div><b>🏞️</b><span>Río Ebro</span></div></div>
 
