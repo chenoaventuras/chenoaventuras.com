@@ -61,6 +61,8 @@ Hay sitios que sorprenden por las vistas, otros por la historia, y luego está l
 
 Aquí te cuento cómo llegar, dónde aparcar, qué ver y las fotos que no te puedes perder 👇 Y si quieres verlo en movimiento, tienes el vídeo en [este reel de Instagram](https://www.instagram.com/reel/DcOyoVXRSZy/).
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Batería de Castillitos</strong>, en Cabo Tiñoso (Cartagena), se visita <strong>gratis</strong>, sin reservar y sin horario fijo, y el aparcamiento también es gratis. Con una hora la ves con calma. No hay bar, tienda ni fuente: lleva agua. Se construyó entre 1933 y 1936 y al atardecer es cuando mejor luce.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💣</b><span>Cañones Vickers</span></div><div><b>🏰</b><span>Fortaleza</span></div><div><b>🌊</b><span>Acantilado</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🕰️</b><span>Visitas guiadas</span></div></div>
 

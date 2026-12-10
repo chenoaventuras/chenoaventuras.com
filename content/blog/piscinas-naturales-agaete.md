@@ -44,6 +44,8 @@ Tres piscinas de agua de mar encajadas en la roca volcánica, a pocos pasos del 
 
 Te cuento cómo llegar y qué saber antes de meterte 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>piscinas naturales de Agaete</strong> (Las Salinas) son <strong>tres piscinas de agua de mar</strong> en la roca volcánica de Puerto de las Nieves, en el noroeste de Gran Canaria. El mar las renueva con las mareas y cada una tiene una profundidad distinta, así que ojo con los niños. Lleva <strong>calzado de agua</strong>: el fondo es de piedras.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏊</b><span>Tres piscinas</span></div><div><b>🌊</b><span>Agua de mar</span></div><div><b>🧴</b><span>Servicios</span></div><div><b>👟</b><span>Calzado de agua</span></div><div><b>🌅</b><span>Las Salinas</span></div></div>
 
