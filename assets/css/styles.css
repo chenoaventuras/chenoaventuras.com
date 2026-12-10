@@ -3171,3 +3171,9 @@ main::after { height: 44px; }
 
 /* aviso suave de afiliados bajo el bloque de actividades (4 o más enlaces) */
 .article__body .actbox__aviso { max-width: 68ch; margin: -4px auto 18px; font-size: .78rem; line-height: 1.45; color: #9a9a9a; }
+
+/* Botón «Sígueme en Instagram» dentro de los posts */
+.article__body .igfollow { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; max-width: 68ch; margin: 36px auto; padding: 18px 22px; background: var(--white); border-radius: var(--radius); border-left: 4px solid var(--gold); box-shadow: var(--shadow-sm); }
+.article__body .igfollow__txt { margin: 0; flex: 1 1 260px; color: var(--ink); line-height: 1.45; }
+.article__body .igfollow__btn { flex: 0 0 auto; white-space: nowrap; }
+@media (max-width: 560px) { .article__body .igfollow__btn { width: 100%; justify-content: center; } }

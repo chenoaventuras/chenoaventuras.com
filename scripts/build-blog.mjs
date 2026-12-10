@@ -397,6 +397,33 @@ function isIsland(p) {
   return canarias || baleares;
 }
 
+// Botón «Sígueme en Instagram»: uno hacia la mitad del post y otro al final.
+const IG_SVG = '<svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>';
+
+function igFollowBox(p, pos) {
+  const que = p.tags.includes("Pueblos") ? "pueblos con encanto" : p.tags.includes("Actividades") ? "actividades y aventuras" : p.tags.includes("Spots") ? "rincones y miradores" : p.tags.includes("Curiosidades") ? "curiosidades de España" : "planes y lugares por España";
+  const lead = pos === "mid" ? "¿Te está gustando?" : "¿Quieres descubrir más?";
+  return `<aside class="igfollow igfollow--${pos}" aria-label="Sígueme en Instagram"><p class="igfollow__txt"><strong>${lead}</strong> Sígueme en Instagram para descubrir más ${que}.</p><a class="btn igfollow__btn" href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener me">${IG_SVG}Sígueme en Instagram</a></aside>\n`;
+}
+
+function withIg(p, html) {
+  if (p.tags.includes("Descuentos") || p.noindex) return html;
+  const cands = [];
+  const re = /\n(?=<h2>|<div class="guide__head">)/g;
+  let m;
+  while ((m = re.exec(html))) cands.push(m.index + 1);
+  let out = html;
+  if (cands.length >= 4) {
+    const half = html.length / 2;
+    const ok = cands.filter((i) => i > html.length * 0.35 && i < html.length * 0.65);
+    if (ok.length) {
+      const at = ok.reduce((a, b) => (Math.abs(b - half) < Math.abs(a - half) ? b : a));
+      out = html.slice(0, at) + igFollowBox(p, "mid") + html.slice(at);
+    }
+  }
+  return out + "\n" + igFollowBox(p, "end");
+}
+
 function withNearby(body, box) {
   if (!box) return body;
   const i = body.indexOf('<div class="guide__cta">');
@@ -759,7 +786,7 @@ function renderPost(p, tagColorMap, nextPost, related = [], destino = null, near
       <section class="section">
         <div class="container">
 ${guideBox(p)}          <div class="article__body${p.wide ? " article__body--wide" : ""}">
-${withNearby(spreadActivities(p.html.includes("<!--faq-->") ? p.html : p.html + "<!--faq-->", p).replace("<!--guia-->", "").replace("<!--actividades-->", () => activitiesBox(p)).replace("<!--faq-->", () => (p.html.includes("<!--actividades-->") ? "" : activitiesBox(p)) + carBox(p) + eatBox(p) + faqBox(p)), nearbyBox(nearby, p))}
+${withIg(p, withNearby(spreadActivities(p.html.includes("<!--faq-->") ? p.html : p.html + "<!--faq-->", p).replace("<!--guia-->", "").replace("<!--actividades-->", () => activitiesBox(p)).replace("<!--faq-->", () => (p.html.includes("<!--actividades-->") ? "" : activitiesBox(p)) + carBox(p) + eatBox(p) + faqBox(p)), nearbyBox(nearby, p)))}
           </div>
 ${authorBox()}${
   related.length

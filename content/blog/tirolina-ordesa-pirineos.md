@@ -11,6 +11,7 @@ lng: -0.1198
 excerpt: 'La Tirolina Ordesa Pirineos, en Fiscal (Huesca), se anuncia como la más rápida del mundo: más de 2 km y hasta 160 km/h. Precio, peso, vuelo en pareja, bono regalo y cómo reservar.'
 cover: /assets/img/blog/tirolina-ordesa-pirineos/portada.webp
 coverPosition: center 55%
+igPermalink: 'https://www.instagram.com/p/DgvVV4MRR-J/'
 tags:
   - Actividades
   - Aragón
@@ -55,6 +56,8 @@ Tumbado boca abajo, colgado sobre el valle del río Ara y con las montañas de O
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚡</b><span>Hasta 160 km/h</span></div><div><b>📏</b><span>Más de 2 km</span></div><div><b>🚐</b><span>Subida en 4x4</span></div><div><b>👫</b><span>Solo o en pareja</span></div><div><b>🏔️</b><span>Vistas a Ordesa</span></div></div>
+
+Puedes ver cómo fue mi vuelo en [este reel de Instagram](https://www.instagram.com/p/DgvVV4MRR-J/), grabado en la propia tirolina.
 
 <div class="guide__head"><span class="eyebrow">Mi vuelo</span><h2>Cómo es la experiencia</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
