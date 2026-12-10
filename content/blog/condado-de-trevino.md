@@ -24,6 +24,8 @@ faq:
     a: "Es de Burgos (Castilla y León), aunque está totalmente rodeado por Álava (País Vasco)."
   - q: "¿Por qué Treviño pertenece a Burgos?"
     a: "Por razones históricas: perteneció a Castilla desde la Edad Media y se respetó al crear las provincias en 1833."
+  - q: "¿Por qué se llama Condado de Treviño?"
+    a: "Porque en 1453 el rey Juan II de Castilla dio a Diego Gómez Manrique el título de conde de Treviño. Según las fuentes consultadas, las villas de Treviño y La Puebla de Arganzón son de origen medieval y pertenecen a Castilla desde alrededor del año 1200."
   - q: "¿Dónde está el Condado de Treviño en el mapa?"
     a: "En el sur de Álava, justo debajo de Vitoria-Gasteiz. En el mapa se ve como una isla de Burgos rodeada por territorio alavés."
   - q: "¿Qué municipios forman el enclave de Treviño?"
@@ -48,7 +50,7 @@ comer:
     o: 704
     t: "Bar restaurante"
     d: "C. Mayor, 30"
-updated: 2026-12-07
+updated: 2026-12-10
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
@@ -70,7 +72,14 @@ Te cuento por qué pasa esto y qué ver allí 👇
 </div>
 
 <div class="guide__head"><span class="eyebrow">La curiosidad</span><h2>¿Por qué Treviño es de Burgos?</h2></div>
-<p>En la Edad Media Treviño pasó a manos de los reyes de <strong>Castilla</strong>, y después fue un condado de la familia Manrique. Cuando en 1833 se dibujaron las provincias actuales, se respetó su pertenencia histórica a <strong>Burgos</strong>, aunque geográficamente estaba dentro de Álava.</p><p>Desde entonces, los vecinos han pedido en varias ocasiones pasar a Álava, porque hacen casi toda su vida en <strong>Vitoria</strong>: trabajo, compras, médicos. Pero el cambio de provincia nunca se ha aprobado, y el enclave sigue ahí.</p><div class="guide__legend"><h3>🏚️ El pueblo maldito de Ochate</h3><p>Dentro del Condado está <strong>Ochate</strong>, un pueblo abandonado famoso por sus leyendas de ovnis y maldiciones. Te lo cuento en <a href="/blog/ochate-pueblo-maldito.html">este post</a>.</p></div>
+<p>En la Edad Media Treviño pasó a manos de los reyes de <strong>Castilla</strong>, y después fue un condado de la familia Manrique. Cuando en 1833 se dibujaron las provincias actuales, se respetó su pertenencia histórica a <strong>Burgos</strong>, aunque geográficamente estaba dentro de Álava.</p><p>Las fechas, según las fuentes que he consultado:</p>
+<ul>
+<li><strong>Siglo XII-XIII:</strong> Treviño y La Puebla de Arganzón nacen como villas medievales. Hay discrepancia sobre la fecha exacta (algunas fuentes hablan de mediados del siglo XII y otras sitúan el dominio castellano de Alfonso VIII hacia <strong>1200</strong>).</li>
+<li><strong>1254:</strong> Alfonso X concede el <strong>Fuero de Treviño</strong>.</li>
+<li><strong>1453:</strong> el rey Juan II de Castilla da a <strong>Diego Gómez Manrique</strong> el título de <strong>conde de Treviño</strong>, de ahí el nombre de «Condado».</li>
+<li><strong>1833:</strong> en la división provincial de Javier de Burgos primó el criterio histórico sobre el geográfico, y Treviño quedó dentro de la provincia de Burgos.</li>
+</ul>
+<p>Desde entonces, los vecinos han pedido en varias ocasiones pasar a Álava, porque hacen casi toda su vida en <strong>Vitoria</strong>: trabajo, compras, médicos. Pero el cambio de provincia nunca se ha aprobado, y el enclave sigue ahí.</p><div class="guide__legend"><h3>🏚️ El pueblo maldito de Ochate</h3><p>Dentro del Condado está <strong>Ochate</strong>, un pueblo abandonado famoso por sus leyendas de ovnis y maldiciones. Te lo cuento en <a href="/blog/ochate-pueblo-maldito.html">este post</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Mapa</span><h2>Dónde está el Condado de Treviño en el mapa</h2></div>
 <p>En el mapa de Álava, el enclave se ve como una <strong>isla en el sur de la provincia</strong>, a unos 15 km al sur de <strong>Vitoria-Gasteiz</strong>. Lo forman dos municipios de Burgos: el <strong>Condado de Treviño</strong>, el más grande, y <strong>La Puebla de Arganzón</strong>, al oeste, junto a la autovía A-1. Fuera del enclave, todo lo que lo rodea es Álava.</p>
