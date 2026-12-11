@@ -36,6 +36,8 @@ Una de las **plazas renacentistas más bellas de España**, dos torres enfrentad
 
 Te cuento qué ver, en qué orden y cómo combinar con la naturaleza de la sierra 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Alcaraz</strong> (Albacete) se ve en <strong>un día</strong>: su Plaza Mayor renacentista (BIC) con la Torre del Tardón y las lonjas es lo principal. Lo más cómodo es ir en <strong>coche</strong>; hay también una Vía Verde desde Albacete (unos 74 km). Lleva calzado cómodo por el empedrado.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🗼</b><span>Torre del Tardón</span></div><div><b>🏛️</b><span>Lonjas</span></div><div><b>🏚️</b><span>Castillo en ruinas</span></div><div><b>🌙</b><span>Plaza de noche</span></div></div>
 

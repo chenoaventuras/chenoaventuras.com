@@ -45,6 +45,8 @@ Calles empedradas, casas de **entramado de madera de sabina**, una muralla con o
 
 Te cuento qué ver, la leyenda y cómo combinarlo con el sabinar y La Fuentona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Calatañazor</strong> (Soria) se ve en <strong>medio día</strong> y está a unos 30 km de Soria capital; lo mejor es ir en <strong>coche</strong> (el bus es limitado). Llega temprano o al final de la tarde para verlo sin gente, y lleva calzado cómodo por el empedrado. Su leyenda: aquí Almanzor «perdió el tambor» en 1002.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Calles medievales</span></div><div><b>🏠</b><span>Casas de entramado</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🧱</b><span>Muralla</span></div><div><b>📜</b><span>Leyenda de Almanzor</span></div></div>
 

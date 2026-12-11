@@ -39,6 +39,8 @@ Un cañón pequeño, de paredes de colores y formas redondeadas, al que se llega
 
 Es corto y fácil, pero tiene truco: el GPS te puede llevar a otro sitio y casi no hay aparcamiento. Te cuento cómo organizarte 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Barranco de las Vacas</strong> (tobas de colores) está entre <strong>Agüimes y Temisas</strong> (Gran Canaria) y se llega <strong>andando en menos de 5 minutos</strong> desde la carretera. En el GPS busca «Tobas de Colores del Barranco de las Vacas». Hay muy poco aparcamiento: ve <strong>entre semana y temprano</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌈</b><span>Tobas de colores</span></div><div><b>📍</b><span>GPS</span></div><div><b>🌵</b><span>Entre Agüimes y Temisas</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🥾</b><span>Paseo corto</span></div></div>
 

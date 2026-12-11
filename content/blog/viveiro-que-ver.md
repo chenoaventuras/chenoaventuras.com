@@ -37,6 +37,8 @@ guiaTitulo: 'Guía Lugo y Ourense en PDF'
 
 Te cuento qué ver y cómo organizarte 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Viveiro</strong> (Lugo) se recorre andando en poco tiempo: la <strong>Porta de Carlos V</strong> (1548, gratis, BIC desde 1942) es la entrada al casco histórico amurallado, que acaba en la Praza Maior. Queda junto a la ría, en la Mariña lucense.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Porta de Carlos V</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🌉</b><span>Ponte da Misericordia</span></div><div><b>⛪</b><span>Ermita de San Roque</span></div><div><b>🌊</b><span>Ría y playas</span></div></div>
 

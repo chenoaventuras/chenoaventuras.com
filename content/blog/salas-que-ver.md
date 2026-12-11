@@ -44,6 +44,8 @@ Una villa con **conjunto histórico declarado bien de interés cultural**, una *
 
 Te cuento qué ver, su historia y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Salas</strong> (Asturias, a unos 45 km de Oviedo) es conjunto histórico (BIC desde 1994) y se ve en <strong>medio día</strong>: la Colegiata de Santa María la Mayor con el mausoleo de Fernando Valdés Salas, y la torre y el palacio Valdés Salas. Está junto al río Narcea, en el Camino Primitivo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Colegiata de Santa María</span></div><div><b>🗼</b><span>Torre y palacio</span></div><div><b>🏘️</b><span>Conjunto histórico</span></div><div><b>🏛️</b><span>Museo prerrománico</span></div><div><b>🍪</b><span>Carajitos del Profesor</span></div><div><b>🐟</b><span>Río Narcea y salmón</span></div></div>
 
