@@ -40,7 +40,9 @@ guiaTitulo: 'Guía Zaragoza en PDF'
 ---
 Una **catedral mudéjar**, una **plaza de toros octogonal** rodeada de viviendas, casas colgadas sobre el río y una judería conservada. **Tarazona**, al pie del Moncayo, es una de las ciudades más monumentales de Aragón y se ve bien en **un día**. Te lo cuento **por franjas del día**, con qué ver, curiosidades y dónde comer.
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Tarazona</strong> se ve bien en <strong>un día</strong>: catedral gótico-mudéjar (visitable desde 2011), la Plaza de Toros Vieja octogonal con viviendas, las Casas Colgadas y la judería. Está a algo más de una hora de Zaragoza y conviene ir en coche. Lleva calzado cómodo por las cuestas.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral mudéjar</span></div><div><b>🐂</b><span>Plaza de Toros Vieja</span></div><div><b>🕍</b><span>Judería</span></div><div><b>🏠</b><span>Casas Colgadas</span></div><div><b>🏘️</b><span>Casco antiguo</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Tarazona: lo básico</h2></div>

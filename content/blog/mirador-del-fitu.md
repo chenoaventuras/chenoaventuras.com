@@ -42,6 +42,8 @@ Un balcón natural en la **Sierra del Sueve** con vistas al **mar Cantábrico** 
 
 Te cuento qué se ve, cómo llegar y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Mirador del Fitu</strong> está en la Sierra del Sueve, a unos 600 m, y se llega <strong>en coche por la AS-260</strong> (entre Arriondas y Colunga). Desde allí ves el Cantábrico y los Picos de Europa. La <strong>niebla es frecuente</strong>: mira la previsión antes de subir.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌄</b><span>360 grados</span></div><div><b>🏔️</b><span>Picos de Europa</span></div><div><b>🌊</b><span>Mar</span></div><div><b>⛰️</b><span>Sierra del Sueve</span></div><div><b>🌫️</b><span>Entre nubes</span></div></div>
 

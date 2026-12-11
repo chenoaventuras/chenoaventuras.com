@@ -46,6 +46,8 @@ Arena blanca, agua cristalina (y fría, eso sí) y senderos que suben a faros co
 
 Para ir hay que coger un barco y, en temporada alta, **pedir una autorización** antes. Te explico cómo hacerlo paso a paso 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Islas Cíes</strong>: para ir hay que coger un barco desde Vigo, Cangas o Baiona (30-45 min) y, en <strong>Semana Santa y del 15 de mayo al 15 de septiembre</strong>, pedir una <strong>autorización gratuita</strong> en la web de la Xunta (hasta 90 días antes). Si reservas camping, no la necesitas. La joya es la <strong>playa de Rodas</strong>. No hay papeleras: te llevas la basura.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Playa de Rodas</span></div><div><b>🎟️</b><span>Autorización</span></div><div><b>⛴️</b><span>Barco</span></div><div><b>🗼</b><span>Faro de Cíes</span></div><div><b>💧</b><span>Laguna</span></div></div>
 

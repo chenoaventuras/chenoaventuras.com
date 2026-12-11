@@ -48,6 +48,8 @@ Una **pequeña playa de 125 metros** en la desembocadura del río Nueva, entre *
 
 Te cuento cómo llegar, cómo cambia con la marea y qué ver cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cuevas del Mar</strong> es una playa de unos <strong>125 metros</strong> en la desembocadura del río Nueva (Llanes, Asturias), entre acantilados con cuevas. Con <strong>marea alta casi desaparece</strong>: consulta la tabla de mareas y ve con marea baja. Lleva calzado cómodo para moverte por las rocas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>125 metros</span></div><div><b>🪨</b><span>Acantilados</span></div><div><b>🕳️</b><span>Cuevas</span></div><div><b>🌊</b><span>Mareas</span></div><div><b>🥾</b><span>Acceso</span></div></div>
 

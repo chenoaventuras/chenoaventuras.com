@@ -41,6 +41,8 @@ Un **edificio monumental** de piedra, con una **torre de 117 metros** y un patio
 
 Te cuento qué ver, cómo visitarla y cuánto cuesta aproximadamente 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Laboral Ciudad de la Cultura</strong> (Gijón) es la antigua Universidad Laboral, con una <strong>torre de unos 117 m</strong>. Hay visitas guiadas y subida a la torre (según Turismo Asturias, unos 5 € la visita y 2 € la torre). Confirma horarios y precios en la web oficial.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Antigua Universidad Laboral</span></div><div><b>🗼</b><span>Torre</span></div><div><b>🎟️</b><span>Visitas</span></div><div><b>⛪</b><span>Iglesia</span></div><div><b>🪨</b><span>Piedra</span></div></div>
 

@@ -37,6 +37,8 @@ Una **torre modernista** de casa indiana, un cargadero de mineral junto a la rí
 
 Te cuento qué ver, en qué orden y cómo combinarlo con As Catedrais 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ribadeo</strong> se ve en <strong>medio día</strong>: Torre de los Moreno, cargadero de mineral y paseo de unos 20 min hasta el faro de la Isla Pancha. Para la <strong>Playa de las Catedrales</strong> (a pocos km) necesitas <strong>marea baja</strong> y reserva de acceso en temporada alta.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Torre de los Moreno</span></div><div><b>🗼</b><span>Faro de la Isla Pancha</span></div><div><b>🌊</b><span>Mareas</span></div><div><b>🚢</b><span>Cargadero</span></div><div><b>🏖️</b><span>Playa de las Catedrales</span></div></div>
 
