@@ -36,6 +36,8 @@ Una playa de **500 metros de cantos rodados** entre acantilados de cuarcita, sin
 
 Te cuento cómo llegar, cómo es y qué tener en cuenta antes de ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Playa del Silencio</strong> (Castañeras, Cudillero): según el Ayuntamiento, 500 m de cantos rodados y poca arena. Se llega en <strong>unos 25 min</strong> por camino, pista y escaleras. El aparcamiento es muy pequeño (unos 5 coches): déjalo en el pueblo. No hay servicios: llévate la basura.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Gavieiru</span></div><div><b>🪨</b><span>Acantilados</span></div><div><b>🌊</b><span>Mar</span></div><div><b>🅿️</b><span>Aparcar</span></div><div><b>🌍</b><span>Protegida</span></div></div>
 

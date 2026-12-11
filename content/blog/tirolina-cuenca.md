@@ -51,6 +51,8 @@ guiaTitulo: 'Guía de Cuenca en PDF'
 ---
 Pocas tirolinas del mundo tienen un decorado como este: la **Hoz del Huécar** bajo tus pies y las **Casas Colgadas** de Cuenca al fondo. Son unos 40 segundos de vuelo que se recuerdan mucho más tiempo. Si estás pensando en tirarte, te cuento todo lo que necesitas saber.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Tirolina de Cuenca</strong>: unos <strong>445 m</strong> cruzando la Hoz del Huécar, hasta unos 120 m de altura y entre 70 y 80 km/h. El vuelo dura unos 40 segundos; con explicación y equipo, cuenta 30-45 min. Hay dos cables paralelos para tirarte a la vez con otra persona.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪂</b><span>Tirolina urbana</span></div><div><b>🏠</b><span>Casas Colgadas</span></div><div><b>🏞️</b><span>Hoz del Huécar</span></div><div><b>⏱️</b><span>Duración</span></div><div><b>🎟️</b><span>Precio</span></div></div>
 

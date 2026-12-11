@@ -53,6 +53,8 @@ guiaTitulo: 'Guía Segovia en PDF'
 ---
 Ver el **acueducto**, el **Alcázar** y la **catedral de Segovia** desde el aire, flotando en silencio mientras sale el sol, es de esas experiencias que se te quedan para siempre. Si estás pensando en regalarlo (o regalártelo), aquí te cuento todo lo que necesitas saber: precio, qué incluye, cuándo ir y qué llevar.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Vuelo en globo en Segovia</strong>: los precios van de unos <strong>120 € a más de 300 €</strong> según lo que incluya; a octubre de 2026, Spain.info muestra uno desde 205 €. El vuelo dura alrededor de 1 h y la experiencia completa unas 3 h. Se vuela <strong>al amanecer</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎈</b><span>Vuelo en globo</span></div><div><b>🏛️</b><span>Acueducto</span></div><div><b>🏰</b><span>Alcázar</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🌅</b><span>Amanecer</span></div></div>
 

@@ -37,6 +37,8 @@ En el extremo de **Cabo de Palos**, justo donde empieza el **Parque Regional de 
 
 Te cuento cómo llegar y qué hacer 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cala Reona</strong> (Cabo de Palos): unos 200 m de arena fina, con agua potable y aseos. El aparcamiento es gratuito pero en verano se llena pronto: llega temprano.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Arena dorada</span></div><div><b>🌊</b><span>Aguas tranquilas</span></div><div><b>🗼</b><span>Vistas al faro</span></div><div><b>🥾</b><span>Senderos de costa</span></div><div><b>🅿️</b><span>Parking gratis</span></div></div>
 

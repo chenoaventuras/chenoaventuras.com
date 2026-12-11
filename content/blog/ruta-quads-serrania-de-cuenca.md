@@ -48,6 +48,8 @@ guiaTitulo: 'Guía de Cuenca en PDF'
 ---
 A solo **20 minutos de Cuenca**, la Serranía esconde pistas forestales, caminos de tierra y senderos entre pinares perfectos para meterle gas a un **quad**. Es un plan que mezcla naturaleza y un poco de adrenalina, y lo mejor: **no necesitas experiencia**. Si es tu primera vez, te cuento cómo es para que vayas tranquilo.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ruta en quad</strong> (Villalba de la Sierra, a unos 20 min de Cuenca): dos opciones, <strong>30 minutos o 1 hora</strong>. Para conducir hace falta <strong>carnet de coche</strong>; los acompañantes, desde 7 años. Los quads son automáticos y siempre vas con guía titulado.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏍️</b><span>Quads</span></div><div><b>🌲</b><span>Pistas forestales</span></div><div><b>🌄</b><span>Miradores</span></div><div><b>🏞️</b><span>Serranía</span></div><div><b>📸</b><span>Fotos</span></div></div>
 

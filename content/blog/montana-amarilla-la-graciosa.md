@@ -42,6 +42,8 @@ Un volcán de colores amarillos, ocres y rojizos que cae directamente al mar, pl
 
 Te cuento la ruta paso a paso, las playas, la subida al volcán y todo lo que necesitas saber para hacerla 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Montaña Amarilla</strong> (La Graciosa): ruta costera de unos <strong>4 km</strong> desde Caleta de Sebo, de medio día con baños. No hay servicios: lleva agua, comida, crema y gorra.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌋</b><span>Montaña Amarilla</span></div><div><b>🏖️</b><span>Playa Francesa</span></div><div><b>🏖️</b><span>Playa de la Cocina</span></div><div><b>🥾</b><span>Ruta del sur</span></div><div><b>🌊</b><span>Costa</span></div></div>
 

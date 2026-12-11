@@ -45,6 +45,8 @@ Un faro blanco y negro en espiral sobre un cabo de pizarra oscura que parece de 
 
 Te cuento qué ver, cómo llegar con las restricciones del verano y qué rutas hacer por la zona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Favàritx</strong> está en el noreste de Menorca, a unos 20 km de Maó. En verano el acceso en coche suele restringirse: mira si hay autobús. No hay servicios: lleva agua, calzado cómodo y cortavientos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌑</b><span>Paisaje lunar</span></div><div><b>🗼</b><span>Faro de Favàritx</span></div><div><b>🏖️</b><span>Cala Presili</span></div><div><b>🦆</b><span>Albufera des Grau</span></div><div><b>🏘️</b><span>Es Grau</span></div></div>
 
