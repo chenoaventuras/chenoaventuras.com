@@ -52,6 +52,8 @@ Lleva casi **2.000 años** avisando a los barcos. La **Torre de Hércules**, en 
 
 Te cuento por qué se llama así, qué queda de la torre romana y cómo subir hasta arriba 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la península de A Coruña, a unos <strong>2 km del centro</strong>, rodeada por un gran parque junto al mar. <strong>Tiempo:</strong> Subir y bajar, <strong>una hora</strong>. Con el paseo por el parque de esculturas, cuenta con dos. <strong>Precio:</strong> El parque es <strong>gratis</strong>. Subir a la torre tiene una entrada de pocos euros (consulta los días de entrada gratuita en la web del Ayuntamiento).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Faro romano</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>🗿</b><span>Menhires</span></div><div><b>🌊</b><span>Paseo marítimo</span></div><div><b>⚔️</b><span>Leyenda de Hércules</span></div></div>
 

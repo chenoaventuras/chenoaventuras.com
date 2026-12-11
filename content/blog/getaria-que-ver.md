@@ -38,6 +38,8 @@ guiaTitulo: 'Guía Gipuzkoa en PDF'
 
 Te cuento qué ver y dónde comer 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa de <strong>Gipuzkoa</strong>, a 30 minutos de San Sebastián, entre Zarautz y Zumaia. <strong>Tiempo:</strong> Medio día para el pueblo y el Ratón. Un día entero con comida larga y museo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐭</b><span>El Ratón</span></div><div><b>⛵</b><span>Cuna de Elcano</span></div><div><b>👗</b><span>Museo Balenciaga</span></div><div><b>🐟</b><span>Pescado a la brasa</span></div><div><b>🍇</b><span>Txakoli</span></div></div>
 

@@ -43,6 +43,8 @@ En **El Hierro** casi no hay playas de arena. Es la isla más joven de Canarias 
 
 Te cuento cuáles son las mejores, cómo llegar a cada una, qué servicios tienen y, muy importante, cuándo **no** bañarse 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde están:</strong> Repartidas por toda la costa: en el valle de <strong>El Golfo</strong> (norte-oeste), en el <strong>noreste</strong> cerca de Valverde y en el <strong>sur</strong>, en el Mar de las Calmas. <strong>Cuándo ir:</strong> Con <strong>mar en calma</strong>, sobre todo de junio a octubre. Mira siempre el estado del mar antes de ir. <strong>Precio:</strong> <strong>Gratis</strong>. Lleva escarpines: la roca volcánica corta y resbala.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Charco Azul</span></div><div><b>🏊</b><span>Pozo de las Calcosas</span></div><div><b>🌊</b><span>Charco Manso</span></div><div><b>🏘️</b><span>Tamaduste</span></div><div><b>📅</b><span>Cuándo ir</span></div></div>
 

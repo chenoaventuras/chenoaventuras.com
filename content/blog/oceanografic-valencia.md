@@ -44,6 +44,8 @@ Belugas, tiburones nadando sobre tu cabeza en un túnel de cristal y edificios b
 
 Te cuento cuánto cuesta, el horario, cómo ahorrar con las combinadas y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> Cambia según el día: general de unos <strong>36 a 43 €</strong>; infantil (4-12) y mayores de 65, de unos <strong>27 a 32 €</strong>. Menores de 4, gratis. <strong>Horario:</strong> Desde las <strong>10:00</strong>; el cierre varía según el día. Taquillas, una hora antes. <strong>Duración:</strong> De <strong>3 a 4 horas</strong>. Ve con tiempo para los pases de delfines.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐳</b><span>Belugas</span></div><div><b>🦈</b><span>Túnel de tiburones</span></div><div><b>🐬</b><span>Delfines incluidos</span></div><div><b>🐧</b><span>Ártico y Antártico</span></div><div><b>🅿️</b><span>Parking 800 plazas</span></div></div>
 

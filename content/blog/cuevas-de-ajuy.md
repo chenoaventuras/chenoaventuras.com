@@ -42,6 +42,8 @@ Una playa de arena negra, un pueblito de pescadores y, a cinco minutos andando, 
 
 Te cuento cómo llegar, el sendero y lo que no debes hacer 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>costa oeste de Fuerteventura</strong>, en el pueblo de <strong>Ajuy</strong> (municipio de Pájara). Es un <strong>Monumento Natural</strong>. <strong>Precio:</strong> <strong>Gratis</strong> y sin horario: es un espacio natural abierto. <strong>Tiempo:</strong> Con <strong>una hora</strong> ves el sendero y las cuevas sin prisas; añade un rato para comer pescado en el pueblo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cuevas marinas</span></div><div><b>🪨</b><span>Rocas de 100 millones de años</span></div><div><b>🖤</b><span>Playa de arena negra</span></div><div><b>🥾</b><span>Sendero corto</span></div><div><b>💶</b><span>Gratis</span></div></div>
 

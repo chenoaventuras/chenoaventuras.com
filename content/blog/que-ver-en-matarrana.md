@@ -35,6 +35,8 @@ La llaman la **«Toscana española»**: colinas de olivos y almendros, pueblos m
 
 Te cuento los pueblos imprescindibles, las mejores pozas, cómo reservar el **Parrizal de Beceite** y cómo organizar 2, 3 o 4 días 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el noreste de <strong>Teruel</strong>, junto a Tarragona y Castellón. A 2 horas de Zaragoza y unas 2 h 15 min de Valencia o Barcelona. <strong>Cuántos días:</strong> Con <strong>2 días</strong> ves lo esencial. Con <strong>3-4</strong> sumas pozas y rutas con calma. <strong>Reservas:</strong> El <strong>Parrizal</strong> necesita <strong>reserva</strong> (parking unos 10 €). La Pesquera tiene parking obligatorio de pago en verano.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Valderrobres</span></div><div><b>🏘️</b><span>Calaceite</span></div><div><b>🏘️</b><span>Beceite</span></div><div><b>💧</b><span>Parrizal</span></div><div><b>🌿</b><span>Pasarelas</span></div></div>
 

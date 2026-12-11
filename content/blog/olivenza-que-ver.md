@@ -50,6 +50,8 @@ Calles blancas con nombres en dos idiomas, azulejos azules en las iglesias, colu
 
 Te cuento su curiosa historia y qué ver en uno de los pueblos más bonitos de Extremadura 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la frontera con Portugal, a unos <strong>25 minutos de Badajoz</strong> y a menos de una hora de Elvas, ya en Portugal. <strong>Tiempo:</strong> Con <strong>medio día</strong> ves lo principal. Combínalo con Badajoz o con Elvas para hacer un día completo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🇵🇹</b><span>Pasado portugués</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>⛪</b><span>Santa María Magdalena</span></div><div><b>🖼️</b><span>Azulejos</span></div><div><b>🍊</b><span>Naranjas</span></div></div>
 

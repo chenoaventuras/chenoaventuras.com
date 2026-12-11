@@ -49,6 +49,8 @@ Iglesias sin techo, calles llenas de escombros y fachadas agujereadas por las ba
 
 Es uno de los lugares más impactantes de España, con fama de **pueblo fantasma** y visitas nocturnas que ponen la piel de gallina 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos <strong>45 km de Zaragoza</strong>, unos 40 minutos en coche. <strong>Tiempo:</strong> La visita guiada dura <strong>alrededor de una hora</strong>. <strong>Precio:</strong> Solo se entra con <strong>visita guiada</strong> (de día o de noche). Las entradas se compran en <strong>belchite.es</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏚️</b><span>Ruinas de 1937</span></div><div><b>👻</b><span>Leyendas</span></div><div><b>🎬</b><span>Plató de cine</span></div><div><b>🧭</b><span>Visita guiada</span></div><div><b>⛪</b><span>San Agustín</span></div></div>
 

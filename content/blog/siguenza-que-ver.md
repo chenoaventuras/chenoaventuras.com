@@ -50,6 +50,8 @@ Una ciudad medieval de piedra rojiza, con una **catedral que parece una fortalez
 
 Te cuento qué ver y cómo combinar historia y naturaleza 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el norte de <strong>Guadalajara</strong>, a algo menos de dos horas de Madrid en coche o en tren. <strong>Tiempo:</strong> Un día para la ciudad. Suma otro medio día si quieres recorrer el Barranco del río Dulce.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🗿</b><span>El Doncel</span></div><div><b>🏰</b><span>Castillo-parador</span></div><div><b>🚂</b><span>Tren Medieval</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div></div>
 

@@ -45,6 +45,8 @@ Casas de piedra oscura, tejados de lajas de pizarra que brillan con la lluvia, c
 
 Te cuento qué pueblos ver, en qué orden, la ruta a la cascada de **Despeñalagua**, cuándo ir al hayedo de **Tejera Negra** y todo lo práctico para organizar la escapada desde Madrid 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde están:</strong> En la <strong>Sierra Norte de Guadalajara</strong>, a los pies del pico Ocejón. Tamajón está a unos <strong>130 km de Madrid</strong>. <strong>Tiempo:</strong> <strong>Un día</strong> para los pueblos principales y la cascada. <strong>Dos</strong> si sumas el hayedo o el Ocejón. <strong>Precio:</strong> <strong>Gratis</strong>. Solo pagas, si quieres, algún pequeño museo etnográfico.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⬛</b><span>Pizarra</span></div><div><b>🏘️</b><span>Tamajón</span></div><div><b>🏘️</b><span>Majaelrayo</span></div><div><b>🏘️</b><span>Campillo de Ranas</span></div><div><b>🏔️</b><span>Sierra</span></div></div>
 

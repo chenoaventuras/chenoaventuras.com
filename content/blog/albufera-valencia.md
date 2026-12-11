@@ -40,6 +40,8 @@ Un lago enorme y tranquilo rodeado de arrozales, barcas de madera deslizándose 
 
 Te cuento cómo hacer el paseo en barca, dónde ver el atardecer, qué comer en El Palmar y cuándo ir para ver aves 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos <strong>15-20 km al sur de Valencia</strong>, entre la ciudad y Sueca. <strong>Tiempo:</strong> <strong>Medio día</strong>: barca, comida o atardecer.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛶</b><span>Paseo en barca</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🥘</b><span>Paella</span></div><div><b>🌾</b><span>Arrozales</span></div><div><b>🦆</b><span>Aves</span></div></div>
 

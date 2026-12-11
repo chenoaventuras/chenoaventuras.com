@@ -36,6 +36,8 @@ Un túnel de ramas, helechos gigantes, musgo en cada piedra y el ruido del agua 
 
 Te cuento cómo llegar, qué se ve, qué senderos hay y cómo combinarlo con el cercano Charco Azul 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>San Andrés y Sauces</strong>, al final de la carretera <strong>LP-105</strong>, a unos 4 km del puente de Los Tilos. <strong>Tiempo:</strong> Una <strong>mañana o tarde</strong> para el bosque y el sendero corto; el día entero si haces rutas largas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 
 <div class="etiles"><div><b>🌳</b><span>Laurisilva</span></div><div><b>💧</b><span>Cascadas</span></div><div><b>🌿</b><span>Helechos gigantes</span></div><div><b>🥾</b><span>Senderos</span></div><div><b>🦅</b><span>Palomas endémicas</span></div></div>

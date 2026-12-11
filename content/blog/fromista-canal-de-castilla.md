@@ -49,6 +49,8 @@ En mitad de los campos de cereal de Tierra de Campos, donde el horizonte es una 
 
 Te cuento qué ver en San Martín, la historia del canal, cómo navegarlo en barco o recorrerlo en bici y qué ver cerca en el Camino de Santiago 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Tierra de Campos</strong> (Palencia), a unos 30 km de la capital, en pleno Camino de Santiago. <strong>Tiempo:</strong> <strong>Medio día</strong> para San Martín, la esclusa y el barco. <strong>Un día</strong> con bici o pueblos cercanos. <strong>Precio:</strong> San Martín tiene una <strong>entrada simbólica</strong>. El barco, unos <strong>5 €</strong> adultos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>San Martín románico</span></div><div><b>🔒</b><span>Esclusa cuádruple</span></div><div><b>🏞️</b><span>Canal de Castilla</span></div><div><b>🥾</b><span>Camino de Santiago</span></div><div><b>🏘️</b><span>Pueblo</span></div></div>
 

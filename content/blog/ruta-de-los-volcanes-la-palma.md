@@ -39,6 +39,8 @@ Un camino de ceniza por la cumbre de la isla, con conos volcánicos a los lados,
 
 Te cuento cómo es, cuánto se tarda, qué llevar y cómo organizar la vuelta 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Distancia:</strong> Unos <strong>17,5 km</strong> de El Pilar a Los Canarios (Fuencaliente). <strong>Tiempo:</strong> Entre <strong>6 y 7 horas</strong>. Sal pronto.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 
 <div class="etiles"><div><b>🌋</b><span>Conos y cráteres</span></div><div><b>🌲</b><span>Pinar canario</span></div><div><b>☁️</b><span>Mar de nubes</span></div><div><b>🥾</b><span>17 km</span></div><div><b>🔭</b><span>Vistas al Teide</span></div></div>

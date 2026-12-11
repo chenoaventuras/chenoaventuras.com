@@ -45,6 +45,8 @@ Casas blancas apiñadas en la ladera, un castillo con su torre vigilando desde a
 
 Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía de la [Sierra de Cazorla](/blog/sierra-de-cazorla.html)).
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el este de la provincia de <strong>Jaén</strong>, a una hora en coche de la capital. <strong>Tiempo:</strong> <strong>Medio día</strong> para el pueblo; añade la sierra para un fin de semana.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo de la Yedra</span></div><div><b>⛪</b><span>Ruinas de Santa María</span></div><div><b>🏘️</b><span>Casco BIC</span></div><div><b>🫒</b><span>Aceite de oliva</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
 

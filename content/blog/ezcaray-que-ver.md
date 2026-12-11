@@ -38,6 +38,8 @@ Un pueblo de la **Alta Rioja** con plazas porticadas, casas de piedra y balcones
 
 Te cuento qué ver, qué comprar y cómo combinarlo con la nieve 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cuándo ir:</strong> En <strong>otoño</strong> el paisaje se llena de colores y en <strong>invierno</strong> puedes combinarlo con esquí en Valdezcaray. En verano es más tranquilo. <strong>Cómo llegar:</strong> Queda a unos 60 km de Logroño por carretera. Valdezcaray está a pocos kilómetros del pueblo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plazas</span></div><div><b>🧶</b><span>Mantas</span></div><div><b>🏭</b><span>Real Fábrica</span></div><div><b>🌉</b><span>Puente</span></div><div><b>⛷️</b><span>Valdezcaray</span></div></div>
 

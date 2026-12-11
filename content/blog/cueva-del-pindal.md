@@ -41,6 +41,8 @@ Una cueva con **pinturas de hace miles de años** a pocos metros del acantilado.
 
 Te cuento qué se ve, cómo visitarla y qué hay cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde:</strong> Cerca de Pimiango, junto a la costa. <strong>Reserva:</strong> Imprescindible por teléfono: <strong>608 175 284</strong>, de miércoles a domingo de 15:00 a 17:00.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎨</b><span>Arte rupestre</span></div><div><b>🏛️</b><span>Patrimonio de la Humanidad</span></div><div><b>🕳️</b><span>Interior de la cueva</span></div><div><b>🌊</b><span>Costa de Pimiango</span></div><div><b>🎟️</b><span>Visitas guiadas</span></div></div>
 

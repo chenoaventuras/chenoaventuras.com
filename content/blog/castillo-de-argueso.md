@@ -37,6 +37,8 @@ En el sur de Cantabria, donde los valles verdes ya se parecen a Castilla, un **c
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Hermandad de Campoo de Suso</strong>, a unos 20 minutos de Reinosa. <strong>Tiempo:</strong> Entre <strong>1 y 1,5 horas</strong> para el castillo y su entorno. Medio día si sumas el poblado.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo medieval</span></div><div><b>🛖</b><span>Poblado cántabro</span></div><div><b>🐴</b><span>Caballos sueltos</span></div><div><b>⛷️</b><span>Alto Campoo cerca</span></div><div><b>🏞️</b><span>Valle de Campoo</span></div></div>
 

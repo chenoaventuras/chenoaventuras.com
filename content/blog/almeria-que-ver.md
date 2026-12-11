@@ -42,6 +42,8 @@ Una fortaleza árabe enorme sobre la ciudad, una catedral con almenas para defen
 
 Te cuento qué ver, su historia, dónde tapear y cómo combinarla con Cabo de Gata y el desierto de Tabernas 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sureste de <strong>Andalucía</strong>, junto al Mediterráneo, a unos 165 km de Granada. <strong>Tiempo:</strong> <strong>Un día</strong> para la ciudad. Dos o tres más para Cabo de Gata y Tabernas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Alcazaba</span></div><div><b>⛪</b><span>Catedral-fortaleza</span></div><div><b>🕳️</b><span>Refugios guerra civil</span></div><div><b>🍤</b><span>Tapas</span></div><div><b>🎬</b><span>Plató de cine</span></div></div>
 

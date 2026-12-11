@@ -44,6 +44,8 @@ Arena blanca, agua turquesa, pinos que llegan hasta la orilla y acantilados de p
 
 Te cuento cómo llegar (ojo con el verano), cómo pasar a Macarelleta y cómo disfrutarlas sin agobios 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>costa sur de Menorca</strong>, en el término de Ciutadella, entre Cala en Turqueta y Cala Galdana. <strong>Fuera de temporada:</strong> Se puede llegar en coche al <strong>aparcamiento</strong> (unas 160 plazas) y bajar andando unos minutos por el pinar.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Arena blanca</span></div><div><b>💧</b><span>Agua turquesa</span></div><div><b>🌲</b><span>Pinar hasta la orilla</span></div><div><b>🥾</b><span>Camí de Cavalls</span></div><div><b>🚌</b><span>Bus en verano</span></div></div>
 

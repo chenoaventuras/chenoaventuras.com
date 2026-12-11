@@ -38,6 +38,8 @@ Casas encaladas que bajan hasta el agua, barcas de pescadores varadas en la play
 
 Te cuento qué ver, cómo llegar y cómo visitar la casa de Dalí 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el extremo noreste de <strong>Girona</strong>, dentro del Parque Natural del Cap de Creus. <strong>Tiempo:</strong> <strong>Un día</strong> para el pueblo, Portlligat y el Cap de Creus.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Pueblo blanco</span></div><div><b>⛪</b><span>Iglesia de Santa Maria</span></div><div><b>🥚</b><span>Casa de Dalí</span></div><div><b>🗼</b><span>Faro del Cap de Creus</span></div><div><b>🌊</b><span>Calas y paseo</span></div></div>
 

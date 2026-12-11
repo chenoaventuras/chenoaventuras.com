@@ -44,6 +44,8 @@ Imagina un pueblo donde **las fachadas te miran**. En **Mogarraz**, en plena **S
 
 Te cuento de dónde sale la idea, qué ver y cómo combinarlo con La Alberca y Miranda del Castañar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> Está a unos 80-90 km de Salamanca. Deja el coche a la entrada y recorre el pueblo a pie: las calles son empinadas. <strong>Cuándo ir:</strong> Primavera y otoño. En verano y fines de semana hay muchos visitantes: ve a primera hora.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🖼️</b><span>Retratos en las fachadas</span></div><div><b>🏘️</b><span>Casas de entramado</span></div><div><b>🏺</b><span>Casa de las Artesanías</span></div><div><b>🥾</b><span>Camino del Agua</span></div><div><b>🌳</b><span>Sierra de Francia</span></div></div>
 

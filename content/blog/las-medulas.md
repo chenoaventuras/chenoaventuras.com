@@ -54,6 +54,8 @@ Picos rojos que parecen de otro planeta, castaños centenarios y galerías excav
 
 Te cuento cómo llegar, qué ruta hacer y desde dónde se ve mejor 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Bierzo (León)</strong>, a unos <strong>25 km de Ponferrada</strong>. <strong>Tiempo:</strong> Medio día: una ruta a pie y el Mirador de Orellán. <strong>Precio:</strong> El paraje es <strong>gratis</strong>. Algunas galerías y el aula arqueológica tienen entrada.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Montañas rojas</span></div><div><b>⛏️</b><span>Mina romana</span></div><div><b>🌄</b><span>Mirador de Orellán</span></div><div><b>🌰</b><span>Castaños</span></div><div><b>💧</b><span>Lago de Carucedo</span></div></div>
 

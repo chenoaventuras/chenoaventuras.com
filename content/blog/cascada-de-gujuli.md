@@ -39,6 +39,8 @@ A media hora de Vitoria, junto al pequeño pueblo de **Goiuri**, el arroyo **Oya
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Urkabustaiz</strong> (Álava), junto al pueblo de Goiuri, a unos 30 minutos de Vitoria. <strong>Precio:</strong> <strong>Gratis</strong> y sin horario. En verano casi no tiene agua.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Más de 100 m</span></div><div><b>🪨</b><span>Cañón de roca</span></div><div><b>👀</b><span>Mirador gratis</span></div><div><b>🚶</b><span>Paseo corto</span></div><div><b>🍂</b><span>Mejor con lluvia</span></div></div>
 

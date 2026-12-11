@@ -56,6 +56,8 @@ Para llegar a **Llívia** desde España tienes que **pasar por Francia**. Este p
 
 Te cuento cómo pasó, qué es la carretera «neutral» y la farmacia medieval que guarda su museo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Cerdanya</strong>, a unos 6 km de Puigcerdà, rodeada por el departamento francés de los Pirineos Orientales. <strong>Precio:</strong> El pueblo es <strong>gratis</strong>. El Museo Municipal, con la farmacia, tiene entrada barata.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗺️</b><span>Rodeado por Francia</span></div><div><b>💊</b><span>Farmacia antigua</span></div><div><b>🛣️</b><span>Carretera neutral</span></div><div><b>🏛️</b><span>Museo Municipal</span></div><div><b>🏘️</b><span>Pueblo</span></div></div>
 

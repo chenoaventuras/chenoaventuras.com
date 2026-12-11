@@ -49,6 +49,8 @@ Hubo un tiempo en que en España se iba al teatro como hoy se va al fútbol: en 
 
 Y no es lo único. Este pueblo de Ciudad Real tiene una de las plazas mayores más bonitas de España, con galerías verdes que no se parecen a nada de La Mancha, palacios de banqueros alemanes y unas berenjenas famosas en todo el país. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Campo de Calatrava</strong>, a 23 km de Ciudad Real y a unos <strong>200 km de Madrid</strong>. <strong>Tiempo:</strong> <strong>Medio día</strong> para el pueblo. Un día entero si sumas Calatrava la Nueva o las Tablas de Daimiel. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. Corral de Comedias <strong>8 €</strong>, visita teatralizada <strong>10,50 €</strong> y bono de 3 espacios <strong>9,50 €</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Corral de Comedias</span></div><div><b>🟩</b><span>Plaza Mayor verde</span></div><div><b>🍆</b><span>Berenjenas</span></div><div><b>🎪</b><span>Festival de Teatro</span></div><div><b>🏛️</b><span>Palacios</span></div></div>
 

@@ -51,6 +51,8 @@ Casas blancas encaladas, macetas azules, calles empinadas que se retuercen lader
 
 En sus paredes, unos azulejos cuentan la batalla en la que los moriscos se hicieron fuertes en lo alto del pueblo y resistieron hasta el final 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Axarquía</strong>, a solo <strong>6 km de Nerja</strong> y una hora de Málaga. <strong>Tiempo:</strong> El pueblo se ve en <strong>2-3 horas</strong>. Combínalo con Nerja y tienes el día completo. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. Solo pagarás el aparcamiento si lo dejas en el parking municipal.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Barrio morisco</span></div><div><b>🖼️</b><span>Azulejos de historia</span></div><div><b>⚔️</b><span>Batalla del Peñón</span></div><div><b>🍯</b><span>Miel de caña</span></div><div><b>🌄</b><span>Vistas</span></div></div>
 

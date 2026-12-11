@@ -37,6 +37,8 @@ En lo alto de **Almonaster la Real**, dentro de un castillo y rodeada de castañ
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Sierra de Aracena</strong>, al norte de Huelva, a 30 minutos de Aracena. <strong>Tiempo:</strong> Dos o tres horas para el pueblo y la mezquita. Un día si añades una ruta.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕌</b><span>Mezquita del siglo X</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🐂</b><span>Plaza de toros</span></div><div><b>🌳</b><span>Sierra de Aracena</span></div><div><b>🆓</b><span>Visita gratis</span></div></div>
 

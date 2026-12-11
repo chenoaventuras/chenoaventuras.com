@@ -40,6 +40,8 @@ Un campanario que se ve desde toda la llanura, casas de piedra en el interior de
 
 Te cuento qué ver y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>norte de Mallorca</strong>, junto a la bahía de Alcúdia. <strong>Tiempo:</strong> <strong>Medio día</strong> para el pueblo y la Albufera; añade la playa en verano.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Campanario gótico</span></div><div><b>🦩</b><span>s'Albufera</span></div><div><b>🏖️</b><span>Playa de Muro</span></div><div><b>🔥</b><span>Sant Antoni</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
 

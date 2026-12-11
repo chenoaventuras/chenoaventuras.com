@@ -48,6 +48,8 @@ Hay castillos que se ven desde lejos, y luego está el de **Molina de Aragón**:
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el este de <strong>Guadalajara</strong>, cerca del límite con Teruel. <strong>Tiempo:</strong> Medio día para el castillo y el pueblo. Un día si sumas el entorno.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo gigante</span></div><div><b>🗼</b><span>Torre de Aragón</span></div><div><b>🌉</b><span>Puente viejo</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🪨</b><span>Geoparque</span></div></div>
 

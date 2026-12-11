@@ -40,6 +40,8 @@ guiaTitulo: 'Guía Salamanca en PDF'
 
 Te cuento qué ver, qué son las batipuertas y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> A unos 75 km de Salamanca, pasando por Béjar. Hay aparcamiento a la entrada: el pueblo es empinado y se recorre a pie. <strong>Cuándo ir:</strong> Primavera y otoño. En invierno hace frío, pero el pueblo tiene un ambiente especial.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚪</b><span>Batipuertas</span></div><div><b>💧</b><span>Regaderas</span></div><div><b>🥓</b><span>Casa Chacinera</span></div><div><b>⛪</b><span>Iglesia de la Asunción</span></div><div><b>⛰️</b><span>Sierra de Béjar</span></div></div>
 

@@ -57,6 +57,8 @@ Mucho antes de que Shakespeare escribiera *Romeo y Julieta*, Teruel ya tenía su
 
 Visitar a los **Amantes de Teruel** es la excusa perfecta para descubrir una ciudad mudéjar que mucha gente se salta 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Aragón</strong>, a unas <strong>dos horas de Valencia y de Zaragoza</strong> por la A-23. <strong>Tiempo:</strong> El mausoleo en <strong>1 hora</strong>. La ciudad, en <strong>un día</strong>. <strong>Precio:</strong> El mausoleo tiene <strong>entrada</strong>, con varias opciones según si añades la iglesia, la torre o el claustro.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💘</b><span>Isabel y Diego</span></div><div><b>⚰️</b><span>Mausoleo</span></div><div><b>🗼</b><span>Torres mudéjares</span></div><div><b>🪜</b><span>Escalinata</span></div><div><b>🐂</b><span>Torico</span></div></div>
 

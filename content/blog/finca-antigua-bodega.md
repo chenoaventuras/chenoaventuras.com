@@ -24,6 +24,8 @@ Llegamos a **Finca Antigua** y qué gusto cuando alguien te recibe con alma. Fui
 
 Te cuento cómo fue la visita y cómo reservarla 👇 (y si quieres verla en vídeo, aquí tienes <a href="https://www.instagram.com/reel/DQOf8K7DKBY/" target="_blank" rel="noopener">el reel que hicimos juntos</a>).
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Los Hinojosos (Cuenca)</strong>, en la carretera de Quintanar a Los Hinojosos, km 11,5, entre las provincias de Cuenca y Toledo. <strong>Tiempo:</strong> La visita con cata dura <strong>alrededor de 2 horas</strong>. <strong>Reservas:</strong> Con <strong>cita previa</strong>, de lunes a sábado (domingos, consultando). Tel. <a href="tel:+34608583776">608 583 776</a>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Cata de vinos</span></div><div><b>🍇</b><span>Viñedos</span></div><div><b>🏛️</b><span>Sala de catas</span></div><div><b>🗝️</b><span>Vino de la llave</span></div><div><b>📅</b><span>Reservas</span></div></div>
 

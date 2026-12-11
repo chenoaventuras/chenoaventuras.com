@@ -43,6 +43,8 @@ Casi catorce kilómetros de arena dorada sin un solo edificio, olas del Atlánti
 
 Te cuento cómo llegar por la pista (y si tu coche de alquiler puede), por qué no hay que bañarse, el misterio de Villa Winter, el cementerio junto al mar y qué más ver en la península de Jandía 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa oeste de la <strong>península de Jandía</strong>, al sur de Fuerteventura, a unos 20 km de Morro Jable por pista. <strong>Tiempo:</strong> <strong>Medio día</strong> como mínimo. Un día entero si sumas el faro de Punta Jandía.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Playa salvaje</span></div><div><b>🏚️</b><span>Villa Winter</span></div><div><b>🪦</b><span>Cementerio</span></div><div><b>🌊</b><span>Oleaje</span></div><div><b>🚙</b><span>Pista de tierra</span></div></div>
 

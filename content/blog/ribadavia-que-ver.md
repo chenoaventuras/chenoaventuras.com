@@ -40,6 +40,8 @@ guiaTitulo: 'Guía Lugo y Ourense en PDF'
 
 Además, en la Navidad de 2024 fue el **pueblo ganador de Ferrero Rocher**. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Ourense</strong>, donde el río Avia se une al Miño, a medio camino entre Ourense y Vigo. <strong>Tiempo:</strong> Medio día para el casco histórico. Un día entero si visitas alguna bodega. <strong>Cuándo ir:</strong> En otoño, con la vendimia y las viñas rojas, o el último fin de semana de agosto para la <strong>Festa da Istoria</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✡️</b><span>Barrio judío</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🍷</b><span>Vino del Ribeiro</span></div><div><b>⛪</b><span>Románico</span></div><div><b>⚔️</b><span>Fiesta medieval</span></div></div>
 

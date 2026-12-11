@@ -46,6 +46,8 @@ Aquí nació Felipe II, aquí murió Colón, aquí vivió Cervantes cuando se pu
 Te cuento qué ver en Valladolid, cómo organizar el día y dónde ir de pinchos 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Horarios del espectáculo de luz y sonido, mercado y pista de hielo en mi post de <a href="/blog/navidad-en-valladolid.html">Navidad en Valladolid 2026</a>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el centro de Castilla y León, junto al río Pisuerga. A <strong>una hora de Madrid en AVE</strong>. <strong>Tiempo:</strong> <strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> si quieres museos con calma o escaparte a Peñafiel o Urueña. <strong>Precio:</strong> Muchos monumentos son <strong>gratis</strong> por fuera. El Museo de Escultura y la Casa de Cervantes tienen entrada barata.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏛️</b><span>Colegio de San Gregorio</span></div><div><b>⛪</b><span>San Pablo</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🔥</b><span>Incendio de 1561</span></div></div>
 

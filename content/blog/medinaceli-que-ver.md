@@ -53,6 +53,8 @@ Seguro que lo has visto cientos de veces sin saberlo: el arco que aparece en las
 
 Te cuento qué ver en uno de los pueblos más bonitos de Castilla 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Soria</strong>, junto a la A-2, a algo más de hora y media de Madrid y a dos de Zaragoza. <strong>Tiempo:</strong> Con <strong>dos o tres horas</strong> recorres el pueblo con calma. Ideal para parar en una ruta por la A-2. <strong>Precio:</strong> Pasear por el pueblo y ver el arco es <strong>gratis</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Arco romano</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏘️</b><span>Calles</span></div><div><b>🏰</b><span>Pueblo en lo alto</span></div><div><b>🌄</b><span>Vistas</span></div></div>
 

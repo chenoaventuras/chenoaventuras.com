@@ -46,6 +46,8 @@ Una iglesia gótica que parece una catedral, un castillo que hace de faro y un p
 
 Está pegado al País Vasco, a 30 km de Bilbao, y es perfecto para una escapada de un día. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el extremo oriental de Cantabria, a <strong>75 km de Santander</strong> y unos <strong>30 km de Bilbao</strong>. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco antiguo y el puerto. <strong>Precio:</strong> Pasear es <strong>gratis</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Iglesia gótica</span></div><div><b>🏰</b><span>Castillo-faro</span></div><div><b>🌉</b><span>Puente medieval</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>🍤</b><span>Qué comer</span></div></div>
 

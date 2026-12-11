@@ -46,6 +46,8 @@ Paredes de roca de cien metros, buitres planeando por encima de tu cabeza y, en 
 
 El **Cañón del Río Lobos** es uno de los rincones más mágicos de Soria 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Entre <strong>Soria y Burgos</strong>. La entrada más usada es <strong>Ucero</strong>, a 15 minutos de El Burgo de Osma. <strong>Tiempo:</strong> Ir y volver a la ermita, <strong>1-2 horas</strong>. Si recorres más cañón, <strong>medio día</strong>. <strong>Precio:</strong> <strong>Gratis</strong>. La ermita solo abre por dentro en fechas concretas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Ermita templaria</span></div><div><b>🕳️</b><span>Cueva Grande</span></div><div><b>🦅</b><span>Buitres</span></div><div><b>🥾</b><span>Senda</span></div><div><b>🏞️</b><span>Cañón</span></div></div>
 

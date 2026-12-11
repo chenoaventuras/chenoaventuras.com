@@ -42,6 +42,8 @@ guiaTitulo: 'Guía Gran Canaria en PDF'
 
 Te cuento qué ver, cuándo ir y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> En coche, por carreteras de montaña con curvas. Desde Las Palmas, algo más de una hora. <strong>Cuándo ir:</strong> Entre finales de enero y principios de marzo para los almendros en flor; febrero es el mejor mes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛰️</b><span>Roque Nublo</span></div><div><b>🌸</b><span>Almendros en flor</span></div><div><b>🏛️</b><span>Cruz de Tejeda</span></div><div><b>⛪</b><span>Iglesia del Socorro</span></div><div><b>🎄</b><span>Ganador de Ferrero 2025</span></div></div>
 

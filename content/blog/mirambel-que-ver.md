@@ -37,6 +37,8 @@ En el **Maestrazgo de Teruel**, en mitad de montes y barrancos, un pueblo entero
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Maestrazgo</strong> de Teruel, a media hora de Morella. <strong>Tiempo:</strong> Unas <strong>dos horas</strong> para recorrerlo con calma.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Muralla del XIII</span></div><div><b>🪟</b><span>Celosías de yeso</span></div><div><b>🪨</b><span>Calles de piedra</span></div><div><b>🎬</b><span>Tierra y libertad</span></div><div><b>⛰️</b><span>Maestrazgo</span></div></div>
 

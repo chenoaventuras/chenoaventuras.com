@@ -66,6 +66,8 @@ Lleva en obras desde **1882** y aún no está terminada, pero ya tiene un récor
 
 Te cuento cómo lo consiguió, sus curiosidades y cómo visitarla sin quedarte sin entrada 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el barrio del Eixample de Barcelona, con parada de metro propia: <strong>Sagrada Família</strong> (líneas 2 y 5). <strong>Tiempo:</strong> Entre <strong>1,5 y 2 horas</strong> dentro. Más si subes a las torres. <strong>Entradas:</strong> Cómpralas <strong>online y con antelación</strong>: es el monumento más visitado de España y se agotan.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Iglesia más alta del mundo</span></div><div><b>🌲</b><span>Bosque de piedra</span></div><div><b>🌅</b><span>Fachada del Nacimiento</span></div><div><b>🗼</b><span>Torres</span></div><div><b>🎟️</b><span>Entradas</span></div></div>
 

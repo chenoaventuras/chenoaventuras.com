@@ -44,6 +44,8 @@ Un faro sobre las rocas, el Atlántico infinito delante y un mojón que marca el
 
 Te cuento qué ver, cómo llegar desde Santiago y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Costa da Morte</strong> (A Coruña), a unos <strong>89 km de Santiago</strong> por el Camino. <strong>Precio:</strong> <strong>Gratis</strong>: el cabo y el entorno del faro son de acceso libre. <strong>Cuándo ir:</strong> Al <strong>atardecer</strong>, aunque con niebla o temporal el cabo también impresiona.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Faro</span></div><div><b>🥾</b><span>Km 0 del Camino</span></div><div><b>🌅</b><span>Puesta de sol</span></div><div><b>🌊</b><span>Costa da Morte</span></div><div><b>⛰️</b><span>Monte Facho</span></div></div>
 

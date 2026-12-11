@@ -45,6 +45,8 @@ En la calle Cuchilleros, a dos pasos de la Plaza Mayor, hay un restaurante que a
 
 Te cuento su historia, las leyendas que lo rodean y qué pedir si te sientas a comer 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>calle de Cuchilleros, 17</strong>, bajando por el Arco de Cuchilleros desde la Plaza Mayor. <strong>Reserva:</strong> Es muy conocido entre turistas: <strong>reserva con antelación</strong>, sobre todo en fines de semana.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍽️</b><span>Restaurante más antiguo</span></div><div><b>🏆</b><span>Guinness</span></div><div><b>🐖</b><span>Cochinillo</span></div><div><b>📍</b><span>Plaza Mayor</span></div><div><b>📜</b><span>Historia</span></div></div>
 

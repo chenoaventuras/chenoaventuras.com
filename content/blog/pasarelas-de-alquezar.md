@@ -51,6 +51,8 @@ Pasarelas metálicas colgadas de la roca, un río de aguas turquesas por debajo 
 
 Te cuento cómo hacerla y qué ver en **Alquézar** antes o después 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Alquézar</strong>, en el Somontano (Huesca), a unos <strong>25 minutos de Barbastro</strong> y 45 de Huesca. <strong>Tiempo:</strong> La ruta circular dura <strong>1 h 30-2 horas</strong>. El pueblo, otra hora. <strong>Precio:</strong> La ruta tiene <strong>entrada</strong> de pocos euros. Mejor <strong>comprarla online</strong> en temporada.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Pasarelas</span></div><div><b>🏞️</b><span>Río Vero</span></div><div><b>🥾</b><span>Ruta circular</span></div><div><b>⛪</b><span>Colegiata</span></div><div><b>🧗</b><span>Barranquismo</span></div></div>
 

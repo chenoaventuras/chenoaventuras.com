@@ -42,6 +42,8 @@ Una plaza de granito enorme cerrada por un pazo señorial, viñedos que llegan c
 
 Te cuento qué ver, su historia, cuándo es la Fiesta del Albariño y dónde comer el mejor marisco 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la comarca de <strong>O Salnés</strong>, a orillas de la ría de Arousa, a unos 30 km de Pontevedra. <strong>Tiempo:</strong> <strong>Medio día o un día</strong>, con visita a una bodega.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Albariño</span></div><div><b>🏛️</b><span>Pazo de Fefiñáns</span></div><div><b>⛪</b><span>Ruinas de Santa Mariña</span></div><div><b>🏘️</b><span>Plaza</span></div><div><b>🦪</b><span>Marisco</span></div></div>
 

@@ -42,6 +42,8 @@ Gorilas a pocos metros, lémures saltando en una isla de Madagascar y una sabana
 
 Te cuento cuánto cuesta, cómo ahorrar, qué animales ver y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> General <strong>desde 29,50 €</strong>; de 4 a 12 años y mayores de 65, <strong>desde 23,50 €</strong>. Menores de 4, gratis. <strong>Horario:</strong> Abre <strong>todos los días del año</strong>; el horario cambia según la temporada (consúltalo en su calendario). Último acceso, una hora antes del cierre.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦍</b><span>Gorilas</span></div><div><b>🦒</b><span>Sabana africana</span></div><div><b>🐒</b><span>Madagascar</span></div><div><b>💸</b><span>Descuentos online</span></div><div><b>🅿️</b><span>Parking 7 €</span></div></div>
 

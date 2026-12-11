@@ -50,6 +50,8 @@ Torres de piedra, palacios con escudos, calles empedradas en cuesta y ni un solo
 
 Tan bien conservada está que Juego de Tronos la eligió para rodar escenas de Desembarco del Rey. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el centro de Extremadura, a unas <strong>3 horas de Madrid</strong> por la A-5 y a 45 minutos de Mérida. <strong>Tiempo:</strong> La Ciudad Monumental se ve en <strong>medio día</strong>, pero merece la pena dormir: de noche, iluminada, es otra ciudad. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. Subir a la Torre de Bujaco o al campanario de la concatedral tiene entrada (consulta precios antes de ir).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Ciudad Monumental</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🗼</b><span>Torre de Bujaco</span></div><div><b>🐉</b><span>Juego de Tronos</span></div><div><b>💧</b><span>Aljibe</span></div></div>
 

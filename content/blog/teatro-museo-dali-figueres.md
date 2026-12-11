@@ -44,6 +44,8 @@ Una cúpula de cristal gigante, una torre roja coronada de huevos y una fachada 
 
 Te cuento el horario, cuánto cuesta, cuándo es gratis y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> General <strong>desde 18,50 €</strong>, reducida desde 15 €. Con visita guiada, 26,50 €. Menores de 9 años, gratis. <strong>Horario de invierno:</strong> Octubre-marzo: <strong>martes a domingo, 10:30-18:00</strong>. Último acceso, 45 minutos antes. <strong>Lunes, cerrado</strong> (salvo festivos señalados). <strong>Duración:</strong> <strong>1 h 30 - 2 h</strong>. Visita libre, sin audioguía y sin cafetería dentro.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>24 salas</span></div><div><b>🥚</b><span>Torre Galatea</span></div><div><b>🔮</b><span>La cúpula</span></div><div><b>💎</b><span>Dalí·Joyas</span></div><div><b>🆓</b><span>Gratis el 6 de enero</span></div></div>
 

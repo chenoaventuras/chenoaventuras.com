@@ -40,6 +40,8 @@ Casas de colores colgadas sobre el agua, una sola calle que recorre el pueblo de
 
 Te cuento qué ver, cómo cruzar en barca y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Pegado a <strong>San Sebastián</strong>, en una bahía cerrada. Tiene varios barrios: <strong>Donibane</strong> (San Juan), <strong>San Pedro</strong>, Trintxerpe y Antxo. <strong>Tiempo:</strong> <strong>Medio día</strong>: paseo por Donibane, barca, Albaola y comida en el puerto. <strong>Precios:</strong> Libre <strong>10 €</strong> (reducida 7 €); guiada <strong>14 €</strong> (reducida 11 €). Menores de 6 años, gratis.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Calle única</span></div><div><b>🚤</b><span>Barca entre orillas</span></div><div><b>⛵</b><span>Nao San Juan</span></div><div><b>🐟</b><span>Pescado fresco</span></div><div><b>🚌</b><span>Cerca de Donostia</span></div></div>
 

@@ -52,6 +52,8 @@ Tres epidemias en diez años que apenas tocaron a los pueblos de alrededor, una 
 
 Se llega andando, entre robles, y lo que queda impone 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Condado de Treviño</strong> (Burgos), un enclave rodeado por Álava, a unos <strong>25-30 minutos de Vitoria</strong>. <strong>Tiempo:</strong> La ruta desde San Vicentejo, ida y vuelta, en unas <strong>2 horas</strong>. <strong>Precio:</strong> <strong>Gratis</strong>. Es un paseo por el monte.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏚️</b><span>Pueblo abandonado</span></div><div><b>⛪</b><span>Torre de la iglesia</span></div><div><b>🔺</b><span>Triángulo</span></div><div><b>⛪</b><span>Ermita de Burgondo</span></div><div><b>🌿</b><span>Ruinas</span></div></div>
 

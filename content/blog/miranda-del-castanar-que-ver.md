@@ -40,6 +40,8 @@ guiaTitulo: 'Guía Salamanca en PDF'
 
 Te cuento qué ver y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> A unos 70 km de Salamanca (algo más de una hora). Aparca fuera del recinto y recorre la villa a pie. <strong>Cuándo ir:</strong> Primavera y otoño. El pueblo está especialmente bonito con luz de tarde.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla con 4 puertas</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🌳</b><span>Sierra de Francia</span></div></div>
 

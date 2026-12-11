@@ -45,6 +45,8 @@ En mitad de La Mancha, entre viñedos y llanuras secas, hay un laberinto de agua
 
 Te cuento cómo es la visita, los tres itinerarios, qué aves ver, cuándo ir para encontrarlo con agua y su historia de supervivencia 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A 11 km de <strong>Daimiel (Ciudad Real)</strong>, a unos 30 km de la capital y 190 de Madrid. <strong>Tiempo:</strong> <strong>Dos o tres horas</strong> para los itinerarios. Medio día con el centro de visitantes y el molino. <strong>Precio:</strong> <strong>Gratis</strong>, incluidas las visitas guiadas del parque (con reserva).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦆</b><span>Aves</span></div><div><b>🌉</b><span>Pasarelas sobre el agua</span></div><div><b>🔥</b><span>Humedal que ardió</span></div><div><b>🏝️</b><span>Isla del Pan</span></div><div><b>🗼</b><span>Torre de Prado Ancho</span></div></div>
 

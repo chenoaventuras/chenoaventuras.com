@@ -42,6 +42,8 @@ Una catedral gótica que se levanta sobre las murallas, a pie del mar, con uno d
 
 Te cuento qué ver, el famoso «ocho de luz» de la catedral, el castillo de Bellver, los patios del casco antiguo, qué comer y cómo moverte 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la bahía de Palma, en el suroeste de <strong>Mallorca</strong>, a 20 minutos del aeropuerto. <strong>Tiempo:</strong> <strong>Un día</strong> para lo esencial. <strong>Dos</strong> con museos, Santa Catalina y playa. <strong>Precio:</strong> Catedral unos <strong>10-11 €</strong>, Almudaina unos <strong>8 €</strong>, Bellver unos pocos euros (domingos gratis).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Palacio de la Almudaina</span></div><div><b>🌳</b><span>Parc de la Mar</span></div><div><b>🛁</b><span>Baños árabes</span></div><div><b>🏛️</b><span>La Lonja</span></div></div>
 

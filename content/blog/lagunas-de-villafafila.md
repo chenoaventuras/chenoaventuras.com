@@ -39,6 +39,8 @@ En plena llanura de **Tierra de Campos**, en Zamora, hay unas **lagunas saladas*
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el norte de <strong>Zamora</strong>, a unos 45 minutos de la capital y media hora de Benavente. <strong>Cuándo ir:</strong> De <strong>noviembre a febrero</strong> para los gansos; en primavera, para las avutardas. <strong>Precio:</strong> Ver las lagunas es <strong>gratis</strong>. La Casa del Parque abre solo algunos días: confírmalo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦢</b><span>Miles de gansos</span></div><div><b>🦃</b><span>Avutardas</span></div><div><b>💧</b><span>Lagunas saladas</span></div><div><b>🏠</b><span>Casa del Parque</span></div><div><b>🔭</b><span>Observatorios</span></div></div>
 

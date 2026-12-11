@@ -54,6 +54,8 @@ guiaTitulo: 'Guía Bizkaia en PDF'
 
 El bosque original murió, pero hay uno nuevo. Te cuento cómo visitarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Kortezubi (Bizkaia)</strong>, en la Reserva de la Biosfera de Urdaibai, a unos <strong>5 km de Gernika</strong>. <strong>Tiempo:</strong> La visita son <strong>1-2 horas</strong>, con un paseo desde el aparcamiento. <strong>Reserva:</strong> Se entra con <strong>reserva previa</strong> en la web de la Diputación de Bizkaia.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎨</b><span>Árboles pintados</span></div><div><b>👁️</b><span>Ojos del bosque</span></div><div><b>🌈</b><span>Rayas de colores</span></div><div><b>🗿</b><span>Figuras de Ibarrola</span></div><div><b>🕳️</b><span>Cueva de Santimamiñe</span></div></div>
 

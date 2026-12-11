@@ -40,6 +40,8 @@ Una **gruta llena de lagos y estalactitas**, un castillo con vistas a la sierra,
 
 Te cuento qué ver, qué comprar y cómo organizarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Reserva la gruta:</strong> La <strong>Gruta de las Maravillas</strong> es lo más visitado y en temporada alta las entradas se agotan. Reserva online. Hay una tarjeta turística que reúne gruta, castillo y Museo del Jamón y puede salir más barata: <strong>confirma precios en la web oficial</strong>. <strong>Cómo llegar:</strong> Aracena queda a unas 1 hora y 20 minutos de Sevilla y a algo más de 1 hora de Huelva. Lo cómodo es el coche.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦇</b><span>Gruta de las Maravillas</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>⛪</b><span>Iglesia prioral</span></div><div><b>🥓</b><span>Jamón ibérico</span></div><div><b>🌳</b><span>Sierra</span></div></div>
 

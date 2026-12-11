@@ -46,6 +46,8 @@ Una bahía en forma de concha, con una isla en medio y dos montes a los lados, u
 Te cuento qué ver, los mejores miradores, cómo ir de pintxos sin agobiarte, sus playas y sus fiestas 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> El 4 de diciembre hay 1.000 drones sobre La Concha. Todo en mi post de <a href="/blog/navidad-en-san-sebastian.html">Navidad en San Sebastián 2026</a>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa de <strong>Gipuzkoa</strong>, a 20 km de Francia y 100 km de Bilbao. <strong>Tiempo:</strong> <strong>Un día</strong> para lo esencial. <strong>Dos o tres</strong> para disfrutarla con calma y comer bien.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>La Concha</span></div><div><b>🏘️</b><span>Parte Vieja</span></div><div><b>🌊</b><span>Peine del Viento</span></div><div><b>🏛️</b><span>Kursaal</span></div><div><b>🍢</b><span>Pintxos</span></div></div>
 

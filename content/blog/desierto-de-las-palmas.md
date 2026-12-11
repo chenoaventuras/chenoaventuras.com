@@ -41,6 +41,8 @@ Con ese nombre, cualquiera esperaría arena y dunas. Pero el **Desierto de las P
 
 Te cuento qué ver y qué rutas hacer 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Entre <strong>Benicàssim</strong> y Castellón, a 20 minutos de la playa. <strong>Cuándo ir:</strong> Otoño, invierno y primavera. En verano hace mucho calor y hay riesgo de incendios.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛰️</b><span>El Bartolo, 729 m</span></div><div><b>⛪</b><span>Monasterio carmelita</span></div><div><b>🌊</b><span>Vistas al mar</span></div><div><b>🥾</b><span>Rutas</span></div><div><b>🔴</b><span>Rocas rojas</span></div></div>
 

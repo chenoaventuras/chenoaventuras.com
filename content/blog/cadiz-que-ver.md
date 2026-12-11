@@ -45,6 +45,8 @@ Una ciudad casi rodeada por el mar, con una catedral de cúpula dorada asomada a
 Te cuento qué ver, la cámara oscura de la Torre Tavira, cuándo ver el atardecer en la Caleta, qué comer y cómo es el Carnaval 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Pases de luces en San Juan de Dios, belenes y zambombas en mi post de <a href="/blog/navidad-en-cadiz.html">Navidad en Cádiz 2026</a>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En una península casi isla en la costa atlántica de Andalucía, a 120 km de Sevilla. <strong>Tiempo:</strong> <strong>Un día</strong> para el casco antiguo. <strong>Dos</strong> con playa y alguna escapada. <strong>Precio:</strong> Pasear es gratis. Catedral y torre, unos pocos euros; Torre Tavira, con entrada.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>La Caleta</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Castillo de San Sebastián</span></div><div><b>🔭</b><span>Torre Tavira</span></div><div><b>🎭</b><span>Carnaval</span></div></div>
 

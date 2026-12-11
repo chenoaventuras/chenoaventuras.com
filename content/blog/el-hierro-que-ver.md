@@ -50,6 +50,8 @@ Sin grandes hoteles, sin colas y con paisajes que parecen de otro planeta. **El 
 
 Es **Reserva de la Biosfera** y uno de los mejores sitios de Europa para bucear. Te cuento qué no te puedes perder 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> En <strong>ferry desde Los Cristianos</strong> (Tenerife) o en avión desde Tenerife Norte o Gran Canaria. <strong>Tiempo:</strong> Mínimo <strong>3 días</strong>. La isla es pequeña, pero cada carretera tiene un mirador donde parar.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌲</b><span>El Sabinar</span></div><div><b>🪨</b><span>Roque de la Bonanza</span></div><div><b>💧</b><span>Charco Azul</span></div><div><b>🌄</b><span>Mirador de la Peña</span></div><div><b>🌬️</b><span>Energía del viento</span></div></div>
 

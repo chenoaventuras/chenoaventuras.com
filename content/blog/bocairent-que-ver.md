@@ -44,6 +44,8 @@ Un pueblo colgado de una peña, un acantilado agujereado por cincuenta ventanas 
 
 Te cuento qué ver, cuánto cuestan las visitas y qué tener en cuenta 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la comarca de la <strong>Vall d'Albaida</strong>, en el interior de la provincia de Valencia, cerca de Ontinyent. <strong>Tiempo:</strong> <strong>Un día</strong> para el casco, las Covetes y la plaza de toros sin prisas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Covetes dels Moros</span></div><div><b>🐂</b><span>Plaza de toros en la roca</span></div><div><b>🏘️</b><span>Casco medieval</span></div><div><b>❄️</b><span>Cava de nieve</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
 

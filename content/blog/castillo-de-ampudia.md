@@ -39,6 +39,8 @@ En mitad de la llanura de **Tierra de Campos** aparece un castillo de torres y a
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Palencia</strong>, a unos 25 km de Valladolid y de Palencia. <strong>Tiempo:</strong> Medio día: <strong>una hora y media</strong> para el castillo y otro rato para el pueblo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del XV</span></div><div><b>🏺</b><span>Colección Fontaneda</span></div><div><b>🪵</b><span>Soportales</span></div><div><b>⛪</b><span>Giralda de Campos</span></div><div><b>🌾</b><span>Tierra de Campos</span></div></div>
 

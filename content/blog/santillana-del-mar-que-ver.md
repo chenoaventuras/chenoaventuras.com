@@ -53,6 +53,8 @@ Dicen que **Santillana del Mar** es la villa de las tres mentiras: **ni es santa
 
 Casonas con escudos, balcones de madera llenos de flores, una colegiata románica y, a dos kilómetros, la réplica de la cueva con las pinturas más famosas de la prehistoria 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el centro de <strong>Cantabria</strong>, a unos <strong>30 km de Santander</strong> (media hora en coche) y muy cerca de Torrelavega. <strong>Tiempo:</strong> El pueblo en <strong>2-3 horas</strong>. Con la Neocueva de Altamira, <strong>un día completo</strong>. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. La colegiata tiene entrada y el Museo de Altamira cuesta unos <strong>3 €</strong> (gratis sábados por la tarde y domingos).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Colegiata</span></div><div><b>🏘️</b><span>Calles empedradas</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏛️</b><span>Casonas blasonadas</span></div><div><b>🎨</b><span>Altamira</span></div></div>
 

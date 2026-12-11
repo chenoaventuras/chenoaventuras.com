@@ -59,6 +59,8 @@ Unos **huevos gigantes** sobre el tejado, un **oso disecado** en la entrada y un
 
 Te cuento su historia, cómo conseguir entrada (se agotan) y qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la cala de <strong>Portlligat</strong>, a 15 minutos andando de Cadaqués (Girona). <strong>Reserva:</strong> Solo se visita en <strong>grupos pequeños con hora</strong>. Reserva online con días o semanas de antelación. <strong>Horario:</strong> Nov-mar: <strong>martes a domingo, 10:30-18:00</strong>. Abr-oct: todos los días (9:30-20:00 del 15 de junio al 13 de septiembre). Cierre de invierno (en 2026, 7 ene-11 feb).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥚</b><span>Huevos gigantes</span></div><div><b>🐻</b><span>Oso</span></div><div><b>🏠</b><span>Casa de pescadores</span></div><div><b>🌅</b><span>Ventana del amanecer</span></div><div><b>🎟️</b><span>Reserva</span></div></div>
 

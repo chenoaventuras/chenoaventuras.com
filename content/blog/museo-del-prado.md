@@ -44,6 +44,8 @@ Las Meninas, el Jardín de las Delicias, los fusilamientos del Tres de Mayo… E
 
 Te cuento cuánto cuesta, cuándo no pagar, por qué puerta entrar y qué obras no te puedes perder 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> General <strong>15 €</strong>; reducida <strong>7,50 €</strong> (+65, carné joven, familia numerosa). Al comprar eliges un pase horario. <strong>Horario:</strong> Lunes a sábado <strong>10:00-20:00</strong>; domingos y festivos <strong>10:00-19:00</strong>. Último acceso, 30 minutos antes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🖼️</b><span>Velázquez y Goya</span></div><div><b>🎟️</b><span>Entrada 15 €</span></div><div><b>🆓</b><span>Gratis 2 últimas horas</span></div><div><b>🚇</b><span>Metro Estación del Arte</span></div><div><b>🎧</b><span>Audioguía 5 €</span></div></div>
 

@@ -57,6 +57,8 @@ Puentes de piedra sobre el río Quiviesa, una torre medieval en mitad de la plaz
 
 A solo 3 km está el **Monasterio de Santo Toribio**, uno de los cinco lugares santos de la cristiandad porque guarda el **Lignum Crucis**, el trozo más grande que se conserva de la cruz de Cristo. Te cuento qué ver en los dos 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de Cantabria, en el valle de Liébana, a unos <strong>115 km de Santander</strong> (1 h 45 min). <strong>Tiempo:</strong> <strong>Medio día</strong> para Potes y Santo Toribio. Un fin de semana si sumas Fuente Dé y el Desfiladero de La Hermida. <strong>Precio:</strong> Pasear por Potes y entrar en el monasterio es <strong>gratis</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puentes de Potes</span></div><div><b>⛪</b><span>Santo Toribio</span></div><div><b>✝️</b><span>Año Jubilar</span></div><div><b>🥃</b><span>Orujo</span></div><div><b>🏔️</b><span>Picos de Europa</span></div></div>
 

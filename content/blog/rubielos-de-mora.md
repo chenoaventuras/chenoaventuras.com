@@ -39,6 +39,8 @@ guiaTitulo: 'Guía Teruel en PDF'
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la comarca de <strong>Gúdar-Javalambre</strong>, a unos 50 minutos de Teruel. <strong>Tiempo:</strong> Medio día. Un fin de semana si lo combinas con la sierra y la nieve.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Portales medievales</span></div><div><b>🏛️</b><span>Ayuntamiento y lonja</span></div><div><b>🖼️</b><span>Retablo gótico</span></div><div><b>🎨</b><span>Arte contemporáneo</span></div><div><b>⛷️</b><span>Nieve cerca</span></div></div>
 

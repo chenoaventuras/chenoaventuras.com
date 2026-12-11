@@ -45,6 +45,8 @@ Pueblos enteros de piedra roja, como si estuvieran hechos de barro cocido; otros
 
 Te cuento cómo es cada pueblo, la ruta en orden para no perderte ninguno y qué añadir para completar la escapada: Riaza, Ayllón, Maderuelo, las Hoces del Riaza y los hayedos 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Alrededor de <strong>Riaza</strong>, en la sierra de Ayllón, a unos 120 km de Madrid. <strong>Tiempo:</strong> <strong>Dos días</strong> para los ocho pueblos con calma; <strong>tres</strong> con Ayllón, Maderuelo y los hayedos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔴</b><span>Pueblos rojos</span></div><div><b>🏘️</b><span>Madriguera</span></div><div><b>🏘️</b><span>Villacorta</span></div><div><b>⛪</b><span>El Muyo</span></div><div><b>🚗</b><span>Ruta en coche</span></div></div>
 

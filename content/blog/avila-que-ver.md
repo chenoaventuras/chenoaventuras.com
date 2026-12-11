@@ -44,6 +44,8 @@ Dos kilómetros y medio de piedra, 87 torres y 9 puertas rodeando por completo u
 
 Te cuento qué ver en Ávila, cómo subir a la muralla (y cuándo es gratis), el mejor mirador, qué comer y qué ver cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos <strong>110 km de Madrid</strong>, a más de 1.100 metros de altitud: es la capital de provincia más alta de España. <strong>Tiempo:</strong> <strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> si quieres sumar Gredos o ir con calma. <strong>Precio:</strong> Muralla: <strong>8 €</strong> (5 € reducida). <strong>Gratis los martes de 14:00 a 16:00</strong>, salvo festivos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla</span></div><div><b>⛪</b><span>Catedral-fortaleza</span></div><div><b>⛪</b><span>San Vicente</span></div><div><b>✝️</b><span>Santa Teresa</span></div><div><b>🥩</b><span>Chuletón</span></div></div>
 

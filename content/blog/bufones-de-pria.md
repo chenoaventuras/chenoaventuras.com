@@ -43,6 +43,8 @@ Un agujero en la roca que **lanza chorros de agua de mar de más de diez metros*
 
 Te cuento qué son, cuándo funcionan y cómo verlos sin riesgos 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cuándo funcionan:</strong> Con marea alta y oleaje fuerte, el agua sale por el orificio en forma de chorro pulverizado. <strong>Dónde están:</strong> En la localidad de Llames, en Pría (Llanes). Es el conjunto de bufones más occidental de la costa asturiana.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌊</b><span>Bufones</span></div><div><b>⏳</b><span>Marea alta</span></div><div><b>🪨</b><span>Acantilado</span></div><div><b>⚠️</b><span>Seguridad</span></div><div><b>🏖️</b><span>Costa de Llanes</span></div></div>
 

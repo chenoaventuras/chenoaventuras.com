@@ -42,6 +42,8 @@ guiaTitulo: 'Guía Salamanca en PDF'
 
 Te cuento qué ver, los horarios del convento y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> A unos 20 km de Salamanca (20-25 min en coche). También hay autobús desde la estación. <strong>Horario del convento:</strong> En invierno, de martes a domingo de 10:30 a 14:00 y de 16:00 a 18:30; lunes cerrado. Reserva online si vas en grupo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Sepulcro de Santa Teresa</span></div><div><b>🏛️</b><span>Museo CARMUS</span></div><div><b>🏰</b><span>Torre del castillo</span></div><div><b>🌉</b><span>Puente sobre el Tormes</span></div><div><b>🚗</b><span>A 20 km de Salamanca</span></div></div>
 

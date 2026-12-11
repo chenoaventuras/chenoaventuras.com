@@ -54,6 +54,8 @@ A solo 20 minutos de Granada, el río Monachil se cuela por un cañón de roca c
 
 Es gratis, no hay que reservar y es apta para casi todo el mundo. Te cuento cómo es la ruta, dónde aparcar y lo que tienes que saber antes de ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> <strong>Gratis</strong>. Es un sendero público: no hay entrada, ni reserva, ni permiso. <strong>Distancia y tiempo:</strong> La vuelta circular más habitual ronda los <strong>9-10 km</strong> y se hace en unas <strong>4 horas</strong> con paradas. Si solo quieres ver los puentes, puedes hacer ida y vuelta por el mismo camino.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puentes colgantes</span></div><div><b>🥾</b><span>Ruta circular</span></div><div><b>🧗</b><span>Escalada</span></div><div><b>🏞️</b><span>Desfiladero</span></div><div><b>💧</b><span>Acequia</span></div></div>
 

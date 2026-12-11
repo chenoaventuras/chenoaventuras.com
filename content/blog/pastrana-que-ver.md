@@ -43,6 +43,8 @@ Un palacio renacentista donde una princesa con parche en el ojo pasó sus últim
 
 Te cuento qué ver, la vida de la Princesa de Éboli, el tesoro de la Colegiata y todo lo práctico para organizar la escapada 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Alcarria</strong>, a unos 45 km de Guadalajara y alrededor de 1 h 15 de Madrid. <strong>Tiempo:</strong> <strong>Un día</strong>, con visita al palacio y al museo de tapices.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio Ducal</span></div><div><b>👸</b><span>Princesa de Éboli</span></div><div><b>🏘️</b><span>Plaza de la Hora</span></div><div><b>⛪</b><span>Colegiata</span></div><div><b>🍯</b><span>Miel de la Alcarria</span></div></div>
 

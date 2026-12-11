@@ -42,6 +42,8 @@ Pocos sitios de España juntan tanta leyenda en tan poco espacio 👇
 
 <div class="guide__legend"><h3>⚠️ Antes de ir</h3><p>En agosto de 2026 el <strong>incendio de Las Peñas de Riglos</strong> llegó hasta el entorno del monasterio. El conjunto y la carretera de acceso (A-1603) se cerraron hasta nuevo aviso y los restos de los reyes se trasladaron al Museo de Huesca como precaución. <strong>Comprueba que ha reabierto antes de ir</strong> en la web de Turismo de Aragón.</p></div>
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la sierra de San Juan de la Peña, a unos <strong>25 km de Jaca</strong>, por Santa Cruz de la Serós. <strong>Tiempo:</strong> Monasterio Viejo y Monasterio Nuevo en <strong>2-3 horas</strong>. Suma Santa Cruz de la Serós y Jaca para un día completo. <strong>Precio:</strong> Hay <strong>entrada</strong> conjunta para los dos monasterios, que se puede comprar online.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Monasterio bajo la roca</span></div><div><b>🍷</b><span>Santo Grial</span></div><div><b>⛪</b><span>Monasterio Viejo</span></div><div><b>👑</b><span>Panteón Real</span></div><div><b>🏞️</b><span>Claustro</span></div></div>
 

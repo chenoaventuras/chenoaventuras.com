@@ -43,6 +43,8 @@ Eso sí: se visita **pocos meses al año** y con **muy pocas plazas**. Te cuento
 
 <div class="article__callout">🗓️ <strong>Ahora mismo (invierno):</strong> la cueva está <strong>cerrada</strong> hasta la próxima temporada (en 2026 abrió del 4 de marzo al 30 de octubre). El <strong>Centro de Arte Rupestre</strong>, a unos metros, sí abre en noviembre y diciembre de miércoles a domingo.</div>
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cuándo abre:</strong> <strong>Cueva:</strong> de marzo a octubre, de miércoles a domingo, pases de 10:15 a 17:00. <strong>Centro:</strong> todo el año menos enero; en noviembre y diciembre, de miércoles a viernes de 10:00 a 14:30 y fines de semana de 10:30 a 18:00. <strong>Precios:</strong> <strong>Cueva:</strong> 4,14 € (reducida 2,12 €). <strong>Centro:</strong> 5,45 € (reducida 3,29 €). Son entradas aparte. <strong>Miércoles, gratis</strong> en los dos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦌</b><span>Pinturas paleolíticas</span></div><div><b>🌍</b><span>Patrimonio Mundial</span></div><div><b>👥</b><span>15 personas por pase</span></div><div><b>🎟️</b><span>Desde 4,14 €</span></div><div><b>🆓</b><span>Gratis los miércoles</span></div><div><b>🏛️</b><span>Centro de Arte Rupestre</span></div></div>
 

@@ -52,6 +52,8 @@ Banderas de oración al viento, una estupa blanca y un templo de colores... en *
 
 Ojo, que mucha gente lo busca en Zaragoza: está en **Huesca**, cerca de Graus. Te cuento cómo visitarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Panillo</strong> (municipio de Graus, Huesca), a unos <strong>90 km de Huesca</strong> y 40 de Barbastro. <strong>Tiempo:</strong> Calcula <strong>1 o 2 horas</strong> para recorrerlo con calma. <strong>Precio:</strong> La entrada a los jardines es libre y se agradece un <strong>donativo</strong>. Hay visitas guiadas en fechas concretas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>☸️</b><span>Templo budista</span></div><div><b>🗼</b><span>Estupa</span></div><div><b>🔄</b><span>Ruedas de oración</span></div><div><b>🏔️</b><span>Pirineo</span></div><div><b>🧘</b><span>Monasterio tibetano</span></div></div>
 

@@ -55,6 +55,8 @@ Rocas de granito enormes, redondeadas como si alguien las hubiera colocado a man
 
 Y al lado hay un museo de arte contemporáneo con coches enterrados en hormigón. Te lo cuento 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Malpartida de Cáceres</strong>, a unos 14 km de Cáceres por la N-521. <strong>Precio:</strong> Pasear por el espacio natural es <strong>gratis</strong>. El Museo Vostell tiene una entrada pequeña. <strong>Cuándo ir:</strong> En <strong>primavera</strong>, con las cigüeñas en sus nidos y el campo verde. Al atardecer las rocas se ponen doradas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Bolos de granito</span></div><div><b>🦩</b><span>Cigüeñas</span></div><div><b>💧</b><span>Charcas</span></div><div><b>🎨</b><span>Grabados</span></div><div><b>🏛️</b><span>Museo Vostell</span></div></div>
 

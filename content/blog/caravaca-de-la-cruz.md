@@ -51,6 +51,8 @@ Un castillo en lo alto de un cerro con una basílica barroca dentro, un casco an
 
 Te cuento qué ver y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>noroeste de la Región de Murcia</strong>, a una hora de la capital. <strong>Tiempo:</strong> Un día para el castillo, la basílica, el casco y las Fuentes del Marqués.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✝️</b><span>Vera Cruz</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🐎</b><span>Caballos del Vino</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🎉</b><span>Fiestas</span></div></div>
 

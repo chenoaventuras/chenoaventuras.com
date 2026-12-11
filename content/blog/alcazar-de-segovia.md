@@ -46,6 +46,8 @@ Una proa de piedra sobre la unión de dos ríos, torres con tejados de pizarra y
 
 Te cuento cuánto cuesta, cuándo es gratis, el horario y lo que no te puedes perder 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> <strong>Palacio + Museo + Torre: 10 €</strong> (reducida 8 €). <strong>Palacio + Museo: 7 €</strong> (reducida 5 €). Menores de 6 años, gratis. <strong>Horario:</strong> Noviembre-marzo, <strong>10:00-18:00</strong>; abril-octubre, <strong>10:00-19:30</strong>. Abre todos los días.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Palacio real</span></div><div><b>🗼</b><span>Torre de 152 escalones</span></div><div><b>👑</b><span>Sala de Reyes</span></div><div><b>💣</b><span>Museo de Artillería</span></div><div><b>🎟️</b><span>Gratis los martes</span></div></div>
 

@@ -48,6 +48,8 @@ Encima del pueblo de **Alájar**, en plena **Sierra de Aracena**, una gran roca 
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Encima de <strong>Alájar</strong>, a unos 15 minutos en coche de Aracena. <strong>Tiempo:</strong> Una hora para los miradores y la ermita. Más si bajas andando al pueblo. <strong>Precio:</strong> Subir a la peña es <strong>gratis</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔔</b><span>Campanarios blancos</span></div><div><b>⛪</b><span>Ermita</span></div><div><b>🏞️</b><span>Vistas a la sierra</span></div><div><b>🪨</b><span>Rocas y cuevas</span></div><div><b>📚</b><span>Arias Montano</span></div></div>
 

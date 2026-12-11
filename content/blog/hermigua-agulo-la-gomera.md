@@ -45,6 +45,8 @@ Un valle verdísimo lleno de plataneras que baja hasta un mar bravo, pilares de 
 
 Te cuento qué ver en los dos pueblos, cómo es el Mirador de Abrante y qué rutas hacer por la zona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>costa norte</strong>, a media hora de San Sebastián de La Gomera. <strong>Tiempo:</strong> <strong>Medio día o un día</strong>, con una ruta a pie.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌄</b><span>Mirador de Abrante</span></div><div><b>🌴</b><span>Bancales</span></div><div><b>🏘️</b><span>Agulo</span></div><div><b>🌊</b><span>Costa norte</span></div><div><b>🏞️</b><span>Valle de Hermigua</span></div></div>
 

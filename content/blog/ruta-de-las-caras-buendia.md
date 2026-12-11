@@ -36,6 +36,8 @@ En mitad de un pinar, junto a un embalse, aparecen de repente **caras gigantes t
 
 La **Ruta de las Caras** es uno de los paseos más curiosos de Cuenca, con un aire misterioso que engancha 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Junto a <strong>Buendía</strong>, en la provincia de <strong>Cuenca</strong>, al lado del embalse de Buendía. A 1 h 45 de Madrid. <strong>Tiempo:</strong> Un paseo de <strong>unos 2 km</strong> que se hace en <strong>1-1 h 30</strong>. <strong>Precio:</strong> El paseo es de <strong>acceso libre</strong>. Hay un nuevo aparcamiento regulado.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗿</b><span>Rostros en la roca</span></div><div><b>🌲</b><span>Pinar</span></div><div><b>🏞️</b><span>Embalse</span></div><div><b>🧘</b><span>Lugar con energía</span></div><div><b>🥾</b><span>Ruta</span></div></div>
 

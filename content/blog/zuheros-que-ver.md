@@ -36,6 +36,8 @@ Visto desde la carretera, **Zuheros** parece una cascada de casas blancas que ca
 
 Te cuento qué ver y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Córdoba</strong>, en las Sierras Subbéticas, a algo más de una hora de la capital. <strong>Tiempo:</strong> Medio día para el pueblo. Un día entero si visitas la cueva y haces la ruta del Bailón. <strong>Cuándo ir:</strong> A finales de invierno, con los <strong>almendros en flor</strong>, o en primavera y otoño para caminar.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo en la roca</span></div><div><b>🏘️</b><span>Pueblo blanco</span></div><div><b>🦇</b><span>Cueva prehistórica</span></div><div><b>🥾</b><span>Cañón del Bailón</span></div><div><b>🧀</b><span>Queso de cabra</span></div></div>
 

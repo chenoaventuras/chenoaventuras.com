@@ -49,6 +49,8 @@ En 1888, en San Fernando (Cádiz), se botó un invento que se adelantó a su tie
 
 Te cuento su historia, por qué no siguió adelante y dónde verlo hoy en Cartagena 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Museo Naval de Cartagena</strong>, junto al puerto. <strong>Tiempo:</strong> Con <strong>una hora</strong> ves el submarino y lo principal del museo. <strong>Precio:</strong> El Museo Naval suele ser de entrada <strong>gratuita o muy barata</strong>. Consulta horarios.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌊</b><span>Primer submarino eléctrico</span></div><div><b>🏛️</b><span>Cartagena</span></div><div><b>🔧</b><span>Interior</span></div><div><b>🗼</b><span>Torreta</span></div><div><b>🏠</b><span>Su antigua casa</span></div></div>
 

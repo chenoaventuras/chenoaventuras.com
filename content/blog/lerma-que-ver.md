@@ -38,6 +38,8 @@ Hace 400 años, un pueblo de Burgos se convirtió en el lugar de recreo de la **
 
 Te cuento qué ver, sus curiosidades más llamativas (incluida una boda real con un novio de 15 años) y qué hacer cerca en el valle del Arlanza 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Junto a la <strong>A-1</strong>, a unos <strong>39 km de Burgos</strong> y 2 horas de Madrid, sobre un cerro que domina el río Arlanza. <strong>Tiempo:</strong> Con <strong>medio día</strong> ves lo principal. Si sumas Covarrubias y Santo Domingo de Silos, un día completo. <strong>Precio:</strong> Pasear por la villa es <strong>gratis</strong>. Hay visitas guiadas y algunos monumentos con entrada.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio Ducal</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>⛪</b><span>Colegiata de San Pedro</span></div><div><b>🌉</b><span>Arco de la Cárcel</span></div><div><b>🌄</b><span>Mirador de los Arcos</span></div></div>
 

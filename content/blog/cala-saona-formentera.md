@@ -45,6 +45,8 @@ Arena blanca y fina encajada entre **acantilados rojizos**, agua turquesa tan qu
 
 Te cuento cómo es, cómo llegar y dónde aparcar, los rincones de alrededor para hacer snorkel y cómo combinarla con el Cap de Barbaria 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>costa oeste de Formentera</strong>, a unos 4-6 km de <strong>Sant Francesc Xavier</strong> por la carretera del Cap de Barbaria. <strong>Tiempo:</strong> <strong>Una tarde</strong> de playa terminando con el atardecer, o un día completo si sumas Punta Rasa y Barbaria. <strong>Precio:</strong> <strong>Gratis</strong>. Solo pagas hamacas, sombrillas o el chiringuito si los usas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Arena blanca</span></div><div><b>🪨</b><span>Acantilados rojizos</span></div><div><b>🛶</b><span>Varaderos</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🤿</b><span>Agua turquesa</span></div></div>
 

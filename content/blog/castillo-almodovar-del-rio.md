@@ -42,6 +42,8 @@ Un castillo con almenas y torres que parece sacado de un cuento, en lo alto de u
 
 Te cuento sus horarios, qué ver dentro y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el cerro de <strong>El Redondo</strong>, sobre el pueblo de Almodóvar del Río, a unos <strong>25 km de Córdoba</strong>. <strong>Horario de invierno:</strong> De octubre a marzo: de lunes a viernes, <strong>11:00-14:30 y 16:00-19:00</strong>; fines de semana y festivos, <strong>11:00-19:00</strong>. Última entrada, una hora antes. <strong>Entradas:</strong> Se compran en taquilla o con la <a href="https://www.civitatis.com/es/almodovar-del-rio/entrada-castillo-almodovar-rio/?aid=110968" target="_blank" rel="noopener sponsored">entrada online</a>, que incluye todas las estancias y los jardines.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del siglo VIII</span></div><div><b>🐉</b><span>Juego de Tronos</span></div><div><b>🗼</b><span>Torres y almenas</span></div><div><b>⛓️</b><span>Mazmorras</span></div><div><b>🌄</b><span>Vistas al Guadalquivir</span></div></div>
 

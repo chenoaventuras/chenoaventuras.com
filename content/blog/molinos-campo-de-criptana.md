@@ -35,6 +35,8 @@ Una hilera de **molinos blancos** sobre una sierra, el barrio del Albaicín con 
 
 Te cuento qué ver, qué molinos se visitan y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Horarios:</strong> Se citan horarios de mañana (10:00-14:00) y de tarde, que cambian entre invierno y verano. <strong>Confirma los horarios</strong> antes de ir. <strong>Cómo llegar:</strong> Queda a unos 150 km de Madrid. Desde Madrid hay también excursiones en el «Tren de los Molinos», con visitas guiadas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌬️</b><span>Molinos de Don Quijote</span></div><div><b>🏔️</b><span>Sierra de los Molinos</span></div><div><b>🏘️</b><span>Pueblo</span></div><div><b>📖</b><span>Quijote</span></div><div><b>🌅</b><span>Vistas</span></div></div>
 

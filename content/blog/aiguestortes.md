@@ -49,6 +49,8 @@ Lagos de aguas transparentes en los que se reflejan picos de granito, prados don
 
 Te cuento cómo se entra (sin coche), las mejores rutas para todos los niveles, la leyenda de Els Encantats, cuándo ir y qué más ver cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Pirineo de Lleida</strong>, entre el Pallars Sobirà (entrada por <strong>Espot</strong>) y la Alta Ribagorça (entrada por <strong>Boí</strong>). <strong>Tiempo:</strong> <strong>Un día</strong> para una ruta. <strong>Varios</strong> para conocer las dos vertientes o hacer Carros de Foc.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>200 lagos</span></div><div><b>🚙</b><span>Taxi 4x4</span></div><div><b>⛰️</b><span>Els Encantats</span></div><div><b>🥾</b><span>Rutas</span></div><div><b>⛪</b><span>Románico de Boí</span></div></div>
 

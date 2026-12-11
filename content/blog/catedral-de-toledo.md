@@ -42,6 +42,8 @@ Una de las catedrales góticas más grandes de España, con un retablo por el qu
 
 Te cuento cuánto cuesta, quién entra gratis, el horario y qué no perderte 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> <strong>12 €</strong> la básica, <strong>8 €</strong> reducida, <strong>6 €</strong> de 8 a 14 años. Menores de 8, gratis. <strong>Horario:</strong> Lunes a sábado, <strong>10:00-18:30</strong>; domingos, <strong>14:00-18:30</strong>. Acceso hasta 30 minutos antes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>☀️</b><span>El Transparente</span></div><div><b>🎨</b><span>El Greco y Goya</span></div><div><b>🪑</b><span>Coro tallado</span></div><div><b>🏆</b><span>Custodia de Arfe</span></div><div><b>🌙</b><span>Lumina de noche</span></div></div>
 

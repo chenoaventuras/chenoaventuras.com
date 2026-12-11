@@ -40,6 +40,8 @@ Una montaña de casas de piedra que se encaraman hasta una enorme roca, con un c
 
 Te cuento qué ver, cómo subir al castillo, la escalera imposible de su basílica, qué comer (los flaons y la trufa) y su fiesta, que se celebra solo cada seis años 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la comarca de <strong>Els Ports</strong> (Castellón), a unos 100 km de Castellón de la Plana y cerca del límite con Teruel. <strong>Tiempo:</strong> <strong>Un día</strong> para el pueblo y el castillo. <strong>Dos</strong> si quieres pinturas rupestres o rutas por Els Ports. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. Castillo, basílica y museos tienen entradas baratas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>⛪</b><span>Basílica de Santa María</span></div><div><b>🏛️</b><span>Acueducto</span></div><div><b>🏘️</b><span>Calles</span></div></div>
 

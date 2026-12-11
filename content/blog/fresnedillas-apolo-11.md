@@ -53,6 +53,8 @@ En julio de 1969, mientras el mundo miraba la Luna, unas antenas en un pueblo de
 
 Te cuento su historia y qué se puede visitar hoy 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el oeste de la Comunidad de Madrid, a unos <strong>50 km de la capital</strong>, cerca de Robledo de Chavela. <strong>Precio:</strong> El centro de visitantes es <strong>gratis</strong>. Consulta horarios.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛰️</b><span>Estación de la NASA</span></div><div><b>🌕</b><span>Apolo 11</span></div><div><b>📡</b><span>Antenas</span></div><div><b>📍</b><span>Fresnedillas de la Oliva</span></div><div><b>📜</b><span>Historia</span></div></div>
 

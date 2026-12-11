@@ -42,6 +42,8 @@ Una plaza con soportales, una muralla medieval que asoma entre las casas y, sobr
 
 Te cuento qué ver y qué hacer alrededor 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Al sur de Bizkaia, a los pies de la <strong>sierra Salvada</strong>, rodeada por Álava y Burgos. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco; un día con el salto del Nervión.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Plaza de los Fueros</span></div><div><b>🧱</b><span>Muralla medieval</span></div><div><b>💧</b><span>Salto del Nervión</span></div><div><b>⛰️</b><span>Sierra Salvada</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
 

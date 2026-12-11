@@ -46,6 +46,8 @@ Peregrinos que llegan llorando a la plaza del Obradoiro después de semanas cami
 
 Te cuento qué ver en la catedral (y qué se paga), cuándo puedes ver volar el botafumeiro, los mejores rincones del casco histórico, dónde comer y qué pasará en el Año Santo 2027 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el centro de <strong>Galicia</strong>, a 65 km de A Coruña y 90 de Vigo. Tiene aeropuerto propio. <strong>Tiempo:</strong> <strong>Un día</strong> para la catedral y el casco. <strong>Dos</strong> con cubiertas, museos y una escapada.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🔥</b><span>Botafumeiro</span></div><div><b>🏛️</b><span>Plaza del Obradoiro</span></div><div><b>🍢</b><span>Rúa do Franco</span></div><div><b>🥾</b><span>Peregrinos</span></div></div>
 

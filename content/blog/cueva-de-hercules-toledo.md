@@ -54,6 +54,8 @@ Bajo las calles de Toledo hay una cueva cerrada con candados. Cada rey visigodo 
 
 La **Cueva de Hércules** se puede visitar, y es la puerta de entrada a un Toledo lleno de leyendas 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>casco histórico de Toledo</strong>, en el callejón de San Ginés, a unos 100 metros de la Catedral. <strong>Tiempo:</strong> La cueva se ve en <strong>15-20 minutos</strong>. La ruta de leyendas, en <strong>medio día</strong>. <strong>Precio:</strong> La entrada a la Cueva de Hércules es <strong>gratis</strong>, con aforo reducido. El horario es irregular: confírmalo antes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cueva de Hércules</span></div><div><b>👑</b><span>Rey Rodrigo</span></div><div><b>🛁</b><span>Baños de la Cava</span></div><div><b>✝️</b><span>Cristo de la Vega</span></div><div><b>🌉</b><span>Puente de San Martín</span></div></div>
 

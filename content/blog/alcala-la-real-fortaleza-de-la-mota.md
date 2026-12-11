@@ -38,6 +38,8 @@ Una **ciudad-fortaleza medieval** de la frontera entre musulmanes y cristianos, 
 
 Te cuento qué ver, horarios (orientativos) y consejos 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Entrada y audioguía:</strong> Según la web oficial de turismo, la entrada general cuesta <strong>8 €</strong> y la reducida <strong>4 €</strong> (de 7 a 16 años y mayores de 65); los menores de 6 años entran gratis. Incluye mapa y audioguía. <strong>Confirma precios y horarios</strong>. <strong>Tiempo necesario:</strong> Calcula <strong>al menos dos horas</strong>. Hay visitas guiadas de unas 1,5 horas a horas fijas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Alcazaba</span></div><div><b>🗼</b><span>Torre del Homenaje</span></div><div><b>⛪</b><span>Iglesia abacial</span></div><div><b>🎧</b><span>Audioguía</span></div><div><b>🍷</b><span>Bodega medieval</span></div></div>
 

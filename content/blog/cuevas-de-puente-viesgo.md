@@ -46,6 +46,8 @@ Dentro de un monte con forma de cono hay manos pintadas en rojo hace más de **4
 
 Está en **Puente Viesgo**, a media hora de Santander, junto a otras cuevas del mismo monte. Te cuento cómo visitarlas 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Monte Castillo</strong>, en Puente Viesgo, a unos <strong>30 km de Santander</strong>. <strong>Tiempo:</strong> Cada visita guiada dura unos <strong>45 minutos</strong>. <strong>Precio:</strong> <strong>15 €</strong> por cueva. Reducida de 7,50 € (de 4 a 12 años, jubilados, estudiantes, desempleados y familias numerosas). Menores de 4, gratis.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cueva El Castillo</span></div><div><b>🎨</b><span>Pinturas antiguas</span></div><div><b>🕳️</b><span>Las Monedas</span></div><div><b>🎟️</b><span>Visitas</span></div><div><b>⏳</b><span>Prehistoria</span></div></div>
 

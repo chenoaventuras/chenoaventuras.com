@@ -40,6 +40,8 @@ guiaTitulo: 'Guía El Hierro en PDF'
 
 Te cuento por qué las sabinas tienen esas formas, cómo llegar, qué más ver en esta esquina salvaje de la isla y la historia del faro donde terminaba el mundo conocido 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>oeste de El Hierro</strong>, en la meseta de La Dehesa, sobre el valle de El Golfo. <strong>Precio:</strong> <strong>Gratis.</strong> Es un espacio protegido: no salgas de los senderos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌳</b><span>Sabinas retorcidas</span></div><div><b>🌬️</b><span>Viento</span></div><div><b>🌊</b><span>Vistas al mar</span></div><div><b>⛪</b><span>Ermita</span></div><div><b>📸</b><span>Fotos</span></div></div>
 

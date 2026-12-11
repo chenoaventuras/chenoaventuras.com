@@ -46,6 +46,8 @@ En 1674, un joven de este pueblo se tiró a nadar y desapareció. Cinco años de
 
 Es la leyenda del **Hombre Pez**, y el pueblo donde nació es uno de los más bonitos de Cantabria. Te cuento la historia y qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el valle del río Miera, a <strong>25 km de Santander</strong>. <strong>Tiempo:</strong> <strong>Un par de horas</strong> para el casco histórico. <strong>Precio:</strong> <strong>Gratis</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐟</b><span>Hombre Pez</span></div><div><b>📜</b><span>Francisco de la Vega</span></div><div><b>⚓</b><span>Cádiz 1674</span></div><div><b>🏘️</b><span>Liérganes</span></div><div><b>🌉</b><span>Puente</span></div></div>
 

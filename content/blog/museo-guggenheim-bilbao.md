@@ -44,6 +44,8 @@ Un barco de titanio varado junto a la ría, un perro gigante cubierto de flores 
 
 Te cuento cuánto cuesta, el horario, qué ver gratis y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> <strong>15 €</strong> adultos; <strong>7,5 €</strong> estudiantes (18-25) y mayores de 65. <strong>Menores de 18, gratis</strong>. <strong>Horario:</strong> De <strong>martes a domingo, 10:00-19:00</strong>. Lunes cerrado, salvo el 7 y 28 de diciembre y en verano. <strong>Aparcar:</strong> No tiene parking propio: los más cercanos están en la plaza Pío Baroja y la plaza Euskadi.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Edificio de Gehry</span></div><div><b>🐶</b><span>Puppy</span></div><div><b>🕷️</b><span>Mamá</span></div><div><b>🎧</b><span>Audioguía gratis</span></div><div><b>👦</b><span>Menores de 18 gratis</span></div></div>
 

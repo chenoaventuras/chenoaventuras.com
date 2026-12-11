@@ -33,6 +33,8 @@ La villa donde **Colón** hizo escala antes de partir hacia América, con una to
 
 Te cuento qué ver y la historia de Colón en la isla 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Horarios:</strong> Según el Cabildo, la <strong>Casa de Colón</strong> abre de lunes a viernes de 8:00 a 15:00, y la <strong>Torre del Conde</strong> y el <strong>Pozo de la Aguada</strong> figuran como <strong>cerrados temporalmente</strong>. Confirma su estado en la Oficina de Turismo antes de ir. <strong>Cómo llegar:</strong> Es la capital de la isla y el puerto de entrada desde Tenerife. Desde aquí salen las carreteras a Valle Gran Rey, Garajonay y el resto de la isla.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Torre del Conde</span></div><div><b>⛪</b><span>Iglesia de la Asunción</span></div><div><b>⚓</b><span>Colón</span></div><div><b>🏘️</b><span>Villa</span></div><div><b>🚶</b><span>A pie</span></div></div>
 

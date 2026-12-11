@@ -45,6 +45,8 @@ Imagina un valle entero cubierto de **terrazas de madera y piedra** escalonadas,
 
 Te cuento cómo se formó, qué se ve en la visita, cuánto cuesta, cómo meter los pies en su spa salino y qué más hacer por la zona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Salinas de Añana (Álava)</strong>, a unos <strong>30 km de Vitoria</strong> y a una hora de Bilbao. <strong>Tiempo:</strong> La visita guiada dura <strong>una hora</strong>. Con taller, cata y paseo por el pueblo, media mañana. <strong>Precio:</strong> Visita básica <strong>10 €</strong> adultos, 2,50 € niños de 7 a 12 años. <strong>Reserva online.</strong></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧂</b><span>Salinas de interior</span></div><div><b>🌍</b><span>Patrimonio Agrícola Mundial</span></div><div><b>💧</b><span>Manantiales</span></div><div><b>🪵</b><span>Canales de madera</span></div><div><b>🏞️</b><span>Eras</span></div></div>
 

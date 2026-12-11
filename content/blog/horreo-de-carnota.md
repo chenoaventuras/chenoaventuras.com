@@ -55,6 +55,8 @@ Un granero de piedra de **casi 35 metros**, levantado sobre decenas de patas de 
 
 Te cuento su historia, la pelea entre pueblos por tener el hórreo más largo y qué más ver en Carnota 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Carnota</strong> (A Coruña), junto a la iglesia de Santa Comba, en plena Costa da Morte. <strong>Tiempo:</strong> Con <strong>media hora</strong> lo ves. Suma el hórreo de Lira, a 5 km. <strong>Precio:</strong> <strong>Gratis</strong>: está al aire libre.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏚️</b><span>Hórreo de 35 m</span></div><div><b>🪨</b><span>Piedra</span></div><div><b>🌊</b><span>Costa da Morte</span></div><div><b>🕊️</b><span>Palomar</span></div><div><b>🧭</b><span>Más largo de Galicia</span></div></div>
 

@@ -54,6 +54,8 @@ Casas blancas encaramadas a una pared de roca, un castillo coronándolo todo y u
 
 Y lo mejor está dentro de la roca: **cuevas que atraviesan la montaña de lado a lado**, con miradores al otro extremo. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el noreste de <strong>Albacete</strong>, a unos <strong>50 minutos de la capital</strong> y a hora y media de Valencia. <strong>Tiempo:</strong> Medio día para recorrer el pueblo, entrar en una cueva y subir al castillo. Un día si sumas la playa fluvial o una ruta por la hoz. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. El castillo y las cuevas-museo tienen una entrada pequeña (en algunas incluye consumición).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo almohade</span></div><div><b>🕳️</b><span>Casas-cueva</span></div><div><b>🌉</b><span>Puente</span></div><div><b>🏞️</b><span>Río Júcar</span></div><div><b>📸</b><span>Miradores</span></div></div>
 

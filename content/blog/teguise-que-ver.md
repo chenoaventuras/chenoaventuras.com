@@ -35,6 +35,8 @@ Casas blancas con balcones de madera, una iglesia del siglo XV, un castillo sobr
 
 Te cuento qué ver y cómo organizarte un domingo en Teguise 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Aparcar:</strong> El centro se peatoniza ese día. Aparca en las <strong>afueras</strong>: los aparcamientos se llenan pronto. Llega temprano. <strong>Cuánto tiempo:</strong> El centro histórico es pequeño (1,5 km). Con 2-3 horas ves lo principal; con el castillo, media mañana.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛍️</b><span>Mercadillo del domingo</span></div><div><b>🏘️</b><span>Casas blancas</span></div><div><b>⛪</b><span>Iglesia</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🅿️</b><span>Aparcar</span></div></div>
 

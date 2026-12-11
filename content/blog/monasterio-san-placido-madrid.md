@@ -36,6 +36,8 @@ Desde la calle de San Roque parece una iglesia más de **Malasaña**. Dentro hay
 
 Estuvo cerrada al público durante mucho tiempo y ahora se puede visitar. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Calle de San Roque, 9, en <strong>Malasaña</strong>. Metro Noviciado, Santo Domingo o Callao. <strong>Horario:</strong> Martes a sábado, 10:30-14:00 y 15:00-17:30. Domingo, 13:00-16:00. <strong>Lunes cerrado</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎨</b><span>Claudio Coello</span></div><div><b>✝️</b><span>Gregorio Fernández</span></div><div><b>⛪</b><span>Cúpula pintada</span></div><div><b>🖼️</b><span>Velázquez</span></div><div><b>🆓</b><span>Gratis domingos</span></div></div>
 

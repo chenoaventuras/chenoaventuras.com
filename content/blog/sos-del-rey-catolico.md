@@ -36,6 +36,8 @@ En lo alto de un cerro en las **Cinco Villas** de Zaragoza, casi en la frontera 
 
 Te cuento qué ver y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el norte de <strong>Zaragoza</strong>, en la comarca de las Cinco Villas, a una hora de Pamplona. <strong>Tiempo:</strong> <strong>Medio día</strong> para el pueblo, el Palacio de Sada y la iglesia de San Esteban. <strong>Horarios:</strong> El Palacio de Sada y las iglesias tienen horarios de visita que cambian según la temporada: consúltalos en la oficina de turismo, que está en el propio palacio.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Cuna del Rey Católico</span></div><div><b>⛪</b><span>Cripta románica</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🕍</b><span>Judería</span></div><div><b>🎬</b><span>La vaquilla</span></div></div>
 

@@ -47,6 +47,8 @@ Todo el mundo conoce Pamplona por una semana al año: la de los mozos vestidos d
 Te cuento qué ver, cómo recorrer el camino del encierro (con o sin toros), todo sobre los Sanfermines y dónde comer 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Luces desde el 30 de noviembre, horarios y Olentzero en mi post de <a href="/blog/navidad-en-pamplona.html">Navidad en Pamplona 2026</a>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el centro de <strong>Navarra</strong>, a 90 km de San Sebastián y a unos 400 km de Madrid. <strong>Tiempo:</strong> <strong>Un día</strong> para el casco antiguo. En San Fermín, lo que aguantes. <strong>Precio:</strong> La ciudad, las murallas y la Ciudadela son <strong>gratis</strong>. La catedral tiene entrada.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐂</b><span>Encierro</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🏘️</b><span>Plaza del Castillo</span></div><div><b>🍢</b><span>Pinchos</span></div><div><b>⛪</b><span>Catedral</span></div></div>
 

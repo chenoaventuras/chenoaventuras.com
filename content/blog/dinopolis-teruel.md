@@ -39,6 +39,8 @@ Teruel es una de las provincias de Europa con más **fósiles de dinosaurio**, y
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En las afueras de <strong>Teruel</strong> capital, con aparcamiento propio. <strong>Precio:</strong> Unos <strong>34 € adultos</strong> según las webs de venta; menos para niños y mayores de 60. Menores de 3, gratis. <strong>Temporada:</strong> Abre por temporadas y <strong>no todos los días</strong> en invierno. Consulta el calendario.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦖</b><span>T-rex animatrónico</span></div><div><b>🦴</b><span>Fósiles reales</span></div><div><b>🦕</b><span>Dinosaurios a tamaño real</span></div><div><b>🎭</b><span>Espectáculos</span></div><div><b>👨‍👩‍👧</b><span>Plan con niños</span></div></div>
 

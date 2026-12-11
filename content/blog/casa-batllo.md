@@ -44,6 +44,8 @@ Una fachada que parece hecha de huesos y escamas, balcones con forma de máscara
 
 Te cuento cuánto cuestan las entradas, el horario, la visita nocturna y qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> Visita general <strong>desde 29 €</strong>; nocturna <strong>desde 39 €</strong>. Niños de 0 a 12 años, <strong>gratis</strong>. <strong>Horario:</strong> Todos los días, de unas <strong>9:00 a 22:30</strong>. Última admisión, 21:30. <strong>Duración:</strong> Unos <strong>75 minutos</strong>, con audioguía en 15 idiomas y tableta con realidad aumentada.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐉</b><span>Tejado del dragón</span></div><div><b>💙</b><span>Patio de luces</span></div><div><b>🎧</b><span>Audioguía incluida</span></div><div><b>🌙</b><span>Visita nocturna</span></div><div><b>👶</b><span>Niños gratis</span></div></div>
 

@@ -42,6 +42,8 @@ Palacios románicos, iglesias con portadas de encaje de piedra, un puente en lom
 
 Te cuento qué ver, su historia y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Tierra Estella</strong>, a unos 44 km de Pamplona y 47 km de Logroño. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco; un día si subes al Puy y paseas junto al Ega.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Palacio románico</span></div><div><b>⛪</b><span>Iglesias medievales</span></div><div><b>🥾</b><span>Camino de Santiago</span></div><div><b>🌉</b><span>Puentes sobre el Ega</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
 

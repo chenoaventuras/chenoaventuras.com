@@ -40,6 +40,8 @@ Desde la carretera, **Mojácar** parece un montón de cubos blancos apilados en 
 
 Te cuento qué ver, de dónde viene el famoso **indalo** y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Levante almeriense</strong>, a unos 2 km del mar. Está dividido en dos: <strong>Mojácar Pueblo</strong>, en el cerro, y <strong>Mojácar Playa</strong>, en la costa. <strong>Tiempo:</strong> Medio día para el pueblo. Un día entero si bajas a la playa. <strong>Cuándo ir:</strong> Todo el año: en invierno hace buen tiempo y hay muy poca gente. En agosto se llena.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Pueblo blanco</span></div><div><b>🌅</b><span>Miradores</span></div><div><b>⛲</b><span>Fuente Mora</span></div><div><b>🧍</b><span>El indalo</span></div><div><b>🏖️</b><span>17 km de playa</span></div></div>
 

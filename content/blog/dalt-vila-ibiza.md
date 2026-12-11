@@ -47,6 +47,8 @@ Ibiza tiene fama de fiesta, pero su capital esconde una de las ciudades amuralla
 
 Te cuento cómo recorrerla paso a paso, qué no perderte, su historia fenicia y los barrios de alrededor 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En lo alto de un cerro sobre el puerto de <strong>Eivissa</strong>, la capital de Ibiza. A 10 minutos del aeropuerto. <strong>Tiempo:</strong> <strong>Dos o tres horas</strong> para el recinto. <strong>Medio día</strong> con Puig des Molins y la Marina. <strong>Precio:</strong> Pasear y recorrer las murallas es <strong>gratis</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Murallas</span></div><div><b>🚪</b><span>Portal de ses Taules</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🏛️</b><span>Patrimonio de la Humanidad</span></div></div>
 

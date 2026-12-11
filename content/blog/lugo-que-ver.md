@@ -45,6 +45,8 @@ Más de dos kilómetros de muralla romana rodeando una ciudad entera, y puedes d
 
 Te cuento qué ver en Lugo, cómo recorrer la muralla, dónde tapear, sus fiestas romanas y del pulpo, y qué ver cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el interior de Galicia, junto al río <strong>Miño</strong>. A unos 100 km de Santiago y de A Coruña. <strong>Tiempo:</strong> <strong>Un día</strong> para la ciudad y una tarde de tapas. <strong>Dos</strong> con escapada a la Ribeira Sacra. <strong>Precio:</strong> La muralla es <strong>gratis</strong> y está abierta siempre. La catedral también se visita sin pagar (salvo algunas zonas).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla romana</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🌉</b><span>Puente romano</span></div><div><b>🏘️</b><span>Praza Maior</span></div><div><b>🚶</b><span>Paseo gratis</span></div></div>
 

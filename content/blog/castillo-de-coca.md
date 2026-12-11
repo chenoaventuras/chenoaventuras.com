@@ -41,6 +41,8 @@ Un castillo de **ladrillo rosado**, con decenas de torres y almenas que parecen 
 
 Te cuento horario, precio y cómo es la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Horario:</strong> <strong>Invierno</strong> (25 oct – 3 abr): todos los días de <strong>11:00 a 13:00</strong> y de <strong>16:30 a 18:00</strong>. <strong>Verano</strong>: los fines de semana la tarde se alarga hasta las 19:00. Cerrado el <strong>primer martes de cada mes</strong>. <strong>Precio:</strong> <strong>3 €</strong> general y <strong>2,50 €</strong> reducida y grupos. Llama antes al <strong>617 573 554</strong> para asegurarte la visita.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Mudéjar en ladrillo</span></div><div><b>🎟️</b><span>Entrada 3 €</span></div><div><b>🕚</b><span>Abre todos los días</span></div><div><b>🚫</b><span>Cierra 1.er martes</span></div><div><b>📞</b><span>Mejor llamar antes</span></div></div>
 

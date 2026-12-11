@@ -53,6 +53,8 @@ Con ese nombre, uno espera algo terrible, pero lo que hay al final es lo contrar
 
 El **Barranco del Infierno** es una de las rutas más famosas de la isla, con plazas limitadas y reserva obligatoria. Te cuento cómo hacerla 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Adeje</strong>, en el sur de Tenerife. La ruta sale del casco antiguo del pueblo. <strong>Tiempo:</strong> Unos <strong>6,5 km ida y vuelta</strong>, en unas <strong>3 horas</strong>. Dificultad baja-media. <strong>Precio:</strong> <strong>Unos 15 €</strong> adultos (mitad de precio para niños), con casco y seguro. <strong>Reserva obligatoria</strong> en la web oficial.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Cascada</span></div><div><b>🥾</b><span>Ruta de 6,5 km</span></div><div><b>🎟️</b><span>Reserva obligatoria</span></div><div><b>🌿</b><span>Flora canaria</span></div><div><b>⛰️</b><span>Barranco</span></div></div>
 

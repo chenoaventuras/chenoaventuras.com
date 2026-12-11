@@ -51,6 +51,8 @@ Imagina un río de agua cristalina que ha ido excavando el granito hasta dejarlo
 
 Se llega con una ruta corta y fácil, y en verano es una de las mejores piscinas naturales de España. Te cuento cómo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Distancia:</strong> Unos <strong>6 km ida y vuelta</strong> desde el Centro de Interpretación, en torno a <strong>2 horas</strong> sin contar el rato en las pozas. <strong>Precio:</strong> <strong>Gratis</strong>. El aparcamiento está junto al Centro de Interpretación de la Reserva.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Pozas naturales</span></div><div><b>🍒</b><span>Valle de los cerezos</span></div><div><b>🪨</b><span>Granito pulido</span></div><div><b>🥾</b><span>Ruta corta</span></div><div><b>🌊</b><span>Garganta de los Infiernos</span></div></div>
 

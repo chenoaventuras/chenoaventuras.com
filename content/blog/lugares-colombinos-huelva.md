@@ -42,6 +42,8 @@ Tres barcos de madera a tamaño real que puedes recorrer por dentro, un monaster
 
 Te cuento qué ver en el Muelle de las Carabelas, La Rábida, Palos de la Frontera y Moguer, la historia que une a todos ellos y cómo organizar la ruta 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Junto a la <strong>ría del Tinto</strong>, a 10-20 minutos de Huelva capital. <strong>Tiempo:</strong> <strong>Un día</strong> para La Rábida, el muelle, Palos y Moguer. <strong>Precio:</strong> Muelle de las Carabelas, unos <strong>3,60 €</strong>. Cierra los lunes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Muelle de las Carabelas</span></div><div><b>⛪</b><span>Monasterio de La Rábida</span></div><div><b>🏘️</b><span>Palos de la Frontera</span></div><div><b>🏛️</b><span>Museo</span></div><div><b>🌍</b><span>Descubrimiento de América</span></div></div>
 

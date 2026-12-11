@@ -43,6 +43,8 @@ Dos volcanes con tres siglos de diferencia, a pocos kilómetros uno de otro. En 
 
 Te cuento qué ver, cuánto se tarda y cómo combinarlo con las salinas y los faros de Fuencaliente 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Fuencaliente</strong>, al sur de La Palma, junto a la carretera que baja al faro. <strong>Tiempo:</strong> <strong>1 hora</strong> para centro y cráter; media mañana si sigues al Teneguía.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 
 <div class="etiles"><div><b>🌋</b><span>Dos volcanes históricos</span></div><div><b>🕳️</b><span>Cráter del San Antonio</span></div><div><b>🥾</b><span>Sendero al Teneguía</span></div><div><b>🏛️</b><span>Centro de visitantes</span></div><div><b>🍇</b><span>Malvasía volcánica</span></div></div>

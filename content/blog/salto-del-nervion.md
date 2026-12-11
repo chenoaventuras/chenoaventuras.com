@@ -45,6 +45,8 @@ Entre **Álava y Burgos** hay un cortado donde el río Nervión se lanza al vac�
 
 Pero tiene truco: no siempre lleva agua. Te cuento cuándo ir y cómo llegar al mirador que cuelga sobre el precipicio 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Monte Santiago</strong> (Burgos), en la frontera con Álava, cerca del puerto de Orduña. <strong>Cuándo ir:</strong> Solo cae agua en <strong>épocas de lluvia o deshielo</strong>: en invierno y primavera. En verano suele estar <strong>seco</strong>. <strong>Precio:</strong> <strong>Gratis</strong>. Hay que caminar unos <strong>4 km ida y vuelta</strong> por pista fácil.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>222 metros</span></div><div><b>🏞️</b><span>Cañón de Délica</span></div><div><b>🦅</b><span>Buitres</span></div><div><b>🍂</b><span>Hayedo</span></div><div><b>🌄</b><span>Mirador</span></div></div>
 

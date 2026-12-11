@@ -54,6 +54,8 @@ Un **palacio de Gaudí** que parece un castillo de cuento, una catedral gigantes
 
 Te cuento qué ver, qué comer (spoiler: el cocido se come al revés) y qué pueblo de la Maragatería no te puedes perder 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la provincia de <strong>León</strong>, a unos <strong>45 minutos de la capital</strong> por la autovía, a las puertas de la comarca de la Maragatería. <strong>Tiempo:</strong> Un <strong>día</strong> es perfecto: palacio, catedral, murallas, chocolate y un cocido maragato para comer. <strong>Entradas:</strong> El Palacio de Gaudí, la catedral y los museos tienen entrada. Consulta horarios y precios en sus webs: cambian según la temporada.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio de Gaudí</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🧱</b><span>Murallas romanas</span></div><div><b>🍫</b><span>Chocolate</span></div><div><b>🥘</b><span>Cocido maragato</span></div></div>
 

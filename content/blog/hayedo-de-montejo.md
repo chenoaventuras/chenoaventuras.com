@@ -52,6 +52,8 @@ A una hora y poco de Madrid hay un bosque de hayas que es **Patrimonio de la Hum
 
 Eso sí: no se entra por libre. Te cuento cómo reservar y qué hacer por la zona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Montejo de la Sierra</strong>, en la Sierra del Rincón, a unos <strong>100 km de Madrid</strong> por la A-1. <strong>Tiempo:</strong> Las rutas guiadas duran <strong>entre 1 y 3 horas</strong>. <strong>Precio:</strong> Las rutas por el interior del hayedo funcionan con <strong>reserva previa</strong>. En otoño las plazas vuelan.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍂</b><span>Hayedo</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>🌳</b><span>Árboles centenarios</span></div><div><b>🏞️</b><span>Río Jarama</span></div><div><b>🏘️</b><span>Montejo de la Sierra</span></div></div>
 

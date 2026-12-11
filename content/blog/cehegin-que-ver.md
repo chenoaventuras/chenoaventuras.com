@@ -47,6 +47,8 @@ Calles empinadas, casonas con escudos nobiliarios en cada esquina y vistas a la 
 
 Te cuento qué ver, sus fiestas y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Noroeste de la Región de Murcia</strong>, junto a Caravaca de la Cruz. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco; un día si sumas Begastri y Caravaca.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛡️</b><span>Cien escudos</span></div><div><b>⛪</b><span>Iglesias y santuario</span></div><div><b>🏛️</b><span>Ruinas de Begastri</span></div><div><b>🏺</b><span>Museo Arqueológico</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
 

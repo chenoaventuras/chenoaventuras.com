@@ -45,6 +45,8 @@ Imagina una pared de roca de cientos de metros en mitad de un bosque y, a media 
 
 Te cuento cómo es la ruta, qué es el famoso **reventón**, cuándo ir para verlo con agua, qué hay dentro de la cueva y qué más ver por la zona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos 6-8 km de <strong>Riópar</strong>, en el suroeste de Albacete, a unos 120 km de la capital. <strong>Tiempo:</strong> La visita a la cascada, <strong>una hora y media</strong>. Medio día si sumas Riópar Viejo. <strong>Precio:</strong> El sendero es de <strong>acceso libre</strong>. La cueva solo se visita con empresas autorizadas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Río que brota de una roca</span></div><div><b>💦</b><span>Cascadas</span></div><div><b>🥾</b><span>Sendero</span></div><div><b>🌄</b><span>Mirador</span></div><div><b>🏘️</b><span>Riópar</span></div></div>
 

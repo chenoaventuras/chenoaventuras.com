@@ -47,6 +47,8 @@ Madrid tiene un lado oscuro que no sale en las guías: palacios con niñas que l
 
 Te propongo una **ruta de fantasmas por el centro de Madrid**, perfecta para Halloween 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>centro de Madrid</strong>: de Cibeles a la plaza del Rey y Lavapiés, todo a pie. <strong>Tiempo:</strong> La ruta en <strong>2-3 horas</strong>. La visita al Palacio de Linares dura <strong>1 hora</strong>. <strong>Precio:</strong> La ruta por fuera es <strong>gratis</strong>. El Palacio de Linares se visita con <strong>visita guiada</strong> de pago (unos 8 €).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👻</b><span>Palacio de Linares</span></div><div><b>🕯️</b><span>Siete Chimeneas</span></div><div><b>🏘️</b><span>Calle de la Cabeza</span></div><div><b>📜</b><span>Leyendas</span></div><div><b>🌙</b><span>Ruta nocturna</span></div></div>
 

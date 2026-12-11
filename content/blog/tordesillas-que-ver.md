@@ -38,6 +38,8 @@ En 1494, en un pueblo junto al **Duero**, Castilla y Portugal se repartieron med
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la provincia de <strong>Valladolid</strong>, a 30 minutos de la capital y junto a la A-6. <strong>Tiempo:</strong> <strong>Medio día</strong> es suficiente. Combínalo con Medina del Campo o con Toro.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📜</b><span>El Tratado de 1494</span></div><div><b>👑</b><span>Juana I</span></div><div><b>🕌</b><span>Arte mudéjar</span></div><div><b>🌉</b><span>Puente sobre el Duero</span></div><div><b>🏛️</b><span>Plaza mayor</span></div></div>
 

@@ -40,6 +40,8 @@ Calles sinuosas de granito, villas de veraneo con jardín, los restos de los vie
 
 Te cuento qué ver y qué hacer 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Sierra de Guadarrama</strong>, junto al río Guadarrama, cerca del límite con Segovia. <strong>Tiempo:</strong> <strong>Medio día</strong> para el pueblo; un día con una ruta por la sierra.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛰️</b><span>Sierra de Guadarrama</span></div><div><b>⛪</b><span>Iglesia y ermita</span></div><div><b>🏡</b><span>Villas de veraneo</span></div><div><b>✨</b><span>Cielos de estrellas</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
 

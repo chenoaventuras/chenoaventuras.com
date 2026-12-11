@@ -45,6 +45,8 @@ En la cara sur de Sierra Nevada, colgados de laderas imposibles, hay unos pueblo
 
 Te cuento qué pueblos ver, en qué orden, la ruta a pie más bonita (la del Barranco de Poqueira), qué comer y cómo acercarte al Mulhacén 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la ladera sur de <strong>Sierra Nevada</strong>, entre Granada y Almería. Lanjarón está a <strong>45 minutos de Granada</strong>. <strong>Tiempo:</strong> <strong>Dos o tres días</strong> para disfrutarla. En un día desde Granada ves Poqueira y Trevélez con prisas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Pueblos blancos</span></div><div><b>🥓</b><span>Jamón de Trevélez</span></div><div><b>🥾</b><span>Barranco de Poqueira</span></div><div><b>🏔️</b><span>Mulhacén</span></div><div><b>🧶</b><span>Artesanía</span></div></div>
 

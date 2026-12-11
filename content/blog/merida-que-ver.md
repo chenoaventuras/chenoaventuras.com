@@ -55,6 +55,8 @@ Hace más de 2.000 años, los romanos fundaron aquí **Augusta Emerita**, una de
 
 El teatro romano, con su escena de columnas, es de esos sitios que te dejan sin palabras. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la provincia de Badajoz, junto al río Guadiana: a 45 minutos de Cáceres y unas 3 horas y media de Madrid. <strong>Entradas:</strong> Hay una <strong>entrada conjunta</strong> que incluye el teatro, el anfiteatro y otros monumentos. Sale más a cuenta que pagar uno a uno. <strong>Cuándo ir:</strong> En <strong>primavera y otoño</strong>. En verano hace muchísimo calor: visita los monumentos a primera hora.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Teatro romano</span></div><div><b>🏟️</b><span>Anfiteatro</span></div><div><b>⛩️</b><span>Templo de Diana</span></div><div><b>🌉</b><span>Puente romano</span></div><div><b>🏰</b><span>Alcazaba</span></div></div>
 

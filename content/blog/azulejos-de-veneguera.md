@@ -36,6 +36,8 @@ Una ladera de roca verde, azulada, ocre y rojiza que parece pintada, junto a la 
 
 Te cuento cómo llegar y qué esperar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde están:</strong> Junto a la carretera <strong>GC-200</strong>, en el municipio de Mogán. Desde el centro de Mogán, unos 15 minutos en coche. <strong>Cuánto tiempo:</strong> Unos <strong>30 minutos</strong> para verlos con calma desde la carretera, y de <strong>2 a 3 horas</strong> si haces una ruta a pie.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌈</b><span>Rocas de colores</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🥾</b><span>Paseo corto</span></div><div><b>🚗</b><span>Junto a la GC-200</span></div><div><b>🌄</b><span>Valle de Veneguera</span></div></div>
 

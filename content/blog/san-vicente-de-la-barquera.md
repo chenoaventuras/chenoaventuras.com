@@ -55,6 +55,8 @@ Una villa marinera con su castillo, una iglesia gótica en lo alto y un puente d
 
 **San Vicente de la Barquera** es parada del Camino de Santiago del Norte, tiene playas enormes y una de las fiestas marineras más bonitas de España. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa occidental de Cantabria, a <strong>60 km de Santander</strong> y muy cerca de Asturias. <strong>Tiempo:</strong> <strong>Medio día</strong> para la villa; un día si sumas playa o la cueva El Soplao. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. El castillo tiene una entrada simbólica.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente de la Maza</span></div><div><b>🏰</b><span>Castillo del Rey</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>🎉</b><span>Fiesta</span></div><div><b>⚓</b><span>Puerto</span></div></div>
 

@@ -39,6 +39,8 @@ En lo alto de un monte de la **Ribeira Sacra**, entre valles verdes y viñedos, 
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Ribeira Sacra</strong>, a unos 50 minutos de Ourense. <strong>Tiempo:</strong> Unas <strong>dos horas</strong> para el pueblo y el castillo. Un día si sumas el barco.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del XIV</span></div><div><b>🗼</b><span>Torre del homenaje</span></div><div><b>🪨</b><span>Calles de piedra</span></div><div><b>🏞️</b><span>Ribeira Sacra</span></div><div><b>🚤</b><span>Cañones del Sil</span></div></div>
 

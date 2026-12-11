@@ -42,6 +42,8 @@ Campanarios de piedra altísimos recortados contra las montañas del Pirineo, ig
 
 Te cuento cuáles son, cuánto cuestan, sus horarios y un aviso importante para este invierno 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Pirineo de Lleida</strong> (Alta Ribagorça), a unos <strong>140 km de Lleida</strong> y <strong>300 km de Barcelona</strong>, a las puertas del Parque Nacional de Aigüestortes. <strong>Precio:</strong> Sant Climent, <strong>5 €</strong>; casi todas las demás, <strong>3 €</strong>; Santa Maria de Taüll, <strong>gratis</strong>. Conjuntas: 3 iglesias <strong>8 €</strong>, 5 <strong>12 €</strong> y 7 <strong>15 €</strong>. <strong>Tiempo:</strong> Un <strong>día</strong> da para las más importantes. Hay visitas guiadas de unos 45 minutos (3 € más la entrada) en las fechas de más gente.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>9 iglesias románicas</span></div><div><b>🌍</b><span>Patrimonio Mundial</span></div><div><b>🎨</b><span>Pantocrátor de Taüll</span></div><div><b>🏔️</b><span>Pirineo de Lleida</span></div><div><b>🎟️</b><span>Entrada conjunta</span></div></div>
 

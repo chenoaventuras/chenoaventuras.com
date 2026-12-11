@@ -49,6 +49,8 @@ Agujas góticas que parecen de encaje, un cimborrio en forma de estrella y el Ci
 Te cuento cuánto cuesta, cuándo no pagar, el horario y qué no te puedes perder dentro 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Del 19 de diciembre al 3 de enero hay flores gigantes de luz a los pies de la Catedral. Todo en <a href="/blog/navidad-en-burgos.html">Navidad en Burgos 2026</a>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> General <strong>11 €</strong>; reducidas de 10, 6, 5 y 3 €. Menores de 8 años, gratis (en taquilla). <strong>Horario:</strong> Invierno (1 nov-18 mar) <strong>9:30-18:00</strong>; verano (19 mar-31 oct) <strong>9:30-18:30</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Gótico Patrimonio Mundial</span></div><div><b>🎟️</b><span>Entrada 11 €</span></div><div><b>🆓</b><span>Gratis martes mañana</span></div><div><b>⚔️</b><span>Tumba del Cid</span></div><div><b>🌙</b><span>Visita nocturna Stella</span></div></div>
 

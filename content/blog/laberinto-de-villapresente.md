@@ -54,6 +54,8 @@ Más de **5 kilómetros** de pasillos entre muros de ciprés de **2,5 metros** d
 
 Te cuento cómo es, cuánto se tarda en salir y por qué es un plan perfecto para combinar con Santillana del Mar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Villapresente</strong> (Reocín), a unos 10 minutos de Santillana del Mar y de Torrelavega. <strong>Tiempo:</strong> Encontrar el centro y salir lleva entre <strong>45 minutos y más de una hora</strong>, según la suerte. <strong>Precio:</strong> Entrada de pago, barata. Consulta horarios en su web: cierra algunos meses de invierno.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌿</b><span>Laberinto de setos</span></div><div><b>📏</b><span>5 km de pasillos</span></div><div><b>🗼</b><span>Mirador</span></div><div><b>🧭</b><span>Truco de la mano</span></div><div><b>🎟️</b><span>Precio</span></div></div>
 

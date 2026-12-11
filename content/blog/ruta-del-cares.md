@@ -48,6 +48,8 @@ Un camino excavado en la roca, colgado sobre un precipicio, con el río Cares tu
 
 Te cuento cómo hacerla sin morir en el intento (y cómo volver, que es la gran pregunta) 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En los <strong>Picos de Europa</strong>, entre <strong>Poncebos</strong> (Asturias) y <strong>Caín</strong> (León). <strong>Tiempo:</strong> Unos <strong>12 km por sentido</strong>: 3-4 horas solo ida, 6-8 horas ida y vuelta. <strong>Precio:</strong> <strong>Gratis</strong>. Solo pagas el aparcamiento o el transporte de vuelta si haces solo ida.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥾</b><span>12 km</span></div><div><b>🪨</b><span>Camino en la roca</span></div><div><b>🚇</b><span>Túneles</span></div><div><b>🌉</b><span>Puentes</span></div><div><b>🏞️</b><span>Garganta divina</span></div></div>
 

@@ -57,6 +57,8 @@ Un río que serpentea en curvas imposibles al fondo de un cañón, cientos de **
 
 A una hora y media de Madrid, es uno de los paisajes más bestias del centro de España 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el nordeste de <strong>Segovia</strong>, entre <strong>Sepúlveda</strong> y el embalse de Burgomillodo, a 1 h 30 de Madrid. <strong>Tiempo:</strong> La visita a San Frutos en <strong>1-2 horas</strong>. Con Sepúlveda o kayak, <strong>un día completo</strong>. <strong>Precio:</strong> <strong>Gratis</strong>. El kayak se alquila a empresas autorizadas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦅</b><span>Buitres</span></div><div><b>⛪</b><span>Ermita de San Frutos</span></div><div><b>🏞️</b><span>Hoces</span></div><div><b>🛶</b><span>Kayak</span></div><div><b>📸</b><span>La Cuchillada</span></div></div>
 

@@ -58,6 +58,8 @@ comerFecha: "octubre de 2026"
 
 Te cuento la historia de la película y qué queda de ella en el pueblo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>sierra norte de Madrid</strong>, a unos 45 minutos de la capital por la A-1. <strong>Tiempo:</strong> Con <strong>una hora</strong> ves el pueblo y los rincones de la película. <strong>Precio:</strong> <strong>Gratis</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎬</b><span>Bienvenido, Mister Marshall</span></div><div><b>🗿</b><span>Escultura</span></div><div><b>🪧</b><span>Placa de Berlanga</span></div><div><b>🏘️</b><span>Pueblo</span></div><div><b>🎥</b><span>Reestreno</span></div></div>
 

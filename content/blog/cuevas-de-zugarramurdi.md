@@ -54,6 +54,8 @@ Un riachuelo que atraviesa la montaña, una cueva enorme abierta por el agua y u
 
 Hoy puedes recorrer la cueva donde supuestamente se celebraban los **akelarres** y entender qué pasó de verdad 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el norte de <strong>Navarra</strong>, junto a la frontera francesa, a unos <strong>80 km de Pamplona</strong> (1 hora y cuarto en coche). <strong>Tiempo:</strong> Cueva y museo en <strong>2-3 horas</strong>. Suma las Cuevas de Urdax, a 10 minutos, y tienes el día hecho. <strong>Precio:</strong> Cueva y museo tienen <strong>entrada por separado</strong> (unos 6,50 € cada una para adultos, con descuento si compras las dos). Mejor <strong>reservar online</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧙</b><span>Brujas</span></div><div><b>🕳️</b><span>Cueva</span></div><div><b>🔥</b><span>Auto de fe de 1610</span></div><div><b>🏛️</b><span>Museo de las Brujas</span></div><div><b>🌿</b><span>Prado del akelarre</span></div></div>
 

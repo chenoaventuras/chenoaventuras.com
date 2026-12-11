@@ -42,6 +42,8 @@ Un kilómetro de galerías llenas de estalactitas, un lago subterráneo de agua 
 
 Te cuento cuánto cuestan, los horarios, cómo es el concierto y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> Adultos <strong>18,50 € online</strong> (19,50 € en taquilla); niños de 3 a 12, <strong>11,50 €</strong>. Concierto y barca incluidos. <strong>Duración:</strong> Una <strong>hora</strong>. Llega 15 minutos antes: la entrada está a 200 metros del parking.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦇</b><span>Galerías de 1,2 km</span></div><div><b>💧</b><span>Lago Martel</span></div><div><b>🎻</b><span>Concierto en la cueva</span></div><div><b>🚣</b><span>Barca incluida</span></div><div><b>🅿️</b><span>Parking gratis</span></div></div>
 

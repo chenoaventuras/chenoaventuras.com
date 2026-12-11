@@ -43,6 +43,8 @@ Estanques rosados y blancos sobre un suelo de lava negra, con dos faros al fondo
 
 Te cuento su historia, qué ver, cómo llegar y qué más hacer en la zona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>punta sur de La Palma</strong>, al final de la carretera de Fuencaliente al faro. <strong>Tiempo:</strong> <strong>1-2 horas</strong>; media tarde si comes y esperas al atardecer.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 
 <div class="etiles"><div><b>🧂</b><span>Salinas artesanales</span></div><div><b>🗼</b><span>Dos faros</span></div><div><b>🌋</b><span>Lava negra</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🐟</b><span>Reserva marina</span></div></div>

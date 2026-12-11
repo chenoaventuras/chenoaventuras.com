@@ -52,6 +52,8 @@ Un pueblo marinero de Cantabria con una **casa de Gaudí** cubierta de girasoles
 
 Te cuento qué ver, cuánto cuesta El Capricho y algunas curiosidades 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Tiempo:</strong> La visita a El Capricho dura unos <strong>45 minutos</strong>. El pueblo se ve bien en <strong>medio día</strong>. <strong>Dónde ver el atardecer:</strong> Desde lo alto del <strong>cementerio</strong>, con el ángel a contraluz; en el <strong>paseo de la playa y el puerto</strong>, con el sol cayendo al mar; o en el <strong>mirador de Trasvía</strong>, con el pueblo a tus pies.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌻</b><span>Capricho de Gaudí</span></div><div><b>🏛️</b><span>Palacio de Sobrellano</span></div><div><b>😇</b><span>Ángel del cementerio</span></div><div><b>🎓</b><span>Universidad Pontificia</span></div><div><b>🏖️</b><span>Playa</span></div></div>
 

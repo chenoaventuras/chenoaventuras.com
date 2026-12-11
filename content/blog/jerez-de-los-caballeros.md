@@ -45,6 +45,8 @@ Torres barrocas cubiertas de azulejos y ladrillo que asoman sobre los tejados, u
 
 Te cuento qué ver, la leyenda de los templarios, la historia de sus conquistadores y cuándo ir para disfrutar del jamón ibérico 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>sur de Badajoz</strong>, a unos 40 km de Zafra y 75 de Badajoz. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco antiguo; un día si visitas iglesias y museo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Fortaleza templaria</span></div><div><b>🗼</b><span>Torre Sangrienta</span></div><div><b>⛪</b><span>San Bartolomé</span></div><div><b>⛪</b><span>San Miguel</span></div><div><b>🧭</b><span>Ciudad de las torres</span></div></div>
 

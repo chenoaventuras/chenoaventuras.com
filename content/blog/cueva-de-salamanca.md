@@ -51,6 +51,8 @@ En una cripta de Salamanca, dice la leyenda, el mismísimo **diablo** daba clase
 
 La **Cueva de Salamanca** existe, se puede visitar, y es el punto de partida perfecto para una ruta por la Salamanca más misteriosa 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el casco histórico de <strong>Salamanca</strong>, en la plaza del Padre Jerónimo Muñoz, cerca de la Cueva y la Torre de Villena. <strong>Tiempo:</strong> La cueva se ve en <strong>15 minutos</strong>. La ruta misteriosa por la ciudad, en <strong>medio día</strong>. <strong>Precio:</strong> La Cueva de Salamanca se visita de forma <strong>gratuita</strong> en un horario muy amplio.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>😈</b><span>Diablo</span></div><div><b>🕳️</b><span>Cueva</span></div><div><b>🏰</b><span>Torre de Villena</span></div><div><b>🐸</b><span>Rana de la Universidad</span></div><div><b>📖</b><span>Leyenda</span></div></div>
 

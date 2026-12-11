@@ -40,6 +40,8 @@ Agua turquesa que se ve desde lo alto de la carretera, un pinar que baja hasta e
 
 Te cuento cómo llegar (ojo con el coche en verano), cómo pasar a Saladeta y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa oeste de Ibiza, a pocos kilómetros al norte de <strong>Sant Antoni de Portmany</strong>. <strong>Cuándo ir:</strong> A primera hora o al <strong>atardecer</strong>. En junio y septiembre el agua está buena y hay menos gente.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Agua turquesa</span></div><div><b>🌲</b><span>Pinar</span></div><div><b>⛵</b><span>Casetas de pescadores</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🚌</b><span>Bus y barco</span></div></div>
 

@@ -40,6 +40,8 @@ Desde el ferry, cuando te acercas a Ceuta, lo primero que se distingue es un mon
 
 Te cuento qué ver, cómo recorrerlo y lo que conviene saber antes de ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>extremo este de Ceuta</strong>, a continuación del centro. Una carretera lo rodea por completo. <strong>Tiempo:</strong> <strong>Una o dos horas</strong> en coche con paradas; <strong>medio día</strong> a pie o si visitas el museo del Desnarigado. <strong>Precio:</strong> La vuelta y los miradores son <strong>gratis</strong>. El museo del Desnarigado también, en su horario.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Fortaleza del Hacho</span></div><div><b>⛪</b><span>Ermita de San Antonio</span></div><div><b>🏖️</b><span>Cala del Desnarigado</span></div><div><b>🌊</b><span>Vuelta al monte</span></div><div><b>🏛️</b><span>Columna de Hércules</span></div></div>
 

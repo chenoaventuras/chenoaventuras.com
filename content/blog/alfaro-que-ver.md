@@ -42,6 +42,8 @@ Cientos de nidos sobre los tejados y las torres de una iglesia barroca, el croto
 
 Te cuento qué ver, cuándo ir y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Rioja Baja</strong>, junto al Ebro, a 20 km de Tudela y 72 km de Logroño. <strong>Cuándo ir:</strong> En <strong>primavera y verano</strong> para ver las cigüeñas en los nidos. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco y un paseo por los sotos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪺</b><span>Colonia de cigüeñas</span></div><div><b>⛪</b><span>Barroco en ladrillo</span></div><div><b>🌳</b><span>Sotos del Ebro</span></div><div><b>🏛️</b><span>Ninfeo romano</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
 

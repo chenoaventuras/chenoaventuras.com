@@ -52,6 +52,8 @@ Agua tan transparente que los barcos parecen flotar en el aire, playas de arena 
 
 Se llega en ferry desde Ibiza y se recorre en bici o moto. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> En <strong>ferry desde el puerto de Ibiza</strong> hasta La Savina, en unos 30-60 minutos según el barco. <strong>Cuándo ir:</strong> En <strong>junio o septiembre</strong>. En agosto está muy lleno y los precios se disparan.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Ses Illetes</span></div><div><b>🏝️</b><span>Espalmador</span></div><div><b>🗼</b><span>Far de la Mola</span></div><div><b>🌅</b><span>Cap de Barbaria</span></div><div><b>🚲</b><span>En bici</span></div></div>
 

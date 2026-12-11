@@ -48,6 +48,8 @@ Pocos pueblos tienen algo así: un **teatro romano** excavado en la ladera de un
 
 Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>vega del Guadiana</strong>, a unos 40 km de Mérida y junto a Don Benito. <strong>Tiempo:</strong> Unas <strong>dos o tres horas</strong> para el teatro, el castillo y el puente.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Teatro romano</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🌉</b><span>Puente sobre el Guadiana</span></div><div><b>🗿</b><span>Hernán Cortés</span></div><div><b>🌅</b><span>Vistas a la vega</span></div></div>
 

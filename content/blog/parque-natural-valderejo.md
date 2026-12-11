@@ -45,6 +45,8 @@ Un valle cerrado por muros de roca caliza, con buitres planeando sobre los corta
 
 Te cuento qué ver, la ruta del desfiladero del Purón, la historia de sus pueblos abandonados y todo lo práctico para organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Valdegovía (Álava)</strong>, junto a Burgos, a unos 55 km de Vitoria. <strong>Precio:</strong> <strong>Gratis.</strong> Empieza en la Casa del Parque, en Lalastra.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦅</b><span>Buitres</span></div><div><b>🏞️</b><span>Desfiladero del Purón</span></div><div><b>🏚️</b><span>Ribera abandonado</span></div><div><b>🎨</b><span>Pinturas de la iglesia</span></div><div><b>🥾</b><span>Rutas</span></div></div>
 

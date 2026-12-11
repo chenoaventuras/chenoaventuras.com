@@ -39,6 +39,8 @@ En lo alto de un puerto a unos **1.300 metros**, justo donde el Camino Francés 
 
 Te cuento qué ver, cuándo ir y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el municipio de <strong>Pedrafita do Cebreiro</strong> (Lugo), en la sierra entre los Ancares y O Courel, junto al límite con León. <strong>Tiempo:</strong> Un par de horas para la aldea. Si haces alguna ruta corta por los alrededores, medio día.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛖</b><span>Pallozas</span></div><div><b>⛪</b><span>Iglesia del s. IX</span></div><div><b>🏆</b><span>El cáliz del milagro</span></div><div><b>❄️</b><span>Nieve en invierno</span></div><div><b>🧀</b><span>Queso do Cebreiro</span></div></div>
 

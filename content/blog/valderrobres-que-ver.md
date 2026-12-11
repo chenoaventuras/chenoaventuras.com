@@ -38,6 +38,8 @@ guiaTitulo: 'Guía Teruel en PDF'
 
 Te cuento qué ver y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> En coche. Está en el Matarraña (Teruel), cerca de Cataluña y de Castellón. <strong>Entradas:</strong> La entrada conjunta al castillo y la iglesia ronda los 7-8 € según las guías. Confírmalo. <strong>Cuándo ir:</strong> Primavera y otoño. En fin de semana largo hay mucha gente.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente medieval</span></div><div><b>🏰</b><span>Castillo-palacio</span></div><div><b>⛪</b><span>Iglesia gótica</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🎄</b><span>Primer pueblo Ferrero</span></div></div>
 

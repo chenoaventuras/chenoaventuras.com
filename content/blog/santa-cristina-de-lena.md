@@ -41,6 +41,8 @@ Una **iglesia del siglo IX** en lo alto de una colina, con planta de cruz griega
 
 Te cuento qué ver, cuándo se puede entrar y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En una colina de Felgueras, cerca de Vega del Rey, a 3,5 km de Pola de Lena. <strong>Horario y precio:</strong> De martes a domingo, de 11:00 a 13:00 (y de abril a octubre también de 16:30 a 18:30). Cierra los lunes y todo noviembre. Entrada: 2 € adultos, 1 € de 12 a 17 años; <strong>gratis los martes</strong> y para menores de 12. Mejor llamar antes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Iglesia prerrománica</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>🏔️</b><span>Montañas</span></div><div><b>🌳</b><span>Árboles</span></div><div><b>🕐</b><span>Horarios</span></div></div>
 

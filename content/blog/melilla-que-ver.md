@@ -51,6 +51,8 @@ Una ciudadela amurallada encaramada a un acantilado sobre el Mediterráneo, tún
 
 Te cuento qué ver en una escapada 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> En <strong>avión</strong> desde Málaga, Madrid, Almería y otras ciudades, o en <strong>ferry</strong> desde Málaga, Almería o Motril. <strong>Tiempo:</strong> Uno o dos días para recorrer Melilla la Vieja, las cuevas y la ruta modernista con calma.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Melilla la Vieja</span></div><div><b>🕳️</b><span>Cuevas del Conventico</span></div><div><b>🏛️</b><span>Ruta modernista</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🚪</b><span>Túneles</span></div></div>
 

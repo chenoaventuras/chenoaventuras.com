@@ -44,6 +44,8 @@ Una fachada de piedra ondulada como el mar, balcones de hierro que parecen algas
 
 Te cuento cuánto cuesta, el horario de invierno (ojo al cierre de enero) y qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> Visita de día <strong>desde 29 €</strong>; nocturna <strong>desde 39,50 €</strong>. Niños de 0 a 11 años, <strong>gratis</strong>. <strong>Horario de invierno:</strong> Hasta el 25 de febrero: <strong>9:00-18:30</strong> todos los días; nocturnas de 19:00 a 23:00. <strong>Duración:</strong> De <strong>1 a 1,5 horas</strong> la visita libre, con videoguía en 11 idiomas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗿</b><span>Azotea de los guerreros</span></div><div><b>🐋</b><span>Ático de la ballena</span></div><div><b>🌙</b><span>Visita nocturna</span></div><div><b>📱</b><span>Videoguía incluida</span></div><div><b>👶</b><span>Niños gratis</span></div></div>
 

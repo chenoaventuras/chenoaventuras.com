@@ -45,6 +45,8 @@ En lo alto de un cerro, sobre los campos de viñedos de la Ribera del Duero, hay
 
 Si te gustan los castillos, el vino o el buen lechazo, Peñafiel es una escapada redonda. Te cuento qué ver, cuánto cuesta y cómo organizar el día 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el este de <strong>Valladolid</strong>, en plena <strong>Ribera del Duero</strong>, a 56 km de la capital y a unos 180 km de Madrid. <strong>Tiempo:</strong> <strong>Medio día</strong> para castillo y pueblo. <strong>Un día</strong> con bodega y comida. <strong>Precio:</strong> Castillo + Museo del Vino: unos <strong>6,60 €</strong>. Con cata, unos 9,20 €. <strong>Cierra los lunes.</strong></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo en forma de barco</span></div><div><b>🏘️</b><span>Plaza del Coso</span></div><div><b>🗼</b><span>Torre del homenaje</span></div><div><b>🍷</b><span>Ribera del Duero</span></div><div><b>🎉</b><span>Fiestas</span></div></div>
 

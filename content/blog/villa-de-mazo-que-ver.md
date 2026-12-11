@@ -42,6 +42,8 @@ Grabados de los antiguos pobladores en una cueva volcánica, alfombras de flores
 
 Te cuento qué ver, horarios y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa <strong>este de La Palma</strong>, entre Santa Cruz de La Palma y Fuencaliente, junto al aeropuerto. <strong>Tiempo:</strong> <strong>Medio día</strong>; mejor en sábado para combinar Belmaco, museo y mercadillo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Petroglifos</span></div><div><b>🌸</b><span>Corpus de flores</span></div><div><b>🧵</b><span>Museo del bordado</span></div><div><b>🧺</b><span>Mercadillo</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
 

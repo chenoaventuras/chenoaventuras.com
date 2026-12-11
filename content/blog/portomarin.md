@@ -57,6 +57,8 @@ Imagina desmontar una **iglesia románica** piedra a piedra, **numerar cada pied
 
 Te cuento cómo fue y qué se ve cuando baja el agua 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Camino Francés</strong> de Santiago, a unos 35 km de Lugo, junto al río Miño. <strong>Tiempo:</strong> Con <strong>una o dos horas</strong> ves el pueblo con calma. <strong>Precio:</strong> <strong>Gratis</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌊</b><span>Pueblo sumergido</span></div><div><b>⛪</b><span>San Nicolás</span></div><div><b>🏘️</b><span>Pueblo nuevo</span></div><div><b>🥾</b><span>Camino de Santiago</span></div><div><b>🍷</b><span>Fiesta del aguardiente</span></div></div>
 

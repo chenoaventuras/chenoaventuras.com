@@ -37,6 +37,8 @@ En lo más alto de un cerro, a más de **1.100 metros**, el **castillo de Segura
 
 Te cuento qué ver y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el noreste de <strong>Jaén</strong>, en la Sierra de Segura, al norte del Parque Natural de Cazorla. <strong>Tiempo:</strong> Medio día para el pueblo y el castillo. Combínalo con otros pueblos de la sierra.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo a 1.100 m</span></div><div><b>🛁</b><span>Baños árabes</span></div><div><b>🐂</b><span>Plaza de toros</span></div><div><b>📜</b><span>Jorge Manrique</span></div><div><b>🌄</b><span>Miradores</span></div></div>
 

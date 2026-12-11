@@ -48,6 +48,8 @@ Un acuario de **2.000 m² de exposición** con **60 tanques**, unas **250 especi
 
 Te cuento qué ver, cuánto dura la visita y qué hacer cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> <strong>21,50 €</strong> de 15 a 64 años, <strong>13 €</strong> de 3 a 14, <strong>14 €</strong> para mayores de 65 y gratis para menores de 3. No hace falta reservar. <strong>Horario:</strong> Abre todos los días a las <strong>10:30</strong>. El cierre cambia según la temporada y la taquilla cierra una hora antes: mira el calendario de su web. <strong>Dónde:</strong> En el paseo de la playa de Poniente, en los antiguos Astilleros del Cantábrico.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦈</b><span>Tiburones</span></div><div><b>🐠</b><span>250 especies</span></div><div><b>🧪</b><span>12 zonas temáticas</span></div><div><b>🌊</b><span>Playa de Poniente</span></div><div><b>⏱️</b><span>Hora y media</span></div></div>
 

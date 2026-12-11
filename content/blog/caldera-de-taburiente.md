@@ -45,6 +45,8 @@ Un gigantesco anfiteatro de roca de unos 8 kilómetros de diámetro, con paredes
 
 Te cuento cómo es la ruta clásica (con el truco del taxi), la Cascada de Colores, los miradores, la reserva para La Cumbrecita y la subida al Roque de los Muchachos 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el centro-norte de <strong>La Palma</strong>. El centro de visitantes está en <strong>El Paso</strong>; la ruta clásica termina cerca de <strong>Los Llanos de Aridane</strong>. <strong>Tiempo:</strong> Un día para la ruta de Los Brecitos. <strong>Medio día</strong> para La Cumbrecita o el Roque de los Muchachos. <strong>Precio:</strong> El parque es <strong>gratis</strong>. Pagas el taxi a Los Brecitos y, en su caso, reservas el aparcamiento de La Cumbrecita.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥾</b><span>Ruta de Los Brecitos</span></div><div><b>🚙</b><span>Taxi</span></div><div><b>🌈</b><span>Cascada de Colores</span></div><div><b>🪨</b><span>Roque Idafe</span></div><div><b>🌄</b><span>La Cumbrecita</span></div></div>
 

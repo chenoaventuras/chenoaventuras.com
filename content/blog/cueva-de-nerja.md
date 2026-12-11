@@ -44,6 +44,8 @@ Salas enormes llenas de estalactitas, columnas que van del suelo al techo y casi
 
 Te cuento el horario de 2026, cuánto cuesta, cómo es la visita y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Horario 2026:</strong> Casi todo el año, <strong>9:15-16:30</strong> (última entrada 15:30). En verano, Navidad, puentes y Semana Santa, hasta las <strong>17:30</strong>. Cierra el 1 y 6 de enero, 15 de mayo y 25 de diciembre. <strong>Precio:</strong> Desde <strong>16 € online</strong> en la web oficial, con <strong>audioguía</strong>, <strong>Museo de Nerja</strong> (en 10 días) y <strong>Sala de Realidad Virtual</strong>. <strong>Duración:</strong> Unos <strong>45-60 minutos</strong> dentro de la cueva, a tu ritmo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦇</b><span>Salas gigantes</span></div><div><b>🎧</b><span>Audioguía incluida</span></div><div><b>🏛️</b><span>Museo de Nerja incluido</span></div><div><b>🥽</b><span>Realidad virtual</span></div><div><b>🅿️</b><span>Parking propio</span></div></div>
 

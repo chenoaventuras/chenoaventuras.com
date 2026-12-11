@@ -39,6 +39,8 @@ Un pueblo que parece colgar de una **roca imposible**, un castillo en lo alto, u
 
 Te cuento qué ver, qué calzado llevar y cómo organizarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cuestas:</strong> El casco antiguo es un laberinto de calles estrechas y empinadas. Lleva calzado cómodo. <strong>Cómo llegar:</strong> Queda a unos 25 km de Castellón de la Plana. El pueblo está sobre un cerro; aparca abajo y sube a pie.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Roca Grossa</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🎨</b><span>MACVAC</span></div><div><b>🏘️</b><span>Calles empinadas</span></div><div><b>🖼️</b><span>Arte</span></div></div>
 

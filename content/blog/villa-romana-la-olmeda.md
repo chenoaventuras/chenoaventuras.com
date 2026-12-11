@@ -43,6 +43,8 @@ Verano de 1968. Un agricultor de Palencia, **Javier Cortes**, decide allanar un 
 
 Hoy la **Villa Romana La Olmeda** es uno de los yacimientos romanos más espectaculares de España, con cientos de metros cuadrados de mosaicos intactos protegidos dentro de un edificio moderno. Te cuento su historia, qué ver, cuándo entrar gratis y qué más hacer por la zona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Pedrosa de la Vega</strong>, en el norte de <strong>Palencia</strong>, a 5 km de Saldaña y unos 60 km de la capital. <strong>Tiempo:</strong> <strong>Hora y media</strong> para la villa. <strong>Medio día</strong> si sumas el museo de Saldaña. <strong>Precio:</strong> Entrada económica y <strong>gratis los martes por la tarde</strong> (desde las 15:00). <strong>Cierra los lunes.</strong></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🖼️</b><span>Mosaicos romanos</span></div><div><b>🏛️</b><span>Peristilo</span></div><div><b>🔥</b><span>Hipocausto</span></div><div><b>🛁</b><span>Termas</span></div><div><b>🏺</b><span>Museo</span></div></div>
 

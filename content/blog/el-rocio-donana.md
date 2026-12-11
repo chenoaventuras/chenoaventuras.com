@@ -44,6 +44,8 @@ Un pueblo blanco donde las calles no tienen asfalto sino arena, donde los caball
 
 Te cuento qué ver en la aldea, cómo visitar el Parque Nacional (que no se puede recorrer por libre), cuándo ir para ver aves y qué más hacer por la zona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el término de <strong>Almonte (Huelva)</strong>, a unos 65 km de Sevilla y 15 km de la playa de Matalascañas. <strong>Tiempo:</strong> <strong>Medio día</strong> para la aldea y la marisma. <strong>Un día</strong> con la ruta en 4x4 por el Parque Nacional. <strong>Precio:</strong> La aldea y los senderos son <strong>gratis</strong>. Las rutas guiadas por el interior del parque se pagan.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Ermita del Rocío</span></div><div><b>🏜️</b><span>Calles de arena</span></div><div><b>🦆</b><span>Marisma</span></div><div><b>🐎</b><span>Romería</span></div><div><b>🌿</b><span>Doñana</span></div></div>
 

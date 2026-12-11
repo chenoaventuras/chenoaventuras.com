@@ -37,6 +37,8 @@ En la Mancha no todo es llanura. Al sur de Albacete, el **río Mundo** se abre p
 
 Te cuento qué ver, los miradores imprescindibles y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Sierra del Segura</strong>, al sur de Albacete, a algo más de una hora de la capital. <strong>Tiempo:</strong> Medio día para el pueblo y los miradores. Un fin de semana si quieres hacer rutas por la sierra. <strong>Cuándo ir:</strong> En <strong>otoño</strong>, con los álamos amarillos junto al río, y en primavera. En verano el río invita al baño.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛰️</b><span>Cañón del río Mundo</span></div><div><b>👹</b><span>Mirador del Diablo</span></div><div><b>🎬</b><span>Amanece, que no es poco</span></div><div><b>🎨</b><span>Arte rupestre</span></div><div><b>🍂</b><span>Otoño</span></div></div>
 

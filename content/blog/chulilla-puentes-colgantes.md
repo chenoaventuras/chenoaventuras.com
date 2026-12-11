@@ -45,6 +45,8 @@ Un pueblo blanco encaramado en lo alto de un cañón, un castillo árabe vigilan
 
 Te cuento cómo es la ruta paso a paso, cuánto miden los puentes, el Charco Azul, dónde aparcar y cómo evitar las aglomeraciones 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la comarca de Los Serranos, a unos <strong>60 km de Valencia</strong>, sobre el cañón del río <strong>Turia</strong>. <strong>Tiempo:</strong> <strong>Medio día</strong> para la ruta de los puentes y el pueblo. <strong>Un día</strong> con comida y castillo. <strong>Precio:</strong> La ruta es <strong>gratis</strong>. El aparcamiento puede estar regulado los fines de semana.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puentes colgantes</span></div><div><b>🏞️</b><span>Cañón del Turia</span></div><div><b>💧</b><span>Charco Azul</span></div><div><b>🥾</b><span>Ruta de los Pantaneros</span></div><div><b>🌄</b><span>Mirador</span></div></div>
 

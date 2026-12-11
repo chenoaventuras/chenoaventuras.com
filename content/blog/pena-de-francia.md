@@ -40,6 +40,8 @@ La **Peña de Francia** es la cumbre más emblemática de la **Sierra de Francia
 
 Te cuento cómo subir, horarios y qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> Por la SA-203, cerca de La Alberca. Un desvío sube hasta la cima, con un gran aparcamiento. <strong>Horario:</strong> Turismo de Castilla y León: L-V 9:00-19:00, S 10:00-19:00, D 10:00-14:00. Confírmalo antes de ir.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛰️</b><span>1.723 m aprox.</span></div><div><b>⛪</b><span>Santuario dominico</span></div><div><b>🔭</b><span>Mirador 360º</span></div><div><b>🅿️</b><span>Aparcamiento en la cima</span></div><div><b>🆓</b><span>Entrada gratuita</span></div></div>
 

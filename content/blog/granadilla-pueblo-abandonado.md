@@ -52,6 +52,8 @@ Un pueblo con **muralla**, **castillo** y casas de colores... y sin vecinos. **G
 
 Te cuento su historia, cómo lo están recuperando y cómo visitarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la comarca de <strong>Tierras de Granadilla</strong>, junto al embalse de Gabriel y Galán, a unos 35 minutos de Plasencia. <strong>Horario:</strong> Tiene <strong>horario de visita</strong> y cierra algunos días. Consúltalo antes. <strong>Precio:</strong> <strong>Gratis</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏚️</b><span>Pueblo abandonado</span></div><div><b>🧱</b><span>Muralla</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🌊</b><span>Embalse</span></div><div><b>🏫</b><span>Pueblo-escuela</span></div></div>
 

@@ -43,6 +43,8 @@ Un castillo de ladrillo rojizo con un foso enorme y una torre del homenaje de un
 
 Te cuento qué ver, la historia del castillo y sus presos, la de las ferias y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos <strong>50 km de Valladolid</strong> y 155 de Madrid. <strong>Tiempo:</strong> <strong>Medio día</strong> para el castillo, la plaza y el palacio.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo de la Mota</span></div><div><b>🗼</b><span>Torre del homenaje</span></div><div><b>🧱</b><span>Murallas de ladrillo</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏛️</b><span>Palacio Dueñas</span></div></div>
 

@@ -44,6 +44,8 @@ Un faro diminuto colgado de un acantilado, una cala de agua verde turquesa y **7
 
 Está en el **monte Buciero**, en Santoña, la villa de las anchoas. Te cuento cómo llegar andando o en barco, qué hay que saber antes de bajar y qué más ver en Santoña 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la cara norte del <strong>monte Buciero</strong>, en <strong>Santoña</strong>, a unos 45 km de Santander. <strong>Tiempo:</strong> Ida y vuelta desde el Fuerte de San Martín, unos <strong>8 km y 3-4 horas</strong>. La vuelta circular al monte, unas 5 horas. <strong>Precio:</strong> <strong>Gratis</strong>. Solo pagas si vas en barco o kayak.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪜</b><span>763 escalones</span></div><div><b>🗼</b><span>Faro</span></div><div><b>🥾</b><span>Monte Buciero</span></div><div><b>💧</b><span>Lleva agua</span></div><div><b>🌊</b><span>Vistas al Cantábrico</span></div></div>
 

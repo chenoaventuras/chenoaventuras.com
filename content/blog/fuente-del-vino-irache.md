@@ -52,6 +52,8 @@ En el Camino de Santiago, a la salida de Estella, hay una fuente con **dos grifo
 
 Te cuento cómo funciona, a qué hora ir y qué ver al lado 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Ayegui (Navarra)</strong>, junto al Monasterio de Irache, a unos <strong>3 km de Estella</strong> y 45 km de Pamplona. <strong>Tiempo:</strong> La parada son <strong>10 minutos</strong>. Con el monasterio y Estella, medio día. <strong>Precio:</strong> <strong>Gratis</strong>. Cada día se llena con una cantidad limitada de vino: cuando se acaba, hasta el día siguiente.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Grifo de vino</span></div><div><b>💧</b><span>Grifo de agua</span></div><div><b>🥾</b><span>Camino de Santiago</span></div><div><b>🆓</b><span>Gratis</span></div><div><b>📍</b><span>Irache</span></div></div>
 
