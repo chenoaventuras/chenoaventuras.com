@@ -55,6 +55,8 @@ Un islote unido a la costa por un puente de piedra, un camino en zigzag de **241
 
 La visita es gratis, pero hay días en los que **tienes que reservar**. Te cuento cuándo, cómo llegar y lo que tienes que saber 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> entrar a <strong>Gaztelugatxe</strong> es gratis, pero hay que <strong>reservar</strong> en la web de la Diputación de Bizkaia en Semana Santa, puentes, fines de semana de primavera y otoño y todos los días de verano. El resto del año se entra sin reserva. Ida y vuelta desde el aparcamiento son casi 3 km y unos 75 minutos, con fuerte desnivel.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪜</b><span>241 escalones</span></div><div><b>🔔</b><span>Campana de los deseos</span></div><div><b>🐉</b><span>Rocadragón</span></div><div><b>🌉</b><span>Puente</span></div><div><b>🎟️</b><span>Reserva</span></div></div>
 

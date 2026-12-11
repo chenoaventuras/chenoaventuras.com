@@ -58,6 +58,8 @@ Románico, gótico, mudéjar y bizantino, todo mezclado en el mismo edificio. El
 
 Te cuento su historia y cómo visitarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Castillo de Colomares</strong> está en Benalmádena (Málaga), a 20 km de Málaga. Se ve en unos 45 minutos y la entrada es barata (mira el horario antes, que cambia según la época). Lo levantó el médico Esteban Martín entre 1987 y 1994 como homenaje a Colón.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo de Colón</span></div><div><b>⛪</b><span>Iglesia más pequeña</span></div><div><b>🗼</b><span>Torres</span></div><div><b>🧱</b><span>Detalles</span></div><div><b>🕌</b><span>Estupa</span></div></div>
 

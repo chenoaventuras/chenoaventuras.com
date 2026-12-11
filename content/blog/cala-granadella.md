@@ -48,6 +48,8 @@ Una cala de **cantos rodados y agua turquesa** encajada entre acantilados blanco
 
 Te cuento cómo llegar (ojo con las restricciones de verano) y cómo aprovecharla 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> a <strong>Cala Granadella</strong> (Xàbia) el acceso en coche está regulado en verano: según el Ayuntamiento (verano de 2026), 9 € por vehículo y día, de 9:00 a 19:00, del 1 de junio al 6 de septiembre todos los días y solo fines de semana hasta el 12 de octubre. Son unas 130 plazas y se llenan pronto. Es de cantos rodados y buena para snorkel. Las normas cambian cada año: confírmalas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Agua turquesa</span></div><div><b>🤿</b><span>Snorkel</span></div><div><b>🛶</b><span>Kayak</span></div><div><b>🪨</b><span>Acantilados</span></div><div><b>🅿️</b><span>Aparcamiento</span></div></div>
 

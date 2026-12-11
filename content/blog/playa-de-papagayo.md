@@ -40,6 +40,8 @@ guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
 ---
 Cinco calas de **arena dorada y aguas turquesas** al sur de Lanzarote, dentro del **Monumento Natural de Los Ajaches**. Las **playas de Papagayo** son de las más bonitas de Canarias, pero también de las más concurridas: te cuento cómo llegar, cuánto cuesta y cómo evitar las masas 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> a las <strong>playas de Papagayo</strong> (Lanzarote) se llega por una pista de tierra de unos 4,5-5,5 km desde Playa Blanca (15-20 minutos). Según varias guías, en coche se paga una tasa de unos 3 € por vehículo (no la he encontrado en una web oficial: confírmala con el Ayuntamiento de Yaiza). <strong>A pie o en bici es gratis</strong>, y también hay barcos-taxi desde Playa Blanca.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Calas de arena</span></div><div><b>💧</b><span>Aguas turquesas</span></div><div><b>🥾</b><span>Sendero entre calas</span></div><div><b>⛵</b><span>En barco</span></div><div><b>🎟️</b><span>Entrada con coche</span></div></div>
 
