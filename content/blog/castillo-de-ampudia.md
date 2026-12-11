@@ -3,6 +3,7 @@ title: 'Castillo de Ampudia: el castillo de cuento de Tierra de Campos (Palencia
 seoTitle: 'Castillo de Ampudia (Palencia): visita, qué ver y cómo llegar'
 seoDescription: 'Qué ver en Ampudia (Palencia): su castillo del siglo XV con la colección Eugenio Fontaneda, los soportales de la calle Corredera y la colegiata de San Miguel, la «Giralda de Campos». Cómo visitarlo y qué combinar.'
 date: 2026-11-19T14:00:00.000Z
+updated: 2026-12-11
 lugar: 'Ampudia'
 provincia: 'Palencia'
 lat: 41.9168
@@ -59,6 +60,15 @@ Te cuento qué ver 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/castillo-de-ampudia/casas.webp" alt="Casa con entramado de madera y soportales en Ampudia" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Las casas de entramado</h3><p>Casas de <strong>madera y adobe</strong> con soportales, típicas de Tierra de Campos.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/castillo-de-ampudia/colegiata.webp" alt="Colegiata de San Miguel de Ampudia con su alta torre" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La Giralda de Campos</h3><p>La torre de la <strong>colegiata de San Miguel</strong> es tan alta y esbelta que la llaman así. Se ve desde kilómetros.</p></div></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">Más datos</span><h2>Visita al castillo: precio, horario y normas</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Entrada:</strong> las fuentes no coinciden: una cita 3,50 € por persona (3 € en grupo) y otra 4 € (2 € niños de 5 a 7 años). Confirma el precio antes de ir.</li>
+<li><strong>Horario:</strong> el portal de turismo de Castilla y León indica que las visitas son libres, sin reserva dentro del horario, y que se entra hasta media hora antes del cierre. Cierra el 24, 25, 26 y 31 de diciembre.</li>
+<li><strong>Teléfono:</strong> 979 768 023 para confirmar horario; las visitas guiadas se conciertan en el 699 484 555, según una guía local.</li>
+<li><strong>Dentro:</strong> según esa misma guía, no se permiten fotos ni vídeo en el interior.</li>
+<li><strong>Historia:</strong> el portal de turismo la describe como una fortaleza señorial gótica del siglo XV, levantada por los descendientes de Pedro García Herrera; hay otras fuentes que dan atribuciones y fechas distintas.</li>
+</ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Ampudia</h2></div>
 <div class="guide__howto"><p>En coche, a unos <strong>30 minutos de Valladolid</strong> y de <strong>Palencia</strong>. Desde Madrid, unas dos horas y media. En el pueblo se aparca sin problema.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=41.9168,-4.7806" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

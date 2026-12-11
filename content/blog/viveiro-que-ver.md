@@ -3,6 +3,7 @@ title: 'Qué ver en Viveiro: la Porta de Carlos V, el mirador de San Roque y su 
 seoTitle: 'Qué ver en Viveiro (Lugo): casco histórico, San Roque y playas'
 seoDescription: 'Qué ver en Viveiro, en la Mariña lucense: la Porta de Carlos V de 1548, el casco histórico amurallado, la Ponte da Misericordia, el mirador y la ermita de San Roque y la costa de la ría. Cómo llegar y qué ver cerca.'
 date: 2026-11-29T21:30:00.000Z
+updated: 2026-12-11
 lugar: 'Viveiro'
 lat: 43.6620
 lng: -7.5946
@@ -51,6 +52,13 @@ Te cuento qué ver y cómo organizarte 👇
 </ol>
 
 <div class="guide__legend"><h3>⛪ Ermita de San Roque</h3><p>Una ermita sencilla de piedra en lo alto del monte. San Roque es uno de los patronos de Viveiro, y por eso también lo verás en la hornacina de la Porta de Carlos V.</p><p><img src="/assets/img/blog/viveiro-que-ver/san-roque.webp" alt="Ermita de piedra de San Roque en el monte sobre Viveiro" loading="lazy" decoding="async" /></p></div>
+
+<div class="guide__head"><span class="eyebrow">Más datos</span><h2>Dos paseos fáciles en Viveiro</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Ponte da Misericordia:</strong> cruza la ría y, según una fuente, tiene origen romano, aunque el actual es del siglo XV. Es el paseo clásico para entrar al casco histórico.</li>
+<li><strong>Playa de Covas:</strong> es un arenal urbano con paseo marítimo y buenos servicios, de oleaje tranquilo. Desde allí puedes seguir el paseo marítimo a pie hasta el puente de la Misericordia.</li>
+<li><strong>Porta de Carlos V:</strong> de estilo plateresco, es la mejor conservada de las puertas de la muralla y la principal para entrar a la antigua villa amurallada.</li>
+</ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Viveiro</h2><p>Distancias aproximadas por carretera.</p></div>
 <div class="guide__howto"><ul class="guide__prices">
