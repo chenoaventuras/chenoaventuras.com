@@ -49,6 +49,8 @@ Te cuento qué ver, cuánto cuesta (y cuándo es gratis), dónde ir de tapas y c
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A orillas del <strong>Ebro</strong>, a mitad de camino entre Madrid y Barcelona: <strong>1 hora y cuarto en AVE</strong> desde Madrid. <strong>Tiempo:</strong> <strong>Un día</strong> para lo esencial. <strong>Dos</strong> para la Zaragoza romana y los museos. <strong>Precio:</strong> El Pilar es <strong>gratis</strong>. Torre unos 4 €, La Seo unos 7 €, Aljafería unos 7 €.</div>
 
+<p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-zaragoza.html">qué reservar en Zaragoza</a> antes de ir.</p>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Basílica del Pilar</span></div><div><b>🏰</b><span>Aljafería</span></div><div><b>⛪</b><span>La Seo</span></div><div><b>🏘️</b><span>Plaza del Pilar</span></div><div><b>🆓</b><span>Días gratis</span></div></div>
 

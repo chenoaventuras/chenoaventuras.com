@@ -70,6 +70,8 @@ Te cuento qué ver, la historia del gran incendio que cambió la ciudad, sus pla
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Luces, pista de hielo en la Porticada y mercado navideño en mi post de <a href="/blog/navidad-en-santander.html">Navidad en Santander 2026</a>.</div>
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa de <strong>Cantabria</strong>, a unos 100 km de Bilbao y 390 de Madrid. <strong>Tiempo:</strong> <strong>Un día</strong> para la ciudad. Con <strong>4 días</strong>, úsala de base para ver los alrededores. <strong>Precio:</strong> La península y las playas son gratis. Palacio y Centro Botín, con entrada.</div>
 
+<p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-santander.html">qué reservar en Santander</a> antes de ir.</p>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio de la Magdalena</span></div><div><b>🏖️</b><span>El Sardinero</span></div><div><b>🎨</b><span>Centro Botín</span></div><div><b>🚶</b><span>Paseo de Pereda</span></div><div><b>⚓</b><span>Bahía</span></div></div>
 
