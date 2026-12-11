@@ -36,6 +36,8 @@ Un **faro en el fin del mundo**: durante siglos, el **meridiano cero** pasó por
 
 Te cuento cómo llegar, qué ver y qué combinar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Faro de Orchilla</strong> (El Hierro): dos accesos, por la HI-400 desde Valverde o El Pinar, o por la HI-500 por El Golfo. La carretera es sinuosa. Al monumento del meridiano cero se llega por un sendero de unos 1,4 km (ida). En los miradores del Golfo la niebla sube al mediodía: ve por la mañana.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Faro</span></div><div><b>🧭</b><span>Antiguo meridiano cero</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🌫️</b><span>Niebla</span></div><div><b>🌋</b><span>Paisaje volcánico</span></div></div>
 

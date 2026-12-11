@@ -43,6 +43,8 @@ La **Villa Blanca**: casas blancas con balcones, un puerto muy pintoresco, puent
 
 Te cuento qué ver, cómo llegar y qué probar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Luarca</strong> está a unos 90 km de Oviedo, en el concejo de Valdés. El río Negro divide la villa y su puerto es el más importante del occidente asturiano. Prueba pescado, marisco y sidra, y confirma reservas en verano.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Puerto</span></div><div><b>🗼</b><span>Faro</span></div><div><b>⛪</b><span>Ermita de la Virgen</span></div><div><b>🏞️</b><span>Río Negro</span></div><div><b>🏘️</b><span>Villa Blanca</span></div></div>
 

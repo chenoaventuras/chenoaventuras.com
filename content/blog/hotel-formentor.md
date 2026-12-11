@@ -38,6 +38,8 @@ En una playa de pinos y agua turquesa al norte de **Mallorca** hay un hotel con 
 
 Te cuento su historia y cómo disfrutar de la península de Formentor aunque no te alojes allí 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Formentor</strong> está a unos 20 min de Port de Pollença. En verano la carretera al faro tiene restricciones para coches y hay autobús lanzadera: consulta antes. La playa de Formentor es pública aunque esté junto al hotel.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏨</b><span>Hotel histórico</span></div><div><b>🌊</b><span>Playa</span></div><div><b>🏖️</b><span>Terraza</span></div><div><b>🌄</b><span>Mirador del Colomer</span></div><div><b>📚</b><span>Premios Formentor</span></div></div>
 

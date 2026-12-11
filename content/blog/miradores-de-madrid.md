@@ -26,6 +26,8 @@ Madrid se ve mejor desde arriba. Entre cerros, azoteas y torres, la ciudad tiene
 
 Guárdate la lista para tu próxima escapada 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Miradores de Madrid</strong>: gratis el Cerro del Tío Pío, el Templo de Debod y Las Vistillas. De pago: Círculo de Bellas Artes, Cibeles, Faro de Moncloa (4 €) y la cúpula de la Almudena. El atardecer clásico es en Debod.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌅</b><span>Cerro del Tío Pío</span></div><div><b>⛩️</b><span>Templo de Debod</span></div><div><b>🏛️</b><span>Círculo de Bellas Artes</span></div><div><b>🏢</b><span>Palacio de Cibeles</span></div><div><b>🆓</b><span>Gratis</span></div></div>
 

@@ -54,6 +54,8 @@ El **17 de enero de 1966**, un bombardero B-52 y un avión cisterna de Estados U
 
 Te cuento qué pasó, la búsqueda de la bomba perdida y el baño más famoso de la historia de España 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Palomares</strong> (Cuevas del Almanzora, Almería): algunos terrenos siguen vallados por la contaminación de plutonio (respeta las vallas). La playa de Quitapellejos es de uso normal.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✈️</b><span>Dos aviones</span></div><div><b>💣</b><span>Cuatro bombas</span></div><div><b>📅</b><span>1966</span></div><div><b>📍</b><span>Palomares</span></div><div><b>📜</b><span>Historia</span></div></div>
 

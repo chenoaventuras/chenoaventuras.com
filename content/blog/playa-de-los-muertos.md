@@ -44,6 +44,8 @@ Más de un kilómetro de arena y grava blanca, agua transparente que pasa del tu
 
 Te cuento cómo llegar, la bajada, qué llevar y qué ver cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Playa de los Muertos</strong> (Carboneras, Almería): a unos 2 km del puerto por la AL-5106. Mide unos 1.160 m y <strong>no tiene servicios</strong> (ni chiringuitos, duchas ni sombra): lleva agua, comida y sombrilla. El aparcamiento, junto a la carretera, suele ser de pago en verano y se llena: llega temprano.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Playa virgen</span></div><div><b>💧</b><span>Agua cristalina</span></div><div><b>🥾</b><span>Bajada a pie</span></div><div><b>🚫</b><span>Sin servicios</span></div><div><b>🗼</b><span>Mesa de Roldán</span></div></div>
 

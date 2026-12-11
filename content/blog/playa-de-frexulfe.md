@@ -34,6 +34,8 @@ Una playa de **arena tostada y fina**, de unos **800 metros**, entre dos acantil
 
 Te cuento cómo llegar, cómo es y qué tener en cuenta 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Playa de Frexulfe</strong> (Navia, Asturias): a unos 5 km al este de Navia, de 800-820 m, es monumento natural. El oleaje es fuerte y en verano suele estar bastante ocupada.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>800 m de arena</span></div><div><b>🪨</b><span>Acantilados</span></div><div><b>🌍</b><span>Monumento natural</span></div><div><b>🌊</b><span>Oleaje</span></div><div><b>🥾</b><span>Acceso</span></div></div>
 

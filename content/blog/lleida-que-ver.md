@@ -33,7 +33,9 @@ guiaTitulo: 'Guía Lleida en PDF'
 ---
 Una **catedral gótica sobre un cerro**, un castillo donde nació la Corona de Aragón, el río Segre y un casco antiguo con paeria. **Lleida** es una ciudad subestimada, con una de las mejores vistas de Cataluña desde la **Seu Vella**, y se ve bien en **un día**. Te lo cuento **por franjas del día**, con qué ver, horarios (orientativos), dónde comer y **actividades para reservar**.
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Seu Vella de Lleida</strong>, según La Paeria: entrada general <strong>7 €</strong> (5 € reducida; menores de 7 gratis) y <strong>gratis el primer martes de cada mes</strong>. Cierra los lunes. Hay AVE desde Barcelona en torno a una hora. Confirma precios en turoseuvella.cat.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Seu Vella</span></div><div><b>🏰</b><span>La Suda</span></div><div><b>🏛️</b><span>Paeria</span></div><div><b>🏘️</b><span>Casco antiguo</span></div><div><b>🌄</b><span>Vistas</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lleida: lo básico</h2></div>
