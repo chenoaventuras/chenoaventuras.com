@@ -1,14 +1,14 @@
 ---
 title: 'Qué ver en Cehegín: el casco histórico de los cien escudos y Begastri'
 seoTitle: 'Qué ver en Cehegín: casco antiguo, Begastri y Ferrero 2026'
-seoDescription: 'Qué ver en Cehegín (Murcia), candidato a pueblo Ferrero Rocher 2026: su casco antiguo con más de cien escudos, la iglesia de la Magdalena, el Museo Arqueológico, Begastri y el Santuario de la Virgen de las Maravillas.'
+seoDescription: 'Qué ver en Cehegín (Murcia): su casco antiguo con más de cien escudos, la iglesia de la Magdalena, el Museo Arqueológico, Begastri y el Santuario de la Virgen de las Maravillas.'
 date: 2026-11-23T17:00:00.000Z
 updated: 2026-12-08
 lugar: 'Cehegín'
 lat: 38.0925
 lng: -1.7986
 provincia: 'Murcia'
-excerpt: 'Cehegín, candidato al pueblo de la Navidad de Ferrero Rocher 2026: el casco antiguo Conjunto Histórico-Artístico con más de cien escudos, la iglesia de Santa María Magdalena, el Museo Arqueológico, el yacimiento de Begastri, el Santuario de las Maravillas y sus fiestas.'
+excerpt: 'Cehegín: el casco antiguo Conjunto Histórico-Artístico con más de cien escudos, la iglesia de Santa María Magdalena, el Museo Arqueológico, el yacimiento de Begastri, el Santuario de las Maravillas y sus fiestas.'
 cover: /assets/img/blog/cehegin-que-ver/portada.webp
 tags:
   - Pueblos
@@ -32,8 +32,8 @@ faq:
     a: "Las fiestas patronales en honor a la Virgen de las Maravillas se celebran del 8 al 14 de septiembre."
   - q: "¿Cómo llegar a Cehegín?"
     a: "En coche por la autovía del Noroeste (RM-15) desde Murcia. Está junto a Caravaca de la Cruz, a pocos kilómetros."
-  - q: "¿Cehegín es candidato a pueblo Ferrero Rocher 2026?"
-    a: "Sí, representa a la Región de Murcia entre los 17 pueblos que siguen en el concurso de la Navidad de Ferrero Rocher."
+  - q: "¿Cehegín participó en el concurso de Ferrero Rocher 2026?"
+    a: "Sí, representó a la Región de Murcia en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
   - q: "¿Es gratis el Museo Arqueológico de Cehegín?"
     a: "Según las guías consultadas, la entrada es gratuita. Está en el antiguo ayuntamiento y el Palacio de los Fajardo y reúne fósiles y restos íberos y romanos, sobre todo de Begastri."
   - q: "¿Qué horario tiene el Museo Arqueológico de Cehegín?"
@@ -43,14 +43,14 @@ faq:
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
 guiaTitulo: 'Guía Murcia en PDF'
 ---
-Calles empinadas, casonas con escudos nobiliarios en cada esquina y vistas a la vega del río Argos. **Cehegín**, en el Noroeste de Murcia, tiene uno de los cascos históricos mejor conservados de la región y este año compite por ser el **pueblo de la Navidad de Ferrero Rocher**.
+Calles empinadas, casonas con escudos nobiliarios en cada esquina y vistas a la vega del río Argos. **Cehegín**, en el Noroeste de Murcia, tiene uno de los cascos históricos mejor conservados de la región y fue uno de los candidatos a **pueblo de la Navidad de Ferrero Rocher 2026**, aunque no llegó a la final.
 
 Te cuento qué ver, sus fiestas y cómo llegar 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Noroeste de la Región de Murcia</strong>, junto a Caravaca de la Cruz. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco; un día si sumas Begastri y Caravaca.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🛡️</b><span>Cien escudos</span></div><div><b>⛪</b><span>Iglesias y santuario</span></div><div><b>🏛️</b><span>Ruinas de Begastri</span></div><div><b>🏺</b><span>Museo Arqueológico</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
+<div class="etiles"><div><b>🛡️</b><span>Cien escudos</span></div><div><b>⛪</b><span>Iglesias y santuario</span></div><div><b>🏛️</b><span>Ruinas de Begastri</span></div><div><b>🏺</b><span>Museo Arqueológico</span></div><div><b>🎄</b><span>Concurso Ferrero 2026</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cehegín</h2></div>
 <div class="guide__tips guide__tips--2">
@@ -70,7 +70,7 @@ Te cuento qué ver, sus fiestas y cómo llegar 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Cehegín representa a la <strong>Región de Murcia</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Cehegín representó a la <strong>Región de Murcia</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Paseo</span><h2>El casco histórico y el Museo Arqueológico</h2></div>
 <p>El casco antiguo de Cehegín fue declarado <strong>conjunto histórico-artístico en 1982</strong> y mezcla arquitectura popular de los siglos XII al XIX. Entre sus edificios destacan el <strong>Palacio de Villar de Felices</strong>, la <strong>Casa de Jaspe</strong> (hoy ayuntamiento) y la <strong>Casa del Conde de Campillos</strong>. El punto de partida habitual es la <strong>iglesia de la Magdalena</strong>, que fue parroquia mayor de la villa en tiempos de la Orden de Santiago y preside la plaza del Castillo, junto al <strong>Palacio de los Fajardo</strong>.</p>

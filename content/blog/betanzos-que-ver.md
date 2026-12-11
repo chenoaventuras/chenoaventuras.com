@@ -1,14 +1,14 @@
 ---
 title: 'Qué ver en Betanzos: iglesias góticas, el Pasatempo y el globo de San Roque'
 seoTitle: 'Qué ver en Betanzos: casco histórico, iglesias y tortilla'
-seoDescription: 'Qué ver en Betanzos (A Coruña), candidato a pueblo Ferrero Rocher 2026: iglesias góticas de San Francisco y Santa María do Azougue, el Pasatempo, el globo de San Roque y la tortilla.'
+seoDescription: 'Qué ver en Betanzos (A Coruña): iglesias góticas de San Francisco y Santa María do Azougue, el Pasatempo, el globo de San Roque y la tortilla.'
 date: 2026-11-23T10:00:00.000Z
-updated: 2026-12-07
+updated: 2026-12-11
 lugar: 'Betanzos'
 lat: 43.2800
 lng: -8.2125
 provincia: 'A Coruña'
-excerpt: 'Betanzos, semifinalista del pueblo de la Navidad de Ferrero Rocher 2026: su casco histórico, las iglesias góticas de San Francisco y Santa María do Azougue, la Torre del Reloj, el Parque del Pasatempo, el globo de San Roque, la tortilla de Betanzos y cómo llegar.'
+excerpt: 'Betanzos: su casco histórico, las iglesias góticas de San Francisco y Santa María do Azougue, la Torre del Reloj, el Parque del Pasatempo, el globo de San Roque, la tortilla de Betanzos y cómo llegar.'
 cover: /assets/img/blog/betanzos-que-ver/portada.webp
 tags:
   - Pueblos
@@ -32,21 +32,21 @@ faq:
     a: "Según la oficina de turismo de Betanzos, ahora está cerrado al público por obras de restauración, sin fecha de reapertura anunciada."
   - q: "¿Cómo es la tortilla de Betanzos?"
     a: "Poco cuajada y muy jugosa: es la seña de identidad gastronómica de la ciudad, junto con el vino blanco Branco Lexítimo."
-  - q: "¿Betanzos es candidato a pueblo Ferrero Rocher 2026?"
-    a: "Sí, representa a Galicia entre los 17 pueblos que siguen en el concurso «Juntos brillamos más» de la Navidad de Ferrero Rocher."
+  - q: "¿Betanzos participó en el concurso de Ferrero Rocher 2026?"
+    a: "Sí, representó a Galicia en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
   - q: "¿Cómo llegar a Betanzos?"
     a: "Por la A-6, la AP-9, la N-VI o la N-651. En tren hay estación (Betanzos-Ciudad), con enlaces a A Coruña y Ferrol. El aeropuerto de A Coruña-Alvedro está a 19 km."
 guia: /assets/guias/guia-a-coruna-chenoaventuras.pdf
 guiaTitulo: 'Guía A Coruña en PDF'
 ---
-Casas blancas con galerías colgadas sobre el río, calles empinadas de piedra, iglesias góticas con caballeros esculpidos y un globo de papel gigante que sube al cielo cada 16 de agosto. **Betanzos**, en A Coruña, es uno de los cascos históricos más bonitos de Galicia y este año compite por ser el **pueblo de la Navidad de Ferrero Rocher**.
+Casas blancas con galerías colgadas sobre el río, calles empinadas de piedra, iglesias góticas con caballeros esculpidos y un globo de papel gigante que sube al cielo cada 16 de agosto. **Betanzos**, en A Coruña, es uno de los cascos históricos más bonitos de Galicia y fue uno de los candidatos a **pueblo de la Navidad de Ferrero Rocher 2026**, aunque no llegó a la final.
 
 Te cuento qué ver, sus tradiciones y cómo llegar 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Betanzos</strong> (A Coruña) se ve en medio día: casco histórico e iglesias; con un día, suma comer y los alrededores. El aeropuerto de Alvedro está a 19 km. Prueba la tortilla de Betanzos, poco cuajada y jugosa. La oficina de turismo está en la Praza de Galicia, 1.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>⛪</b><span>Iglesias góticas</span></div><div><b>🏰</b><span>Casco medieval</span></div><div><b>🎈</b><span>Globo de San Roque</span></div><div><b>🍳</b><span>Tortilla de Betanzos</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
+<div class="etiles"><div><b>⛪</b><span>Iglesias góticas</span></div><div><b>🏰</b><span>Casco medieval</span></div><div><b>🎈</b><span>Globo de San Roque</span></div><div><b>🍳</b><span>Tortilla de Betanzos</span></div><div><b>🎄</b><span>Concurso Ferrero 2026</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Betanzos</h2></div>
 <div class="guide__tips guide__tips--2">

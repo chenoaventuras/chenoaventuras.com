@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Llanes: Los Cubos de la Memoria, el casco antiguo, el paseo de San Pedro y las playas'
 seoTitle: 'Qué ver en Llanes: puerto, Cubos de la Memoria y playas'
-seoDescription: 'Qué ver y cosas que hacer en Llanes (Asturias): el puerto y los Cubos de la Memoria, el casco antiguo con muralla, el Paseo de San Pedro, la basílica, playas, bufones y Gulpiyuri. Candidato a pueblo Ferrero Rocher 2026.'
+seoDescription: 'Qué ver y cosas que hacer en Llanes (Asturias): el puerto y los Cubos de la Memoria, el casco antiguo con muralla, el Paseo de San Pedro, la basílica, playas, bufones y Gulpiyuri.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Llanes'
 lat: 43.4201
@@ -51,7 +51,7 @@ Te cuento qué ver, qué playas y bufones no perderte y cómo organizarlo 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧊</b><span>Cubos de la Memoria</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🏘️</b><span>Casco antiguo</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>🍎</b><span>Sidra</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo de la Navidad 2026</h3><p><strong>Llanes</strong> es uno de los 17 pueblos que compiten en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026. El ganador se conoce el 14 de diciembre: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">aquí tienes los candidatos y cómo votar</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p><strong>Llanes</strong> fue uno de los 17 pueblos que compitieron en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Aquí tienes cómo quedó el concurso</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Llanes: lo básico</h2></div>

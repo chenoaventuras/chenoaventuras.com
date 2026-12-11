@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Almagro: el último corral de comedias del Siglo de Oro y su plaza verde'
 seoTitle: 'Qué ver en Almagro: Corral de Comedias, plaza y festival'
-seoDescription: 'Qué ver en Almagro (Ciudad Real): el Corral de Comedias, único del Siglo de Oro en uso, la Plaza Mayor de galerías verdes, el Palacio Maestral, sus calles y el Festival de Teatro Clásico. Candidato a pueblo Ferrero Rocher 2026.'
+seoDescription: 'Qué ver en Almagro (Ciudad Real): el Corral de Comedias, único del Siglo de Oro en uso, la Plaza Mayor de galerías verdes, el Palacio Maestral, sus calles y el Festival de Teatro Clásico.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Almagro'
 provincia: Ciudad Real
@@ -54,7 +54,7 @@ Y no es lo único. Este pueblo de Ciudad Real tiene una de las plazas mayores m�
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Corral de Comedias</span></div><div><b>🟩</b><span>Plaza Mayor verde</span></div><div><b>🍆</b><span>Berenjenas</span></div><div><b>🎪</b><span>Festival de Teatro</span></div><div><b>🏛️</b><span>Palacios</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo de la Navidad 2026</h3><p><strong>Almagro</strong> es uno de los 17 pueblos que compiten en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026. El ganador se conoce el 14 de diciembre: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">aquí tienes los candidatos y cómo votar</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p><strong>Almagro</strong> fue uno de los 17 pueblos que compitieron en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Aquí tienes cómo quedó el concurso</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Almagro</h2></div>

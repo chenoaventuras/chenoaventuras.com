@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Cazorla (Jaén): el pueblo blanco bajo el castillo de la Yedra'
-seoTitle: 'Qué ver en Cazorla, el pueblo andaluz candidato a Ferrero Rocher 2026'
-seoDescription: 'Qué ver en el pueblo de Cazorla (Jaén), candidato a pueblo Ferrero Rocher 2026: el castillo de la Yedra y su museo, las ruinas de Santa María, la plaza de Santa María, sus palacios, el río Cerezuelo y visitas guiadas.'
+seoTitle: 'Qué ver en Cazorla, el pueblo andaluz finalista de Ferrero Rocher 2026'
+seoDescription: 'Qué ver en el pueblo de Cazorla (Jaén), finalista del pueblo Ferrero Rocher 2026: el castillo de la Yedra y su museo, las ruinas de Santa María, la plaza de Santa María, sus palacios, el río Cerezuelo y visitas guiadas.'
 date: 2026-11-23T11:00:00.000Z
 updated: 2026-12-07
 lugar: 'Cazorla'
@@ -34,8 +34,8 @@ faq:
     a: "953 101 402. Consulta allí el horario antes de ir, porque cambia según la temporada."
   - q: "¿A cuánto está Cazorla de Jaén?"
     a: "A una hora en coche, aproximadamente."
-  - q: "¿Cazorla es candidato a pueblo Ferrero Rocher 2026?"
-    a: "Sí, representa a Andalucía entre los 17 pueblos que siguen en el concurso de la Navidad de Ferrero Rocher."
+  - q: "¿Cazorla es finalista del pueblo de Ferrero Rocher 2026?"
+    a: "Sí, representa a Andalucía y es uno de los 2 finalistas de «Juntos Brillamos Más», junto a Ciudad Rodrigo. El ganador se anuncia el 14 de diciembre."
   - q: "¿Hay algún evento en Cazorla en otoño?"
     a: "El Festival Internacional de Teatro de Cazorla, que en 2026 se celebra del 15 de octubre al 15 de diciembre."
 guia: /assets/guias/guia-jaen-chenoaventuras.pdf
@@ -48,7 +48,7 @@ Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía d
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el este de la provincia de <strong>Jaén</strong>, a una hora en coche de la capital. <strong>Tiempo:</strong> <strong>Medio día</strong> para el pueblo; añade la sierra para un fin de semana.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🏰</b><span>Castillo de la Yedra</span></div><div><b>⛪</b><span>Ruinas de Santa María</span></div><div><b>🏘️</b><span>Casco BIC</span></div><div><b>🫒</b><span>Aceite de oliva</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
+<div class="etiles"><div><b>🏰</b><span>Castillo de la Yedra</span></div><div><b>⛪</b><span>Ruinas de Santa María</span></div><div><b>🏘️</b><span>Casco BIC</span></div><div><b>🫒</b><span>Aceite de oliva</span></div><div><b>🎄</b><span>Finalista Ferrero 2026</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cazorla</h2></div>
 <div class="guide__tips guide__tips--2">

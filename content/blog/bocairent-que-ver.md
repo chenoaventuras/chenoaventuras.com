@@ -1,13 +1,13 @@
 ---
 title: 'Qué ver en Bocairent: las Covetes dels Moros, la plaza de toros en la roca y su casco medieval'
 seoTitle: 'Qué ver en Bocairent: Covetes dels Moros, precios y visitas'
-seoDescription: 'Qué ver en Bocairent (Valencia), candidato a pueblo Ferrero Rocher 2026: las Covetes dels Moros (4 €), la plaza de toros excavada en la roca, la Cava de Sant Blai, el casco medieval y cómo visitarlo.'
+seoDescription: 'Qué ver en Bocairent (Valencia): las Covetes dels Moros (4 €), la plaza de toros excavada en la roca, la Cava de Sant Blai, el casco medieval y cómo visitarlo.'
 date: 2026-11-23T12:00:00.000Z
 lugar: 'Bocairent'
 lat: 38.7672
 lng: -0.6107
 provincia: 'Valencia'
-excerpt: 'Bocairent, candidato al pueblo de la Navidad de Ferrero Rocher 2026: las misteriosas Covetes dels Moros, la plaza de toros más antigua de la Comunidad Valenciana excavada en roca, la Cava de Sant Blai, la iglesia de la Asunción, su casco medieval y precios de las visitas.'
+excerpt: 'Bocairent: las misteriosas Covetes dels Moros, la plaza de toros más antigua de la Comunidad Valenciana excavada en roca, la Cava de Sant Blai, la iglesia de la Asunción, su casco medieval y precios de las visitas.'
 cover: /assets/img/blog/bocairent-que-ver/portada.webp
 tags:
   - Pueblos
@@ -35,19 +35,19 @@ faq:
     a: "Se inauguró el 20 de julio de 1844, es la más antigua de la Comunidad Valenciana y está excavada en gran parte en la roca. Tiene 3.760 localidades y se visita por 3 €."
   - q: "¿Se puede entrar en coche al casco antiguo?"
     a: "No: el centro histórico es peatonal. Se aparca en la zona de la calle Batalla de Lepanto y Joaquín Sorolla."
-  - q: "¿Bocairent es candidato a pueblo Ferrero Rocher 2026?"
-    a: "Sí, representa a la Comunitat Valenciana entre los 17 pueblos que siguen en el concurso de la Navidad de Ferrero Rocher."
+  - q: "¿Bocairent participó en el concurso de Ferrero Rocher 2026?"
+    a: "Sí, representó a la Comunitat Valenciana en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
 ---
-Un pueblo colgado de una peña, un acantilado agujereado por cincuenta ventanas misteriosas y una plaza de toros tallada en la roca. **Bocairent**, en el interior de Valencia, es uno de los pueblos más sorprendentes de la Comunitat Valenciana y este año compite por ser el **pueblo de la Navidad de Ferrero Rocher**.
+Un pueblo colgado de una peña, un acantilado agujereado por cincuenta ventanas misteriosas y una plaza de toros tallada en la roca. **Bocairent**, en el interior de Valencia, es uno de los pueblos más sorprendentes de la Comunitat Valenciana y fue uno de los candidatos a **pueblo de la Navidad de Ferrero Rocher 2026**, aunque no llegó a la final.
 
 Te cuento qué ver, cuánto cuestan las visitas y qué tener en cuenta 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la comarca de la <strong>Vall d'Albaida</strong>, en el interior de la provincia de Valencia, cerca de Ontinyent. <strong>Tiempo:</strong> <strong>Un día</strong> para el casco, las Covetes y la plaza de toros sin prisas.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🕳️</b><span>Covetes dels Moros</span></div><div><b>🐂</b><span>Plaza de toros en la roca</span></div><div><b>🏘️</b><span>Casco medieval</span></div><div><b>❄️</b><span>Cava de nieve</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
+<div class="etiles"><div><b>🕳️</b><span>Covetes dels Moros</span></div><div><b>🐂</b><span>Plaza de toros en la roca</span></div><div><b>🏘️</b><span>Casco medieval</span></div><div><b>❄️</b><span>Cava de nieve</span></div><div><b>🎄</b><span>Concurso Ferrero 2026</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Bocairent</h2></div>
 <div class="guide__tips guide__tips--2">
@@ -68,7 +68,7 @@ Te cuento qué ver, cuánto cuestan las visitas y qué tener en cuenta 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Bocairent representa a la <strong>Comunitat Valenciana</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Bocairent representó a la <strong>Comunitat Valenciana</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Para tener en cuenta</span><h2>Antes de entrar en las Covetes</h2></div>
 <div class="guide__tips guide__tips--2">

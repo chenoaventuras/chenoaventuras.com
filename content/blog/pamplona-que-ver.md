@@ -103,7 +103,7 @@ Te cuento qué ver, cómo recorrer el camino del encierro (con o sin toros), tod
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz el recorrido del encierro</b> a primera hora, sin gente.</li><li><b>Pasea por las murallas</b> al atardecer desde el Caballo Blanco.</li><li><b>Café en el Iruña</b>: un clásico desde 1888.</li><li><b>En San Fermín</b>, reserva alojamiento con muchos meses de antelación.</li><li><b>Pintxos por San Nicolás</b>: uno por bar.</li></ul></div>
 
-<p>🥾 Siguiendo el Camino de Santiago hacia el oeste llegas a <a href="/blog/estella-lizarra-que-ver.html">Estella-Lizarra</a>, el «Toledo del Norte» y candidato a pueblo de la Navidad de Ferrero Rocher 2026.</p>
+<p>🥾 Siguiendo el Camino de Santiago hacia el oeste llegas a <a href="/blog/estella-lizarra-que-ver.html">Estella-Lizarra</a>, el «Toledo del Norte» y participante en el concurso de Ferrero Rocher 2026.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

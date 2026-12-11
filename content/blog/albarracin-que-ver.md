@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Albarracín: murallas, callejuelas y los Pinares de Rodeno'
 seoTitle: 'Qué ver en Albarracín (Teruel): murallas, rutas y Rodeno'
-seoDescription: 'Qué ver y qué hacer en Albarracín (Teruel) en un día o un fin de semana: la muralla, sus callejuelas rojizas, la catedral, el paseo del río y los Pinares de Rodeno. Candidato a pueblo Ferrero Rocher 2026.'
+seoDescription: 'Qué ver y qué hacer en Albarracín (Teruel) en un día o un fin de semana: la muralla, sus callejuelas rojizas, la catedral, el paseo del río y los Pinares de Rodeno.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Albarracín'
 lat: 40.4086
@@ -69,7 +69,7 @@ Y a 15 minutos tienes los **Pinares de Rodeno**: rocas rojas, pinturas rupestres
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla</span></div><div><b>🏘️</b><span>Casas rosadas</span></div><div><b>🌉</b><span>Río Guadalaviar</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏔️</b><span>Pinares</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo de la Navidad 2026</h3><p><strong>Albarracín</strong> es uno de los 17 pueblos que compiten en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026. El ganador se conoce el 14 de diciembre: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">aquí tienes los candidatos y cómo votar</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p><strong>Albarracín</strong> fue uno de los 17 pueblos que compitieron en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Aquí tienes cómo quedó el concurso</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Albarracín</h2></div>

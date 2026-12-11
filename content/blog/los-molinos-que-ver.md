@@ -1,13 +1,13 @@
 ---
 title: 'Qué ver en Los Molinos: el pueblo serrano de los molinos y las villas de veraneo'
 seoTitle: 'Qué ver en Los Molinos (Madrid): pueblo de la Sierra de Guadarrama'
-seoDescription: 'Qué ver en Los Molinos (Sierra de Guadarrama, Madrid), candidato a pueblo Ferrero Rocher 2026: la iglesia de la Purísima Concepción, la ermita de San José, la Casa-Museo Julio Escobar, sus molinos y villas de veraneo.'
+seoDescription: 'Qué ver en Los Molinos (Sierra de Guadarrama, Madrid): la iglesia de la Purísima Concepción, la ermita de San José, la Casa-Museo Julio Escobar, sus molinos y villas de veraneo.'
 date: 2026-11-23T19:00:00.000Z
 lugar: 'Los Molinos'
 lat: 40.7153
 lng: -4.0761
 provincia: 'Madrid'
-excerpt: 'Los Molinos, candidato al pueblo de la Navidad de Ferrero Rocher 2026: un pueblo de la Sierra de Guadarrama con iglesia renacentista, la ermita de San José y su calvario, la Casa-Museo Julio Escobar, la Fuente del León, los antiguos molinos del río Guadarrama y villas de veraneo.'
+excerpt: 'Los Molinos: un pueblo de la Sierra de Guadarrama con iglesia renacentista, la ermita de San José y su calvario, la Casa-Museo Julio Escobar, la Fuente del León, los antiguos molinos del río Guadarrama y villas de veraneo.'
 cover: /assets/img/blog/los-molinos-que-ver/portada.webp
 tags:
   - Pueblos
@@ -31,19 +31,19 @@ faq:
     a: "La iglesia de la Purísima Concepción con su retablo barroco, la ermita de San José (1737) y su calvario de cruces de piedra, la Casa-Museo Julio Escobar, la Fuente del León, la Casa Consistorial, los antiguos molinos y las villas de veraneo de principios del siglo XX."
   - q: "¿Cómo llegar a Los Molinos desde Madrid?"
     a: "En coche por la A-6, o en tren: el pueblo tiene estación desde el siglo XIX, y su llegada lo convirtió en lugar de veraneo."
-  - q: "¿Los Molinos es candidato a pueblo Ferrero Rocher 2026?"
-    a: "Sí, representa a la Comunidad de Madrid entre los 17 pueblos que siguen en el concurso de la Navidad de Ferrero Rocher."
+  - q: "¿Los Molinos participó en el concurso de Ferrero Rocher 2026?"
+    a: "Sí, representó a la Comunidad de Madrid en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía de escapadas desde Madrid en PDF'
 ---
-Calles sinuosas de granito, villas de veraneo con jardín, los restos de los viejos molinos junto al río y la sierra de fondo. **Los Molinos**, en la **Sierra de Guadarrama**, es uno de esos pueblos serranos a una hora de Madrid que conservan su aire de siempre, y este año compite por ser el **pueblo de la Navidad de Ferrero Rocher**.
+Calles sinuosas de granito, villas de veraneo con jardín, los restos de los viejos molinos junto al río y la sierra de fondo. **Los Molinos**, en la **Sierra de Guadarrama**, es uno de esos pueblos serranos a una hora de Madrid que conservan su aire de siempre, y fue uno de los candidatos a **pueblo de la Navidad de Ferrero Rocher 2026**, aunque no llegó a la final.
 
 Te cuento qué ver y qué hacer 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Sierra de Guadarrama</strong>, junto al río Guadarrama, cerca del límite con Segovia. <strong>Tiempo:</strong> <strong>Medio día</strong> para el pueblo; un día con una ruta por la sierra.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>⛰️</b><span>Sierra de Guadarrama</span></div><div><b>⛪</b><span>Iglesia y ermita</span></div><div><b>🏡</b><span>Villas de veraneo</span></div><div><b>✨</b><span>Cielos de estrellas</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
+<div class="etiles"><div><b>⛰️</b><span>Sierra de Guadarrama</span></div><div><b>⛪</b><span>Iglesia y ermita</span></div><div><b>🏡</b><span>Villas de veraneo</span></div><div><b>✨</b><span>Cielos de estrellas</span></div><div><b>🎄</b><span>Concurso Ferrero 2026</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Los Molinos</h2></div>
 <div class="guide__tips guide__tips--2">
@@ -66,7 +66,7 @@ Te cuento qué ver y qué hacer 👇
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>De los molinos al veraneo</h2></div>
 <p>Los Molinos nació en el <strong>siglo XIII</strong>, con la repoblación de la sierra, dentro de la Comunidad de Ciudad y Tierra de Segovia. Sus molinos harineros junto al río atrajeron a los primeros vecinos y en el <strong>siglo XVII</strong> se convirtió en villa. A finales del XIX llegó el tren y, con él, las familias de Madrid que construyeron sus <strong>villas de veraneo</strong> cerca de la estación.</p>
-<div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Los Molinos representa a la <strong>Comunidad de Madrid</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Los Molinos representó a la <strong>Comunidad de Madrid</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve en tren</b> y olvídate de aparcar.</li><li><b>Lleva abrigo</b>: en invierno hace frío de sierra.</li><li><b>Si nieva</b>, prueba las <a href="https://www.civitatis.com/es/navacerrada/paseo-raquetas-nieve-sierra-guadarrama/?aid=110968" target="_blank" rel="noopener sponsored">raquetas de nieve</a> en Navacerrada.</li><li><b>Combínalo con</b> <a href="/blog/monasterio-de-el-escorial.html">El Escorial</a> o <a href="/blog/madrid-que-ver.html">Madrid</a>.</li></ul></div>
 

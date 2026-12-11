@@ -1,13 +1,13 @@
 ---
 title: 'Qué ver en Muro (Mallorca): la Albufera, su playa y el Sant Antoni'
 seoTitle: 'Qué ver en Muro, Mallorca: s''Albufera, playa y Sant Antoni'
-seoDescription: 'Qué ver en Muro (Mallorca), candidato a pueblo Ferrero Rocher 2026: la iglesia de Sant Joan Baptista y su campanario, el Museo Etnológico, el Parque Natural de s''Albufera, la playa de Muro y la fiesta de Sant Antoni.'
+seoDescription: 'Qué ver en Muro (Mallorca): la iglesia de Sant Joan Baptista y su campanario, el Museo Etnológico, el Parque Natural de s''Albufera, la playa de Muro y la fiesta de Sant Antoni.'
 date: 2026-11-23T19:30:00.000Z
 lugar: 'Muro'
 lat: 39.7353
 lng: 3.0556
 provincia: 'Illes Balears'
-excerpt: 'Muro, candidato al pueblo de la Navidad de Ferrero Rocher 2026: la iglesia de Sant Joan Baptista con su campanario separado, el Museo Etnológico, el Parque Natural de s''Albufera, la playa de Muro y la fiesta de Sant Antoni con sus foguerons y dimonis.'
+excerpt: 'Muro: la iglesia de Sant Joan Baptista con su campanario separado, el Museo Etnológico, el Parque Natural de s''Albufera, la playa de Muro y la fiesta de Sant Antoni con sus foguerons y dimonis.'
 cover: /assets/img/blog/muro-mallorca-que-ver/portada.webp
 tags:
   - Pueblos
@@ -31,19 +31,19 @@ faq:
     a: "La noche del 16 y el día 17 de enero, con foguerons (hogueras), dimonis y las beneïdes, la bendición de animales."
   - q: "¿Qué se come en Muro?"
     a: "La espinagada, una empanada típica de Muro rellena de anguila y verduras, muy ligada a la fiesta de Sant Antoni."
-  - q: "¿Muro es candidato a pueblo Ferrero Rocher 2026?"
-    a: "Sí, representa a las Illes Balears entre los 17 pueblos que siguen en el concurso de la Navidad de Ferrero Rocher."
+  - q: "¿Muro participó en el concurso de Ferrero Rocher 2026?"
+    a: "Sí, representó a las Illes Balears en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
 guia: /assets/guias/guia-mallorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Mallorca en PDF'
 ---
-Un campanario que se ve desde toda la llanura, casas de piedra en el interior de la isla y, a pocos kilómetros, un humedal lleno de aves y una de las playas más largas de Mallorca. **Muro**, en el norte de **Mallorca**, combina pueblo tranquilo y naturaleza, y este año compite por ser el **pueblo de la Navidad de Ferrero Rocher**.
+Un campanario que se ve desde toda la llanura, casas de piedra en el interior de la isla y, a pocos kilómetros, un humedal lleno de aves y una de las playas más largas de Mallorca. **Muro**, en el norte de **Mallorca**, combina pueblo tranquilo y naturaleza, y fue uno de los candidatos a **pueblo de la Navidad de Ferrero Rocher 2026**, aunque no llegó a la final.
 
 Te cuento qué ver y cuándo ir 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>norte de Mallorca</strong>, junto a la bahía de Alcúdia. <strong>Tiempo:</strong> <strong>Medio día</strong> para el pueblo y la Albufera; añade la playa en verano.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>⛪</b><span>Campanario gótico</span></div><div><b>🦩</b><span>s'Albufera</span></div><div><b>🏖️</b><span>Playa de Muro</span></div><div><b>🔥</b><span>Sant Antoni</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
+<div class="etiles"><div><b>⛪</b><span>Campanario gótico</span></div><div><b>🦩</b><span>s'Albufera</span></div><div><b>🏖️</b><span>Playa de Muro</span></div><div><b>🔥</b><span>Sant Antoni</span></div><div><b>🎄</b><span>Concurso Ferrero 2026</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Muro</h2></div>
 <div class="guide__tips guide__tips--2">
@@ -63,7 +63,7 @@ Te cuento qué ver y cuándo ir 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Muro representa a las <strong>Illes Balears</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Muro representó a las <strong>Illes Balears</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva prismáticos</b> a s'Albufera.</li><li><b>Ve en enero</b> para vivir el Sant Antoni.</li><li><b>Desde el norte</b>, haz la <a href="https://www.civitatis.com/es/alcudia/excusion-soller-valldemosa/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Sóller y Valldemossa</a>.</li><li><b>Combínalo con</b> más planes en <a href="/blog/mallorca-que-ver.html">Mallorca</a>.</li></ul></div>
 

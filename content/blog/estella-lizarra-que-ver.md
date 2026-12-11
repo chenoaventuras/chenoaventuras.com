@@ -1,13 +1,13 @@
 ---
 title: 'Qué ver en Estella-Lizarra: el «Toledo del Norte» en el Camino de Santiago'
 seoTitle: 'Qué ver en Estella-Lizarra: románico, Camino y Ferrero 2026'
-seoDescription: 'Qué ver en Estella-Lizarra (Navarra), candidato a pueblo Ferrero Rocher 2026: el Palacio de los Reyes de Navarra, San Pedro de la Rúa, el Santo Sepulcro, el puente de la Cárcel y cómo llegar.'
+seoDescription: 'Qué ver en Estella-Lizarra (Navarra): el Palacio de los Reyes de Navarra, San Pedro de la Rúa, el Santo Sepulcro, el puente de la Cárcel y cómo llegar.'
 date: 2026-11-23T14:00:00.000Z
 lugar: 'Estella-Lizarra'
 lat: 42.6714
 lng: -2.0306
 provincia: 'Navarra'
-excerpt: 'Estella-Lizarra, candidato al pueblo de la Navidad de Ferrero Rocher 2026: el Palacio de los Reyes de Navarra, el claustro de San Pedro de la Rúa, la portada del Santo Sepulcro, el puente de la Cárcel, su historia en el Camino de Santiago y cómo llegar desde Pamplona y Logroño.'
+excerpt: 'Estella-Lizarra: el Palacio de los Reyes de Navarra, el claustro de San Pedro de la Rúa, la portada del Santo Sepulcro, el puente de la Cárcel, su historia en el Camino de Santiago y cómo llegar desde Pamplona y Logroño.'
 cover: /assets/img/blog/estella-lizarra-que-ver/portada.webp
 tags:
   - Pueblos
@@ -33,19 +33,19 @@ faq:
     a: "En 2026, del 27 al 30 de noviembre, según la web de turismo de Estella-Lizarra."
   - q: "¿Cómo llegar a Estella-Lizarra?"
     a: "En coche por la A-12 (autovía del Camino): está a unos 44 km de Pamplona y a unos 47 km de Logroño. También hay autobuses desde las dos ciudades."
-  - q: "¿Estella-Lizarra es candidato a pueblo Ferrero Rocher 2026?"
-    a: "Sí, representa a Navarra entre los 17 pueblos que siguen en el concurso de la Navidad de Ferrero Rocher."
+  - q: "¿Estella-Lizarra participó en el concurso de Ferrero Rocher 2026?"
+    a: "Sí, representó a Navarra en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
 guia: /assets/guias/guia-navarra-chenoaventuras.pdf
 guiaTitulo: 'Guía Navarra en PDF'
 ---
-Palacios románicos, iglesias con portadas de encaje de piedra, un puente en lomo de asno sobre el río Ega y peregrinos con mochila por la calle de la Rúa. **Estella-Lizarra**, en Navarra, guarda tanto patrimonio medieval que la llaman el **«Toledo del Norte»**, y este año compite por ser el **pueblo de la Navidad de Ferrero Rocher**.
+Palacios románicos, iglesias con portadas de encaje de piedra, un puente en lomo de asno sobre el río Ega y peregrinos con mochila por la calle de la Rúa. **Estella-Lizarra**, en Navarra, guarda tanto patrimonio medieval que la llaman el **«Toledo del Norte»**, y fue uno de los candidatos a **pueblo de la Navidad de Ferrero Rocher 2026**, aunque no llegó a la final.
 
 Te cuento qué ver, su historia y cómo llegar 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Tierra Estella</strong>, a unos 44 km de Pamplona y 47 km de Logroño. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco; un día si subes al Puy y paseas junto al Ega.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🏰</b><span>Palacio románico</span></div><div><b>⛪</b><span>Iglesias medievales</span></div><div><b>🥾</b><span>Camino de Santiago</span></div><div><b>🌉</b><span>Puentes sobre el Ega</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
+<div class="etiles"><div><b>🏰</b><span>Palacio románico</span></div><div><b>⛪</b><span>Iglesias medievales</span></div><div><b>🥾</b><span>Camino de Santiago</span></div><div><b>🌉</b><span>Puentes sobre el Ega</span></div><div><b>🎄</b><span>Concurso Ferrero 2026</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Estella</h2></div>
 <div class="guide__tips guide__tips--2">
@@ -68,7 +68,7 @@ Te cuento qué ver, su historia y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>Una ciudad nacida del Camino</h2></div>
 <p>Estella nació en <strong>1090</strong>, cuando el rey <strong>Sancho Ramírez</strong> le concedió fuero para atraer a comerciantes y peregrinos francos. El Camino de Santiago la llenó de iglesias, hospitales y palacios, y en <strong>1483</strong> recibió el título de ciudad. De ahí le viene el apodo de «Toledo del Norte».</p>
-<div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Estella-Lizarra representa a <strong>Navarra</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Estella-Lizarra representó a <strong>Navarra</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Estella-Lizarra</h2></div>
 <div class="guide__tips guide__tips--2">

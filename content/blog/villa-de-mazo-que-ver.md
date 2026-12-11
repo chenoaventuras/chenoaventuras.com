@@ -1,13 +1,13 @@
 ---
 title: 'Qué ver en Villa de Mazo: Corpus, petroglifos y mercadillo en La Palma'
 seoTitle: 'Qué ver en Villa de Mazo (La Palma): Belmaco, Casa Roja y más'
-seoDescription: 'Qué ver en Villa de Mazo (La Palma), candidato a pueblo Ferrero Rocher 2026: el Parque Arqueológico de Belmaco, el Museo Casa Roja del Corpus, el mercadillo, sus fiestas y horarios.'
+seoDescription: 'Qué ver en Villa de Mazo (La Palma): el Parque Arqueológico de Belmaco, el Museo Casa Roja del Corpus, el mercadillo, sus fiestas y horarios.'
 date: 2026-11-23T16:00:00.000Z
 lugar: 'Villa de Mazo'
 lat: 28.6083
 lng: -17.7792
 provincia: 'Santa Cruz de Tenerife'
-excerpt: 'Villa de Mazo, candidato al pueblo de la Navidad de Ferrero Rocher 2026: la Cueva de Belmaco y los primeros petroglifos hallados en Canarias, el Museo Casa Roja del Corpus y los bordados, el mercadillo de fin de semana, su Corpus Christi y la Navidad.'
+excerpt: 'Villa de Mazo: la Cueva de Belmaco y los primeros petroglifos hallados en Canarias, el Museo Casa Roja del Corpus y los bordados, el mercadillo de fin de semana, su Corpus Christi y la Navidad.'
 cover: /assets/img/blog/villa-de-mazo-que-ver/portada.webp
 tags:
   - Pueblos
@@ -33,19 +33,19 @@ faq:
     a: "Los sábados y domingos, de 9:00 a 14:00. Hay productos de la tierra, artesanía y comida."
   - q: "¿Cómo es el Corpus Christi de Villa de Mazo?"
     a: "Es Fiesta de Interés Turístico Nacional: las calles se cubren de alfombras y arcos hechos con flores, semillas y elementos naturales."
-  - q: "¿Villa de Mazo es candidato a pueblo Ferrero Rocher 2026?"
-    a: "Sí, representa a Canarias entre los 17 pueblos que siguen en el concurso de la Navidad de Ferrero Rocher. El Ayuntamiento celebra su Navidad del 15 de diciembre al 6 de enero."
+  - q: "¿Villa de Mazo participó en el concurso de Ferrero Rocher 2026?"
+    a: "Sí, representó a Canarias en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla. El Ayuntamiento celebra su Navidad del 15 de diciembre al 6 de enero."
 guia: /assets/guias/guia-la-palma-chenoaventuras.pdf
 guiaTitulo: 'Guía La Palma en PDF'
 ---
-Grabados de los antiguos pobladores en una cueva volcánica, alfombras de flores en las calles y un mercadillo con productos de la tierra cada fin de semana. **Villa de Mazo**, en el este de **La Palma**, guarda tradiciones únicas en Canarias y este año compite por ser el **pueblo de la Navidad de Ferrero Rocher**.
+Grabados de los antiguos pobladores en una cueva volcánica, alfombras de flores en las calles y un mercadillo con productos de la tierra cada fin de semana. **Villa de Mazo**, en el este de **La Palma**, guarda tradiciones únicas en Canarias y fue uno de los candidatos a **pueblo de la Navidad de Ferrero Rocher 2026**, aunque no llegó a la final.
 
 Te cuento qué ver, horarios y cuándo ir 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa <strong>este de La Palma</strong>, entre Santa Cruz de La Palma y Fuencaliente, junto al aeropuerto. <strong>Tiempo:</strong> <strong>Medio día</strong>; mejor en sábado para combinar Belmaco, museo y mercadillo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🪨</b><span>Petroglifos</span></div><div><b>🌸</b><span>Corpus de flores</span></div><div><b>🧵</b><span>Museo del bordado</span></div><div><b>🧺</b><span>Mercadillo</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
+<div class="etiles"><div><b>🪨</b><span>Petroglifos</span></div><div><b>🌸</b><span>Corpus de flores</span></div><div><b>🧵</b><span>Museo del bordado</span></div><div><b>🧺</b><span>Mercadillo</span></div><div><b>🎄</b><span>Concurso Ferrero 2026</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Villa de Mazo</h2></div>
 <div class="guide__tips guide__tips--2">
@@ -66,7 +66,7 @@ Te cuento qué ver, horarios y cuándo ir 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Villa de Mazo representa a <strong>Canarias</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Villa de Mazo representó a <strong>Canarias</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Horarios</span><h2>Cuándo abre cada sitio</h2></div>
 <div class="guide__tips guide__tips--2">

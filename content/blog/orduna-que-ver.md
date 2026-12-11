@@ -1,13 +1,13 @@
 ---
 title: 'Qué ver en Urduña/Orduña: la única ciudad de Bizkaia y el salto del Nervión'
 seoTitle: 'Qué ver en Orduña: casco histórico y salto del Nervión'
-seoDescription: 'Qué ver en Urduña/Orduña (Bizkaia), candidato a pueblo Ferrero Rocher 2026: la Plaza de los Fueros y la Aduana, Santa María, la muralla, el Santuario de la Antigua y el salto del Nervión.'
+seoDescription: 'Qué ver en Urduña/Orduña (Bizkaia): la Plaza de los Fueros y la Aduana, Santa María, la muralla, el Santuario de la Antigua y el salto del Nervión.'
 date: 2026-11-23T18:00:00.000Z
 lugar: 'Urduña/Orduña'
 lat: 42.9947
 lng: -3.0089
 provincia: 'Bizkaia'
-excerpt: 'Urduña/Orduña, candidato al pueblo de la Navidad de Ferrero Rocher 2026: la única ciudad de Bizkaia, con la Plaza de los Fueros y la Aduana, la iglesia gótica de Santa María, su muralla, el Santuario de la Antigua, los palacios y el salto del Nervión.'
+excerpt: 'Urduña/Orduña: la única ciudad de Bizkaia, con la Plaza de los Fueros y la Aduana, la iglesia gótica de Santa María, su muralla, el Santuario de la Antigua, los palacios y el salto del Nervión.'
 cover: /assets/img/blog/orduna-que-ver/portada.webp
 tags:
   - Pueblos
@@ -33,19 +33,19 @@ faq:
     a: "Según Turismo Euskadi, la muralla llegó a medir 1,8 km y hoy sigue en pie el 65 %, aunque muchos tramos están tapados por edificios. Se ve sobre todo junto a Santa María."
   - q: "¿Cuáles son las fiestas de Orduña?"
     a: "Las fiestas de Otxomaio, en honor a la Virgen de la Antigua (el 8 de mayo), y su conocida Semana Santa."
-  - q: "¿Orduña es candidato a pueblo Ferrero Rocher 2026?"
-    a: "Sí, representa al País Vasco entre los 17 pueblos que siguen en el concurso de la Navidad de Ferrero Rocher."
+  - q: "¿Orduña participó en el concurso de Ferrero Rocher 2026?"
+    a: "Sí, representó al País Vasco en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
 ---
-Una plaza con soportales, una muralla medieval que asoma entre las casas y, sobre el pueblo, la sierra Salvada con una de las cascadas más espectaculares de España. **Urduña/Orduña** es la **única ciudad de Bizkaia**, rodeada por Álava y Burgos, y este año compite por ser el **pueblo de la Navidad de Ferrero Rocher**.
+Una plaza con soportales, una muralla medieval que asoma entre las casas y, sobre el pueblo, la sierra Salvada con una de las cascadas más espectaculares de España. **Urduña/Orduña** es la **única ciudad de Bizkaia**, rodeada por Álava y Burgos, y fue uno de los candidatos a **pueblo de la Navidad de Ferrero Rocher 2026**, aunque no llegó a la final.
 
 Te cuento qué ver y qué hacer alrededor 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Al sur de Bizkaia, a los pies de la <strong>sierra Salvada</strong>, rodeada por Álava y Burgos. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco; un día con el salto del Nervión.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🏛️</b><span>Plaza de los Fueros</span></div><div><b>🧱</b><span>Muralla medieval</span></div><div><b>💧</b><span>Salto del Nervión</span></div><div><b>⛰️</b><span>Sierra Salvada</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
+<div class="etiles"><div><b>🏛️</b><span>Plaza de los Fueros</span></div><div><b>🧱</b><span>Muralla medieval</span></div><div><b>💧</b><span>Salto del Nervión</span></div><div><b>⛰️</b><span>Sierra Salvada</span></div><div><b>🎄</b><span>Concurso Ferrero 2026</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Orduña</h2></div>
 <div class="guide__tips guide__tips--2">
@@ -65,7 +65,7 @@ Te cuento qué ver y qué hacer alrededor 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Urduña/Orduña representa al <strong>País Vasco</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Urduña/Orduña representó al <strong>País Vasco</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube al mirador del <a href="/blog/salto-del-nervion.html">salto del Nervión</a></b> después de días de lluvia.</li><li><b>Busca la muralla</b> en los alrededores de Santa María.</li><li><b>Lleva abrigo</b>: arriba en el monte Santiago hace mucho más frío.</li><li><b>Combínalo con</b> <a href="/blog/bilbao-que-ver.html">Bilbao</a> o Vitoria.</li></ul></div>
 

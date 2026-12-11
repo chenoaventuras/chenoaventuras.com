@@ -1,13 +1,13 @@
 ---
 title: 'Qué ver en Alfaro: la ciudad de las cigüeñas de La Rioja'
 seoTitle: 'Qué ver en Alfaro: cigüeñas de la Colegiata y Sotos del Ebro'
-seoDescription: 'Qué ver en Alfaro (La Rioja), candidato a pueblo Ferrero Rocher 2026: la Colegiata de San Miguel y su colonia de cigüeñas, los Sotos del Ebro, el Ninfeo romano, las fiestas de San Roque y cómo llegar.'
+seoDescription: 'Qué ver en Alfaro (La Rioja): la Colegiata de San Miguel y su colonia de cigüeñas, los Sotos del Ebro, el Ninfeo romano, las fiestas de San Roque y cómo llegar.'
 date: 2026-11-23T15:00:00.000Z
 lugar: 'Alfaro'
 lat: 42.1781
 lng: -1.7497
 provincia: 'La Rioja'
-excerpt: 'Alfaro, candidato al pueblo de la Navidad de Ferrero Rocher 2026: la Colegiata de San Miguel con su enorme colonia de cigüeñas, la iglesia del Burgo, el Ninfeo romano de Graccurris, la Reserva Natural de los Sotos del Ebro, las fiestas de San Roque y cómo llegar.'
+excerpt: 'Alfaro: la Colegiata de San Miguel con su enorme colonia de cigüeñas, la iglesia del Burgo, el Ninfeo romano de Graccurris, la Reserva Natural de los Sotos del Ebro, las fiestas de San Roque y cómo llegar.'
 cover: /assets/img/blog/alfaro-que-ver/portada.webp
 tags:
   - Pueblos
@@ -33,19 +33,19 @@ faq:
     a: "Las fiestas de San Roque son a mediados de agosto: el día grande es el 16, con el chupinazo el día 14."
   - q: "¿Cómo llegar a Alfaro?"
     a: "Por la N-232: está a unos 20 km de Tudela, 22 km de Calahorra, 72 km de Logroño y 101 km de Zaragoza. Tiene estación de tren en la línea Bilbao-Logroño-Zaragoza y autobuses en la ruta Burgos-Logroño-Zaragoza."
-  - q: "¿Alfaro es candidato a pueblo Ferrero Rocher 2026?"
-    a: "Sí, representa a La Rioja entre los 17 pueblos que siguen en el concurso de la Navidad de Ferrero Rocher."
+  - q: "¿Alfaro participó en el concurso de Ferrero Rocher 2026?"
+    a: "Sí, representó a La Rioja en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
 guia: /assets/guias/guia-la-rioja-chenoaventuras.pdf
 guiaTitulo: 'Guía La Rioja en PDF'
 ---
-Cientos de nidos sobre los tejados y las torres de una iglesia barroca, el crotoreo de las cigüeñas de fondo y, a un paso, los sotos del río Ebro. **Alfaro**, en el extremo oriental de La Rioja, es la **ciudad de las cigüeñas** y este año compite por ser el **pueblo de la Navidad de Ferrero Rocher**.
+Cientos de nidos sobre los tejados y las torres de una iglesia barroca, el crotoreo de las cigüeñas de fondo y, a un paso, los sotos del río Ebro. **Alfaro**, en el extremo oriental de La Rioja, es la **ciudad de las cigüeñas** y fue uno de los candidatos a **pueblo de la Navidad de Ferrero Rocher 2026**, aunque no llegó a la final.
 
 Te cuento qué ver, cuándo ir y cómo llegar 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Rioja Baja</strong>, junto al Ebro, a 20 km de Tudela y 72 km de Logroño. <strong>Cuándo ir:</strong> En <strong>primavera y verano</strong> para ver las cigüeñas en los nidos. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco y un paseo por los sotos.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🪺</b><span>Colonia de cigüeñas</span></div><div><b>⛪</b><span>Barroco en ladrillo</span></div><div><b>🌳</b><span>Sotos del Ebro</span></div><div><b>🏛️</b><span>Ninfeo romano</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
+<div class="etiles"><div><b>🪺</b><span>Colonia de cigüeñas</span></div><div><b>⛪</b><span>Barroco en ladrillo</span></div><div><b>🌳</b><span>Sotos del Ebro</span></div><div><b>🏛️</b><span>Ninfeo romano</span></div><div><b>🎄</b><span>Concurso Ferrero 2026</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Alfaro</h2></div>
 <div class="guide__tips guide__tips--2">
@@ -66,7 +66,7 @@ Te cuento qué ver, cuándo ir y cómo llegar 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo Ferrero Rocher</h3><p>Alfaro representa a <strong>La Rioja</strong> en el concurso de la Navidad de Ferrero Rocher 2026. Mira cómo va y cómo votar en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">el pueblo de la Navidad de Ferrero Rocher</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Alfaro representó a <strong>La Rioja</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Alfaro</h2></div>
 <div class="guide__tips guide__tips--2">

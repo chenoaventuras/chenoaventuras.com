@@ -1,7 +1,7 @@
 ---
 title: 'Montblanc: el pueblo donde Sant Jordi mató al dragón'
 seoTitle: 'Qué ver en Montblanc (Tarragona): Sant Jordi y la muralla'
-seoDescription: 'Qué ver en Montblanc (Tarragona): su muralla medieval, el Portal de Sant Jordi donde según la leyenda mató al dragón, Santa Maria la Major, el Pont Vell y Poblet. Candidato a pueblo Ferrero Rocher 2026.'
+seoDescription: 'Qué ver en Montblanc (Tarragona): su muralla medieval, el Portal de Sant Jordi donde según la leyenda mató al dragón, Santa Maria la Major, el Pont Vell y Poblet.'
 date: 2026-10-11T08:00:00.000Z
 lugar: 'Montblanc'
 lat: 41.3757
@@ -60,7 +60,7 @@ Una muralla medieval casi intacta, torres, portales y un casco antiguo que parec
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐉</b><span>Sant Jordi y el dragón</span></div><div><b>🧱</b><span>Muralla medieval</span></div><div><b>🚪</b><span>Portal de Sant Jordi</span></div><div><b>⛪</b><span>Santa Maria la Major</span></div><div><b>🏘️</b><span>Casco antiguo</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Candidato a pueblo de la Navidad 2026</h3><p><strong>Montblanc</strong> es uno de los 17 pueblos que compiten en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026. El ganador se conoce el 14 de diciembre: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">aquí tienes los candidatos y cómo votar</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p><strong>Montblanc</strong> fue uno de los 17 pueblos que compitieron en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Aquí tienes cómo quedó el concurso</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Montblanc</h2></div>

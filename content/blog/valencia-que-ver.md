@@ -117,7 +117,7 @@ Te cuento qué ver en Valencia, cómo organizarte, dónde comer una **paella de 
 
 <p>🦍 <strong>Plan en familia:</strong> el <a href="/blog/bioparc-valencia.html">Bioparc Valencia</a>, con precios y descuentos.</p>
 
-<p>🏘️ En el interior de la provincia tienes <a href="/blog/bocairent-que-ver.html">Bocairent</a>, con sus Covetes dels Moros y candidato a pueblo de la Navidad de Ferrero Rocher 2026.</p>
+<p>🏘️ En el interior de la provincia tienes <a href="/blog/bocairent-que-ver.html">Bocairent</a>, con sus Covetes dels Moros y participante en el concurso de Ferrero Rocher 2026.</p>
 
 <p>🎄 ¿Vas en diciembre? Mira las fechas del encendido y los planes en <a href="/blog/navidad-en-valencia.html">Navidad en Valencia 2026</a>.</p>
 

@@ -99,7 +99,7 @@ La **Serra de Tramuntana** es Patrimonio de la Humanidad. Te dejo mis imprescind
 
 <p>🎻 <strong>En el este de la isla:</strong> las <a href="/blog/cuevas-del-drach.html">Cuevas del Drach</a>, con precios, pases y el concierto del lago.</p>
 
-<p>🦩 En el norte de la isla tienes <a href="/blog/muro-mallorca-que-ver.html">Muro</a>, con s'Albufera y su playa, candidato a pueblo de la Navidad de Ferrero Rocher 2026.</p>
+<p>🦩 En el norte de la isla tienes <a href="/blog/muro-mallorca-que-ver.html">Muro</a>, con s'Albufera y su playa, participante en el concurso de Ferrero Rocher 2026.</p>
 
 <!--faq-->
 

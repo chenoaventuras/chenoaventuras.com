@@ -102,7 +102,7 @@ Te cuento qué ver, cómo ir de pinchos como un local, sus fiestas del vino y la
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Duerme en el centro</b>: así no dependes del coche después de la Laurel.</li><li><b>Reserva bodega</b>: las visitas tienen plazas limitadas.</li><li><b>Ve en septiembre</b>: vendimia, San Mateo y viñedos en su mejor momento.</li><li><b>Pide la especialidad</b>: en la Laurel, cada bar tiene la suya.</li><li><b>Haz la ruta del Camino</b>: siguiendo las conchas descubres el casco antiguo entero.</li></ul></div>
 
-<p>🪺 En el otro extremo de La Rioja está <a href="/blog/alfaro-que-ver.html">Alfaro</a>, la ciudad de las cigüeñas y candidato a pueblo de la Navidad de Ferrero Rocher 2026.</p>
+<p>🪺 En el otro extremo de La Rioja está <a href="/blog/alfaro-que-ver.html">Alfaro</a>, la ciudad de las cigüeñas y participante en el concurso de Ferrero Rocher 2026.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
