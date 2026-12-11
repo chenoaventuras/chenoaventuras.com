@@ -39,6 +39,8 @@ Casas de **piedra y entramado de madera** con balcones llenos de flores, una **p
 
 Te cuento qué ver, la tradición del Marrano de San Antón y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>La Alberca</strong> (Salamanca) se ve en <strong>medio día</strong>. El casco es peatonal: deja el coche en el aparcamiento de la entrada. Está a unos 80 km de Salamanca. El <strong>Marrano de San Antón</strong> se sortea el 17 de enero; fiestas de la Asunción el 15 y 16 de agosto.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏠</b><span>Casas de entramado</span></div><div><b>🐖</b><span>Marrano de San Antón</span></div><div><b>🎉</b><span>Fiestas</span></div><div><b>🌳</b><span>Sierra de Francia</span></div></div>
 

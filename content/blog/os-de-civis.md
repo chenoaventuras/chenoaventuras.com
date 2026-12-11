@@ -48,6 +48,8 @@ Imagina vivir en España pero tener que **salir del país** cada vez que quieres
 
 Es lo que se llama un *pene-enclave*. Te cuento cómo es y cómo visitarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Os de Civís</strong> (Lleida) solo tiene carretera <strong>desde Andorra</strong> (a 10 km de Sant Julià de Lòria), a casi 1.500 m de altitud y con unos 25 habitantes. Lleva el <strong>DNI</strong>: entras y sales de Andorra con su aduana.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🇫🇷</b><span>Pasar por Francia</span></div><div><b>🛂</b><span>Documentación</span></div><div><b>🏘️</b><span>Pueblo</span></div><div><b>❄️</b><span>Invierno</span></div><div><b>🏔️</b><span>Montaña</span></div></div>
 

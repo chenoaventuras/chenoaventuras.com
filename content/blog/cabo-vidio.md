@@ -38,6 +38,8 @@ Un faro blanco al borde de unos de los **acantilados más altos de Asturias**, m
 
 Te cuento qué ver, cómo llegar y qué tener en cuenta 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cabo Vidío</strong> (Oviñana, Cudillero) es un faro de 1950 sobre acantilados de <strong>más de 100 m</strong> (según el Ayuntamiento de Cudillero). Se visita en poco tiempo y es buen sitio para el atardecer, pero <strong>el borde es peligroso</strong>: no te acerques y vigila a los niños.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Faro de 1950</span></div><div><b>🌊</b><span>Acantilados de 100 m</span></div><div><b>⚠️</b><span>Seguridad</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🏘️</b><span>Cudillero</span></div></div>
 

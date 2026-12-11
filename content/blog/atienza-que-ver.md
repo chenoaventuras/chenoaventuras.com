@@ -37,6 +37,8 @@ Un **castillo en ruinas** con vistas a toda la comarca, una plaza porticada, una
 
 Te cuento qué ver, la historia de La Caballada y cómo organizarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Atienza</strong> (Guadalajara) se ve en <strong>un día</strong>: castillo de acceso libre (confirma el estado), plaza porticada e iglesias románicas (varias solo abren en fechas concretas). Lo cómodo es el coche. <strong>La Caballada</strong> es el Domingo de Pentecostés.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo</span></div><div><b>🏘️</b><span>Plaza del Trigo</span></div><div><b>⛪</b><span>Iglesias románicas</span></div><div><b>🐎</b><span>La Caballada</span></div><div><b>🧱</b><span>Calles medievales</span></div></div>
 

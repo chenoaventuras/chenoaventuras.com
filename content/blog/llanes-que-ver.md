@@ -46,6 +46,8 @@ Una villa marinera con muralla, un puerto con **cubos de hormigón pintados** po
 
 Te cuento qué ver, qué playas y bufones no perderte y cómo organizarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Llanes</strong> es la mejor base del oriente asturiano: casco histórico y puerto a pie, <strong>Los Cubos de la Memoria</strong> de Ibarrola, el Paseo de San Pedro y unas <strong>40 playas</strong> en el concejo. Con mar fuerte, los bufones lanzan chorros. En verano confirma horarios y reservas de restaurantes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧊</b><span>Cubos de la Memoria</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🏘️</b><span>Casco antiguo</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>🍎</b><span>Sidra</span></div></div>
 

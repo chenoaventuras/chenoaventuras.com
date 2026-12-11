@@ -41,6 +41,8 @@ Un jardín en Cabueñes (Gijón) con **unas 30.000 plantas de unas 2.000 especie
 
 Te cuento qué ver y qué tener en cuenta 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Jardín Botánico Atlántico</strong> (Cabueñes, Gijón) abrió en 2003 y tiene unas 30.000 plantas de unas 2.000 especies, en unas 25 hectáreas frente a la Universidad Laboral. Los horarios y precios cambian por temporada: confírmalos en la web oficial.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌿</b><span>2.000 especies</span></div><div><b>🏛️</b><span>Quintana de Rionda</span></div><div><b>💧</b><span>Cascadas</span></div><div><b>🥾</b><span>Caminos</span></div><div><b>🌳</b><span>Colecciones</span></div></div>
 

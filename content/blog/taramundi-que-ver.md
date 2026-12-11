@@ -44,6 +44,8 @@ Un pueblo del occidente asturiano famoso por sus **navajas y cuchillos artesanos
 
 Te cuento qué ver, qué comprar y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Taramundi</strong> (Asturias) es famosa por sus <strong>navajas y cuchillos artesanos</strong>, sus molinos (conjunto etnográfico de Os Teixois) y por abrir en 1986 La Rectoral, el primer hotel rural de España según Turismo de Asturias. Fiesta de San José, cerca del 19 de marzo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔪</b><span>Navajas artesanas</span></div><div><b>⚙️</b><span>Molinos</span></div><div><b>🏘️</b><span>Conjunto etnográfico</span></div><div><b>🌿</b><span>Turismo rural</span></div><div><b>🎉</b><span>Fiestas</span></div></div>
 

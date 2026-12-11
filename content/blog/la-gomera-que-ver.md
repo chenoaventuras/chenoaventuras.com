@@ -51,6 +51,8 @@ Un bosque húmedo y lleno de musgo que parece sacado de un cuento, barrancos eno
 
 Está a menos de una hora en ferry desde Tenerife, así que se puede ver incluso en una excursión de un día. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>La Gomera</strong> está a menos de una hora en ferry desde Los Cristianos (Tenerife), así que se puede ver en una excursión de un día. Necesitas <strong>coche de alquiler</strong> y más tiempo del que marca el mapa por las curvas. En Garajonay suele haber niebla: lleva abrigo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌲</b><span>Garajonay</span></div><div><b>🪨</b><span>Los Órganos</span></div><div><b>🏞️</b><span>Valle Gran Rey</span></div><div><b>🗣️</b><span>Silbo gomero</span></div><div><b>⚓</b><span>Última parada de Colón</span></div></div>
 
