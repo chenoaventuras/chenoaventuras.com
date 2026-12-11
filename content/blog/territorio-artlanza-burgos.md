@@ -53,6 +53,8 @@ guiaTitulo: 'Guía Burgos en PDF'
 ---
 Hay quien hace maquetas. El escultor **Félix Yáñez** decidió construir **un pueblo castellano entero, a tamaño real**, con sus propias manos y con **materiales reciclados**. El resultado se llama **Territorio Artlanza**, y está considerado la escultura más grande del mundo hecha por una sola persona.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde:</strong> en <strong>Quintanilla del Agua</strong> (Burgos), entre <strong>Lerma y Covarrubias</strong>, en el valle del Arlanza. <strong>Precio:</strong> como referencia, <strong>10 € adultos</strong> y <strong>5 € niños</strong> de 5 a 14 años (dato de noviembre de 2026; consulta tarifas actualizadas). <strong>Horario:</strong> abre <strong>todos los días del año</strong> salvo Navidad, Año Nuevo y Reyes. De abril a octubre, por turnos de mañana y tarde. <strong>Duración:</strong> entre <strong>2 y 3 horas</strong> si te paras en los detalles.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Pueblo en miniatura</span></div><div><b>🎨</b><span>Obra de una persona</span></div><div><b>🏠</b><span>Casas</span></div><div><b>🏗️</b><span>Escultura gigante</span></div><div><b>📸</b><span>Fotos</span></div></div>
 

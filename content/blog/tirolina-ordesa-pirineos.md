@@ -54,6 +54,8 @@ faq:
 ---
 Tumbado boca abajo, colgado sobre el valle del río Ara y con las montañas de Ordesa al fondo. Así se vuela en la **Tirolina Ordesa Pirineos**, en **Fiscal (Huesca)**, que se anuncia como **la tirolina más rápida del mundo**: más de **2 kilómetros** de cable y velocidades de hasta **160 km/h**.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde:</strong> Carretera de Bergua PK 0,7 km, <strong>Fiscal (Huesca)</strong>, en el Sobrarbe, a las puertas del Parque Nacional de Ordesa y Monte Perdido. <strong>Duración:</strong> el vuelo, <strong>minuto y medio</strong>; toda la actividad, de <strong>30 a 45 minutos</strong>. <strong>Precio:</strong> <strong>44,90 €</strong> el vuelo individual y <strong>42 €</strong> de 18 a 26 años (precios vistos en su calendario de reservas para febrero de 2027; pueden variar).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚡</b><span>Hasta 160 km/h</span></div><div><b>📏</b><span>Más de 2 km</span></div><div><b>🚐</b><span>Subida en 4x4</span></div><div><b>👫</b><span>Solo o en pareja</span></div><div><b>🏔️</b><span>Vistas a Ordesa</span></div></div>
 

@@ -57,6 +57,8 @@ comerFecha: "octubre de 2026"
 ---
 En la esquina noreste de la Comunidad de Madrid, la **Sierra del Rincón** esconde un paso de montaña que une tres pueblos muy distintos, cada uno con su propio motivo para visitarlo. Es el **Puerto de la Puebla**, y es igual de bonito recorrerlo en coche que parar en cada uno de sus extremos.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde:</strong> en la carretera <strong>M-130</strong>, entre <strong>Prádena del Rincón</strong> y <strong>La Puebla de la Sierra</strong>, a unos 110 km de Madrid. <strong>Cuánto se tarda:</strong> el puerto se cruza en poco tiempo, pero con paradas en los tres pueblos y el hayedo, cuenta <strong>un día</strong>. <strong>Precio:</strong> <strong>gratis</strong>. Solo el Hayedo de Montejo pide reserva.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚗</b><span>Ruta en coche</span></div><div><b>🏘️</b><span>Montejo de la Sierra</span></div><div><b>🏘️</b><span>Prádena del Rincón</span></div><div><b>🌄</b><span>Miradores</span></div><div><b>🌳</b><span>Sierra del Rincón</span></div></div>
 

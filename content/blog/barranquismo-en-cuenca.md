@@ -47,6 +47,8 @@ guiaTitulo: 'Guía de Cuenca en PDF'
 ---
 Saltos al agua, **toboganes** tallados por el río durante siglos y un cañón que no parece de Castilla-La Mancha: así es el **barranquismo en el río Júcar**, en plena **Serranía de Cuenca**. Si nunca lo has probado, es un plan perfecto para estrenarse.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde:</strong> en la Serranía de Cuenca, con punto de encuentro en <strong>Villalba de la Sierra</strong>, a 20 minutos de Cuenca. <strong>Duración:</strong> unas <strong>3 horas</strong>. <strong>Precio:</strong> alrededor de <strong>40 € por persona</strong> cuando lo hice, con descuento para grupos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧗</b><span>Descenso de cañones</span></div><div><b>💦</b><span>Rapel y saltos</span></div><div><b>🏞️</b><span>Río Júcar</span></div><div><b>🦺</b><span>Material incluido</span></div><div><b>📸</b><span>Fotos</span></div></div>
 

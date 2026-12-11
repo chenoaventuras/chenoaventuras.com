@@ -52,6 +52,8 @@ comerFecha: "octubre de 2026"
 ---
 No es un decorado para turistas: es trabajo de verdad, cada mañana, desde hace décadas. En el puerto de **Essaouira**, en la costa atlántica de Marruecos, las barcas azules llegan, el pescado sube a las mesas y empieza la **subasta**. Y lo mejor: puedes comprar ahí mismo y que te lo hagan **a la brasa** a dos pasos.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde:</strong> en el <strong>puerto pesquero</strong> de Essaouira, junto a la medina. <strong>Cuándo:</strong> <strong>por la mañana</strong>, cuando vuelven las barcas. Para comer, entre las <strong>11:00 y las 13:00</strong>. <strong>Precio:</strong> entrar es <strong>gratis</strong>. Una comida de sardinas con pan y ensalada sale por unos <strong>50-80 dírhams</strong> por persona (5-8 €), y la parrilla, unos 20-30 dírhams.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐟</b><span>Pescado fresco</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🔨</b><span>Subastas</span></div><div><b>🐟</b><span>Sardinas</span></div><div><b>🇲🇦</b><span>Marruecos</span></div></div>
 

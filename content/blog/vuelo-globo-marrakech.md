@@ -48,6 +48,8 @@ comerFecha: "octubre de 2026"
 ---
 Empezar el día en **silencio total**, flotando sobre el desierto mientras sale el sol y la cordillera del **Atlas** se enciende al fondo. El **vuelo en globo sobre Marrakech** es una de esas experiencias que cuestan de describir con palabras... y que, comparado con Europa, sale bastante más barato.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> alrededor de <strong>90 € por persona</strong>, según temporada. En Europa un vuelo parecido cuesta casi el doble. <strong>Duración total:</strong> entre <strong>4 y 5 horas</strong> con recogida, desayunos y vuelo. El vuelo en sí, unos <strong>40-50 minutos</strong>. <strong>Horario:</strong> te recogen <strong>de madrugada</strong>, todavía de noche, para volar al amanecer.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎈</b><span>Vuelo en globo</span></div><div><b>🌅</b><span>Amanecer</span></div><div><b>🏔️</b><span>Atlas</span></div><div><b>🏜️</b><span>Desierto</span></div><div><b>🇲🇦</b><span>Marrakech</span></div></div>
 

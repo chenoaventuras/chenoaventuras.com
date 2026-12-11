@@ -59,6 +59,8 @@ comerFecha: "octubre de 2026"
 ---
 En el sur de Tenerife, a un paso de la autopista y casi sin que nadie lo sepa, hay un arco de roca que parece sacado de otro planeta. Es el **Arco de Tajao**, y si te gustan los sitios fotogénicos y poco masificados, apúntatelo: es de esas paradas que te sacan una sonrisa.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> en el municipio de <strong>Arico</strong>, junto al pueblo pesquero de <strong>Tajao</strong>, en el sur de Tenerife. <strong>Cuánto se tarda:</strong> la visita es corta, unos <strong>30-45 minutos</strong> con fotos. Puedes alargarla comiendo pescado en Tajao. <strong>Precio:</strong> <strong>gratis</strong>, sin entrada ni reserva.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌋</b><span>Arco volcánico</span></div><div><b>📏</b><span>30 metros</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🌊</b><span>Costa sur</span></div><div><b>🚗</b><span>Fácil de llegar</span></div></div>
 
