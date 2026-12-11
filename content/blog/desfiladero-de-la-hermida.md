@@ -42,6 +42,8 @@ Paredes de caliza de hasta **600 metros** que casi se tocan, el río Deva rugien
 
 Mucha gente lo atraviesa solo de paso hacia Potes y Fuente Dé, pero merece parar. Te cuento dónde 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Desfiladero de La Hermida</strong> va de Panes (Asturias) a Potes (Cantabria) por la N-621 y se recorre en coche en unos 30 minutos (medio día con paradas). Es gratis, con carretera estrecha y muchas curvas: para solo en apartaderos y miradores. En La Hermida brotan aguas a unos 60 ºC que aprovecha un balneario.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏞️</b><span>21 km de cañón</span></div><div><b>🚗</b><span>Carretera</span></div><div><b>♨️</b><span>Aguas termales</span></div><div><b>🌄</b><span>Mirador de Santa Catalina</span></div><div><b>🏔️</b><span>Picos de Europa</span></div></div>
 

@@ -33,6 +33,8 @@ Una cueva colgada en la roca con una cascada saliendo justo debajo, una basílic
 
 Y en parte lo son: aquí empieza, según la tradición, la historia de España tal y como la estudiamos en el colegio 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Covadonga</strong> está a unos 10 km de Cangas de Onís, a la entrada del Parque Nacional de los Picos de Europa. El santuario se ve en 1-2 horas; con los Lagos, un día completo. La Santa Cueva y la basílica son gratis; el autobús a los Lagos en temporada es de pago.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Santa Cueva</span></div><div><b>🏛️</b><span>Basílica</span></div><div><b>💧</b><span>Lago Enol</span></div><div><b>💧</b><span>Lago Ercina</span></div><div><b>⛲</b><span>Fuente de los siete caños</span></div></div>
 

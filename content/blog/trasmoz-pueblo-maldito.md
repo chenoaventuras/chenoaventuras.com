@@ -46,6 +46,8 @@ Hay pueblos con leyenda y luego está **Trasmoz**. Un pueblecito del Moncayo, co
 
 Brujas, un castillo en ruinas y un poeta que se inspiró en todo ello. Te cuento la historia 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Trasmoz</strong> está en las faldas del Moncayo (Zaragoza), a unos 20 km de Tarazona y una hora de Zaragoza. El pueblo y el castillo se ven en 1-2 horas; suma el Monasterio de Veruela y Tarazona para un día completo. Pasear es gratis; consulta los horarios del castillo con el ayuntamiento, porque no siempre está abierto.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧙</b><span>Tía Casca</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>⛪</b><span>Excomunión</span></div><div><b>🏔️</b><span>Moncayo</span></div><div><b>📖</b><span>Bécquer</span></div></div>
 

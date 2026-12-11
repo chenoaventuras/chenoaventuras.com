@@ -43,6 +43,8 @@ La villa del **Descenso Internacional del Sella**, una playa urbana enorme, un p
 
 Te cuento qué ver, cómo visitar la cueva y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ribadesella</strong> está en el oriente de Asturias, a unos 83 km de Oviedo. La cueva de <strong>Tito Bustillo</strong> (Patrimonio de la Humanidad) tiene aforo limitado: consulta y reserva en la web oficial. El Descenso del Sella se celebra el primer sábado después del 2 de agosto.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎨</b><span>Tito Bustillo</span></div><div><b>🏖️</b><span>Santa Marina</span></div><div><b>🛶</b><span>Descenso del Sella</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🍎</b><span>Sidra</span></div></div>
 

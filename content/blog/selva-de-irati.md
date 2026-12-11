@@ -44,6 +44,8 @@ En otoño, la **Selva de Irati** se pone de todos los colores: amarillos, naranj
 
 Te cuento cómo llegar, qué rutas hacer y cómo evitar las colas de coches 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Selva de Irati</strong> está en el Pirineo navarro, a unas 1 h 30 de Pamplona. Es un hayedo-abetal de unas 17.000 hectáreas. El bosque es libre, pero el aparcamiento de los accesos principales es de pago en temporada. Una ruta corta lleva 2-3 horas; para disfrutarlo, un día completo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍂</b><span>Hayedo en otoño</span></div><div><b>💦</b><span>Cascada del Cubo</span></div><div><b>💧</b><span>Embalse de Irabia</span></div><div><b>🥾</b><span>Rutas</span></div><div><b>🧙</b><span>Mitología vasca</span></div></div>
 

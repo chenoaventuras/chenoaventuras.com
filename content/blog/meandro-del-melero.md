@@ -51,6 +51,8 @@ El río Alagón da una vuelta tan cerrada que casi rodea por completo un monte c
 
 Está en **Las Hurdes**, en la frontera con Salamanca, y se ve desde un mirador al que se llega en coche. Te cuento cómo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Meandro del Melero</strong> está junto a Riomalo de Abajo (Caminomorisco, norte de Cáceres) y se ve gratis. El mirador más famoso es el de La Antigua, al que se sube por una pista desde Riomalo. Mejor en primavera, con el embalse lleno y todo verde; en verano baja el nivel del agua.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏞️</b><span>Casi isla</span></div><div><b>🌄</b><span>Mirador de La Antigua</span></div><div><b>🌿</b><span>Las Hurdes</span></div><div><b>🥾</b><span>Paseo</span></div><div><b>📸</b><span>Panorámica</span></div></div>
 

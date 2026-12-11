@@ -44,6 +44,8 @@ Dos lagos de origen glaciar a **1.134 metros de altura**, vacas pastando sin val
 
 Te cuento cómo llegar (hay restricciones de tráfico en temporada alta), qué ver, la ruta circular y qué tener en cuenta antes de ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> a los <strong>Lagos de Covadonga</strong> (Enol y Ercina) se sube por una carretera de unos 14,5 km desde el Real Sitio de Covadonga. En Semana Santa, puentes, verano y otras fechas que fija cada año el Principado, los coches particulares no pueden subir y hay autobús lanzadera desde Cangas de Onís: confirma fechas en la web del Parque Nacional.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Lago Enol</span></div><div><b>💧</b><span>Lago Ercina</span></div><div><b>🚌</b><span>Acceso en bus</span></div><div><b>🚲</b><span>Para ciclistas</span></div><div><b>🥾</b><span>Rutas</span></div></div>
 

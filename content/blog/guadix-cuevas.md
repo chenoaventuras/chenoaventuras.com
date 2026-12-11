@@ -46,6 +46,8 @@ Cientos de chimeneas blancas asomando del suelo entre colinas de tierra rojiza, 
 
 Te cuento qué ver, cómo son las cuevas por dentro, por qué la gente vive en ellas y cómo aprovechar para dormir en una 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Guadix</strong> está a unos 60 km de Granada, al pie de Sierra Nevada, y es famosa por su barrio de casas-cueva, donde la temperatura ronda los 18-20 grados todo el año. Se ve en un día, y mejor con una noche en una cueva.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Barrio de Cuevas</span></div><div><b>🏠</b><span>2.000 cuevas</span></div><div><b>🔥</b><span>Chimeneas</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Alcazaba</span></div></div>
 

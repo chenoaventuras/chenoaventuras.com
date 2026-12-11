@@ -41,6 +41,8 @@ Una playa larga de **arena dorada**, dunas protegidas, aguas tranquilas y amanec
 
 Te cuento cómo es, cuándo ir y qué ver cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>playa de Daimús</strong> (Valencia) es un arenal de unos 1.000 m con dunas y aguas tranquilas; respeta la vegetación y no pises las dunas. Hay aseos, duchas, chiringuitos, zona infantil y socorristas (confirma según temporada). Desde Valencia, unos 70 km (50-60 minutos); desde Gandia, unos 8 km.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌅</b><span>Amaneceres</span></div><div><b>🏖️</b><span>Dunas</span></div><div><b>🚶</b><span>Paseo marítimo</span></div><div><b>🏖️</b><span>Arena</span></div><div><b>🚗</b><span>Cómo llegar</span></div></div>
 

@@ -56,6 +56,8 @@ Doce molinos blancos alineados en lo alto de un cerro, con un castillo medieval 
 
 Te cuento qué ver, qué molinos se pueden visitar por dentro y cuándo ir para la mejor foto 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> los <strong>molinos de Consuegra</strong> (Toledo) están a unos 45 minutos de la capital y algo más de una hora y media de Madrid. Subir al cerro y pasear entre los doce molinos es gratis; el castillo de la Muela y algunos molinos visitables tienen entrada. Mejor al atardecer, y a finales de octubre, en plena fiesta del azafrán.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌬️</b><span>Molinos del Quijote</span></div><div><b>🏰</b><span>Castillo de la Muela</span></div><div><b>🌅</b><span>Vistas</span></div><div><b>🌸</b><span>Rosa del Azafrán</span></div><div><b>🎟️</b><span>Precio</span></div></div>
 
