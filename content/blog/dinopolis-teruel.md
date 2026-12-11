@@ -3,6 +3,7 @@ title: 'Dinópolis Teruel: el parque de dinosaurios que encanta a niños y mayor
 seoTitle: 'Dinópolis Teruel: entradas, precio y qué ver con niños'
 seoDescription: 'Dinópolis, en Teruel: el parque de dinosaurios con museo paleontológico, réplicas a tamaño real, un T-rex animatrónico y fósiles encontrados en la provincia. Entradas, precio aproximado, temporada, cuánto tiempo dedicar y consejos.'
 date: 2026-11-20T10:00:00.000Z
+updated: 2026-12-11
 lugar: 'Dinópolis'
 provincia: 'Teruel'
 lat: 40.33
@@ -61,6 +62,13 @@ Te cuento qué ver 👇
 </ol>
 
 <div class="guide__legend"><h3>🦕 ¿Por qué en Teruel?</h3><p>La provincia de Teruel es uno de los lugares de Europa con más <strong>yacimientos de dinosaurios</strong>. Aquí se han encontrado especies nuevas para la ciencia, como el gran saurópodo <strong>Turiasaurus riodevensis</strong>. Por eso el parque está aquí.</p></div>
+
+<div class="guide__head"><span class="eyebrow">Más datos</span><h2>Precio y horario en la temporada 2026</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Precio:</strong> según varias webs de venta, la entrada de adulto (12 a 59 años) cuesta desde unos <strong>34 €</strong> y la de niño y sénior unos 27 €. Varía según el vendedor y el día.</li>
+<li><strong>Horario:</strong> abre a las 10:00 y cierra entre las 19:00 y las 20:00, según sea temporada alta o baja o fin de semana. Las taquillas cierran entre las 15:00 y las 16:00.</li>
+<li><strong>Temporada:</strong> varias fuentes dicen que la temporada 2026 llega hasta el <strong>30 de diciembre</strong>, y no he encontrado el calendario de enero de 2027. No abre todos los días: mira el calendario oficial antes de ir.</li>
+</ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Dinópolis</h2></div>
 <div class="guide__howto"><p>Está en las afueras de <strong>Teruel</strong>, junto a la autovía A-23. Desde Valencia o Zaragoza se llega en unas dos horas. Tiene <strong>aparcamiento</strong> propio.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=40.33,-1.098" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

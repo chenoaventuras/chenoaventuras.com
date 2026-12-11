@@ -3,6 +3,7 @@ title: 'Qué ver en Valderrobres: puente medieval, castillo e iglesia gótica (M
 seoTitle: 'Qué ver en Valderrobres (Teruel): puente, castillo e iglesia'
 seoDescription: 'Qué ver en Valderrobres (Teruel): el puente medieval sobre el Matarraña, el castillo-palacio, la iglesia de Santa María la Mayor con rosetón triangular y su casco histórico. Primer pueblo de Ferrero Rocher.'
 date: 2026-12-06T18:00:00.000Z
+updated: 2026-12-11
 lugar: 'Valderrobres'
 lat: 40.8833
 lng: 0.15
@@ -59,6 +60,14 @@ Te cuento qué ver y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Castillo-palacio:</strong> fortaleza del siglo XIV, unida a la iglesia.</li><li><strong>Iglesia de Santa María la Mayor:</strong> gótico levantino con rosetón triangular.</li><li><strong>Portal de San Roque:</strong> una de las puertas del casco antiguo.</li><li><strong><a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo de Ferrero Rocher</a>:</strong> el concurso de 2026, con sus semifinalistas.</li></ul>
+
+<div class="guide__head"><span class="eyebrow">Más datos</span><h2>Castillo e iglesia: cómo se visitan</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Entrada conjunta:</strong> castillo e iglesia están pegados y se visitan con un mismo billete, que se compra en el Museo y Centro de Interpretación, frente a la iglesia. Una guía da <strong>7 €</strong>, sin fecha: confírmalo.</li>
+<li><strong>Iglesia de Santa María la Mayor:</strong> es gótica, del siglo XVI, y su torre se une al castillo por un pasillo.</li>
+<li><strong>Visita guiada:</strong> hay un tour de unos 75 minutos que incluye ambas entradas, que puedes reservar con hasta 48 horas de antelación si quedan plazas.</li>
+<li><strong>Horario:</strong> no encontré el horario oficial actual y algún viajero lo encontró cerrado: confirma antes de ir con el Museo o el Ayuntamiento.</li>
+</ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Teruel, entre una hora y media y dos horas. <strong>Consejo:</strong> combínalo con otros pueblos del Matarraña. Fue el primer pueblo iluminado por Ferrero Rocher, en 2013: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">mira el concurso de 2026</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Valderrobres, Teruel" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
