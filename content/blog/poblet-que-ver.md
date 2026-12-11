@@ -47,6 +47,8 @@ Un **monasterio cisterciense** con murallas, torres y un claustro de película, 
 
 Te cuento qué ver, cuánto cuesta (orientativo) y cómo combinarlo con Montblanc 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> según la web oficial, la entrada general al <strong>Monasterio de Poblet</strong> cuesta 10,50 € (7,50 € reducida). Abre de lunes a sábado de 10:00 a 12:30 y de 15:00 a 18:00 (domingos y festivos, de 10:30), y cierra el 1 y 6 de enero y el 25 y 26 de diciembre. Es un monasterio vivo, con monjes: respeta el silencio y las zonas cerradas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Monasterio vivo</span></div><div><b>🚪</b><span>Puerta Real</span></div><div><b>🧱</b><span>Torres de entrada</span></div><div><b>🎟️</b><span>Entradas</span></div><div><b>🕰️</b><span>Horarios</span></div></div>
 

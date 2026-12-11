@@ -42,7 +42,9 @@ guiaTitulo: 'Guía Sevilla en PDF'
 ---
 Una **catedral gótica con un antiguo minarete**, un **palacio mudéjar** todavía en uso, una plaza de cuento y barrios de callejuelas con azulejos y naranjos. **Sevilla** es una de las ciudades más bonitas de España y se ve lo esencial en **dos días** si reservas bien las entradas. Te lo cuento **día por día**, con qué ver, curiosidades, dónde comer y **actividades para reservar** cada jornada.
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>Sevilla</strong>, la Catedral (con la Giralda) y el Real Alcázar son lo que más se llena: <strong>compra las entradas con antelación</strong>. Según sus webs oficiales, la entrada general de la Catedral cuesta 13 € online (14 € en taquilla) y la del Real Alcázar, 15,50 €. Los horarios cambian por culto y fiestas: confírmalos antes de ir.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral y Giralda</span></div><div><b>🏰</b><span>Real Alcázar</span></div><div><b>🏛️</b><span>Plaza de España</span></div><div><b>🍄</b><span>Las Setas</span></div><div><b>🍤</b><span>Tapas</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Sevilla: lo que tienes que reservar</h2></div>

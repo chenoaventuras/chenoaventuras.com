@@ -49,6 +49,8 @@ Tiene ayuntamiento, alcalde, iglesia y fiestas... y **muy pocos vecinos**. **Ill
 
 Te cuento cómo ha llegado a esto y qué te vas a encontrar si vas 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Illán de Vacas</strong> (Toledo) es el municipio con menos habitantes de España: el INE lo cuenta con entre 1 y 3 censados (varía por año; consulta la cifra actual). Está a 23 km de Talavera de la Reina y 46 de Toledo, y se recorre en unos 15 minutos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>El pueblo más pequeño</span></div><div><b>👥</b><span>Muy pocos vecinos</span></div><div><b>🗳️</b><span>Elecciones en miniatura</span></div><div><b>⛪</b><span>Iglesia</span></div><div><b>🪦</b><span>Cementerio</span></div></div>
 

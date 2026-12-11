@@ -39,6 +39,8 @@ Un parque donde puedes **entrar dentro de un castillo de ladrillo** y pasear jun
 
 Te cuento qué hay, cuánto cuesta (orientativo) y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Parque Mudéjar de Olmedo</strong> tiene una entrada general de unos 4,50 € (reducida, 3,75 €), según el portal oficial de turismo. En invierno (octubre a marzo) abre de martes a sábado de 10:00 a 14:00 y de 16:00 a 18:00, y cierra los lunes. Las fuentes no coinciden en algunos detalles: confírmalo con la oficina de turismo de Olmedo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Maquetas de castillos</span></div><div><b>🧱</b><span>Arcos de ladrillo</span></div><div><b>🗼</b><span>Torres y almenas</span></div><div><b>👨‍👩‍👧</b><span>Para familias</span></div><div><b>🎟️</b><span>Entrada</span></div></div>
 

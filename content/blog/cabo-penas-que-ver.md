@@ -42,6 +42,8 @@ Un cabo azotado por el viento, con **acantilados de más de cien metros** y un f
 
 Te cuento qué ver, qué hay en el faro y qué otros sitios visitar cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cabo Peñas</strong> (Gozón, Asturias) tiene un faro en funcionamiento desde 1852, a unos 100 m sobre el mar, y es la luz de mayor alcance de la costa asturiana. La planta baja alberga un centro de recepción y un museo de interpretación marina (confirma horarios). Es uno de los pocos faros de España con farero residente.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Faro de 1852</span></div><div><b>🏛️</b><span>Museo</span></div><div><b>🌊</b><span>Acantilados</span></div><div><b>🏖️</b><span>Playa de Verdicio</span></div><div><b>📸</b><span>Fotos</span></div></div>
 

@@ -43,6 +43,8 @@ Casas blancas con galerías colgadas sobre el río, calles empinadas de piedra, 
 
 Te cuento qué ver, sus tradiciones y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Betanzos</strong> (A Coruña) se ve en medio día: casco histórico e iglesias; con un día, suma comer y los alrededores. El aeropuerto de Alvedro está a 19 km. Prueba la tortilla de Betanzos, poco cuajada y jugosa. La oficina de turismo está en la Praza de Galicia, 1.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Iglesias góticas</span></div><div><b>🏰</b><span>Casco medieval</span></div><div><b>🎈</b><span>Globo de San Roque</span></div><div><b>🍳</b><span>Tortilla de Betanzos</span></div><div><b>🎄</b><span>Candidato Ferrero 2026</span></div></div>
 

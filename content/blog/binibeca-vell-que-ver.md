@@ -38,6 +38,8 @@ Un **pueblo blanco** de callejones laberínticos, arcos bajos y puertas de mader
 
 Te cuento cuándo ir, cómo aparcar y cómo comportarte 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Binibeca Vell</strong> (sur de Menorca) es un conjunto de viviendas privadas: la comunidad fija un horario de visitas (según su web, de 10 a 22 h; confírmalo). Respeta el silencio y no entres en patios. El aparcamiento principal es gratuito, está en la parte alta y en julio y agosto se llena en las horas centrales: madruga o ve al atardecer.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Pueblo blanco</span></div><div><b>⚓</b><span>Muelle</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🅿️</b><span>Aparcamiento</span></div><div><b>🌅</b><span>Cuándo ir</span></div></div>
 

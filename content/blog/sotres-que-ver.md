@@ -36,6 +36,8 @@ Un pueblo de **casas de piedra**, calles empinadas y vacas por todas partes, a m
 
 Te cuento qué ver, cómo llegar y qué rutas salen de aquí 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Sotres</strong> (Cabrales, Asturias) está a unos 1.050 m de altitud, entre los Picos de Europa. Desde Arenas de Cabrales se pasa por Poncebos (inicio de la ruta del Cares) y se suben unos 11 km de carretera de montaña. Tiene unos 109 vecinos (INE 2023) y queserías con DOP Cabrales; fue Pueblo Ejemplar de Asturias en 2024.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏔️</b><span>Pueblo a 1.000 m</span></div><div><b>🧀</b><span>Quesos</span></div><div><b>🏠</b><span>Casas de piedra</span></div><div><b>🥾</b><span>Rutas</span></div><div><b>🌄</b><span>Valle</span></div></div>
 
