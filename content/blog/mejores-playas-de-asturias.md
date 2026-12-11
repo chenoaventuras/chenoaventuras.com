@@ -32,7 +32,9 @@ guiaTitulo: 'Guía Asturias en PDF'
 Asturias tiene **cientos de playas** y las mejores son salvajes: acantilados, dunas, marismas y poca gente. Esta guía no es una lista de nombres: te cuento **cómo es cada playa, cómo llegar, qué mirar con la marea, dónde comer cerca y qué actividades puedes hacer**, de las más tranquilas a las más cómodas.
 
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> Para las <strong>playas de Asturias</strong>: el agua es fresca y las mareas son grandes (algunas casi desaparecen con marea alta), así que mira la tabla de mareas. En verano las famosas se llenan: llega pronto. Las salvajes no tienen servicios: lleva agua, comida y bolsa de basura.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Playa del Silencio</span></div><div><b>🌊</b><span>Barayo</span></div><div><b>🏜️</b><span>Frexulfe</span></div><div><b>🪨</b><span>Rodiles</span></div><div><b>🌅</b><span>Verdicio</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo que hay que saber del Cantábrico</h2></div>

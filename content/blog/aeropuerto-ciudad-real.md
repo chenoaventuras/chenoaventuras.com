@@ -40,6 +40,8 @@ Una pista de **4.200 metros**, una de las más largas de Europa. Una inversión 
 
 Te cuento su historia y en qué se ha convertido 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>aeropuerto de Ciudad Real</strong> está entre Ciudad Real y Puertollano, junto a la A-41. Es un <strong>recinto privado</strong>: no se visita, solo se ve desde las carreteras de alrededor. Abrió en diciembre de 2008.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✈️</b><span>Aeropuerto sin vuelos</span></div><div><b>💶</b><span>1.100 millones</span></div><div><b>📏</b><span>Pista larguísima</span></div><div><b>🏗️</b><span>Obra gigante</span></div><div><b>📉</b><span>Poco uso</span></div></div>
 

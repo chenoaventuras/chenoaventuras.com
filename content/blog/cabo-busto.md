@@ -38,6 +38,8 @@ Un faro blanco con la palabra **«BUSTO»** pintada en la torre, sobre un cabo d
 
 Te cuento qué ver, cómo llegar y qué sendero pasa cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cabo Busto</strong> (Valdés, Asturias): faro con altura focal de 86 m y alcance de 25 millas náuticas. Pasa cerca el sendero PR-AS 4. Los acantilados son altos: no te acerques al borde.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Faro</span></div><div><b>🌊</b><span>Acantilados</span></div><div><b>🥾</b><span>Sendero PR-AS 4</span></div><div><b>⚠️</b><span>Seguridad</span></div><div><b>🌿</b><span>Vegetación</span></div></div>
 

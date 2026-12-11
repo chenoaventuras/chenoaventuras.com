@@ -51,6 +51,8 @@ Durante más de diez años, un transatlántico gigante estuvo varado frente a un
 
 Te cuento su historia, por qué encalló y lo que queda hoy 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>American Star</strong> estaba en la playa de Garcey (Pájara, Fuerteventura). La proa se deshizo en 2007 y hoy solo asoman restos con marea muy baja. Se llega por pista de tierra y la playa es peligrosa para bañarse.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚢</b><span>Transatlántico</span></div><div><b>🏖️</b><span>Playa de Garcey</span></div><div><b>⚓</b><span>Encalló en 1994</span></div><div><b>📸</b><span>Fotos</span></div><div><b>📜</b><span>Historia</span></div></div>
 

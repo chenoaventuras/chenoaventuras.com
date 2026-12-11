@@ -32,7 +32,9 @@ guiaTitulo: 'Guía Asturias en PDF'
 Asturias tiene **pueblos de postal** en la costa y **aldeas de montaña casi sin tráfico**. Esta guía no es solo una lista: te cuento **cómo es cada pueblo, qué hacer, qué probar, curiosidades y qué actividades reservar**. Varios forman parte de **Los Pueblos Más Bonitos de España** o han ganado el premio **Pueblo Ejemplar de Asturias**.
 
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> Los <strong>pueblos más bonitos de Asturias</strong> se agrupan en costa oriental (Lastres, Tazones, Ribadesella, Llanes), occidental (Luarca, Castropol, Taramundi) y montaña (Bulnes, Sotres). Combina dos o tres por día, ve en <strong>coche</strong> y llega pronto en verano.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Lastres</span></div><div><b>🏘️</b><span>Tazones</span></div><div><b>🏘️</b><span>Ribadesella</span></div><div><b>🏘️</b><span>Llanes</span></div><div><b>🏘️</b><span>Taramundi</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Cómo agrupar los pueblos</h2></div>

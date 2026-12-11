@@ -46,6 +46,8 @@ Te lo enseño en vídeo 👇
 
 <p class="guide__reel"><a class="btn guide__btn" href="https://www.instagram.com/reel/DLYBHuVI9Ja/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Ver mi reel de los buitres</a></p>
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Avistamiento de buitres</strong> (Santa Cilia de Panzano, Sierra de Guara): <strong>donativo de 10 € por persona</strong>, incluye el museo Casa del Buitre. Dura unas 2 h y al observatorio se llega con 20 min de paseo. <strong>Hay que reservar</strong>: sin reserva no se entra.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦅</b><span>Buitres leonados</span></div><div><b>🦴</b><span>Quebrantahuesos</span></div><div><b>🔭</b><span>Observatorio</span></div><div><b>📅</b><span>Mejor época</span></div><div><b>📸</b><span>Fotografía</span></div></div>
 

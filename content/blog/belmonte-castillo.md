@@ -48,6 +48,8 @@ Torres redondas, murallas almenadas que bajan hasta el pueblo y un patio que par
 
 Te cuento qué ver y algunas curiosidades que lo hacen único 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Castillo de Belmonte</strong> (Cuenca): a unos 90 min de Cuenca y 2 h de Madrid. La visita es por libre con audioguía y dura <strong>1 h 30 min</strong>; cierra los lunes. Consulta horarios y precio en la web del castillo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo en estrella</span></div><div><b>🎬</b><span>Plató de cine</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>👑</b><span>Eugenia de Montijo</span></div><div><b>🎭</b><span>Eventos</span></div></div>
 

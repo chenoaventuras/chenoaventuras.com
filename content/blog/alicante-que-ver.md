@@ -32,6 +32,8 @@ guiaTitulo: 'Guía Alicante en PDF'
 Una **fortaleza sobre un monte** con vistas a todo el mar, un paseo con suelo ondulado de mosaico entre palmeras, un barrio antiguo encalado y una playa junto al centro. **Alicante** es una ciudad luminosa y fácil, perfecta para **un día** (o una escapada de fin de semana). Te lo cuento **por franjas del día**, con qué ver, curiosidades, dónde comer y **actividades para reservar**.
 
 <div style="clear:both"></div><div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Belén Gigante, árbol de 19 metros y pista de hielo en mi post de <a href="/blog/navidad-en-alicante.html">Navidad en Alicante 2026</a>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Alicante</strong> se ve a pie: Explanada, Santa Cruz, Postiguet y castillo están a pocos minutos. Entre junio y septiembre hace mucho calor: deja el castillo para el atardecer. Hay AVE desde Madrid en poco más de dos horas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo de Santa Bárbara</span></div><div><b>🌴</b><span>Explanada</span></div><div><b>🏘️</b><span>Barrio de Santa Cruz</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>🍚</b><span>Arroces</span></div></div>
 

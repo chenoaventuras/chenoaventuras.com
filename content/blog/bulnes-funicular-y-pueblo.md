@@ -44,6 +44,8 @@ Un pueblo escondido entre montañas **al que no llega ninguna carretera**. Hasta
 
 Te cuento cómo llegar, qué ver y qué tener en cuenta 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Bulnes</strong>: el funicular sube desde Poncebos por un túnel recto de 2.227 m (confirma horarios y precios en la web oficial). A pie se sube por la Canal del Tejo en unos <strong>1 h 15 min</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚠</b><span>Funicular</span></div><div><b>🥾</b><span>Senda del Tejo</span></div><div><b>🏘️</b><span>Pueblo sin carretera</span></div><div><b>⛰️</b><span>Picu Urriellu</span></div><div><b>🧀</b><span>Queso</span></div></div>
 

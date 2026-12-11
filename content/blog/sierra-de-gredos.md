@@ -44,6 +44,8 @@ Una laguna de origen glaciar encajada a casi 2.000 metros, rodeada de paredes de
 
 Te cuento cómo es la ruta, cuánto se tarda y lo que tienes que saber antes de ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Laguna Grande de Gredos</strong>: ruta de unos <strong>13 km ida y vuelta, 4 h</strong> y unos 700 m de desnivel acumulado desde la Plataforma. El aparcamiento está regulado y en temporada es de pago (en 2026, 3 € al día por turismo); en días punta se llena pronto.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Laguna Grande</span></div><div><b>🐐</b><span>Cabras montesas</span></div><div><b>🥾</b><span>Senda</span></div><div><b>🏠</b><span>Refugio Elola</span></div><div><b>🏔️</b><span>Circo glaciar</span></div></div>
 

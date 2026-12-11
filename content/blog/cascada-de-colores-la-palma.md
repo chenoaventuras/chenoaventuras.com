@@ -39,6 +39,8 @@ Una pared de roca teñida de naranja, verde y amarillo por la que cae un hilo de
 
 Te cuento cómo es la ruta, cuánto dura, qué riesgos tiene y cómo saber si está abierta 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cascada de Colores</strong> (La Palma): ruta de unos <strong>11 km ida y vuelta y 4 horas</strong>, con poco desnivel. Con lluvia el barranco crece y el camino se cierra: mira el aviso. Lleva calzado que pueda mojarse, agua y comida: no hay servicios.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 
 <div class="etiles"><div><b>🌈</b><span>Cascada de colores</span></div><div><b>🥾</b><span>Ruta por el barranco</span></div><div><b>🏞️</b><span>Parque Nacional</span></div><div><b>💧</b><span>Vadeos del arroyo</span></div><div><b>⚠️</b><span>Cuidado con las crecidas</span></div></div>

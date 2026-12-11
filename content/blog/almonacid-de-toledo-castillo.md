@@ -39,6 +39,8 @@ Un **castillo en ruinas sobre un cerro** de 830 metros de altura, con muros de a
 
 Te cuento su historia, qué ver y lo que debes saber antes de subir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Castillo de Almonacid</strong> (a unos 20 km de Toledo): en 2025 se derrumbó una de sus torres y el acceso puede estar restringido. Consulta con el ayuntamiento antes de subir y no entres en zonas cerradas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Ruinas del castillo</span></div><div><b>⚔️</b><span>Batalla de 1809</span></div><div><b>🧱</b><span>Muralla</span></div><div><b>🌄</b><span>Vistas</span></div><div><b>🆓</b><span>Acceso libre</span></div></div>
 

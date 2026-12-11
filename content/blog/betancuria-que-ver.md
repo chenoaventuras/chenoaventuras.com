@@ -35,6 +35,8 @@ Una **antigua capital** escondida entre montañas, con casas blancas, una iglesi
 
 Te cuento qué ver, el estado del mirador y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Betancuria</strong> (Fuerteventura): por la FV-30, a unos 30 km de Puerto del Rosario; el centro es casi peatonal. El museo arqueológico es gratuito, según el Cabildo, y abre de martes a sábado desde las 10:00. El edificio del Mirador de Morro Velosa está cerrado temporalmente (la carretera y las vistas siguen accesibles).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Iglesia de Santa María</span></div><div><b>🏺</b><span>Museo arqueológico</span></div><div><b>🌄</b><span>Mirador de Morro Velosa</span></div><div><b>🏘️</b><span>Casas blancas</span></div><div><b>👑</b><span>Antigua capital</span></div></div>
 
