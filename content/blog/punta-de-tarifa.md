@@ -56,6 +56,8 @@ A un lado, el **Atlántico**. Al otro, el **Mediterráneo**. Y enfrente, a solo 
 
 Te cuento cómo llegar al cartel de los dos mares y qué más hacer en Tarifa 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Punta de Tarifa</strong> (Isla de las Palomas) es el punto más al sur de la Europa continental, a 36° de latitud norte. El camino hasta el cartel de los dos mares (Atlántico y Mediterráneo) es <strong>gratis</strong>; la isla es zona militar, así que el interior solo se visita con visitas organizadas. En días claros se ve Marruecos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧭</b><span>Punto más al sur</span></div><div><b>🌍</b><span>África enfrente</span></div><div><b>🌬️</b><span>Capital del viento</span></div><div><b>🏖️</b><span>Playa de los Lances</span></div><div><b>🌊</b><span>Dos mares</span></div></div>
 

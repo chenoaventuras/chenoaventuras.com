@@ -49,6 +49,8 @@ Un valle lleno de **naranjos** rodeado por las montañas más altas de Mallorca,
 
 Te cuento qué ver, cómo llegar en el tren y qué ruta hacer por la Serra de Tramuntana 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Sóller</strong> está a unos 30 km de Palma, en la Serra de Tramuntana. El <strong>Tren de Sóller</strong> sale de Palma y tarda alrededor de una hora; desde el pueblo, un tranvía histórico baja al puerto. Con un día ves el pueblo y el puerto; si quieres hacer rutas, quédate al menos una noche. Consulta precios y horarios del tren en su web.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚂</b><span>Tren de madera</span></div><div><b>🚋</b><span>Tranvía</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🍊</b><span>Valle de los naranjos</span></div><div><b>⛪</b><span>Sant Bartomeu</span></div></div>
 

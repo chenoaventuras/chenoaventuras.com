@@ -34,6 +34,8 @@ Un pueblo de piedra entre montañas, una **cartuja** donde pasaron un invierno C
 
 Te cuento qué ver, en qué orden y cómo evitar las colas 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Valldemossa</strong> está a unos 20-25 minutos en coche de Palma (también hay autobús desde la Estación Intermodal). Llega a primera hora o al final de la tarde para evitar la multitud. La Cartuja, según su web oficial, cuesta 12,50 € la entrada general (menores de 10 años gratis); la celda de Chopin y George Sand se paga aparte. Confirma horarios y precios.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Cartuja de Chopin</span></div><div><b>🥐</b><span>Coca de patata</span></div><div><b>🏘️</b><span>Calles</span></div><div><b>🌄</b><span>Pueblo desde arriba</span></div><div><b>🧼</b><span>Lavadero</span></div></div>
 

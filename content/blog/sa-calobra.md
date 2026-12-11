@@ -47,6 +47,8 @@ Una cala de cantos rodados encajada entre **paredes de roca de más de 200 metro
 
 Te cuento cómo llegar (en coche, en barco o a pie), dónde aparcar y qué esperar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> a <strong>Sa Calobra</strong> se baja por la carretera MA-2141, estrecha y con curvas muy cerradas (la del Nudo de la Corbata). El aparcamiento tiene unas 200 plazas y en verano se llena: llega temprano o por la tarde. De allí a la cala son unos 5-10 minutos andando por un camino con dos túneles. También se llega en barco.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏞️</b><span>Torrent de Pareis</span></div><div><b>🛣️</b><span>Carretera de curvas</span></div><div><b>🏖️</b><span>Cala</span></div><div><b>🪨</b><span>Acantilados</span></div><div><b>⛴️</b><span>Barco</span></div></div>
 

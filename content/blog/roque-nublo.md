@@ -54,6 +54,8 @@ Un monolito de roca volcánica de unos **80 metros** plantado en lo alto de la i
 
 Desde 2025 subir tiene sus normas: hay **reserva obligatoria** en horario de día y ya no se puede aparcar al pie del sendero. Te explico cómo organizarte 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> para subir al <strong>Roque Nublo</strong> en horario de día hay que <strong>reservar</strong> en grancanariasenderos.com (Cabildo): el cupo es de 60 personas por hora. El aparcamiento de La Goleta se eliminó (salvo movilidad reducida): aparca en Cruz de Los Llanos o en Tejeda. Desde La Goleta hasta el pie del Roque son unos 40 minutos de subida.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Símbolo de Gran Canaria</span></div><div><b>🥾</b><span>Sendero</span></div><div><b>🎟️</b><span>Reserva</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🌄</b><span>Pico de las Nieves</span></div></div>
 

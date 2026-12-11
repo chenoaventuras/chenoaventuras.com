@@ -41,6 +41,8 @@ Una cristalera abierta en lo alto de un acantilado, dentro de la propia montaña
 
 Te cuento cuánto cuesta, a qué hora ir y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Mirador del Río</strong> (Lanzarote) es de pago, incluso para la cafetería: unos 9 € por adulto, según guías recientes (confirma precio y compra online en la web del CACT). Según el CACT abre todos los días de 10:00 a 17:00, con última entrada a las 16:40. La terraza superior puede cerrarse con viento fuerte.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏝️</b><span>La Graciosa</span></div><div><b>🎨</b><span>César Manrique</span></div><div><b>🌋</b><span>Risco</span></div><div><b>🌬️</b><span>Viento</span></div><div><b>🎟️</b><span>Entrada</span></div></div>
 
