@@ -26,7 +26,7 @@ faq:
   - q: "¿Cuánto cuesta la entrada al Bioparc Valencia?"
     a: "Según la web oficial, la entrada general (13 a 64 años) cuesta desde 29,50 € y la reducida (4 a 12 años y mayores de 65), desde 23,50 €; el precio cambia según la época. Los menores de 4 años entran gratis. Comprando online ahorras 1 € por entrada."
   - q: "¿Hay descuentos en el Bioparc?"
-    a: "Sí: familias numerosas o monoparentales, menores de 25 con carné joven o universitario y personas con diversidad funcional pagan desde 25 € (general) y 19,90 € (reducida). Hay un 20 % de descuento en entradas de tarde (BIOTARDEO, online) y, hasta el 29 de noviembre de 2026, todas las entradas a precio infantil comprando online (BIOdías)."
+    a: "Sí: familias numerosas o monoparentales, menores de 25 con carné joven o universitario y personas con diversidad funcional pagan desde 25 € (general) y 19,90 € (reducida). Hay un 20 % de descuento en entradas de tarde (BIOTARDEO, online)."
   - q: "¿Qué horario tiene el Bioparc Valencia?"
     a: "Abre todos los días del año. El horario de apertura y cierre cambia según la temporada y se consulta en el calendario de su web; se puede entrar hasta una hora antes del cierre."
   - q: "¿Cuánto cuesta aparcar en el Bioparc?"
@@ -50,7 +50,7 @@ Te cuento cuánto cuesta, cómo ahorrar, qué animales ver y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Bioparc</h2></div>
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>desde 29,50 €</strong>; de 4 a 12 años y mayores de 65, <strong>desde 23,50 €</strong>. Menores de 4, gratis.</p></div>
-<div class="guide__tip"><h3>💸 Ahorra</h3><p><strong>1 € menos</strong> comprando online, <strong>20 %</strong> en entradas de tarde (BIOTARDEO) y, hasta el 29 de noviembre, todo a precio infantil (BIOdías).</p></div>
+<div class="guide__tip"><h3>💸 Ahorra</h3><p><strong>1 € menos</strong> comprando online, <strong>20 %</strong> en entradas de tarde (BIOTARDEO).</p></div>
 <div class="guide__tip"><h3>🕙 Horario</h3><p>Abre <strong>todos los días del año</strong>; el horario cambia según la temporada (consúltalo en su calendario). Último acceso, una hora antes del cierre.</p></div>
 <div class="guide__tip"><h3>🅿️ Parking</h3><p>Máximo <strong>7 €</strong> por la visita, sin reserva. Altura máxima, 2,10 m.</p></div>
 </div>

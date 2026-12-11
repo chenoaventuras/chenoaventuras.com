@@ -110,7 +110,7 @@ Aquí no se paga una pulsera: **cada atracción tiene su propio precio**, casi t
 <li><span>Funicular (cada 15 min)</span><b>11:00–18:00/20:00</b></li>
 <li><span>Recinto / mirador</span><b>Desde las 10:00</b></li>
 </ul>
-<p class="guide__small">Hay excepciones: el 10 y 11 de octubre cierran a las 20:00, el 1, 7 y 8 de noviembre a las 19:30, el puente de diciembre (5-7) abren seguido de 11:00 a 18:30 y el 25 de diciembre está todo cerrado.</p>
+<p class="guide__small">Hay excepciones en días señalados, y el 25 de diciembre está todo cerrado: consulta el calendario oficial antes de ir.</p>
 <a class="btn guide__mapbtn guide__hoursbtn" href="https://www.monteigueldo.es/organiza-tu-visita" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg> Ver horarios oficiales</a>
 </div>
 <div class="guide__tip">

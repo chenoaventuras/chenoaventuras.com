@@ -64,7 +64,7 @@ Te cuento los horarios de los pases, los días sin función y cómo verlo sin ag
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>📅 Cuándo</h3><p>Del <strong>20 de noviembre de 2026 al 5 de enero de 2027</strong>.</p></div>
 <div class="guide__tip"><h3>📍 Dónde</h3><p>Calle del <strong>Maestro Victoria</strong>, en la fachada trasera de El Corte Inglés de Preciados, entre Sol y Callao.</p></div>
-<div class="guide__tip"><h3>🕛 Pases</h3><p>12:00, 13:00, 14:00 y de <strong>17:00 a 21:00</strong> cada hora (hasta el 28 de noviembre, solo a las 20:00).</p></div>
+<div class="guide__tip"><h3>🕛 Pases</h3><p>12:00, 13:00, 14:00 y de <strong>17:00 a 21:00</strong> cada hora.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong> y sin reserva.</p></div>
 </div>
 
