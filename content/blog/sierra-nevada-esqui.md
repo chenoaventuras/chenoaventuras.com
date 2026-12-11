@@ -45,6 +45,8 @@ guiaTitulo: 'Guía Granada en PDF'
 
 Te cuento cuándo abre esta temporada, cuánto cuesta, cómo llegar y qué hacer aunque no hayas esquiado nunca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Sierra Nevada</strong> está a 45 minutos de Granada y sus pistas suben hasta unos 3.300 m. Esta temporada abrió el 28 de noviembre solo con telecabina y trineos; el esquí llega cuando haya nieve. Cierre previsto: 18 de abril de 2027. El forfait de un día cuesta aproximadamente entre 50 y 70 € según la fecha: compra online y confirma el estado de las pistas en su web antes de ir.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛷️</b><span>Más de 100 km de pistas</span></div><div><b>🏔️</b><span>Hasta 3.300 m</span></div><div><b>🛷</b><span>Trineos y raquetas</span></div><div><b>🚡</b><span>Telecabina para peatones</span></div><div><b>🌊</b><span>Playa a 1 h 30</span></div></div>
 

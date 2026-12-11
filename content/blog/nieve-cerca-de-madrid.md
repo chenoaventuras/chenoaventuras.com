@@ -37,6 +37,8 @@ faq:
 ---
 Cuando nieva en la sierra, medio Madrid quiere subir a verla. La buena noticia: tienes nieve a **poco más de una hora** del centro. La mala: los días de nevada las carreteras se colapsan y muchos se quedan a mitad de camino. Te cuento los mejores sitios, cómo llegar y los trucos para no pasarte el día en un atasco 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la nieve más cercana a Madrid está en la <strong>Sierra de Guadarrama</strong>: Puerto de Navacerrada (1.858 m), Puerto de Cotos y Valdesquí, a poco más de una hora. Sin coche, el <strong>autobús 691</strong> sale de Moncloa hacia Navacerrada y Valdesquí. Los días de nevada la DGT corta accesos cuando se llenan los aparcamientos: sal temprano y lleva cadenas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>❄️</b><span>Nieve a 1 hora</span></div><div><b>⛷️</b><span>Esquí</span></div><div><b>🏔️</b><span>Peñalara</span></div><div><b>🚌</b><span>Bus desde Moncloa</span></div><div><b>⚠️</b><span>Normas del Parque</span></div></div>
 

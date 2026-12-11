@@ -56,6 +56,8 @@ A **1.636 metros de altitud**, rodeado de montañas, cascadas y un lago de orige
 
 Así se vive una tarde de termas en plena alta montaña 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Balneario de Panticosa</strong> está a 1.636 m, en el Pirineo aragonés. Pasear por el entorno es gratis; el acceso al spa y las termas va <strong>desde 39 €</strong>, según temporada y servicios. El circuito termal dura 1 hora y 15 minutos y son obligatorios gorro de baño y chanclas (se pueden comprar allí).</div>
+
 <p class="guide__reel"><a class="btn guide__btn" href="https://www.instagram.com/reel/DIZdAF1owCn/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Ver mi reel del balneario</a></p>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

@@ -41,6 +41,8 @@ Andar sobre la nieve sin hundirte, en silencio, entre pinos y con los picos del 
 
 Te dejo **siete rutas del Pirineo de Huesca**, de la más sencilla a las de nivel medio, y cómo hacerlas con guía 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> para estrenarte con raquetas en el Pirineo aragonés, las más fáciles son el paseo del <strong>Balneario de Panticosa</strong> (1,5 km casi llano), el circuito de <strong>Gabardito</strong> (3 km) y los <strong>Llanos del Hospital</strong> (unos 6 km, Benasque). La temporada suele ir de diciembre a marzo. Si no conoces el terreno en invierno, ve con guía y consulta el riesgo de aludes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>❄️</b><span>Dic – mar</span></div><div><b>👨‍👩‍👧</b><span>Rutas para niños</span></div><div><b>🥾</b><span>Sin experiencia</span></div><div><b>🧭</b><span>Salidas con guía</span></div></div>
 
