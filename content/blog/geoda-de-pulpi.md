@@ -17,7 +17,7 @@ faq:
   - q: "¿Cuánto cuesta la entrada a la Geoda de Pulpí?"
     a: "22 euros los adultos y 10 euros de 8 a 16 años. Los residentes tienen precio reducido."
   - q: "¿Cómo se compran las entradas de la Geoda de Pulpí?"
-    a: "Online y con antelación, porque el aforo es pequeño. También puedes reservar un tour en Civitatis que incluye la visita a la Mina Rica y la Geoda."
+    a: "Online y con antelación, porque el aforo es pequeño."
   - q: "¿Cuánto dura la visita a la Geoda de Pulpí?"
     a: "Alrededor de 1 hora y media."
   - q: "¿Se puede entrar dentro de la geoda?"
@@ -27,8 +27,6 @@ faq:
   - q: "¿Cuánto mide la Geoda de Pulpí?"
     a: "Unos 8 metros de largo, forrada de cristales de yeso de hasta 2 metros."
 actividades:
-  - t: "Tour por Oleo Almanzora, Sala Negra, Mina Rica y Geoda de Pulpí"
-    u: "https://www.civitatis.com/es/pulpi/tour-mina-rica-geoda-pulpi/"
   - t: "Visita a la finca Oleo Almanzora con cata de aceite"
     u: "https://www.civitatis.com/es/pulpi/visita-finca-oleo-almanzora-cata-aceite/"
 comer:
@@ -54,7 +52,6 @@ Imagina una cueva forrada de **cristales transparentes de hasta 2 metros**, como
 
 Las plazas vuelan, así que te cuento cómo conseguir entradas 👇
 
-<div class="article__callout article__callout--booking">🎟️ <strong>¿Quieres ir?</strong> Puedes reservar un tour con la visita a la Mina Rica y la Geoda. <a class="btn" href="https://www.civitatis.com/es/pulpi/tour-mina-rica-geoda-pulpi/?aid=110968" target="_blank" rel="noopener sponsored">Reservar la visita</a></div>
 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada a la <strong>Geoda de Pulpí</strong> cuesta <strong>22 € los adultos</strong> y <strong>10 € de 8 a 16 años</strong>. Hay que <strong>reservar online con antelación</strong> (el aforo es pequeño) y la visita dura <strong>1 hora y media</strong>. No se entra en la geoda: se ve asomándose por una abertura. Está en la <strong>Mina Rica</strong>, en Pilar de Jaravía (Pulpí, Almería).</div>
@@ -83,7 +80,6 @@ Las plazas vuelan, así que te cuento cómo conseguir entradas 👇
 
 <!--actividades-->
 
-<div class="article__callout article__callout--booking">🎟️ <strong>Reserva con tiempo:</strong> los grupos son pequeños y en puentes y verano se llenan. <a class="btn" href="https://www.civitatis.com/es/pulpi/tour-mina-rica-geoda-pulpi/?aid=110968" target="_blank" rel="noopener sponsored">Reservar la visita</a></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Geoda de Pulpí</h2></div>
 <div class="guide__howto"><p>Desde <strong>Almería</strong>, por la A-7 hacia Murcia hasta la salida de Pulpí y luego a <strong>Pilar de Jaravía</strong> (unos 1 h 30 min). Desde Murcia o Cartagena, algo más de 1 hora.</p><p>El punto de encuentro está señalizado y tiene aparcamiento.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Geoda%20de%20Pulp%C3%AD" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
