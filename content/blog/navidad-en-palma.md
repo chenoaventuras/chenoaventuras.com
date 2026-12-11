@@ -95,6 +95,9 @@ Te cuento las fechas y horarios oficiales y qué no perderte 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/valldemossa-que-ver.html">Valldemossa</a>, <a href="/blog/soller-que-ver.html">Sóller</a> y <a href="/blog/sa-calobra.html">Sa Calobra y el Torrent de Pareis</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas, horarios y lugares sacados del <a href="https://palma.es/documents/39028/0/PROGRAMA+DE+NAVIDAD+2026.pdf/33b2a469-727c-fa99-4ef2-d5b7d2ec6dff" target="_blank" rel="noopener">programa oficial de Navidad 2026 del Ajuntament de Palma</a> (consultado en noviembre de 2026). El propio programa avisa de que las actividades pueden cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Palma_de_Mallorca_in_Christmas.jpg" target="_blank" rel="noopener">Travelinho</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Fa%C3%A7ana_de_Cort_(Palma)_-_1.jpg" target="_blank" rel="noopener">Maria Rosa Ferre</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Catedral_de_Palma_de_noche_-_panoramio.jpg" target="_blank" rel="noopener">Mariano Asensio</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Bellver_Castle_Palma_de_Mallorca_Donjon.jpg" target="_blank" rel="noopener">Wolfgang Moroder</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:011_Passeig_del_Born_(Palma).jpg" target="_blank" rel="noopener">Enric</a> (CC BY-SA 4.0).</p>

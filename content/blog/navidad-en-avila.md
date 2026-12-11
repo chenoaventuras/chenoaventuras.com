@@ -87,6 +87,9 @@ Te dejo los horarios de cada cosa y cómo combinarlo con la muralla iluminada �
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/palacio-real-la-granja.html">Palacio Real de La Granja</a>, <a href="/blog/alcazar-de-segovia.html">Alcázar de Segovia</a> y <a href="/blog/castillo-de-coca.html">Castillo de Coca (Segovia)</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del programa de las Fiestas de Navidad 2026 del Ayuntamiento de Ávila, publicado por Ávilared. Fechas y horarios pueden cambiar: consúltalos en la web municipal. Las fotos son las de la guía de qué ver en Ávila (con sus créditos en ese post).</p>

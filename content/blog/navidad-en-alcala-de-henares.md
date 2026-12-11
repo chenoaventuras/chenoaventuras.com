@@ -84,6 +84,9 @@ Te dejo fechas, horarios y qué ver 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/parque-europa-torrejon.html">Parque Europa de Torrejón de Ardoz</a>, <a href="/blog/palacio-real-de-madrid.html">Palacio Real de Madrid</a> y <a href="/blog/nieve-cerca-de-madrid.html">Dónde ver nieve cerca de Madrid</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del Ayuntamiento de Alcalá de Henares (24 de noviembre de 2026). El programa puede cambiar: consúltalo en fiestasytradiciones.ayto-alcaladehenares.es. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Alcal%C3%A1_de_Henares_-_Plaza_de_Cervantes_01.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Universidad_de_Alcal%C3%A1_de_Henares._Fachada.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Soportales_en_la_calle_Mayor_de_Alcal%C3%A1_de_Henares_(19-07-2003)_vista_nocturna.jpg" target="_blank" rel="noopener">Pavlemadrid commons</a> (CC BY-SA 3.0)</p>

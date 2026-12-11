@@ -90,6 +90,9 @@ Te cuento las fechas, los horarios y lo que hay hasta Reyes 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/toledo-que-ver.html">Toledo</a>, <a href="/blog/illan-de-vacas.html">Illán de Vacas</a> y <a href="/blog/consuegra-molinos.html">Molinos de Consuegra</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Programa de Navidad 2026-2027 del Ayuntamiento de Toledo, recogido por <a href="https://tutoledo.com/toledo-presenta-su-programa-de-navidad-2026-2027-con-mas-iluminacion-y-actividades-en-todos-los-barrios/" target="_blank" rel="noopener">Tu Toledo</a> (27 de noviembre de 2026), <a href="https://www.clm24.es/provincias/toledo/toledo-da-bienvenida-navidad-encendido-luces/20261129103635486163.html" target="_blank" rel="noopener">CLM24</a> (29 de noviembre) y <a href="https://www.leyendasdetoledo.com/programa-de-navidad-2026-2027-en-toledo/" target="_blank" rel="noopener">Leyendas de Toledo</a> (28 de noviembre, programa provisional). Fotos de Wikimedia Commons de Navidades anteriores: <a href="https://commons.wikimedia.org/wiki/File:Catedral_de_Toledo-Navidad.jpg" target="_blank" rel="noopener">Balbo</a> (CC BY-SA 3.0) · Angel Sotomayor Rodríguez (CC BY 2.0): <a href="https://commons.wikimedia.org/wiki/File:Navidad_en_Toledo,_diciembre_2013_02.jpg" target="_blank" rel="noopener">1</a>, <a href="https://commons.wikimedia.org/wiki/File:Navidad_en_Toledo,_diciembre_2013_03.jpg" target="_blank" rel="noopener">2</a>, <a href="https://commons.wikimedia.org/wiki/File:Navidad_en_Toledo_(diciembre_2013).jpg" target="_blank" rel="noopener">3</a>.</p>

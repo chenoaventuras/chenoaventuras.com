@@ -89,6 +89,9 @@ Te dejo horarios del mercado, qué ver con la Navidad en Segovia y cómo combina
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/parque-mudejar-olmedo.html">Parque Temático del Mudéjar de Olmedo</a>, <a href="/blog/palacio-real-la-granja.html">Palacio Real de La Granja</a> y <a href="/blog/alcazar-de-segovia.html">Alcázar de Segovia</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Encendido y alumbrado según ABC (4 de diciembre de 2026); mercado y horarios según la Federación Empresarial Segoviana (30 de noviembre de 2026). Los horarios pueden cambiar: consúltalos en la web del Ayuntamiento. Las fotos son las de las guías del Acueducto y el Alcázar de Segovia (con sus créditos en esos posts).</p>

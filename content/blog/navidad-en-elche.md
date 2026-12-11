@@ -92,6 +92,9 @@ Te dejo lo más importante con las fechas oficiales 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/isla-de-tabarca.html">Isla de Tabarca</a>, <a href="/blog/laguna-rosa-torrevieja.html">Laguna Rosa de Torrevieja</a> y <a href="/blog/guadalest-que-ver.html">Guadalest</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de la presentación del programa por el Ayuntamiento de Elche (27 de noviembre de 2026) y de navidadenelche.es. Puede haber cambios. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Santa_Mar%C3%ADa,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_10.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Palmeral,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_23.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Santa_Mar%C3%ADa,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_03.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0)</p>

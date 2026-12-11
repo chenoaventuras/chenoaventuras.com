@@ -92,6 +92,9 @@ Te dejo el programa del Ayuntamiento, día a día 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/parque-europa-torrejon.html">Parque Europa de Torrejón de Ardoz</a>, <a href="/blog/palacio-real-de-madrid.html">Palacio Real de Madrid</a> y <a href="/blog/museo-del-prado.html">Museo del Prado</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del programa publicado por el Ayuntamiento de Aranjuez el 4 de diciembre de 2026. Puede haber cambios: consúltalo en aranjuez.es. Fotos de Wikimedia Commons; créditos en <a href="/blog/aranjuez-que-ver.html">qué ver en Aranjuez</a>.</p>

@@ -82,6 +82,9 @@ Te dejo fechas, horarios y qué ver 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/vilafames-que-ver.html">Vilafamés</a>, <a href="/blog/bioparc-valencia.html">Bioparc Valencia</a> y <a href="/blog/desierto-de-las-palmas.html">Desierto de las Palmas</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del Ayuntamiento de Castellón publicados por El Periódic (26 de noviembre y 1 de diciembre de 2026). Fechas y horarios pueden cambiar: consúltalos en la web municipal. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Plazamayorcastell%C3%B3n.jpg" target="_blank" rel="noopener">jtoledo</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:El_Fadr%C3%AD_con_la_Catedral_de_Castell%C3%B3n.jpg" target="_blank" rel="noopener">JUGLOAN</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Fadr%C3%AD_i_cocatedral_de_santa_Maria_de_Castell%C3%B3.JPG" target="_blank" rel="noopener">Joanbanjo</a> (CC BY-SA 3.0)</p>

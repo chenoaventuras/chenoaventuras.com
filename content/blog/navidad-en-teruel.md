@@ -73,6 +73,9 @@ Te cuento qué hay, qué ver y cómo combinar Navidad y patrimonio 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/albarracin-que-ver.html">Albarracín</a>, <a href="/blog/amantes-de-teruel.html">Los Amantes de Teruel</a> y <a href="/blog/rubielos-de-mora.html">Rubielos de Mora</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de COPE Teruel (30 de noviembre de 2026), Aragón Digital y Onda Aragonesa. Fechas y horarios pueden cambiar: consúltalos en la web del Ayuntamiento. Las fotos son las de la guía de qué ver en Teruel (con sus créditos en ese post).</p>

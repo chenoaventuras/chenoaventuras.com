@@ -70,6 +70,9 @@ Te cuento los horarios, cuántas luces hay y qué ver 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/alcala-del-jucar.html">Alcalá del Júcar</a>, <a href="/blog/chinchilla-de-montearagon.html">Chinchilla de Montearagón</a> y <a href="/blog/ayna-que-ver.html">Aýna</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de El Digital de Albacete (22 y 26 de noviembre de 2026) y del Ayuntamiento. Fechas y horarios pueden cambiar: consúltalos en la web municipal. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Albacete._Plaza_del_Altozano_1.jpg" target="_blank" rel="noopener">Enrique Íñiguez Rodríguez (Qoan)</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Albacete._Plaza_del_Altozano_6.jpg" target="_blank" rel="noopener">Enrique Íñiguez Rodríguez (Qoan)</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Catedral_de_San_Juan_de_Albacete_(Albacete)_-_Fachada_Principal.jpg" target="_blank" rel="noopener">JnCrlsMG</a> (CC BY-SA 4.0)</p>

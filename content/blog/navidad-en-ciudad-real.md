@@ -72,6 +72,9 @@ Te dejo horarios y qué ver en la ciudad 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/consuegra-molinos.html">Molinos de Consuegra</a>, <a href="/blog/tablas-de-daimiel.html">Tablas de Daimiel</a> y <a href="/blog/almagro-que-ver.html">Almagro</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del programa municipal de Navidad 2026-2027 del Ayuntamiento de Ciudad Real, publicado por Lanza Digital (25 de noviembre de 2026). Fechas y horarios pueden cambiar: consúltalos en la web municipal. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Plaza_Mayor,_Ciudad_Real_-_noche.jpg" target="_blank" rel="noopener">Sergei Gussev</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad_Real_-_Plaza_Mayor_01.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Puerta_de_Toledo,_Ciudad_Real,_Espa%C3%B1a,_2021-12-18,_DD_02.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0)</p>

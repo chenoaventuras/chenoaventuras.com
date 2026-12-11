@@ -87,6 +87,9 @@ Te lo cuento por fechas 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>, <a href="/blog/parque-europa-torrejon.html">Parque Europa de Torrejón de Ardoz</a> y <a href="/blog/palacio-real-de-madrid.html">Palacio Real de Madrid</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del programa municipal publicado por el Ayuntamiento de Fuenlabrada (noviembre de 2026). Puede haber cambios: consúltalo en ayto-fuenlabrada.es. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Fuenlabrada_-_Plaza_de_la_Constituci%C3%B3n_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Fuenlabrada_-_Plaza_de_la_Constituci%C3%B3n_2.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0)</p>

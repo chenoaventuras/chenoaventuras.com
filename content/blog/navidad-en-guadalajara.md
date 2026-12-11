@@ -80,6 +80,9 @@ Te cuento fechas, qué ver y cómo es la Cabalgata 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/brihuega-lavanda.html">Campos de lavanda de Brihuega</a>, <a href="/blog/pastrana-que-ver.html">Pastrana</a> y <a href="/blog/ruta-de-las-caras-buendia.html">Ruta de las Caras</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del Ayuntamiento de Guadalajara publicados por COPE Guadalajara (2 de diciembre de 2026) y la prensa local. Fechas y horarios pueden cambiar: consúltalos en la web municipal. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Palacio_del_Infantado,_Guadalajara._Fachada_principal.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Palacio_del_Infantado,_Guadalajara._Fachada.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Palacio_del_Infantado,_Guadalajara._Zagu%C3%A1n.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0)</p>

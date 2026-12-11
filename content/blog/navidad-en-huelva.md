@@ -83,6 +83,9 @@ Te cuento qué hay, los horarios de cada cosa y cómo combinarlo con la ruta col
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/rio-tinto.html">Río Tinto</a>, <a href="/blog/el-rocio-donana.html">El Rocío y Doñana</a> y <a href="/blog/lugares-colombinos-huelva.html">Lugares Colombinos de Huelva</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de Huelva Hoy (26 de noviembre de 2026) y de Diario de Huelva. Fechas y horarios pueden cambiar: consúltalos en navidad.huelva.es. Las fotos son las de la guía de los Lugares Colombinos de Huelva (con sus créditos en ese post).</p>

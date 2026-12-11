@@ -84,6 +84,9 @@ Te dejo lo más importante del programa oficial 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>, <a href="/blog/parque-europa-torrejon.html">Parque Europa de Torrejón de Ardoz</a> y <a href="/blog/palacio-real-de-madrid.html">Palacio Real de Madrid</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de la programación del Ayuntamiento de San Sebastián de los Reyes publicada el 30 de noviembre de 2026 en La Plaza de Sanse. Puede haber cambios. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:San_Sebasti%C3%A1n_de_los_Reyes_-_Iglesia_de_San_Sebasti%C3%A1n_16.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Plaza_de_sanse_2.jpg" target="_blank" rel="noopener">Jesusmgmarin</a> (CC BY-SA 3.0)</p>

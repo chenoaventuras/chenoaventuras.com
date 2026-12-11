@@ -80,6 +80,9 @@ Te cuento el programa del encendido y todo lo que hay hasta Reyes 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/orbaneja-del-castillo.html">Orbaneja del Castillo</a>, <a href="/blog/catedral-de-burgos.html">Catedral de Burgos</a> y <a href="/blog/covarrubias-que-ver.html">Covarrubias</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Programa de Navidad del Ayuntamiento de Burgos según <a href="https://www.elcorreodeburgos.com/burgos/261127/247418/navidad-burgos-2026-programa-fechas-horarios-todas-novedades.html" target="_blank" rel="noopener">El Correo de Burgos</a> y <a href="https://www.burgosconecta.es/burgos/ayuntamiento/luz-sonido-angeles-once-metros-burgos-cuenta-20261127122522-nt.html" target="_blank" rel="noopener">Burgosconecta</a> (27 de noviembre de 2026). El pliego de la iluminación hablaba de pases de los ángeles a las 18:30, 19:30 y 20:30; tomamos el horario más reciente de la presentación. Fotos de Wikimedia Commons de Navidades anteriores: <a href="https://commons.wikimedia.org/wiki/File:Burgos_-_Plaza_Mayor,_Navidad_2025_(28_diciembre)_01.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Navidad_en_Burgos_(noviembre_2012).jpg" target="_blank" rel="noopener">César</a> (CC BY-SA 2.0).</p>

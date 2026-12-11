@@ -74,6 +74,9 @@ Te cuento el programa y lo que hay hasta Reyes 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/san-millan-de-la-cogolla.html">San Millán de la Cogolla</a>, <a href="/blog/ezcaray-que-ver.html">Ezcaray</a> y <a href="/blog/logrono-que-ver.html">Logroño</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Encendido según la <a href="https://logrono.es/" target="_blank" rel="noopener">web del Ayuntamiento de Logroño</a>; luces y árbol según <a href="https://www.cope.es/emisoras/la-rioja/la-rioja-provincia/logrono/noticias/logrono-enciende-navidad-1-2-millones-luces-arbol-gigante-convierte-atraccion-subirnos-20261128_3482004.html" target="_blank" rel="noopener">COPE La Rioja</a> (28 de noviembre de 2026); horarios, precios y agenda según <a href="https://www.elbalcondemateo.es/navidad-logrono-2026-atracciones-actividades-luces/" target="_blank" rel="noopener">El Balcón de Mateo</a> (23 de noviembre). Fotos de Wikimedia Commons de Navidades anteriores: <a href="https://commons.wikimedia.org/wiki/File:Arbol_de_navidad_en_la_Concatedral_de_Santa_Mar%C3%ADa_de_la_Redonda_2.jpg" target="_blank" rel="noopener">Artistosteles</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Logro%C3%B1o_Christmas_Light.jpg" target="_blank" rel="noopener">Artistosteles</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Nacimiento_en_Logro%C3%B1o_(diciembre_2009).jpg" target="_blank" rel="noopener">tunguska</a> (CC BY 2.0).</p>

@@ -73,6 +73,9 @@ Te cuento fechas, qué ver y cómo combinarlo con las Casas Colgadas 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/ciudad-encantada-cuenca.html">Ciudad Encantada de Cuenca</a> y <a href="/blog/ruta-de-las-caras-buendia.html">Ruta de las Caras</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del Ayuntamiento de Cuenca publicados por Cuenca News (4 de diciembre de 2026). Fechas y horarios pueden cambiar: consúltalos en la web municipal. Las fotos son las de la guía de Cuenca (con sus créditos en ese post).</p>

@@ -86,6 +86,9 @@ Te cuento fechas y horarios 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/cadiz-que-ver.html">Cádiz</a> y <a href="/blog/faro-de-chipiona.html">Faro de Chipiona</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Programa del Ayuntamiento de Cádiz según <a href="https://www.lavozdelsur.es/ediciones/cadiz/consulta-toda-la-programacion-de-la-navidad-2026-en-cadiz-fechas-del-alumbrado-pista-de-hielo-y-mas-de-100-actividades.html" target="_blank" rel="noopener">La Voz del Sur</a> (18 de noviembre de 2026) y <a href="https://www.laguiago.com/andalucia/cadiz/navidad-cadiz-2026-encendido-pista-hielo-belenes-cabalgata/" target="_blank" rel="noopener">La Guía Go!</a> (19 de noviembre); horario del alumbrado y encendido según <a href="https://www.teleprensa.com/andalucia/cadiz/cadiz-inaugura-navidad-viernes-encendido-alumbrado-producido-riki-rivera/202611261552182568637.html" target="_blank" rel="noopener">Teleprensa</a> (26 de noviembre). Fotos de Wikimedia Commons de la Navidad de 2023: El Pantera (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:C%C3%A1diz-IMG_20231125_201322.jpg" target="_blank" rel="noopener">1</a>, <a href="https://commons.wikimedia.org/wiki/File:C%C3%A1diz-IMG_20231125_201334.jpg" target="_blank" rel="noopener">2</a>, <a href="https://commons.wikimedia.org/wiki/File:C%C3%A1diz-IMG_20231125_143954.jpg" target="_blank" rel="noopener">3</a>.</p>

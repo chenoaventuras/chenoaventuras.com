@@ -75,6 +75,9 @@ Te cuento qué hay, fechas y cómo combinarlo con la muralla 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/betanzos-que-ver.html">Betanzos</a>, <a href="/blog/lugo-que-ver.html">Lugo</a> y <a href="/blog/mondonedo-que-ver.html">Mondoñedo</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del Concello de Lugo publicados por Aquí Lugo (24 de noviembre de 2026) y El Progreso. Fechas y horarios pueden cambiar: consúltalos en la web del Concello. Las fotos son las de la guía de qué ver en Lugo (con sus créditos en ese post).</p>

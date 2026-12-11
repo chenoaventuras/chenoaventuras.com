@@ -85,6 +85,9 @@ Te dejo las fechas, los horarios de los mercados y qué ver sin perderte la cate
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/betanzos-que-ver.html">Betanzos</a>, <a href="/blog/combarro-que-ver.html">Combarro</a> y <a href="/blog/cabo-fisterra.html">Cabo de Fisterra</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de la crónica de <a href="https://www.elespanol.com/quincemil/vivir/20261129/navidad-santiago-compostela-mercados-luces-san-silvestre/1003744473079_0.html" target="_blank" rel="noopener">Quincemil (El Español)</a> del 29 de noviembre de 2026 y de El Correo Gallego (1 de diciembre de 2026). Los horarios pueden cambiar: consúltalos en la web del Concello. Las fotos son las de la guía de qué ver en Santiago (con sus créditos en ese post).</p>

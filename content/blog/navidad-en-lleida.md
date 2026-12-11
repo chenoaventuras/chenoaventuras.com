@@ -84,6 +84,9 @@ Te cuento qué hay, fechas y qué ver en la ciudad de la Seu Vella 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/poblet-que-ver.html">Monasterio de Poblet</a> y <a href="/blog/montblanc-que-ver.html">Montblanc</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del Ajuntament de Lleida (La Paeria) publicados por Lleida Diari (26 de noviembre de 2026) y Segre (4 de diciembre de 2026). Fechas y horarios pueden cambiar: consúltalos en la web municipal. Las fotos son las de la guía de qué ver en Lleida (con sus créditos en ese post).</p>

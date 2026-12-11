@@ -82,6 +82,9 @@ Te dejo horarios, qué ver y cómo combinarlo con Vegueta y Triana 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a>, <a href="/blog/roque-nublo.html">Roque Nublo</a> y <a href="/blog/las-palmas-vegueta.html">Las Palmas de Gran Canaria</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del programa de Navidad 2026 del Ayuntamiento de Las Palmas de Gran Canaria publicado por Canarias7 (20 de noviembre de 2026). Fechas y horarios pueden cambiar: consúltalos en la web municipal. Las fotos son las de la guía de Vegueta y Las Palmas (con sus créditos en ese post).</p>

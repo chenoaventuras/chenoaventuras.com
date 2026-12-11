@@ -87,6 +87,9 @@ Te cuento fechas, horarios y qué ver en la ciudad 👇
 <!--te-puede-interesar-->
 <div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/laguna-negra-de-urbion.html">la Laguna Negra de Urbión</a></div>
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/numancia.html">Numancia (Soria)</a>, <a href="/blog/soria-que-ver.html">Soria en un día</a> y <a href="/blog/monte-de-las-animas-soria.html">El Monte de las Ánimas</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de SoriaNoticias (30 de noviembre y 3 de diciembre de 2026) y Desde Soria. Fechas y horarios pueden cambiar: consúltalos en la web del Ayuntamiento. Las fotos son las de la guía de qué ver en Soria (con sus créditos en ese post).</p>

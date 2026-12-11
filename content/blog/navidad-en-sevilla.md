@@ -98,6 +98,9 @@ Te cuento las fechas oficiales de 2026, los horarios y qué no perderte 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/plaza-de-espana-sevilla.html">Plaza de España de Sevilla</a>, <a href="/blog/rio-tinto.html">Río Tinto</a> y <a href="/blog/sevilla-que-ver.html">Sevilla en 2 días</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en noviembre de 2026 en la web del Ayuntamiento de Sevilla (sección Navidad 2026); la Feria del Belén, en prensa local. Las fechas y horarios pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons, de <a href="https://commons.wikimedia.org/wiki/User:CarlosVdeHabsburgo" target="_blank" rel="noopener">CarlosVdeHabsburgo</a> (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Plaza_de_San_Francisco_Navidad_03.jpg" target="_blank" rel="noopener">1</a> · <a href="https://commons.wikimedia.org/wiki/File:Av_Constituci%C3%B3n_Navidad.jpg" target="_blank" rel="noopener">2</a> · <a href="https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Sevilla_Navidad.jpg" target="_blank" rel="noopener">3</a> · <a href="https://commons.wikimedia.org/wiki/File:XXIV_Feria_del_Bel%C3%A9n_Sevilla_02.jpg" target="_blank" rel="noopener">4</a> · <a href="https://commons.wikimedia.org/wiki/File:Feria_del_Bel%C3%A9n_2019.jpg" target="_blank" rel="noopener">5</a> · <a href="https://commons.wikimedia.org/wiki/File:Avenida_en_Navidad.jpg" target="_blank" rel="noopener">6</a>.</p>

@@ -83,6 +83,9 @@ Te cuento las fechas del programa oficial y qué no perderte 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/mezquita-de-cordoba.html">Mezquita de Córdoba</a>, <a href="/blog/medina-azahara.html">Medina Azahara</a> y <a href="/blog/castillo-almodovar-del-rio.html">Castillo de Almodóvar del Río</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Programa presentado por el Ayuntamiento de Córdoba el 23 de noviembre de 2026 (nota recogida por Europa Press y Cordópolis). Los horarios de cada pase pueden cambiar: consúltalos en <a href="https://www.cordoba.es/" target="_blank" rel="noopener">cordoba.es</a>. Fotos de Wikimedia Commons de Navidades anteriores: <a href="https://commons.wikimedia.org/wiki/File:Christmas_in_Cordoba.jpg" target="_blank" rel="noopener">Edmundo Sáez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Nadal_2024_a_la_Plaza_de_las_Tendillas,_C%C3%B3rdoba,_Spain.jpg" target="_blank" rel="noopener">Pitxiquin</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Decoraci%C3%B3_de_C%C3%B3rdoba_es_Navidad_2024.jpg" target="_blank" rel="noopener">Pitxiquin</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cordoba_at_night.jpg" target="_blank" rel="noopener">jorcolma</a> (CC BY 2.0).</p>

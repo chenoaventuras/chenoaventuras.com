@@ -74,6 +74,9 @@ Te cuento qué ver, fechas y lo que aún falta por confirmar 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/isla-de-tabarca.html">Isla de Tabarca</a>, <a href="/blog/laguna-rosa-torrevieja.html">Laguna Rosa de Torrevieja</a> y <a href="/blog/guadalest-que-ver.html">Guadalest</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Encendido, luces y árbol según <a href="https://www.eldebate.com/espana/comunidad-valenciana/20261119/alicante-enciende-navidad-2026-este-viernes-25-millones-luces-led-130-calles-plazas_482829.html" target="_blank" rel="noopener">El Debate</a> y <a href="https://www.elperiodic.com/alicante/alicante-enciende-navidad-este-viernes-millones-luces-arbol-metros_1103509" target="_blank" rel="noopener">El Periòdic</a> (19 de noviembre de 2026). Belén, pista de hielo, mercados y Casita de San Nicolás según la guía de <a href="https://comiviajeros.com/alicante-en-navidad/" target="_blank" rel="noopener">Comiviajeros</a> (20 de noviembre): confírmalos en la web del Ayuntamiento antes de ir. Fotos de Wikimedia Commons de Navidades anteriores: <a href="https://commons.wikimedia.org/wiki/File:Bel%C3%A9n_Gigante_11.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Bel%C3%A9n_Gigante_04.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:La_luz_de_la_Navidad_(Alicante,enero_2016).jpg" target="_blank" rel="noopener">Jesús Alenda</a> (CC BY 2.0).</p>

@@ -89,6 +89,9 @@ Te dejo las fechas y los lugares 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/piramides-de-guimar.html">Pirámides de Güímar</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del programa municipal de Santa Cruz de Tenerife presentado en noviembre de 2026 (fiestasdesantacruz.com), recogido por Diario de Avisos y Canarias7. Puede haber cambios. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Santa_Cruz_-_Plaza_de_la_Candelaria.jpg" target="_blank" rel="noopener">Maesi64</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:At_Plaza_de_Espa%C3%B1a,_Santa_Cruz_de_Tenerife_2019_009.jpg" target="_blank" rel="noopener">Photograph by Mike Peel (www.mikepeel.net).</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Parque_Garc%C3%ADa_Sanabria,_Santa_Cruz_de_Tenerife,_Espa%C3%B1a,_2012-12-15,_DD_02.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0)</p>

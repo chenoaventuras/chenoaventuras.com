@@ -83,6 +83,9 @@ Te cuento qué hay, dónde y qué ver en el casco antiguo 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/jerez-de-los-caballeros.html">Jerez de los Caballeros</a>, <a href="/blog/merida-que-ver.html">Mérida</a> y <a href="/blog/olivenza-que-ver.html">Olivenza</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de La Portada de Extremadura (27 de noviembre de 2026) y de COPE Badajoz. Fechas y horarios pueden cambiar: consúltalos en la web del Ayuntamiento. Las fotos son las de la guía de qué ver en Badajoz (con sus créditos en ese post).</p>

@@ -90,6 +90,9 @@ Te cuento las fechas, lo nuevo de 2026 y qué ver en la ciudad 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/uruena-que-ver.html">Urueña</a>, <a href="/blog/palencia-que-ver.html">Palencia</a> y <a href="/blog/penafiel-que-ver.html">Peñafiel</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del Ayuntamiento de Palencia publicados por COPE Palencia (30 de noviembre de 2026). Fechas y horarios pueden cambiar: consúltalos en la web del Ayuntamiento. Las fotos son las de la guía de qué ver en Palencia (con sus créditos en ese post).</p>

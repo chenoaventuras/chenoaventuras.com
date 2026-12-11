@@ -96,6 +96,9 @@ Te cuento las fechas oficiales de 2026, los horarios y qué ver 👇
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/belchite-pueblo-viejo.html">Pueblo Viejo de Belchite</a> y <a href="/blog/zaragoza-que-ver.html">Zaragoza</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en noviembre de 2026 en la web del Ayuntamiento de Zaragoza (portal de Navidad y nota de prensa del 19 de noviembre). Las fechas y horarios pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Zaragoza_-_Mercadillo_de_Navidad.jpg" target="_blank" rel="noopener">Ecelan</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Zaragoza_en_Navidad.jpeg" target="_blank" rel="noopener">Robot8A</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Zaragoza_-_Plaza_del_Pilar_-_Bel%C3%A9n_navide%C3%B1o.jpg" target="_blank" rel="noopener">Ecelan</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Zaragoza_-_Puente_de_Piedra_-_Iluminaci%C3%B3n_Navidad_2025.jpg" target="_blank" rel="noopener">Ecelan</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Basilica_del_Pilar_de_noche.jpg" target="_blank" rel="noopener">Robles Aurora</a> (CC BY-SA 3.0 es).</p>

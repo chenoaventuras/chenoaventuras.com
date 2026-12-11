@@ -89,6 +89,9 @@ Te cuento qué hay, dónde está cada cosa y cómo combinarlo con lo mejor de la
 
 <!--faq-->
 
+<!--despues-de-navidad-->
+<div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/betanzos-que-ver.html">Betanzos</a>, <a href="/blog/torre-de-hercules.html">Torre de Hércules</a> y <a href="/blog/san-andres-de-teixido.html">San Andrés de Teixido</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos del programa oficial «Nadal 2026» del <a href="https://www.coruna.gal/web/gl/actualidade/nadal-2026" target="_blank" rel="noopener">Concello da Coruña</a> (consultado el 6 de diciembre de 2026) y de vivirEdiciones (4 de diciembre de 2026). Fechas y horarios pueden cambiar: consúltalos en la web oficial. Las fotos son las de la guía de qué ver en A Coruña (con sus créditos en ese post).</p>
