@@ -42,6 +42,8 @@ Un pueblo colgado sobre el mar, con calles empinadas, casas que bajan hasta el p
 
 Te cuento qué ver, de qué es famoso y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Lastres</strong> (Colunga, Asturias) es Pueblo Ejemplar de Asturias (2010) y uno de Los Pueblos Más Bonitos de España desde 2014; aquí se rodó la serie <em>Doctor Mateo</em>. Tiene muchas cuestas: lleva calzado cómodo, y en temporada alta el aparcamiento se llena, así que llega pronto.</div>
+
 <div class="article__callout"><strong>Cómo llegar, en corto:</strong> Lastres está a 7 km de Colunga, 40 km de Gijón y 60 km de Oviedo: se llega por la A-8 hasta Colunga. Sin coche, hay autobuses desde Oviedo y Gijón.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

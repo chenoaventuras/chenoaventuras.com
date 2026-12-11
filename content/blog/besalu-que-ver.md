@@ -54,6 +54,8 @@ Un puente de piedra en zigzag con una torre fortificada en medio, un río tranqu
 
 Te cuento qué ver y cómo combinarlo con la zona volcánica de la Garrotxa 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Besalú</strong> (La Garrotxa, Girona) está a unos 30 minutos de Girona y hora y media de Barcelona. Con medio día ves el pueblo; pasear y cruzar su puente románico es gratis. Combínalo con Castellfollit de la Roca u Olot para hacer un día completo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente románico</span></div><div><b>🕍</b><span>Baño judío</span></div><div><b>🏘️</b><span>Calles medievales</span></div><div><b>🏞️</b><span>Río Fluvià</span></div><div><b>🎪</b><span>Fiestas</span></div></div>
 

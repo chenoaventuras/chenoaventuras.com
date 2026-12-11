@@ -50,6 +50,8 @@ Una playa de arena fina, con olas y agua salada… en mitad de un prado verde, s
 
 El truco está en la marea. Te cuento cuándo ir para verla con agua 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Gulpiyuri</strong> (Llanes, Asturias) es una playa sin salida al mar, a unos 100 m de la costa; el agua entra por túneles de caliza con la <strong>marea alta</strong>. Con marea baja se queda casi sin agua, así que mira la tabla de mareas. Es gratis y se llega andando en unos 10 minutos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Playa sin mar</span></div><div><b>🌿</b><span>Prado</span></div><div><b>🌊</b><span>Marea alta</span></div><div><b>🌍</b><span>Monumento natural</span></div><div><b>🏘️</b><span>Llanes</span></div></div>
 

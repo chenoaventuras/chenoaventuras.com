@@ -51,6 +51,8 @@ Montañas de caliza cubiertas de pinos, ríos de agua transparente que se despe�
 
 Te cuento qué ver en el pueblo de Cazorla, las rutas imprescindibles, los pueblos de la sierra y consejos para organizar un fin de semana 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Sierra de Cazorla</strong> está en el este de Jaén, a unos 100 km de la capital, y Cazorla es la puerta de entrada. Es el mayor parque natural de España (más de 200.000 hectáreas, declarado en 1986). Entrar al parque y hacer sus rutas es gratis; algunos monumentos y visitas guiadas se pagan. Cuenta un fin de semana como mínimo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Nacimiento del Guadalquivir</span></div><div><b>🏰</b><span>Castillo de la Yedra</span></div><div><b>⛪</b><span>Ruinas de Santa María</span></div><div><b>💦</b><span>Cerrada del Utrero</span></div><div><b>🏘️</b><span>La Iruela</span></div></div>
 
