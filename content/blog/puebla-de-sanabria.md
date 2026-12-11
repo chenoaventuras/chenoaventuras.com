@@ -54,6 +54,8 @@ Un lago de origen glaciar enorme, rodeado de montañas que en invierno se cubren
 
 Te cuento qué ver, dónde bañarte y qué rutas hacer 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Lago de Sanabria</strong> está a unos 15 km de <strong>Puebla de Sanabria</strong>, en el noroeste de Zamora. Es el mayor lago de origen glaciar de la península. En verano puedes bañarte en playas con servicios como Los Enanos, Custa Llago o Viquiella (el agua es fría, pero muy limpia). Con un día ves el lago y el pueblo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Lago de Sanabria</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🛶</b><span>Actividades</span></div><div><b>📖</b><span>Leyenda de Valverde</span></div></div>
 

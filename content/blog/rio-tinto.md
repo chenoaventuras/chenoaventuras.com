@@ -58,6 +58,8 @@ Agua roja como el vino, orillas naranjas y ocres, y ni un pez. El **Río Tinto**
 
 Te cuento por qué es así y cómo verlo de cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Río Tinto</strong> (Huelva) es rojo porque atraviesa una zona minera con minerales de hierro que lo vuelven muy ácido; la NASA lo ha estudiado como modelo de Marte. <strong>Ver el río es gratis</strong>; el tren minero, el museo y las minas del Parque Minero de Riotinto son de pago. Para el parque, cuenta un día entero.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔴</b><span>Río rojo</span></div><div><b>🚂</b><span>Tren minero</span></div><div><b>⛏️</b><span>Corta Atalaya</span></div><div><b>🪐</b><span>Aspecto de Marte</span></div><div><b>⚽</b><span>Cuna del fútbol</span></div></div>
 

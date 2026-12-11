@@ -34,6 +34,8 @@ Murallas almenadas, torres, un puente levadizo y la cruz templaria por todas par
 
 Además, Ponferrada es la puerta de entrada a **Las Médulas**, otro de los paisajes más increíbles de España 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Castillo de los Templarios de Ponferrada</strong> (León) cuesta unos 6 € la entrada general y <strong>cierra los lunes</strong>. Se ve en 1-2 horas; con Las Médulas, un día completo. Fernando II de León cedió Ponferrada al Temple a finales del siglo XII para proteger a los peregrinos del Camino.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo templario</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>⛪</b><span>Basílica de la Encina</span></div><div><b>🌙</b><span>Noche Templaria</span></div><div><b>⛏️</b><span>Las Médulas</span></div></div>
 

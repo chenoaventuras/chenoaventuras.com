@@ -58,6 +58,8 @@ En **Tenerife** hay **pirámides**. Seis, de piedra volcánica negra y con escal
 
 Te cuento el misterio y cómo visitarlas 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Pirámides de Güímar</strong> son seis, están en el sureste de Tenerife (a unos 25 km de Santa Cruz) y forman parte de un parque etnográfico <strong>de pago</strong> (mira tarifas en su web). El parque se ve en unas 2 horas. Thor Heyerdahl las relacionó con culturas lejanas, pero los arqueólogos las explican como obra de agricultores del siglo XIX.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔺</b><span>Seis pirámides</span></div><div><b>🌅</b><span>Doble atardecer</span></div><div><b>🪜</b><span>Escalones</span></div><div><b>🕳️</b><span>Cueva Chacona</span></div><div><b>🧭</b><span>Misterio</span></div></div>
 

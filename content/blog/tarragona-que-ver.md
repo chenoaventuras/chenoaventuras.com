@@ -52,6 +52,8 @@ Un anfiteatro romano con gradas que miran directamente al Mediterráneo, un circ
 
 Te cuento qué ver, la entrada conjunta para los monumentos romanos, la tradición de «tocar ferro», el Pont del Diable y qué comer 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Tarragona</strong> está a unos 100 km al sur de Barcelona (1 hora en tren). Con un día ves la Tarraco romana y el casco antiguo; con dos, el Pont del Diable y la playa. Cada recinto romano cuesta unos 5 € y la entrada conjunta, unos 15 €.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏟️</b><span>Anfiteatro</span></div><div><b>🏛️</b><span>Circo y Pretorio</span></div><div><b>🌉</b><span>Pont del Diable</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🌊</b><span>Mar</span></div></div>
 
