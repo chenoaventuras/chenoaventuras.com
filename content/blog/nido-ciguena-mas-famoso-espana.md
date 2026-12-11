@@ -38,6 +38,8 @@ guiaTitulo: 'Guía Burgos en PDF'
 ---
 Hay nidos de cigüeña por toda España, pero solo uno al que ya llaman la **«Torre de Pisa» de los nidos**. Está en **Burgos**, pesa cerca de **una tonelada** y lleva temporada tras temporada desafiando la gravedad.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El nido de cigüeña más famoso de España está en <strong>Burgos</strong>: pesa cerca de <strong>una tonelada</strong>, mide unos <strong>2 metros</strong> de alto y lo llaman la «Torre de Pisa» de los nidos por su inclinación.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪹</b><span>Nido de cigüeña</span></div><div><b>⚖️</b><span>Casi una tonelada</span></div><div><b>📏</b><span>Dos metros</span></div><div><b>📐</b><span>Inclinación</span></div><div><b>🏗️</b><span>Refuerzos</span></div></div>
 

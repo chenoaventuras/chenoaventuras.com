@@ -38,6 +38,8 @@ Una villa del **Camino de Santiago** con un monasterio plateresco, una iglesia r
 
 Te cuento qué ver, la leyenda y cómo organizarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Carrión de los Condes</strong> (Palencia) se ve en <strong>medio día</strong>. San Zoilo cuesta <strong>2,50 €</strong> según las webs oficiales, pero los horarios cambian por temporada (en invierno puede estar cerrado): llama al 979 88 09 02. Santa María del Camino es gratuita. Está en el Camino Francés.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>San Zoilo</span></div><div><b>⛪</b><span>Santa María del Camino</span></div><div><b>🥾</b><span>Camino de Santiago</span></div><div><b>🏘️</b><span>Calles</span></div><div><b>🌳</b><span>Jardines</span></div></div>
 

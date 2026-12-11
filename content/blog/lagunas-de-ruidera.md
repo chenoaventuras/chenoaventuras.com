@@ -46,6 +46,8 @@ En mitad de la llanura manchega, de repente, aparece un rosario de **quince lagu
 
 Te cuento dónde bañarte, qué actividades hacer y qué rincones no te puedes perder 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> Las <strong>Lagunas de Ruidera</strong> son quince lagunas entre Ciudad Real y Albacete, a unas 2 h 30 min de Madrid. En verano el <strong>baño está permitido solo en zonas autorizadas</strong>: respeta la señalización. Se alquilan kayaks, paddle surf y barcas sin motor.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏊</b><span>Baño</span></div><div><b>🛶</b><span>Kayak</span></div><div><b>💧</b><span>Lagunas</span></div><div><b>🥾</b><span>Rutas</span></div><div><b>📖</b><span>El Quijote</span></div></div>
 

@@ -42,6 +42,8 @@ Una villa que se despliega sobre una colina, con **iglesias románicas**, un cas
 
 Te cuento qué ver y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Sepúlveda</strong> (Segovia) destaca por sus <strong>iglesias románicas</strong> (como San Salvador), su <strong>cordero asado</strong> en horno de leña (reserva en fin de semana) y por ser la puerta del Parque Natural de las <strong>Hoces del Duratón</strong>, a pocos minutos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Iglesias románicas</span></div><div><b>🐑</b><span>Cordero asado</span></div><div><b>🏞️</b><span>Hoces del Duratón</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🧗</b><span>Calles empinadas</span></div></div>
 

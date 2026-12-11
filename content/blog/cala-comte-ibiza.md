@@ -41,6 +41,8 @@ Agua tan transparente que los barcos parecen flotar en el aire, rocas doradas, p
 
 Te cuento cómo es, cómo llegar, cuándo ir para evitar el agobio y qué ver alrededor 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cala Comte</strong> está en el oeste de Ibiza, a unos 20 min de Sant Antoni, y es de los mejores sitios para el <strong>atardecer</strong>. En verano el <strong>aparcamiento se llena</strong>: llega pronto o ve en bus o barco.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Aguas turquesa</span></div><div><b>🏝️</b><span>Islotes</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🏘️</b><span>Calas pequeñas</span></div><div><b>⚠️</b><span>Ojo con el sol</span></div></div>
 

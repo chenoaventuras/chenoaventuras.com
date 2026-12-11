@@ -51,6 +51,8 @@ Aguas verdes y turquesas, pasarelas de madera entre los juncos y enormes paredes
 
 El pueblo de **Uña** apenas tiene un centenar de vecinos, pero su laguna es una de las más bonitas de Castilla-La Mancha. Te cuento qué ver, la ruta que no te puedes perder y todo lo práctico 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> La <strong>Laguna de Uña</strong> (Serranía de Cuenca) es <strong>gratis</strong> y de acceso libre todo el año. Está a unos <strong>35 km de Cuenca</strong> (40 min en coche) y a 15 min de la Ciudad Encantada. <strong>No se puede bañar</strong>: es refugio de fauna.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚶</b><span>Pasarelas de madera</span></div><div><b>🥾</b><span>Ruta del Escalerón</span></div><div><b>🦅</b><span>Buitres</span></div><div><b>💧</b><span>Laguna</span></div><div><b>🚫</b><span>Baño prohibido</span></div></div>
 

@@ -49,6 +49,8 @@ Si hay un pueblo que huele a vino, es **Haro**. Junto a la vieja estación de tr
 
 Te cuento qué ver, cómo visitar sus bodegas y alguna curiosidad que no conoce casi nadie 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Haro</strong> (La Rioja) está a unos 40 min de Logroño. Las bodegas del Barrio de la Estación hacen <strong>visitas con cata, con reserva en su web</strong> (sobre todo fines de semana). La <strong>Batalla del Vino</strong> es cada <strong>29 de junio</strong>, en los Riscos de Bilibio.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Bodegas</span></div><div><b>🚂</b><span>Barrio de la Estación</span></div><div><b>🎉</b><span>Batalla del Vino</span></div><div><b>⛪</b><span>Santo Tomás</span></div><div><b>🥂</b><span>Catas</span></div></div>
 
