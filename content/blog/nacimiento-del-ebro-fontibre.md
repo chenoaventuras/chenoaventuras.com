@@ -3,7 +3,7 @@ title: 'Nacimiento del Ebro: Fontibre, donde empieza el río más caudaloso de E
 seoTitle: 'Dónde nace el Ebro: Fontibre (Cantabria), cómo llegar y qué ver'
 seoDescription: 'El Ebro nace en La Fuentona de Fontibre, a pocos minutos de Reinosa (Cantabria). La visita es gratis y dura unos 30 minutos. Por qué el nacimiento real está un poco más arriba.'
 date: 2026-11-19T12:00:00.000Z
-updated: 2026-12-07
+updated: 2026-12-11
 lugar: 'Fontibre'
 provincia: 'Cantabria'
 lat: 43.0081
@@ -60,6 +60,15 @@ Te lo cuento 👇
 </ol>
 
 <div class="guide__legend"><h3>💧 ¿Nace de verdad aquí?</h3><p>La tradición dice que el Ebro nace en La Fuentona. Pero buena parte de su agua viene del río <strong>Híjar</strong>, que baja desde las montañas de <strong>Alto Campoo</strong>, se filtra bajo tierra y vuelve a salir aquí. Por eso hay quien dice que el «verdadero» nacimiento está más arriba. Fontibre sigue siendo el lugar simbólico.</p></div>
+
+<div class="guide__head"><span class="eyebrow">Más datos</span><h2>Qué hay alrededor del nacimiento</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Altitud:</strong> el manantial está a unos 880 m, en las afueras del pueblo y bien señalizado, según una guía turística.</li>
+<li><strong>Cómo se entra:</strong> hay un paseo sencillo desde el pueblo; empieza en una cancela con un cartel de «Nacimiento del río Ebro» y un camino de piedra lleva hasta las fuentes.</li>
+<li><strong>Monumento y zona de descanso:</strong> junto al nacimiento hay un área recreativa y un monumento alegórico al río, obra del escultor Jesús Otero.</li>
+<li><strong>Centro de visitantes:</strong> hay un Centro de Visitantes del Río Ebro junto al nacimiento; confirma si está abierto antes de ir.</li>
+<li><strong>Si quieres caminar más:</strong> desde Fontibre salen rutas hacia el hayedo de la Guariza (un bucle corto de unos 5,5 km hasta el refugio, según Komoot) y otra de unos 10 km por la ermita de los Cagigales y el hayedo.</li>
+</ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Nacimiento del Ebro</h2></div>
 <div class="guide__howto"><p>En coche, a <strong>pocos minutos de Reinosa</strong>. Desde Santander, alrededor de una hora por la A-67. Hay aparcamiento junto al nacimiento, a unos pasos de la poza.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=43.0081,-4.1803" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
