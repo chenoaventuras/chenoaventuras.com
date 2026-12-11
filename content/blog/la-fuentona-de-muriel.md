@@ -39,6 +39,8 @@ Una **poza de agua turquesa** escondida entre paredes de roca, de la que sale un
 
 Te cuento cómo llegar, qué vas a ver y cómo combinarlo con el Sabinar de Calatañazor 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>La Fuentona</strong> (Muriel de la Fuente, Soria): entrada <strong>libre y gratuita</strong>, ruta fácil de <strong>3,2 km ida y vuelta (1 h)</strong>. Es Monumento Natural desde 1998: <strong>prohibido bañarse</strong> y salir del camino. No hay fuentes: lleva agua.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Poza turquesa</span></div><div><b>🥾</b><span>Ruta fácil de 1 h</span></div><div><b>🌲</b><span>Bosque de sabinas</span></div><div><b>🦅</b><span>Buitres leonados</span></div><div><b>🏘️</b><span>Junto a Calatañazor</span></div></div>
 

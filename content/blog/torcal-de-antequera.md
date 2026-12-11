@@ -46,6 +46,8 @@ Rocas que parecen tornillos, setas o pilas de platos gigantes, a más de 1.200 m
 
 Te cuento las rutas, cómo llegar (ojo con el coche los fines de semana) y qué llevar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>El Torcal de Antequera</strong>: entrada <strong>gratis</strong> (la lanzadera cuesta 3 €). Centro de visitantes todos los días de 9:30 a 17:00. Fines de semana, festivos y puentes de otoño a primavera, si se llena el parking de arriba <strong>se corta el acceso</strong>: sube temprano o después de las 14:30. Lleva botas, agua y abrigo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Rocas kársticas</span></div><div><b>🥾</b><span>3 rutas gratis</span></div><div><b>🐐</b><span>Cabras montesas</span></div><div><b>🚌</b><span>Lanzadera</span></div><div><b>🔭</b><span>Observatorio</span></div></div>
 

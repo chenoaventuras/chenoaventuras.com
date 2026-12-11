@@ -40,6 +40,8 @@ La gran roca de los Picos de Europa: una **torre de caliza de 2.519 metros** que
 
 Te cuento su historia, cómo verlo y qué rutas hay 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Naranjo de Bulnes</strong> (Picu Urriellu) mide <strong>2.519 m</strong> y se ascendió por primera vez el 5 de agosto de 1904. El refugio de Urriellu está a 1.960 m. Desde Sotres se llega a la Vega de Urriellu; al collado de Pandébano se va desde Bulnes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛰️</b><span>2.519 metros</span></div><div><b>🧗</b><span>Primera ascensión</span></div><div><b>🏠</b><span>Refugio</span></div><div><b>🥾</b><span>Cómo verlo</span></div><div><b>📸</b><span>Mirador</span></div></div>
 

@@ -34,6 +34,8 @@ Un puerto pesquero pequeño, con casas en escalera, una **casa cubierta de conch
 
 Te cuento qué ver y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Tazones</strong> está a unos 11 km de Villaviciosa por la VV-5. Es pueblo pesquero y «Pueblo Bonito» desde 2019. Aquí desembarcó Carlos I en 1517; a mediados de agosto, en las fiestas de San Roque, se recrea el desembarco.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Puerto pesquero</span></div><div><b>🚣</b><span>Barcas</span></div><div><b>🐚</b><span>Casa de las Conchas</span></div><div><b>👑</b><span>Carlos V</span></div><div><b>⛪</b><span>San Roque</span></div></div>
 

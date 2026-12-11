@@ -13,6 +13,8 @@ Acantilados de más de 600 metros, volcanes, la Alhambra al atardecer y picos qu
 
 Estos son mis **10 favoritos**, de norte a sur y de las islas a la península, con cómo llegar y cuáles son gratis 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> Los <strong>mejores miradores de España</strong> de esta lista son casi todos <strong>gratis</strong> (de pago: el Mirador del Río y el teleférico de Fuente Dé). Mejor hora: <strong>primera hora o atardecer</strong>. Incluye Garita de Herbeira, San Nicolás (Granada) y Ordiales en Picos de Europa.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌄</b><span>10 miradores</span></div><div><b>🏝️</b><span>Mirador del Río</span></div><div><b>🌊</b><span>Garita de Herbeira</span></div><div><b>🕌</b><span>San Nicolás</span></div><div><b>🏔️</b><span>Ordiales</span></div></div>
 

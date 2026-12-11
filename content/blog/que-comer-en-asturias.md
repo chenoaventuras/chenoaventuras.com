@@ -39,6 +39,8 @@ Asturias se come **bien y abundante**: fabes con compango, cachopos enormes, que
 
 Te cuento qué pedir, qué probar de postre y qué tener en cuenta en una sidrería 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> Lo típico de <strong>Asturias</strong>: <strong>fabada</strong>, <strong>cachopo</strong>, quesos (cinco con DOP: Cabrales, Gamonéu, Casín, Los Beyos y Afuega'l Pitu) y <strong>sidra</strong> (DOP desde 2002; Patrimonio Cultural Inmaterial de la UNESCO desde diciembre de 2024).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🫘</b><span>Fabada</span></div><div><b>🥩</b><span>Cachopo</span></div><div><b>🧀</b><span>Quesos</span></div><div><b>🍎</b><span>Sidra</span></div><div><b>🍰</b><span>Dulces</span></div></div>
 

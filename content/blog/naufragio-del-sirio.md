@@ -35,6 +35,8 @@ Seis años antes del Titanic, el Mediterráneo vivió su propia tragedia. El **4
 
 Te cuento qué pasó, los héroes de la historia y dónde descansan sus restos 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Sirio</strong> chocó el 4 de agosto de 1906 contra el Bajo de Fuera, entre Cabo de Palos y las Islas Hormigas. El pecio está a 40-55 m de profundidad dentro de la reserva marina: bucear allí requiere <strong>permiso y nivel avanzado</strong>. En Cabo de Palos hay un monumento en recuerdo de las víctimas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚢</b><span>Transatlántico Sirio</span></div><div><b>⚓</b><span>Cabo de Palos</span></div><div><b>📅</b><span>1906</span></div><div><b>🧳</b><span>Emigrantes</span></div><div><b>📜</b><span>El «Titanic español»</span></div></div>
 
