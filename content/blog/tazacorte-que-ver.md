@@ -43,6 +43,8 @@ Un pueblo entre plataneras, un puerto con playa de arena negra y un acantilado e
 
 Te cuento qué ver, qué hacer en el puerto y cómo combinarlo con el mirador del Time 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Tazacorte</strong> está en el oeste de La Palma, a unos 5 min de Los Llanos de Aridane. Es de los sitios más soleados de la isla: lleva crema y gorra. Salen paseos en barco para ver cetáceos: reserva con tiempo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 
 <div class="etiles"><div><b>🏖️</b><span>Playa de arena negra</span></div><div><b>🍌</b><span>Plataneras</span></div><div><b>⛵</b><span>Excursiones en barco</span></div><div><b>🌺</b><span>Plaza de España</span></div><div><b>🔭</b><span>Mirador del Time</span></div></div>

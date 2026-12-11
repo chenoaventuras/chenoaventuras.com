@@ -39,6 +39,8 @@ Pozas de **agua caliente junto al río Miño**, en pleno campo, a pocos minutos 
 
 Te cuento cómo llegar, cuándo ir y cómo evitar sorpresas 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Outariz y Burga de Canedo</strong>: según el Ayuntamiento (1 de octubre de 2026), Burga de Canedo y A Chavasqueira son gratuitas (10:00-19:00); las pozas gratuitas de Outariz y Muíño da Veiga están cerradas. Las Termas de Outariz son de pago (unos 7 €) y están abiertas. Confirma en la oficina de turismo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>♨️</b><span>Termas junto al río</span></div><div><b>🏊</b><span>Pozas de Outariz</span></div><div><b>🏘️</b><span>Burga de Canedo</span></div><div><b>🚂</b><span>Tren de las termas</span></div><div><b>⚠️</b><span>Ojo con el río</span></div></div>
 

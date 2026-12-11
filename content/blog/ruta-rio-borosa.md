@@ -42,6 +42,8 @@ Agua turquesa, pasarelas de madera encajadas entre paredes de roca, cascadas y h
 
 Lo mejor es que la puedes adaptar: desde un paseo de un par de horas hasta un día completo de montaña. Te cuento las opciones 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ruta del río Borosa</strong>: <strong>gratis</strong> y sin reserva. Opción corta hasta la Cerrada de Elías: 8-10 km ida y vuelta (2-3 h), casi llana. Opción completa hasta la laguna de Aguas Negras: 21-24 km ida y vuelta, un día entero.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Pozas turquesa</span></div><div><b>🌉</b><span>Pasarelas</span></div><div><b>🕳️</b><span>Túneles</span></div><div><b>💦</b><span>Cascadas</span></div><div><b>🥾</b><span>Cerrada de Elías</span></div></div>
 

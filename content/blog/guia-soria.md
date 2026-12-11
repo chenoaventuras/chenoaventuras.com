@@ -37,6 +37,8 @@ Aquí tienes todo lo que ver en Soria, la capital y la provincia, con una ruta d
 
 <!--guia-->
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Soria</strong>: necesitas <strong>coche</strong> (poco transporte público); la capital está a unas 2 h 15 min de Madrid. Mejor en <strong>primavera y otoño</strong>: en invierno hace mucho frío y nieva. Prueba los torreznos, la mantequilla de Soria y el cordero asado.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Soria capital</span></div><div><b>💧</b><span>Laguna Negra</span></div><div><b>🏞️</b><span>Río Lobos</span></div><div><b>⛰️</b><span>Monte de las Ánimas</span></div><div><b>🍄</b><span>Setas</span></div></div>
 

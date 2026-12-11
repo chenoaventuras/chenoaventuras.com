@@ -60,6 +60,8 @@ Yo la hice y te la enseño en vídeo 👇 Aquí tienes todo lo práctico: distan
 
 <p class="guide__reel"><a class="btn guide__btn" href="https://www.instagram.com/reel/DbbVfXTMlKA/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Ver mi reel de la ruta</a></p>
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ruta a la Cola de Caballo</strong> (Ordesa): <strong>17,5 km</strong> ida y vuelta, 5 h 40 min caminando y +500 m. En temporada alta no se sube en coche a la Pradera: aparcas en Torla y subes en autobús lanzadera (6 € ida y vuelta; billetes en el parking, sin venta online). Madruga en agosto: el valle tiene aforo de 1.800 personas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Cola de Caballo</span></div><div><b>🥾</b><span>17,5 km</span></div><div><b>🏞️</b><span>Valle de Ordesa</span></div><div><b>⛰️</b><span>Desnivel</span></div><div><b>🚌</b><span>Acceso en bus</span></div></div>
 

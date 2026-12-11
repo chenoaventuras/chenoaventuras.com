@@ -65,6 +65,8 @@ He ido zona por zona y aquí te dejo todo lo que he visto y lo que no te puedes 
 
 <!--guia-->
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> En el <strong>Pirineo aragonés</strong> necesitas <strong>coche propio</strong> (las zonas están separadas por carreteras de montaña). Con <strong>5 días</strong> ves lo esencial de Tena y Ordesa; con una semana o más, suma Jaca, Hecho, Ansó y Benasque. Bases: Sallent o Biescas (Tena), Torla o Broto (Ordesa), Aínsa (Sobrarbe) y Jaca.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏔️</b><span>Ordesa</span></div><div><b>💧</b><span>Ibón de Anayet</span></div><div><b>🌉</b><span>Pasarelas de Panticosa</span></div><div><b>♨️</b><span>Balneario</span></div><div><b>🏘️</b><span>Pueblos</span></div></div>
 

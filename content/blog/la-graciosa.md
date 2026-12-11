@@ -47,6 +47,8 @@ Calles de arena, casas blancas, ni un semáforo y playas de agua turquesa casi v
 
 Se llega en un ferry de unos 25 minutos y se recorre en bici o andando. Te cuento cómo organizarte 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>La Graciosa</strong>: ferry desde Órzola (Lanzarote), unos <strong>25 minutos</strong>. En la isla te mueves en bici (se alquilan en el puerto), andando o en taxi 4x4. Fuera de Caleta de Sebo no hay sombra ni tiendas: lleva agua, comida, gorra y protector.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛴️</b><span>Ferry desde Órzola</span></div><div><b>🏖️</b><span>Playa de las Conchas</span></div><div><b>🌋</b><span>Montaña Amarilla</span></div><div><b>🏘️</b><span>Caleta de Sebo</span></div><div><b>🚲</b><span>Sin asfalto</span></div></div>
 

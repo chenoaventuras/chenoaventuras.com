@@ -38,6 +38,8 @@ Un valle tranquilo con **dos iglesias de épocas muy distintas** casi pegadas: u
 
 Te cuento qué ver, su historia y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Valdediós</strong> (Villaviciosa) está a unos 8 km de la villa y reúne dos templos: Santa María de Valdediós (monasterio cisterciense) y San Salvador, el «Conventín» prerrománico. Es BIC desde 1931. Confirma horarios y accesos, que pueden cambiar.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Monasterio cisterciense</span></div><div><b>⛪</b><span>El Conventín</span></div><div><b>🌿</b><span>Valle</span></div><div><b>🏛️</b><span>Fachada</span></div><div><b>🎟️</b><span>Visitas</span></div></div>
 

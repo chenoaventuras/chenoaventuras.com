@@ -39,6 +39,8 @@ guiaTitulo: 'Guía La Palma en PDF'
 
 Te cuento qué ver, en qué orden y cómo organizarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Santa Cruz de La Palma</strong> se recorre <strong>a pie</strong>: Avenida Marítima, calle Real y plaza de España están muy cerca. El Museo Naval (réplica de la nao Santa María) está en la plaza de la Alameda: confirma horarios y precios.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏠</b><span>Balcones canarios</span></div><div><b>🏘️</b><span>Avenida Marítima</span></div><div><b>🏛️</b><span>Plaza de España</span></div><div><b>⛵</b><span>Barco de la Virgen</span></div><div><b>🚶</b><span>A pie</span></div></div>
 

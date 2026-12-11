@@ -36,6 +36,8 @@ Arena negra, olas grandes y un acantilado verde que cae casi vertical al mar. La
 
 Te cuento cómo llegar, qué riesgos tiene y qué ver por la zona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Playa de Nogales</strong> (Puntallana, La Palma): unos <strong>500 m a pie</strong> desde el aparcamiento, con escaleras. Hay oleaje y corrientes fuertes: mejor desde la orilla.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 
 <div class="etiles"><div><b>🖤</b><span>Arena negra</span></div><div><b>🌊</b><span>Oleaje fuerte</span></div><div><b>⛰️</b><span>Acantilado verde</span></div><div><b>🚶</b><span>Sendero de 500 m</span></div><div><b>⚠️</b><span>Playa peligrosa</span></div></div>

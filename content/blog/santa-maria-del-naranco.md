@@ -50,6 +50,8 @@ Un palacio del siglo IX convertido en iglesia, en la ladera de un monte con vist
 
 Te cuento su historia, cómo visitarlo y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Santa María del Naranco</strong> está en la ladera del monte Naranco, a unos 4 km de Oviedo. Se construyó en la década del 840 por orden de Ramiro I y es Patrimonio de la Humanidad desde 1985. Confirma horarios, precios y cierres en la web oficial (santamariadelnaranco.es).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Santa María del Naranco</span></div><div><b>⛪</b><span>San Miguel de Lillo</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>🏛️</b><span>Prerrománico</span></div><div><b>🌄</b><span>Monte Naranco</span></div></div>
 

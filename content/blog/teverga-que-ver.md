@@ -36,6 +36,8 @@ Un concejo de **tres valles profundos**, una **colegiata románica del siglo XI*
 
 Te cuento qué ver y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Teverga</strong> (Asturias): colegiata de San Pedro (anterior a 1096), Parque de la Prehistoria (abrió en 2007), Cueva Huerta (monumento natural, AS-228 km 35) y la Senda del Oso.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Colegiata de San Pedro</span></div><div><b>🦣</b><span>Parque de la Prehistoria</span></div><div><b>🕳️</b><span>Cueva Huerta</span></div><div><b>🐻</b><span>Senda del Oso</span></div><div><b>🏔️</b><span>Valle</span></div></div>
 
