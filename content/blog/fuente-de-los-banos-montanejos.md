@@ -50,6 +50,8 @@ guiaTitulo: 'Guía Castellón en PDF'
 ---
 En **Montanejos**, en el interior de Castellón, hay un río de aguas **cristalinas** que salen de la tierra a unos **25 °C** todo el año. Es la **Fuente de los Baños**, y bañarte aquí en pleno otoño, rodeado de paredes de roca, es uno de esos planes que no esperas encontrar tan cerca.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Fuente de los Baños</strong> (Montanejos, Castellón): agua a unos <strong>25 °C</strong> todo el año. Gratis en otoño e invierno; en <strong>Semana Santa y verano</strong>, de 10:00 a 18:00, entrada <strong>3 € online</strong> o 4,50 € en taquilla (precios 2026). Fuera de ese horario el acceso es libre. En verano, compra online.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>♨️</b><span>Aguas a 25 °C</span></div><div><b>🏊</b><span>Baño</span></div><div><b>🏞️</b><span>Río Mijares</span></div><div><b>🌳</b><span>Entorno natural</span></div><div><b>🎟️</b><span>Precio</span></div></div>
 

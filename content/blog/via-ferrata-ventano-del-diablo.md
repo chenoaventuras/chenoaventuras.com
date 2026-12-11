@@ -48,6 +48,8 @@ guiaTitulo: 'Guía de Cuenca en PDF'
 ---
 Colgado sobre la **Hoz del Júcar**, con el río corriendo decenas de metros más abajo, este recorrido de **vía ferrata** es uno de los planes de aventura más completos de la provincia de Cuenca. Se llama como el mirador natural que lo corona: el **Ventano del Diablo**.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Vía ferrata del Ventano del Diablo</strong> (Villalba de la Sierra, a unos 20 km de Cuenca): dura <strong>2-3 h</strong>, cuesta entre <strong>45 y 70 € por persona</strong> según la empresa y la <strong>reserva es obligatoria</strong>. No hace falta experiencia, pero sí no tener vértigo severo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧗</b><span>Vía ferrata</span></div><div><b>🌉</b><span>Puentes colgantes</span></div><div><b>🏞️</b><span>Hoz del Júcar</span></div><div><b>🦺</b><span>Equipo</span></div><div><b>😅</b><span>Adrenalina</span></div></div>
 

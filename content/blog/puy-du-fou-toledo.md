@@ -57,6 +57,8 @@ guiaTitulo: 'Guía Toledo en PDF'
 ---
 Hay parques temáticos con montañas rusas, y luego está **Puy du Fou**, donde lo importante son los **espectáculos en vivo**: batallas medievales, caballos, aves rapaces y una puesta en escena que está a otro nivel. Si estás pensando en ir, aquí tienes todo lo que necesitas saber.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Puy du Fou España</strong> (Toledo, a unos 75 km de Madrid): la temporada 2026 acaba el <strong>5 de enero de 2027</strong> y la de 2027 empieza el <strong>13 de marzo</strong>. No abre todos los días: mira el calendario. Entrada de día desde unos <strong>31 €</strong> y con espectáculo nocturno desde unos 54 € (según el post; los precios varían).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Parque temático</span></div><div><b>🎭</b><span>Espectáculos históricos</span></div><div><b>🌙</b><span>Show nocturno</span></div><div><b>🐎</b><span>Caballos</span></div><div><b>🎟️</b><span>Entradas</span></div></div>
 

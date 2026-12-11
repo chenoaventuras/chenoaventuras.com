@@ -53,6 +53,8 @@ updated: 2026-11-21
 ---
 En el valle del **Tajo**, frente a Toledo, hay una roca solitaria con una de las leyendas más curiosas de la ciudad: la **Piedra del Rey Moro**. El paseo hasta ella, con la ciudad entera delante, es una de las mejores formas de ver **Toledo desde fuera**.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Piedra del Rey Moro</strong> (Toledo): <strong>gratis</strong>, a 5 min del Mirador del Valle o unos 45 min andando desde el casco histórico. Dificultad media por terreno irregular.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📜</b><span>Leyenda</span></div><div><b>👑</b><span>Último rey musulmán</span></div><div><b>🪨</b><span>Piedra</span></div><div><b>🥾</b><span>Paseo</span></div><div><b>🌅</b><span>Vistas a Toledo</span></div></div>
 

@@ -56,6 +56,8 @@ comerFecha: "octubre de 2026"
 ---
 En **Puerto de la Cruz**, al norte de Tenerife, el arte y el Atlántico se juntan en un complejo de **piscinas de agua de mar** diseñado por **César Manrique**. Se llama **Lago Martiánez**, y si buscas un plan de playa sin arena negra, con las olas rompiendo al lado y un diseño que no verás en ningún otro sitio, es aquí.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Lago Martiánez</strong> (Puerto de la Cruz, Tenerife): abre de <strong>10:00 a 19:00</strong> del 1 de julio al 30 de septiembre y de 10:00 a 18:00 el resto del año (último acceso una hora antes). Entrada desde enero de 2025: <strong>7 € adultos y 4 € niños</strong>, con tumbona incluida. Los precios cambian: mira la web oficial.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏊</b><span>Piscinas de agua salada</span></div><div><b>🎨</b><span>César Manrique</span></div><div><b>🌊</b><span>Frente al mar</span></div><div><b>🌴</b><span>Jardines</span></div><div><b>🎟️</b><span>Entrada</span></div></div>
 
