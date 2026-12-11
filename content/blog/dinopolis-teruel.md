@@ -65,9 +65,12 @@ Te cuento qué ver 👇
 
 <div class="guide__head"><span class="eyebrow">Más datos</span><h2>Precio y horario en la temporada 2026</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
-<li><strong>Precio:</strong> según varias webs de venta, la entrada de adulto (12 a 59 años) cuesta desde unos <strong>34 €</strong> y la de niño y sénior unos 27 €. Varía según el vendedor y el día.</li>
-<li><strong>Horario:</strong> abre a las 10:00 y cierra entre las 19:00 y las 20:00, según sea temporada alta o baja o fin de semana. Las taquillas cierran entre las 15:00 y las 16:00.</li>
-<li><strong>Temporada:</strong> varias fuentes dicen que la temporada 2026 llega hasta el <strong>30 de diciembre</strong>, y no he encontrado el calendario de enero de 2027. No abre todos los días: mira el calendario oficial antes de ir.</li>
+<li><strong>Precio (web oficial, «Tarifas 2026»):</strong> adulto (12 a 59 años) <strong>desde 34 €</strong>; infantil (4 a 11 años) y sénior (60 o más) <strong>desde 27 €</strong>; de 0 a 3 años, gratis. Son precios «desde»: Dinópolis puede modificarlos en cualquier momento de la temporada.</li>
+<li><strong>Con las sedes:</strong> por 3 € más (37 € adulto, 30 € infantil y sénior) incluye las sedes de la provincia. Pero este año las sedes cerraron el 2 de noviembre: ahora solo está abierto Dinópolis Teruel.</li>
+<li><strong>Descuentos:</strong> 15 % para familias numerosas y monoparentales; 20 % con discapacidad del 33 al 64 %; con 65 % o más, 20 % y un acompañante gratis (reserva en el 978 617 715 o en dinopolis@dinopolis.com).</li>
+<li><strong>Horario:</strong> de 10:00 a 20:00 o de 10:00 a 19:00, según los días. Las taquillas cierran a las 15:00 y, una vez cerradas, no se puede comprar nada.</li>
+<li><strong>Temporada:</strong> Dinópolis Teruel abre hasta el <strong>30 de diciembre de 2026</strong> incluido. La web solo dice que «los días que no aparecen en el calendario permanecerán cerrados»: mira el calendario oficial antes de ir. No he encontrado la fecha de reapertura.</li>
+<li><strong>Dentro:</strong> no se puede entrar con comida ni bebida y, una vez fuera, no se vuelve a entrar.</li>
 </ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Dinópolis</h2></div>
