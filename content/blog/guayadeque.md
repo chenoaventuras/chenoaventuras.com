@@ -36,6 +36,8 @@ Un barranco de **11 kilómetros** lleno de **cuevas donde vivieron los antiguos 
 
 Te cuento cómo recorrerlo y qué no te puedes perder 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Barranco de Guayadeque</strong> (Agüimes e Ingenio, Gran Canaria): 11 km de barranco con cuevas de los antiguos canarios y restaurantes en la roca. Puedes recorrerlo <strong>en coche</strong> parando en miradores, o hacer la ruta circular de unos <strong>15 km y 6 h</strong> (dificultad media-alta). Empieza por el centro de interpretación, en Agüimes.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cuevas aborígenes</span></div><div><b>🍽️</b><span>Restaurantes en la roca</span></div><div><b>🏞️</b><span>Barranco de 11 km</span></div><div><b>ℹ️</b><span>Centro de interpretación</span></div><div><b>🌿</b><span>Flora y fauna</span></div></div>
 

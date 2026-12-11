@@ -55,6 +55,8 @@ Ibiza tiene fama de fiesta, pero también es una isla de **calas de agua transpa
 
 Parte de la isla es **Patrimonio de la Humanidad** por su historia y por las praderas de posidonia. Te dejo la Ibiza más tranquila y natural 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> Para ver <strong>Ibiza</strong> más natural, ve en <strong>mayo, junio o septiembre</strong>: en julio y agosto todo está lleno y los precios se disparan. Necesitas <strong>coche o moto</strong> para llegar a las calas (el bus no llega a las más escondidas). Imprescindibles: Dalt Vila (Patrimonio de la Humanidad), calas y atardecer en Es Vedrà.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Dalt Vila</span></div><div><b>🏝️</b><span>Es Vedrà</span></div><div><b>🏖️</b><span>Cala d'Hort</span></div><div><b>🧂</b><span>Ses Salines</span></div><div><b>🌅</b><span>Atardeceres</span></div></div>
 

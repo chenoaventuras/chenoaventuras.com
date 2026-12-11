@@ -61,6 +61,8 @@ Un lago de alta montaña que refleja un pico puntiagudo y, al fondo, la silueta 
 
 La foto de portada es mía, dando saltos de alegría al llegar arriba (literalmente 😄). Te cuento cómo es la ruta, cuánto se tarda y qué tienes que saber antes de subir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ibones de Anayet</strong> (Formigal): ruta por el GR-11 desde el Corral de las Mulas (1.635 m) hasta unos 2.230 m, <strong>+640 m de desnivel</strong>, unas <strong>2 h 15 min</strong> de subida y 4-5 h en total ida y vuelta. Dificultad <strong>media</strong>: sin pasos técnicos, pero es alta montaña.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥾</b><span>Ruta desde Formigal</span></div><div><b>💧</b><span>Ibones</span></div><div><b>⛰️</b><span>Antiguo volcán</span></div><div><b>📏</b><span>Desnivel</span></div><div><b>⏱️</b><span>Ida y vuelta</span></div></div>
 

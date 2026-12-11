@@ -57,6 +57,8 @@ Un palacio real rodeado de jardines, fuentes y bosques junto al río Tajo, a men
 
 Y para llegar hay una forma de cuento: el **Tren de la Fresa**, un tren histórico de madera que sale de Madrid. Te cuento qué ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Palacio Real de Aranjuez</strong>: entrada general <strong>9 €</strong> (reducida 4 €; gratis miércoles y domingos desde las 15:00 según Patrimonio Nacional, precios de noviembre de 2026). Abre de <strong>martes a domingo</strong> y cierra los lunes. Los jardines del Parterre, de la Isla y del Príncipe son <strong>gratuitos</strong>. Está a menos de una hora de Madrid.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio Real</span></div><div><b>🌳</b><span>Jardines</span></div><div><b>🍓</b><span>Tren de la Fresa</span></div><div><b>🎸</b><span>Concierto de Aranjuez</span></div><div><b>⛲</b><span>Fuentes</span></div></div>
 

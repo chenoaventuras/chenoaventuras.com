@@ -39,7 +39,9 @@ actividadesTitulo: 'Actividades en Badajoz'
 ---
 Una **alcazaba almohade** con una torre albarrana, una plaza con casas pintadas de rojo, un puente sobre el Guadiana y la frontera con Portugal a pocos kilómetros. **Badajoz** es una ciudad desconocida que se ve bien en **un día** y que tiene museos gratuitos. Te lo cuento **por franjas del día**, con qué ver, curiosidades, dónde comer y **actividades para reservar**.
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Badajoz</strong> se ve en <strong>un día</strong>: Alcazaba almohade, Torre de Espantaperros y Plaza Alta. Lo más cómodo es el coche (60 km de Mérida, 6 km de Portugal). En verano hace mucho calor: ve por la mañana o al atardecer. Hay museos gratuitos (MUBA y MEIAC); confirma horarios en sus webs.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Alcazaba</span></div><div><b>🗼</b><span>Torre de Espantaperros</span></div><div><b>🏘️</b><span>Plaza Alta</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🌉</b><span>Puente de Palmas</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Badajoz: lo básico</h2></div>

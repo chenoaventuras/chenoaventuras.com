@@ -62,6 +62,8 @@ Y si quieres verla desde dentro, tiene una **vía ferrata** pegada al agua que y
 
 <p class="guide__reel"><a class="btn guide__btn" href="https://www.instagram.com/reel/DbToa3ERawQ/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Ver la cascada en mi reel</a></p>
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> La <strong>Cascada del Sorrosal</strong> (Broto, Huesca) es <strong>gratis</strong>, de acceso libre y está a <strong>5 minutos andando</strong> del pueblo. Cae unos 80 m en dos saltos y lleva más agua en primavera, con el deshielo. La vía ferrata (K3, 2-3 h) está <strong>cerrada en diciembre de 2026</strong>: confirma con la empresa si ha reabierto.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>80 metros</span></div><div><b>🚶</b><span>5 minutos</span></div><div><b>🧗</b><span>Vía ferrata</span></div><div><b>🌿</b><span>Mejor época</span></div><div><b>🏘️</b><span>Broto</span></div></div>
 
