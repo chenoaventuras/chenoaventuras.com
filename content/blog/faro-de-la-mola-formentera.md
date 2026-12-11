@@ -36,6 +36,8 @@ Un **faro sobre un acantilado** al final de la isla, un molino de 1778 y un merc
 
 Te cuento cómo llegar, qué ver y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Faro de la Mola</strong> (Formentera): a unos 20 km del puerto de La Savina por la PM-820 (25-40 min en coche) y el mejor sitio de la isla para el <strong>amanecer</strong>. Según el Consell, el museo abre de martes a domingo, la entrada cuesta <strong>4,50 €</strong> y cierra del 1 de diciembre al 11 de febrero. Confirma horarios.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Faro</span></div><div><b>🌅</b><span>Amanecer</span></div><div><b>🏛️</b><span>Museo del faro</span></div><div><b>🌾</b><span>Molí Vell</span></div><div><b>🏞️</b><span>Acantilado</span></div></div>
 

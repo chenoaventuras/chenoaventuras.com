@@ -44,6 +44,8 @@ Una cueva en la roca con dos enormes ventanas que se asoman al vacío, y abajo, 
 
 Lo mejor: está junto a la carretera, a 20 minutos de Cuenca, y se llega en 2 minutos andando. Te cuento cómo llegar, su leyenda y qué más hacer en la zona 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Ventano del Diablo</strong> (Cuenca) es <strong>gratis</strong>, de acceso libre a cualquier hora. Aparcas junto a la carretera y caminas unos <strong>150 m (2 min)</strong>. Cae casi 200 m sobre la Hoz del Júcar y está a unos 20 min de Cuenca.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cueva abierta</span></div><div><b>😈</b><span>Leyenda</span></div><div><b>🌄</b><span>Vistas</span></div><div><b>🏔️</b><span>Altura</span></div><div><b>🚗</b><span>Acceso</span></div></div>
 

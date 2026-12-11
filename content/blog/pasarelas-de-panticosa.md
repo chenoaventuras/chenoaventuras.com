@@ -55,6 +55,8 @@ Te las enseño en vídeo 👇
 
 <p class="guide__reel"><a class="btn guide__btn" href="https://www.instagram.com/reel/DZqD7LhNvuV/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Ver mi reel de las pasarelas</a></p>
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Pasarelas de Panticosa</strong>: entrada <strong>3 € online</strong> (4 € en la máquina), con aforo limitado a 60 personas cada 20 min. Del 13 de junio al 13 de septiembre abren todos los días de 10:00 a 17:40; el resto, solo fines de semana y festivos. Edad mínima 7 años y 1,30 m. Ruta circular de <strong>una hora</strong>. Cerradas del 2 de noviembre a principios de abril.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puentes colgantes</span></div><div><b>🏞️</b><span>Río Caldarés</span></div><div><b>😨</b><span>Vértigo</span></div><div><b>🎟️</b><span>Precio</span></div><div><b>🕐</b><span>Horario</span></div></div>
 

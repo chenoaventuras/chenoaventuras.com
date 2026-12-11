@@ -38,6 +38,8 @@ Una playa de **arena fina oscura**, con **dunas, marismas y un estuario**, prote
 
 Te cuento cómo llegar, qué ver y las normas del lugar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Barayo</strong> (entre Navia y Valdés, Asturias) es una playa salvaje de unos <strong>670 m</strong>, con dunas y estuario, en reserva natural parcial. Se llega por carretera desde Puerto de Vega o Sabugo y hay camino señalizado; el acceso de vehículos al valle está prohibido.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Dunas</span></div><div><b>🦆</b><span>Marismas</span></div><div><b>🌍</b><span>Reserva natural</span></div><div><b>🌊</b><span>Marea baja</span></div><div><b>📜</b><span>Normas</span></div></div>
 

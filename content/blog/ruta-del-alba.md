@@ -39,6 +39,8 @@ Una senda de **unos 7 kilómetros** junto al **río Alba**, con **cascadas, poza
 
 Te cuento el recorrido, qué ver y qué tener en cuenta antes de ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ruta del Alba</strong> (Parque Natural de Redes, Asturias): sendero PR-AS 62 de <strong>unos 7 km</strong> que empieza en Soto de Agües y termina en la Cruz de los Ríos. Es muy popular: consulta normas, restricciones de acceso o aforo en la web del parque y comprueba el tiempo antes de ir.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥾</b><span>7 km</span></div><div><b>💧</b><span>Río Alba</span></div><div><b>💦</b><span>Cascada</span></div><div><b>🌳</b><span>Foces de Llaímo</span></div><div><b>🏘️</b><span>Soto de Agües</span></div></div>
 

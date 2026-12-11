@@ -39,6 +39,8 @@ Un **cañón de 400 metros de profundidad** donde el Duero hace de frontera con 
 
 Te cuento cuáles son los mejores, cómo ordenarlos y qué más ver 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Arribes del Duero</strong>: cañón de hasta 400 m que hace de frontera con Portugal. Necesitas <strong>coche</strong> para ir de mirador en mirador; lleva calzado cómodo, agua y gorra. Mejor en primavera y otoño; en verano hace mucho calor en el fondo del cañón.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📸</b><span>Mirador del Fraile</span></div><div><b>🌄</b><span>Picón de Felipe</span></div><div><b>🏞️</b><span>Presa de Aldeadávila</span></div><div><b>🏘️</b><span>Fermoselle</span></div><div><b>🍷</b><span>Vinos</span></div></div>
 

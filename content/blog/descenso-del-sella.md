@@ -48,6 +48,8 @@ Una **fiesta de piraguas** que baja el río Sella desde Arriondas hasta Ribadese
 
 Te cuento cuándo es, qué recorrido hace y cómo hacerlo como actividad 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Descenso del Sella</strong> es el <strong>primer sábado de agosto posterior al día 2</strong> (en 2027 sería el 7 de agosto; confirma la fecha oficial). Son unos <strong>20 km</strong> de Arriondas a Ribadesella y la salida es a las 12:00. Fiesta de Interés Turístico Internacional.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛶</b><span>Canoas</span></div><div><b>📅</b><span>Cuándo es</span></div><div><b>🏞️</b><span>Arriondas a Ribadesella</span></div><div><b>🏁</b><span>La llegada</span></div><div><b>🎉</b><span>Ambiente</span></div></div>
 
