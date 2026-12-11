@@ -67,6 +67,14 @@ Te cuento qué ver y qué hacer alrededor 👇
 
 <div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Urduña/Orduña representó al <strong>País Vasco</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
+<div class="guide__head"><span class="eyebrow">Más datos</span><h2>Otros rincones de Urduña/Orduña</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>La Aduana y el Portal Oscuro:</strong> la Aduana cobraba aranceles a quien cruzaba esta «isla» de Bizkaia entre Burgos y Álava; junto a ella está el Portal Oscuro, otra antigua entrada a la ciudad.</li>
+<li><strong>Museo de Orduña:</strong> expone objetos aportados por los propios vecinos. Confirma horarios en la oficina de turismo.</li>
+<li><strong>Santuario de la Antigua:</strong> barroco y con dos torres, se levanta donde estaban los primeros asentamientos de Orduña.</li>
+<li><strong>Alto de Orduña:</strong> es un gran mirador natural de la sierra Salvada, cerca del salto del Nervión.</li>
+</ul>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube al mirador del <a href="/blog/salto-del-nervion.html">salto del Nervión</a></b> después de días de lluvia.</li><li><b>Busca la muralla</b> en los alrededores de Santa María.</li><li><b>Lleva abrigo</b>: arriba en el monte Santiago hace mucho más frío.</li><li><b>Combínalo con</b> <a href="/blog/bilbao-que-ver.html">Bilbao</a> o Vitoria.</li></ul></div>
 
 <!--faq-->
