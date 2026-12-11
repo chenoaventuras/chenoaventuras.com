@@ -7,7 +7,7 @@ lugar: 'Bioparc Valencia'
 lat: 39.4781
 lng: -0.4071
 provincia: 'Valencia'
-excerpt: 'Bioparc Valencia: cuánto cuestan las entradas y cómo ahorrar (online, tardes, BIOdías), horario, las zonas de África y Madagascar con gorilas, lémures y la sabana, el aparcamiento y cómo llegar en metro y autobús.'
+excerpt: 'Bioparc Valencia: cuánto cuestan las entradas y cómo ahorrar (online y tardes), horario, las zonas de África y Madagascar con gorilas, lémures y la sabana, el aparcamiento y cómo llegar en metro y autobús.'
 cover: /assets/img/blog/bioparc-valencia/portada.webp
 tags:
   - Spots
