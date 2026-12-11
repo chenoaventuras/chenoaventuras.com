@@ -39,6 +39,8 @@ Una reserva de la biosfera en la Cordillera Cantábrica con **lagos glaciares, c
 
 Te cuento qué ver, qué rutas hacer y cómo comportarte en el parque 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Somiedo</strong> es parque natural desde 1988 y Reserva de la Biosfera de la UNESCO desde 2000. Ves lagos glaciares, <strong>teitos</strong> (cabañas con cubierta vegetal) y es uno de los mejores sitios de España para el <strong>oso pardo</strong>. El centro de interpretación está en Pola de Somiedo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Lagos de Saliencia</span></div><div><b>🐻</b><span>Osos</span></div><div><b>🏠</b><span>Teitos</span></div><div><b>🏞️</b><span>Valle del Lago</span></div><div><b>ℹ️</b><span>Centro de interpretación</span></div></div>
 

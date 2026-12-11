@@ -40,6 +40,8 @@ Paredes de arcilla rojiza, cárcavas y un embalse a los pies que recuerdan al **
 
 Te cuento cómo llegar, dónde aparcar y qué esperar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> Las <strong>Barrancas de Burujón</strong> (Toledo) están a unos 30 km de Toledo y a hora y media de Madrid, por la CM-4000. La senda es corta y fácil (de 2 a unos 4,5 km) y el primer mirador queda a unos 15 min andando. Comprueba si ese día hay tasa de aparcamiento.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔴</b><span>Cárcavas rojizas</span></div><div><b>🌊</b><span>Embalse del Tajo</span></div><div><b>🥾</b><span>Senda</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🚗</b><span>Cerca de Toledo</span></div></div>
 

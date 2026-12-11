@@ -53,6 +53,8 @@ Hay rutas que se ganan las vistas a pulso, y la **Senda de los Cazadores** es la
 
 La foto de portada es mía, en el mirador, y te aseguro que las piernas se olvidan en cuanto te asomas 😅 Te cuento cómo es la subida, cuánto se tarda y cómo convertirla en una de las rutas circulares más bonitas del Pirineo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Senda de los Cazadores</strong> (Ordesa): <strong>2,1 km y +630 m</strong> de desnivel desde la Pradera (1.320 m) hasta el mirador de Calcilarruego (1.949 m). Dificultad <strong>exigente</strong>: sin pasos técnicos, pero con pendiente constante. La ruta circular completa por la Faja de Pelay y la Cola de Caballo ronda las <strong>7 horas</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥾</b><span>Senda</span></div><div><b>🌄</b><span>Mirador de Calcilarruego</span></div><div><b>🏔️</b><span>Ordesa</span></div><div><b>📏</b><span>Desnivel</span></div><div><b>🔁</b><span>Ruta circular</span></div></div>
 

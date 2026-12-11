@@ -43,7 +43,9 @@ guiaTitulo: 'Guía A Coruña en PDF'
 ---
 Un **faro romano** que sigue en funcionamiento, un paseo marítimo que rodea casi toda la ciudad, fachadas acristaladas frente al puerto y una plaza con soportales. **A Coruña** es una ciudad de mar muy cómoda de recorrer y se ve bien en **un día**. Te lo cuento **por franjas del día**, con qué ver, curiosidades, dónde comer y **actividades para reservar**.
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>A Coruña</strong> se ve en <strong>un día</strong>: la Torre de Hércules (faro romano en funcionamiento y Patrimonio de la Humanidad), el paseo marítimo y la plaza de María Pita. El tiempo cambia rápido: lleva cortavientos. Hay tren desde Santiago en poco más de media hora.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Torre de Hércules</span></div><div><b>🏘️</b><span>Avenida de la Marina</span></div><div><b>🏛️</b><span>Plaza de María Pita</span></div><div><b>🏖️</b><span>Orzán y Riazor</span></div><div><b>🦪</b><span>Marisco</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>A Coruña: lo básico</h2></div>

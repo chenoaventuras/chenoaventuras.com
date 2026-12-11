@@ -40,7 +40,9 @@ guiaTitulo: 'Guía Lugo y Ourense en PDF'
 ---
 Un **puente romano** con cinco arcos, una catedral con un pórtico que recuerda al de Santiago, **fuentes de agua hirviendo en plena calle** y la mejor zona de tapas de Galicia. **Ourense** es la capital de las termas y se ve bien en **un día**, con un baño en aguas termales para terminar. Te lo cuento **por franjas del día**, con qué ver, curiosidades, dónde comer y **actividades para reservar**.
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ourense</strong> se ve en <strong>un día</strong>: Puente Romano, catedral y termas. Según el Ayuntamiento (actualización del 1 de octubre de 2026), los baños gratuitos abiertos son <strong>A Chavasqueira y Burga de Canedo</strong> (10:00-19:00); Outariz (de pago) también. Lleva bañador y toalla y confirma el estado en turismo.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente Romano</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>♨️</b><span>Termas</span></div><div><b>🏘️</b><span>As Burgas</span></div><div><b>🥖</b><span>Praza do Trigo</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Ourense: lo básico</h2></div>

@@ -45,6 +45,8 @@ Arena dorada casi blanca, un mar de azules imposibles, un volcán rojo a un lado
 
 Te cuento cómo llegar, qué llevar, cuándo bañarse (y cuándo no), la subida a Montaña Bermeja y qué más ver en el norte de la isla 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> La <strong>Playa de las Conchas</strong> está en el noroeste de La Graciosa, a unos 5-6 km de Caleta de Sebo. Se llega <strong>en bici, andando o en taxi 4x4</strong> (no hay carreteras asfaltadas). No hay servicios: lleva <strong>agua, comida, crema y sombra</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Playa de las Conchas</span></div><div><b>🏜️</b><span>Dunas</span></div><div><b>🌋</b><span>Montaña Bermeja</span></div><div><b>🏝️</b><span>Montaña Clara y Alegranza</span></div><div><b>⛴️</b><span>Cómo ir</span></div></div>
 
