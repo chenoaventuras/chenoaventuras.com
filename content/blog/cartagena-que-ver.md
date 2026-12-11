@@ -45,7 +45,9 @@ guiaTitulo: 'Guía Región de Murcia en PDF'
 
 Un **teatro romano** que apareció bajo las casas, una **muralla púnica** que habla de cartagineses, un castillo con vistas y un puerto con más de dos mil años. **Cartagena** es una de las ciudades con más historia de la costa mediterránea y se ve bien en **un día**, aunque merece más. Te lo cuento **por franjas del día**, con qué ver, curiosidades, dónde comer y **actividades para reservar**.
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Teatro Romano de Cartagena</strong>: entrada general <strong>7 €</strong> (6 € reducida); los martes, en las dos últimas horas, acceso presencial gratuito. Cierra los lunes y abre de 10:00 a 18:00 (oct-abr, domingos hasta las 14:00) o hasta las 20:00 (may-sep), según su web oficial. Hay entradas combinadas con el Foro Romano y la Muralla Púnica.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Teatro Romano</span></div><div><b>🧱</b><span>Muralla Púnica</span></div><div><b>🏛️</b><span>Foro Romano</span></div><div><b>🏰</b><span>Castillo de la Concepción</span></div><div><b>⚓</b><span>Puerto</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Cartagena: lo básico</h2></div>

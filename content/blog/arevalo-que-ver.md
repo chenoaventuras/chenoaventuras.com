@@ -45,6 +45,8 @@ La **villa mudéjar** de Isabel la Católica, con una plaza de soportales de col
 
 Te cuento qué ver, en qué orden y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Arévalo</strong> (Ávila) se ve en <strong>medio día</strong> y se recorre andando. Está a unos 120 km de Madrid por la A-6 (también hay tren y autobús). Lo principal: la <strong>Plaza de la Villa</strong> con soportales y las iglesias mudéjares; algunas tienen otros usos, así que confirma horarios.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza de la Villa</span></div><div><b>⛪</b><span>Iglesias mudéjares</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>👑</b><span>Isabel la Católica</span></div><div><b>🍖</b><span>Lechazo</span></div></div>
 

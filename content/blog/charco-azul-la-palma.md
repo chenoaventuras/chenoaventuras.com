@@ -44,6 +44,8 @@ Piscinas de agua de mar encajadas en la lava negra, con el Atlántico rompiendo 
 
 Te cuento cómo llegar, cuándo bañarte con seguridad y qué ver por los alrededores 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Charco Azul</strong> está en San Andrés y Sauces (noreste de La Palma). <strong>Con mar gruesa el acceso se cierra</strong>: respeta carteles y banderas. Lleva <strong>escarpines</strong>, porque la roca volcánica resbala.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 
 <div class="etiles"><div><b>🌊</b><span>Piscinas naturales</span></div><div><b>🌋</b><span>Lava y arena negra</span></div><div><b>🍌</b><span>Plataneras</span></div><div><b>🌅</b><span>Costa norte</span></div><div><b>📸</b><span>Fotos de acantilado</span></div></div>

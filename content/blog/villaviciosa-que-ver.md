@@ -41,6 +41,8 @@ El concejo de la **sidra**: manzanos por todas partes, una **ría** con reserva 
 
 Te cuento qué ver, cómo organizarlo y qué probar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Villaviciosa</strong> (Asturias) es el concejo de la <strong>sidra</strong>. Entre Gijón y Ribadesella, es una buena parada: ría protegida, playa de Rodiles y la iglesia de Santa María de la Oliva (siglo XIII). Las fiestas del Portal son la segunda semana de septiembre.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍎</b><span>Capital de la sidra</span></div><div><b>🏞️</b><span>Ría</span></div><div><b>🏖️</b><span>Playa de Rodiles</span></div><div><b>⛪</b><span>Santa María de la Oliva</span></div><div><b>🎉</b><span>Fiestas</span></div></div>
 

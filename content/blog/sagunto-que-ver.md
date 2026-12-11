@@ -37,6 +37,8 @@ Un **castillo de casi un kilómetro** sobre la ciudad, un **teatro romano** con 
 
 Te cuento qué ver, en qué orden y cómo aprovechar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Sagunto</strong>: la entrada al Teatro Romano, el Museo y el Castillo es <strong>gratuita</strong> según Patrimonio Cultural de la Generalitat. En invierno abre de martes a sábado de 10:00 a 18:00 y domingos y festivos de 10:00 a 14:00. Cercanías desde Valencia en unos 30 min. El castillo es muy expuesto: lleva agua y gorra.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo</span></div><div><b>🎭</b><span>Teatro Romano</span></div><div><b>🕍</b><span>Judería</span></div><div><b>🌊</b><span>Vistas al mar</span></div><div><b>🆓</b><span>Entrada gratuita</span></div></div>
 

@@ -52,6 +52,8 @@ Agua que brota de la roca entre musgo verde intenso y cae en pequeñas cascadas 
 
 Está en **Vega del Codorno**, en lo más alto de la Serranía, y se visita con un paseo cortito y fácil. Te cuento cuándo ir, la ruta y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Nacimiento del río Cuervo</strong> (Vega del Codorno, Cuenca) es <strong>gratis</strong>, de acceso libre todo el año y con parking gratuito. Sendero circular de <strong>1,5 km</strong> (cascadas a 300 m, nacimiento a 700 m). Está a unos 85 km de Cuenca, 1 h 30 en coche.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Cascadas de toba</span></div><div><b>🥾</b><span>Ruta de 1,5 km</span></div><div><b>🌳</b><span>Entorno</span></div><div><b>🎟️</b><span>Precio</span></div><div><b>📅</b><span>Cuándo ir</span></div></div>
 

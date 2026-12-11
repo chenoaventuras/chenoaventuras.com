@@ -40,6 +40,8 @@ Un pueblo de casas de piedra colgado de un risco, un **castillo templario** coro
 
 Te cuento qué ver y cómo vivir este rincón de las Terres de l'Ebre 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Miravet</strong> (Tarragona) está a una hora de Tarragona y a dos de Barcelona. El <strong>castillo templario</strong> se visita con entrada (suele cerrar los lunes no festivos) y el <strong>pas de barca</strong> cruza el Ebro con un cable y la corriente: confirma que esté operativo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo templario</span></div><div><b>⛵</b><span>Barca de paso</span></div><div><b>🏺</b><span>Calle de alfareros</span></div><div><b>🏞️</b><span>Río Ebro</span></div><div><b>🏘️</b><span>Pueblo</span></div></div>
 
