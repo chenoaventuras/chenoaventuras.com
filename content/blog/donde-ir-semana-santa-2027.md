@@ -59,7 +59,7 @@ La **Semana Santa de 2027** cae pronto: del **21 al 28 de marzo**. Si quieres es
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Más fiestas antes y durante la Semana Santa</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="/blog/semana-santa-2027.html">Semana Santa 2027</a></strong>: fechas y ciudades de Interés Turístico Internacional.</li>
-<li><strong><a href="/blog/valencia-que-ver.html">Fallas de Valencia</a></strong>: la fiesta se celebra del 15 al 19 de marzo, justo antes de la Semana Santa.</li>
+<li><strong><a href="/blog/fallas-valencia-2027.html">Fallas de Valencia 2027</a></strong>: la semana grande es del 15 al 19 de marzo, justo antes de la Semana Santa.</li>
 </ul>
 
 <div class="guide__head"><span class="eyebrow">🕯️ Procesiones</span><h2>Ciudades para vivir la Semana Santa</h2></div>
