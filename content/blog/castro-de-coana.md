@@ -39,6 +39,8 @@ Un **poblado fortificado de más de 2.000 años** con calles enlosadas, cabañas
 
 Te cuento qué ver, su historia y cómo visitarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Castro de Coaña</strong> (Asturias) es un poblado de la Edad del Hierro con unas 80 cabañas en el Barrio Norte, donde vivían entre 1.500 y 2.000 personas. Consulta horarios y tarifas en la web oficial u oficina de turismo: varían por época.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>80 cabañas</span></div><div><b>🧱</b><span>Muralla</span></div><div><b>🛣️</b><span>Calles enlosadas</span></div><div><b>🕰️</b><span>Edad del Hierro</span></div><div><b>🎫</b><span>Visitas</span></div></div>
 

@@ -44,6 +44,8 @@ Una fortaleza árabe del siglo XI, con patios, fuentes y miradores sobre el puer
 
 Estas fotos son de mi visita en noviembre de 2026. Te cuento cuánto cuesta la entrada, cuándo no se paga, qué ver dentro y cómo subir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Alcazaba de Málaga</strong>: entrada general <strong>7 €</strong> (Alcazaba + Gibralfaro 10 €, reducida 3 €); <strong>domingos desde las 14:00 es gratis</strong>. Horario: 9:00-18:00 (1 nov-31 mar) y 9:00-20:00 (1 abr-31 oct). Calcula 1-1,5 h; con Teatro Romano y Gibralfaro, media mañana.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Fortaleza árabe</span></div><div><b>⛲</b><span>Patios y fuentes</span></div><div><b>🌅</b><span>Vistas al puerto</span></div><div><b>🏛️</b><span>Teatro romano</span></div><div><b>🎟️</b><span>Gratis el domingo</span></div></div>
 

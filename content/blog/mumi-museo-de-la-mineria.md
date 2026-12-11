@@ -36,6 +36,8 @@ Un museo donde **bajas a una mina** (reproducida con gran realismo) de la mano d
 
 Te cuento qué incluye la visita, cómo reservar y qué ver cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>MUMI</strong> (El Entrego, Asturias) simula el descenso a una mina con <strong>mineros profesionales</strong> como guías. Se recomienda <strong>reservar con antelación</strong> (grupos, mínimo 15 personas). Consulta horarios y tarifas en mumi.es.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛏️</b><span>Mina</span></div><div><b>🚇</b><span>Bajada</span></div><div><b>🏛️</b><span>Museo</span></div><div><b>🧑‍🏫</b><span>Guías</span></div><div><b>🎟️</b><span>Reservas</span></div></div>
 

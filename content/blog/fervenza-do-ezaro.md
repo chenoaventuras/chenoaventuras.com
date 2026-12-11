@@ -48,6 +48,8 @@ Un río que, en vez de llegar tranquilo al mar, se lanza al vacío por una pared
 
 A media hora tienes el cabo de **Fisterra**, el que los romanos creían el fin del mundo. Te cuento cómo combinar los dos 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> La <strong>Fervenza do Ézaro</strong> (Costa da Morte) cae unos 40 m al mar y verla desde la pasarela es <strong>gratis</strong>. Hay agua todo el año, pero en invierno y con lluvias baja con mucha más fuerza. En verano se ilumina algunas noches de fin de semana: consulta fechas en el Concello de Dumbría.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Cascada al mar</span></div><div><b>🌉</b><span>Pasarela</span></div><div><b>🌄</b><span>Mirador</span></div><div><b>🏞️</b><span>Río Xallas</span></div><div><b>🌍</b><span>Fin del mundo</span></div></div>
 

@@ -42,6 +42,8 @@ Un pueblo del **occidente de Asturias**, junto a un **gran embalse** y con un **
 
 Te cuento qué ver, cómo llegar y cuándo ir 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Grandas de Salime</strong> (occidente de Asturias) está a unos 149 km de Oviedo por la AS-12. Su <strong>Museo Etnográfico</strong> (desde 1986, más de 8.000 piezas) es lo principal; también tiene el embalse de Salime (1954) y es etapa del <strong>Camino Primitivo</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌊</b><span>Embalse de Salime</span></div><div><b>🏛️</b><span>Museo Etnográfico</span></div><div><b>🧱</b><span>Presa de 1954</span></div><div><b>🥾</b><span>Camino Primitivo</span></div><div><b>🏞️</b><span>Mirador</span></div></div>
 

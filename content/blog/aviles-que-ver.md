@@ -45,6 +45,8 @@ Te cuento qué ver, sus fiestas y cómo llegar 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Luces, mercados, pistas de hielo y belenes en mi post de <a href="/blog/navidad-en-asturias-2026.html">Navidad en Asturias 2026</a>.</div>
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Avilés</strong> está a unos 25 km de Gijón y 27 de Oviedo. Se ve bien en un día: casco histórico con soportales (calle Galiana, Rivero, La Ferrería) y el <strong>Centro Niemeyer</strong>, la única obra de Niemeyer en España. La Fiesta del Bollo es el domingo y lunes de Pascua.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🏠</b><span>Calle Galiana</span></div><div><b>🎨</b><span>Centro Niemeyer</span></div><div><b>🍬</b><span>Dulces típicos</span></div><div><b>⛪</b><span>Iglesias</span></div></div>
 

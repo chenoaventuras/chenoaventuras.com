@@ -37,6 +37,8 @@ Una **fortaleza sobre el mar** convertida en Parador, una réplica de la carabel
 
 Te cuento qué ver, el paseo de Monte Boi y cómo organizarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Baiona</strong> está a unos 25 km de Vigo y se recorre <strong>todo a pie</strong>. La fortaleza de Monterreal es hoy Parador, pero murallas, miradores y paseo exterior se disfrutan sin pagar (confirma el acceso). En el puerto hay una réplica de la carabela <strong>La Pinta</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Fortaleza de Monterreal</span></div><div><b>⛵</b><span>Réplica de La Pinta</span></div><div><b>🌊</b><span>Monte Boi</span></div><div><b>⛪</b><span>Virgen de la Roca</span></div><div><b>🐟</b><span>Marisco</span></div></div>
 

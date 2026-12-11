@@ -37,6 +37,8 @@ Una catedral donde **viven un gallo y una gallina**, un milagro del Camino de Sa
 
 Te cuento qué ver, la historia del gallo y la gallina y cómo organizarlo 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Catedral de Santo Domingo de la Calzada</strong>, según su web oficial: abre de 9:00 a 20:00 (sábados hasta las 19:00), entrada <strong>7 €</strong> (menores de 12 gratis) y torre exenta 4 €. Los horarios cambian por actos religiosos. Está en el Camino Francés, a unos 45 min de Logroño por la A-12.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🐔</b><span>Gallo y gallina</span></div><div><b>🗼</b><span>Torre</span></div><div><b>🏨</b><span>Parador</span></div><div><b>🥾</b><span>Camino de Santiago</span></div></div>
 

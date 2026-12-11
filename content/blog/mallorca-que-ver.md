@@ -54,6 +54,8 @@ Una catedral gótica que se refleja en el mar, pueblos de piedra colgados en la 
 
 La **Serra de Tramuntana** es Patrimonio de la Humanidad. Te dejo mis imprescindibles 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> Para <strong>Mallorca</strong> ve en <strong>mayo, junio, septiembre u octubre</strong> y alquila coche para la Tramuntana y las calas. Las calas famosas se llenan pronto: llega antes de las 10 o a última hora. Al Cap de Formentor en temporada alta solo se sube en bus lanzadera durante el día.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Calas</span></div><div><b>⛰️</b><span>Serra de Tramuntana</span></div><div><b>⛪</b><span>Catedral de Palma</span></div><div><b>🏘️</b><span>Valldemossa</span></div><div><b>🏘️</b><span>Deià</span></div></div>
 
