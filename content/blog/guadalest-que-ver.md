@@ -62,6 +62,8 @@ guiaTitulo: 'Guía Alicante en PDF'
 ---
 Hay pueblos bonitos, y luego está Guadalest, que parece dibujado a propósito para que se te caiga el móvil al suelo de tanto hacer fotos. Encajado entre las sierras de Aitana y Xortá, con un peñón rocoso partido en dos y un embalse de un azul turquesa casi de mentira a sus pies, entiendo perfectamente por qué es de los pueblos con más visitas de toda España a pesar de tener poco más de 200 vecinos.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Guadalest</strong> está a unos 25 km de Benidorm (media hora en coche). El pueblo es gratis; el castillo cuesta unos 4 € (con la Casa Orduña) y abre de 10:00 a 18:00 de octubre a mayo y hasta las 20:00 de junio a septiembre. Con dos horas ves lo esencial. Mejor antes de las 10:00 o después de las 16:00. En el embalse no se puede bañar.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del siglo XI</span></div><div><b>💧</b><span>Embalse turquesa</span></div><div><b>🏘️</b><span>Casco antiguo</span></div><div><b>📸</b><span>Miradores</span></div><div><b>🚗</b><span>Cómo llegar</span></div></div>
 

@@ -42,6 +42,8 @@ Bosques de laurisilva, un cráter gigante lleno de pinos, volcanes recién nacid
 
 Te dejo **12 planes imprescindibles**, con los accesos y reservas actualizados, y cómo repartirlos en 5 o 7 días 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> a <strong>La Palma</strong> se llega en vuelo directo desde la península y desde Tenerife Norte, o en ferry desde Tenerife. Necesitas coche, y calcula tiempos largos por las curvas. El parking del mirador de La Cumbrecita se reserva en la web del Parque Nacional de la Caldera de Taburiente.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌋</b><span>Caldera de Taburiente</span></div><div><b>🌈</b><span>Cascada de Colores</span></div><div><b>🌌</b><span>Roque de los Muchachos</span></div><div><b>🥾</b><span>Ruta de los Volcanes</span></div><div><b>🍌</b><span>Plátanos</span></div></div>
 

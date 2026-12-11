@@ -48,6 +48,8 @@ Una montaña de roca con forma de sierra, llena de agujas gigantes, y encajado e
 
 Te cuento cómo llegar, qué ver y qué ruta hacer para subir a lo más alto 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Montserrat</strong> está a unos 60 km de Barcelona, alrededor de una hora en coche o en tren (FGC R5 desde Plaça Espanya, y luego cremallera o Aeri). Entrar al recinto y a la basílica es <strong>gratis</strong>; se pagan los transportes (tren, cremallera, Aeri, funiculares) y el museo. Hay billetes combinados desde Barcelona.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚠</b><span>Cremallera</span></div><div><b>🖤</b><span>La Moreneta</span></div><div><b>🎶</b><span>Escolania</span></div><div><b>⛪</b><span>Basílica</span></div><div><b>🥾</b><span>Rutas</span></div></div>
 

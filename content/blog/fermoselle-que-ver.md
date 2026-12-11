@@ -40,6 +40,8 @@ El **pueblo de las mil bodegas**, un casco histórico de piedra sobre un cerro y
 
 Te cuento qué ver, las bodegas y los miradores 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Fermoselle</strong> (Zamora) está a una hora aproximada de la capital y es «el pueblo de las mil bodegas»: bajo las casas hay más de 900 bodegas subterráneas, y varias empresas locales hacen visitas guiadas y catas (suelen requerir reserva; confirma precios y fechas). Lleva calzado cómodo: hay cuestas y miradores con senderos de tierra.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Bodegas subterráneas</span></div><div><b>🏘️</b><span>Casco antiguo</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🏞️</b><span>Río Duero</span></div><div><b>🏛️</b><span>Casa del Parque</span></div></div>
 

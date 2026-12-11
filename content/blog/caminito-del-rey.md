@@ -70,6 +70,8 @@ Durante años tuvo fama de ser **el camino más peligroso del mundo**. Hoy el **
 
 Lo hice en noviembre de 2026 y todas las fotos de este post son de ese día. Aquí te cuento cuánto cuestan las entradas y cómo reservarlas, el recorrido tramo a tramo, el puente nuevo, las normas que más gente se salta y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada general del <strong>Caminito del Rey</strong> cuesta 10 € (visita guiada oficial, 18 €) y se compra en la web oficial: en primavera y fines de semana se agota, así que <strong>reserva con antelación</strong>. La ruta son 8 km lineales en un solo sentido, de Ardales a El Chorro. Se entra desde las 9:00 y hay bus lanzadera (2,50 € ida y vuelta).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎟️</b><span>Entradas</span></div><div><b>🥾</b><span>8 km de recorrido</span></div><div><b>🌉</b><span>Pasarelas</span></div><div><b>🏞️</b><span>Desfiladero</span></div><div><b>🦅</b><span>Vistas al vacío</span></div><div><b>🌉</b><span>Puente colgante de 110 m</span></div></div>
 

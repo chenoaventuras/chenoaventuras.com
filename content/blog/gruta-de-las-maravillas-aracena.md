@@ -57,6 +57,8 @@ Imagina un pueblo de la sierra con su castillo en lo alto… y, justo debajo de 
 
 Te cuento cómo es la visita, el horario y qué más hacer en Aracena 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Gruta de las Maravillas</strong> (Aracena, Huelva) se visita siempre guiada, en grupos, y dura unos 45 minutos. Abre de 10:00 a 14:00 y de 15:30 a 18:00 todo el año salvo el 24, 25 y 31 de diciembre y el 1 y 6 de enero. Compra la entrada en la web del Ayuntamiento o en taquilla, y llega 10 minutos antes: si llegas tarde, pierdes el turno.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦇</b><span>Gruta</span></div><div><b>💧</b><span>Lagos subterráneos</span></div><div><b>🪨</b><span>Estalactitas</span></div><div><b>✨</b><span>Excéntricas</span></div><div><b>🎟️</b><span>Entradas</span></div></div>
 

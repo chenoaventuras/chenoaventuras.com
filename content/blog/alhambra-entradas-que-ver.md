@@ -46,6 +46,8 @@ updated: 2026-11-23
 ---
 Palacios de yeserías y mármol, jardines con acequias, una fortaleza con vistas a toda Granada y la **Sierra Nevada** al fondo. La **Alhambra** es el monumento más visitado de España y también uno de los que **más cuesta conseguir entrada**: aquí te cuento cómo hacerlo bien, qué incluye cada ticket y cómo recorrerla.
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada general de la <strong>Alhambra</strong> (Palacios Nazaríes, Generalife y Alcazaba) cuesta 22,27 € según la tabla oficial del Patronato (online se suma una comisión); menores de 12 años, gratis, pero su entrada se saca a la vez. Los Palacios tienen aforo limitado y franja horaria de 30 minutos: <strong>reserva con antelación</strong> y compra solo en la web oficial o en vendedores autorizados.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎟️</b><span>Entradas</span></div><div><b>🕌</b><span>Palacios Nazaríes</span></div><div><b>🦁</b><span>Patio de los Leones</span></div><div><b>🌿</b><span>Generalife</span></div><div><b>🏰</b><span>Alcazaba</span></div></div>
 

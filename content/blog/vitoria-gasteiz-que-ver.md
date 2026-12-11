@@ -50,6 +50,8 @@ Es la capital de Euskadi y, aun así, mucha gente pasa por al lado camino de Bil
 Te cuento qué ver en Vitoria, cómo organizarte, dónde está el mejor ambiente y qué escapadas hacer desde allí 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Árbol de luz de 13 metros, noria y carrusel en mi post de <a href="/blog/navidad-en-vitoria.html">Navidad en Vitoria 2026</a>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Vitoria-Gasteiz</strong> está a 65 km de Bilbao, 100 de San Sebastián y unos 350 de Madrid. Con un día ves el casco viejo y la catedral; con dos, suma el Anillo Verde en bici y una escapada. Pasear es gratis y la catedral (programa «Abierto por obras») se visita con guía desde unos 9 €, con reserva previa.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral abierta por obras</span></div><div><b>🏘️</b><span>Plaza de la Virgen Blanca</span></div><div><b>🏘️</b><span>Arquillos</span></div><div><b>🎨</b><span>Murales</span></div><div><b>📖</b><span>Ken Follett</span></div></div>
 
