@@ -52,6 +52,8 @@ El **mayor robledal de España**: casi 6.000 hectáreas de bosque protegido, con
 
 Te cuento cómo conseguir el permiso, qué ver y cómo prepararte 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> a <strong>Muniellos</strong> solo se entra <strong>con permiso</strong> de la Consejería de Medio Ambiente, con un máximo de 20 visitantes al día: solicítalo con antelación en la web oficial. Es el mayor robledal de España (unas 5.970 hectáreas) y Reserva de la Biosfera de la UNESCO desde el año 2000.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌳</b><span>Robledal</span></div><div><b>🎟️</b><span>Permiso</span></div><div><b>🐻</b><span>Fauna</span></div><div><b>🥾</b><span>Ruta</span></div><div><b>🌿</b><span>Reserva integral</span></div></div>
 

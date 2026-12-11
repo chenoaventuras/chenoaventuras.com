@@ -46,6 +46,8 @@ Un **camino verde sin coches** por un antiguo tren minero, con túneles excavado
 
 Te cuento el trazado, los tramos y cómo organizarla 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Senda del Oso</strong> es una vía verde de unos 25 km sobre un antiguo tren minero, con más de treinta túneles. Se hace <strong>a pie o en bici</strong> (hay empresas de alquiler en la zona; confirma) y empieza en el área recreativa de Tuñón. Se bifurca en Caranga hacia Teverga y Quirós.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚲</b><span>Bici o a pie</span></div><div><b>🚂</b><span>Antiguo tren minero</span></div><div><b>🚇</b><span>Túneles</span></div><div><b>🐻</b><span>Osos</span></div><div><b>💧</b><span>Embalse de Valdemurio</span></div></div>
 

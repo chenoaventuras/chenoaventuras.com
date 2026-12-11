@@ -48,6 +48,8 @@ Cúpulas blancas y plateadas brillando al sol sobre un mar de nubes, a más de 2
 
 Te cuento cómo subir, qué ver arriba, cómo visitar los telescopios y por qué el cielo de La Palma está protegido por ley 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Roque de los Muchachos</strong> (2.426 m) es el punto más alto de La Palma. Se sube en coche por la LP-4, alrededor de 1 h 20 desde Santa Cruz de La Palma. Arriba hace frío y el sol quema: lleva abrigo, gafas de sol y crema. Desde allí se ven el observatorio y la Caldera de Taburiente.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌌</b><span>Gran Telescopio</span></div><div><b>☁️</b><span>Mar de nubes</span></div><div><b>🪨</b><span>Roques de la cumbre</span></div><div><b>🌋</b><span>Caldera de Taburiente</span></div><div><b>🚗</b><span>Cómo subir</span></div></div>
 

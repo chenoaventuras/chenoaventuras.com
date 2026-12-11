@@ -49,6 +49,8 @@ Un **hotel de titanio** diseñado por **Frank Gehry** en mitad de viñedos, una 
 
 Te cuento qué ver, cómo visitar la bodega y qué más hay cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Elciego</strong> (Rioja Alavesa, Álava) se ve en medio día. Lo principal es el <strong>hotel de Frank Gehry</strong> de Marqués de Riscal (abrió en 2006; se ve sin alojarse) y la bodega. La visita básica dura unos 90 minutos y, según la web oficial, cuesta 30 € por adulto con cata de tres vinos: reserva con antelación. Está a pocos minutos de Laguardia.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏨</b><span>Hotel de Gehry</span></div><div><b>🍷</b><span>Bodega Marqués de Riscal</span></div><div><b>🏘️</b><span>Pueblo</span></div><div><b>🍇</b><span>Viñedos</span></div><div><b>🎟️</b><span>Visita</span></div></div>
 
