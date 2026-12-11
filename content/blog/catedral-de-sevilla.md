@@ -20,7 +20,7 @@ faq:
   - q: "¿Está enterrado Colón en Sevilla?"
     a: "Sí, su sepulcro está en la catedral y estudios de ADN confirmaron que contiene parte de sus restos."
   - q: "¿Hace falta comprar entrada?"
-    a: "Sí, para la visita turística. Mejor comprarla online."
+    a: "Sí, para la visita turística. Según la web oficial, la general cuesta 13 € online y 14 € en taquilla, y la Giralda va incluida."
   - q: "¿Cuánto se tarda en ver la Catedral de Sevilla?"
     a: "Entre 1,5 y 2 horas, contando la subida a la Giralda."
   - q: "¿Dónde está la Catedral de Sevilla?"
@@ -60,7 +60,8 @@ Te cuento sus curiosidades más llamativas: una torre que se sube en rampa, la t
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En pleno centro de Sevilla, junto al Real Alcázar y el Archivo de Indias.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Entre <strong>1,5 y 2 horas</strong> con la subida a la Giralda.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Entrada de pago, mejor <strong>comprada online</strong> para evitar colas. Incluye la Giralda.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Entrada general: <strong>13 € online</strong> (14 € en taquilla), con la Giralda incluida. Reducida: 7 € online. Según la web oficial.</p></div>
+<div class="guide__tip"><h3>🕙 Horario</h3><p>De lunes a sábado, <strong>10:45-18:00</strong>; domingos, <strong>14:30-19:00</strong>. Puede cambiar por actos de culto, así que míralo en la web oficial.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Lo que no te cuentan</h2></div>
