@@ -55,6 +55,8 @@ Te cuento qué ver, el origen de su curioso nombre y cómo llegar 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Setenil de las Bodegas</strong> está en la <strong>provincia de Cádiz</strong>, en el límite con Málaga y a unos <strong>20 minutos de Ronda</strong> en coche. Con <strong>2-3 horas</strong> recorres el pueblo, famoso por sus <strong>casas construidas bajo la roca</strong> que excavó el río Trejo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Setenil de las Bodegas. <a class="btn" href="https://www.civitatis.com/es/setenil-bodegas/visita-guiada-setenil-bodegas/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏠</b><span>Casas bajo la roca</span></div><div><b>🕳️</b><span>Cuevas de la Sombra</span></div><div><b>☀️</b><span>Cuevas del Sol</span></div><div><b>🗼</b><span>Torre del Homenaje</span></div><div><b>🌄</b><span>Miradores</span></div></div>
 

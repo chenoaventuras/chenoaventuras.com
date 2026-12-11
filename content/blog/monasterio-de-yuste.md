@@ -55,6 +55,8 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en el <strong>Monasterio de Yuste</strong> (Cuacos de Yuste, La Vera, Cáceres) se retiró <strong>Carlos V</strong> en 1557 y <strong>murió en 1558</strong>. Hoy <strong>está enterrado en El Escorial</strong>, adonde se trasladó su cuerpo en 1574. Lo gestiona <strong>Patrimonio Nacional</strong> (entrada de pago) y la visita dura <strong>una hora</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour privado por el monasterio de Yuste. <a class="btn" href="https://www.civitatis.com/es/cuacos-de-yuste/tour-privado-monasterio-yuste/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Carlos V</span></div><div><b>🏛️</b><span>Monasterio</span></div><div><b>🌳</b><span>Jardines</span></div><div><b>🏠</b><span>Casa del emperador</span></div><div><b>⚰️</b><span>Cementerio alemán</span></div></div>
 

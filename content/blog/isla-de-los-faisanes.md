@@ -63,6 +63,8 @@ Y aquí se firmó la paz entre España y Francia en 1659. Te lo cuento 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la Isla de los Faisanes es un <strong>condominio de España y Francia</strong>: la administra España del <strong>1 de febrero al 31 de julio</strong> y Francia del <strong>1 de agosto al 31 de enero</strong>. <strong>No tiene habitantes</strong> y <strong>no se puede visitar por libre</strong>: se ve desde la orilla del Bidasoa, en <strong>Behobia (Irun)</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Free tour por Hondarribia. <a class="btn" href="https://www.civitatis.com/es/hondarribia/free-tour-hondarribia/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗺️</b><span>Cambia de país</span></div><div><b>🌉</b><span>Río Bidasoa</span></div><div><b>👑</b><span>Boda real</span></div><div><b>🗿</b><span>Monumento</span></div><div><b>🏘️</b><span>Hondarribia y Hendaya</span></div></div>
 

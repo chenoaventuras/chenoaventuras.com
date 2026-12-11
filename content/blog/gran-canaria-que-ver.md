@@ -55,6 +55,8 @@ Casi la mitad de la isla es **Reserva de la Biosfera**. Te dejo mis 17 imprescin
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>Gran Canaria</strong> necesitas coche de alquiler para las cumbres y los pueblos (entre Las Palmas y el sur hay guaguas frecuentes). El sur casi siempre tiene sol; el norte y las cumbres son más frescos y con nubes. En <strong>enero y febrero</strong> florecen los almendros en Tejeda y Valsequillo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Free tour por Las Palmas de Gran Canaria. <a class="btn" href="https://www.civitatis.com/es/las-palmas-de-gran-canaria/free-tour-las-palmas/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗿</b><span>Roque Nublo</span></div><div><b>🏘️</b><span>Vegueta</span></div><div><b>🏖️</b><span>Las Canteras</span></div><div><b>🏜️</b><span>Maspalomas</span></div><div><b>🌋</b><span>Caldera de Bandama</span></div></div>
 

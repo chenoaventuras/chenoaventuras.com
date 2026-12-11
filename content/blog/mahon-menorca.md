@@ -44,6 +44,8 @@ Te cuento qué ver, cómo recorrer el puerto, la herencia británica que se nota
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>Mahón</strong> (Menorca) con un día ves el <strong>casco antiguo</strong> (Santa María y el ayuntamiento), el <strong>mercado del Claustre del Carme</strong>, el <strong>puerto</strong> (de unos 5 km, a pie o en barco), la <strong>destilería de ginebra Xoriguer</strong> y, por la tarde, <strong>Es Castell</strong> o la fortaleza de La Mola. A la <strong>Illa del Rei</strong> se llega en barco desde el puerto.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Free tour por Mahón. <a class="btn" href="https://www.civitatis.com/es/mahon/free-tour-mahon/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Puerto natural</span></div><div><b>⛵</b><span>Paseo en barco</span></div><div><b>🎹</b><span>Órgano de Santa María</span></div><div><b>🛒</b><span>Mercados</span></div><div><b>🥚</b><span>Mayonesa</span></div></div>
 

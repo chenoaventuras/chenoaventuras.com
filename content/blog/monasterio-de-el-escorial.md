@@ -49,6 +49,8 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>14 €</strong> (reducida 7 €; guía 8 €, audioguía 5 €). De octubre a marzo abre de <strong>martes a domingo de 10:00 a 18:00</strong> (último acceso a las 16:45) y <strong>cierra los lunes</strong>. Es <strong>gratis los miércoles y domingos de 15:00 a 18:00</strong>, y los Museos de Pintura y Arquitectura son gratis por separado hasta el 31 de diciembre de 2026. Se compra online en la web de Patrimonio Nacional o en el Centro de Recepción de Visitantes, frente a la fachada norte.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entradas al Real Monasterio de San Lorenzo de El Escorial. <a class="btn" href="https://www.civitatis.com/es/el-escorial/entrada-monasterio-escorial/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📚</b><span>Biblioteca</span></div><div><b>👑</b><span>Panteón de Reyes</span></div><div><b>⛪</b><span>Basílica</span></div><div><b>🏰</b><span>Palacios</span></div><div><b>🆓</b><span>Gratis algunas tardes</span></div></div>
 

@@ -64,6 +64,8 @@ Torres con almenas, un puente sobre el agua y un bosque centenario a su alrededo
 
 <div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Castillo de Butrón</strong> (Gatika, Bizkaia) <strong>se puede ver por fuera, gratis y sin horario</strong>, pero <strong>el interior es privado y no se visita</strong> (se vendió en 2021 a un particular). Está a 20-30 minutos en coche de Bilbao o en el <strong>Bizkaibus A3225</strong> desde la plaza Moyúa hasta la parada Butroe, a cinco minutos andando.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Plan cercano para reservar:</strong> Excursión a San Juan de Gaztelugatxe, Guernica y Bermeo desde Bilbao. <a class="btn" href="https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo romántico</span></div><div><b>📜</b><span>Siete siglos de historia</span></div><div><b>🎬</b><span>Escenario de cine</span></div><div><b>🌳</b><span>Parque con 70 especies</span></div><div><b>🚌</b><span>Bus desde Bilbao</span></div></div>
 

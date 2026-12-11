@@ -67,6 +67,8 @@ Te cuento qué ver, cuándo ir para pillar la cascada en su mejor momento y cóm
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Orbaneja del Castillo</strong> (Burgos) se visita <strong>gratis</strong> y la cascada, de unos 25 metros, nace de la <strong>Cueva del Agua</strong>, un manantial kárstico en lo alto del pueblo. Lleva más agua en <strong>primavera, otoño y tras la lluvia</strong>; en verano baja bastante. Con un par de horas ves el pueblo y la cascada.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Plan cercano para reservar:</strong> Visita guiada por la catedral de Burgos. <a class="btn" href="https://www.civitatis.com/es/burgos/visita-guiada-catedral-burgos/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Cascada bajo el pueblo</span></div><div><b>🏘️</b><span>Calles</span></div><div><b>🧱</b><span>Peñas</span></div><div><b>💧</b><span>Pozas de toba</span></div><div><b>🏞️</b><span>Ciudad de roca</span></div></div>
 

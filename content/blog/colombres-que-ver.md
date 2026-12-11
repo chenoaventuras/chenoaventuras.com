@@ -44,6 +44,8 @@ Te cuento qué ver y cómo organizar la visita 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> lo mejor de <strong>Colombres</strong> (Asturias) es la <strong>Quinta Guadalupe</strong>, que construyó <strong>Íñigo Noriega Laso en 1906</strong> y hoy es la sede del <strong>Archivo de Indianos</strong>. Un <strong>indiano</strong> es un emigrante que volvió de América con fortuna. Cerca están la <strong>Cueva del Pindal</strong> y <strong>Llanes</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Plan cercano para reservar:</strong> Free tour por Llanes. <a class="btn" href="https://www.civitatis.com/es/llanes/free-tour-llanes/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Quinta Guadalupe</span></div><div><b>🌴</b><span>Palmeras indianas</span></div><div><b>📚</b><span>Archivo de Indianos</span></div><div><b>🏘️</b><span>Pueblo Ejemplar</span></div><div><b>🧳</b><span>Historia de emigrantes</span></div></div>
 

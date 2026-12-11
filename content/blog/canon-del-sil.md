@@ -65,6 +65,8 @@ La mejor forma de verlo es desde dos sitios: **desde el río, en catamarán**, y
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Cañón del Sil</strong> está en la Ribeira Sacra, entre Ourense y Lugo, a 30-45 minutos de Ourense ciudad y de Monforte de Lemos. Se ve de dos formas: <strong>en catamarán</strong> por el río (la ruta general de la Diputación de Lugo ronda los 9 €; en temporada alta, reserva) y desde sus <strong>miradores</strong>. Otoño, con los viñedos rojos y dorados, es muy buena época.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Paseo en barco por los cañones del Sil (Castro Caldelas). <a class="btn" href="https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛴️</b><span>Catamarán</span></div><div><b>📸</b><span>Miradores</span></div><div><b>🍇</b><span>Viñedos en terrazas</span></div><div><b>🪨</b><span>Paredes de granito</span></div><div><b>🍷</b><span>Ribeira Sacra</span></div></div>
 

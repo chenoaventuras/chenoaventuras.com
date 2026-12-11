@@ -39,6 +39,8 @@ Te cuento cómo llegar y qué esperar 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Faro de Sardina</strong> (o de Punta Sardina) está en Sardina del Norte, en <strong>Gáldar</strong>, al noroeste de Gran Canaria. Se llega casi hasta el pie de la torre, junto al puertito y la playa. La torre actual es de <strong>1986</strong> (el primer faro dio luz en 1891) y es uno de los mejores sitios de la isla para ver el <strong>atardecer</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour por el oeste de Gran Canaria en grupo reducido. <a class="btn" href="https://www.civitatis.com/es/las-palmas-de-gran-canaria/tour-oeste-gran-canaria/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Faro de 1891</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🏖️</b><span>Playa</span></div><div><b>🟥</b><span>Rojo y blanco</span></div></div>
 

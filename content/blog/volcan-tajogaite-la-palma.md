@@ -70,6 +70,8 @@ Te cuento qué pasó, cómo está ahora y cómo verlo con respeto 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el volcán de <strong>Tajogaite</strong> (Cumbre Vieja, El Paso, La Palma) estuvo en erupción <strong>85 días</strong>, del 19 de septiembre al 13 de diciembre de 2021. Por libre solo se ve desde los miradores; <strong>al cono se llega únicamente con ruta guiada autorizada</strong>. Respeta los accesos cerrados y las zonas privadas: bajo la lava quedaron casas y fincas.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Senderismo por el volcán Tajogaite. <a class="btn" href="https://www.civitatis.com/es/el-paso/senderismo-volcan-cumbre-vieja/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌋</b><span>Erupción de 2021</span></div><div><b>🏔️</b><span>Cono</span></div><div><b>🌑</b><span>Mar de lava</span></div><div><b>🥾</b><span>Visitas</span></div><div><b>🤫</b><span>Respeto</span></div></div>
 

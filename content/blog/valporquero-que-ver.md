@@ -44,6 +44,8 @@ Te cuento los recorridos, los horarios (orientativos) y cómo organizar el día 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Cuevas de Valporquero</strong> (León) se visitan <strong>solo en grupo y con guía</strong>, con reserva online recomendada. El recorrido normal dura <strong>1 hora</strong> (1.300 metros, seis salas) y dentro hay unos <strong>7 ºC</strong> todo el año. Según la web oficial, la <strong>temporada 2026 va del 1 de marzo al 13 de diciembre</strong>. Desde León son unos 45-50 km (alrededor de una hora en coche).</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Excursión a la Cueva de Valporquero desde León. <a class="btn" href="https://www.civitatis.com/es/leon/excursion-cueva-valporquero/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cueva</span></div><div><b>✨</b><span>Salas iluminadas</span></div><div><b>🪨</b><span>Formaciones de roca</span></div><div><b>🧥</b><span>Abrígate</span></div><div><b>🎟️</b><span>Reserva online</span></div></div>
 

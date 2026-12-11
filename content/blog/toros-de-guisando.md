@@ -44,6 +44,8 @@ Te cuento qué ver 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> los <strong>Toros de Guisando</strong> son <strong>cuatro verracos de granito</strong> (esculturas prehistóricas asociadas a los vetones) en <strong>El Tiemblo (Ávila)</strong>, a algo más de una hora de Madrid. La entrada cuesta <strong>2 €</strong> (gratis para menores de 14 acompañados, el primer viernes de cada mes y los tres primeros miércoles), y <strong>abre de viernes a domingo y festivos</strong> (cerrado de lunes a jueves, salvo esos miércoles). Calcula 20-30 minutos. Junto a ellos, en <strong>1468</strong>, Enrique IV reconoció a su hermanastra Isabel como heredera de Castilla.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Plan cercano para reservar:</strong> Free tour por Ávila. <a class="btn" href="https://www.civitatis.com/es/avila/free-tour-avila/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐂</b><span>Cuatro verracos</span></div><div><b>🪨</b><span>Granito</span></div><div><b>👑</b><span>Isabel la Católica</span></div><div><b>📜</b><span>Pacto de 1468</span></div><div><b>🎟️</b><span>2 € (días gratis)</span></div></div>
 

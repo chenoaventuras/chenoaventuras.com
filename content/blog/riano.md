@@ -40,6 +40,8 @@ Te cuento qué ver, dónde están los mejores miradores y lo que pasó con los p
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Riaño</strong> (León) es famoso por los <strong>«fiordos leoneses»</strong>, el embalse entre picos calizos. Lo mejor: el <strong>mirador de Las Hazas</strong> (junto al pueblo) y el del <strong>Alto de Valcayo</strong>, las iglesias trasladadas y los paseos en barco o kayak en temporada. En <strong>1987</strong> el embalse inundó <strong>nueve pueblos</strong>, entre ellos el Riaño antiguo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Plan cercano para reservar:</strong> Excursión a la Cueva de Valporquero. <a class="btn" href="https://www.civitatis.com/es/leon/excursion-cueva-valporquero/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏞️</b><span>Fiordos leoneses</span></div><div><b>🏔️</b><span>Picos de 2.000 m</span></div><div><b>👀</b><span>Miradores</span></div><div><b>⛪</b><span>Iglesias trasladadas</span></div><div><b>🚣</b><span>Barco y kayak</span></div></div>
 

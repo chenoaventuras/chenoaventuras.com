@@ -45,6 +45,8 @@ Te cuento qué ver, qué comer y cuándo ir 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Balmaseda</strong> es la <strong>villa más antigua de Bizkaia</strong> (fundada en 1199) y está a unos <strong>30-40 minutos de Bilbao</strong> en Cercanías o en coche. Lo imprescindible: el <strong>Puente Viejo</strong> con su torreón, el casco histórico, la iglesia de San Severino, los palacios de Urrutia y Horcasitas y la <strong>putxera</strong>, su cocido de alubias.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Plan cercano para reservar:</strong> Free tour por Bilbao. <a class="btn" href="https://www.civitatis.com/es/bilbao/free-tour-bilbao/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente Viejo</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🍲</b><span>Putxera</span></div><div><b>🏞️</b><span>Paseo fluvial</span></div><div><b>⛪</b><span>Iglesias</span></div></div>
 

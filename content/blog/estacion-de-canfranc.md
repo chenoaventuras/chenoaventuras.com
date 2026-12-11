@@ -51,6 +51,8 @@ Así es la **Estación Internacional de Canfranc** en mi vídeo 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Estación Internacional de Canfranc</strong> (Huesca) se inauguró en 1928. Los exteriores se ven <strong>gratis</strong> y la visita a zonas interiores cuesta 6 € (entradas en la web del Ayuntamiento). Por tu cuenta lleva unos 40 minutos. Aún tiene trenes de Media Distancia de Renfe hasta Zaragoza.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la estación de tren de Canfranc. <a class="btn" href="https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <p class="guide__reel"><a class="btn guide__btn" href="https://www.instagram.com/reel/DMAXmrWIKC9/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Ver mi reel de Canfranc</a></p>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

@@ -55,6 +55,8 @@ El **norte** es verde y fresco; el **sur**, seco y soleado. Te dejo mis impresci
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>Tenerife</strong> lo mejor es moverte con coche de alquiler. El norte es verde y fresco; el sur, seco y soleado. Hay dos aeropuertos (Tenerife Sur y Tenerife Norte): elige según dónde te alojes. El permiso al pico del Teide, el Barranco del Infierno y el sendero de Masca tienen cupo o acceso regulado: reserva antes.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Free tour por Santa Cruz de Tenerife. <a class="btn" href="https://www.civitatis.com/es/santa-cruz-de-tenerife/free-tour-santa-cruz-tenerife/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌋</b><span>Teide</span></div><div><b>🌿</b><span>Anaga</span></div><div><b>🏖️</b><span>Playa de Benijo</span></div><div><b>🏘️</b><span>La Laguna</span></div><div><b>🌴</b><span>Norte y sur</span></div></div>
 

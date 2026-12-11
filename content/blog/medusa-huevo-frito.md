@@ -36,6 +36,8 @@ Buceando por [Cabo de Palos](/blog/snorkel-cabo-de-palos.html) es fácil cruzart
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>medusa huevo frito</strong> (<em>Cotylorhiza tuberculata</em>, también llamada aguacuajada) <strong>casi no pica</strong> y <strong>no es peligrosa</strong>: su veneno es de los más suaves. Mide entre <strong>30 y 40 cm</strong> y es amarilla por las microalgas que viven dentro de ella.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Free tour por Cabo de Palos. <a class="btn" href="https://www.civitatis.com/es/cabo-de-palos/free-tour-cabo-palos/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪼</b><span>Medusa huevo frito</span></div><div><b>🍳</b><span>Centro amarillo</span></div><div><b>⚠️</b><span>¿Pica?</span></div><div><b>🩹</b><span>Si te roza</span></div><div><b>🌊</b><span>Mediterráneo</span></div></div>
 

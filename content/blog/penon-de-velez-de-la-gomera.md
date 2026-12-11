@@ -48,6 +48,8 @@ Te cuento cómo una isla se convirtió en península y si se puede visitar 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Peñón de Vélez de la Gomera</strong> es una plaza de soberanía española en la costa de Marruecos, a más de 100 km de Ceuta y de Melilla. <strong>No se puede visitar</strong> (es zona militar y la frontera no se cruza), pero se ve desde la playa marroquí de Badis. Su frontera terrestre, de unos <strong>85 metros</strong>, es la más corta del mundo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la ciudadela de Melilla la Vieja. <a class="btn" href="https://www.civitatis.com/es/melilla/visita-guiada-melilla-vieja/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏝️</b><span>Peñón</span></div><div><b>🇪🇸</b><span>Trozo de España</span></div><div><b>🇲🇦</b><span>Costa de Marruecos</span></div><div><b>🛂</b><span>Frontera más corta</span></div><div><b>📸</b><span>Fotos</span></div></div>
 

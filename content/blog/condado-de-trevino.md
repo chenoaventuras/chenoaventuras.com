@@ -61,6 +61,8 @@ Te cuento por qué pasa esto y qué ver allí 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el Condado de Treviño pertenece a la <strong>provincia de Burgos</strong> (Castilla y León), aunque está <strong>totalmente rodeado por Álava</strong> (País Vasco). Son dos municipios (Condado de Treviño y La Puebla de Arganzón) y está a unos <strong>15 km de Vitoria-Gasteiz</strong>; desde la ciudad de Burgos hay más de 100 km.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Plan cercano para reservar:</strong> Free tour por Vitoria. <a class="btn" href="https://www.civitatis.com/es/vitoria/free-tour-vitoria/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗺️</b><span>Enclave de Burgos</span></div><div><b>🏘️</b><span>Pueblo de Ochate</span></div><div><b>🏛️</b><span>Palacio de los Condes</span></div><div><b>🌾</b><span>Campos</span></div><div><b>🧭</b><span>Rareza geográfica</span></div></div>
 

@@ -60,6 +60,8 @@ Te cuento sus curiosidades, qué no te puedes perder y lo que tienes que saber a
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Plaza de España de Sevilla</strong> es de <strong>entrada libre</strong> y abre todos los días, normalmente de <strong>8:00 a 22:00</strong>. Aquí se rodó <strong>«Star Wars: Episodio II – El ataque de los clones»</strong> (2002), donde aparece como un palacio de Naboo. Con una hora recorres el semicírculo, los puentes y los bancos de provincias.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la Plaza de España y el Parque de María Luisa. <a class="btn" href="https://www.civitatis.com/es/sevilla/visita-guiada-parque-maria-luisa/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Cuatro puentes</span></div><div><b>🚣</b><span>Barcas</span></div><div><b>🪐</b><span>Star Wars</span></div><div><b>🖼️</b><span>Bancos de provincias</span></div><div><b>🏛️</b><span>Galería</span></div></div>
 
