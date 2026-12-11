@@ -1,0 +1,53 @@
+---
+title: 'Qué reservar en Bilbao: Guggenheim, Gaztelugatxe y excursiones'
+seoTitle: 'Qué reservar en Bilbao: Guggenheim, Gaztelugatxe y tours'
+seoDescription: 'Qué reservar en Bilbao antes de ir: Museo Guggenheim, free tour, paseo en barco por Portugalete, Gaztelugatxe y excursión a San Sebastián.'
+date: 2026-12-11T23:00:00.000Z
+updated: 2026-12-11
+lugar: 'Bilbao'
+lat: 43.263
+lng: -2.935
+excerpt: 'Qué conviene reservar en Bilbao antes de ir: Guggenheim, paseo en barco, San Juan de Gaztelugatxe y San Sebastián.'
+cover: /assets/img/blog/bilbao-que-ver/portada.webp
+tags:
+  - Actividades
+  - Bilbao
+wide: true
+faqTitulo: "Dudas sobre reservar en Bilbao"
+faq:
+  - q: "¿Qué hay que reservar antes de ir a Bilbao?"
+    a: "El Guggenheim si quieres evitar colas y Gaztelugatxe, que exige reserva."
+  - q: "¿Cuánto cuesta el Guggenheim?"
+    a: "15 € adultos y gratis para menores de 18 años, según su web oficial."
+  - q: "¿Qué excursiones se hacen desde Bilbao?"
+    a: "Gaztelugatxe con Guernica y Bermeo, y San Sebastián con Hondarribia y Getaria."
+---
+<div class="article__callout"><strong>Respuesta rápida:</strong> en Bilbao, la entrada del <strong>Museo Guggenheim</strong> cuesta <strong>15 €</strong> para adultos según su web oficial (menores de 18, gratis). Para <strong>San Juan de Gaztelugatxe</strong> hace falta reservar el acceso, y una excursión organizada evita complicarse con el transporte.</div>
+
+Bilbao se ve en un día y las mejores escapadas salen desde aquí. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/bilbao-que-ver.html">qué ver en Bilbao</a>.
+
+<div class="guide__head"><span class="eyebrow">Guggenheim</span><h2>Entradas y visita guiada</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong><a href="https://www.civitatis.com/es/bilbao/entradas-museo-guggenheim/?aid=110968" target="_blank" rel="noopener sponsored">Entrada al Museo Guggenheim Bilbao</a></strong>: más en el post del <a href="/blog/museo-guggenheim-bilbao.html">Guggenheim</a></li>
+<li><strong><a href="https://www.civitatis.com/es/bilbao/tour-museo-guggenheim/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por el Museo Guggenheim de Bilbao</a></strong></li>
+</ul>
+<div class="guide__head"><span class="eyebrow">En la ciudad</span><h2>Barco y free tour</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong><a href="https://www.civitatis.com/es/bilbao/free-tour-bilbao/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Bilbao</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/bilbao/paseo-barco-bilbao-portugalete/?aid=110968" target="_blank" rel="noopener sponsored">Paseo en barco por Bilbao y Portugalete</a></strong></li>
+</ul>
+<div class="guide__head"><span class="eyebrow">Excursiones</span><h2>Desde Bilbao</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong><a href="https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a San Juan de Gaztelugatxe, Guernica y Bermeo</a></strong>: más en el post de <a href="/blog/san-juan-de-gaztelugatxe.html">San Juan de Gaztelugatxe</a></li>
+<li><strong><a href="https://www.civitatis.com/es/bilbao/excursion-san-sebastian/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a San Sebastián, Hondarribia y Getaria</a></strong></li>
+</ul>
+<div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Guggenheim:</strong> mira su horario oficial antes de ir, sobre todo los lunes.</li>
+<li><strong>Gaztelugatxe:</strong> requiere reserva de acceso y son muchos escalones.</li>
+<li><strong>Lluvia:</strong> lleva chubasquero, que en Bilbao es lo normal.</li>
+</ul>
+
+<!--faq-->
+
+<p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>
