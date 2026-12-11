@@ -74,6 +74,8 @@ Te cuento cómo llegar, la bajada, qué llevar y qué ver cerca 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/geoda-de-pulpi.html">Geoda de Pulpí</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en noviembre de 2026 (medidas y servicios: Turespaña, spain.info). Las condiciones del aparcamiento cambian cada temporada. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Playa_de_los_Muertos_14.jpg" target="_blank" rel="noopener">Millars</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Playa_de_los_Muertos_11.jpg" target="_blank" rel="noopener">Millars</a> · <a href="https://commons.wikimedia.org/wiki/File:Playa_de_los_Muertos_10.jpg" target="_blank" rel="noopener">Millars</a> · <a href="https://commons.wikimedia.org/wiki/File:Playa_de_los_Muertos_13.jpg" target="_blank" rel="noopener">Millars</a> · <a href="https://commons.wikimedia.org/wiki/File:B%C3%BAnker_de_la_playa_de_los_Muertos.jpg" target="_blank" rel="noopener">Josi</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_Mesa_Rold%C3%A1n_en_Carboneras_(Almer%C3%ADa).jpg" target="_blank" rel="noopener">Enlasnubesdealmeria</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Faro_de_Mesa_Rold%C3%A1n_(Carboneras).jpg" target="_blank" rel="noopener">Nicolas Vigier</a> (CC0).</p>

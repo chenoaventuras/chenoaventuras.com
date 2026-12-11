@@ -71,6 +71,8 @@ Te cuento qué es, cuándo se ve y qué hacer por los alrededores 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/burgo-de-osma-que-ver.html">El Burgo de Osma</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. El nivel del embalse cambia y la torre no siempre se ve: consulta el estado antes de ir. Fotos y vídeo con dron propios (noviembre de 2025).</p>

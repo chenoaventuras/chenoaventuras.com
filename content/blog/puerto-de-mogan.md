@@ -90,6 +90,8 @@ Te cuento qué ver y cuándo ir 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/piscinas-naturales-agaete.html">Piscinas naturales de Agaete (Las Salinas)</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. El horario del mercadillo, el aparcamiento y las excursiones pueden cambiar: consúltalos antes de ir. Fotos propias.</p>

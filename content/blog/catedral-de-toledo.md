@@ -78,6 +78,8 @@ Te cuento cuánto cuesta, quién entra gratis, el horario y qué no perderte �
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/illan-de-vacas.html">Illán de Vacas</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en noviembre de 2026 en la web oficial de la Catedral Primada de Toledo. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Toledo_Cathedral,_from_Plaza_del_Ayuntamiento.jpg" target="_blank" rel="noopener">Nikthestunned</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Transparente_de_la_Catedral_de_Toledo,_Espa%C3%B1a.jpg" target="_blank" rel="noopener">Querubín Saldaña Sánchez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Catedral_de_Toledo._Coro_Bajo.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Sacrist%C3%ADa_Mayor._Catedral_de_Toledo.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Toledo_-_Catedral_de_Santa_Maria_int_03.jpg" target="_blank" rel="noopener">Selbymay</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Puerta_del_Perd%C3%B3n_(Catedral_de_Toledo)_-_view_2.JPG" target="_blank" rel="noopener">Daderot</a> (dominio público).</p>

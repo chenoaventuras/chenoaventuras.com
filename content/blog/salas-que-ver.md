@@ -96,6 +96,8 @@ Te cuento qué ver, su historia y cómo llegar 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/muniellos-que-ver.html">Reserva de Muniellos</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Colegiata_de_Santa_Mar%C3%ADa_la_Mayor,_Salas_03.jpg" target="_blank" rel="noopener">Simon Burchell</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Salas,_Asturias_03.jpg" target="_blank" rel="noopener">Simon Burchell</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Salas,_Asturias_05.jpg" target="_blank" rel="noopener">Simon Burchell</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Salas,_Asturias_01.jpg" target="_blank" rel="noopener">Simon Burchell</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Colegiata_de_Santa_Mar%C3%ADa_la_Mayor,_Salas_01.jpg" target="_blank" rel="noopener">Simon Burchell</a> (CC BY-SA 4.0).</p>

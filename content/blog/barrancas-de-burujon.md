@@ -72,6 +72,8 @@ Te cuento cómo llegar, dónde aparcar y qué esperar 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/illan-de-vacas.html">Illán de Vacas</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. El aparcamiento, las tasas y el acceso en coche pueden cambiar: consúltalos antes de ir. Fotos propias.</p>

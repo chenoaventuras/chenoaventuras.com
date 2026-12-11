@@ -90,6 +90,8 @@ Te cuento el trazado, los tramos y cómo organizarla 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/laboral-ciudad-de-la-cultura.html">Laboral Ciudad de la Cultura en Gijón</a> y <a href="/blog/muniellos-que-ver.html">Reserva de Muniellos</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Requejada._Senda_del_Oso_01.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Requejada._Senda_del_Oso_02.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Senda_del_Oso_Lago_de_Valdemurio.jpg" target="_blank" rel="noopener">Sammy pompon</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Vacas_Senda_del_Oso.jpg" target="_blank" rel="noopener">Sammy pompon</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:El_Tremedal_02.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Proaza_(Proaza,_Asturias).jpg" target="_blank" rel="noopener">Carmenmoran</a> (CC BY 4.0).</p>

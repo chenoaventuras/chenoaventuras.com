@@ -103,6 +103,8 @@ Una **ermita que se esconde en una cueva** sobre el río Duero, una plaza mayor 
 <!--te-puede-interesar-->
 <div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/laguna-negra-de-urbion.html">la Laguna Negra de Urbión</a></div>
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/burgo-de-osma-que-ver.html">El Burgo de Osma</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026 en webs oficiales de turismo y guías de viaje. Los horarios y condiciones de visita cambian: confírmalos antes de ir. Fotos propias, salvo San Juan de Duero (<a href="https://commons.wikimedia.org/wiki/Category:San_Juan_de_Duero" target="_blank" rel="noopener">Diego Delso</a>, CC BY-SA 4.0) y Santo Domingo (<a href="https://commons.wikimedia.org/wiki/File:Soria_-_Santo_Domingo_02.jpg" target="_blank" rel="noopener">Zarateman</a>, CC BY-SA 3.0 es), y el Parque del Castillo (<a href="https://commons.wikimedia.org/wiki/File:Parque_del_Castillo_-_23.jpg" target="_blank" rel="noopener">MiguelAlanCS</a>, CC BY-SA 4.0), de Wikimedia Commons.</p>

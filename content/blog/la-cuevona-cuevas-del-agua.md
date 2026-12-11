@@ -89,6 +89,8 @@ Te cuento cómo llegar, qué ver y qué hacer en el pueblo 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/laboral-ciudad-de-la-cultura.html">Laboral Ciudad de la Cultura en Gijón</a> y <a href="/blog/lagos-de-covadonga.html">Lagos de Covadonga</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:02o_La_Cuevona_Asturias_Ni.jpg" target="_blank" rel="noopener">Nicolás Pérez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:02k_La_Cuevona_Asturias_Ni.jpg" target="_blank" rel="noopener">Nicolás Pérez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:03g_La_Cuevona_Asturias_Ni.jpg" target="_blank" rel="noopener">Nicolás Pérez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:02s_La_Cuevona_Asturias_Ni.jpg" target="_blank" rel="noopener">Nicolás Pérez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:02u_La_Cuevona_Asturias_Ni.jpg" target="_blank" rel="noopener">Nicolás Pérez</a> (CC BY-SA 4.0).</p>

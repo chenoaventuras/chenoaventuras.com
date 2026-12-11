@@ -95,6 +95,8 @@ Te cuento qué ver, su historia y qué hacer alrededor 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/laboral-ciudad-de-la-cultura.html">Laboral Ciudad de la Cultura en Gijón</a> y <a href="/blog/lagos-de-covadonga.html">Lagos de Covadonga</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cangas_de_On%C3%ADs_-_Puente_romano_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Puente_romano_de_Cangas_de_On%C3%ADs,_Asturias.jpg" target="_blank" rel="noopener">David Álvarez López</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:J22_820_Cangas_de_On%C3%ADs,_Puente_romano.jpg" target="_blank" rel="noopener">Falk2</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Capilla_de_la_Santa_Cruz_(s._VIII).jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Capilla_de_la_Santa_Cruz._Cangas_de_On%C3%ADs.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0).</p>

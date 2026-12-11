@@ -82,6 +82,8 @@ Te cuento qué ver, en qué orden hacerlo en un día (o en dos) y cómo ahorrar 
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/illan-de-vacas.html">Illán de Vacas</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Los horarios, precios y condiciones de la pulsera turística pueden cambiar: consúltalos en las webs oficiales. Fotos propias.</p>

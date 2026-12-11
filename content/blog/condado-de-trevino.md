@@ -102,6 +102,8 @@ Te cuento por qué pasa esto y qué ver allí 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/merindades-burgos-que-ver.html">Las Merindades de Burgos</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026.  Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Otxate_-_Campanario_02.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AErmita_de_San_Vicentejo.JPG" target="_blank" rel="noopener">Eltitomac</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_Pueblo_01.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_Pueblo_02.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_-_Palacio_de_los_Condes_de_Trevi%C3%B1o_%28Ayuntamiento_del_Condado_de_Trevi%C3%B1o%29_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_-_Cerro_de_Trevi%C3%B1o_01.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACampo_de_colza_en_Trevi%C3%B1o_3.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0).</p>

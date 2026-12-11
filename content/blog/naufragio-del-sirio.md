@@ -67,6 +67,8 @@ Te cuento qué pasó, los héroes de la historia y dónde descansan sus restos �
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/bateria-castillitos-cartagena.html">Batería de Castillitos (Cartagena)</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Horarios, accesos y precios pueden cambiar: consúltalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ABenedito_Calixto_-_Naufr%C3%A1gio_do_S%C3%ADrio%2C_1907.jpg" target="_blank" rel="noopener">Benedito Calixto</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File%3ADC-1906-33-d_Sirio.jpg" target="_blank" rel="noopener">Achille Beltrame</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File%3APlaca_conmemorativa_del_naufragio_del_Sirio_%2820230508_093622%29.jpg" target="_blank" rel="noopener">P4K1T0</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AIslas_Hormigas_-_Cabo_de_Palos.jpg" target="_blank" rel="noopener">P4K1T0</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AFaro%2C_Cabo_de_Palos%2C_Murcia%2C_Espa%C3%B1a%2C_2022-07-16%2C_DD_01.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APecio_Naranjito%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-16%2C_DD_02.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0).</p>

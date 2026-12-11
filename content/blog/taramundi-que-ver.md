@@ -94,6 +94,8 @@ Te cuento qué ver, qué comprar y cómo organizar la visita 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/muniellos-que-ver.html">Reserva de Muniellos</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Taramundi_(1).jpg" target="_blank" rel="noopener">Vanbasten 23</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Town_of_Taramundi.JPG" target="_blank" rel="noopener">Asturkian</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Bres_(Taramundi,_Asturias).jpg" target="_blank" rel="noopener">Carmenmoran</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:TARAMUNDI,_ZONA_DEL_MOLINO_-_panoramio.jpg" target="_blank" rel="noopener">Manuel Velazquez</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Mazonovo_Taramundi_Os_teixois.JPG" target="_blank" rel="noopener">FranchoBeltrán</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:Taramundi7_Teixois_bat%C3%A1n_lou.jpg" target="_blank" rel="noopener">MyName (Lourdes)</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Norte_de_Espa%C3%B1a_Agosto_2020_13_24_30_670000.jpeg" target="_blank" rel="noopener">Robot8A</a> (CC BY-SA 4.0).</p>

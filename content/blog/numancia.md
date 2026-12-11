@@ -69,6 +69,8 @@ Te cuento cómo visitarla, horarios, precio y qué ver 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/burgo-de-osma-que-ver.html">El Burgo de Osma</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Horarios, precios e historia de las fichas oficiales de Turismo de Castilla y León: <a href="https://www.turismocastillayleon.com/es/patrimonio-cultura/numancia" target="_blank" rel="noopener">Numancia</a> y <a href="https://www.turismocastillayleon.com/es/patrimonio-cultura/museo-numantino-soria" target="_blank" rel="noopener">Museo Numantino</a>, consultadas el 29 de noviembre de 2026; pueden cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Numancia_-_Reenactment.jpg" target="_blank" rel="noopener">Franciscojhh</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Esquina_en_Numancia.jpg" target="_blank" rel="noopener">Javier Mediavilla Ezquibela</a> (CC BY 2.5) · <a href="https://commons.wikimedia.org/wiki/File:NUMANCIA_DESDE_LA_ENTRADA_AL_PUEBLO.JPG" target="_blank" rel="noopener">Tardesil</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Olla,_Yacimiento_arqueol%C3%B3gico_de_Numancia_(Garray).jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0).</p>

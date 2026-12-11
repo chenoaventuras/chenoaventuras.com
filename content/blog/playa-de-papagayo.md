@@ -75,6 +75,8 @@ Cinco calas de **arena dorada y aguas turquesas** al sur de Lanzarote, dentro de
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/teguise-que-ver.html">Teguise (Lanzarote)</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. La tasa, el horario del parking y el acceso por la pista pueden cambiar: consúltalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Lanzarote_Playas_de_Papagayo_R21.jpg" target="_blank" rel="noopener">Marc Ryckaert</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Lanzarote_Playas_de_Papagayo_R15.jpg" target="_blank" rel="noopener">Marc Ryckaert</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Lanzarote_Playas_de_Papagayo_R09.jpg" target="_blank" rel="noopener">Marc Ryckaert</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Papagayo-Str%C3%A4nde,_Luftbild.JPG" target="_blank" rel="noopener">Wiki05</a> (CC0).</p>

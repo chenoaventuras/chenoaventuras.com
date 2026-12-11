@@ -87,6 +87,8 @@ El truco está en la marea. Te cuento cuándo ir para verla con agua 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/mirador-del-fitu.html">Mirador del Fitu</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Consulta la tabla de mareas de Llanes antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AGulpiyuri.jpg" target="_blank" rel="noopener">Ramon Diaz</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File%3APlaya_de_Gulpiyuri_-_panoramio.jpg" target="_blank" rel="noopener">Fernando Vázquez</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AGulpiyuri_spiaggia.jpg" target="_blank" rel="noopener">Franciaio</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3APlaya_de_San_Antolin.jpg" target="_blank" rel="noopener">J.L. Maral</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACubos_de_la_memoria_%28Llanes%29.jpg" target="_blank" rel="noopener">Pedro M. Martinez Corada</a> (CC BY-SA 3.0).</p>

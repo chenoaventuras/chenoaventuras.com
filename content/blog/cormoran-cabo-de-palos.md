@@ -69,6 +69,8 @@ La próxima vez que veas un pájaro negro inmóvil sobre una roca con las alas a
 
 ¿Conocías estas curiosidades sobre los cormoranes? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para más fauna y rincones de España, y échale un vistazo al resto del blog para seguir descubriendo curiosidades como esta.
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/bateria-castillitos-cartagena.html">Batería de Castillitos (Cartagena)</a>.</div>
+
 <!--te-puede-interesar-->
 <div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/pecio-naranjito-cabo-de-palos.html">el pecio del Naranjito</a></div>
 

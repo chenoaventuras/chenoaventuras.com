@@ -82,6 +82,8 @@ Te cuento cómo llegar y qué se puede (y qué no) hacer 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/barco-telamon-lanzarote.html">Barco Telamon</a> y <a href="/blog/teguise-que-ver.html">Teguise (Lanzarote)</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Los accesos, las vallas y las normas de protección pueden cambiar: consúltalos antes de ir. Fotos propias.</p>
