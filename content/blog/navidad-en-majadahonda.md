@@ -94,6 +94,9 @@ Te dejo lo más importante del programa oficial del Ayuntamiento 👇
 
 <!--faq-->
 
+<!--ferrero-finalistas-->
+<div class="article__callout">🍫 <strong>Pueblo de Navidad Ferrero Rocher 2026:</strong> la final es entre <strong>Ciudad Rodrigo</strong> y <strong>Cazorla</strong>. Si quieres conocerlos: <a href="https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Ciudad Rodrigo</a> · <a href="https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Cazorla con cata de aceite</a>. Más en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">la guía del concurso</a>.</div>
+
 <!--despues-de-navidad-->
 <div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>, <a href="/blog/parque-europa-torrejon.html">Parque Europa de Torrejón de Ardoz</a> y <a href="/blog/palacio-real-de-madrid.html">Palacio Real de Madrid</a>.</div>
 

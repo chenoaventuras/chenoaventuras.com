@@ -95,6 +95,9 @@ Te cuento las fechas y horarios oficiales y qué no perderte 👇
 
 <!--faq-->
 
+<!--ferrero-finalistas-->
+<div class="article__callout">🍫 <strong>Pueblo de Navidad Ferrero Rocher 2026:</strong> la final es entre <strong>Ciudad Rodrigo</strong> y <strong>Cazorla</strong>. Si quieres conocerlos: <a href="https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Ciudad Rodrigo</a> · <a href="https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Cazorla con cata de aceite</a>. Más en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">la guía del concurso</a>.</div>
+
 <!--despues-de-navidad-->
 <div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/valldemossa-que-ver.html">Valldemossa</a>, <a href="/blog/soller-que-ver.html">Sóller</a> y <a href="/blog/sa-calobra.html">Sa Calobra y el Torrent de Pareis</a>.</div>
 

@@ -82,6 +82,9 @@ Te dejo horarios, qué ver y cómo combinarlo con Vegueta y Triana 👇
 
 <!--faq-->
 
+<!--ferrero-finalistas-->
+<div class="article__callout">🍫 <strong>Pueblo de Navidad Ferrero Rocher 2026:</strong> la final es entre <strong>Ciudad Rodrigo</strong> y <strong>Cazorla</strong>. Si quieres conocerlos: <a href="https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Ciudad Rodrigo</a> · <a href="https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Cazorla con cata de aceite</a>. Más en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">la guía del concurso</a>.</div>
+
 <!--despues-de-navidad-->
 <div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a>, <a href="/blog/roque-nublo.html">Roque Nublo</a> y <a href="/blog/las-palmas-vegueta.html">Las Palmas de Gran Canaria</a>.</div>
 

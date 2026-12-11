@@ -87,6 +87,9 @@ Te dejo los horarios de cada cosa y cómo combinarlo con la muralla iluminada �
 
 <!--faq-->
 
+<!--ferrero-finalistas-->
+<div class="article__callout">🍫 <strong>Pueblo de Navidad Ferrero Rocher 2026:</strong> la final es entre <strong>Ciudad Rodrigo</strong> y <strong>Cazorla</strong>. Si quieres conocerlos: <a href="https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Ciudad Rodrigo</a> · <a href="https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Cazorla con cata de aceite</a>. Más en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">la guía del concurso</a>.</div>
+
 <!--despues-de-navidad-->
 <div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/palacio-real-la-granja.html">Palacio Real de La Granja</a>, <a href="/blog/alcazar-de-segovia.html">Alcázar de Segovia</a> y <a href="/blog/castillo-de-coca.html">Castillo de Coca (Segovia)</a>.</div>
 

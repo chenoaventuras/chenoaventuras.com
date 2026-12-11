@@ -96,6 +96,9 @@ Te cuento a qué hora es el encendido, qué calles merecen la pena y cómo combi
 
 <!--faq-->
 
+<!--ferrero-finalistas-->
+<div class="article__callout">🍫 <strong>Pueblo de Navidad Ferrero Rocher 2026:</strong> la final es entre <strong>Ciudad Rodrigo</strong> y <strong>Cazorla</strong>. Si quieres conocerlos: <a href="https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Ciudad Rodrigo</a> · <a href="https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Cazorla con cata de aceite</a>. Más en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">la guía del concurso</a>.</div>
+
 <!--despues-de-navidad-->
 <div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/alhambra-entradas-que-ver.html">Alhambra de Granada</a>, <a href="/blog/guadix-cuevas.html">Guadix</a> y <a href="/blog/alcala-la-real-fortaleza-de-la-mota.html">Fortaleza de la Mota (Alcalá la Real)</a>.</div>
 

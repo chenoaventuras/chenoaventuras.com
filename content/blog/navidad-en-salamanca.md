@@ -80,6 +80,9 @@ Te cuento qué ver, horarios y fechas clave 👇
 <!--te-puede-interesar-->
 <div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/alba-de-tormes-que-ver.html">Alba de Tormes: la tumba de Santa Teresa</a> · <a href="/blog/candelario-que-ver.html">Candelario: batipuertas y regaderas</a> · <a href="/blog/san-martin-del-castanar-que-ver.html">San Martín del Castañar</a></div>
 
+<!--ferrero-finalistas-->
+<div class="article__callout">🍫 <strong>Pueblo de Navidad Ferrero Rocher 2026:</strong> la final es entre <strong>Ciudad Rodrigo</strong> y <strong>Cazorla</strong>. Si quieres conocerlos: <a href="https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Ciudad Rodrigo</a> · <a href="https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Cazorla con cata de aceite</a>. Más en <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">la guía del concurso</a>.</div>
+
 <!--despues-de-navidad-->
 <div class="article__callout">📌 <strong>Para después de las fiestas:</strong> <a href="/blog/ciudad-rodrigo-que-ver.html">Ciudad Rodrigo, a una hora de Salamanca</a></div>
 

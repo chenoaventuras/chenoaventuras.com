@@ -15,14 +15,18 @@ wide: true
 updated: 2026-12-07
 guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
 guiaTitulo: 'Guías gratis de Ciudad Rodrigo y Cazorla'
-actividadesTitulo: 'Visitas guiadas en los pueblos candidatos'
+actividadesTitulo: 'Visitas guiadas en Ciudad Rodrigo, Cazorla y los demás candidatos'
 actividades:
   - t: "Visita guiada por Cazorla + cata de aceite"
     u: "https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/"
-  - t: "Free tour por Betanzos"
-    u: "https://www.civitatis.com/es/betanzos/free-tour-betanzos/"
   - t: "Free tour por Ciudad Rodrigo"
     u: "https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/"
+  - t: "Visita guiada por Ciudad Rodrigo"
+    u: "https://www.civitatis.com/es/ciudad-rodrigo/visita-guiada-ciudad-rodrigo/"
+  - t: "Tour por el Parque Natural de las Sierras de Cazorla"
+    u: "https://www.civitatis.com/es/cazorla/tour-sierras-cazorla/"
+  - t: "Free tour por Betanzos"
+    u: "https://www.civitatis.com/es/betanzos/free-tour-betanzos/"
   - t: "Visita guiada por Olivenza"
     u: "https://www.civitatis.com/es/olivenza/visita-guiada-olivenza/"
   - t: "Visita guiada por Albarracín"
