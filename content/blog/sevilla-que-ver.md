@@ -44,6 +44,8 @@ Una **catedral gótica con un antiguo minarete**, un **palacio mudéjar** todav�
 
 <div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>Sevilla</strong>, la Catedral (con la Giralda) y el Real Alcázar son lo que más se llena: <strong>compra las entradas con antelación</strong>. Según sus webs oficiales, la entrada general de la Catedral cuesta 13 € online (14 € en taquilla) y la del Real Alcázar, 15,50 €. Los horarios cambian por culto y fiestas: confírmalos antes de ir.</div>
 
+<p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-sevilla.html">qué reservar en Sevilla</a> antes de ir.</p>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral y Giralda</span></div><div><b>🏰</b><span>Real Alcázar</span></div><div><b>🏛️</b><span>Plaza de España</span></div><div><b>🍄</b><span>Las Setas</span></div><div><b>🍤</b><span>Tapas</span></div></div>
 

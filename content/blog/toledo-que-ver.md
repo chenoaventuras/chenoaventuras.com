@@ -45,6 +45,8 @@ Te cuento qué ver, en qué orden hacerlo en un día (o en dos) y cómo ahorrar 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> a <strong>Toledo</strong> se llega desde Madrid-Atocha en tren Avant en unos 30-35 minutos (bus: en torno a una hora; coche: una hora aproximadamente). De la estación al casco histórico hay una cuesta: cuenta 20-30 minutos andando o un bus urbano. En un día ves lo principal; con dos, lo disfrutas sin correr y ves el atardecer.</div>
 
+<p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-toledo.html">qué reservar en Toledo</a> antes de ir.</p>
+
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Videomapping en la Puerta de Bisagra (4 y 5 de diciembre), luz y sonido en Zocodover y belenes en mi post de <a href="/blog/navidad-en-toledo.html">Navidad en Toledo 2026</a>.</div>
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral Primada</span></div><div><b>🏰</b><span>Alcázar</span></div><div><b>🕍</b><span>Sinagogas</span></div><div><b>🎨</b><span>El Greco</span></div><div><b>🗡️</b><span>Mazapán</span></div></div>

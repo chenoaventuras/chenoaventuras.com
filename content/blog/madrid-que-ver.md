@@ -41,6 +41,8 @@ Un **palacio real**, un **templo egipcio** de más de dos mil años, la mayor co
 
 <div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Madrid</strong> se ve en <strong>dos días</strong> y lo esencial a pie. Compra online el Palacio Real y el Prado para evitar cola. Según la web oficial del Reina Sofía, la entrada es <strong>gratuita</strong> de lunes a sábado de 19:00 a 21:00 (martes cierra) y los domingos de 12:30 a 14:30 reservando entrada; la general cuesta 12 €.</div>
 
+<p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-madrid.html">qué reservar en Madrid</a> antes de ir.</p>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Palacio Real</span></div><div><b>🎨</b><span>Museo del Prado</span></div><div><b>🌳</b><span>El Retiro</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>⛩️</b><span>Templo de Debod</span></div></div>
 

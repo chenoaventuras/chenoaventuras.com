@@ -33,6 +33,8 @@ Una basílica de **Gaudí** que lleva en obras desde 1882, un casco gótico de c
 
 <div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> En <strong>Barcelona</strong> reserva antes de viajar la <strong>Sagrada Família</strong> (online, con franja horaria; según su web, básica 26 € y con torres 36 €), el Park Güell (zona monumental con hora) y Casa Batlló y La Pedrera (desde unos 29 €). Muévete en metro y a pie y vigila los carteristas en La Rambla.</div>
 
+<p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-barcelona.html">qué reservar en Barcelona</a> antes de ir.</p>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Sagrada Família</span></div><div><b>🦎</b><span>Park Güell</span></div><div><b>🏠</b><span>Casa Batlló</span></div><div><b>🏘️</b><span>Barrio Gótico</span></div><div><b>🏖️</b><span>Barceloneta</span></div></div>
 

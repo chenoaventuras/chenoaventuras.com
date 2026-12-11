@@ -43,6 +43,8 @@ Una **mezquita que es catedral**, un puente romano, una judería de calles estre
 
 <div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Córdoba</strong> se ve en <strong>un día</strong> y el casco histórico se recorre a pie. Según la web oficial, la <strong>Mezquita-Catedral</strong> cuesta <strong>15 €</strong> (12 € reducida) y el campanario 4 € aparte; de lunes a sábado, de 8:30 a 9:30, hay visita individual gratuita. Confirma horarios antes de ir. En mayo, la Fiesta de los Patios.</div>
 
+<p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-cordoba.html">qué reservar en Córdoba</a> antes de ir.</p>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕌</b><span>Mezquita-Catedral</span></div><div><b>🏘️</b><span>Judería</span></div><div><b>🏰</b><span>Alcázar</span></div><div><b>🌉</b><span>Puente Romano</span></div><div><b>🍲</b><span>Salmorejo</span></div></div>
 

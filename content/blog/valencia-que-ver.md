@@ -48,6 +48,8 @@ Te cuento qué ver en Valencia, cómo organizarte, dónde comer una **paella de 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa mediterránea, a <strong>menos de 2 horas de Madrid en AVE</strong> y a unos 350 km de Barcelona. <strong>Tiempo:</strong> <strong>Dos días</strong> para lo imprescindible. <strong>Tres</strong> si quieres Albufera, playa y algún museo con calma.</div>
 
+<p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-valencia.html">qué reservar en Valencia</a> antes de ir.</p>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Ciudad de las Artes</span></div><div><b>⛪</b><span>Catedral y Miguelete</span></div><div><b>🏛️</b><span>Lonja de la Seda</span></div><div><b>🛒</b><span>Mercado Central</span></div><div><b>🌳</b><span>Jardín del Turia</span></div></div>
 

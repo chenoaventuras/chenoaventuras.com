@@ -50,6 +50,8 @@ En este post te cuento todo lo que necesitas: cómo conseguir entradas para la A
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Al pie de <strong>Sierra Nevada</strong>, en Andalucía oriental. A unos <strong>420 km de Madrid</strong> y a hora y media de la costa. <strong>Tiempo:</strong> <strong>Dos días</strong> para verla bien: uno entero para la Alhambra y otro para el Albaicín, el Sacromonte y el centro. <strong>Entradas:</strong> La Alhambra general cuesta <strong>21 € en taquilla</strong> (unos 22,27 € online). Cómprala con <strong>semanas de antelación</strong>.</div>
 
+<p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-granada.html">qué reservar en Granada</a> antes de ir.</p>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕌</b><span>Alhambra</span></div><div><b>🏘️</b><span>Albaicín</span></div><div><b>🌄</b><span>Mirador de San Nicolás</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🍢</b><span>Tapas gratis</span></div></div>
 
