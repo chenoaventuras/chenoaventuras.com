@@ -17,12 +17,12 @@ faqTitulo: "Dudas sobre reservar en Barcelona"
 faq:
   - q: "¿Qué hay que reservar antes de ir a Barcelona?"
     a: "La Sagrada Família, la zona monumental del Park Güell, la Casa Batlló y La Pedrera, que se venden con hora."
-  - q: "¿Cuánto antes hay que comprar la Sagrada Família?"
-    a: "Según su web oficial, las entradas se compran online con franja horaria y con unos dos meses de antelación."
+  - q: "¿Dónde se compran las entradas de la Sagrada Família?"
+    a: "Según su web oficial, las entradas solo se venden online. Conviene comprarlas con antelación, sobre todo en fines de semana y puentes."
   - q: "¿Qué excursiones se hacen desde Barcelona?"
     a: "Montserrat, Girona y Figueres (con el Museo Dalí) son las más populares."
 ---
-<div class="article__callout"><strong>Respuesta rápida:</strong> en Barcelona reserva antes de viajar la <strong>Sagrada Família</strong> (entrada online con franja horaria, con unos dos meses de antelación según su web oficial), la zona monumental del <strong>Park Güell</strong> (con hora), la <strong>Casa Batlló</strong> y <strong>La Pedrera</strong>. Las excursiones a Montserrat, Girona o Figueres se reservan con menos antelación.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> en Barcelona reserva antes de viajar la <strong>Sagrada Família</strong> (las entradas solo se compran online), la zona monumental del <strong>Park Güell</strong> (con hora), la <strong>Casa Batlló</strong> y <strong>La Pedrera</strong>. Las excursiones a Montserrat, Girona o Figueres se reservan con menos antelación.</div>
 
 Barcelona se llena todo el año y lo de Gaudí se agota. Esto es lo que yo reservaría antes de ir. Si aún estás organizando el viaje, mira <a href="/blog/barcelona-que-ver.html">qué ver en Barcelona</a>.
 
@@ -51,9 +51,9 @@ Barcelona se llena todo el año y lo de Gaudí se agota. Esto es lo que yo reser
 </ul>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
-<li><strong>Sagrada Família:</strong> entradas online con franja horaria; según su web oficial, la básica cuesta 26 € y la que incluye torres, 36 €.</li>
-<li><strong>Park Güell:</strong> la zona monumental es de pago y con hora reservada; el resto del parque es de acceso libre.</li>
-<li><strong>Casa Batlló y La Pedrera:</strong> las visitas empiezan desde unos 29 € según sus webs oficiales; en taquilla suele salir más cara.</li>
+<li><strong>Sagrada Família:</strong> las entradas solo se compran online; según su web oficial, la básica cuesta 26 € y la que incluye torres, 36 €. Antes de ir, mira en su web que la basílica esté abierta ese día, porque a veces cierra temporalmente.</li>
+<li><strong>Park Güell:</strong> la zona monumental cuesta 18 € según su web oficial y se entra por franja horaria, así que compra con antelación; el resto del parque es de acceso libre.</li>
+<li><strong>Casa Batlló y La Pedrera:</strong> las entradas generales empiezan desde 29 € según sus webs oficiales.</li>
 <li><strong>Muévete en metro y a pie</strong>, evita el coche y vigila los carteristas en La Rambla.</li>
 </ul>
 
