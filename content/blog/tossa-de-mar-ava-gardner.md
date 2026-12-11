@@ -57,6 +57,8 @@ En **1950** llegó a un pequeño pueblo de la Costa Brava la actriz más famosa 
 
 Te cuento la historia y qué ver en su espectacular **Vila Vella** amurallada 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Tossa de Mar</strong> está en la Costa Brava (Girona), a 1 hora y cuarto de Barcelona. La <strong>Vila Vella</strong> amurallada se visita gratis; con medio día ves el recinto y la playa, y con un día, también las calas. En 1950 Ava Gardner rodó aquí «Pandora y el holandés errante» y tiene tiene estatua en la Vila Vella desde 1998.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Vila Vella</span></div><div><b>🗽</b><span>Estatua de Ava</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🌄</b><span>Mirador</span></div><div><b>🏖️</b><span>Playa</span></div></div>
 

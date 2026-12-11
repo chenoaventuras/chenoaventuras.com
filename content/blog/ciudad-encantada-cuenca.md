@@ -47,6 +47,8 @@ Imagina un bosque de pinos donde, entre los árboles, aparecen setas gigantes, b
 
 Es una de las visitas imprescindibles de la **Serranía de Cuenca** y se hace en hora y media, así que encaja en cualquier escapada. Aquí te cuento cuánto cuesta, el horario, qué formaciones no te puedes perder y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Ciudad Encantada</strong> cuesta 5 € (adultos) y 4 € (niños de 8 a 12 años, jubilados y familia numerosa); menores de 7 años, gratis. La entrada se compra solo en taquilla (sin venta online). Abre todos los días a las 10:00. La ruta circular es de 3 km, unos 90 minutos, y no es apta para carritos ni sillas de ruedas.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Formaciones de roca</span></div><div><b>🥾</b><span>Ruta de 3 km</span></div><div><b>🐘</b><span>Tormo Alto</span></div><div><b>🛝</b><span>El Tobogán</span></div><div><b>🌲</b><span>Pinares</span></div></div>
 

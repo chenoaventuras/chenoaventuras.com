@@ -48,6 +48,8 @@ Imagina que vas a casa de tu vecino y **cambias de país**. En **Rihonor de Cast
 
 Te cuento cómo es, cómo se llaman las dos mitades y qué ver allí 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Rihonor de Castilla</strong> es un pueblo partido por la frontera entre España y Portugal, al norte de la Sierra de la Culebra (Zamora), a 22 km de Bragança. Es gratis y con un par de horas recorres las dos partes. Ojo: en Portugal es una hora menos.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🇵🇹</b><span>Mitad en Portugal</span></div><div><b>🏘️</b><span>Un solo pueblo</span></div><div><b>🧱</b><span>Frontera</span></div><div><b>🏞️</b><span>Río</span></div><div><b>🤝</b><span>Pueblo comunitario</span></div></div>
 

@@ -39,6 +39,8 @@ Una costa de lava donde el mar **entra y revienta en cuevas y túneles**, y a po
 
 Te cuento cómo llegar y qué se puede (y qué no) hacer 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Los Hervideros y El Golfo</strong> están en la costa suroeste de Lanzarote, por la LZ-703: desde las Salinas de Janubio son unos 5 minutos en coche. Se ven gratis. El mar entra con fuerza en los túneles: sigue los senderos y no te acerques a los bordes con oleaje. En la Laguna Verde está prohibido bajar y bañarse; solo se mira desde el mirador.</div>
+
 <div class="article__callout"><strong>Cómo llegar, en corto:</strong> Los Hervideros están en el suroeste de Lanzarote, a unos 11 km de Yaiza y 35 km de Arrecife, por la carretera costera LZ-703. Tienen aparcamiento propio, y El Golfo y el Charco de los Clicos quedan unos kilómetros más al norte.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

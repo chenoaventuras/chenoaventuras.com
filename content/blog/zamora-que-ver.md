@@ -47,6 +47,8 @@ Una ciudad dorada sobre un cerro, asomada al Duero, con más iglesias románicas
 
 Te cuento qué ver, la historia del cerco que dio lugar a un refrán, su ruta del románico y del modernismo, qué comer y qué ver cerca 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Zamora</strong> está a orillas del Duero, a 65 km de Salamanca, 100 de Valladolid y unos 250 de Madrid. Con un día ves el casco histórico; con dos, añade Toro o los Arribes. Pasear es gratis; la catedral con sus museos tiene entrada conjunta (consulta horarios). De su cerco de 1072 viene el refrán «No se ganó Zamora en una hora».</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🌉</b><span>Puente de Piedra</span></div><div><b>🏺</b><span>Aceñas de Olivares</span></div><div><b>⛪</b><span>Románico</span></div></div>
 

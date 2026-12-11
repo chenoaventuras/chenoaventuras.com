@@ -44,6 +44,8 @@ Dos monasterios en un valle verde de La Rioja, uno pequeño y austero pegado a u
 
 Te cuento qué ver en Suso y Yuso, la historia de las Glosas, la leyenda de los bueyes y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> los monasterios de <strong>Suso y Yuso</strong> (San Millán de la Cogolla, La Rioja) están a unos 45 km de Logroño, en el valle del Cárdenas, y son Patrimonio de la Humanidad desde 1997. Con medio día ves los dos con visitas guiadas. Aquí se escribieron las Glosas Emilianenses, unos de los textos más antiguos conocidos en romance, antecesor del castellano.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Monasterio de Suso</span></div><div><b>⛪</b><span>Monasterio de Yuso</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>📖</b><span>Cuna del castellano</span></div><div><b>🏘️</b><span>Pueblo</span></div></div>
 
