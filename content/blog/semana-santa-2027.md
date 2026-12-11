@@ -66,6 +66,8 @@ En 2027 la Semana Santa cae pronto: del **21 al 28 de marzo**. Aquí tienes las 
 <li><strong>Para combinar con turismo:</strong> Granada (Alhambra), Cáceres (ciudad monumental) o Cartagena (teatro romano).</li>
 </ul>
 
+<div class="article__callout">🧳 <strong>¿Buscas dónde escaparte?</strong> Mira <a href="/blog/donde-ir-semana-santa-2027.html">dónde ir en Semana Santa 2027</a>: pueblos, playa, naturaleza, nieve y las reservas que se agotan.</div>
+
 <!--actividades-->
 
 <!--faq-->
