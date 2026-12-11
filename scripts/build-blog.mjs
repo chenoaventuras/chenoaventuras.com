@@ -131,6 +131,17 @@ const FOOTER = `
   <script src="/assets/js/main.js?v=20261103c"></script>
   <script defer src="/_vercel/insights/script.js"></script>`;
 
+// Google corta las meta descripciones por encima de ~160 caracteres: las acortamos en el último punto o palabra
+function recortarDescripcion(t, max = 160) {
+  const txt = String(t || "").replace(/\s+/g, " ").trim();
+  if (txt.length <= max) return txt;
+  const corte = txt.slice(0, max);
+  const punto = Math.max(corte.lastIndexOf(". "), corte.lastIndexOf("? "), corte.lastIndexOf("! "));
+  if (punto >= 90) return corte.slice(0, punto + 1);
+  const espacio = corte.slice(0, max - 1).lastIndexOf(" ");
+  return corte.slice(0, espacio > 0 ? espacio : max - 1).replace(/[,;:\s]+$/, "") + "…";
+}
+
 function shell({ title, description, canonical, image, ogType = "website", jsonld = "", body, extraHead = "", current = "blog", mainClass = "", noindex = false }) {
   const img = image || OG_DEFAULT;
   return `<!DOCTYPE html>
@@ -139,7 +150,7 @@ function shell({ title, description, canonical, image, ogType = "website", jsonl
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${esc(title)}</title>
-  <meta name="description" content="${esc(description)}" />
+  <meta name="description" content="${esc(recortarDescripcion(description))}" />
   <link rel="preload" href="/assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/Inter-Black.otf" as="font" type="font/otf" crossorigin />
   <link rel="canonical" href="${esc(canonical)}" />
@@ -154,12 +165,12 @@ function shell({ title, description, canonical, image, ogType = "website", jsonl
   <meta property="og:site_name" content="Chenoaventuras" />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:title" content="${esc(title)}" />
-  <meta property="og:description" content="${esc(description)}" />
+  <meta property="og:description" content="${esc(recortarDescripcion(description))}" />
   <meta property="og:url" content="${esc(canonical)}" />
   <meta property="og:image" content="${esc(img)}" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(title)}" />
-  <meta name="twitter:description" content="${esc(description)}" />
+  <meta name="twitter:description" content="${esc(recortarDescripcion(description))}" />
   <meta name="twitter:image" content="${esc(img)}" />
   <link rel="stylesheet" href="/assets/css/styles.css?v=20261103g" />${extraHead}
   <script>document.documentElement.classList.add("js");</script>${jsonld ? `\n  <script type="application/ld+json">\n${jsonld}\n  </script>` : ""}
