@@ -54,6 +54,8 @@ Paisajes de lava negra, cráteres rojos, viñedos plantados en hoyos de ceniza y
 
 Es **Reserva de la Biosfera** y se recorre fácil en coche. Te dejo los 13 sitios que no te puedes perder 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Lanzarote</strong> se recorre fácil en coche: de norte a sur hay poco más de una hora. Entradas, según el CACT: Timanfaya 30 €, Jameos del Agua y Cueva de los Verdes 17 € cada uno, Mirador del Río y Jardín de Cactus 9 € (niños de 0 a 6 años, gratis). Se puede ir todo el año; el viento es habitual.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌋</b><span>Timanfaya</span></div><div><b>🏖️</b><span>Playas de Papagayo</span></div><div><b>🍇</b><span>La Geria</span></div><div><b>🧂</b><span>Salinas de Janubio</span></div><div><b>🏝️</b><span>La Graciosa</span></div></div>
 

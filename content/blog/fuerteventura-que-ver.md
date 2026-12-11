@@ -49,6 +49,8 @@ Playas de kilómetros sin edificios, lagunas turquesa que aparecen con la marea,
 
 Es **Reserva de la Biosfera** y se recorre de norte a sur en unas dos horas de coche. Te dejo mis 11 imprescindibles 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Fuerteventura</strong> se recorre de norte a sur en unas dos horas de coche. A Cofete se llega por pistas de tierra (mira las condiciones del seguro) y en la costa oeste hay corrientes peligrosas: báñate en playas del este o con bandera. El viento sopla casi siempre, ideal para kitesurf y windsurf.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏜️</b><span>Dunas de Corralejo</span></div><div><b>🏖️</b><span>Playas infinitas</span></div><div><b>🌋</b><span>Calderón Hondo</span></div><div><b>🏘️</b><span>Betancuria</span></div><div><b>🌬️</b><span>Viento</span></div></div>
 
