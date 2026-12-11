@@ -57,6 +57,8 @@ Más de 160 arcos de granito, casi 30 metros de altura en su punto más alto y *
 
 Te cuento qué ver, las mejores vistas y algunos trucos para la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Acueducto de Segovia</strong> es <strong>gratis</strong> verlo y rodearlo, a cualquier hora, y está iluminado de noche. Segovia queda a menos de media hora de Madrid en AVE. El Alcázar abre todos los días de 10:00 a 18:00 en invierno (hasta las 19:30 de abril a octubre).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Acueducto romano</span></div><div><b>🏰</b><span>Alcázar</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>😈</b><span>Leyenda del diablo</span></div><div><b>🐷</b><span>Cochinillo</span></div></div>
 

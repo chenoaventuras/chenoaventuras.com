@@ -44,6 +44,8 @@ Torres barrocas sobre la plaza del Obradoiro, un pórtico románico que parece t
 
 Te cuento el horario, qué se paga, el botafumeiro y los cambios por obras de este año 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Catedral de Santiago</strong>: entrar es <strong>gratis</strong> todos los días de 7:00 a 21:00 (sin mochilas). Museo + Pórtico de la Gloria: <strong>23 €</strong> (reducida 19 €). Visita a las cubiertas: 15 €. En 2026, según la web oficial, hay obras: misas del peregrino trasladadas y botafumeiro parado por restauración.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Entrada gratis</span></div><div><b>🗿</b><span>Pórtico de la Gloria</span></div><div><b>🔥</b><span>Botafumeiro</span></div><div><b>🏠</b><span>Visita a las cubiertas</span></div><div><b>🥾</b><span>Meta del Camino</span></div></div>
 

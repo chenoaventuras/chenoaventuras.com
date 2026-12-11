@@ -37,6 +37,8 @@ Un parque de **más de 20.000 hectáreas** de bosque, caliza y valles verdes en 
 
 Te cuento qué ver, qué rutas hacer y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Parque Natural de Ponga</strong>: 20.533 ha y Reserva de la Biosfera; lo más destacado es el <strong>hayedo de Peloño</strong>. El centro de interpretación está en San Juan de Beleño, capital del concejo. Hay rutas fáciles (Peloño, Taranes) y exigentes (Ventaniella, Valle Moro).</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍂</b><span>Hayedo de Peloño</span></div><div><b>⛪</b><span>San Juan de Beleño</span></div><div><b>🌍</b><span>Reserva de la Biosfera</span></div><div><b>🏞️</b><span>Valle</span></div><div><b>ℹ️</b><span>Centro de interpretación</span></div></div>
 

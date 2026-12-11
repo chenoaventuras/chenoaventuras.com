@@ -46,6 +46,8 @@ Una playa de **arena oscura** y aguas tranquilas rodeada de rocas, en la costa s
 
 Te cuento cómo es y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Patalavaca</strong> (Mogán, Gran Canaria) es una playa de arena oscura de unos <strong>300 m</strong> junto a Anfi del Mar. Suele estar concurrida y tiene mar tranquilo, socorristas, hamacas, restaurantes y paseo marítimo.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Arena oscura</span></div><div><b>🌊</b><span>Mar tranquilo</span></div><div><b>🪨</b><span>Rocas</span></div><div><b>🚿</b><span>Servicios</span></div><div><b>🏨</b><span>Junto a Anfi</span></div></div>
 

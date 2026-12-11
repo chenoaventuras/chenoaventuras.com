@@ -39,7 +39,9 @@ faq:
 ---
 Un **palacio real**, un **templo egipcio** de más de dos mil años, la mayor colección de pintura española del mundo y un parque Patrimonio de la Humanidad. **Madrid** es una ciudad grande, pero lo esencial se ve a pie en **dos días** si lo organizas por zonas. Aquí tienes el plan **día por día**, con qué ver, curiosidades, dónde comer y **actividades para reservar** en cada jornada.
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Madrid</strong> se ve en <strong>dos días</strong> y lo esencial a pie. Compra online el Palacio Real y el Prado para evitar cola. Según la web oficial del Reina Sofía, la entrada es <strong>gratuita</strong> de lunes a sábado de 19:00 a 21:00 (martes cierra) y los domingos de 12:30 a 14:30 reservando entrada; la general cuesta 12 €.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Palacio Real</span></div><div><b>🎨</b><span>Museo del Prado</span></div><div><b>🌳</b><span>El Retiro</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>⛩️</b><span>Templo de Debod</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Madrid: lo que conviene saber</h2></div>

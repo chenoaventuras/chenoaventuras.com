@@ -34,6 +34,8 @@ Un parque de **377 km²** con hayedos, robledales, cumbres de más de 800 metros
 
 Te cuento qué ver, qué rutas hacer y cómo organizar la visita 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Parque Natural de Redes</strong> (Caso y Sobrescobio): 377 km², Reserva de la Biosfera desde 2001, con <strong>42 rutas oficiales</strong> (más de 200 km). Las más conocidas son la Ruta del Alba y la de Brañagallones. Centro de recepción en El Campu.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥾</b><span>Ruta del Alba</span></div><div><b>💧</b><span>Embalse de Tanes</span></div><div><b>🏞️</b><span>Río Nalón</span></div><div><b>🌍</b><span>Reserva de la Biosfera</span></div><div><b>🏔️</b><span>Montañas</span></div></div>
 

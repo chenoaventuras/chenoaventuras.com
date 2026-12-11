@@ -34,6 +34,8 @@ Una villa sobre un promontorio, **frente a Ribadeo**, al otro lado de la ría de
 
 Te cuento qué ver y cómo llegar 👇
 
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Castropol</strong> está en el occidente de Asturias, a unos 132 km de Oviedo y <strong>frente a Ribadeo</strong>, sobre la ría del Eo. Su casco histórico es BIC desde 2004; fue «Pueblo Ejemplar de Asturias» en 1997. Las fiestas de Santiago Apóstol son el 25 de julio.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🏞️</b><span>Ría del Eo</span></div><div><b>⛪</b><span>Iglesia de Santiago</span></div><div><b>🏖️</b><span>Playa</span></div><div><b>🏅</b><span>Pueblo Ejemplar</span></div></div>
 
