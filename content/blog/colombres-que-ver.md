@@ -35,8 +35,8 @@ faq:
     a: "La Cueva de El Pindal (en Pimiango), la playa de La Franca, la ría de Tinamayor en Bustio, las ruinas de Santa María de Tina, la torre medieval de Noriega y Llanes."
   - q: "¿Colombres está en Asturias o en Cantabria?"
     a: "En Asturias: es la capital del concejo de Ribadedeva, el más oriental de la comunidad, junto al límite con Cantabria (Unquera está al otro lado del puente de Bustio)."
-guia: /assets/guias/guia-asturias-chenoaventuras.pdf
-guiaTitulo: 'Guía Asturias en PDF'
+guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
+guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---
 El pueblo de las **casas de indianos**, los asturianos que volvieron ricos de América y levantaron palacetes de colores. **Colombres**, capital del concejo de Ribadedeva, tiene un museo dedicado a la emigración en una de esas casas: la **Quinta Guadalupe**.
 

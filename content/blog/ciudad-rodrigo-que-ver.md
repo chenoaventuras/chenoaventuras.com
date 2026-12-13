@@ -23,7 +23,7 @@ faq:
   - q: "¿Cuándo es el Carnaval del Toro?"
     a: "En 2027 será del 5 al 9 de febrero, según las fechas que ha publicado el Ayuntamiento de Ciudad Rodrigo. Se celebra cada año coincidiendo con el Carnaval y es Fiesta de Interés Turístico Nacional."
   - q: "¿Qué ver cerca de Ciudad Rodrigo?"
-    a: "La Sierra de Francia con La Alberca y Mogarraz, y los pueblos fronterizos con Portugal."
+    a: "Siega Verde, un yacimiento de arte rupestre Patrimonio de la Humanidad, la Sierra de Francia con La Alberca y Mogarraz, y los pueblos fronterizos con Portugal."
   - q: "¿A cuánto está Ciudad Rodrigo de Salamanca?"
     a: "A una hora por la A-62, y a menos de media hora de Portugal."
   - q: "¿Cuánto se tarda en ver Ciudad Rodrigo?"
@@ -96,6 +96,8 @@ Te cuento qué ver y por qué su carnaval es de los más especiales de España �
 <div class="guide__howto"><p>Desde <strong>Salamanca</strong>, una hora por la autovía A-62. Desde Madrid son unas tres horas.</p><p>Aparca fuera de la muralla, junto a alguna de sus puertas, y recorre el casco a pie.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Catedral+de+Ciudad+Rodrigo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Haz la muralla al atardecer</b>: la luz sobre la piedra dorada es preciosa.</li><li><b>Ven en Carnaval</b>: aunque no te gusten los toros, el ambiente de la ciudad es único.</li><li><b>Pasea junto al Águeda</b>: el puente romano y la ribera son ideales para un paseo.</li><li><b>Combínalo con La Alberca y Las Batuecas</b>: la sierra está a menos de una hora.</li></ul></div>
+
+<p>👉 A unos minutos de la ciudad tienes <a href="/blog/siega-verde.html">Siega Verde</a>, un yacimiento de arte rupestre al aire libre Patrimonio de la Humanidad; la visita es guiada y con reserva.</p>
 
 <!--faq-->
 

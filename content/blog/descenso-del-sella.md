@@ -41,8 +41,8 @@ faq:
     a: "Sí, de interés turístico internacional desde 1980."
 seoDescription: 'Descenso del Sella: cuándo es, su historia, el recorrido de Arriondas a Ribadesella y cómo bajar el Sella en canoa: rutas de 7 a 15 km, precio y edad.'
 updated: 2026-10-31
-guia: /assets/guias/guia-asturias-chenoaventuras.pdf
-guiaTitulo: 'Guía Asturias en PDF'
+guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
+guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---
 Una **fiesta de piraguas** que baja el río Sella desde Arriondas hasta Ribadesella cada verano. El **Descenso Internacional del Sella** es la prueba más famosa del piragüismo español y, además, puedes hacer tú el descenso en canoa como actividad en temporada.
 

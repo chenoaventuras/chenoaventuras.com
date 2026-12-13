@@ -45,8 +45,8 @@ faq:
     a: "Está en Oubacho: tiene una exposición sobre la reserva y un mirador con vistas a Muniellos y a sus vallinas, y es buena parada si no consigues permiso."
   - q: "¿Se puede ir con perro a Muniellos?"
     a: "Según una guía reciente, no se admiten mascotas. Las visitas pueden cancelarse por mal tiempo o riesgo de incendio."
-guia: /assets/guias/guia-asturias-chenoaventuras.pdf
-guiaTitulo: 'Guía Asturias en PDF'
+guia: /assets/guias/guia-asturias-occidente-chenoaventuras.pdf
+guiaTitulo: 'Guía Occidente de Asturias en PDF'
 ---
 El **mayor robledal de España**: casi 6.000 hectáreas de bosque protegido, con **oso pardo y urogallo** como especies emblemáticas. La **Reserva Natural Integral de Muniellos**, entre Cangas del Narcea e Ibias, es una de las joyas naturales de Asturias y solo se visita **con permiso**.
 

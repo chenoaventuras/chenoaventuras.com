@@ -43,8 +43,8 @@ comer:
     t: "Restaurante asturiano"
     d: "Plaza La Bolera, 65"
 comerFecha: "octubre de 2026"
-guia: /assets/guias/guia-asturias-chenoaventuras.pdf
-guiaTitulo: 'Guía Asturias en PDF'
+guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
+guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---
 Una playa de arena fina, con olas y agua salada… en mitad de un prado verde, sin el mar a la vista. **Gulpiyuri** es una de las rarezas más bonitas de España: una **playa interior** de apenas 50 metros.
 

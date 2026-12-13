@@ -44,9 +44,9 @@ comer:
     t: "Restaurante asturiano"
     d: "La Atalaya, 8"
 comerFecha: "octubre de 2026"
-guia: /assets/guias/guia-asturias-chenoaventuras.pdf
-guiaTitulo: 'Guía Asturias en PDF'
 updated: 2026-11-21
+guia: /assets/guias/guia-asturias-occidente-chenoaventuras.pdf
+guiaTitulo: 'Guía Occidente de Asturias en PDF'
 ---
 Casas de colores apiladas en la ladera, una encima de otra, mirando todas a un pequeño puerto pesquero. **Cudillero** parece un anfiteatro natural, y por eso es uno de los pueblos más fotografiados de toda la costa asturiana.
 

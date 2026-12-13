@@ -35,9 +35,9 @@ faq:
     a: "La Virgen del Rosario (15 de agosto) y San Timoteo (22 de agosto)."
   - q: "¿Cuánto tiempo hace falta?"
     a: "Medio día."
-guia: /assets/guias/guia-asturias-chenoaventuras.pdf
-guiaTitulo: 'Guía Asturias en PDF'
 updated: 2026-10-31
+guia: /assets/guias/guia-asturias-occidente-chenoaventuras.pdf
+guiaTitulo: 'Guía Occidente de Asturias en PDF'
 ---
 La **Villa Blanca**: casas blancas con balcones, un puerto muy pintoresco, puentes sobre el **río Negro** y una ermita que domina todo desde lo alto. **Luarca**, en el occidente de Asturias, es de los pueblos más fotogénicos de la costa.
 

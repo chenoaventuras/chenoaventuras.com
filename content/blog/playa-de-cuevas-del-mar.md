@@ -41,8 +41,8 @@ faq:
     a: "Con marea baja: es cuando se ven las cuevas y los arcos y, según algunas guías, a veces se puede pasar a una cala cercana. Con marea alta la playa casi desaparece. Consulta la tabla de mareas antes de ir."
   - q: "¿Tiene servicios la playa de Cuevas del Mar?"
     a: "En verano hay socorrismo y duchas según las guías. Según una de ellas no tiene acceso adaptado para personas con movilidad reducida."
-guia: /assets/guias/guia-asturias-chenoaventuras.pdf
-guiaTitulo: 'Guía Asturias en PDF'
+guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
+guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---
 Una **pequeña playa de 125 metros** en la desembocadura del río Nueva, entre **acantilados con cavidades excavadas por el oleaje**. **Cuevas del Mar** está en el concejo de Llanes y es de las playas más fotogénicas del oriente asturiano.
 

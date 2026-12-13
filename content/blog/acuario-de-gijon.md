@@ -40,9 +40,9 @@ faq:
     a: "Las líneas 1, 4, 6, 12 y 16 paran en la parada Acuario. La estación de tren Gijón-Sanz Crespo está a unos 900 metros."
   - q: "¿Se puede entrar con perro?"
     a: "No, solo perros guía y de asistencia acreditados."
-guia: /assets/guias/guia-asturias-chenoaventuras.pdf
-guiaTitulo: 'Guía Asturias en PDF'
 updated: 2026-11-03
+guia: /assets/guias/guia-asturias-centro-chenoaventuras.pdf
+guiaTitulo: 'Guía Centro de Asturias en PDF'
 ---
 Un acuario de **2.000 m² de exposición** con **60 tanques**, unas **250 especies** y ocho tiburones. El **Acuario de Gijón**, junto a la playa de Poniente, abrió en 2006 y es un plan muy práctico para un día de lluvia.
 

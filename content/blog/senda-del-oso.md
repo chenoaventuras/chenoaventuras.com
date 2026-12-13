@@ -39,8 +39,8 @@ faq:
     a: "El descenso clásico de Entrago a Tuñón (unos 20-22 km, casi todo en suave bajada) se hace en unas 2 horas y media; calcula medio día con paradas. Como las cifras de longitud varían según la fuente, mira el mapa del operador."
   - q: "¿Dónde se coge la bici para la Senda del Oso?"
     a: "En Entrago (Teverga) y en Tuñón (Santo Adriano) hay empresas de alquiler. Muchas ofrecen el servicio de recoger la bici en el otro extremo; confírmalo al reservar."
-guia: /assets/guias/guia-asturias-chenoaventuras.pdf
-guiaTitulo: 'Guía Asturias en PDF'
+guia: /assets/guias/guia-asturias-centro-chenoaventuras.pdf
+guiaTitulo: 'Guía Centro de Asturias en PDF'
 ---
 Un **camino verde sin coches** por un antiguo tren minero, con túneles excavados en la roca, desfiladeros y prados. La **Senda del Oso** recorre los valles de Proaza, Teverga, Quirós y Santo Adriano y es perfecta para hacer **a pie o en bici**.
 
