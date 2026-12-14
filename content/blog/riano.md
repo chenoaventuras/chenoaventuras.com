@@ -18,6 +18,10 @@ wide: true
 actividades:
   - t: "Excursión a la Cueva de Valporquero"
     u: "https://www.civitatis.com/es/leon/excursion-cueva-valporquero/"
+  - t: "Free tour por León"
+    u: "https://www.civitatis.com/es/leon/free-tour-leon/"
+  - t: "Visita guiada por la catedral de León"
+    u: "https://www.civitatis.com/es/leon/visita-guiada-catedral-leon/"
 actividadesTitulo: 'Actividades en la provincia de León'
 faqTitulo: "Dudas sobre Riaño"
 faq:

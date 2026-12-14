@@ -2,7 +2,7 @@
 title: 'Estación de Canfranc: la historia detrás de la estación más bonita de España'
 seoDescription: 'Estación Internacional de Canfranc (Huesca): cómo visitarla por dentro (visita guiada 6 €), su historia en la Segunda Guerra Mundial, el hotel y cómo llegar.'
 date: 2025-07-12T11:19:03.000Z
-updated: 2026-11-21
+updated: 2026-12-15
 destino: pirineo-aragones
 lugar: 'Estación de Canfranc'
 seoTitle: 'Estación de Canfranc: visita guiada, precio y cómo llegar'
@@ -39,6 +39,10 @@ faq:
 actividades:
   - t: "Visita guiada por la estación de tren de Canfranc"
     u: "https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/"
+  - t: "Expreso Canfranc: viaje en tren histórico desde Jaca"
+    u: "https://www.civitatis.com/es/jaca/expreso-canfranc/"
+  - t: "Free tour por Jaca"
+    u: "https://www.civitatis.com/es/jaca/free-tour-jaca/"
 comer:
   - n: "El Internacional"
     r: 4.4
@@ -83,6 +87,9 @@ Así es la **Estación Internacional de Canfranc** en mi vídeo 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/instagram/18060356315252624.webp" alt="Vías antiguas de la Estación de Canfranc" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las vías antiguas</h3><p>En 1970 un descarrilamiento en Francia <strong>cortó la línea</strong> y la estación quedó abandonada durante años.</p></div></li>
 </ol>
 
+
+<div class="guide__head"><span class="eyebrow">Visitas</span><h2>Cómo visitar la estación por dentro</h2></div>
+<div class="guide__howto"><p>Los exteriores se ven gratis. Las visitas guiadas a zonas interiores se reservan con antelación y los precios varían según el operador y la modalidad (solo exterior, interior o teatralizada): entre unos <strong>5 y 14 €</strong> según las ofertas que he encontrado. En invierno hay menos pases. Para el calendario actual, consulta la oficina de turismo de Canfranc (974 37 31 41) o reserva con <a href="https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/?aid=110968" target="_blank" rel="noopener sponsored">la visita guiada de Civitatis</a>.</p><p>Si vienes desde Jaca, el <a href="https://www.civitatis.com/es/jaca/expreso-canfranc/?aid=110968" target="_blank" rel="noopener sponsored">Expreso Canfranc</a> es un tren turístico histórico que te acerca al Pirineo.</p></div>
 
 <!--actividades-->
 

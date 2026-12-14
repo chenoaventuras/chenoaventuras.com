@@ -3,7 +3,7 @@ title: 'Monasterio de Yuste: donde el emperador Carlos V pasó sus últimos día
 seoTitle: 'Yuste, donde murió Carlos V: horario, qué ver y dónde está enterrado'
 seoDescription: 'Monasterio de Yuste: dónde murió Carlos V (1558) y por qué está enterrado en El Escorial. Su historia, qué ver dentro y cómo llegar a La Vera.'
 date: 2026-10-10T09:00:00.000Z
-updated: 2026-12-07
+updated: 2026-12-15
 lugar: 'Monasterio de Yuste'
 lat: 40.1142
 lng: -5.7389
@@ -34,6 +34,10 @@ faq:
 actividades:
   - t: "Tour privado por el monasterio de Yuste"
     u: "https://www.civitatis.com/es/cuacos-de-yuste/tour-privado-monasterio-yuste/"
+  - t: "Excursión a Monfragüe, Plasencia y Yuste desde Cáceres"
+    u: "https://www.civitatis.com/es/caceres/excursion-monfrague-plasencia-yuste/"
+  - t: "Excursión al Valle del Jerte"
+    u: "https://www.civitatis.com/es/caceres/excursion-valle-jerte/"
 comer:
   - n: "Restaurante La Fuente"
     r: 4.8
@@ -64,7 +68,7 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Junto a <strong>Cuacos de Yuste</strong>, en la comarca de La Vera, a 45 minutos de Plasencia.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita dura alrededor de <strong>una hora</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Es de <strong>Patrimonio Nacional</strong>: entrada de pago, con días gratuitos para residentes en la UE. Consulta horarios.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Es de <strong>Patrimonio Nacional</strong>: entrada de pago, con tarde gratuita para residentes en la UE. Según guías de 2026, la entrada general cuesta <strong>8 €</strong> y la reducida <strong>5 €</strong> (en 2025 eran 7 y 4 €), y de octubre a marzo abre de <strong>martes a domingo de 10:00 a 18:00</strong>. No he podido confirmarlo en la web oficial: llama al <strong>927 01 40 90</strong> antes de ir, sobre todo en Navidad.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un emperador en un monasterio</h2></div>
