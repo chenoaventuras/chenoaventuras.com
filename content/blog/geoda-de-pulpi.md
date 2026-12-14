@@ -1,7 +1,7 @@
 ---
 title: 'Geoda de Pulpí: la geoda gigante que se puede visitar'
-seoTitle: 'Geoda de Pulpí: entradas, precio (22 €) y cómo reservar'
-seoDescription: 'Geoda de Pulpí: cómo comprar las entradas online (22 € adultos), qué incluye la visita a la mina, cuánto dura y consejos para ir.'
+seoTitle: 'Geoda de Pulpí: entradas, precio (25 €) y cómo reservar'
+seoDescription: 'Geoda de Pulpí: cómo comprar las entradas online (25 € adultos), qué incluye la visita a la mina, cuánto dura y consejos para ir.'
 date: 2026-10-10T11:20:00.000Z
 lugar: 'Geoda de Pulpí'
 lat: 37.387
@@ -43,7 +43,7 @@ comer:
     r: 4.4
     o: 181
     t: "Bar restaurante"
-updated: 2026-12-07
+updated: 2026-12-15
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
@@ -54,7 +54,7 @@ Las plazas vuelan, así que te cuento cómo conseguir entradas 👇
 
 
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada a la <strong>Geoda de Pulpí</strong> cuesta <strong>22 € los adultos</strong> y <strong>10 € de 8 a 16 años</strong>. Hay que <strong>reservar online con antelación</strong> (el aforo es pequeño) y la visita dura <strong>1 hora y media</strong>. No se entra en la geoda: se ve asomándose por una abertura. Está en la <strong>Mina Rica</strong>, en Pilar de Jaravía (Pulpí, Almería).</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada a la <strong>Geoda de Pulpí</strong> cuesta <strong>25 € los adultos</strong>, <strong>12 € de 8 a 16 años</strong> y 18 € la tarifa especial. Hay que <strong>reservar online con antelación</strong> (grupos de 14 personas como máximo; en diciembre quedan pocos pases) y la visita dura unas <strong>2 horas</strong>. Abre de martes a domingo. No se entra en la geoda: se ve asomándose por una abertura. Está en la <strong>Mina Rica</strong>, en Pilar de Jaravía (Pulpí, Almería).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💎</b><span>Cristales gigantes</span></div><div><b>⛏️</b><span>Mina Rica</span></div><div><b>🏛️</b><span>Centro de visitantes</span></div><div><b>🎟️</b><span>Precio</span></div><div><b>🏜️</b><span>Paisaje minero</span></div></div>
@@ -62,8 +62,8 @@ Las plazas vuelan, así que te cuento cómo conseguir entradas 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Geoda de Pulpí</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Mina Rica</strong>, en Pilar de Jaravía (<strong>Pulpí</strong>, Almería), cerca de la costa de San Juan de los Terreros.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita guiada dura <strong>1 hora y media</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>22 €</strong> adultos y 10 € de 8 a 16 años, con <strong>entrada online</strong>. Los residentes pagan menos.</p></div>
+<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita guiada dura <strong>2 horas</strong>, en grupos de 14 personas como máximo, y hay que llegar 30 minutos antes. Se bajan 164 escalones: lleva calzado deportivo o botas.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>25 €</strong> adultos y 12 € de 8 a 16 años (con DNI o libro de familia). <strong>18 €</strong> para familias numerosas, jubilados, discapacidad >33 % y carné joven. Reserva online; abre de martes a domingo, de 9:30 a 13:30 y de 15:30 a 19:30. Según el calendario oficial del 15 de diciembre, del 24 al 31 de diciembre estaba agotado y el 1-3 de enero cerrado.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un tesoro escondido en una mina</h2></div>
