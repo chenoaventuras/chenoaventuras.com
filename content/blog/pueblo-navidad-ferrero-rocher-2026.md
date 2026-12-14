@@ -1,7 +1,7 @@
 ---
-title: 'Pueblo de la Navidad de Ferrero Rocher 2026: final entre Ciudad Rodrigo y Cazorla y cómo votar'
-seoTitle: 'Final Ferrero Rocher 2026: Ciudad Rodrigo y Cazorla, cómo votar'
-seoDescription: 'Ciudad Rodrigo y Cazorla son los dos finalistas de Ferrero Rocher 2026. Vota hasta el domingo 13 de diciembre; ganador el 14 y luces el 16. Qué ver en cada pueblo y cómo votar.'
+title: 'Pueblo de la Navidad de Ferrero Rocher 2026: Ciudad Rodrigo gana la final a Cazorla'
+seoTitle: 'Ferrero Rocher 2026: Ciudad Rodrigo, pueblo ganador (luces el 16)'
+seoDescription: 'Ciudad Rodrigo (Salamanca) gana Ferrero Rocher 2026 y supera a Cazorla en la final. Las luces se encienden el 16 de diciembre. Qué ver en Ciudad Rodrigo y cómo ha sido el concurso.'
 date: 2026-11-18T12:00:00.000Z
 lugar: 'Pueblos candidatos de Ferrero Rocher 2026'
 lat: 40.4065
@@ -12,7 +12,7 @@ cover: /assets/img/blog/cazorla-que-ver/portada.webp
 tags:
   - Pueblos
 wide: true
-updated: 2026-12-07
+updated: 2026-12-14
 guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
 guiaTitulo: 'Guías gratis de Ciudad Rodrigo y Cazorla'
 actividadesTitulo: 'Visitas guiadas en Ciudad Rodrigo, Cazorla y los demás candidatos'
@@ -46,7 +46,7 @@ faq:
   - q: "¿Quiénes son los finalistas de Ferrero Rocher 2026?"
     a: "Ciudad Rodrigo (Salamanca) y Cazorla (Jaén). Ferrero Rocher los confirmó el 7 de diciembre. Se quedaron fuera Potes, Olivenza y Betanzos. El ganador se anuncia el 14 de diciembre."
   - q: "¿Cuándo se sabe el ganador de Ferrero Rocher 2026?"
-    a: "El lunes 14 de diciembre, tras la votación de la fase final entre Ciudad Rodrigo y Cazorla. El encendido de las luces está previsto para el 16 de diciembre."
+    a: "Se anunció el lunes 14 de diciembre: ganó Ciudad Rodrigo, por delante de Cazorla. El encendido de las luces es el 16 de diciembre."
   - q: "¿Qué pasó el 2 de diciembre con Jesús Vázquez?"
     a: "Fue un encuentro en el Círculo de Bellas Artes de Madrid, presentado por Jesús Vázquez, embajador de la campaña. Los alcaldes de los cinco semifinalistas subieron al escenario con las banderas de sus pueblos para explicar qué los hace especiales y pedir apoyo. Se retransmitió en directo por el canal de YouTube de la marca. Los 5 pueblos ya se habían anunciado el 30 de noviembre."
   - q: "¿Cómo se vota al pueblo de Ferrero Rocher?"
@@ -70,14 +70,15 @@ faq:
 ---
 Cada Navidad, **Ferrero Rocher** elige un pueblo de España para llenarlo de luces con su campaña **«Juntos Brillamos Más»**. En 2026 empezaron **34 candidatos**, dos por comunidad autónoma, y el **7 de diciembre** se conocieron los **2 finalistas**: **[Ciudad Rodrigo](/blog/ciudad-rodrigo-que-ver.html)** (Salamanca) y **[Cazorla](/blog/cazorla-que-ver.html)** (Jaén). Se quedaron a las puertas [Potes](/blog/potes-santo-toribio-de-liebana.html), [Olivenza](/blog/olivenza-que-ver.html) y [Betanzos](/blog/betanzos-que-ver.html). El ganador se anuncia el **14 de diciembre** y las luces se encienden el **16**.
 
-<div class="article__callout">🗳️ <strong>Final abierta:</strong> <strong>Ciudad Rodrigo y Cazorla</strong> compiten en la <strong>fase final</strong>. Según la información publicada el 7 de diciembre, se puede votar en la web oficial de Ferrero Rocher <strong>hasta el domingo 13 de diciembre a las 23:59</strong> (un medio de Jaén da el 14; confírmalo en la web oficial). Un voto por persona y es gratis y el ganador se anuncia el <strong>lunes 14</strong>. <a href="#como-votar">Cómo votar paso a paso ↓</a> <em>Actualizado el 7 de diciembre de 2026.</em></div>
+<div class="article__callout">🏆 <strong>Ya hay ganador: Ciudad Rodrigo (Salamanca)</strong> se impuso a Cazorla (Jaén) en la final, según se anunció el <strong>lunes 14 de diciembre</strong>. Sus luces se encienden el <strong>miércoles 16 de diciembre</strong> en la Plaza Mayor. <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Luces, fechas y qué ver en Ciudad Rodrigo →</a> <em>Actualizado el 14 de diciembre de 2026.</em></div>
+<div class="article__callout" style="opacity:.8">Así fue la final: <strong>Ciudad Rodrigo y Cazorla</strong> competían en la <strong>fase final</strong>. Según la información publicada el 7 de diciembre, se puede votar en la web oficial de Ferrero Rocher <strong>hasta el domingo 13 de diciembre a las 23:59</strong> (un medio de Jaén da el 14; confírmalo en la web oficial). Un voto por persona y es gratis y el ganador se anuncia el <strong>lunes 14</strong>. <a href="#como-votar">Cómo votar paso a paso ↓</a> <em>Actualizado el 7 de diciembre de 2026.</em></div>
 
 Ferrero publicó los 5 semifinalistas el 30 de noviembre, tras cerrar la segunda fase el día 29, y el 7 de diciembre confirmó los dos que pasan a la final. El miércoles 2 de diciembre, en el Círculo de Bellas Artes de Madrid, los alcaldes de los cinco pueblos subieron al escenario con sus banderas en un encuentro presentado por **Jesús Vázquez**, embajador de la campaña. Aquí tienes los finalistas, los que se quedaron a las puertas, qué ver en cada uno y cómo votar 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <p class="article__callout">📲 <strong>¿Te gustan estos pueblos?</strong> Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas de pueblos con encanto cada semana, y este invierno toca nieve, Carnaval y rutas de montaña.</p>
 
-<div class="etiles"><div><b>🥈</b><span>2 finalistas</span></div><div><b>🗳️</b><span>Vota hasta el 13 dic</span></div><div><b>🏆</b><span>Ganador el 14 dic</span></div><div><b>✨</b><span>Encendido el 16 dic</span></div></div>
+<div class="etiles"><div><b>🥈</b><span>2 finalistas</span></div><div><b>🏆</b><span>Ciudad Rodrigo, ganador</span></div><div><b>📣</b><span>Anunciado el 14 dic</span></div><div><b>✨</b><span>Encendido el 16 dic</span></div></div>
 
 <div class="guide__head" id="semifinalistas"><span class="eyebrow">Tercera fase</span><h2>Los 5 semifinalistas: Ciudad Rodrigo y Cazorla, a la final</h2><p>Uno por comunidad. Pincha en cada uno para ver qué visitar y cómo llegar.</p></div>
 <ol class="guide__grid guide__grid--cuenca">

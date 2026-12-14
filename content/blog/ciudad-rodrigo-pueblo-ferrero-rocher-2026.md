@@ -1,0 +1,105 @@
+---
+title: 'Ciudad Rodrigo, pueblo de Navidad de Ferrero Rocher 2026: luces el 16 de diciembre y qué ver'
+seoTitle: 'Ciudad Rodrigo, ganador Ferrero Rocher 2026: luces y qué ver'
+seoDescription: 'Ciudad Rodrigo gana Ferrero Rocher 2026: luces de Navidad el 16 de diciembre en la Plaza Mayor, cómo llegar, qué ver y planes para visitarla estas fiestas.'
+date: 2026-12-14T13:00:00.000Z
+updated: 2026-12-14
+provincia: Salamanca
+lugar: 'Ciudad Rodrigo'
+lat: 40.599
+lng: -6.533
+excerpt: 'Ciudad Rodrigo (Salamanca) ha ganado el pueblo de Navidad de Ferrero Rocher 2026. Las luces se encienden el 16 de diciembre en la Plaza Mayor. Cómo llegar, qué ver y un plan para visitarla.'
+cover: /assets/img/blog/ciudad-rodrigo-que-ver/portada.webp
+tags:
+  - Spots
+  - Castilla y León
+evento: true
+wide: true
+coche: true
+faqTitulo: "Dudas sobre Ciudad Rodrigo y Ferrero Rocher"
+faq:
+  - q: "¿Quién ha ganado Ferrero Rocher 2026?"
+    a: "Ciudad Rodrigo (Salamanca), que se impuso a Cazorla (Jaén) en la final. El resultado se conoció el lunes 14 de diciembre de 2026."
+  - q: "¿Cuándo se encienden las luces de Ciudad Rodrigo?"
+    a: "El miércoles 16 de diciembre, en la Plaza Mayor, según las noticias publicadas tras el anuncio. No he encontrado la hora exacta."
+  - q: "¿Hasta cuándo estarán las luces?"
+    a: "Un medio apunta que, según las previsiones, podrán verse hasta después de Reyes, pero no he encontrado una fecha oficial. Confirma con el Ayuntamiento antes de ir."
+  - q: "¿Qué se lleva el pueblo ganador?"
+    a: "Según Ferrero Rocher, una gran iluminación navideña, la propiedad de las luces para futuras Navidades y el distintivo de «Pueblo ganador Ferrero Rocher 2026»."
+  - q: "¿Cuántas ciudades participaban?"
+    a: "34 en esta decimotercera edición."
+  - q: "¿Cómo se llega a Ciudad Rodrigo?"
+    a: "Desde Salamanca son unos 60 minutos por la autovía A-62; desde Madrid, unas tres horas. Conviene aparcar fuera de la muralla y recorrer el casco a pie."
+  - q: "¿Qué se puede ver en Ciudad Rodrigo además de las luces?"
+    a: "La muralla, que se pasea por el adarve, la catedral con marcas de cañonazos, el castillo, la Plaza Mayor y los palacios. A pocos kilómetros está Siega Verde."
+actividades:
+  - t: "Free tour por Ciudad Rodrigo"
+    u: "https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/"
+  - t: "Visita guiada por Ciudad Rodrigo"
+    u: "https://www.civitatis.com/es/ciudad-rodrigo/visita-guiada-ciudad-rodrigo/"
+comer:
+  - n: "Restaurante El Rodeo"
+    r: 4.7
+    o: 1187
+    t: "Restaurante de cocina castellana"
+    d: "C. Gigantes, 10"
+  - n: "La tabernita de manu"
+    r: 4.8
+    o: 252
+    t: "Restaurante familiar"
+  - n: "Mesón La Paloma"
+    r: 4.5
+    o: 3270
+    t: "Parrilla"
+    d: "C. Paloma, 3"
+comerFecha: "octubre de 2026"
+guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
+guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
+---
+**Ciudad Rodrigo** ha ganado el pueblo de Navidad de **Ferrero Rocher 2026**. Se impuso a **Cazorla** en la final del concurso «Juntos brillamos más», y el resultado se conoció el **lunes 14 de diciembre**. Si estás pensando en ir a ver sus luces, aquí tienes todo lo que sé 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> las luces de Ciudad Rodrigo se encienden el <strong>miércoles 16 de diciembre</strong> en la <strong>Plaza Mayor</strong>. Está a una hora de Salamanca por la A-62 y a unas tres de Madrid. Se recorre a pie en medio día: muralla, catedral, castillo y Plaza Mayor.</div>
+
+<!--guia-->
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🏆</b><span>Pueblo ganador</span></div><div><b>✨</b><span>Luces el 16 dic</span></div><div><b>🧱</b><span>Muralla</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Castillo</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">El concurso</span><h2>Cómo ha ganado Ciudad Rodrigo</h2></div>
+<p>La decimotercera edición de «Juntos brillamos más» empezó con <strong>34 ciudades</strong>. Tras varias fases de votación pública, quedaron dos finalistas, <strong>Ciudad Rodrigo y Cazorla</strong>, y ganó Ciudad Rodrigo. Los medios hablan de un duelo ajustado, pero no he encontrado ni votos ni porcentajes. Si quieres repasar todo el proceso, lo tienes en mi post del <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">concurso de Ferrero Rocher 2026</a>.</p>
+<p>Según Ferrero Rocher, el pueblo ganador recibe una gran iluminación navideña, se queda en propiedad las luces para futuras Navidades y el distintivo de «Pueblo ganador Ferrero Rocher 2026».</p>
+
+<div class="guide__head"><span class="eyebrow">Las luces</span><h2>Qué se sabe del encendido</h2></div>
+<div class="guide__tips">
+<div class="guide__tip"><h3>📅 Fecha</h3><p><strong>Miércoles 16 de diciembre</strong> de 2026.</p></div>
+<div class="guide__tip"><h3>📍 Lugar</h3><p>La <strong>Plaza Mayor</strong>, según las noticias del anuncio.</p></div>
+<div class="guide__tip"><h3>🕖 Hora</h3><p>No he encontrado la hora exacta; confírmala con el Ayuntamiento.</p></div>
+<div class="guide__tip"><h3>⏳ Hasta cuándo</h3><p>Un medio apunta que podrían verse hasta después de Reyes, sin fecha oficial.</p></div>
+</div>
+<p>Las noticias hablan de una iluminación que quiere poner el foco en el patrimonio de la ciudad, como el recinto amurallado, la catedral o el castillo, pero ninguna detalla qué calles o edificios se iluminarán. En cuanto haya programa oficial lo actualizo aquí.</p>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Más allá de las luces</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>La muralla:</strong> se puede pasear por el adarve, de unos 2 km, casi entero y gratis.</li>
+<li><strong>La catedral:</strong> tiene en sus muros las marcas de los cañonazos de los asedios de 1810 y 1812.</li>
+<li><strong>El castillo, la Plaza Mayor y los palacios</strong> del casco histórico.</li>
+<li><strong>El puente romano y el río Águeda</strong>, ideales para un paseo.</li>
+<li><strong>Siega Verde</strong>, a pocos kilómetros: arte rupestre Patrimonio de la Humanidad, con visita guiada y reserva. <a href="/blog/siega-verde.html">Mira precio y horarios</a>.</li>
+</ul>
+<p>Todo con más detalle en mi post <a href="/blog/ciudad-rodrigo-que-ver.html">qué ver en Ciudad Rodrigo</a>, y si vas en febrero, el <a href="/blog/carnaval-del-toro-ciudad-rodrigo-2027.html">Carnaval del Toro</a> es otra gran razón para visitarla.</p>
+
+<div class="guide__head"><span class="eyebrow">Plan</span><h2>Un día en Ciudad Rodrigo</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Mañana:</strong> catedral, claustro y paseo por el casco histórico.</li>
+<li><strong>Mediodía:</strong> comer en la zona de la Plaza Mayor; el plato típico es el farinato.</li>
+<li><strong>Tarde:</strong> muralla al atardecer, que es la mejor luz.</li>
+<li><strong>Noche:</strong> ver la Plaza Mayor iluminada.</li>
+</ul>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y dónde aparcar</h2></div>
+<p>Desde <strong>Salamanca</strong>, una hora por la autovía <strong>A-62</strong>; desde <strong>Madrid</strong>, unas tres horas. Lo más práctico es <strong>aparcar fuera de la muralla</strong>, junto a alguna de sus puertas, y entrar a pie. En días de mucha afluencia, como los de encendido y los fines de semana de diciembre, conviene llegar con tiempo. No he encontrado recomendaciones oficiales de aparcamiento ni autobuses para estas fechas.</p>
+
+<p class="guide__note">Datos del concurso y del encendido tomados de las noticias publicadas el 14 de diciembre de 2026 por Tribuna de Salamanca, Diario Jaén y OKDiario. Los horarios y el programa pueden cambiar: consulta al Ayuntamiento de Ciudad Rodrigo.</p>
+
+<!--actividades-->
+<!--faq-->

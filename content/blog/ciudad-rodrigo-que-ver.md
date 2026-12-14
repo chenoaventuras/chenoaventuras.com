@@ -1,9 +1,9 @@
 ---
 title: 'Qué ver en Ciudad Rodrigo: murallas, catedral con cañonazos y Carnaval del Toro'
 seoTitle: 'Qué ver en Ciudad Rodrigo y Carnaval del Toro 2027 (fechas)'
-seoDescription: 'Qué ver y qué hacer en Ciudad Rodrigo (Salamanca) en un día: la muralla para pasear, la catedral con marcas de cañonazos, el castillo, la Plaza Mayor, los palacios y el Carnaval del Toro. Finalista del pueblo de Ferrero Rocher 2026.'
+seoDescription: 'Qué ver y qué hacer en Ciudad Rodrigo (Salamanca) en un día: la muralla para pasear, la catedral con marcas de cañonazos, el castillo, la Plaza Mayor, los palacios y el Carnaval del Toro. Ganador del pueblo de Ferrero Rocher 2026.'
 date: 2026-10-10T08:00:00.000Z
-updated: 2026-12-07
+updated: 2026-12-14
 lugar: 'Ciudad Rodrigo'
 lat: 40.599
 lng: -6.533
@@ -61,7 +61,7 @@ Te cuento qué ver y por qué su carnaval es de los más especiales de España �
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla de 2 km</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🐂</b><span>Carnaval del Toro</span></div><div><b>🥩</b><span>Gastronomía</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Finalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Ciudad Rodrigo</strong> representa a <strong>Castilla y León</strong> y es uno de los 2 finalistas de «Juntos Brillamos Más», junto a Cazorla. Se puede votar en la web oficial hasta el 13 de diciembre y el ganador se anuncia el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo votar y los demás pueblos</a>.</p></div>
+<div class="guide__legend"><h3>🏆 Pueblo ganador de Ferrero Rocher 2026</h3><p><strong>Ciudad Rodrigo</strong> ha ganado «Juntos Brillamos Más» en la final contra Cazorla, según se anunció el 14 de diciembre. Sus luces de Navidad se encienden el <strong>miércoles 16 de diciembre</strong> en la Plaza Mayor. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo fue el concurso</a> y <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">todo sobre sus luces y cómo visitarla</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ciudad Rodrigo</h2></div>
