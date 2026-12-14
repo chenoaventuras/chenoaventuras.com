@@ -1,6 +1,7 @@
 ---
 title: 'Desfiladero de La Hermida: el cañón más largo de España'
 seoTitle: 'Desfiladero de La Hermida: mirador, balneario y qué ver'
+updated: 2026-12-15
 date: 2026-10-17T10:00:00.000Z
 lugar: 'La Hermida'
 provincia: Cantabria
@@ -35,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/via-ferrata-desfiladero-hermida/"
   - t: "Visita guiada por la Cueva El Soplao"
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/visita-guiada-cueva-soplao/"
+  - t: "Excursión a los Picos de Europa: Potes, Santo Toribio y Fuente Dé desde Santander"
+    u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
 guia: /assets/guias/guia-liebana-chenoaventuras.pdf
 guiaTitulo: 'Guía Picos de Europa en PDF'
 ---

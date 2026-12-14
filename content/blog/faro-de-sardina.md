@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/tour-oeste-gran-canaria/"
   - t: "Excursión al Valle de Agaete"
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-valle-agaete/"
+  - t: "Excursión a Teror, Roque Nublo y Bandama"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-teror-roque-nublo-bandama/"
+  - t: "Free tour por Las Palmas de Gran Canaria"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/free-tour-las-palmas/"
 faqTitulo: "Dudas sobre el Faro de Sardina"
 faq:
   - q: "¿Cuándo se encendió el faro de Sardina?"
@@ -31,7 +35,7 @@ faq:
     a: "Desde Gáldar por la carretera C-810 hacia Agaete, y a la altura del km 28 se gira hacia el faro: son unos 7 km."
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 Un faro de rayas rojas y blancas plantado sobre un cabo del norte de Gran Canaria, con el Atlántico a los pies. El **Faro de Sardina** (o de Punta Sardina) está en la costa de **Gáldar**, junto al pequeño puerto y la playa de **Sardina del Norte**, y es uno de los mejores sitios de la isla para ver el **atardecer**.
 

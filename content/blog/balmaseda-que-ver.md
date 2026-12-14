@@ -18,13 +18,17 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/"
   - t: "Excursión a San Juan de Gaztelugatxe, Guernica y Bermeo"
     u: "https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe/"
+  - t: "Paseo en barco por la ría de Bilbao hasta Portugalete"
+    u: "https://www.civitatis.com/es/bilbao/paseo-barco-bilbao-portugalete/"
+  - t: "Visita guiada por Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/visita-guiada-bilbao/"
 actividadesTitulo: 'Actividades en Bilbao y alrededores'
 faqTitulo: "Dudas sobre Balmaseda"
 faq:
   - q: "¿Por qué se dice que Balmaseda es la primera villa de Bizkaia?"
     a: "Porque su carta puebla, otorgada por Lope Sánchez de Mena con el Fuero de Logroño, se fecha tradicionalmente el 24 de enero de 1199, antes que la de cualquier otra villa vizcaína. Algunos historiadores locales sitúan el primer documento contrastado en 1234, pero 1199 sigue siendo la fecha oficial."
   - q: "¿Cuándo es la Pasión Viviente de Balmaseda?"
-    a: "En Semana Santa, sobre todo el Jueves y el Viernes Santo, con cientos de vecinos representando la Pasión por las calles del casco histórico."
+    a: "En Semana Santa, sobre todo la noche del Jueves Santo y la mañana del Viernes Santo, con cientos de vecinos representando la Pasión por las calles del casco histórico. En 2027 el Jueves Santo es el 25 de marzo y el Viernes Santo el 26, pero el programa de 2027 aún no está publicado: en 2026 la Última Cena fue a las 21:30 del Jueves Santo y el juicio ante Pilato a las 9:30 del Viernes. El aforo es limitado y hay que comprar entrada (Enkartur, taquilla del Klaret Antzokia o viacrucisbalmaseda.com, según la prensa)."
   - q: "¿Qué ver en Balmaseda?"
     a: "El Puente Viejo con su torreón, el casco histórico, la iglesia gótica de San Severino, los palacios de Urrutia y Horcasitas y el museo Boinas La Encartada."
   - q: "¿Por qué Balmaseda es la villa más antigua de Bizkaia?"
@@ -37,7 +41,7 @@ faq:
     a: "La representación de la Pasión de Cristo con vecinos de Balmaseda en Semana Santa. La edición de 2026 fue la 52ª."
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 La **villa más antigua de Bizkaia**, con puente medieval con torreón, un casco histórico de calles de piedra y balcones de madera, y la **putxera**, su famoso cocido de alubias. **Balmaseda** está en las Encartaciones, a media hora de Bilbao, y es una escapada perfecta de medio día.
 

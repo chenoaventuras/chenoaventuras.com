@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/vitoria/free-tour-vitoria/"
   - t: "Tour por Vitoria con degustación de pinchos"
     u: "https://www.civitatis.com/es/vitoria/tour-pinchos-vitoria/"
+  - t: "Excursión a Vitoria y la Rioja Alavesa desde Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/excursion-vitoria-rioja-alavesa/"
+  - t: "Visita guiada por la catedral de Vitoria"
+    u: "https://www.civitatis.com/es/vitoria/visita-guiada-catedral-vitoria/"
 actividadesTitulo: 'Actividades en Vitoria'
 faqTitulo: "Dudas sobre el Condado de Treviño"
 faq:
@@ -50,7 +54,7 @@ comer:
     o: 704
     t: "Bar restaurante"
     d: "C. Mayor, 30"
-updated: 2026-12-10
+updated: 2026-12-15
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
