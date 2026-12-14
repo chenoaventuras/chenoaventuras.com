@@ -1,5 +1,5 @@
 ---
-title: 'Isla de los Faisanes: la isla que cambia de país cada 6 meses'
+title: 'Isla de los Faisanes: a quién pertenece y por qué cambia de país'
 seoTitle: 'Isla de los Faisanes: a quién pertenece, quién vive y cómo verla'
 seoDescription: '¿De quién es la Isla de los Faisanes? De España de febrero a julio y de Francia de agosto a enero. Sin habitantes y sin visitas: se ve desde Behobia (Irun). Historia y cómo llegar.'
 date: 2026-10-10T10:00:00.000Z
@@ -55,7 +55,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-gipuzkoa-chenoaventuras.pdf
 guiaTitulo: 'Guía Gipuzkoa en PDF'
-updated: 2026-12-08
+updated: 2026-12-14
 ---
 En el río Bidasoa, entre **Irun** y **Hendaya**, hay una isla diminuta que **cambia de país cada seis meses**: de febrero a julio es española y de agosto a enero, francesa. Es la **Isla de los Faisanes**, el condominio más pequeño del mundo.
 
@@ -102,9 +102,9 @@ Y aquí se firmó la paz entre España y Francia en 1659. Te lo cuento 👇
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Isla de los Faisanes</h2></div>
-<div class="guide__howto"><p>Ve a <strong>Behobia</strong> (Irun), junto al puente internacional. Desde el paseo del río Bidasoa, en el lado español, se ve la isla a pocos metros. También se ve desde el lado francés.</p><p>Desde San Sebastián son unos 20 minutos en coche o en el Topo (tren) hasta Irun.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Isla%20de%20los%20Faisanes%2C%20Irun" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p>Ve a <strong>Behobia</strong> (Irun), junto al puente internacional. Desde el paseo del río Bidasoa, en el lado español, se ve la isla a pocos metros. También se ve desde el lado francés.</p><p>Desde <a href="/blog/san-sebastian-que-ver.html">San Sebastián</a> son unos 20 minutos en coche o en el Topo (tren) hasta Irun.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Isla%20de%20los%20Faisanes%2C%20Irun" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el calendario</b>: si vas de febrero a julio, estás mirando una isla española; de agosto a enero, francesa.</li><li><b>Pregunta por visitas guiadas</b>: las oficinas de turismo de Irun y Hendaya las anuncian alguna vez.</li><li><b>Combínalo con Hondarribia</b>: uno de los pueblos más bonitos de Gipuzkoa.</li><li><b>Cruza a Francia</b>: Hendaya y su playa están al otro lado del puente.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el calendario</b>: si vas de febrero a julio, estás mirando una isla española; de agosto a enero, francesa.</li><li><b>Pregunta por visitas guiadas</b>: las oficinas de turismo de Irun y Hendaya las anuncian alguna vez.</li><li><b>Combínalo con <a href="/blog/hondarribia-que-ver.html">Hondarribia</a></b>: uno de los pueblos más bonitos de Gipuzkoa.</li><li><b>Cruza a Francia</b>: Hendaya y su playa están al otro lado del puente.</li></ul></div>
 
 <!--faq-->
 

@@ -24,14 +24,14 @@ actividades:
   - t: "Visita guiada por San Lorenzo de El Escorial (el pueblo)"
     u: "https://www.civitatis.com/es/el-escorial/visita-guiada-san-lorenzo-escorial/"
 faqTitulo: "Dudas sobre el Monasterio de El Escorial"
-updated: 2026-12-09
+updated: 2026-12-14
 faq:
   - q: "¿Cuánto cuesta entrar al Monasterio de El Escorial?"
     a: "Según Patrimonio Nacional, la tarifa básica es de 14 € y la reducida, de 7 €. La guía cuesta 8 € más y la audioguía, 5 €."
   - q: "¿Cuándo es gratis el Monasterio de El Escorial?"
-    a: "De octubre a marzo, los miércoles y domingos de 15:00 a 18:00, según Patrimonio Nacional. Además, hasta el 31 de diciembre de 2026 la visita solo a los Museos de Pintura y Arquitectura es gratuita (entrada en taquilla)."
+    a: "De octubre a marzo, los miércoles y domingos de 15:00 a 18:00, según Patrimonio Nacional, para ciudadanos de la UE, de países iberoamericanos y residentes que enseñen un documento válido; estas entradas solo se sacan en taquilla. Además, hasta el 31 de diciembre de 2026 la visita solo a los Museos de Pintura y Arquitectura es gratuita (entrada en taquilla)."
   - q: "¿Qué horario tiene El Escorial?"
-    a: "De octubre a marzo, de martes a domingo de 10:00 a 18:00; las taquillas y el acceso cierran a las 16:45. Cierra todos los lunes del año."
+    a: "De octubre a marzo, de martes a domingo de 10:00 a 18:00; las taquillas y el acceso cierran a las 16:45. Cierra todos los lunes del año y, en Navidad, los días 24, 25 y 31 de diciembre y el 1 y el 6 de enero."
   - q: "¿Qué se ve en El Escorial?"
     a: "La Biblioteca, los Panteones, el claustro principal y el Patio de los Evangelistas, la Basílica, las Salas Capitulares, el Palacio de los Austrias, el Palacio de los Borbones, la Sala de Batallas y los Museos de Pintura y Arquitectura."
   - q: "¿Cómo ir a El Escorial desde Madrid?"
@@ -47,7 +47,7 @@ Un edificio inmenso de granito a los pies de la sierra de Guadarrama, una biblio
 
 Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>14 €</strong> (reducida 7 €; guía 8 €, audioguía 5 €). De octubre a marzo abre de <strong>martes a domingo de 10:00 a 18:00</strong> (último acceso a las 16:45) y <strong>cierra los lunes</strong>. Es <strong>gratis los miércoles y domingos de 15:00 a 18:00</strong>, y los Museos de Pintura y Arquitectura son gratis por separado hasta el 31 de diciembre de 2026. Se compra online en la web de Patrimonio Nacional o en el Centro de Recepción de Visitantes, frente a la fachada norte.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>14 €</strong> (reducida 7 €; guía 8 €, audioguía 5 €). De octubre a marzo abre de <strong>martes a domingo de 10:00 a 18:00</strong> (último acceso a las 16:45) y <strong>cierra los lunes</strong> y los días 24, 25 y 31 de diciembre y 1 y 6 de enero. Es <strong>gratis los miércoles y domingos de 15:00 a 18:00</strong> (con documento de la UE, Iberoamérica o de residente, solo en taquilla), y los Museos de Pintura y Arquitectura son gratis por separado hasta el 31 de diciembre de 2026. Se compra online en la web de Patrimonio Nacional o en el Centro de Recepción de Visitantes, frente a la fachada norte.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entradas al Real Monasterio de San Lorenzo de El Escorial. <a class="btn" href="https://www.civitatis.com/es/el-escorial/entrada-monasterio-escorial/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
@@ -58,7 +58,7 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>14 €</strong> la general y <strong>7 €</strong> la reducida. Guía, 8 € más; audioguía, 5 €.</p></div>
 <div class="guide__tip"><h3>🕙 Horario (octubre-marzo)</h3><p>De <strong>martes a domingo, 10:00-18:00</strong>. Último acceso, 16:45. <strong>Cierra los lunes</strong>.</p></div>
-<div class="guide__tip"><h3>🆓 Gratis</h3><p>De octubre a marzo, <strong>miércoles y domingos de 15:00 a 18:00</strong>. Los Museos de Pintura y Arquitectura, gratis hasta el 31 de diciembre de 2026.</p></div>
+<div class="guide__tip"><h3>🆓 Gratis</h3><p>De octubre a marzo, <strong>miércoles y domingos de 15:00 a 18:00</strong>, con documento de la UE, Iberoamérica o de residente y solo en taquilla. Los Museos de Pintura y Arquitectura, gratis hasta el 31 de diciembre de 2026.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Cuenta con <strong>2-3 horas</strong> para verlo con calma: es enorme.</p></div>
 </div>
 
@@ -93,4 +93,4 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en noviembre de 2026 y revisada el 9 de diciembre en la web de <a href="https://www.patrimonionacional.es/visita/" target="_blank" rel="noopener">Patrimonio Nacional</a>. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Monasterio_de_El_Escorial_en_Madrid.jpg" target="_blank" rel="noopener">Zvonimir Stamenov</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Real_Monasterio_de_San_Lorenzo_de_El_Escorial,_Madrid,_Espa%C3%B1a,_2025-12-30,_DD_16-18_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Patio_de_los_Reyes._Monasterio_de_El_Escorial.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:C%C3%BApula_plana-Juan_de_Herrera.jpg" target="_blank" rel="noopener">T.F. Barandalla</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Facade_monastery_San_Lorenzo_de_El_Escorial_Spain.jpg" target="_blank" rel="noopener">Jebulon</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Monastery_of_El_Escorial_05.jpg" target="_blank" rel="noopener">Bernard Gagnon</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:San_Lorenzo_del_Escorial_(fachada_sur)-emeritense.jpg" target="_blank" rel="noopener">emeritense</a> (CC BY-SA 2.0).</p>
+<p class="guide__note">Información consultada en noviembre de 2026 y revisada el 14 de diciembre en la web de <a href="https://www.patrimonionacional.es/visita/" target="_blank" rel="noopener">Patrimonio Nacional</a>. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Monasterio_de_El_Escorial_en_Madrid.jpg" target="_blank" rel="noopener">Zvonimir Stamenov</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Real_Monasterio_de_San_Lorenzo_de_El_Escorial,_Madrid,_Espa%C3%B1a,_2025-12-30,_DD_16-18_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Patio_de_los_Reyes._Monasterio_de_El_Escorial.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:C%C3%BApula_plana-Juan_de_Herrera.jpg" target="_blank" rel="noopener">T.F. Barandalla</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Facade_monastery_San_Lorenzo_de_El_Escorial_Spain.jpg" target="_blank" rel="noopener">Jebulon</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Monastery_of_El_Escorial_05.jpg" target="_blank" rel="noopener">Bernard Gagnon</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:San_Lorenzo_del_Escorial_(fachada_sur)-emeritense.jpg" target="_blank" rel="noopener">emeritense</a> (CC BY-SA 2.0).</p>

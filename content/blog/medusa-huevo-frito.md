@@ -4,7 +4,7 @@ seoDescription: '¿Pica la medusa huevo frito? Casi no pica y no es peligrosa. M
 seoTitle: 'Medusa huevo frito: ¿pica? Qué hacer si te roza y si es peligrosa'
 date: 2026-09-16T18:46:23.000Z
 destino: cabo-de-palos
-updated: 2026-12-08
+updated: 2026-12-14
 lugar: 'Cabo de Palos'
 lat: 37.6313
 lng: -0.6948
@@ -53,7 +53,7 @@ Esta es de las curiosidades que más sorprenden: ese color no es pigmento propio
 
 ## ¿Pica la medusa huevo frito? ¿Es peligrosa?
 
-Es una de las preguntas que más se repiten, y la respuesta tranquiliza a cualquiera que se bañe cerca de una: **no, no es peligrosa**. Su veneno es de los más suaves que existen entre las medusas urticantes, y en la mayoría de los casos ni siquiera llegas a notar que te ha rozado. Solo quienes tienen la piel especialmente sensible podrían notar un escozor leve, parecido a una quemadura superficial, con un enrojecimiento puntual que desaparece en poco tiempo. Nada que ver con el disgusto que puede dar la medusa clavo (*Pelagia noctiluca*) o, mucho peor, una carabela portuguesa.
+Es una de las preguntas que más se repiten, y la respuesta tranquiliza a cualquiera que se bañe cerca de una: **no, no es peligrosa**. Su veneno es de los más suaves que existen entre las medusas urticantes, y en la mayoría de los casos ni siquiera llegas a notar que te ha rozado. Solo quienes tienen la piel especialmente sensible podrían notar un escozor leve, parecido a una quemadura superficial, con un enrojecimiento puntual que desaparece en poco tiempo. Nada que ver con el disgusto que puede dar la [medusa clavo (*Pelagia noctiluca*)](/blog/medusas-mediterraneo-son-peligrosas.html) o, mucho peor, una carabela portuguesa.
 
 Cuando aparece a poca profundidad, con el sol dándole por detrás, el efecto óptico es de lo más intimidante, pero ese tamaño y ese colorido no tienen nada que ver con su capacidad de hacer daño. Así que, si te cruzas con una nadando, no hace falta salir corriendo del agua.
 
