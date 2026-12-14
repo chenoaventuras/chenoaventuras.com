@@ -12,7 +12,7 @@ cover: /assets/img/blog/navidad-en-asturias-2026/portada.webp
 tags:
   - Actividades
 wide: true
-updated: 2026-12-09
+updated: 2026-12-15
 actividadesTitulo: 'Tours navideños para ver las luces'
 actividades:
   - t: "Tour navideño por Madrid: Plaza Mayor, Cortylandia y luces"
@@ -42,14 +42,14 @@ faq:
 ---
 ¿Cuándo se encienden las luces de Navidad en tu ciudad? Aquí tienes el **calendario de encendidos de 2026** en España, con **fecha, hora y lugar**. Lo voy actualizando a medida que los ayuntamientos confirman sus programas.
 
-<div class="article__callout">💡 <strong>Ya están encendidas todas las grandes ciudades.</strong> La última fue el <strong>Gran Árbol de Murcia</strong>, el 6 de diciembre. Queda un encendido especial: el del <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">pueblo ganador de Ferrero Rocher</a> (Ciudad Rodrigo o Cazorla), previsto para el <strong>miércoles 16 de diciembre</strong>.</div>
+<div class="article__callout">💡 <strong>Ya están encendidas todas las grandes ciudades.</strong> La última fue el <strong>Gran Árbol de Murcia</strong>, el 6 de diciembre. Queda un encendido especial: el del <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">pueblo ganador de Ferrero Rocher: Ciudad Rodrigo</a>, previsto para el <strong>miércoles 16 de diciembre</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📅</b><span>Calendario 2026</span></div><div><b>🕖</b><span>Hora y lugar</span></div><div><b>🚁</b><span>Encendidos con drones</span></div><div><b>🔗</b><span>Guía de cada ciudad</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Lo que queda</span><h2>El último encendido de 2026</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
-<li><span><strong><a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Pueblo ganador de Ferrero Rocher</a></strong> · Ciudad Rodrigo o Cazorla (se anuncia el 14 de diciembre)</span><b>mié 16 dic</b></li>
+<li><span><strong><a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher</a></strong> · Plaza Mayor (hora por confirmar)</span><b>mié 16 dic</b></li>
 </ul></div>
 
 <div class="guide__head"><span class="eyebrow">Ya encendidas</span><h2>Ciudades que ya tienen las luces encendidas</h2></div>
