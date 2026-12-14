@@ -44,7 +44,7 @@ actividades:
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/entrada-teleferico-teide-senderismo-pico/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Con sus **3.715 metros**, el **Teide** es el pico más alto de España y uno de los volcanes más impresionantes del mundo. Subir hasta arriba, con el olor a azufre de las fumarolas y un mar de nubes bajo tus pies, es una de esas experiencias que hay que vivir al menos una vez.
 
@@ -84,6 +84,13 @@ Pero llegar al cráter no es tan simple como coger el teleférico: hace falta un
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/teide/pinar.webp" alt="Pinar canario con el Teide al fondo" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El pinar canario</h3><p>Subiendo hacia el parque cruzas bosques de pino canario, un árbol capaz de rebrotar tras los incendios.</p></div></li>
 </ol>
 
+
+<div class="guide__head"><span class="eyebrow">Invierno</span><h2>Horario del teleférico en invierno</h2></div>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🕘 Horario</h3><p>Según las guías de 2026, desde el 25 de octubre hasta finales de marzo el teleférico funciona de <strong>9:00 a 17:00</strong>, con última subida a las 16:00 y última bajada a las 16:50. Confírmalo en la web del teleférico el mismo día.</p></div>
+<div class="guide__tip"><h3>🎟️ Ojo con el permiso</h3><p>El teleférico <strong>no incluye</strong> el permiso para el último tramo hasta el cráter. Se reserva aparte, con cupo limitado (unas 200 personas al día según la prensa).</p></div>
+<div class="guide__tip"><h3>🌬️ Viento y hielo</h3><p>En invierno es habitual que el teleférico cierre por viento o hielo: comprueba que funciona antes de salir y lleva abrigo.</p></div>
+</div>
 
 <!--actividades-->
 
