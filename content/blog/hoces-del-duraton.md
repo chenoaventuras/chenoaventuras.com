@@ -35,6 +35,12 @@ faq:
 actividades:
   - t: "Alquiler de kayak en las Hoces del Duratón"
     u: "https://www.civitatis.com/es/san-miguel-de-bernuy/alquiler-kayak-hoces-duraton/"
+  - t: "Entradas a la catedral y el palacio episcopal de Segovia"
+    u: "https://www.civitatis.com/es/segovia/entrada-catedral-palacio-episcopal/"
+  - t: "Free tour por Segovia"
+    u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
+  - t: "Entradas al Alcázar de Segovia"
+    u: "https://www.civitatis.com/es/segovia/alcazar-segovia/"
 comer:
   - n: "Asador El Alcaudón"
     r: 4.7

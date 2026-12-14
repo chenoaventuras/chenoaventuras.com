@@ -32,6 +32,10 @@ faq:
 actividades:
   - t: "Visita guiada por Las Médulas"
     u: "https://www.civitatis.com/es/las-medulas/visita-guiada-medulas/"
+  - t: "Excursión a Las Médulas desde León"
+    u: "https://www.civitatis.com/es/leon/excursion-medulas-ponferrada/"
+  - t: "Visita guiada por el castillo de Ponferrada"
+    u: "https://www.civitatis.com/es/ponferrada/visita-guiada-castillo-ponferrada/"
 comer:
   - n: "O Palleiro do Pe do Forno"
     r: 4.8

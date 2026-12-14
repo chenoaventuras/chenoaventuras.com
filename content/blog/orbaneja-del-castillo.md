@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/burgos/visita-guiada-catedral-burgos/"
   - t: "Free tour por Burgos"
     u: "https://www.civitatis.com/es/burgos/free-tour-burgos/"
+  - t: "Visita guiada por el Monasterio de las Huelgas"
+    u: "https://www.civitatis.com/es/burgos/visita-guiada-monasterio-huelgas/"
 actividadesTitulo: 'Actividades en Burgos'
 faq:
   - q: "¿De dónde sale la cascada de Orbaneja del Castillo?"
