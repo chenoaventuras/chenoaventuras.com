@@ -3,7 +3,7 @@ title: 'Batería de Castillitos (Cartagena): cómo llegar, fotos y qué ver'
 seoTitle: 'Batería de Castillitos: cómo llegar, precio y qué ver'
 seoDescription: 'Batería de Castillitos (Cartagena): cómo llegar por la carretera de Cabo Tiñoso, si se paga (es gratis), horario, sus cañones Vickers y las mejores fotos.'
 date: 2026-08-19T18:07:01.000Z
-updated: 2026-10-31
+updated: 2026-12-15
 lugar: 'Batería de Castillitos'
 lat: 37.54
 lng: -1.1209
@@ -69,6 +69,7 @@ Aquí te cuento cómo llegar, dónde aparcar, qué ver y las fotos que no te pue
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la visita</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>, tanto la visita como el aparcamiento. No hay que reservar.</p></div>
+<div class="guide__tip"><h3>⚠️ Ojo con el interior</h3><p>La ficha oficial de turismo de Cartagena marca la batería como <strong>«no visitable»</strong> por dentro: lo que se disfruta es la explanada, los cañones y las vistas desde fuera. No hay visitas guiadas oficiales a esta batería.</p></div>
 <div class="guide__tip"><h3>🕒 Horario</h3><p><strong>Sin horario</strong>: es un espacio al aire libre y se puede ir cualquier día a cualquier hora. Al atardecer es cuando más luce.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>una hora</strong> la ves con calma. No hay bar, tienda ni fuente: <strong>lleva agua</strong>, sobre todo en verano.</p></div>
 </div>
