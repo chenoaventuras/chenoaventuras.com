@@ -20,6 +20,10 @@ actividades:
     u: "https://www.civitatis.com/es/tarragona/free-tour-tarragona/"
   - t: "Visita guiada por la catedral de Tarragona"
     u: "https://www.civitatis.com/es/tarragona/visita-catedral-tarragona/"
+  - t: "Entrada al anfiteatro romano"
+    u: "https://www.civitatis.com/es/tarragona/anfiteatro-romano/"
+  - t: "Entrada a PortAventura"
+    u: "https://www.civitatis.com/es/tarragona/entrada-portaventura/"
 faqTitulo: "Dudas sobre Tarragona"
 updated: 2026-11-21
 faq:
