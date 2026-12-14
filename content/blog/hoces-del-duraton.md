@@ -1,6 +1,7 @@
 ---
 title: 'Hoces del Duratón: buitres, la ermita de San Frutos y kayak'
 seoTitle: 'Hoces del Duratón: San Frutos, buitres y cómo llegar'
+updated: 2026-12-15
 date: 2026-10-20T08:00:00.000Z
 lugar: 'Hoces del Duratón'
 lat: 41.3246
@@ -87,6 +88,15 @@ A una hora y media de Madrid, es uno de los paisajes más bestias del centro de 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/hoces-del-duraton/sepulveda-aire.webp" alt="Sepúlveda desde el aire" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Sepúlveda</h3><p>Pueblo medieval colgado sobre el río, con la Casa del Parque y fama por su cordero asado.</p></div></li>
 </ol>
 
+
+<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Casa del Parque y datos prácticos</h2></div>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🏠 Casa del Parque (Sepúlveda)</h3><p>Calle Conde de Sepúlveda, 34. Entrada de <strong>1 €</strong> (0,5 € reducida). En el calendario de invierno publicado por la Junta abre lunes y jueves de 10:00 a 15:00, viernes y sábados de 10:00 a 15:00 y de 16:00 a 18:00, y domingos y festivos de 10:00 a 15:00; cierra martes y miércoles. Teléfono <strong>921 540 322</strong>.</p></div>
+<div class="guide__tip"><h3>🎄 En Navidad</h3><p>El horario cambia entre el 24 de diciembre y el 1 de enero y las fichas oficiales no coinciden en los días de cierre: llama antes.</p></div>
+<div class="guide__tip"><h3>🥾 Senda Larga</h3><p>Del puente de Talcano al puente de Villaseca: <strong>12 km</strong> lineales, unas 3 horas, dificultad media-baja. Ojo: es <strong>zona de reserva</strong>, así que respeta las normas del parque.</p></div>
+<div class="guide__tip"><h3>⛪ Ermita de San Frutos</h3><p>Ruta de 1 km, unos 15 minutos y 70 m de desnivel, según el portal de turismo de Castilla y León.</p></div>
+</div>
+<p class="guide__note">Datos del Portal de Turismo de Castilla y León (15 de diciembre de 2026). La propia web da horarios distintos según la ficha: confirma por teléfono. Si necesitas un permiso para una zona de reserva, pídelo en la Casa del Parque.</p>
 
 <!--actividades-->
 

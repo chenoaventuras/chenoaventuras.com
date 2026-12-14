@@ -48,7 +48,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Picos rojos que parecen de otro planeta, castaños centenarios y galerías excavadas en la montaña. **Las Médulas** no son naturales: son lo que quedó de la **mayor mina de oro del Imperio romano**.
 
@@ -87,6 +87,15 @@ Te cuento cómo llegar, qué ruta hacer y desde dónde se ve mejor 👇
 
 <div class="guide__howto"><h3>El lago de Carucedo</h3><p>Muy cerca está el <strong>lago de Carucedo</strong>, formado en parte por los restos de la mina. Buen sitio para descansar después de la ruta.</p></div>
 
+
+<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Centro de visitantes, visitas guiadas y cierres</h2></div>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🏛️ Centro de recepción</h3><p>En el pueblo de Las Médulas (Carucedo). Horario de invierno: de <strong>9:45 a 16:30</strong>. Teléfonos 987 420 708 y 619 258 355.</p></div>
+<div class="guide__tip"><h3>🥾 Visita guiada a Las Valiñas</h3><p>Circo de Las Valiñas, unos 3 km y dos horas aproximadamente. Pases a las <strong>10:00, 12:00 y 13:00</strong>, con <strong>reserva previa</strong>. Cuesta <strong>5 € por persona</strong> (2 € en grupos de más de 20).</p></div>
+<div class="guide__tip"><h3>❄️ Cierre navideño</h3><p>El portal de turismo de Castilla y León da dos fechas distintas para el cierre: <strong>del 22 de diciembre al 2 de enero</strong> en la ficha del centro y <strong>del 17 de diciembre al 9 de enero</strong> en otra. Llama antes si vas en Navidad.</p></div>
+<div class="guide__tip"><h3>📞 Casa del Parque</h3><p>En Carucedo, teléfono 987 420 622. Sus horarios cambian según la página oficial que mires: confírmalos antes de ir.</p></div>
+</div>
+<p class="guide__note">Datos del Portal de Turismo de Castilla y León (consultado el 15 de diciembre de 2026), que avisa de que los horarios y tarifas pueden cambiar. No he podido confirmar en fuentes oficiales el estado actual del Mirador de Orellán ni del Aula Arqueológica tras el incendio.</p>
 
 <!--actividades-->
 
