@@ -35,6 +35,12 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/visita-guiada-parque-maria-luisa/"
   - t: "Paseo en barco por Sevilla con guía"
     u: "https://www.civitatis.com/es/sevilla/paseo-barco-sevilla-guia/"
+  - t: "Entradas al Real Alcázar de Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/entradas-real-alcazar-sevilla/"
+  - t: "Free tour por el barrio de Triana"
+    u: "https://www.civitatis.com/es/sevilla/free-tour-triana/"
+  - t: "Espectáculo flamenco en Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/espectaculo-museo-baile-flamenco/"
 comer:
   - n: "Bendala Brasería"
     r: 4.8

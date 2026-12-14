@@ -2,6 +2,7 @@
 title: 'Bardenas Reales: el desierto de Navarra, Castildetierra y cómo visitarlo'
 seoTitle: 'Bardenas Reales: cómo visitarlas, rutas, horario y normas'
 seoDescription: 'Bardenas Reales: la entrada es gratis y sin reserva. Horario, rutas en coche, bici o a pie, Castildetierra, normas y cortes por el polígono militar.'
+updated: 2026-12-15
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Bardenas Reales'
 lat: 42.195
@@ -23,7 +24,7 @@ faq:
   - q: "¿Qué horario tienen las Bardenas Reales?"
     a: "El parque está abierto todo el año desde las 8:00 hasta la puesta de sol. De noche no se puede circular por su interior."
   - q: "¿Se pueden recorrer las Bardenas en coche?"
-    a: "Sí, pero solo por los caminos autorizados y a un máximo de 30 km/h. La ruta más habitual es la pista perimetral de la Bardena Blanca."
+    a: "Sí, pero solo por los caminos autorizados y a un máximo de 40 km/h. La ruta más habitual es la pista perimetral de la Bardena Blanca."
   - q: "¿Qué es Castildetierra?"
     a: "Una chimenea de hadas: una columna de arcilla coronada por una losa más dura que la protege de la erosión. Es el símbolo de las Bardenas y está prohibido subirse."
   - q: "¿Qué se rodó en las Bardenas Reales?"
@@ -44,7 +45,7 @@ Llanuras de arcilla agrietada, cabezos que parecen mesas gigantes y una chimenea
 
 Se pueden recorrer en coche, en bici o a pie, pero tienen sus normas (y un polígono de tiro militar en medio). Te cuento todo lo que tienes que saber 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Bardenas Reales</strong> (Navarra) son <strong>gratis</strong>, sin reserva, y abren todo el año desde las 8:00 hasta la puesta de sol. En coche o en bici solo por los caminos autorizados y a un máximo de 30 km/h; no se puede acampar. En medio hay un polígono de tiro militar, así que algún día se corta parte de la pista.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Bardenas Reales</strong> (Navarra) son <strong>gratis</strong>, sin reserva, y abren todo el año desde las 8:00 hasta la puesta de sol. En coche o en bici solo por los caminos autorizados y a un máximo de 40 km/h; no se puede acampar. En medio hay un polígono de tiro militar, así que algún día se corta parte de la pista.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏜️</b><span>Desierto</span></div><div><b>🗼</b><span>Castildetierra</span></div><div><b>🎬</b><span>Plató de cine</span></div><div><b>🚙</b><span>En coche o bici</span></div><div><b>🌅</b><span>Atardecer</span></div></div>
@@ -53,7 +54,7 @@ Se pueden recorrer en coche, en bici o a pie, pero tienen sus normas (y un polí
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. No hay entrada ni hace falta reservar.</p></div>
 <div class="guide__tip"><h3>🕒 Horario</h3><p>El parque abre todo el año <strong>desde las 8:00 hasta la puesta de sol</strong>. De noche no se puede circular.</p></div>
-<div class="guide__tip"><h3>🚙 Normas</h3><p>Coches y bicis <strong>solo por los caminos autorizados</strong> y a un máximo de <strong>30 km/h</strong>. Nada de salirse de las pistas ni acampar.</p></div>
+<div class="guide__tip"><h3>🚙 Normas</h3><p>Coches y bicis <strong>solo por los caminos autorizados</strong> y a un máximo de <strong>40 km/h</strong>. Nada de salirse de las pistas ni acampar.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un desierto con aviones de combate</h2></div>
@@ -76,6 +77,16 @@ Se pueden recorrer en coche, en bici o a pie, pero tienen sus normas (y un polí
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/bardenas-reales/blanca.webp" alt="Llanura de la Bardena Blanca" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Las llanuras</h3><p>Kilómetros de tierra agrietada donde el horizonte parece no acabar nunca.</p></div></li>
 </ol>
 
+
+<div class="guide__head"><span class="eyebrow">Normas oficiales</span><h2>Lo que dice la normativa del parque</h2></div>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🚗 Velocidad</h3><p>Máximo <strong>40 km/h</strong> por las pistas, y no se puede circular en grupos de cinco o más vehículos.</p></div>
+<div class="guide__tip"><h3>🕗 Horario del parque</h3><p>Desde las <strong>8:00</strong> hasta <strong>una hora antes del anochecer</strong>.</p></div>
+<div class="guide__tip"><h3>ℹ️ Centro de Información</h3><p>Del 1 de septiembre al 19 de marzo: de <strong>9:00 a 14:00 y de 15:00 a 17:00</strong>. Del 20 de marzo al 31 de agosto, hasta las 18:00 por la tarde. Teléfono 948 830 308. En Semana Santa 2027 (del 25 al 29 de marzo) abre sin interrupción.</p></div>
+<div class="guide__tip"><h3>🚫 Prohibido</h3><p><strong>Acampar o pernoctar</strong> (también en autocaravana), usar <strong>drones</strong> con fines turísticos, hacer fuego, escalar y salirse de los caminos. Los perros, con correa de máximo 3 metros.</p></div>
+<div class="guide__tip"><h3>🌧️ Con lluvia</h3><p>La entrada se desaconseja si ha llovido mucho: las pistas de arcilla se embarran. Hay <strong>cortes puntuales</strong> por el polígono de tiro y por las batidas de caza mayor; míralos en la sección de avisos de bardenasreales.es antes de ir.</p></div>
+</div>
+<p class="guide__note">Datos de la normativa de uso turístico y de la web oficial de las Bardenas Reales (consultada el 15 de diciembre de 2026). El restaurante «El Ferial» figura como temporalmente cerrado.</p>
 
 <!--actividades-->
 

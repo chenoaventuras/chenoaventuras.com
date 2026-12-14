@@ -2,6 +2,7 @@
 title: 'Playa de las Catedrales: reserva, mareas y cómo visitarla'
 seoTitle: 'Playa de las Catedrales (Ribadeo): reserva, mareas y cómo llegar'
 seoDescription: 'Playa de las Catedrales (Ribadeo): cuándo hay que reservar el acceso gratis, cómo mirar la tabla de mareas, cómo llegar, dónde aparcar y qué ver en sus arcos.'
+updated: 2026-12-15
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Playa de las Catedrales'
 lat: 43.554
@@ -35,6 +36,12 @@ faq:
 actividades:
   - t: "Paseo en lancha por la playa de Las Catedrales"
     u: "https://www.civitatis.com/es/foz/paseo-lancha-playa-catedrales/"
+  - t: "Excursión a la playa de las Catedrales desde Lugo"
+    u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
+  - t: "Excursión a la playa de las Catedrales, Tapia y Ribadeo desde Oviedo"
+    u: "https://www.civitatis.com/es/oviedo/excursion-playa-catedrales-tapia-ribadeo/"
+  - t: "Visita guiada a la playa de las Catedrales"
+    u: "https://www.civitatis.com/es/ribadeo/playa-catedrales/"
 comer:
   - n: "Restaurante O Piano"
     r: 4.6
@@ -94,6 +101,14 @@ Además, en temporada alta **hay que reservar**. Te explico cómo organizar la v
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-las-catedrales/atardecer.webp" alt="Atardecer en la Playa de las Catedrales" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El atardecer</h3><p>Si la bajamar coincide con la puesta de sol, prepárate para una de las mejores fotos de Galicia.</p></div></li>
 </ol>
 
+
+<div class="guide__head"><span class="eyebrow">Autorización</span><h2>Cómo conseguir la autorización</h2></div>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🎟️ Gratis y oficial</h3><p>La autorización de entrada y las visitas guiadas son <strong>gratuitas</strong> y se piden solo en la web de la Xunta (<strong>ascatedrais.xunta.gal</strong>). No pagues a intermediarios por el permiso.</p></div>
+<div class="guide__tip"><h3>📅 Cuándo hace falta</h3><p>Solo en <strong>Semana Santa</strong> y del <strong>1 de julio al 30 de septiembre</strong>. El resto del año se entra sin reserva, siempre con marea baja.</p></div>
+<div class="guide__tip"><h3>📞 Dudas</h3><p>Teléfono <strong>981 953 541</strong> o informacion-ascatedrais@xunta.gal, de lunes a viernes de 8:00 a 15:00 (salvo festivos).</p></div>
+</div>
+<p class="guide__note">Datos de la web oficial de la Xunta de Galicia (consultada el 15 de diciembre de 2026). La antelación máxima para reservar varía según las fuentes: confírmala en la web.</p>
 
 <!--actividades-->
 
