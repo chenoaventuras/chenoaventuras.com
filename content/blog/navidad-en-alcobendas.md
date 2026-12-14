@@ -3,6 +3,7 @@ title: 'Navidad en Alcobendas 2026: Brilla Navibendas, pista de hielo, zambomba 
 seoTitle: 'Navidad en Alcobendas 2026: Navibendas, hielo y Cabalgata'
 seoDescription: 'Navidad en Alcobendas 2026: Navibendas y su pista de hielo (hasta el 10 ene), Brilla Navibendas con 8.000 guirnaldas LED, zambomba gratis el 20 dic con David DeMaría y Cabalgata de Reyes el 5 de enero.'
 date: 2026-12-06T12:00:00.000Z
+updated: 2026-12-15
 evento: true
 eventoInfo:
   nombre: 'Navidad en Alcobendas 2026'
@@ -78,6 +79,23 @@ Te dejo lo más importante, con fechas y lugares 👇
 <li><span>Cabalgata de Reyes (Bulevar Salvador Allende)</span><b>5 ene · 18:00</b></li>
 </ul></div>
 
+<div class="guide__head"><span class="eyebrow">Datos prácticos</span><h2>Navibendas: horarios, precios y cómo moverte</h2></div>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🕙 Horario</h3><p>Del <strong>4 al 21 de diciembre</strong>: de 11 a 14 h y de 17 a 22 h. Del <strong>22 de diciembre al 5 de enero</strong>: seguido, de 11 a 22 h.</p></div>
+<div class="guide__tip"><h3>🎟️ Atracciones</h3><p>Según la mayoría de medios, <strong>3,50 € por atracción</strong> y <strong>6 €</strong> el tobogán de nieve (tres bajadas). Alguna fuente da 4 €: confírmalo en el recinto.</p></div>
+<div class="guide__tip"><h3>⛸️ Pista de hielo</h3><p>600 m² hasta el 10 de enero. Los comercios adheridos a la campaña dan <strong>2 € de descuento</strong> para patinar por la mañana. No he encontrado el precio base.</p></div>
+<div class="guide__tip"><h3>🚂 Tren de la Navidad</h3><p><strong>Gratis</strong>, con dos paradas: la Plaza del Pueblo (a la altura de la Cafetería Montes) y Navibendas (frente a la residencia BOUCO). Del 19 al 23 y del 26 al 30 de diciembre y del 2 al 4 de enero, de 12 a 14:30 y de 17 a 20 h.</p></div>
+<div class="guide__tip"><h3>💡 Brilla Navibendas</h3><p>Gratis, en los Jardines de la Memoria (calle Miguel de Cervantes, 2), todos los días de <strong>18:30 a 23:00</strong>.</p></div>
+</div>
+
+<div class="guide__head"><span class="eyebrow">Plan</span><h2>Cómo organizar la visita</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Con niños pequeños:</strong> ve a primera hora de la tarde, cuando hay menos gente, y deja la pista de hielo y las atracciones para antes de que anochezca.</li>
+<li><strong>Para ver las luces:</strong> espera a que oscurezca y haz Brilla Navibendas y, después, la ruta de los osos luminosos por el centro.</li>
+<li><strong>Si vas del 22 de diciembre al 5 de enero:</strong> el recinto abre seguido de 11 a 22 h, así que puedes ir a mediodía o por la noche.</li>
+<li><strong>Combínalo con la zambomba</strong> gratuita del 20 de diciembre en la Plaza Mayor, a las 18:00.</li>
+</ul>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un plan familiar en Alcobendas</h2><ul><li><b>Tarde</b>: Navibendas: atracciones, talleres y pista de hielo.</li><li><b>Al anochecer</b>: Brilla Navibendas en los Jardines de la Memoria.</li><li><b>Después</b>: Ruta de los osos luminosos por el centro.</li><li><b>Sábado 20 dic</b>: Zambomba gratuita en la Plaza Mayor.</li></ul></div>
@@ -94,4 +112,4 @@ Te dejo lo más importante, con fechas y lugares 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos del programa presentado por el Ayuntamiento de Alcobendas (4 de diciembre de 2026). Puede haber cambios: consúltalo en alcobendas.org. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Alcobendas_-_Parque_de_Andaluc%C3%ADa_02.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Alcobendas_-_Menina_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT)_03.jpg" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 4.0)</p>
+<p class="guide__note">Datos del programa presentado por el Ayuntamiento de Alcobendas (4 de diciembre de 2026) y de la prensa local (El Diario de Madrid, Madrid es Noticia, OKDiario y Crónica Norte). Puede haber cambios: consúltalo en alcobendas.org. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Alcobendas_-_Parque_de_Andaluc%C3%ADa_02.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Alcobendas_-_Menina_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT)_03.jpg" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 4.0)</p>

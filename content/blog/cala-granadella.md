@@ -42,20 +42,20 @@ faq:
     a: "Temprano por la mañana y fuera de julio y agosto si puedes: hay menos gente y menos restricciones."
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 Una cala de **cantos rodados y agua turquesa** encajada entre acantilados blancos, a pocos minutos de Xàbia (Jávea). La **Cala Granadella** es considerada una de las más bonitas de la Costa Blanca y uno de los mejores sitios de la zona para hacer **snorkel**.
 
 Te cuento cómo llegar (ojo con las restricciones de verano) y cómo aprovecharla 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> a <strong>Cala Granadella</strong> (Xàbia) el acceso en coche está regulado en verano: según el Ayuntamiento (verano de 2026), 9 € por vehículo y día, de 9:00 a 19:00, del 1 de junio al 6 de septiembre todos los días y solo fines de semana hasta el 12 de octubre. Son unas 130 plazas y se llenan pronto. Es de cantos rodados y buena para snorkel. Las normas cambian cada año: confírmalas.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> a <strong>Cala Granadella</strong> (Xàbia) el acceso en coche está regulado en verano: según el Ayuntamiento (verano de 2026), 9 € por vehículo y día, de 9:00 a 19:00, con barrera del 2 de junio al 13 de septiembre todos los días y solo fines de semana y festivos hasta el 12 de octubre. Son unas 130 plazas y se llenan pronto. Es de cantos rodados y buena para snorkel. Las normas cambian cada año: confírmalas.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Agua turquesa</span></div><div><b>🤿</b><span>Snorkel</span></div><div><b>🛶</b><span>Kayak</span></div><div><b>🪨</b><span>Acantilados</span></div><div><b>🅿️</b><span>Aparcamiento</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Cala Granadella: lo que tienes que saber</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>🚗 Acceso regulado en verano</h3><p>Según el Ayuntamiento de Xàbia (verano de 2026), el acceso en coche está regulado con barrera y aparcamiento de pago: <strong>9 € por vehículo y día</strong>, de 9:00 a 19:00, todos los días del 1 de junio al 6 de septiembre y solo fines de semana hasta el 12 de octubre (sin reserva, unas 130 plazas). También hay tren turístico desde La Guardia. Las normas cambian cada año: <strong>confírmalas</strong>.</p></div>
+<div class="guide__tip"><h3>🚗 Acceso regulado en verano</h3><p>Según el Ayuntamiento de Xàbia (verano de 2026), el acceso en coche está regulado con barrera y aparcamiento de pago: <strong>9 € por vehículo y día</strong>, de 9:00 a 19:00, con barrera del 2 de junio al 13 de septiembre todos los días y solo fines de semana y festivos hasta el 12 de octubre (sin reserva, unas 130 plazas en la calle Pic Tort). Se paga en máquinas, parquímetro o con la app ElParking, y si el aparcamiento se llena cierran el acceso con barrera. Hay también <strong>tren turístico</strong> desde el aparcamiento de La Guardia (calle Falzia, 4): en 2026 fue diario del 3 de julio al 13 de septiembre, con <strong>6 € ida y vuelta</strong> (4 € para menores de 12, jubilados y familias numerosas). Las normas cambian cada año: <strong>confírmalas</strong>.</p></div>
 <div class="guide__tip"><h3>🅿️ Aparcamiento</h3><p>El aparcamiento es de tierra, está junto a la playa y se llena rápido: unas <strong>130 plazas</strong>. Si no hay sitio, no se puede entrar. Llega a primera hora.</p></div>
 <div class="guide__tip"><h3>🤿 Snorkel y kayak</h3><p>Es una de las mejores zonas para snorkel de la Costa Blanca. Lleva tu equipo, calzado para los cantos rodados y protección solar: casi no hay sombra.</p></div>
 </div>
