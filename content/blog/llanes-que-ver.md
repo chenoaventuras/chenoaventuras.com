@@ -51,7 +51,7 @@ Te cuento qué ver, qué playas y bufones no perderte y cómo organizarlo 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧊</b><span>Cubos de la Memoria</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🏘️</b><span>Casco antiguo</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>🍎</b><span>Sidra</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p><strong>Llanes</strong> fue uno de los 17 pueblos que compitieron en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Aquí tienes cómo quedó el concurso</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p><strong>Llanes</strong> fue uno de los 17 pueblos que compitieron en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Aquí tienes cómo quedó el concurso</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Llanes: lo básico</h2></div>

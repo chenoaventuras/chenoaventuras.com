@@ -33,7 +33,7 @@ faq:
   - q: "¿Cómo es la tortilla de Betanzos?"
     a: "Poco cuajada y muy jugosa: es la seña de identidad gastronómica de la ciudad, junto con el vino blanco Branco Lexítimo."
   - q: "¿Betanzos participó en el concurso de Ferrero Rocher 2026?"
-    a: "Sí, representó a Galicia en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
+    a: "Sí, representó a Galicia en «Juntos Brillamos Más», pero no llegó a la final: los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo."
   - q: "¿Cómo llegar a Betanzos?"
     a: "Por la A-6, la AP-9, la N-VI o la N-651. En tren hay estación (Betanzos-Ciudad), con enlaces a A Coruña y Ferrol. El aeropuerto de A Coruña-Alvedro está a 19 km."
 guia: /assets/guias/guia-a-coruna-chenoaventuras.pdf
@@ -69,7 +69,7 @@ Te cuento qué ver, sus tradiciones y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>Una ciudad que fue capital</h2></div>
 <p>En <strong>1219</strong>, el rey Alfonso IX trasladó la población desde «Betanzos O Vello» a su emplazamiento actual. La ciudad fue capital de una de las <strong>siete provincias del antiguo Reino de Galicia</strong> hasta 1834, cuando se integró en la de A Coruña. En <strong>1569</strong> un gran incendio destruyó más de 600 casas.</p>
-<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Betanzos</strong> representó a <strong>Galicia</strong> y fue uno de los 5 semifinalistas de «Juntos Brillamos Más», aunque se quedó a las puertas de la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo va el concurso</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Betanzos</strong> representó a <strong>Galicia</strong> y fue uno de los 5 semifinalistas de «Juntos Brillamos Más», aunque se quedó a las puertas de la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo va el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Betanzos</h2></div>
 <div class="guide__tips guide__tips--2">

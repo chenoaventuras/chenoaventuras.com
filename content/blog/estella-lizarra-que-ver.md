@@ -34,7 +34,7 @@ faq:
   - q: "¿Cómo llegar a Estella-Lizarra?"
     a: "En coche por la A-12 (autovía del Camino): está a unos 44 km de Pamplona y a unos 47 km de Logroño. También hay autobuses desde las dos ciudades."
   - q: "¿Estella-Lizarra participó en el concurso de Ferrero Rocher 2026?"
-    a: "Sí, representó a Navarra en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
+    a: "Sí, representó a Navarra en «Juntos Brillamos Más», pero no llegó a la final: los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo."
 guia: /assets/guias/guia-navarra-chenoaventuras.pdf
 guiaTitulo: 'Guía Navarra en PDF'
 ---
@@ -68,7 +68,7 @@ Te cuento qué ver, su historia y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>Una ciudad nacida del Camino</h2></div>
 <p>Estella nació en <strong>1090</strong>, cuando el rey <strong>Sancho Ramírez</strong> le concedió fuero para atraer a comerciantes y peregrinos francos. El Camino de Santiago la llenó de iglesias, hospitales y palacios, y en <strong>1483</strong> recibió el título de ciudad. De ahí le viene el apodo de «Toledo del Norte».</p>
-<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Estella-Lizarra representó a <strong>Navarra</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Estella-Lizarra representó a <strong>Navarra</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Estella-Lizarra</h2></div>
 <div class="guide__tips guide__tips--2">

@@ -55,7 +55,7 @@ Te cuento su curiosa historia y qué ver en uno de los pueblos más bonitos de E
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🇵🇹</b><span>Pasado portugués</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>⛪</b><span>Santa María Magdalena</span></div><div><b>🖼️</b><span>Azulejos</span></div><div><b>🍊</b><span>Naranjas</span></div></div>
 
-<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Olivenza</strong> representó a <strong>Extremadura</strong> y fue uno de los 5 semifinalistas de «Juntos Brillamos Más», aunque se quedó a las puertas de la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo va el concurso</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Olivenza</strong> representó a <strong>Extremadura</strong> y fue uno de los 5 semifinalistas de «Juntos Brillamos Más», aunque se quedó a las puertas de la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo va el concurso</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Olivenza</h2></div>

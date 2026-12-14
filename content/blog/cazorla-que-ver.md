@@ -8,7 +8,7 @@ lugar: 'Cazorla'
 lat: 37.9115
 lng: -3.0032
 provincia: 'Jaén'
-excerpt: 'Qué ver en el pueblo de Cazorla, semifinalista del pueblo de la Navidad de Ferrero Rocher 2026: el castillo de la Yedra con el Museo de Artes y Costumbres Populares, las ruinas de Santa María sobre el río Cerezuelo, la plaza de Santa María, sus palacios, vistas de noche y visitas guiadas.'
+excerpt: 'Qué ver en el pueblo de Cazorla, finalista del pueblo de la Navidad de Ferrero Rocher 2026: el castillo de la Yedra con el Museo de Artes y Costumbres Populares, las ruinas de Santa María sobre el río Cerezuelo, la plaza de Santa María, sus palacios, vistas de noche y visitas guiadas.'
 cover: /assets/img/blog/cazorla-que-ver/portada.webp
 tags:
   - Pueblos
@@ -41,7 +41,7 @@ faq:
 guia: /assets/guias/guia-jaen-chenoaventuras.pdf
 guiaTitulo: 'Guía Jaén en PDF'
 ---
-Casas blancas apiñadas en la ladera, un castillo con su torre vigilando desde arriba y la sierra justo detrás. **Cazorla** es la puerta de entrada a la [Sierra de Cazorla](/blog/sierra-de-cazorla.html), el mayor espacio protegido de España, pero el pueblo en sí merece una visita sin prisas: su **casco antiguo es Bien de Interés Cultural** y este año es **semifinalista del [pueblo de la Navidad de Ferrero Rocher](/blog/pueblo-navidad-ferrero-rocher-2026.html)**.
+Casas blancas apiñadas en la ladera, un castillo con su torre vigilando desde arriba y la sierra justo detrás. **Cazorla** es la puerta de entrada a la [Sierra de Cazorla](/blog/sierra-de-cazorla.html), el mayor espacio protegido de España, pero el pueblo en sí merece una visita sin prisas: su **casco antiguo es Bien de Interés Cultural** y este año es **finalista del [pueblo de la Navidad de Ferrero Rocher](/blog/pueblo-navidad-ferrero-rocher-2026.html)**.
 
 Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía de la [Sierra de Cazorla](/blog/sierra-de-cazorla.html)).
 
@@ -68,7 +68,7 @@ Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía d
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Finalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Cazorla</strong> representa a <strong>Andalucía</strong> y es uno de los 2 finalistas de «Juntos Brillamos Más», junto a Ciudad Rodrigo. Se puede votar en la web oficial hasta el 13 de diciembre y el ganador se anuncia el 14. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo votar y los demás pueblos</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Finalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Cazorla</strong> representó a <strong>Andalucía</strong> y llegó a la final de «Juntos Brillamos Más» de Ferrero Rocher 2026, donde ganó Ciudad Rodrigo en un duelo ajustado. Aun así, sus calles y su sierra siguen mereciendo la visita. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo fue el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Más datos</span><h2>El museo del castillo de la Yedra</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">

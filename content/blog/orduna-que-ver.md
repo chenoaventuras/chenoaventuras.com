@@ -34,7 +34,7 @@ faq:
   - q: "¿Cuáles son las fiestas de Orduña?"
     a: "Las fiestas de Otxomaio, en honor a la Virgen de la Antigua (el 8 de mayo), y su conocida Semana Santa."
   - q: "¿Orduña participó en el concurso de Ferrero Rocher 2026?"
-    a: "Sí, representó al País Vasco en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
+    a: "Sí, representó al País Vasco en «Juntos Brillamos Más», pero no llegó a la final: los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo."
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
 ---
@@ -65,7 +65,7 @@ Te cuento qué ver y qué hacer alrededor 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Urduña/Orduña representó al <strong>País Vasco</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Urduña/Orduña representó al <strong>País Vasco</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Más datos</span><h2>Otros rincones de Urduña/Orduña</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">

@@ -32,7 +32,7 @@ faq:
   - q: "¿Cómo llegar a Los Molinos desde Madrid?"
     a: "En coche por la A-6, o en tren: el pueblo tiene estación desde el siglo XIX, y su llegada lo convirtió en lugar de veraneo."
   - q: "¿Los Molinos participó en el concurso de Ferrero Rocher 2026?"
-    a: "Sí, representó a la Comunidad de Madrid en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
+    a: "Sí, representó a la Comunidad de Madrid en «Juntos Brillamos Más», pero no llegó a la final: los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo."
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía de escapadas desde Madrid en PDF'
 ---
@@ -66,7 +66,7 @@ Te cuento qué ver y qué hacer 👇
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>De los molinos al veraneo</h2></div>
 <p>Los Molinos nació en el <strong>siglo XIII</strong>, con la repoblación de la sierra, dentro de la Comunidad de Ciudad y Tierra de Segovia. Sus molinos harineros junto al río atrajeron a los primeros vecinos y en el <strong>siglo XVII</strong> se convirtió en villa. A finales del XIX llegó el tren y, con él, las familias de Madrid que construyeron sus <strong>villas de veraneo</strong> cerca de la estación.</p>
-<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Los Molinos representó a la <strong>Comunidad de Madrid</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Los Molinos representó a la <strong>Comunidad de Madrid</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve en tren</b> y olvídate de aparcar.</li><li><b>Lleva abrigo</b>: en invierno hace frío de sierra.</li><li><b>Si nieva</b>, prueba las <a href="https://www.civitatis.com/es/navacerrada/paseo-raquetas-nieve-sierra-guadarrama/?aid=110968" target="_blank" rel="noopener sponsored">raquetas de nieve</a> en Navacerrada.</li><li><b>Combínalo con</b> <a href="/blog/monasterio-de-el-escorial.html">El Escorial</a> o <a href="/blog/madrid-que-ver.html">Madrid</a>.</li></ul></div>
 

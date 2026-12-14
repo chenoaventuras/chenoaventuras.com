@@ -34,7 +34,7 @@ faq:
   - q: "¿Cómo llegar a Alfaro?"
     a: "Por la N-232: está a unos 20 km de Tudela, 22 km de Calahorra, 72 km de Logroño y 101 km de Zaragoza. Tiene estación de tren en la línea Bilbao-Logroño-Zaragoza y autobuses en la ruta Burgos-Logroño-Zaragoza."
   - q: "¿Alfaro participó en el concurso de Ferrero Rocher 2026?"
-    a: "Sí, representó a La Rioja en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
+    a: "Sí, representó a La Rioja en «Juntos Brillamos Más», pero no llegó a la final: los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo."
 guia: /assets/guias/guia-la-rioja-chenoaventuras.pdf
 guiaTitulo: 'Guía La Rioja en PDF'
 ---
@@ -66,7 +66,7 @@ Te cuento qué ver, cuándo ir y cómo llegar 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Alfaro representó a <strong>La Rioja</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Alfaro representó a <strong>La Rioja</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Alfaro</h2></div>
 <div class="guide__tips guide__tips--2">

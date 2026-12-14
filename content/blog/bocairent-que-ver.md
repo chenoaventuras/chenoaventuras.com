@@ -36,7 +36,7 @@ faq:
   - q: "¿Se puede entrar en coche al casco antiguo?"
     a: "No: el centro histórico es peatonal. Se aparca en la zona de la calle Batalla de Lepanto y Joaquín Sorolla."
   - q: "¿Bocairent participó en el concurso de Ferrero Rocher 2026?"
-    a: "Sí, representó a la Comunitat Valenciana en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
+    a: "Sí, representó a la Comunitat Valenciana en «Juntos Brillamos Más», pero no llegó a la final: los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo."
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
 ---
@@ -68,7 +68,7 @@ Te cuento qué ver, cuánto cuestan las visitas y qué tener en cuenta 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Bocairent representó a la <strong>Comunitat Valenciana</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Bocairent representó a la <strong>Comunitat Valenciana</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Para tener en cuenta</span><h2>Antes de entrar en las Covetes</h2></div>
 <div class="guide__tips guide__tips--2">

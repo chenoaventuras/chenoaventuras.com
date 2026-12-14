@@ -34,7 +34,7 @@ faq:
   - q: "¿Cómo es el Corpus Christi de Villa de Mazo?"
     a: "Es Fiesta de Interés Turístico Nacional: las calles se cubren de alfombras y arcos hechos con flores, semillas y elementos naturales."
   - q: "¿Villa de Mazo participó en el concurso de Ferrero Rocher 2026?"
-    a: "Sí, representó a Canarias en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla. El Ayuntamiento celebra su Navidad del 15 de diciembre al 6 de enero."
+    a: "Sí, representó a Canarias en «Juntos Brillamos Más», pero no llegó a la final: los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo. El Ayuntamiento celebra su Navidad del 15 de diciembre al 6 de enero."
 guia: /assets/guias/guia-la-palma-chenoaventuras.pdf
 guiaTitulo: 'Guía La Palma en PDF'
 ---
@@ -66,7 +66,7 @@ Te cuento qué ver, horarios y cuándo ir 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Villa de Mazo representó a <strong>Canarias</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Villa de Mazo representó a <strong>Canarias</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Horarios</span><h2>Cuándo abre cada sitio</h2></div>
 <div class="guide__tips guide__tips--2">

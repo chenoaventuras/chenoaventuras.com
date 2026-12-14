@@ -32,7 +32,7 @@ faq:
   - q: "¿Qué se come en Muro?"
     a: "La espinagada, una empanada típica de Muro rellena de anguila y verduras, muy ligada a la fiesta de Sant Antoni."
   - q: "¿Muro participó en el concurso de Ferrero Rocher 2026?"
-    a: "Sí, representó a las Illes Balears en «Juntos Brillamos Más», pero no llegó a la final: los finalistas son Ciudad Rodrigo y Cazorla."
+    a: "Sí, representó a las Illes Balears en «Juntos Brillamos Más», pero no llegó a la final: los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo."
 guia: /assets/guias/guia-mallorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Mallorca en PDF'
 ---
@@ -63,7 +63,7 @@ Te cuento qué ver y cuándo ir 👇
 
 <!--actividades-->
 
-<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Muro representó a las <strong>Illes Balears</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas son Ciudad Rodrigo y Cazorla). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
+<div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Muro representó a las <strong>Illes Balears</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva prismáticos</b> a s'Albufera.</li><li><b>Ve en enero</b> para vivir el Sant Antoni.</li><li><b>Desde el norte</b>, haz la <a href="https://www.civitatis.com/es/alcudia/excusion-soller-valldemosa/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Sóller y Valldemossa</a>.</li><li><b>Combínalo con</b> más planes en <a href="/blog/mallorca-que-ver.html">Mallorca</a>.</li></ul></div>
 
