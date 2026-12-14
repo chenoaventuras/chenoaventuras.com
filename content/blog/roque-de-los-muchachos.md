@@ -42,7 +42,7 @@ faq:
     a: "Mucho: el sol se pone sobre el mar de nubes y a veces se ven Tenerife, La Gomera y El Hierro asomando. Baja con precaución, porque la carretera es larga y de curvas."
 guia: /assets/guias/guia-la-palma-chenoaventuras.pdf
 guiaTitulo: 'Guía La Palma en PDF'
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 Cúpulas blancas y plateadas brillando al sol sobre un mar de nubes, a más de 2.400 metros de altura, y a sus pies un cráter gigantesco de paredes verticales. El **Roque de los Muchachos**, el techo de **La Palma**, es a la vez un mirador natural impresionante y uno de los mejores observatorios astronómicos del mundo.
 
@@ -95,6 +95,13 @@ Te cuento cómo subir, qué ver arriba, cómo visitar los telescopios y por qué
 <p>Combínalo con una ruta por la <a href="/blog/caldera-de-taburiente.html">Caldera de Taburiente</a>, el paisaje volcánico del <a href="/blog/volcan-tajogaite-la-palma.html">volcán Tajogaite</a> y más planes en <a href="/blog/que-hacer-en-la-palma.html">qué hacer en La Palma</a>, la <a href="/blog/ruta-de-los-volcanes-la-palma.html">Ruta de los Volcanes</a> y el <a href="/blog/bosque-de-los-tilos.html">Bosque de Los Tilos</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube por la mañana</b> para ver la Caldera sin nubes.</li><li><b>Abrigo siempre</b>, incluso en verano.</li><li><b>Reserva la visita a los telescopios</b> con tiempo.</li><li><b>Respeta las normas nocturnas</b> del observatorio.</li><li><b>Conduce despacio</b>: curvas, ganado y ciclistas.</li></ul></div>
+
+<div class="guide__head"><span class="eyebrow">Visitas</span><h2>Cuánto cuesta ver el observatorio</h2></div>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🆓 Mirador y carretera</h3><p>El acceso a la cumbre y a los miradores es <strong>gratuito</strong>.</p></div>
+<div class="guide__tip"><h3>🔭 Visita guiada al observatorio</h3><p>Es de pago y exige reserva con semanas de antelación. Los operadores que publican precio cobran unos <strong>20 € por adulto</strong> y 15 € por niño de 6 a 11 años o residente de La Palma (visitas de unas 2 horas, con grupos pequeños). Confírmalo con la Fundación Starlight o con el IAC.</p></div>
+<div class="guide__tip"><h3>🌌 De noche</h3><p>Las visitas nocturnas de astroturismo se hacen en los miradores, no dentro de los telescopios.</p></div>
+</div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
