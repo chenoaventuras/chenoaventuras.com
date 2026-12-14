@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/avila/catedral-avila-basilica-san-vicente/"
   - t: "Tour de leyendas por la Ávila iluminada"
     u: "https://www.civitatis.com/es/avila/tour-avila-iluminada/"
+  - t: "Excursión a Ávila y Segovia desde Madrid"
+    u: "https://www.civitatis.com/es/madrid/excursion-avila-segovia/"
 actividadesTitulo: 'Actividades en Ávila'
 faqTitulo: "Dudas sobre los Toros de Guisando"
 faq:

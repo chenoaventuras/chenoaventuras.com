@@ -32,6 +32,8 @@ actividades:
     u: "https://www.civitatis.com/es/madrid/tour-navidad-madrid/"
   - t: "Tour en el Navibús: las luces de Navidad de Madrid en autobús"
     u: "https://www.civitatis.com/es/madrid/tour-navibus-madrid/"
+  - t: "Entradas al parque Mágicas Navidades de Torrejón de Ardoz"
+    u: "https://www.civitatis.com/es/madrid/entrada-magicas-navidades-torrejon-ardoz/"
 faqTitulo: "Dudas sobre la Navidad en Alcobendas"
 faq:
   - q: "¿Qué es Navibendas?"

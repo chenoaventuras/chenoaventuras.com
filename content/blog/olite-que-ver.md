@@ -16,6 +16,10 @@ wide: true
 actividades:
   - t: "Free tour por Pamplona"
     u: "https://www.civitatis.com/es/pamplona/free-tour-pamplona/"
+  - t: "Excursión a Olite y Ujué desde Pamplona"
+    u: "https://www.civitatis.com/es/pamplona/olite-leyre-castillo-javier-ujue/"
+  - t: "Visita guiada por Pamplona"
+    u: "https://www.civitatis.com/es/pamplona/visita-guiada-pamplona/"
 actividadesTitulo: 'Actividades en Pamplona'
 faqTitulo: "Dudas sobre Olite"
 faq:

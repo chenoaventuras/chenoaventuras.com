@@ -24,6 +24,8 @@ actividades:
     u: "https://www.getyourguide.es/madrid-l46/madrid-tour-privado-del-alumbrado-navideno-en-eco-tuk-tuk-t432703/"
   - t: "Tour navideño a pie con belén"
     u: "https://www.getyourguide.es/madrid-l46/madrid-tour-navideno-a-pie-con-belen-t1146287/"
+  - t: "Entradas al parque Mágicas Navidades de Torrejón de Ardoz"
+    u: "https://www.civitatis.com/es/madrid/entrada-magicas-navidades-torrejon-ardoz/"
 faqTitulo: "Dudas sobre la Navidad en Madrid"
 faq:
   - q: "¿Qué planes de Navidad hay en Madrid con niños?"

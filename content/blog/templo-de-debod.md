@@ -37,6 +37,10 @@ actividades:
     u: "https://www.civitatis.com/es/madrid/visita-guiada-palacio-real/"
   - t: "Tour de los misterios y leyendas de Madrid"
     u: "https://www.civitatis.com/es/madrid/tour-misterios-leyendas-madrid/"
+  - t: "Entrada al Museo del Prado"
+    u: "https://www.civitatis.com/es/madrid/museo-nacional-prado/"
+  - t: "Autobús turístico de Madrid"
+    u: "https://www.civitatis.com/es/madrid/autobuses-turisticos/"
 guia: /assets/guias/guia-madrid-curioso-chenoaventuras.pdf
 guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:

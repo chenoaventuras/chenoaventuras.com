@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-valle-agaete/"
   - t: "Tour por el oeste de Gran Canaria en grupo reducido"
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/tour-oeste-gran-canaria/"
+  - t: "Free tour por Las Canteras"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/free-tour-las-canteras/"
 faqTitulo: "Dudas sobre las piscinas naturales de Agaete"
 faq:
   - q: "¿Por qué se llaman Las Salinas de Agaete?"
