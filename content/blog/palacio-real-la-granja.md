@@ -36,6 +36,10 @@ faq:
     a: "Solo en la temporada de fuentes, en primavera y verano y en fechas señaladas. Ver las fuentes monumentales cuesta 5 €. Consulta el calendario del año en la web de Patrimonio Nacional."
   - q: "¿Cómo llegar a La Granja desde Madrid?"
     a: "En coche por la A-6/AP-6/AP-61 hasta Segovia y la M-601 hasta San Ildefonso, o por la M-601 desde Villalba. En transporte público: AVE o tren regional a Segovia y autobús de Linecar a San Ildefonso; también hay autobuses Avanza Madrid-Segovia."
+  - q: "¿Quién construyó el Palacio de La Granja?"
+    a: "Lo impulsó Felipe V, que se enamoró del lugar en 1717; el palacio se levantó a partir de 1721."
+  - q: "¿Por qué se parece a Versalles?"
+    a: "Felipe V quería recordar los jardines de Versalles, donde se había criado, y los trasladó a la sierra de Guadarrama."
 guia: /assets/guias/guia-segovia-chenoaventuras.pdf
 guiaTitulo: 'Guía Segovia en PDF'
 ---
@@ -84,6 +88,10 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario de los jardines y cómo 
 <div class="guide__tip"><h3>🎟️ Entradas</h3><p>En las taquillas del Patio de Coches o con la <a href="https://www.civitatis.com/es/segovia/entrada-palacio-granja-san-ildefonso/?aid=110968" target="_blank" rel="noopener sponsored">entrada de Civitatis</a>. Con guía: <a href="https://www.civitatis.com/es/segovia/visita-guiada-palacio-real-granja/?aid=110968" target="_blank" rel="noopener sponsored">visita al palacio</a>.</p></div>
 </div>
 
+<div class="guide__head"><span class="eyebrow">Historia</span><h2>Cómo nació La Granja: el capricho de un rey</h2></div>
+<p>La historia empieza con <strong>Felipe V</strong>, el primer Borbón de España. Según Patrimonio Nacional, se enamoró de este paraje en 1717, cuando huía del calor de Madrid. En 1720 se compró la posesión a los jerónimos de Segovia, y el palacio se levantó entre 1721 y 1724 en un estilo que mezcla el barroco español y el francés.</p>
+<p>La idea era recrear en la sierra de Guadarrama los jardines de Versalles, donde el rey había crecido. Por eso el conjunto tiene perspectivas, esculturas y estanques que recuerdan a Francia, pero con el telón de fondo de las montañas castellanas. Durante los siglos XVIII y XIX fue residencia de verano de los Borbones.</p>
+<p>Hoy se visita por partes: el palacio con sus salones y pinturas, los jardines, que son gratuitos, y las fuentes, que funcionan solo en su temporada. Si quieres entender de verdad el lugar, la visita guiada ayuda, y si vas en invierno, calcula el tiempo para pasear porque en la sierra hace frío.</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Dedica tiempo a los jardines</b>: son enormes y gratis. Hay un <a href="https://www.civitatis.com/es/segovia/free-tour-jardines-palacio-la-granja/?aid=110968" target="_blank" rel="noopener sponsored">free tour por los jardines</a>.</li><li><b>Abrígate en invierno</b>: está a casi 1.200 m y en la sierra hace frío.</li><li><b>Si quieres ver las fuentes</b>, mira antes el calendario de la temporada.</li><li><b>Combínalo con</b> <a href="/blog/acueducto-de-segovia.html">Segovia</a> y su <a href="/blog/alcazar-de-segovia.html">Alcázar</a>, a 20 minutos.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>, <a href="/blog/nieve-cerca-de-madrid.html">Sierra de Guadarrama</a> y <a href="/blog/buitrago-del-lozoya-que-ver.html">qué ver en Buitrago del Lozoya</a>.</p>

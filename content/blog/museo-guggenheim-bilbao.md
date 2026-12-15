@@ -37,6 +37,10 @@ faq:
     a: "En la sala 104, la gran galería sin columnas bajo el puente de La Salve, dentro del museo."
   - q: "¿Cómo llegar al Guggenheim Bilbao?"
     a: "En metro, parada Moyua (salida Ercilla-Guggenheim); en tranvía, parada Guggenheim; o en los autobuses 01, 10, 13, 18 y A7. El museo no tiene aparcamiento propio."
+  - q: "¿Cuándo se inauguró el Guggenheim de Bilbao?"
+    a: "El 18 de octubre de 1997, con un edificio diseñado por Frank Gehry."
+  - q: "¿Quién hizo el perro de flores del Guggenheim?"
+    a: "Es Puppy, una obra de Jeff Koons de 1992, que se replanta dos veces al año."
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
 ---
@@ -77,6 +81,10 @@ Te cuento cuánto cuesta, el horario, qué ver gratis y cómo llegar 👇
 <div class="guide__tip"><h3>🅿️ Aparcar</h3><p>No tiene parking propio: los más cercanos están en la plaza Pío Baroja y la plaza Euskadi.</p></div>
 </div>
 
+<div class="guide__head"><span class="eyebrow">Historia</span><h2>El museo que cambió Bilbao</h2></div>
+<p>El museo abrió sus puertas el <strong>18 de octubre de 1997</strong> y lo diseñó el arquitecto <strong>Frank Gehry</strong>. Su fachada combina titanio, piedra caliza y vidrio, y desde el primer día se convirtió en un símbolo de la ciudad. Según Lonely Planet, recibe más de un millón de visitantes al año.</p>
+<p>A los lados del edificio hay dos esculturas que ya son parte del paisaje: <strong>Puppy</strong>, el perro de flores de Jeff Koons (1992), que se replanta dos veces al año para que cambie con las estaciones, y <strong>Maman</strong>, la araña monumental de Louise Bourgeois, junto a la ría. Las cifras de tamaño varían según la fuente, así que no las cojas como exactas.</p>
+<p>Lo que mucha gente descubre es que la experiencia empieza fuera: el edificio, el paseo de la ría y las esculturas se ven gratis, y las vistas cambian muchísimo con la luz del día y de la noche.</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Rodea el edificio antes de entrar</b>: lo de fuera es gratis y es medio museo.</li><li><b>Compra en la web oficial o con Civitatis</b>: la <a href="https://www.civitatis.com/es/bilbao/entradas-museo-guggenheim/?aid=110968" target="_blank" rel="noopener sponsored">entrada con audioguía</a> o la <a href="https://www.civitatis.com/es/bilbao/tour-museo-guggenheim/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada</a>.</li><li><b>Con menores de 18</b>, entran gratis: plan perfecto en familia.</li><li><b>Combínalo con</b> <a href="/blog/bilbao-que-ver.html">qué ver en Bilbao</a> y una escapada a <a href="/blog/san-juan-de-gaztelugatxe.html">San Juan de Gaztelugatxe</a>.</li></ul></div>
 
 <!--faq-->
