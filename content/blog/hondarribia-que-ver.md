@@ -26,6 +26,10 @@ faq:
 actividades:
   - t: "Free tour por Hondarribia"
     u: "https://www.civitatis.com/es/hondarribia/free-tour-hondarribia/"
+  - t: "Free tour por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/"
+  - t: "Tour de pintxos y vinos por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/tour-pintxos-vinos-san-sebastian/"
 comer:
   - n: "Restaurante Arroka Berri"
     r: 4.7

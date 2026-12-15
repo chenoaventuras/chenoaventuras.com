@@ -39,7 +39,7 @@ faq:
     a: "En otoño y primavera. En verano conviene ir a primera hora o al final de la tarde."
 guia: /assets/guias/guia-soria-chenoaventuras.pdf
 guiaTitulo: 'Guía Soria en PDF'
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Calles empedradas, casas de **entramado de madera de sabina**, una muralla con ocho torres cilíndricas y un castillo en ruinas con vistas a la llanura donde, según la leyenda, **Almanzor perdió el tambor**. **Calatañazor** es uno de los pueblos medievales mejor conservados de Soria y se ve en **medio día**.
 

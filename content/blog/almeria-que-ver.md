@@ -35,6 +35,12 @@ actividades:
     u: "https://www.civitatis.com/es/almeria/tour-refugios-guerra-civil/"
   - t: "Visita guiada por la Alcazaba y la catedral"
     u: "https://www.civitatis.com/es/almeria/visita-guiada-alcazaba-catedral/"
+  - t: "Excursión al Parque natural Cabo de Gata desde Almería"
+    u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
+  - t: "Free tour por el centro histórico de Almería"
+    u: "https://www.civitatis.com/es/almeria/free-tour-almeria/"
+  - t: "Excursión al MiniHollywood Oasys desde Almería"
+    u: "https://www.civitatis.com/es/almeria/excursion-mini-hollywood/"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
 ---

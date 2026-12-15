@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/san-sebastian/hondarribia-san-juan-san-pedro/"
   - t: "Paseo en barco por la bahía de La Concha y Pasajes"
     u: "https://www.civitatis.com/es/san-sebastian/paseo-barco-bahia-concha-pasajes/"
+  - t: "Free tour por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/"
 faqTitulo: "Dudas sobre Pasaia"
 faq:
   - q: "¿Qué ver en Pasaia?"

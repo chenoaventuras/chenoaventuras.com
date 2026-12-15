@@ -16,6 +16,10 @@ wide: true
 actividades:
   - t: "Excursión al Monasterio de Leyre y el Castillo de Javier desde Pamplona"
     u: "https://www.civitatis.com/es/pamplona/excursion-leyre-castillo-javier/"
+  - t: "Excursión a Olite y Ujué desde Pamplona"
+    u: "https://www.civitatis.com/es/pamplona/olite-leyre-castillo-javier-ujue/"
+  - t: "Free tour por el Casco Viejo de Pamplona"
+    u: "https://www.civitatis.com/es/pamplona/free-tour-pamplona/"
 actividadesTitulo: 'Actividades cerca de Sos'
 faqTitulo: "Dudas sobre Sos del Rey Católico"
 faq:

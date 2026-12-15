@@ -1,7 +1,7 @@
 ---
 title: 'Lago Martiánez: las piscinas de César Manrique frente al Atlántico'
 date: 2025-02-23T19:49:25.000Z
-updated: 2026-10-19
+updated: 2026-12-15
 destino: tenerife
 lugar: 'Lago Martiánez'
 seoTitle: 'Lago Martiánez: piscinas de César Manrique en Tenerife'
@@ -34,6 +34,12 @@ faq:
 actividades:
   - t: "Puerto de la Cruz: tour a pie de 1,5 horas"
     u: "https://www.getyourguide.es/puerto-de-la-cruz-espagne-l4994/1-a-2-heures-de-marche-a-travers-puerto-de-la-cruz-tenerife-t795398/"
+  - t: "Free tour por Puerto de la Cruz"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/free-tour-puerto-cruz/"
+  - t: "Entrada al Loro Parque de Tenerife"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/entrada-loro-parque/"
+  - t: "Excursión a Masca, Garachico e Icod de los Vinos desde Puerto de la Cruz"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/excursion-masca-garachico-icod-vinos/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

@@ -36,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/almeria/excursion-mini-hollywood/"
   - t: "Tour en 4x4 por el desierto de Tabernas"
     u: "https://www.civitatis.com/es/tabernas/tour-desierto-tabernas/"
+  - t: "Excursión al Parque natural Cabo de Gata desde Almería"
+    u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
 comer:
   - n: "La Dalía Gastrobar"
     r: 4.5
@@ -47,7 +49,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 Cárcavas peladas, ramblas secas, un sol que no perdona… y de repente, un poblado del Far West con su saloon y su banco. No estás en Arizona: estás en el **Desierto de Tabernas**, a media hora de Almería capital, el sitio donde se rodaron los grandes *spaghetti western* de Sergio Leone.
 

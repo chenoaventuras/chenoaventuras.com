@@ -30,6 +30,10 @@ faq:
 actividades:
   - t: "Alcalá del Júcar: excursión privada de un día desde Valencia"
     u: "https://www.getyourguide.es/valencia-l49/valencia-excursion-privada-de-1-dia-a-alcala-del-jucar-con-guia-t1191601/"
+  - t: "Free tour por el centro histórico de Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/free-tour-cuenca/"
+  - t: "Tour por la Ciudad Encantada y Nacimiento del río Júcar desde Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/excursion-ciudad-encantada-rio-jucar/"
 comer:
   - n: "Restaurante El Mirador"
     r: 4.6

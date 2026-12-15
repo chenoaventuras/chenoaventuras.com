@@ -33,6 +33,12 @@ faq:
 actividades:
   - t: "Visita guiada por Consuegra"
     u: "https://www.civitatis.com/es/consuegra/visita-guiada-consuegra/"
+  - t: "Free tour por Toledo"
+    u: "https://www.civitatis.com/es/toledo/free-tour-toledo/"
+  - t: "Tirolina de Toledo"
+    u: "https://www.civitatis.com/es/toledo/tirolina-toledo/"
+  - t: "Entradas a la catedral de Toledo"
+    u: "https://www.civitatis.com/es/toledo/entradas-catedral-toledo/"
 comer:
   - n: "Restaurante Tapería Gaudy"
     r: 4.7

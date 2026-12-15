@@ -12,7 +12,7 @@ tags:
   - Pueblos
   - Castilla y León
 igPermalink: 'https://www.instagram.com/reel/DVnhTcgjD7C/'
-updated: 2026-11-16
+updated: 2026-12-15
 faq:
   - q: "¿Cuándo se empezó a construir la catedral de El Burgo de Osma?"
     a: "En 1232, con un proyecto gótico."
@@ -31,6 +31,10 @@ actividades:
     u: "https://www.civitatis.com/es/el-burgo-de-osma/tour-panoramico-burgo-osma/"
   - t: "Entrada al balneario Castilla Termal Burgo de Osma"
     u: "https://www.civitatis.com/es/el-burgo-de-osma/entrada-castilla-termal-burgo-osma/"
+  - t: "Free tour por Soria"
+    u: "https://www.civitatis.com/es/soria/free-tour-soria/"
+  - t: "Tour de Soria al completo con entradas"
+    u: "https://www.civitatis.com/es/soria/tour-soria-completo/"
 comer:
   - n: "Cervecería-Bar Alquimia de Arevaka"
     r: 4.7

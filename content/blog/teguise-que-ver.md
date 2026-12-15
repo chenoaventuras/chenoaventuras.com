@@ -16,6 +16,10 @@ actividades:
     u: "https://www.civitatis.com/es/teguise/free-tour-teguise/"
   - t: "Tour en buggy por Guatiza y Mala"
     u: "https://www.civitatis.com/es/costa-teguise/tour-buggy-guatiza-mala/"
+  - t: "Excursión a los Jameos del Agua y la Cueva de los Verdes"
+    u: "https://www.civitatis.com/es/arrecife/excursion-norte-lanzarote/"
+  - t: "Tour por lo mejor de Lanzarote con entradas"
+    u: "https://www.civitatis.com/es/arrecife/tour-lanzarote-completo/"
 faqTitulo: "Dudas sobre Teguise"
 faq:
   - q: "¿Qué ver en Teguise?"

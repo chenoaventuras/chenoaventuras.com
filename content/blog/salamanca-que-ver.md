@@ -33,6 +33,12 @@ faq:
 actividades:
   - t: "Visita guiada por la Universidad de Salamanca"
     u: "https://www.civitatis.com/es/salamanca/visita-guiada-universidad-salamanca/"
+  - t: "Free tour por el casco histórico de Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
+  - t: "Visita guiada por la catedral de Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/visita-guiada-catedral-salamanca/"
+  - t: "Paseo en globo por Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/paseo-globo-salamanca/"
 guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
 guiaTitulo: 'Guía Salamanca en PDF'
 ---

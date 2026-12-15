@@ -16,6 +16,12 @@ wide: true
 actividades:
   - t: "Barco a Es Vedrà desde San Antonio"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-es-vedra/"
+  - t: "Paseo en barco al atardecer por San Antonio Abad"
+    u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-atardecer/"
+  - t: "Excursión a Formentera y la playa de Es Pujols desde Ibiza"
+    u: "https://www.civitatis.com/es/san-antonio-abad/excursion-formentera/"
+  - t: "Paseo en barco por las calas de Ibiza"
+    u: "https://www.civitatis.com/es/san-antonio-abad/paseo-calas-ibiza/"
 faqTitulo: "Dudas sobre Cala Comte"
 faq:
   - q: "¿Dónde está Cala Comte?"
