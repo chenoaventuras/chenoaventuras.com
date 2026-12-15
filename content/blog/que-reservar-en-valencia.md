@@ -24,6 +24,10 @@ faq:
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Valencia compra online las entradas del <strong>Oceanogràfic</strong>, de la <strong>Ciudad de las Artes y las Ciencias</strong> y del <strong>Bioparc</strong>, sobre todo en fines de semana, puentes y vacaciones escolares. El paseo en barca por la <strong>Albufera</strong> y los free tours se reservan con menos antelación.</div>
 
+Valencia es llana, luminosa y fácil de recorrer en bici o a pie. Lo que más se agradece reservar es la Ciudad de las Artes y las Ciencias, el paseo por la Albufera al atardecer y las excursiones fuera de la ciudad. El centro histórico y el mercado se ven sin cita previa.
+
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/lonja.webp" alt="La Lonja de la Seda" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">La Lonja de la Seda</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/mercado.webp" alt="Mercado Central" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Mercado Central</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/miguelete.webp" alt="Torre del Miguelete" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Torre del Miguelete</figcaption></figure></div>
+
 Valencia combina ciudad, parques y naturaleza. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/valencia-que-ver.html">qué ver en Valencia</a>.
 
 <div class="guide__head"><span class="eyebrow">Parques y museos</span><h2>Entradas</h2></div>
@@ -46,6 +50,12 @@ Valencia combina ciudad, parques y naturaleza. Esto es lo que yo reservaría. Pa
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/valencia/excursion-bocairente/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Bocairent desde Valencia</a></strong>: más en el post de <a href="/blog/bocairent-que-ver.html">Bocairent</a></li>
 </ul>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/albufera.webp" alt="La Albufera" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">La Albufera</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/hemisferic.webp" alt="L'Hemisfèric" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">L'Hemisfèric</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/serranos.webp" alt="Torres de Serranos" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Torres de Serranos</figcaption></figure></div>
+<div class="guide__head"><span class="eyebrow">Organízate</span><h2>Cómo repartir el día</h2></div>
+<p><strong>Mañana: centro histórico.</strong> Lonja, Mercado Central, la plaza de la Virgen y el Miguelete. Se recorre bien a pie y se combina con un tour para entender la historia de la ciudad.</p>
+<p><strong>Mediodía: paella.</strong> Mejor en la Albufera o en una casa de arroces de confianza que en cualquier local turístico.</p>
+<p><strong>Tarde: Ciudad de las Artes y las Ciencias.</strong> Aunque no entres a nada, pasear por el conjunto de Calatrava ya merece la pena. Y si te gusta, Hemisfèric y Oceanogràfic son planes para media jornada.</p>
+<p>Para el atardecer, la Albufera en barca es un cierre difícil de superar. Más ideas en <a href="/blog/valencia-que-ver.html">qué ver en Valencia</a>.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Compra online</strong> las entradas de los parques: ahorrarás cola.</li>

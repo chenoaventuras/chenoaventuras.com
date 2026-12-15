@@ -24,6 +24,10 @@ faq:
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Toledo, la <strong>Catedral Primada</strong> cuesta <strong>12 €</strong> la entrada básica según su web oficial (lunes a sábado de 10:00 a 18:30; domingos de 14:00 a 18:30). Lo demás —free tours, rutas subterráneas y nocturnas— se reserva con pocos días, y para <strong>Puy du Fou</strong> conviene comprar con antelación.</div>
 
+Toledo se ve en un día, pero tiene tantas capas que merece ir con guía: catedral, sinagogas, mezquita, alcázar y callejones donde es fácil perderse. Reservar con antelación ayuda sobre todo en fines de semana, cuando llegan muchos grupos desde Madrid.
+
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/toledo/portada.webp" alt="Toledo" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Toledo</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/toledo/catedral.webp" alt="Catedral de Toledo" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Catedral de Toledo</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/toledo/alcazar.webp" alt="Alcázar de Toledo" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Alcázar de Toledo</figcaption></figure></div>
+
 Toledo se ve en un día, pero con guía se entiende mucho mejor. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/toledo-que-ver.html">qué ver en Toledo</a>.
 
 <div class="guide__head"><span class="eyebrow">Monumentos</span><h2>Catedral y tres culturas</h2></div>
@@ -42,6 +46,12 @@ Toledo se ve en un día, pero con guía se entiende mucho mejor. Esto es lo que 
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/toledo/entrada-puy-fou-sueno-toledo/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a Puy du Fou España + El Sueño de Toledo</a></strong>: más en el post de <a href="/blog/puy-du-fou-toledo.html">Puy du Fou</a></li>
 </ul>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/toledo/tajo.webp" alt="El Tajo rodeando Toledo" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">El Tajo rodeando Toledo</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/toledo/noche.webp" alt="Toledo de noche" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Toledo de noche</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/toledo/jesuitas.webp" alt="Iglesia de los Jesuitas" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Iglesia de los Jesuitas</figcaption></figure></div>
+<div class="guide__head"><span class="eyebrow">Organízate</span><h2>Cómo repartir el día</h2></div>
+<p><strong>Por la mañana, lo grande.</strong> La Catedral y el barrio judío, con la sinagoga de Santa María la Blanca. Con guía, el recorrido por las tres culturas tiene más sentido.</p>
+<p><strong>A mediodía, comer sin prisa.</strong> Toledo tiene buenos restaurantes de cocina manchega y, por supuesto, mazapán para llevarte a casa.</p>
+<p><strong>Por la tarde, el Tajo y los miradores.</strong> Si caminas por el río hasta alguno de los miradores, entiendes el porqué de la ciudad amurallada sobre la roca.</p>
+<p>Si puedes quedarte a dormir, ve de noche: Toledo es otra ciudad sin los grupos de turistas. Más en <a href="/blog/toledo-que-ver.html">qué ver en Toledo</a>.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Catedral:</strong> el 24 y el 31 de diciembre abre de 10:00 a 14:00 y el 25 de diciembre y el 1 de enero está cerrada, según su web oficial.</li>
