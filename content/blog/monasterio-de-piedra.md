@@ -11,7 +11,7 @@ cover: /assets/img/blog/monasterio-de-piedra/portada.webp
 tags:
   - Spots
   - Aragón
-updated: 2026-12-09
+updated: 2026-12-15
 wide: true
 faqTitulo: "Dudas sobre el Monasterio de Piedra"
 faq:
@@ -40,6 +40,12 @@ faq:
 actividades:
   - t: "Monasterio de Piedra: excursión desde Madrid"
     u: "https://www.getyourguide.es/nuevalos-l188256/desde-madrid-descubre-el-monasterio-de-piedra-y-el-reino-de-aragon-t924002/"
+  - t: "Free tour por Zaragoza"
+    u: "https://www.civitatis.com/es/zaragoza/free-tour-zaragoza/"
+  - t: "Visita guiada a la Basílica del Pilar"
+    u: "https://www.civitatis.com/es/zaragoza/visita-guiada-basilica-pilar/"
+  - t: "Tour de tapas por Zaragoza"
+    u: "https://www.civitatis.com/es/zaragoza/tour-tapas-zaragoza/"
 guia: /assets/guias/guia-zaragoza-chenoaventuras.pdf
 guiaTitulo: 'Guía Zaragoza en PDF'
 ---

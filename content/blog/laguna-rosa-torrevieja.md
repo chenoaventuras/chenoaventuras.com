@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/torrevieja/tabarca-barco-vision-submarina/"
   - t: "Paseo en barco por la bahía de Torrevieja"
     u: "https://www.civitatis.com/es/torrevieja/paseo-barco-bahia-torrevieja/"
+  - t: "Paseo en barco al atardecer en Torrevieja"
+    u: "https://www.civitatis.com/es/torrevieja/paseo-barco-atardecer/"
 faqTitulo: "Dudas sobre la Laguna Rosa de Torrevieja"
 faq:
   - q: "¿Por qué la laguna de La Mata es verde y la de Torrevieja rosa?"
@@ -49,7 +51,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 Agua de color **rosa chicle**, montañas de sal blanca y flamencos al fondo. La **Laguna Rosa de Torrevieja** es uno de esos sitios que parecen editados... y no lo están.
 

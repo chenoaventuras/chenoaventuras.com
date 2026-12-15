@@ -26,6 +26,14 @@ faq:
 actividades:
   - t: "Ferry a la isla de Lobos desde Corralejo"
     u: "https://www.civitatis.com/es/corralejo/ferry-isla-lobos/"
+  - t: "La Oliva, Betancuria y dunas de Corralejo"
+    u: "https://www.civitatis.com/es/corralejo/excursion-la-oliva-betancuria-corralejo/"
+  - t: "Tour en 4x4 por el norte de Fuerteventura"
+    u: "https://www.civitatis.com/es/corralejo/jeep-safari-fuerteventura/"
+  - t: "Ferry a la isla de Lobos + snorkel"
+    u: "https://www.civitatis.com/es/corralejo/excursion-isla-lobos/"
+  - t: "Tour 4x4 por la península de Jandía"
+    u: "https://www.civitatis.com/es/corralejo/tour-4x4-peninsula-jandia/"
 comer:
   - n: "Casa Manolo"
     r: 4.8

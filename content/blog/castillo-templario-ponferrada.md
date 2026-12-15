@@ -26,9 +26,15 @@ faq:
 actividades:
   - t: "Visita guiada por Ponferrada y su castillo"
     u: "https://www.civitatis.com/es/ponferrada/visita-guiada-ponferrada/"
+  - t: "Visita guiada al castillo de Ponferrada"
+    u: "https://www.civitatis.com/es/ponferrada/visita-guiada-castillo-ponferrada/"
+  - t: "Tour de vinos y tapas en Ponferrada"
+    u: "https://www.civitatis.com/es/ponferrada/tour-vinos-tapas-ponferrada/"
+  - t: "Free tour por Ponferrada"
+    u: "https://www.civitatis.com/es/ponferrada/free-tour-ponferrada/"
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Murallas almenadas, torres, un puente levadizo y la cruz templaria por todas partes. El **Castillo de Ponferrada** parece sacado de una novela de caballeros… y en parte lo es, porque aquí la leyenda de los **templarios** está en cada piedra.
 
