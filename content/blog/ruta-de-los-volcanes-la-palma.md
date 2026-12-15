@@ -16,6 +16,12 @@ wide: true
 actividades:
   - t: "Ruta de los volcanes de La Palma"
     u: "https://www.civitatis.com/es/fuencaliente-de-la-palma/ruta-volcanes-la-palma/"
+  - t: "Ruta de los volcanes de La Palma"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/ruta-volcanes-la-palma/"
+  - t: "Tour en 4x4 por el centro y sur de La Palma desde Santa Cruz"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/tour-4x4-la-palma/"
+  - t: "Excursión al volcán Tajogaite"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-volcan-tajogaite/"
 faqTitulo: "Dudas sobre la Ruta de los Volcanes"
 faq:
   - q: "¿Cuánto mide la Ruta de los Volcanes?"

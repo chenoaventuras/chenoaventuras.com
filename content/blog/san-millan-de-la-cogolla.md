@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/logrono/tour-bodegas-franco-espanolas/"
   - t: "Free tour por Logroño"
     u: "https://www.civitatis.com/es/logrono/free-tour-logrono/"
+  - t: "Excursión a Laguardia + Visita a una bodega con cata desde Logroño"
+    u: "https://www.civitatis.com/es/logrono/excursion-laguardia-visita-bodega-cata/"
+  - t: "Visita a las bodegas Viña Ijalba"
+    u: "https://www.civitatis.com/es/logrono/tour-bodegas-vina-ijalba/"
 actividadesTitulo: 'Bodegas y visitas en La Rioja'
 faqTitulo: "Dudas sobre San Millán de la Cogolla"
 faq:

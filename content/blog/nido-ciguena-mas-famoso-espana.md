@@ -32,7 +32,7 @@ faq:
     a: "Porque las cigüeñas vuelven al mismo nido cada año y le añaden ramas y barro en cada temporada."
   - q: "¿Las cigüeñas se van a África en invierno?"
     a: "Antes todas; hoy muchas se quedan todo el año en España."
-updated: 2026-11-21
+updated: 2026-12-15
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
 ---

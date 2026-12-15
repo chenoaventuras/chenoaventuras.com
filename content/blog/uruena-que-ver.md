@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
   - t: "Visita guiada por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
+  - t: "Tour de tapas por Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/tour-tapas-valladolid/"
 actividadesTitulo: 'Actividades en Valladolid'
 faq:
   - q: "¿Por qué Urueña es Villa del Libro?"

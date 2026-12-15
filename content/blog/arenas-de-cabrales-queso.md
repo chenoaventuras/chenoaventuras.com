@@ -16,6 +16,8 @@ wide: true
 actividades:
   - t: "Excursión a los Picos de Europa + Cueva del Queso de Cabrales"
     u: "https://www.civitatis.com/es/gijon/picos-europa-cueva-queso-cabrales/"
+  - t: "Excursión a los Picos de Europa + Cueva del Queso de Cabrales con degustación"
+    u: "https://www.civitatis.com/es/oviedo/picos-europa-cueva-queso-cabrales/"
 faqTitulo: "Dudas sobre el queso de Cabrales"
 faq:
   - q: "¿Qué es el queso de Cabrales?"

@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/logrono/free-tour-logrono/"
   - t: "Visita a las bodegas Marqués de Cáceres (Cenicero)"
     u: "https://www.civitatis.com/es/cenicero/visita-bodegas-marques-caceres/"
+  - t: "Visita a las Bodegas Campo Viejo"
+    u: "https://www.civitatis.com/es/logrono/visita-bodegas-campo-viejo/"
 actividadesTitulo: 'Bodegas y visitas en La Rioja'
 faqTitulo: "Dudas sobre Ezcaray"
 faq:

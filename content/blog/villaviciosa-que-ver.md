@@ -15,6 +15,12 @@ wide: true
 actividades:
   - t: "Excursión a Llanes, Ribadesella y Tazones + Mirador del Fito"
     u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
+  - t: "Free tour por Gijón"
+    u: "https://www.civitatis.com/es/gijon/free-tour-gijon/"
+  - t: "Tour de quesos y sidra por Gijón"
+    u: "https://www.civitatis.com/es/gijon/tour-gastronomico-gijon/"
+  - t: "Visita al llagar Sidra JR"
+    u: "https://www.civitatis.com/es/gijon/visita-llagar-sidra-jr/"
 faqTitulo: "Dudas sobre Villaviciosa"
 faq:
   - q: "¿Cuándo es el Festival de la Manzana de Villaviciosa?"
@@ -33,7 +39,7 @@ faq:
     a: "Las del Portal, en la segunda semana de septiembre."
   - q: "¿Cuánto tiempo hace falta?"
     a: "Un día."
-updated: 2026-11-01
+updated: 2026-12-15
 guia: /assets/guias/guia-asturias-centro-chenoaventuras.pdf
 guiaTitulo: 'Guía Centro de Asturias en PDF'
 ---

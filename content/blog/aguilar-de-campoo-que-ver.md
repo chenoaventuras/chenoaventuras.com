@@ -12,7 +12,7 @@ tags:
   - Pueblos
   - Castilla y León
 igPermalink: 'https://www.instagram.com/reel/DWo64-nDPc5/'
-updated: 2026-11-16
+updated: 2026-12-15
 actividades:
   - t: "Visita guiada por la catedral de Palencia"
     u: "https://www.civitatis.com/es/palencia/visita-guiada-catedral/"

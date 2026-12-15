@@ -3,7 +3,7 @@ title: 'Playa de Cuevas del Mar (Nueva, Llanes): cómo llegar, mareas y qué ver
 seoTitle: 'Playa de Cuevas del Mar: cómo llegar y mareas (Llanes)'
 seoDescription: 'Cómo llegar a la playa de Cuevas del Mar (Llanes, Asturias), cuándo ir según la marea para ver sus cuevas y arcos de roca y qué ver cerca.'
 date: 2026-10-24T10:00:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Playa de Cuevas del Mar'
 lat: 43.443
 lng: -4.936
@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
   - t: "Tour en kayak por Llanes"
     u: "https://www.civitatis.com/es/llanes/tour-kayak-llanes/"
+  - t: "Excursión a los lagos de Covadonga y Cangas de Onís desde Llanes"
+    u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
 faqTitulo: "Dudas sobre Cuevas del Mar"
 faq:
   - q: "¿Por qué se llama Cuevas del Mar?"

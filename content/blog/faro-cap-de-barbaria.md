@@ -35,6 +35,10 @@ actividades:
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
   - t: "Excursión a Formentera desde Ibiza"
     u: "https://www.civitatis.com/es/san-antonio-abad/excursion-formentera/"
+  - t: "Excursión a la isla de Espalmador desde Formentera"
+    u: "https://www.civitatis.com/es/formentera/excursion-isla-espalmador/"
+  - t: "Paseo en lancha con snorkel por Formentera"
+    u: "https://www.civitatis.com/es/formentera/paseo-lancha-snorkel/"
 guia: /assets/guias/guia-formentera-chenoaventuras.pdf
 guiaTitulo: 'Guía Formentera en PDF'
 ---

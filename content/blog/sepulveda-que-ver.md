@@ -34,9 +34,15 @@ actividades:
     u: "https://www.civitatis.com/es/san-miguel-de-bernuy/alquiler-kayak-hoces-duraton/"
   - t: "Entradas al castillo de Pedraza con audioguía"
     u: "https://www.civitatis.com/es/pedraza/entradas-castillo-pedraza/"
+  - t: "Free tour por Segovia"
+    u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
+  - t: "Visitas guiadas y entradas al Alcázar de Segovia"
+    u: "https://www.civitatis.com/es/segovia/alcazar-segovia/"
+  - t: "Actividades y visitas guiadas por el acueducto de Segovia"
+    u: "https://www.civitatis.com/es/segovia/acueducto-segovia/"
 guia: /assets/guias/guia-segovia-chenoaventuras.pdf
 guiaTitulo: 'Guía Segovia en PDF'
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 Una villa que se despliega sobre una colina, con **iglesias románicas**, un casco histórico de calles empinadas y un cordero asado en horno de leña que atrae a medio país. **Sepúlveda**, en el noreste de la provincia de **Segovia**, es la puerta del **Parque Natural de las Hoces del Duratón**.
 

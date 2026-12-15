@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/palencia/visita-guiada-catedral/"
   - t: "Free tour por Palencia"
     u: "https://www.civitatis.com/es/palencia/free-tour-palencia/"
+  - t: "Visita guiada por Palencia"
+    u: "https://www.civitatis.com/es/palencia/visita-guiada-palencia/"
 actividadesTitulo: 'Actividades en Palencia'
 faqTitulo: "Dudas sobre Carrión de los Condes"
 faq:

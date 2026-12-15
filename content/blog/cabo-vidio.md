@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/cudillero/free-tour-cudillero/"
   - t: "Excursión a Avilés, Cudillero y Luarca"
     u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
+  - t: "Visita guiada por Avilés"
+    u: "https://www.civitatis.com/es/aviles/visita-guiada-aviles/"
+  - t: "Excursión a Avilés, Cudillero y Luarca"
+    u: "https://www.civitatis.com/es/gijon/excursion-aviles-cudillero-luarca/"
 faqTitulo: "Dudas sobre Cabo Vidío"
 faq:
   - q: "¿Cuándo se inauguró el faro de Cabo Vidío?"

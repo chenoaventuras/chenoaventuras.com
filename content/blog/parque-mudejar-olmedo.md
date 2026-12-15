@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
   - t: "Paseo en el barco La Leyenda del Pisuerga"
     u: "https://www.civitatis.com/es/valladolid/paso-barco-leyenda-pisuerga/"
+  - t: "Tour de tapas por Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/tour-tapas-valladolid/"
 actividadesTitulo: 'Actividades en Valladolid'
 faqTitulo: "Dudas sobre el Parque Mudéjar"
 faq:
@@ -33,7 +35,7 @@ faq:
     a: "En coche, en unos 40 minutos."
 guia: /assets/guias/guia-valladolid-chenoaventuras.pdf
 guiaTitulo: 'Guía Valladolid en PDF'
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Un parque donde puedes **entrar dentro de un castillo de ladrillo** y pasear junto a **veinte monumentos a escala**, con trenes en miniatura y ríos de juguete. El **Parque Temático del Mudéjar de Castilla y León**, en **Olmedo (Valladolid)**, es un plan perfecto para ir en familia y descubrir el arte mudéjar sin conducir por media región. Se visita en **una mañana o una tarde**.
 

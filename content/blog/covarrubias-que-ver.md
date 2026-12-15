@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/burgos/visita-guiada-catedral-burgos/"
   - t: "Free tour por Burgos"
     u: "https://www.civitatis.com/es/burgos/free-tour-burgos/"
+  - t: "Visita guiada por el monasterio de las Huelgas"
+    u: "https://www.civitatis.com/es/burgos/visita-guiada-monasterio-huelgas/"
 actividadesTitulo: 'Actividades en Burgos'
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'

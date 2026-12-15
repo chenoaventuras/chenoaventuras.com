@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/arguedas/tour-4x4-bardenas-reales/"
   - t: "Free tour por Tudela"
     u: "https://www.civitatis.com/es/tudela/free-tour-tudela/"
+  - t: "Free tour por Zaragoza"
+    u: "https://www.civitatis.com/es/zaragoza/free-tour-zaragoza/"
+  - t: "Visita guiada por el palacio de la Aljafería"
+    u: "https://www.civitatis.com/es/zaragoza/visita-guiada-palacio-aljaferia/"
 actividadesTitulo: 'Planes cerca de Tarazona'
 faqTitulo: "Dudas sobre Tarazona"
 faq:

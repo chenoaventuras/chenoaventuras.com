@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
   - t: "Excursión a Llanes, Ribadesella y Tazones"
     u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
+  - t: "Tour en kayak por Llanes"
+    u: "https://www.civitatis.com/es/llanes/tour-kayak-llanes/"
 faqTitulo: "Dudas sobre los Bufones de Pría"
 faq:
   - q: "¿Cuándo es mejor ver los Bufones de Pría?"
@@ -35,7 +37,7 @@ faq:
     a: "Puede superar los diez metros."
   - q: "¿Son peligrosos?"
     a: "Hay que mantener distancia con el borde y con los orificios."
-updated: 2026-11-01
+updated: 2026-12-15
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---

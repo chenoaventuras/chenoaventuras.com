@@ -41,6 +41,10 @@ actividades:
     u: "https://www.getyourguide.es/senegue-espana-l290115/raquetas-de-nieve-en-el-valle-de-tena-t1148839/"
   - t: "Vuelo en parapente biplaza en el Pirineo"
     u: "https://www.getyourguide.es/panticosa-l188186/vuelo-en-parapente-biplaza-en-el-pirineo-t1398071/"
+  - t: "Free tour por Jaca"
+    u: "https://www.civitatis.com/es/jaca/free-tour-jaca/"
+  - t: "Paseo privado en avioneta por Jaca y los Pirineos"
+    u: "https://www.civitatis.com/es/jaca/paseo-avioneta-jaca-pirineos/"
 comer:
   - n: "Casa Portoles"
     r: 4.6
@@ -55,7 +59,7 @@ comer:
     t: "Restaurante de cocina española"
     d: "C. Única, 10"
 comerFecha: "octubre de 2026"
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Un lago de alta montaña que refleja un pico puntiagudo y, al fondo, la silueta del **Midi d'Ossau** ya en Francia: la postal de los **ibones de Anayet** es de las más famosas de todo el Pirineo. Y lo mejor es que se llega con una ruta asequible desde **Formigal**, en el Valle de Tena.
 
