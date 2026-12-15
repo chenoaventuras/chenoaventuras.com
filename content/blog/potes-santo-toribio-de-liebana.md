@@ -51,7 +51,7 @@ actividades:
     u: "https://www.civitatis.com/es/la-hermida/via-ferrata-hermida/"
 guia: /assets/guias/guia-liebana-chenoaventuras.pdf
 guiaTitulo: 'Guía Picos de Europa en PDF'
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 Puentes de piedra sobre el río Quiviesa, una torre medieval en mitad de la plaza y los Picos de Europa asomando al fondo. **Potes** es la capital de la comarca de **Liébana** y uno de los pueblos más bonitos de Cantabria.
 
@@ -98,6 +98,8 @@ A solo 3 km está el **Monasterio de Santo Toribio**, uno de los cinco lugares s
 <div class="guide__howto"><p>Desde Santander o la costa, por la <strong>N-621 a través del Desfiladero de La Hermida</strong>: 21 km de cañón espectacular, pero con muchas curvas. Calcula 1 h 45 min desde Santander.</p><p>Desde Castilla, por el <strong>puerto de San Glorio</strong> (Palencia y León) o por Piedrasluengas.</p><p>Santo Toribio está a <strong>3 km de Potes</strong>, por una carretera estrecha que sube desde el pueblo. Hay aparcamiento junto al monasterio.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Potes%2C%20Cantabria" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve un día laborable</b>: en verano y puentes Potes se llena de gente y coches.</li><li><b>Prueba el cocido lebaniego</b>: con garbanzos de la zona y su relleno; y termina con un orujo.</li><li><b>Sube a Fuente Dé</b>: está a 23 km y el teleférico te deja a 1.823 metros en menos de 4 minutos.</li><li><b>Lunes en Potes</b>: hay mercado semanal desde hace siglos: quesos, embutidos y productos de la zona.</li></ul></div>
+
+<p>Potes fue semifinalista del concurso de Ferrero Rocher 2026. Ganó Ciudad Rodrigo: <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher 2026</a>.</p>
 
 <!--faq-->
 

@@ -3,7 +3,7 @@ title: 'Qué ver en Cazorla (Jaén): el pueblo blanco bajo el castillo de la Yed
 seoTitle: 'Qué ver en Cazorla, el pueblo andaluz finalista de Ferrero Rocher 2026'
 seoDescription: 'Qué ver en el pueblo de Cazorla (Jaén), finalista del pueblo Ferrero Rocher 2026: el castillo de la Yedra y su museo, las ruinas de Santa María, la plaza de Santa María, sus palacios, el río Cerezuelo y visitas guiadas.'
 date: 2026-11-23T11:00:00.000Z
-updated: 2026-12-11
+updated: 2026-12-15
 lugar: 'Cazorla'
 lat: 37.9115
 lng: -3.0032
@@ -77,6 +77,8 @@ Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía d
 </ul>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: el pueblo es todo cuestas.</li><li><b>Llama antes al museo</b> para confirmar el horario.</li><li><b>Prueba el aceite</b> con una <a href="https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/?aid=110968" target="_blank" rel="noopener sponsored">visita con cata de aceite</a>.</li><li><b>Sigue por la</b> <a href="/blog/sierra-de-cazorla.html">Sierra de Cazorla</a>: la Cerrada del Utrero o el nacimiento del Guadalquivir.</li></ul></div>
+
+<p>Cazorla llegó a la final del concurso de Navidad de Ferrero Rocher 2026, pero el pueblo ganador fue Ciudad Rodrigo: <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher 2026</a>.</p>
 
 <!--faq-->
 

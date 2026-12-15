@@ -3,7 +3,7 @@ title: 'Siega Verde: el museo al aire libre de arte rupestre cerca de Ciudad Rod
 seoTitle: 'Siega Verde: precio, horarios y reserva (arte rupestre UNESCO)'
 seoDescription: 'Siega Verde (Salamanca): precio de la entrada (9 €), horarios en diciembre, cómo reservar y qué se ve en este yacimiento de arte rupestre Patrimonio de la Humanidad.'
 date: 2026-12-13T12:00:00.000Z
-updated: 2026-12-13
+updated: 2026-12-15
 provincia: Salamanca
 lugar: 'Siega Verde'
 lat: 40.6972
@@ -59,5 +59,7 @@ Te cuento qué se ve, cuánto cuesta y por qué conviene reservar 👇
 
 <div class="guide__head"><span class="eyebrow">Plan</span><h2>Combínalo con Ciudad Rodrigo</h2></div>
 <p>Siega Verde está en la comarca de <a href="/blog/ciudad-rodrigo-que-ver.html">Ciudad Rodrigo</a>, así que lo más cómodo es unirlo en el mismo día: por la mañana la visita guiada y por la tarde la muralla, la catedral y la Plaza Mayor. Si tienes más días, mira también los <a href="/blog/arribes-del-duero-miradores.html">miradores de los Arribes del Duero</a> y mi <a href="/blog/salamanca-que-ver.html">guía de Salamanca</a>.</p>
+
+<p>Siega Verde está a pocos kilómetros de Ciudad Rodrigo, ganadora del pueblo de Navidad de Ferrero Rocher 2026: <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher 2026</a>.</p>
 
 <!--faq-->

@@ -73,6 +73,8 @@ Te cuento qué ver, la tradición del Marrano de San Antón y cómo llegar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Alberca en medio día</h2><ul><li><b>Mañana</b>: Plaza Mayor, calles y dinteles.</li><li><b>Mediodía</b>: Comida con jamón, chorizo y otros productos del cerdo.</li><li><b>Tarde</b>: Iglesia de la Asunción y paseo por las calles de arriba.</li><li><b>Atardecer</b>: Peña de Francia o los miradores de la sierra.</li><li><b>Si tienes más días</b>: Las Batuecas, Mogarraz y Miranda del Castañar.</li></ul></div>
 
+<p>A poco más de una hora de La Alberca está Ciudad Rodrigo, ganadora del pueblo de Navidad de Ferrero Rocher 2026: <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher 2026</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

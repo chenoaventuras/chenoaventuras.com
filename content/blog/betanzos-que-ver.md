@@ -3,7 +3,7 @@ title: 'Qué ver en Betanzos: iglesias góticas, el Pasatempo y el globo de San 
 seoTitle: 'Qué ver en Betanzos: casco histórico, iglesias y tortilla'
 seoDescription: 'Qué ver en Betanzos (A Coruña): iglesias góticas de San Francisco y Santa María do Azougue, el Pasatempo, el globo de San Roque y la tortilla.'
 date: 2026-11-23T10:00:00.000Z
-updated: 2026-12-11
+updated: 2026-12-15
 lugar: 'Betanzos'
 lat: 43.2800
 lng: -8.2125
@@ -80,6 +80,8 @@ Te cuento qué ver, sus tradiciones y cómo llegar 👇
 </div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: el casco está en cuesta.</li><li><b>Pide tortilla</b> en cualquier bar del centro.</li><li><b>Ve en agosto</b> si quieres ver el globo de San Roque, o en julio para la Feria Medieval.</li><li><b>Combínalo con</b> <a href="/blog/coruna-que-ver.html">A Coruña</a>, a un paso.</li></ul></div>
+
+<p>Betanzos fue semifinalista del concurso de Ferrero Rocher 2026. Ganó Ciudad Rodrigo: <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher 2026</a>.</p>
 
 <!--faq-->
 

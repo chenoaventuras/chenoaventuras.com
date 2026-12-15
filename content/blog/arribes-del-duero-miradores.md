@@ -78,6 +78,8 @@ Te cuento cuáles son los mejores, cómo ordenarlos y qué más ver 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Arribes en un día</h2><ul><li><b>Mañana</b>: Aldeadávila de la Ribera y el Mirador del Fraile.</li><li><b>Mediodía</b>: Comida en el pueblo con queso, chacinas y vino de la zona.</li><li><b>Tarde</b>: Picón de Felipe, Mirador de la Pipa y la presa.</li><li><b>Atardecer</b>: Un último mirador con luz dorada.</li><li><b>Si tienes más días</b>: Fermoselle y la ruta al mirador de las Escaleras (unos 10 km).</li></ul></div>
 
+<p>Cerca de los Arribes está Ciudad Rodrigo, ganadora del pueblo de Navidad de Ferrero Rocher 2026: <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher 2026</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
