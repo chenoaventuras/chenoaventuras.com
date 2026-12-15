@@ -128,7 +128,7 @@ const FOOTER = `
       <div class="footer-bottom"><span>© <span data-year>${new Date().getFullYear()}</span> Chenoaventuras. Todos los derechos reservados.</span><span>chenoaventuras.com</span></div>
     </div>
   </footer>
-  <script src="/assets/js/main.js?v=20261215a"></script>
+  <script src="/assets/js/main.js?v=20261215b"></script>
   <script defer src="/_vercel/insights/script.js"></script>`;
 
 // Google corta las meta descripciones por encima de ~160 caracteres: las acortamos en el último punto o palabra

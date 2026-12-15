@@ -1651,7 +1651,7 @@
   window.addEventListener('load', function () { go(); [300, 900, 1800].forEach(function (ms) { setTimeout(go, ms); }); });
 })();
 
-/* Ampliar fotos de los artículos: clic = grande, clic otra vez = tamaño real, clic fuera o Esc = cerrar */
+/* Ampliar fotos de los artículos: clic = grande, clic otra vez (o fuera, o Esc) = cerrar */
 (function () {
   var body = document.querySelector(".article__body");
   if (!body) return;
@@ -1664,10 +1664,10 @@
     var im = document.createElement("img");
     im.src = src; im.alt = alt || "";
     big = false;
-    function fit() { im.style.cssText = "max-width:100%;max-height:100%;margin:auto;border-radius:8px;cursor:zoom-in;display:block"; ov.style.alignItems = "center"; }
+    function fit() { im.style.cssText = "max-width:100%;max-height:100%;margin:auto;border-radius:8px;cursor:zoom-out;display:block"; ov.style.alignItems = "center"; }
     function real() { im.style.cssText = "max-width:none;max-height:none;margin:auto;cursor:zoom-out;display:block"; ov.style.alignItems = "flex-start"; }
     fit();
-    im.addEventListener("click", function (e) { e.stopPropagation(); big = !big; big ? real() : fit(); });
+    im.addEventListener("click", close);
     ov.addEventListener("click", close);
     ov.appendChild(im);
     document.body.appendChild(ov);
