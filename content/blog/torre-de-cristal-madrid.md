@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
   - t: "Visita guiada por el Palacio Real de Madrid"
     u: "https://www.civitatis.com/es/madrid/visita-guiada-palacio-real/"
+  - t: "Museo Thyssen-Bornemisza: visitas guiadas y entradas"
+    u: "https://www.civitatis.com/es/madrid/museo-nacional-thyssen-bornemisza/"
 actividadesTitulo: 'Actividades en Madrid'
 faqTitulo: "Dudas sobre la Torre de Cristal"
 faq:

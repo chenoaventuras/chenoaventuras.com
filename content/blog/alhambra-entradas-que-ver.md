@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/granada/tour-alhambra-palacios-nazaries/"
   - t: "Free tour por el Albaicín"
     u: "https://www.civitatis.com/es/granada/free-tour-albaicin/"
+  - t: "Espectáculo flamenco en el tablao Cueva de la Rocío"
+    u: "https://www.civitatis.com/es/granada/espectaculo-flamenco-cueva-rocio/"
+  - t: "Excursión a los pueblos de la Alpujarra desde Granada"
+    u: "https://www.civitatis.com/es/granada/excursion-alpujarra/"
 faqTitulo: "Dudas sobre la Alhambra"
 faq:
   - q: "¿Quién fundó la Alhambra?"

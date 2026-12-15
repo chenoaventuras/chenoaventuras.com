@@ -42,6 +42,10 @@ actividades:
     u: "https://www.getyourguide.es/tenerife-l350/volcan-del-teide-tour-de-medio-dia-y-billete-de-teleferico-t351351/"
   - t: "Teleférico del Teide + senderismo al pico"
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/entrada-teleferico-teide-senderismo-pico/"
+  - t: "Tour al Parque Nacional del Teide desde el sur de Tenerife"
+    u: "https://www.civitatis.com/es/costa-adeje/excursion-teide/"
+  - t: "Tour astronómico por el Teide desde el sur de Tenerife"
+    u: "https://www.civitatis.com/es/costa-adeje/tour-astronomico-teide/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 updated: 2026-12-15

@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/zamora/visita-guiada-zamora/"
   - t: "Free tour por Zamora"
     u: "https://www.civitatis.com/es/zamora/free-tour-zamora/"
+  - t: "Visita a la quesería La Antigua"
+    u: "https://www.civitatis.com/es/zamora/visita-queseria-antigua/"
 actividadesTitulo: 'Actividades en Zamora'
 faqTitulo: "Dudas sobre Toro"
 faq:

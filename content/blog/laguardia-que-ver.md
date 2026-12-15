@@ -28,6 +28,12 @@ faq:
 actividades:
   - t: "Tour por Laguardia + visita a una bodega con cata"
     u: "https://www.civitatis.com/es/laguardia/tour-laguardia-visita-bodega-cata/"
+  - t: "Cata de vinos Eguren Ugarte en el Mercado de Vitoria"
+    u: "https://www.civitatis.com/es/vitoria/cata-vinos-eguren-ugarte/"
+  - t: "Tour por Vitoria con degustación de pinchos"
+    u: "https://www.civitatis.com/es/vitoria/tour-pinchos-vitoria/"
+  - t: "Excursión a Laguardia + Visita a una bodega con cata desde Logroño"
+    u: "https://www.civitatis.com/es/logrono/excursion-laguardia-visita-bodega-cata/"
 comer:
   - n: "Restaurante SVGAR carnes a la brasa"
     r: 4.7

@@ -36,6 +36,12 @@ actividades:
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-medina-azahara/"
   - t: "Tour nocturno por Medina Azahara"
     u: "https://www.civitatis.com/es/cordoba/tour-nocturno-medina-azahara/"
+  - t: "Free tour por Medina Azahara"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-medina-azahara/"
+  - t: "Mezquita-Catedral de Córdoba: visitas guiadas y entradas"
+    u: "https://www.civitatis.com/es/cordoba/mezquita-catedral/"
+  - t: "Free tour por Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-cordoba/"
 comer:
   - n: "Bodegas Mezquita Corregidor"
     r: 4.8

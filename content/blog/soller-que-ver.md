@@ -27,6 +27,10 @@ faq:
 actividades:
   - t: "Excursión a Sóller y Valldemossa"
     u: "https://www.civitatis.com/es/palma-mallorca/excusion-soller-valldemosa/"
+  - t: "Excursión por libre a Sa Calobra en Mallorca"
+    u: "https://www.civitatis.com/es/soller/barco-sa-calobra/"
+  - t: "Paseo en lancha por Sa Calobra y Cala Tuent desde Sóller"
+    u: "https://www.civitatis.com/es/soller/paseo-lancha-calobra-cala-tuent/"
 comer:
   - n: "Tres Llunes"
     r: 4.9

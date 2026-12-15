@@ -34,6 +34,12 @@ faq:
 actividades:
   - t: "Tossa de Mar: kayak guiado y snorkel"
     u: "https://www.getyourguide.es/tossa-de-mar-l90930/tossa-de-mar-excursion-guiada-en-kayak-y-snorkel-t475482/"
+  - t: "Visita guiada por Tossa de Mar"
+    u: "https://www.civitatis.com/es/tossa-de-mar/visita-guiada-tossa-mar/"
+  - t: "Kayak y snorkel en Tossa de Mar"
+    u: "https://www.civitatis.com/es/tossa-de-mar/kayak-snorkel-tossa-mar/"
+  - t: "Tour en 4x4 por el Macizo de les Cadiretes desde Tossa de Mar"
+    u: "https://www.civitatis.com/es/tossa-de-mar/tour-4x4-macizo-cadiretes/"
 comer:
   - n: "Brasas Portal"
     r: 4.9
@@ -51,7 +57,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-girona-chenoaventuras.pdf
 guiaTitulo: 'Guía Girona en PDF'
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 En **1950** llegó a un pequeño pueblo de la Costa Brava la actriz más famosa del momento: **Ava Gardner**. Venía a rodar *Pandora y el holandés errante* con James Mason. Desde entonces, **Tossa de Mar** tiene una **estatua** suya mirando al mar.
 

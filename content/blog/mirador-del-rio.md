@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/arrecife/tour-cesar-manrique-lanzarote/"
   - t: "Excursión a La Graciosa + paseo en velero"
     u: "https://www.civitatis.com/es/arrecife/excursion-isla-graciosa/"
+  - t: "Excursión a los Jameos del Agua y la Cueva de los Verdes"
+    u: "https://www.civitatis.com/es/arrecife/excursion-norte-lanzarote/"
+  - t: "Tour por lo mejor de Lanzarote con entradas"
+    u: "https://www.civitatis.com/es/arrecife/tour-lanzarote-completo/"
 faqTitulo: "Dudas sobre el Mirador del Río"
 faq:
   - q: "¿Por qué se llama Batería del Río?"
@@ -35,7 +39,7 @@ faq:
     a: "En coche por la carretera LZ-202 desde el pueblo de Yé. En transporte público el acceso es limitado."
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Una cristalera abierta en lo alto de un acantilado, dentro de la propia montaña, con **La Graciosa y los islotes del archipiélago Chinijo** a tus pies. El **Mirador del Río**, en el norte de **Lanzarote**, lo diseñó **César Manrique** y se inauguró en **1973**. Es de pago, pero es uno de los miradores más espectaculares de Canarias.
 

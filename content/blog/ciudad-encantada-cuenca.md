@@ -35,6 +35,12 @@ faq:
 actividades:
   - t: "Visita guiada por la Ciudad Encantada"
     u: "https://www.civitatis.com/es/cuenca/visita-guiada-ciudad-encantada/"
+  - t: "Tour por la Ciudad Encantada y Nacimiento del río Júcar desde Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/excursion-ciudad-encantada-rio-jucar/"
+  - t: "Free tour por el centro histórico de Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/free-tour-cuenca/"
+  - t: "Tirolina de Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/tirolina-cuenca/"
 comer:
   - n: "Restaurante Agua-Riscas"
     r: 4.5

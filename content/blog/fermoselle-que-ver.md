@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/zamora/visita-guiada-zamora/"
   - t: "Free tour por Zamora"
     u: "https://www.civitatis.com/es/zamora/free-tour-zamora/"
+  - t: "Tour por la Zamora medieval"
+    u: "https://www.civitatis.com/es/zamora/tour-zamora-medieval/"
 actividadesTitulo: 'Actividades en Zamora'
 faqTitulo: "Dudas sobre Fermoselle"
 faq:

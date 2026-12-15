@@ -34,6 +34,10 @@ faq:
 actividades:
   - t: "Avistamiento de cetáceos en Tarifa"
     u: "https://www.civitatis.com/es/tarifa/avistamiento-cetaceos/"
+  - t: "Excursión a Tánger desde Tarifa"
+    u: "https://www.civitatis.com/es/tarifa/excursion-tanger/"
+  - t: "Free tour por las ruinas de Baelo Claudia"
+    u: "https://www.civitatis.com/es/tarifa/free-tour-bolonia-baelo-claudia/"
 comer:
   - n: "Restaurante Los Argentinos"
     r: 4.9
