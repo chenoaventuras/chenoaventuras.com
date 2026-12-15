@@ -30,6 +30,12 @@ actividades:
     u: "https://www.civitatis.com/es/puerto-de-mogan/paseo-barco-puerto-mogan-snorkel/"
   - t: "Tour de Gran Canaria al completo"
     u: "https://www.civitatis.com/es/maspalomas/tour-gran-canaria/"
+  - t: "Excursión Teror, Roque Nublo y Bandama"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-teror-roque-nublo-bandama/"
+  - t: "Excursión al valle de Agaete"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-valle-agaete/"
+  - t: "Maspalomas, Mogán y Guayadeque"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-maspalomas-mogan-barranco-guayadeque/"
 comer:
   - n: "Chao Chao Noodles & Gyoza"
     r: 4.8

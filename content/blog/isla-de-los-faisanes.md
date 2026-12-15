@@ -37,6 +37,12 @@ faq:
 actividades:
   - t: "Free tour por Hondarribia"
     u: "https://www.civitatis.com/es/hondarribia/free-tour-hondarribia/"
+  - t: "Free tour por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/"
+  - t: "Tour de pintxos y vinos en San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/tour-pintxos-vinos-san-sebastian/"
+  - t: "Excursión a Biarritz y la costa francesa"
+    u: "https://www.civitatis.com/es/san-sebastian/excursion-biarritz-costa-francesa/"
 comer:
   - n: "Arroenia - cuisine Basque"
     r: 4.7
@@ -55,7 +61,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-gipuzkoa-chenoaventuras.pdf
 guiaTitulo: 'Guía Gipuzkoa en PDF'
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 En el río Bidasoa, entre **Irun** y **Hendaya**, hay una isla diminuta que **cambia de país cada seis meses**: de febrero a julio es española y de agosto a enero, francesa. Es la **Isla de los Faisanes**, el condominio más pequeño del mundo.
 

@@ -30,6 +30,12 @@ actividades:
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/entrada-teleferico-teide-senderismo-pico/"
   - t: "Entrada al parque acuático Siam Park"
     u: "https://www.civitatis.com/es/costa-adeje/entrada-siam-park/"
+  - t: "Excursión a Masca y Los Gigantes"
+    u: "https://www.civitatis.com/es/costa-adeje/excursion-masca-gigantes/"
+  - t: "Avistamiento de cetáceos en velero"
+    u: "https://www.civitatis.com/es/costa-adeje/paseo-velero-avistamiento-cetaceos/"
+  - t: "Tour astronómico por el Teide"
+    u: "https://www.civitatis.com/es/costa-adeje/tour-astronomico-teide/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:
@@ -47,7 +53,7 @@ comer:
     o: 1309
     d: "C. Adelantado, 16 (La Laguna)"
 comerFecha: "octubre de 2026"
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 El pico más alto de España, acantilados que caen cientos de metros al mar, bosques de laurisilva envueltos en niebla, pueblos coloniales Patrimonio de la Humanidad y playas de arena negra. **Tenerife** es la isla más grande de Canarias y la que más contrastes tiene.
 

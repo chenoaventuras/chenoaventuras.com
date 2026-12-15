@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/setenil-bodegas/visita-guiada-setenil-bodegas/"
   - t: "Free tour por Setenil de las Bodegas"
     u: "https://www.civitatis.com/es/setenil-bodegas/free-tour-setenil-bodegas/"
+  - t: "Visita guiada por Ronda"
+    u: "https://www.civitatis.com/es/ronda/visita-guiada-ronda/"
+  - t: "Free tour por Ronda"
+    u: "https://www.civitatis.com/es/ronda/free-tour-ronda/"
 faq:
   - q: "¿Cuándo se conquistó Setenil?"
     a: "El 21 de septiembre de 1484, por los Reyes Católicos."
@@ -47,7 +51,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-cadiz-chenoaventuras.pdf
 guiaTitulo: 'Guía Cádiz en PDF'
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 Hay pueblos blancos bonitos… y luego está **Setenil de las Bodegas**. Aquí, en vez de construir casas en una ladera, la gente aprovechó el tajo que abrió el río Trejo y **metió las casas debajo de la roca**: la propia piedra hace de tejado. Pasear por algunas calles es literalmente caminar por debajo de una montaña.
 
