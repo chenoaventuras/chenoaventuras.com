@@ -32,6 +32,10 @@ faq:
     a: "Las guías dan unos 7-8 € por la entrada conjunta, a veces con el museo. Confírmalo antes de ir."
   - q: "¿Por qué es famoso Valderrobres en Navidad?"
     a: "Porque fue el primer pueblo elegido por Ferrero Rocher para su iluminación navideña, en 2013, en el origen de la campaña «Juntos Brillamos Más»."
+  - q: "¿Cuánto tiempo hace falta para ver Valderrobres?"
+    a: "Con medio día es suficiente para el puente, el casco histórico, el castillo y la iglesia. Si además quieres comer y pasear junto al río, cuenta con un día entero."
+  - q: "¿Se puede aparcar en el casco histórico de Valderrobres?"
+    a: "Lo mejor es dejar el coche en los aparcamientos de la entrada del pueblo y subir andando: las calles del casco son estrechas y empinadas."
 guia: /assets/guias/guia-teruel-chenoaventuras.pdf
 guiaTitulo: 'Guía Teruel en PDF'
 ---
@@ -74,6 +78,10 @@ Te cuento qué ver y cómo llegar 👇
 
 <!--actividades-->
 
+<div class="guide__head"><span class="eyebrow">Historia</span><h2>Un pueblo con pasado de arzobispos</h2></div>
+<p>Tras la reconquista cristiana, el territorio de Valderrobres pasó a depender del <strong>arzobispado de Zaragoza</strong>, y el castillo fue residencia de los arzobispos. Las fuentes no coinciden del todo en las fechas: unas sitúan el origen del castillo a finales del siglo XII y otras hablan de las obras de finales del XIV y principios del XV sobre una antigua fortaleza.</p>
+<p>El <strong>puente de piedra</strong> sobre el Matarraña se suele datar en el siglo XIV, con tajamares para aguantar las crecidas, y la <strong>iglesia de Santa María la Mayor</strong> es una muestra de gótico levantino. El castillo y la iglesia están unidos por un paso elevado, y el conjunto está considerado de lo mejor del gótico de la provincia de Teruel.</p>
+<p><strong>Cómo organizar el día:</strong> aparca fuera del casco, cruza el puente, sube hasta el castillo y la iglesia y deja la tarde para pasear por las callejuelas y comer en alguna terraza junto al río.</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Valderrobres en medio día</h2><ul><li><b>Mañana</b>: Puente y casco histórico.</li><li><b>Mediodía</b>: Comida con aceite y productos del Matarraña.</li><li><b>Tarde</b>: Castillo e iglesia, con vistas.</li></ul></div>
 
 <!--faq-->
