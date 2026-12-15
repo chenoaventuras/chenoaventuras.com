@@ -81,6 +81,8 @@ Te cuento cómo una isla se convirtió en península y si se puede visitar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Curiosidades rápidas</h2><ul><li><b>Una isla que dejó de serlo</b>: en 1930 un istmo de arena la unió a tierra.</li><li><b>Sin habitantes civiles</b>: solo militares españoles.</li><li><b>Otras plazas</b>: España también tiene el Peñón de Alhucemas y las islas Chafarinas, en la misma costa.</li></ul></div>
 
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/penon-de-velez-de-la-gomera/d.webp" alt="El Peñón de Vélez de la Gomera" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">El Peñón de Vélez de la Gomera</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/penon-de-velez-de-la-gomera/e.webp" alt="Visita al peñón" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Visita al peñón</figcaption></figure></div>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

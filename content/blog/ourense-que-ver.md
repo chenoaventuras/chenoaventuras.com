@@ -87,6 +87,8 @@ Un **puente romano** con cinco arcos, una catedral con un pórtico que recuerda 
 
 <p>📍 <strong>Cerca:</strong> A unos 46 km tienes <a href="/blog/monforte-de-lemos-que-ver.html">Monforte de Lemos</a>, con su «Escorial gallego» y dos cuadros de El Greco.</p>
 
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/ourense-que-ver/catedral2.webp" alt="Capiteles de la Catedral" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Capiteles de la Catedral</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/ourense-que-ver/puente.webp" alt="Puente Romano" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Puente Romano</figcaption></figure></div>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
