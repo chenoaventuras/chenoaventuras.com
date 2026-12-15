@@ -39,6 +39,12 @@ faq:
 actividades:
   - t: "Ferry a las Islas Cíes desde Vigo"
     u: "https://www.civitatis.com/es/vigo/barco-islas-cies/"
+  - t: "Excursión a las Islas Cíes en velero desde Vigo"
+    u: "https://www.civitatis.com/es/vigo/excursion-islas-cies/"
+  - t: "Barco a la isla de Ons desde Vigo"
+    u: "https://www.civitatis.com/es/vigo/barco-isla-ons/"
+  - t: "Free tour por Vigo"
+    u: "https://www.civitatis.com/es/vigo/free-tour-vigo/"
 guia: /assets/guias/guia-pontevedra-chenoaventuras.pdf
 guiaTitulo: 'Guía Pontevedra en PDF'
 ---

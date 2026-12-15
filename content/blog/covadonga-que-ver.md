@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
   - t: "Excursión a los lagos de Covadonga en grupo reducido"
     u: "https://www.civitatis.com/es/cangas-onis/excursion-lagos-covadonga/"
+  - t: "Excursión a Covadonga y Cangas de Onís en grupo reducido"
+    u: "https://www.civitatis.com/es/gijon/excursion-covadonga-grupo-reducido/"
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---

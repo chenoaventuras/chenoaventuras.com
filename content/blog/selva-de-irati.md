@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/pamplona/excursion-selva-irati-ochagavia/"
   - t: "Excursión al Valle del Baztán y las cuevas de Zugarramurdi"
     u: "https://www.civitatis.com/es/pamplona/excursion-valle-baztan/"
+  - t: "Free tour por el Casco Viejo de Pamplona"
+    u: "https://www.civitatis.com/es/pamplona/free-tour-pamplona/"
 faqTitulo: "Dudas sobre la Selva de Irati"
 faq:
   - q: "¿Qué tamaño tiene la Selva de Irati?"

@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
   - t: "Paseo en lancha a la playa de Las Catedrales"
     u: "https://www.civitatis.com/es/foz/paseo-lancha-playa-catedrales/"
+  - t: "Excursiones a la playa de Las Catedrales"
+    u: "https://www.civitatis.com/es/ribadeo/playa-catedrales/"
+  - t: "Excursión a la playa de Las Catedrales, Tapia y Ribadeo"
+    u: "https://www.civitatis.com/es/oviedo/excursion-playa-catedrales-tapia-ribadeo/"
 faqTitulo: "Dudas sobre Ribadeo"
 faq:
   - q: "¿Qué ver en Ribadeo?"

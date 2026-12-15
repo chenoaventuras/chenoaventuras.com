@@ -28,6 +28,8 @@ faq:
 actividades:
   - t: "Free tour por Cudillero"
     u: "https://www.civitatis.com/es/cudillero/free-tour-cudillero/"
+  - t: "Excursión a Avilés, Cudillero y Luarca"
+    u: "https://www.civitatis.com/es/gijon/excursion-aviles-cudillero-luarca/"
 comer:
   - n: "Asador Coriu"
     r: 4.8
@@ -44,7 +46,7 @@ comer:
     t: "Restaurante asturiano"
     d: "La Atalaya, 8"
 comerFecha: "octubre de 2026"
-updated: 2026-11-21
+updated: 2026-12-15
 guia: /assets/guias/guia-asturias-occidente-chenoaventuras.pdf
 guiaTitulo: 'Guía Occidente de Asturias en PDF'
 ---

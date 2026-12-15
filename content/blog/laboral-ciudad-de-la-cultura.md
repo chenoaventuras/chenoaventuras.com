@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/gijon/visita-guiada-gijon/"
   - t: "Free tour por Gijón"
     u: "https://www.civitatis.com/es/gijon/free-tour-gijon/"
+  - t: "Free tour por Laboral Ciudad de la Cultura de Gijón"
+    u: "https://www.civitatis.com/es/gijon/free-tour-laboral-ciudad-cultura/"
+  - t: "Visita al llagar Sidra JR"
+    u: "https://www.civitatis.com/es/gijon/visita-llagar-sidra-jr/"
 faqTitulo: "Dudas sobre la Laboral"
 faq:
   - q: "¿Cuándo se construyó la Universidad Laboral de Gijón?"

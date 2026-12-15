@@ -30,6 +30,12 @@ faq:
 actividades:
   - t: "Visita guiada por Comillas + Capricho de Gaudí"
     u: "https://www.civitatis.com/es/comillas/visita-guiada-comillas-capricho-gaudi/"
+  - t: "Visita guiada por el Capricho de Gaudí"
+    u: "https://www.civitatis.com/es/comillas/visita-guiada-capricho-gaudi/"
+  - t: "Free tour por Comillas"
+    u: "https://www.civitatis.com/es/comillas/free-tour-comillas/"
+  - t: "Entradas al Capricho de Gaudí con audioguía"
+    u: "https://www.civitatis.com/es/comillas/entrada-capricho-gaudi/"
 comer:
   - n: "Restaurante Gurea"
     r: 4.7
@@ -46,7 +52,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-cantabria-occidental-chenoaventuras.pdf
 guiaTitulo: 'Guía Comillas, San Vicente y El Soplao en PDF'
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Un pueblo marinero de Cantabria con una **casa de Gaudí** cubierta de girasoles, un palacio neogótico, un ángel gigante vigilando un cementerio en ruinas y una universidad que parece un castillo. **Comillas** es el pueblo modernista por excelencia del norte, y además tiene playa.
 

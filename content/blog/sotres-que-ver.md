@@ -3,7 +3,7 @@ title: 'Sotres: el pueblo de montaña de los Picos de Europa, Pueblo Ejemplar de
 seoTitle: 'Sotres (Cabrales): cómo llegar, qué ver, queserías y rutas'
 seoDescription: 'Cómo llegar a Sotres (Cabrales), uno de los pueblos más altos de Asturias, en los Picos de Europa: qué ver, el queso de Cabrales y rutas por la montaña.'
 date: 2026-10-24T10:00:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Sotres'
 lat: 43.233
 lng: -4.7492

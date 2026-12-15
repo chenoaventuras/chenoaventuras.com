@@ -16,6 +16,8 @@ wide: true
 actividades:
   - t: "Excursión a Llanes, Ribadesella y Tazones + Mirador del Fito"
     u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
+  - t: "Excursión a Llanes, Ribadesella y Tazones + Mirador del Fitu"
+    u: "https://www.civitatis.com/es/gijon/excursion-llanes-ribadesella-santillana-mar/"
 faqTitulo: "Dudas sobre el Fitu"
 faq:
   - q: "¿Cómo se llega al Mirador del Fitu?"
@@ -34,7 +36,7 @@ faq:
     a: "Los Picos de Europa, Ribadesella, Caravia, Colunga, Villaviciosa y, con claridad, Gijón."
   - q: "¿Cuánto tiempo hace falta?"
     a: "Una hora si solo vas al mirador."
-updated: 2026-10-31
+updated: 2026-12-15
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---

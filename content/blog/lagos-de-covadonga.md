@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
   - t: "Excursión a Covadonga y Cangas de Onís desde Llanes"
     u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
+  - t: "Excursión a Covadonga y Cangas de Onís en grupo reducido"
+    u: "https://www.civitatis.com/es/gijon/excursion-covadonga-grupo-reducido/"
 faqTitulo: "Dudas sobre los Lagos de Covadonga"
 faq:
   - q: "¿Cuál fue el primer parque nacional de España?"

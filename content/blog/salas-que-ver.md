@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
   - t: "Free tour por Oviedo"
     u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
+  - t: "Excursión a Avilés, Cudillero y Luarca"
+    u: "https://www.civitatis.com/es/gijon/excursion-aviles-cudillero-luarca/"
 faqTitulo: "Dudas sobre Salas"
 faq:
   - q: "¿Quién está enterrado en la Colegiata de Salas?"
@@ -36,7 +38,7 @@ faq:
     a: "Sí, bien de interés cultural desde 1994."
   - q: "¿Cuándo son las fiestas?"
     a: "La Romería del Viso es el 15 de agosto."
-updated: 2026-11-09
+updated: 2026-12-15
 guia: /assets/guias/guia-asturias-occidente-chenoaventuras.pdf
 guiaTitulo: 'Guía Occidente de Asturias en PDF'
 ---

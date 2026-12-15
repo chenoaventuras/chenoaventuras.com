@@ -16,6 +16,8 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
   - t: "Tour en kayak por Llanes"
     u: "https://www.civitatis.com/es/llanes/tour-kayak-llanes/"
+  - t: "Excursión a Llanes, Ribadesella y Tazones + Mirador del Fitu"
+    u: "https://www.civitatis.com/es/gijon/excursion-llanes-ribadesella-santillana-mar/"
 faqTitulo: "Dudas sobre Gulpiyuri"
 faq:
   - q: "¿Cómo se formó la playa de Gulpiyuri?"

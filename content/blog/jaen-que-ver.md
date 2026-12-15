@@ -35,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/jaen/visita-guiada-catedral-jaen/"
   - t: "Free tour por Jaén"
     u: "https://www.civitatis.com/es/jaen/free-tour-jaen/"
+  - t: "Visita guiada por el castillo de Santa Catalina"
+    u: "https://www.civitatis.com/es/jaen/visita-guiada-castillo-santa-catalina/"
 guia: /assets/guias/guia-jaen-chenoaventuras.pdf
 guiaTitulo: 'Guía Jaén en PDF'
 ---
