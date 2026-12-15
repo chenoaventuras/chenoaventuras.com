@@ -63,6 +63,9 @@ Son detalles que tienes delante cada vez que vuelas y que pasan completamente in
 
 ¿Te gustan las curiosidades de viaje? En el blog tienes más, como la [máquina de leche de Reinosa](/blog/maquina-leche-reinosa-cantabria.html) o el [nido de cigüeña más famoso de España](/blog/nido-ciguena-mas-famoso-espana.html).
 
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/secreto-bano-avion/avion1.webp" alt="Baño de un avión" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Baño de un avión</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/secreto-bano-avion/avion2.webp" alt="Lavabo de un avión con ventana" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Lavabo de un avión con ventana</figcaption></figure></div>
+<p class="guide__note">Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:B747_toilet.jpg" target="_blank" rel="noopener">zh:user:Wrightbus</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:First_class_Lavatory_with_Window.jpg" target="_blank" rel="noopener">Kristoferb</a> (CC BY-SA 3.0).</p>
+
 <!--faq-->
 
 ¿Sabías que la puerta del baño del avión se podía abrir desde fuera? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para más curiosidades de viaje, y échale un vistazo al resto del blog.
