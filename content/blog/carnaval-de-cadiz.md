@@ -19,6 +19,12 @@ actividades:
     u: "https://www.civitatis.com/es/cadiz/free-tour-cadiz/"
   - t: "Visita guiada por Cádiz"
     u: "https://www.civitatis.com/es/cadiz/visita-guiada-cadiz/"
+  - t: "Free tour de tapas por Cádiz"
+    u: "https://www.civitatis.com/es/cadiz/tour-tapas-cadiz/"
+  - t: "Visita guiada por la Catedral y la Torre Tavira"
+    u: "https://www.civitatis.com/es/cadiz/visita-catedral-torre-tavira/"
+  - t: "Paseo en catamarán por la bahía al atardecer"
+    u: "https://www.civitatis.com/es/cadiz/paseo-catamaran-bahia-cadiz-atardecer/"
 actividadesTitulo: 'Para conocer Cádiz'
 faqTitulo: "Dudas sobre el Carnaval de Cádiz"
 faq:

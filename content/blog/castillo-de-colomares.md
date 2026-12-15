@@ -2,7 +2,7 @@
 title: 'Castillo de Colomares: el castillo «loco» dedicado a Colón'
 seoTitle: 'Castillo de Colomares: entradas, horario y cómo llegar'
 date: 2026-10-10T11:10:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Castillo de Colomares'
 lat: 36.5932
 lng: -4.5507
@@ -37,6 +37,12 @@ faq:
 actividades:
   - t: "Benalmádena: tour por el Castillo de Colomares con entrada"
     u: "https://www.getyourguide.es/benalmadena-l429/zamek-colomares-wejscie-i-interpretacja-t470967/"
+  - t: "Free tour por Málaga"
+    u: "https://www.civitatis.com/es/malaga/free-tour-malaga/"
+  - t: "Excursión a Ronda y Setenil"
+    u: "https://www.civitatis.com/es/malaga/excursion-ronda-setenil/"
+  - t: "Excursión a Nerja y Frigiliana"
+    u: "https://www.civitatis.com/es/malaga/excursion-nerja-frigiliana-acebuchal/"
 comer:
   - n: "Asador Restaurante Cafe Bar Casa Miguel"
     r: 4.9

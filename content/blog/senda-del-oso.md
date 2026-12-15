@@ -3,7 +3,7 @@ title: 'Senda del Oso: ruta en bici o a pie por el antiguo tren minero entre Pro
 seoTitle: 'Senda del Oso (Ruta del Oso, Asturias): tramos y cómo hacerla'
 seoDescription: 'Ruta de la Senda del Oso (Asturias): 25 km por el antiguo tren minero, tramos, túneles, cómo hacerla a pie o en bici y qué ver en Proaza, Teverga y Quirós.'
 date: 2026-10-24T10:00:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Senda del Oso'
 lat: 43.2406
 lng: -6.0125
@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
   - t: "Visita guiada por Oviedo"
     u: "https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/"
+  - t: "Excursión a Somiedo en grupo reducido"
+    u: "https://www.civitatis.com/es/oviedo/excursion-parque-natural-somiedo/"
+  - t: "Excursión a Covadonga"
+    u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
 faqTitulo: "Dudas sobre la Senda del Oso"
 faq:
   - q: "¿Es lo mismo la Senda del Oso que la Ruta del Oso?"

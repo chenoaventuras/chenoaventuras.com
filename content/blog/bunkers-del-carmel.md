@@ -3,7 +3,7 @@ title: 'Búnkers del Carmel: las mejores vistas de Barcelona'
 seoDescription: 'Los Búnkers del Carmel son gratis y solo abren de día desde 2023. Cómo llegar en autobús (15 minutos andando cuesta arriba), qué son realmente y mejor hora para subir.'
 seoTitle: 'Búnkers del Carmel: horario, cómo llegar y mejor hora'
 date: 2026-10-10T09:40:00.000Z
-updated: 2026-12-07
+updated: 2026-12-15
 lugar: 'Búnkers del Carmel'
 lat: 41.4192
 lng: 2.1617
@@ -32,6 +32,12 @@ actividades:
     u: "https://www.civitatis.com/es/barcelona/tour-guerra-civil-espanola/"
   - t: "Barcelona: búnkers del Carmel, vistas panorámicas y fotos"
     u: "https://www.getyourguide.es/barcelona-l45/barcelona-gracia-local-walk-bunkers-golden-hour-views-t1484309/"
+  - t: "Free tour por Barcelona"
+    u: "https://www.civitatis.com/es/barcelona/free-tour-barcelona/"
+  - t: "Parque Güell: entradas y visitas guiadas"
+    u: "https://www.civitatis.com/es/barcelona/parque-guell/"
+  - t: "Entradas a la Sagrada Familia"
+    u: "https://www.civitatis.com/es/barcelona/sagrada-familia/"
 comer:
   - n: "Restaurante Saó BCN"
     r: 4.7

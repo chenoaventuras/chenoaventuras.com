@@ -17,6 +17,12 @@ actividades:
     u: "https://www.civitatis.com/es/playa-blanca/kayak-snorkel-playa-papagayo/"
   - t: "Tour en velero por las playas de Papagayo"
     u: "https://www.civitatis.com/es/playa-blanca/excursion-velero-playas-papagayo/"
+  - t: "Timanfaya y Jameos del Agua"
+    u: "https://www.civitatis.com/es/playa-blanca/excursion-timanfaya-jameos-agua/"
+  - t: "Tour César Manrique por Lanzarote"
+    u: "https://www.civitatis.com/es/playa-blanca/tour-cesar-manrique-lanzarote/"
+  - t: "Excursión a La Graciosa + paseo en velero"
+    u: "https://www.civitatis.com/es/playa-blanca/excursion-isla-graciosa/"
 faqTitulo: "Dudas sobre Papagayo"
 faq:
   - q: "¿Cómo se paga el acceso en coche?"

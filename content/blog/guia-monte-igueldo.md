@@ -33,6 +33,12 @@ faq:
 actividades:
   - t: "San Sebastián: tour guiado en bici eléctrica"
     u: "https://www.getyourguide.es/san-sebastian-l94/san-sebastian-tour-guiado-en-bici-electrica-t426639/"
+  - t: "Free tour por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/"
+  - t: "Tour de pintxos y vinos"
+    u: "https://www.civitatis.com/es/san-sebastian/tour-pintxos-vinos-san-sebastian/"
+  - t: "Excursión a Hondarribia, San Juan y San Pedro"
+    u: "https://www.civitatis.com/es/san-sebastian/hondarribia-san-juan-san-pedro/"
 comer:
   - n: "Orburu"
     r: 4.9
@@ -48,7 +54,7 @@ comer:
     t: "Bar restaurante"
     d: "Matia Kalea, 35"
 comerFecha: "octubre de 2026"
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Hay parques de atracciones más grandes, más rápidos y más modernos. Pero ninguno tiene **la bahía de La Concha a tus pies** mientras te subes a una montaña suiza de hace casi un siglo. El Monte Igueldo lleva más de un siglo divirtiendo a familias y sigue teniendo ese encanto de parque de toda la vida que ya cuesta encontrar.
 
