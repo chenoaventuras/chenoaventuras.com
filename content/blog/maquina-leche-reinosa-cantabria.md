@@ -89,6 +89,8 @@ Estas máquinas recuperan la idea de comprar la leche **directamente al ganadero
 
 ## Qué ver en Reinosa y alrededores
 
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/barcena-mayor-que-ver/portada.webp" alt="Bárcena Mayor" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Bárcena Mayor</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/cuevas-de-puente-viesgo/portada.webp" alt="Cuevas de Puente Viesgo" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Cuevas de Puente Viesgo</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/parque-de-cabarceno/portada.webp" alt="Parque de Cabárceno" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Parque de Cabárceno</figcaption></figure></div>
+
 Reinosa es la capital de la comarca de **Campoo**, y merece la pena quedarse un día:
 
 - **Nacimiento del Ebro**, en **Fontibre**, a 5 minutos: un manantial entre árboles donde nace uno de los ríos más importantes de España.

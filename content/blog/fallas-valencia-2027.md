@@ -44,6 +44,8 @@ Las **Fallas de Valencia** son una de las fiestas más espectaculares de España
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔥</b><span>Cremà</span></div><div><b>💥</b><span>Mascletàs</span></div><div><b>💐</b><span>Ofrenda</span></div><div><b>🎆</b><span>Nit del Foc</span></div><div><b>📅</b><span>15-19 marzo</span></div></div>
 
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/lonja.webp" alt="La Lonja de la Seda" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">La Lonja de la Seda</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/miguelete.webp" alt="El Miguelete" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">El Miguelete</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/serranos.webp" alt="Torres de Serranos" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Torres de Serranos</figcaption></figure></div>
+
 <div class="guide__head"><span class="eyebrow">Calendario</span><h2>Fallas 2027: fechas de un vistazo</h2></div>
 <ol class="guide__timeline">
 <li><b>5 feb</b><span>Abre la Exposición del Ninot (según las primeras informaciones, a las 19:00 en el Museu de les Ciències)</span></li>
@@ -55,6 +57,8 @@ Las **Fallas de Valencia** son una de las fiestas más espectaculares de España
 <li><b>18-19 mar</b><span>Nit del Foc, según las guías</span></li>
 <li><b>19 mar</b><span>Cremà: se queman las fallas</span></li>
 </ol>
+
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/albufera-valencia/portada.webp" alt="La Albufera" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">La Albufera</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/oceanografic-valencia/edificio.webp" alt="L'Oceanogràfic" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">L'Oceanogràfic</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/mercado.webp" alt="Mercado Central" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Mercado Central</figcaption></figure></div>
 
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo organizarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
