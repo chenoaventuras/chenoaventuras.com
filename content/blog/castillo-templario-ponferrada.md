@@ -88,6 +88,8 @@ Además, Ponferrada es la puerta de entrada a **Las Médulas**, otro de los pais
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ven a la Noche Templaria</b>: a principios de julio la ciudad se llena de caballeros, antorchas y mercado medieval.</li><li><b>Sube a las torres</b>: las vistas del Bierzo desde arriba merecen la pena.</li><li><b>Ve a Las Médulas al atardecer</b>: el rojo de la tierra se enciende con la luz de la tarde.</li><li><b>Prueba el botillo</b>: el plato más contundente de El Bierzo.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/las-medulas.html">Las Médulas</a> y <a href="/blog/o-cebreiro.html">O Cebreiro</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

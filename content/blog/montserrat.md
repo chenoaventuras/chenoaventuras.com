@@ -83,6 +83,8 @@ Te cuento cómo llegar, qué ver y qué ruta hacer para subir a lo más alto �
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Coge el primer tren</b>: a media mañana llegan los autobuses de excursiones.</li><li><b>Sube en funicular y vuelve andando</b>: bajar desde Sant Joan al monasterio a pie es precioso y fácil.</li><li><b>Ve a Sant Jeroni</b>: la ruta desde el funicular de Sant Joan es de las más bonitas de Cataluña.</li><li><b>Mira el estado de los funiculares</b>: a veces cierran por mantenimiento: consúltalo antes de ir.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/bunkers-del-carmel.html">Búnkers del Carmel</a>, <a href="/blog/la-pedrera-casa-mila.html">La Pedrera - Casa Milà</a> y <a href="/blog/park-guell.html">Park Güell</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

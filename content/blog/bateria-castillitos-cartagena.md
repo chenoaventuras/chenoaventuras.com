@@ -97,6 +97,8 @@ Aquí te cuento cómo llegar, dónde aparcar, qué ver y las fotos que no te pue
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Ve al atardecer</b>: la piedra se pone dorada y el sol cae sobre la costa de Mazarrón.</li><li><b>Agua, gorra y crema</b>: apenas hay sombra y no hay ningún servicio cerca.</li><li><b>Cuidado con los acantilados</b>: el terreno es irregular y no todo tiene barandilla.</li><li><b>¿Dron?</b> Estás cerca de la base naval de Cartagena: mira antes las zonas restringidas (te lo explico en <a href="/blog/volar-dron-legal-espana.html">cómo volar un dron de forma legal</a>).</li><li><b>Llévate tu basura</b>: es espacio natural y patrimonio a la vez.</li></ul><p>Mi plan ideal: subir por la tarde, ver las baterías de la zona y quedarse en Castillitos hasta que se ponga el sol 🌅</p></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/medusa-huevo-frito.html">Cabo de Palos</a> y <a href="/blog/cartagena-que-ver.html">qué ver en Cartagena</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos rincones?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo planes como este cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

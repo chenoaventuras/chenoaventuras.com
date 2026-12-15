@@ -92,6 +92,8 @@ Te cuento el trazado, los tramos y cómo organizarla 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Senda del Oso, por tramos</h2><ul><li><b>A pie</b>: Un tramo corto es suficiente para disfrutar.</li><li><b>En bici</b>: El trazado es mayormente llano.</li><li><b>Linterna</b>: Lleva una luz por si acaso en los túneles.</li><li><b>Combínalo</b>: con Teverga o Quirós.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/salas-que-ver.html">qué ver en Salas</a>, <a href="/blog/cudillero-que-ver.html">qué ver en Cudillero</a> y <a href="/blog/somiedo-que-ver.html">qué ver en Somiedo</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/laboral-ciudad-de-la-cultura.html">Laboral Ciudad de la Cultura en Gijón</a> y <a href="/blog/muniellos-que-ver.html">Reserva de Muniellos</a>.</div>

@@ -3,7 +3,7 @@ title: 'Lago de Sanabria y Puebla de Sanabria: qué ver y qué hacer'
 seoTitle: 'Lago de Sanabria y Puebla de Sanabria: qué ver y playas'
 seoDescription: 'Qué ver en Puebla de Sanabria y el Lago de Sanabria en un día: el castillo, el casco antiguo, las playas del lago, rutas y la leyenda de Valverde de Lucerna.'
 date: 2026-10-10T08:00:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Lago de Sanabria'
 lat: 42.12
 lng: -6.72
@@ -87,6 +87,8 @@ Te cuento qué ver, dónde bañarte y qué rutas hacer 👇
 <div class="guide__howto"><p>Puebla de Sanabria está junto a la autovía <strong>A-52</strong>, a algo más de una hora de Zamora y a unas tres horas de Madrid. Muy cerca está la estación de <strong>alta velocidad Sanabria AV</strong>, en la línea Madrid-Galicia.</p><p>Del pueblo al lago hay unos 15 km por carretera. En verano los aparcamientos de las playas se llenan: ve pronto.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Lago+de+Sanabria" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Lago de Sanabria en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://www.google.com/maps/dir/?api=1&destination=Puebla+de+Sanabria" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Puebla de Sanabria</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz una ruta</b>: la subida a la Laguna de los Peces o la cascada de Sotillo son clásicos del parque.</li><li><b>Báñate a primera hora</b>: el agua está fría, pero el lago en calma por la mañana es precioso.</li><li><b>Prueba la ternera de Aliste y el pulpo a la sanabresa</b>: la gastronomía de la zona merece el viaje.</li><li><b>Sube al castillo al atardecer</b>: las vistas de la sierra desde Puebla son espectaculares.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/rihonor-de-castilla.html">Rihonor de Castilla</a> y <a href="/blog/las-medulas.html">Las Médulas</a>.</p>
 
 <!--faq-->
 

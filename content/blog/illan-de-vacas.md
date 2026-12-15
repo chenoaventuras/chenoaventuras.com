@@ -3,7 +3,7 @@ title: 'Illán de Vacas: el pueblo más pequeño de España'
 seoTitle: 'Illán de Vacas: el pueblo con menos habitantes de España'
 seoDescription: 'Illán de Vacas (Toledo) es el municipio con menos habitantes de España. Cuántos vecinos tiene según el INE, por qué sigue siendo municipio, qué ver y cómo llegar desde Talavera y Madrid.'
 date: 2026-10-10T08:50:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Illán de Vacas'
 lat: 39.9694
 lng: -4.5575
@@ -81,6 +81,8 @@ Te cuento cómo ha llegado a esto y qué te vas a encontrar si vas 👇
 <div class="guide__howto"><p>Desde <strong>Talavera de la Reina</strong>, unos 25 minutos en coche hacia el este. Desde <strong>Madrid</strong> son unos 110 km, 1 h 15 min por la A-5.</p><p>No hay transporte público: hace falta coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Ill%C3%A1n%20de%20Vacas%2C%20Toledo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>No esperes bares</b>: no hay tiendas ni restaurantes: lleva agua y come en Talavera o Cebolla.</li><li><b>Respeta a los vecinos</b>: es un pueblo pequeño y vivo, no un decorado.</li><li><b>Combínalo con Talavera</b>: su cerámica y la basílica del Prado merecen la visita.</li><li><b>Y con Toledo</b>: la Cueva de Hércules y la Piedra del Rey Moro están a una hora.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/toros-de-guisando.html">El Tiemblo</a> y <a href="/blog/puy-du-fou-toledo.html">Puy du Fou España</a>.</p>
 
 <!--faq-->
 

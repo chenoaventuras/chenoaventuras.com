@@ -99,6 +99,8 @@ Te cuento su historia y cómo visitarlo 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Consulta el horario</b>: abre en franjas que cambian con la temporada.</li><li><b>Lleva efectivo</b>: por si acaso en taquilla.</li><li><b>Sube a la Estupa</b>: y termina en Benalmádena Pueblo, blanco y con vistas.</li><li><b>Al atardecer</b>: desde la colina se ve la Costa del Sol entera.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>, <a href="/blog/caminito-del-rey.html">Caminito del Rey</a> y <a href="/blog/alcazaba-de-malaga.html">Alcazaba de Málaga</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -3,7 +3,7 @@ title: 'Numancia (Soria): cómo visitar el yacimiento, horario y precio'
 seoTitle: 'Numancia: horario, precio y cómo visitar el yacimiento'
 seoDescription: 'Visitar Numancia, en Garray (Soria): horario de invierno y verano (cerrado los lunes), entrada a 8 € (6 € reducida), la historia del cerco del 133 a.C. y el Museo Numantino de Soria, a 8 km, por 1 €.'
 date: 2026-11-29T21:15:00.000Z
-updated: 2026-12-07
+updated: 2026-12-15
 lugar: 'Yacimiento de Numancia'
 lat: 41.8118
 lng: -2.4441
@@ -66,6 +66,8 @@ Te cuento cómo visitarla, horarios, precio y qué ver 👇
 <div class="guide__howto"><p><strong>Cómo llegar:</strong> Numancia está en <strong>Garray</strong>, a unos <strong>8 km de Soria</strong> por la N-111 en dirección a Logroño. Combínalo con la visita a la ciudad: te lo cuento en <a href="/blog/soria-que-ver.html">qué ver en Soria</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Yacimiento+de+Numancia+Garray" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para aprovechar la visita</h2><ul><li><b>Empieza por el Museo Numantino</b>: verás las piezas y entenderás mejor el yacimiento.</li><li><b>Abrígate</b>: en el cerro sopla el viento y en invierno hace mucho frío.</li><li><b>Mira las fechas</b>: los lunes cierra y por la tarde, en invierno, solo hasta las 18:00.</li><li><b>Y en verano</b>, busca las jornadas de recreación histórica, con numantinos y legionarios.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/guia-soria.html">Soria</a>, <a href="/blog/calatanazor-que-ver.html">qué ver en Calatañazor</a> y <a href="/blog/monte-de-las-animas-soria.html">Monte de las Ánimas</a>.</p>
 
 <!--faq-->
 

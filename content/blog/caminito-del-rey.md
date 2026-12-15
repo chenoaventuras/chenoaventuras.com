@@ -132,6 +132,8 @@ Lo hice en noviembre de 2026 y todas las fotos de este post son de ese día. Aqu
 
 <p>🪨 <strong>Muy cerca:</strong> el <a href="/blog/torcal-de-antequera.html">Torcal de Antequera</a>.</p>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/setenil-de-las-bodegas-que-ver.html">qué ver en Setenil de las Bodegas</a>, <a href="/blog/castillo-de-colomares.html">Castillo de Colomares</a> y <a href="/blog/ronda-que-ver.html">qué ver en Ronda</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

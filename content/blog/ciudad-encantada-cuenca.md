@@ -41,7 +41,7 @@ comer:
     o: 2198
     d: "C. Egido, 23"
 comerFecha: "octubre de 2026"
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Imagina un bosque de pinos donde, entre los árboles, aparecen setas gigantes, barcos, osos y caras humanas… pero todo de piedra. Eso es la **Ciudad Encantada de Cuenca**: un laberinto de rocas que el agua, el viento y el hielo llevan millones de años esculpiendo, a media hora de la ciudad.
 
@@ -90,6 +90,8 @@ Es una de las visitas imprescindibles de la **Serranía de Cuenca** y se hace en
 <div class="guide__howto"><p>Está en el término de <strong>Valdecabras</strong>, a unos <strong>35 km de Cuenca</strong> (unos 35-40 minutos en coche). Se va por la carretera de Villalba de la Sierra, la misma del mirador del Ventano del Diablo, así que puedes parar de camino.</p><p>Arriba hay <strong>aparcamiento gratuito</strong> junto a la taquilla.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Ciudad+Encantada%2C+Cuenca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://www.ciudadencantada.es/es/horarios" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg> Horarios oficiales</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Ve a primera hora</b> — a las 10:00 hay poca gente y la luz entre los pinos es preciosa.</li><li><b>Calzado cómodo</b> — el camino es fácil, pero hay tramos de piedra y alguna escalera.</li><li><b>Junta varios sitios</b> — de camino tienes el Ventano del Diablo y a 15 minutos la Laguna de Uña.</li><li><b>Lleva efectivo por si acaso</b> — y agua en verano: dentro del recorrido no hay dónde comprar.</li></ul><p>Mi plan ideal: Ventano del Diablo, Ciudad Encantada por la mañana y comer en Uña junto a la laguna 😋</p></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/laguna-de-una-cuenca.html">Uña</a>, <a href="/blog/mirador-ventano-del-diablo.html">Ventano del Diablo</a> y <a href="/blog/nacimiento-rio-cuervo.html">Vega del Codorno</a>.</p>
 
 <!--faq-->
 

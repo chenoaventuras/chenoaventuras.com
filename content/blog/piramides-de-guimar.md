@@ -2,7 +2,7 @@
 title: 'Pirámides de Güímar: el misterio de las pirámides de Tenerife'
 seoTitle: 'Pirámides de Güímar (Tenerife): historia, visita y cómo llegar'
 date: 2026-10-10T09:20:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Pirámides de Güímar'
 lat: 28.3197
 lng: -16.4127
@@ -98,6 +98,8 @@ Te cuento el misterio y cómo visitarlas 👇
 <div class="guide__howto"><p>Desde <strong>Santa Cruz de Tenerife</strong>, por la autopista TF-1 hacia el sur hasta la salida de Güímar (unos 25 minutos). El parque tiene aparcamiento.</p><p>Desde el sur de la isla (Los Cristianos) son unos 45 minutos.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Pir%C3%A1mides%20de%20G%C3%BC%C3%ADmar" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve por la mañana</b>: en las horas centrales hace mucho calor y hay poca sombra.</li><li><b>Lee ambas versiones</b>: el parque cuenta la teoría de Heyerdahl; los arqueólogos la ven distinta. Saca tus conclusiones.</li><li><b>Combínalo con el Arco de Tajao</b>: está a 20 minutos hacia el sur.</li><li><b>O con el Chipeque</b>: el mirador sobre el valle de Güímar, de camino al Teide.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/tenerife-que-ver.html">qué ver en Tenerife</a>, <a href="/blog/teide.html">Teide</a> y <a href="/blog/lago-martianez-puerto-de-la-cruz.html">Lago Martiánez</a>.</p>
 
 <!--faq-->
 

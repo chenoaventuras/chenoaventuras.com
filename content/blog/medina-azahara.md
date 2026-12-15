@@ -2,7 +2,7 @@
 title: 'Medina Azahara: la ciudad perdida de los califas de Córdoba'
 seoTitle: 'Medina Azahara: entradas, autobús lanzadera y qué ver'
 date: 2026-10-10T10:20:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Medina Azahara'
 lat: 37.8877
 lng: -4.8673
@@ -95,6 +95,8 @@ Te cuento su historia y cómo organizar la visita (ojo, que no se llega en coche
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva el DNI</b>: para la entrada gratuita como ciudadano de la UE.</li><li><b>Ojo con los lunes</b>: cierra los lunes, y los domingos cierra antes.</li><li><b>En verano, temprano</b>: apenas hay sombra y en Córdoba el calor es serio.</li><li><b>Visita guiada</b>: merece la pena para entender lo que estás viendo.</li></ul></div>
 
 <p>🏰 <strong>Sigue hacia el oeste:</strong> el <a href="/blog/castillo-almodovar-del-rio.html">castillo de Almodóvar del Río</a>.</p>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/mezquita-de-cordoba.html">Mezquita-Catedral de Córdoba</a>, <a href="/blog/cordoba-que-ver.html">qué ver en Córdoba</a> y <a href="/blog/cordoba-patios-juderia.html">Judería de Córdoba</a>.</p>
 
 <!--faq-->
 

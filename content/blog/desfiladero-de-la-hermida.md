@@ -82,6 +82,8 @@ Mucha gente lo atraviesa solo de paso hacia Potes y Fuente Dé, pero merece para
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Para en los apartaderos</b>: nunca en las curvas: es una carretera con mucho tráfico en verano.</li><li><b>Date un baño termal</b>: en el balneario de La Hermida, sobre todo si vienes de hacer ruta.</li><li><b>Haz la Ruta de Urdón</b>: solo si estás en forma: son unos 850 metros de desnivel hasta Tresviso.</li><li><b>Remata en Potes</b>: a 20 minutos, con su casco antiguo y su orujo.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/colombres-que-ver.html">qué ver en Colombres</a>, <a href="/blog/riano.html">Riaño</a> y <a href="/blog/cangas-de-onis-que-ver.html">qué ver en Cangas de Onís</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

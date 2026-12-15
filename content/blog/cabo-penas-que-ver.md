@@ -7,7 +7,7 @@ lugar: 'Cabo Peñas'
 lat: 43.6567
 lng: -5.8467
 provincia: 'Asturias'
-updated: 2026-11-09
+updated: 2026-12-15
 excerpt: 'Cabo Peñas: el faro del extremo norte de Asturias (1852), el museo, los acantilados, la playa de Verdicio y el pueblo marinero de Luanco. Cómo llegar y qué hacer.'
 cover: /assets/img/blog/cabo-penas-que-ver/portada.webp
 tags:
@@ -84,6 +84,8 @@ Te cuento qué ver, qué hay en el faro y qué otros sitios visitar cerca 👇
 <div class="guide__howto"><p><strong>En coche:</strong> desde Avilés o Gijón hasta Gozón y sigue las indicaciones a Cabo Peñas (el último tramo es de carretera local).</p><p><strong>Sin coche:</strong> hay autobuses a Luanco desde Gijón; el último tramo se hace en coche o a pie. <strong>Confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cabo+de+Peñas" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cabo Peñas en medio día</h2><ul><li><b>Mejor hora</b>: Atardecer: la luz es muy bonita.</li><li><b>Ropa</b>: Abrigo, hace viento incluso en verano.</li><li><b>Seguridad</b>: No te acerques al borde del acantilado.</li><li><b>Combínalo</b>: con Luanco y Verdicio.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/laboral-ciudad-de-la-cultura.html">Laboral Ciudad de la Cultura</a>, <a href="/blog/cudillero-que-ver.html">qué ver en Cudillero</a> y <a href="/blog/jardin-botanico-atlantico.html">Jardín Botánico Atlántico</a>.</p>
 
 <!--faq-->
 

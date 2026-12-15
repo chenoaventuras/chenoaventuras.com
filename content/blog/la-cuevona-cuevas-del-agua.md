@@ -34,7 +34,7 @@ faq:
     a: "Sí, es la forma de visitarla: el paso en coche está reservado a los vecinos. Ve por el lateral y con cuidado, porque pasan sus coches."
   - q: "¿Qué más hay?"
     a: "El pueblo de Cuevas del Agua y degustaciones de sidra y queso."
-updated: 2026-10-31
+updated: 2026-12-15
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---
@@ -86,6 +86,8 @@ Te cuento cómo llegar, qué ver y qué hacer en el pueblo 👇
 </ul><p>Distancias aproximadas por carretera.</p><p><strong>En coche:</strong> desde Ribadesella por la carretera hacia El Junco, unos 5-7 km. Deja el coche en el aparcamiento antes de la cueva y crúzala a pie: el paso en coche es solo para vecinos.</p><p><strong>Sin coche:</strong> el transporte público es limitado; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=La+Cuevona+Cuevas+del+Agua" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Cuevona en una hora</h2><ul><li><b>Prudencia</b>: Es una carretera estrecha: ve despacio.</li><li><b>Mejor hora</b>: Por la mañana, con menos tráfico.</li><li><b>Combínalo</b>: con Ribadesella y la playa de Vega.</li><li><b>Hambre</b>: Prueba la sidra y los quesos locales.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/cangas-de-onis-que-ver.html">qué ver en Cangas de Onís</a>, <a href="/blog/lastres-que-ver.html">qué ver en Lastres</a> y <a href="/blog/playa-de-gulpiyuri.html">Playa de Gulpiyuri</a>.</p>
 
 <!--faq-->
 

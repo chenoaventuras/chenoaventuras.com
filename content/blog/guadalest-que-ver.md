@@ -56,7 +56,7 @@ comer:
     o: 630
     d: "Calle Sol, 12"
 comerFecha: "octubre de 2026"
-updated: 2026-11-21
+updated: 2026-12-15
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
 ---
@@ -126,6 +126,8 @@ Es un plan fácil y apto para casi cualquier edad, pero ojo: hay calles con bast
 ## Para tu próxima escapada
 
 El acceso al pueblo es gratuito (solo pagas si entras al castillo o a algún museo), lo que lo convierte en un planazo de bajo presupuesto y alto impacto en el carrete. Y si te queda tiempo, a media hora en coche tienes Altea, otro de esos pueblos que parecen de postal — [ya te lo enseñé por aquí](/blog/altea-que-ver-costa-blanca.html).
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/cala-granadella.html">Cala Granadella</a>, <a href="/blog/playa-de-daimus.html">Playa de Daimús</a> y <a href="/blog/xativa-que-ver.html">qué ver en Xàtiva</a>.</p>
 
 <!--faq-->
 

@@ -85,6 +85,8 @@ El truco está en la marea. Te cuento cuándo ir para verla con agua 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve con marea alta</b>: mejor en mareas vivas (luna llena o nueva), que es cuando más se llena.</li><li><b>Madruga en verano</b>: antes de las 9:30 o ya por la tarde para encontrar sitio.</li><li><b>Ojo al bajar la marea</b>: al principio de la bajada se produce un desagüe que puede arrastrar.</li><li><b>Combínala con San Antolín</b>: está al lado y es una playa salvaje preciosa.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/cangas-de-onis-que-ver.html">qué ver en Cangas de Onís</a>, <a href="/blog/la-cuevona-cuevas-del-agua.html">La Cuevona</a> y <a href="/blog/colombres-que-ver.html">qué ver en Colombres</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/mirador-del-fitu.html">Mirador del Fitu</a>.</div>

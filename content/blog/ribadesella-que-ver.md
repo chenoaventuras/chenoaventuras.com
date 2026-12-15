@@ -35,7 +35,7 @@ faq:
     a: "A unos 83 km."
   - q: "¿Cuánto tiempo hace falta?"
     a: "Un día completo si incluyes la cueva."
-updated: 2026-10-31
+updated: 2026-12-15
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---
@@ -81,6 +81,8 @@ Te cuento qué ver, cómo visitar la cueva y cuándo ir 👇
 <div class="guide__howto"><p><strong>En coche:</strong> por la A-8 (Autovía del Cantábrico), a unos 83 km de Oviedo.</p><p><strong>Sin coche:</strong> hay autobuses desde Oviedo y Gijón; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Ribadesella" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Ribadesella en un día</h2><ul><li><b>Mañana</b>: <a href="/blog/cueva-de-tito-bustillo.html">Cueva de Tito Bustillo</a> (reserva antes; abre de marzo a octubre).</li><li><b>Mediodía</b>: Comida de pescado en el puerto.</li><li><b>Tarde</b>: Paseo de la Grúa, casco antiguo y playa.</li><li><b>Si vas en agosto</b>: el Descenso del Sella llena la villa: reserva con antelación.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/la-cuevona-cuevas-del-agua.html">La Cuevona</a>, <a href="/blog/playa-de-gulpiyuri.html">Playa de Gulpiyuri</a> y <a href="/blog/colombres-que-ver.html">qué ver en Colombres</a>.</p>
 
 <!--faq-->
 

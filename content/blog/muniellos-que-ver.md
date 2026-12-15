@@ -2,7 +2,7 @@
 title: 'Reserva de Muniellos: cómo visitar el mayor robledal de España (permiso, rutas y consejos)'
 seoTitle: 'Muniellos: permiso, rutas y cómo visitar la reserva'
 date: 2026-10-24T10:00:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Reserva de Muniellos'
 lat: 43.0356
 lng: -6.6817
@@ -95,6 +95,8 @@ Te cuento cómo conseguir el permiso, qué ver y cómo prepararte 👇
 <div class="guide__howto"><p><strong>En coche:</strong> hasta Cangas del Narcea y de ahí al punto de acceso que figure en tu autorización (<strong>confírmalo</strong>).</p><p><strong>Sin coche:</strong> el transporte público es limitado.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cangas+del+Narcea" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Muniellos, bien preparado</h2><ul><li><b>Permiso</b>: Pídelo con mucha antelación.</li><li><b>Ropa</b>: Calzado de montaña y ropa de abrigo.</li><li><b>Normas</b>: Respeta los itinerarios y el silencio.</li><li><b>Fauna</b>: No se garantiza ver osos: es un bosque cerrado.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/cangas-del-narcea-que-ver.html">qué ver en Cangas del Narcea</a>, <a href="/blog/grandas-de-salime-que-ver.html">qué ver en Grandas de Salime</a> y <a href="/blog/monasterio-de-corias.html">Monasterio de Corias</a>.</p>
 
 <!--faq-->
 

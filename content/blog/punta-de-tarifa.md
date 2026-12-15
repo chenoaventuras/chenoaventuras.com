@@ -3,7 +3,7 @@ title: 'Punta de Tarifa: el punto más al sur de la Europa continental'
 seoTitle: 'Punta de Tarifa: el extremo sur de Europa entre dos mares'
 seoDescription: 'Punta de Tarifa (Punta Marroquí): dónde está, cómo llegar andando desde el puerto en unos 10 minutos, si se puede entrar en la Isla de las Palomas y por qué es el punto más al sur de la Europa continental.'
 date: 2026-10-10T09:00:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Punta de Tarifa'
 lat: 36.0042
 lng: -5.6103
@@ -89,6 +89,8 @@ Te cuento cómo llegar al cartel de los dos mares y qué más hacer en Tarifa �
 <div class="guide__howto"><p>Desde el centro de <strong>Tarifa</strong>, camina hacia el puerto y sigue el camino de la Isla de las Palomas: unos 10 minutos.</p><p>Tarifa está a 1 hora y media de Cádiz y a unos 45 minutos de Algeciras.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Isla%20de%20las%20Palomas%2C%20Tarifa" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el viento</b>: con Levante fuerte, el camino es una aventura. Agárrate el sombrero.</li><li><b>Avistamiento de cetáceos</b>: desde Tarifa salen barcos para ver delfines y orcas en el Estrecho.</li><li><b>Bolonia</b> (<a href="/blog/bolonia-baelo-claudia-duna.html">la duna y las ruinas romanas</a>): las dunas y las ruinas romanas de Baelo Claudia, a 20 minutos.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/ceuta-que-ver.html">qué ver en Ceuta</a>, <a href="/blog/murallas-reales-ceuta.html">Murallas Reales de Ceuta</a> y <a href="/blog/monte-hacho-ceuta.html">Monte Hacho</a>.</p>
 
 <!--faq-->
 

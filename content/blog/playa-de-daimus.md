@@ -35,7 +35,7 @@ faq:
     a: "No, forman parte de las Dunas de la Safor y hay que respetar la vegetación."
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Una playa larga de **arena dorada**, dunas protegidas, aguas tranquilas y amaneceres rojizos sobre el Mediterráneo. La **playa de Daimús**, en la Safor (Valencia), es una de las más agradables de la costa entre Gandia y Oliva, y se disfruta en **medio día** o en un día de playa completo.
 
@@ -83,6 +83,8 @@ Te cuento cómo es, cuándo ir y qué ver cerca 👇
 <div class="guide__howto"><p><strong>En coche:</strong> desde Valencia, unos 70 km por la N-332 y la CV-670. Aparca cerca de la playa o en el aparcamiento.</p><p><strong>En bici:</strong> desde Gandia, unos 8 km por carril bici o carretera secundaria.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa de Daimús, Valencia" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Playa de Daimús en un día</h2><ul><li><b>Amanecer</b>: llega temprano para ver salir el sol.</li><li><b>Mañana</b>: baño tranquilo y paseo por la orilla.</li><li><b>Mediodía</b>: arroz o pescado en un chiringuito.</li><li><b>Tarde</b>: Gandia o la Vía Verde en bici.</li><li><b>Respeta</b>: las dunas: no las pisees.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/cala-granadella.html">Cala Granadella</a>, <a href="/blog/guadalest-que-ver.html">qué ver en Guadalest</a> y <a href="/blog/altea-que-ver-costa-blanca.html">Altea</a>.</p>
 
 <!--faq-->
 

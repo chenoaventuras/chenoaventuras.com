@@ -22,7 +22,7 @@ actividades:
   - t: "Free tour por los jardines del Palacio Real de La Granja"
     u: "https://www.civitatis.com/es/segovia/free-tour-jardines-palacio-la-granja/"
 faqTitulo: "Dudas sobre el Palacio de La Granja"
-updated: 2026-12-09
+updated: 2026-12-15
 faq:
   - q: "¿Cuánto cuesta entrar al Palacio de La Granja?"
     a: "Según Patrimonio Nacional, la tarifa básica es de 9 € y la reducida, de 4 €. Guía, 8 € más; audioguía, 5 €. Los jardines son gratuitos."
@@ -85,6 +85,8 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario de los jardines y cómo 
 </div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Dedica tiempo a los jardines</b>: son enormes y gratis. Hay un <a href="https://www.civitatis.com/es/segovia/free-tour-jardines-palacio-la-granja/?aid=110968" target="_blank" rel="noopener sponsored">free tour por los jardines</a>.</li><li><b>Abrígate en invierno</b>: está a casi 1.200 m y en la sierra hace frío.</li><li><b>Si quieres ver las fuentes</b>, mira antes el calendario de la temporada.</li><li><b>Combínalo con</b> <a href="/blog/acueducto-de-segovia.html">Segovia</a> y su <a href="/blog/alcazar-de-segovia.html">Alcázar</a>, a 20 minutos.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>, <a href="/blog/nieve-cerca-de-madrid.html">Sierra de Guadarrama</a> y <a href="/blog/buitrago-del-lozoya-que-ver.html">qué ver en Buitrago del Lozoya</a>.</p>
 
 <!--faq-->
 

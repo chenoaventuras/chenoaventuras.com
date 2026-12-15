@@ -191,6 +191,8 @@ Aquí no se paga una pulsera: **cada atracción tiene su propio precio**, casi t
 </ul>
 <p>Funicular + mis tres favoritas: <strong>13,50 € por adulto</strong>. Un planazo de tarde por menos de lo que cuesta una entrada de cine con palomitas 🍿</p>
 </div>
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/isla-de-los-faisanes.html">Isla de los Faisanes</a>, <a href="/blog/pasaia-que-ver.html">qué ver en Pasaia</a> y <a href="/blog/hondarribia-que-ver.html">qué ver en Hondarribia</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta">

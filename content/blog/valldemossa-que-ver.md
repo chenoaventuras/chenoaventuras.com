@@ -72,6 +72,8 @@ Te cuento qué ver, en qué orden y cómo evitar las colas 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Valldemossa en medio día</h2><ul><li><b>Mañana</b>: Real Cartuja, con la entrada y la celda de Chopin si te interesa.</li><li><b>Mediodía</b>: Coca de patata y paseo por el casco antiguo.</li><li><b>Tarde</b>: Son Marroig y las vistas hacia Sa Foradada.</li><li><b>Evita</b>: los días de cruceros y fines de semana de verano a mediodía.</li><li><b>Si tienes más días</b>: sigue hacia Deià, Sóller y Sa Calobra.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/palma-de-mallorca-que-ver.html">qué ver en Palma de Mallorca</a> y <a href="/blog/mallorca-que-ver.html">qué ver en Mallorca</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -55,7 +55,7 @@ comer:
     o: 857
     t: "Restaurante especializado en tapas"
     d: "C. de Pedro Rico, 41"
-updated: 2026-12-08
+updated: 2026-12-15
 comerFecha: "octubre de 2026"
 ---
 Al norte de la Castellana hay cuatro gigantes que se ven desde casi todo Madrid. El más alto es la **Torre de Cristal**: **249 metros** y **50 plantas**. Es el **edificio más alto de España** y uno de los más altos de la Unión Europea.
@@ -95,6 +95,8 @@ Te cuento sus curiosidades y dónde hacer las mejores fotos de las Cuatro Torres
 <div class="guide__howto"><p>En metro, parada <strong>Begoña</strong> (línea 10) o <strong>Chamartín</strong>. En tren de Cercanías, estación de Chamartín.</p><p>Desde allí, la Torre de Cristal está a unos minutos a pie por la Castellana.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Torre%20de%20Cristal%2C%20Paseo%20de%20la%20Castellana%20259C%2C%20Madrid" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz fotos desde lejos</b>: desde parques altos de Madrid se ve el skyline completo con las torres.</li><li><b>Ve al atardecer</b>: el vidrio se tiñe de naranja y rosa.</li><li><b>Combina</b>: con un paseo por la Castellana o el Santiago Bernabéu, que está cerca.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/templo-de-debod.html">Templo de Debod</a>, <a href="/blog/palacio-real-de-madrid.html">Palacio Real de Madrid</a> y <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>.</p>
 
 <!--faq-->
 

@@ -3,7 +3,7 @@ title: 'Río Tinto: el río rojo de Huelva que parece Marte'
 seoTitle: 'Río Tinto: mapa, tren minero y qué ver en Minas de Riotinto'
 seoDescription: 'Río Tinto (Huelva), el río rojo que la NASA estudia para buscar vida en Marte: cómo visitarlo, el tren minero, Corta Atalaya y Peña de Hierro.'
 date: 2026-10-10T11:00:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Río Tinto'
 lat: 37.6955
 lng: -6.5927
@@ -91,6 +91,8 @@ Te cuento por qué es así y cómo verlo de cerca 👇
 <div class="guide__howto"><p>Desde <strong>Huelva</strong> o <strong>Sevilla</strong> hay algo más de 1 hora en coche hasta <strong>Minas de Riotinto</strong> (por la A-461 desde la A-66 o la N-435).</p><p>Las actividades del Parque Minero (tren, Corta Atalaya, Peña de Hierro) se reservan con antelación.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Parque%20Minero%20de%20Riotinto" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva el tren</b>: sobre todo los fines de semana y en primavera.</li><li><b>No te bañes ni bebas</b>: el agua es muy ácida.</li><li><b>Ve en primavera u otoño</b>: en verano el calor en la zona minera es durísimo.</li><li><b>Combínalo con Aracena</b>: la Gruta de las Maravillas está a 40 minutos.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/gruta-de-las-maravillas-aracena.html">Gruta de las Maravillas</a>, <a href="/blog/aracena-que-ver.html">qué ver en Aracena</a> y <a href="/blog/pena-de-arias-montano-alajar.html">Alájar</a>.</p>
 
 <!--faq-->
 

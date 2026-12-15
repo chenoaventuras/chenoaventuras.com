@@ -65,6 +65,8 @@ Y en parte lo son: aquí empieza, según la tradición, la historia de España t
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve temprano</b>: a primera hora la Santa Cueva está tranquila y la luz sobre la basílica es preciosa.</li><li><b>Reserva el autobús a los Lagos</b>: en verano los horarios se llenan con antelación.</li><li><b>Lleva capas</b>: en los Lagos puede haber niebla y frío aunque abajo haga sol.</li><li><b>Haz la ruta de los Lagos</b>: la circular entre el Enol y el Ercina es corta y apta para casi todo el mundo.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/cangas-de-onis-que-ver.html">qué ver en Cangas de Onís</a>, <a href="/blog/la-cuevona-cuevas-del-agua.html">La Cuevona</a> y <a href="/blog/riano.html">Riaño</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

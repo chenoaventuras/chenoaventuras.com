@@ -92,6 +92,8 @@ Te cuento los rincones imprescindibles y qué aventuras hacer según la época �
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve en otoño</b>: los bosques de hayas y abetos se tiñen de colores.</li><li><b>Prueba la olla aranesa</b>: el plato típico del valle, perfecto después de una ruta.</li><li><b>Haz rafting en el Garona</b>: en primavera y verano, con empresas locales.</li><li><b>Raquetas de nieve en invierno</b>: Montgarri o el Pla de Beret son clásicos.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/baqueira-beret.html">Baqueira Beret</a>, <a href="/blog/vall-de-boi-romanico.html">Vall de Boí</a> y <a href="/blog/aiguestortes.html">Estany de Sant Maurici</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -97,6 +97,8 @@ Se pueden recorrer en coche, en bici o a pie, pero tienen sus normas (y un polí
 
 <p>🪺 Muy cerca, ya en La Rioja, tienes <a href="/blog/alfaro-que-ver.html">Alfaro</a>, con su enorme colonia de cigüeñas en la Colegiata.</p>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/olite-que-ver.html">qué ver en Olite</a>, <a href="/blog/tarazona-que-ver.html">qué ver en Tarazona</a> y <a href="/blog/sos-del-rey-catolico.html">Sos del Rey Católico</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

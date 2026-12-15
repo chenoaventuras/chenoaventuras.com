@@ -95,6 +95,8 @@ Te cuento qué ver, qué molinos se pueden visitar por dentro y cuándo ir para 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve al atardecer</b>: la luz dorada sobre los molinos es la foto que todos buscan.</li><li><b>Lleva algo de abrigo</b>: en lo alto del cerro siempre sopla el viento (por algo hay molinos).</li><li><b>Ven en la fiesta del azafrán</b>: a finales de octubre se ven los molinos funcionando.</li><li><b>Llévate algo dulce</b>: el mazapán de Consuegra (el obrador Peces lleva haciéndolo desde 1915) y un poco de azafrán.</li><li><b>Combínalo con Toledo o Tembleque</b>: si haces ruta por La Mancha.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/molinos-campo-de-criptana.html">Campo de Criptana</a>, <a href="/blog/tablas-de-daimiel.html">Tablas de Daimiel</a> y <a href="/blog/almonacid-de-toledo-castillo.html">Almonacid de Toledo</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

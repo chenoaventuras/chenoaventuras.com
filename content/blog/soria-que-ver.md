@@ -98,6 +98,8 @@ Una **ermita que se esconde en una cueva** sobre el río Duero, una plaza mayor 
 
 <p>🛡️ <strong>Cerca:</strong> A unos 8 km está <a href="/blog/numancia.html">Numancia</a>, la ciudad celtíbera que resistió a Roma veinte años: horario y precio en su post.</p>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/guia-soria.html">Soria</a>, <a href="/blog/calatanazor-que-ver.html">qué ver en Calatañazor</a> y <a href="/blog/la-muedra-campanario-hundido.html">La Muedra (embalse de la Cuerda del Pozo)</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

@@ -49,7 +49,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
-updated: 2026-10-31
+updated: 2026-12-15
 ---
 Un islote unido a la costa por un puente de piedra, un camino en zigzag de **241 escalones** y, arriba del todo, una pequeña ermita con una campana que todo el mundo toca tres veces. **San Juan de Gaztelugatxe** es uno de los paisajes más famosos de la costa vasca… y desde que salió en **Juego de Tronos**, más todavía.
 
@@ -93,6 +93,8 @@ La visita es gratis, pero hay días en los que **tienes que reservar**. Te cuent
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>La mejor foto es desde arriba, antes de empezar a bajar: ves el camino serpenteando hasta la ermita. Guárdate fuerzas para la vuelta, que la subida se nota.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira si necesitas reserva</b>: sin ella, los días de temporada alta no te dejarán pasar.</li><li><b>Calzado cómodo y algo de abrigo</b>: en el islote siempre sopla viento.</li><li><b>Ve temprano o al final de la tarde</b>: con menos gente y mejor luz.</li><li><b>Combínalo con Bermeo</b>: un pueblo marinero precioso a pocos kilómetros, y con Bakio para la playa.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/castillo-de-butron.html">Castillo de Butrón</a>, <a href="/blog/balmaseda-que-ver.html">qué ver en Balmaseda</a> y <a href="/blog/museo-guggenheim-bilbao.html">Museo Guggenheim Bilbao</a>.</p>
 
 <!--faq-->
 

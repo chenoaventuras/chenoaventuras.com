@@ -2,7 +2,7 @@
 title: 'Sa Calobra y el Torrent de Pareis: cómo llegar por la carretera más famosa de Mallorca'
 seoTitle: 'Sa Calobra (Mallorca): cómo llegar, aparcamiento y Torrent de Pareis'
 date: 2026-10-20T10:00:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Sa Calobra'
 lat: 39.8508
 lng: 2.8
@@ -75,6 +75,8 @@ Te cuento cómo llegar (en coche, en barco o a pie), dónde aparcar y qué esper
 <div class="guide__howto"><p><strong>En coche:</strong> desde la Ma-10, entre Pollença y Sóller, toma la <strong>MA-2141</strong>. Conduce despacio: hay curvas muy cerradas, autobuses, ciclistas y mucho tráfico. Aparca en el parking del final.</p><p><strong>En barco:</strong> desde Port de Sóller, con excursiones que ven la desembocadura, acantilados y cuevas marinas desde el mar.</p><p><strong>A pie:</strong> desde el aparcamiento, camino pavimentado de 5-10 minutos con dos túneles hasta la cala.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Sa+Calobra+Mallorca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Evita el mediodía</b>: la carretera y el parking se llenan de autobuses.</li><li><b>Lleva calzado cerrado</b>: las piedras de la playa resbalan y no hay arena.</li><li><b>Si te mareas</b>: mejor en barco que con tantas curvas.</li><li><b>Si vas al cañón</b>: consulta antes el tiempo y no entres con riesgo de lluvia.</li><li><b>Combínalo con Sóller</b>: y con el resto de la Sierra de Tramuntana.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/soller-que-ver.html">qué ver en Sóller</a>, <a href="/blog/valldemossa-que-ver.html">qué ver en Valldemossa</a> y <a href="/blog/palma-de-mallorca-que-ver.html">qué ver en Palma de Mallorca</a>.</p>
 
 <!--faq-->
 
