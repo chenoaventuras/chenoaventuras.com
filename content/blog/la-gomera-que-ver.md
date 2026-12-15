@@ -48,6 +48,11 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-la-gomera-chenoaventuras.pdf
 guiaTitulo: 'Guía La Gomera en PDF'
+relacionados:
+  - tenerife-que-ver
+  - el-hierro-que-ver
+  - que-hacer-en-la-palma
+  - pistas-de-hielo-navidad-2026
 ---
 Un bosque húmedo y lleno de musgo que parece sacado de un cuento, barrancos enormes, pueblos colgados en terrazas y un idioma silbado que se oye de un lado a otro del valle. **La Gomera** es la isla más verde y montañosa de Canarias.
 
@@ -94,10 +99,11 @@ Está a menos de una hora en ferry desde Tenerife, así que se puede ver incluso
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Gomera en 2 días</h2><ul><li><b>Día 1 · Norte</b>: San Sebastián, Hermigua, Agulo, Vallehermoso y los Chorros de Epina.</li><li><b>Día 2 · Centro y oeste</b>: Roque de Agando, ruta por Garajonay y tarde en Valle Gran Rey (barco a Los Órganos).</li><li><b>Si solo tienes un día</b>: Garajonay, Agando, Agulo y un mirador sobre Valle Gran Rey.</li><li><b>Mi consejo</b>: las carreteras tienen muchas curvas: calcula el doble de tiempo.</li></ul></div>
 
-<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <p class="guide__note">Información consultada en octubre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ARoque_de_Agando_04.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ARoque_Agando%2C_Parque_nacional_de_Garajonay%2C_La_Gomera%2C_Espa%C3%B1a%2C_2012-12-14%2C_DD_01.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALos_%C3%93rganos%2C_La_Gomera_XIV.jpg" target="_blank" rel="noopener">GerritR</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AHermigua_-_La_Gomera.jpg" target="_blank" rel="noopener">LG Nyqvist</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACamino_natural_de_las_costas_de_la_gomera3_258.jpg" target="_blank" rel="noopener">DivulgacionCCNN</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Bosque_Encantado,_Parque_nacional_de_Garajonay,_La_Gomera,_Espa%C3%B1a,_2012-12-14,_DD_19.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Valle_Gran_Rey_-_La_Gomera_01.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Agulo_-_La_Gomera_01.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Roque_Cano_-_La_Gomera_-_02.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:La_Playa_-_Valle_Gran_Rey_-_La_Gomera_01.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0).</p>

@@ -52,6 +52,11 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-fuerteventura-chenoaventuras.pdf
 guiaTitulo: 'Guía Fuerteventura en PDF'
+relacionados:
+  - lanzarote-que-ver
+  - playa-de-las-conchas-la-graciosa
+  - navidad-en-las-palmas-de-gran-canaria
+  - pistas-de-hielo-navidad-2026
 ---
 Playas de kilómetros sin edificios, lagunas turquesa que aparecen con la marea, dunas blancas y montañas peladas de colores ocres. **Fuerteventura** es la isla de las playas: tiene más de 150 y algunas de las más salvajes de Europa.
 
@@ -101,10 +106,11 @@ Es **Reserva de la Biosfera** y se recorre de norte a sur en unas dos horas de c
 
 <p>🕳️ <strong>No te pierdas:</strong> las <a href="/blog/cuevas-de-ajuy.html">cuevas de Ajuy</a>, con las rocas más antiguas de Canarias.</p>
 
-<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <p class="guide__note">Información consultada en octubre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ALuftbild_Playa_de_Sotavento%2C_Lagune_-_51512711614.jpg" target="_blank" rel="noopener">dirkvorderstrasse</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3AThe_North_Atlantic_Ocean_at_Playa_de_Cofete_on_Fuerteventura%2C_Canary_Islands.jpg" target="_blank" rel="noopener">dronepicr</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACaleta_Negra._Cuevas_de_Ajuy.jpg" target="_blank" rel="noopener">Rudolphu</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACuevas_de_Ajuy_2016_06.jpg" target="_blank" rel="noopener">Bengt Nyman</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABetancuria_%28Fuerteventura%2C_Spain%29%2C_Iglesia_de_Santa_Mar%C3%ADa_--_2025_--_7185.jpg" target="_blank" rel="noopener">Dietmar Rabich</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABeim_Leuchtturm_%28Faro_de_la_Entallada%29_11.jpg" target="_blank" rel="noopener">JensKunstfreund</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACalder%C3%B3n_Hondo%2C_Fuerteventura_2023-09-09-8.jpg" target="_blank" rel="noopener">Alexey Komarov</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AFuerteventura-Mirador_Morro_Velosa-14-2015-gje.jpg" target="_blank" rel="noopener">Gerd Eichmann</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AFaro_de_Punta_Jand%C3%ADa_-_02.jpg" target="_blank" rel="noopener">H. Zell</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Luftbild_Playa_de_Sotavento,_Lagune_-_51511166127.jpg" target="_blank" rel="noopener">dirkvorderstrasse</a> (CC BY 2.0).</p>

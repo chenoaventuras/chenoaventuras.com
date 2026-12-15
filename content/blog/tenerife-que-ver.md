@@ -54,6 +54,11 @@ comer:
     d: "C. Adelantado, 16 (La Laguna)"
 comerFecha: "octubre de 2026"
 updated: 2026-12-15
+relacionados:
+  - navidad-en-santa-cruz-de-tenerife
+  - la-gomera-que-ver
+  - gran-canaria-que-ver
+  - pistas-de-hielo-navidad-2026
 ---
 El pico más alto de España, acantilados que caen cientos de metros al mar, bosques de laurisilva envueltos en niebla, pueblos coloniales Patrimonio de la Humanidad y playas de arena negra. **Tenerife** es la isla más grande de Canarias y la que más contrastes tiene.
 
@@ -105,10 +110,11 @@ El **norte** es verde y fresco; el **sur**, seco y soleado. Te dejo mis impresci
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Tenerife en 4 días</h2><ul><li><b>Día 1 · Teide</b>: Teleférico o ruta por la mañana, Roques de García y atardecer en el Mirador de Chipeque.</li><li><b>Día 2 · Noreste</b>: La Laguna, Anaga y atardecer en la Playa de Benijo.</li><li><b>Día 3 · Norte y oeste</b>: La Orotava, Puerto de la Cruz, el Drago de Icod, Garachico y Masca.</li><li><b>Día 4 · Sur</b>: Los Gigantes en barco y tarde en Siam Park (o el Barranco del Infierno con reserva), y Candelaria y Güímar de vuelta.</li></ul></div>
 
-<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <p class="guide__note">Información consultada en octubre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ALos_Gigantes%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-16%2C_DD_10.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AAcantilados_de_Los_Gigantes_2024-02.jpg" target="_blank" rel="noopener">Tuxyso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACasa_de_los_Balcones_%28La_Orotava%29_%28Tenerife%29_01.jpg" target="_blank" rel="noopener">Axel Cotón Gutiérrez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AA0455_Tenerife%2C_Siam_Park_aerial_view.jpg" target="_blank" rel="noopener">Wouter Hagens</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_la_Candelaria,_Candelaria,_Tenerife,_Espa%C3%B1a,_2012-12-12,_DD_01.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0).</p>

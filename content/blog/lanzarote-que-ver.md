@@ -49,6 +49,11 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
+relacionados:
+  - playa-de-las-conchas-la-graciosa
+  - fuerteventura-que-ver
+  - navidad-en-las-palmas-de-gran-canaria
+  - pistas-de-hielo-navidad-2026
 ---
 Paisajes de lava negra, cráteres rojos, viñedos plantados en hoyos de ceniza y casas blancas con puertas verdes. **Lanzarote** parece otro planeta, y gran parte de su encanto se lo debe a **César Manrique**, el artista que convirtió la isla en una obra de arte y consiguió que no se llenara de rascacielos.
 
@@ -100,10 +105,11 @@ Es **Reserva de la Biosfera** y se recorre fácil en coche. Te dejo los 13 sitio
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Lanzarote en 3 días</h2><ul><li><b>Día 1 · Sur</b>: Timanfaya por la mañana, El Golfo, Los Hervideros y Salinas de Janubio, y atardecer en Papagayo.</li><li><b>Día 2 · Centro</b>: La Geria con parada en una bodega, Fundación César Manrique, Teguise y cena en Arrecife.</li><li><b>Día 3 · Norte</b>: Jardín de Cactus, Jameos del Agua, Cueva de los Verdes y Mirador del Río. Si tienes otro día, ferry a La Graciosa.</li><li><b>Mi consejo</b>: compra el bono de los centros turísticos si vas a ver tres o más.</li></ul></div>
 
-<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <p class="guide__note">Información consultada en octubre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ALanzarote_1_Luc_Viatour.jpg" target="_blank" rel="noopener">Lviatour</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3APlaya_de_Famara_on_Lanzarote%2C_June_2013_%282%29.jpg" target="_blank" rel="noopener">Chmee2</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATaro_Tahiche_2002.JPG" target="_blank" rel="noopener">wollex</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AJard%C3%ADn_de_Cactus_-_Guatiza_-_Lanzarote_-_J19.jpg" target="_blank" rel="noopener">Luis Miguel Bugallo Sánchez (Lmbuga)</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASalinas_de_Janubio_at_Lanzarote.jpg" target="_blank" rel="noopener">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AAt_Lanzarote_2022_044.jpg" target="_blank" rel="noopener">Photograph by Mike Peel (www.mikepeel.net).</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALa_Geria%2C_Lanzarote%2C_Canary_Islands.jpg" target="_blank" rel="noopener">Tamara Kulikova</a> (CC BY-SA 4.0).</p>

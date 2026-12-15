@@ -54,6 +54,11 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
+relacionados:
+  - navidad-en-las-palmas-de-gran-canaria
+  - navidad-en-santa-cruz-de-tenerife
+  - tenerife-que-ver
+  - pistas-de-hielo-navidad-2026
 ---
 Dunas de desierto, bosques de pinos, barrancos de palmeras, pueblos con casas cueva y una capital con playa urbana. A **Gran Canaria** la llaman el **continente en miniatura** porque en pocos kilómetros cambia de paisaje y hasta de clima.
 
@@ -109,10 +114,11 @@ Casi la mitad de la isla es **Reserva de la Biosfera**. Te dejo mis 17 imprescin
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Gran Canaria en 4 días</h2><ul><li><b>Día 1 · Las Palmas y Arucas</b>: Vegueta por la mañana, Las Canteras y, de tarde, <a href="/blog/arucas.html">Arucas</a>.</li><li><b>Día 2 · Norte</b>: Caldera de Bandama, Teror, el <a href="/blog/faro-de-sardina.html">Faro de Sardina</a> al atardecer y las <a href="/blog/piscinas-naturales-agaete.html">piscinas de Agaete</a>.</li><li><b>Día 3 · Cumbres y este</b>: Roque Nublo temprano, Tejeda, el Bentayga y Artenara; de camino al sur, el <a href="/blog/barranco-de-las-vacas.html">Barranco de las Vacas</a> y <a href="/blog/guayadeque.html">Guayadeque</a>.</li><li><b>Día 4 · Sur</b>: Barranco de Fataga, Dunas de Maspalomas, <a href="/blog/patalavaca.html">Patalavaca</a>, <a href="/blog/azulejos-de-veneguera.html">Los Azulejos de Veneguera</a> y atardecer en <a href="/blog/puerto-de-mogan.html">Puerto de Mogán</a>.</li></ul></div>
 
-<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <p class="guide__note">Información consultada en octubre de 2026. Fotos propias en Arucas, el Faro de Sardina, los barrancos de las Vacas y Guayadeque, y Patalavaca. Fotos de Wikimedia Commons (los créditos de Los Azulejos de Veneguera, en su artículo): <a href="https://commons.wikimedia.org/wiki/File%3ARoque_Bentayga_-_Cruz_de_Tejeda_-_Parque_Rural_del_Nublo_-_Gran_Canaria.jpg" target="_blank" rel="noopener">Rvr</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AVegueta_2016_10.jpg" target="_blank" rel="noopener">Bengt Nyman</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APlaya_de_las_Canteras%2C_Las_Palmas_de_Gran_Canaria_-_51605256627.jpg" target="_blank" rel="noopener">Nicolas Vigier</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3AAyuntamiento_-_Teror_-_Gran_Canaria.jpg" target="_blank" rel="noopener">H. Zell</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ARoque_Bentayga%2C_almond_flowers%2C_Gran_Canaria.jpg" target="_blank" rel="noopener">Gerda Arendt</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Bandama_Caldera,_Gran_Canaria,_May_2018.jpg" target="_blank" rel="noopener">Martin Falbisoner</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Barranco_de_Fataga_02.jpg" target="_blank" rel="noopener">H. Zell</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Cave_houses_-_Artenara_-_01.jpg" target="_blank" rel="noopener">H. Zell</a> (CC BY-SA 3.0).</p>

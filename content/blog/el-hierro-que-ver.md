@@ -45,6 +45,11 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-el-hierro-chenoaventuras.pdf
 guiaTitulo: 'Guía El Hierro en PDF'
+relacionados:
+  - la-gomera-que-ver
+  - que-hacer-en-la-palma
+  - tenerife-que-ver
+  - pistas-de-hielo-navidad-2026
 ---
 Sin grandes hoteles, sin colas y con paisajes que parecen de otro planeta. **El Hierro** es la isla más pequeña y occidental de Canarias, y durante siglos fue el **fin del mundo conocido**: por aquí pasaba el meridiano cero.
 
@@ -92,10 +97,11 @@ Es **Reserva de la Biosfera** y uno de los mejores sitios de Europa para bucear.
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>El Hierro en 3 días</h2><ul><li><b>Día 1 · Norte</b>: Valverde, Árbol Garoé, Mirador de la Peña y baño en Charco Manso.</li><li><b>Día 2 · El Golfo y oeste</b>: Frontera, Charco Azul, El Sabinar al atardecer y el Faro de Orchilla.</li><li><b>Día 3 · Sur</b>: La Restinga (buceo o snorkel), Tacorón y el Mirador de Isora con el Roque de la Bonanza.</li><li><b>Mi consejo</b>: lleva siempre una chaqueta: en las zonas altas hay niebla y fresco.</li></ul></div>
 
-<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
 <p class="guide__note">Información consultada en octubre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ARoque_de_la_Bonanza_-_WLE_Spain_2015.jpg" target="_blank" rel="noopener">Victor R. Ruiz from Arinaga, Canary Islands, Spain</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3AEl_Hierro_Sabinar.JPG" target="_blank" rel="noopener">Eckhard Pecher</a> (CC BY 2.5) · <a href="https://commons.wikimedia.org/wiki/File%3ACharco_Azul_El_Hierro.jpg" target="_blank" rel="noopener">Areuland</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMirador_de_la_Pe%C3%B1a.jpg" target="_blank" rel="noopener">Casacanarias</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AFaroDeOrchilla_01.jpg" target="_blank" rel="noopener">Hans Bezard</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALa_Restinga_El_Hierro_2010.jpg" target="_blank" rel="noopener">Tbachner</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACharco_Manso%2C_El_Hierro.jpg" target="_blank" rel="noopener">Tanrod</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3A%C3%81rbol_Garo%C3%A9.JPG" target="_blank" rel="noopener">Alzur000</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3AView_from_Tanganasoga_volcano_into_the_Golfo_Valley_%28El_Hierro%29.jpg" target="_blank" rel="noopener">Erik del Toro Streb</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMirador_de_Isora%2C_2018.jpg" target="_blank" rel="noopener">Icodense</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATacor%C3%B3n_foto_principal.jpg" target="_blank" rel="noopener">DRONE_ANDO13</a> (CC BY-SA 4.0).</p>
