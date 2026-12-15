@@ -100,6 +100,8 @@ Así es la **Estación Internacional de Canfranc** en mi vídeo 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Haz la visita guiada</b> — si quieres ver los interiores: se reserva en la web del Ayuntamiento.</li><li><b>Busca los detalles</b> — las ventanas, la marquesina y las vías antiguas tienen mucha historia.</li><li><b>Combínala con Jaca</b> — está a solo 15-20 minutos.</li><li><b>Ven en tren</b> — llegar en tren a la estación más bonita de España tiene su encanto 🚂</li></ul><p>Si te gustan las historias de espías, lee sobre el contrabando de oro de la Segunda Guerra Mundial antes de ir: la visita cambia por completo 🕵️</p></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/ibon-de-anayet.html">Valle de Tena</a>, <a href="/blog/raquetas-de-nieve-pirineo.html">Raquetas de nieve en el Pirineo aragonés</a> y <a href="/blog/cascada-del-sorrosal-broto.html">Broto</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te vas al Pirineo?</h2><p>En mi guía completa tienes los pueblos, rutas, cascadas e ibones del Pirineo Aragonés, zona por zona.</p><a class="btn guide__btn" href="/blog/pirineo-aragones-que-ver.html">Ver la guía del Pirineo</a><a class="btn btn--ghost guide__dl guide__dl--cta" href="#guia-gratis">📱 Recibir la guía PDF</a><p class="guide__follow">Y si te gustan estos planes, sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>.</p></div>

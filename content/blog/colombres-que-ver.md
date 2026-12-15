@@ -88,6 +88,8 @@ Te cuento qué ver y cómo organizar la visita 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Colombres en medio día</h2><ul><li><b>Mañana</b>: Museo de la Emigración.</li><li><b>Mediodía</b>: Comida asturiana.</li><li><b>Tarde</b>: Cueva del Pindal o Llanes.</li><li><b>Consejo</b>: Confirma horarios del museo.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/playa-de-gulpiyuri.html">Playa de Gulpiyuri</a>, <a href="/blog/desfiladero-de-la-hermida.html">La Hermida</a> y <a href="/blog/sotres-que-ver.html">qué ver en Sotres</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/lagos-de-covadonga.html">Lagos de Covadonga</a> y <a href="/blog/mirador-del-fitu.html">Mirador del Fitu</a>.</div>

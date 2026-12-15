@@ -119,6 +119,8 @@ Además, en temporada alta **hay que reservar**. Te explico cómo organizar la v
 
 <p>📍 <strong>Cerca:</strong> A unos 54 km, siguiendo la costa hacia el oeste, está <a href="/blog/viveiro-que-ver.html">Viveiro</a>, con su Porta de Carlos V y la ría.</p>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/ribadeo-que-ver.html">qué ver en Ribadeo</a>, <a href="/blog/mondonedo-que-ver.html">qué ver en Mondoñedo</a> y <a href="/blog/taramundi-que-ver.html">qué ver en Taramundi</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

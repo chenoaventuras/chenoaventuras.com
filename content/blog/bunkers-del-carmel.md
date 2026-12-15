@@ -92,6 +92,8 @@ Pero no son búnkeres, y tienen horario. Te lo cuento 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el horario</b>: cambia entre verano e invierno y cierran antes de que anochezca.</li><li><b>Lleva agua</b>: arriba no hay bares y la subida tiene cuesta.</li><li><b>Respeta a los vecinos</b>: es un barrio residencial: sin música ni gritos.</li><li><b>Combínalo con el Park Güell</b>: está muy cerca, al otro lado del barrio.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/montserrat.html">Montserrat</a>, <a href="/blog/la-pedrera-casa-mila.html">La Pedrera - Casa Milà</a> y <a href="/blog/park-guell.html">Park Güell</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

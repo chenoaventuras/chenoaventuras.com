@@ -99,6 +99,8 @@ Te cuento qué ver, su historia y qué hacer alrededor 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cangas de Onís en medio día</h2><ul><li><b>Mañana</b>: Puente, capilla de la Santa Cruz y centro.</li><li><b>Mediodía</b>: Comida asturiana en la villa.</li><li><b>Tarde</b>: Covadonga y los lagos si el tráfico lo permite.</li><li><b>Dónde dormir</b>: Cangas es buena base para los Picos y para la costa de Ribadesella y Llanes.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/la-cuevona-cuevas-del-agua.html">La Cuevona</a>, <a href="/blog/riano.html">Riaño</a> y <a href="/blog/lastres-que-ver.html">qué ver en Lastres</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/laboral-ciudad-de-la-cultura.html">Laboral Ciudad de la Cultura en Gijón</a> y <a href="/blog/lagos-de-covadonga.html">Lagos de Covadonga</a>.</div>

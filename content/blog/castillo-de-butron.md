@@ -58,7 +58,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 Torres con almenas, un puente sobre el agua y un bosque centenario a su alrededor: el **Castillo de Butrón** parece sacado de un cuento, pero es **el único castillo romántico de Euskadi**. Tiene más de **siete siglos de historia**, estuvo abandonado, se convirtió en restaurante, en sede de estudios de cine y en escenario de películas, y hoy es una propiedad privada en obras. Te cuento su historia, qué se puede ver ahora, cómo llegar y qué hacer por la zona 👇
 
@@ -116,6 +116,8 @@ Torres con almenas, un puente sobre el agua y un bosque centenario a su alrededo
 </ul><p>Distancias aproximadas por carretera.</p><p><strong>En coche:</strong> desde Bilbao, por la carretera hacia Mungia y luego hacia Gatika (unos 20-30 minutos). Hay un pequeño aparcamiento a unos 100 metros del castillo, junto a la BI-2120.</p><p><strong>En autobús:</strong> el Bizkaibus A3225 (Bilbao–Laukiz–Mungia) sale de la plaza Moyúa cada hora (a menos cuarto). Hay que bajar en la parada Butroe, a unos cinco minutos andando. Confirma horarios en Bizkaibus.</p><p><strong>Junto al acceso</strong> hay un pequeño bar con mesas al aire libre, a orillas del río Butrón.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Castillo+de+Butrón" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>No saltes vallas</b>: es propiedad privada y está en obras.</li><li><b>Ve con luz de tarde</b>: el sol entre los árboles le da un aire mágico.</li><li><b>Combínalo con la costa</b>: Bakio y <a href='/blog/san-juan-de-gaztelugatxe.html'>San Juan de Gaztelugatxe</a> están a 20-30 minutos.</li><li><b>O con el Puente de Vizcaya</b>: a media hora, en Getxo y Portugalete: <a href='/blog/puente-de-vizcaya.html'>Puente de Vizcaya</a>.</li><li><b>Calzado cómodo</b>: el paseo por el parque es llano pero puede haber barro en otoño.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/balmaseda-que-ver.html">qué ver en Balmaseda</a>, <a href="/blog/museo-guggenheim-bilbao.html">Museo Guggenheim Bilbao</a> y <a href="/blog/bosque-de-oma.html">Bosque de Oma</a>.</p>
 
 <!--faq-->
 

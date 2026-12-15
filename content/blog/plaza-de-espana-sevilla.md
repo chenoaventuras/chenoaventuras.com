@@ -58,7 +58,7 @@ comer:
 comerFecha: "octubre de 2026"
 guia: /assets/guias/guia-sevilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Sevilla en PDF'
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 Hay sitios que salen en todas las fotos de Sevilla, y la **Plaza de España** es el número uno. Un semicírculo enorme de ladrillo y azulejo, con torres, puentes, un canal donde puedes remar en barca… y tanto aire de palacio de cuento que **hasta Star Wars la eligió para rodar**.
 
@@ -102,6 +102,8 @@ Te cuento sus curiosidades, qué no te puedes perder y lo que tienes que saber a
 <div class="guide__howto"><p>Está junto al <strong>Parque de María Luisa</strong>, a unos 15-20 minutos andando desde la Catedral. También puedes llegar en <strong>metro</strong> (parada Prado de San Sebastián) o en el <strong>tranvía</strong> hasta Prado.</p><p>Lo ideal es combinarla con un paseo por el parque de María Luisa, que está justo al lado.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Plaza+de+España+Sevilla" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Ve a primera hora o al atardecer</b>: con menos gente y una luz preciosa sobre el ladrillo.</li><li><b>Sube a la galería superior</b>: desde los balcones tienes la mejor vista de toda la plaza.</li><li><b>Busca tu provincia</b>: y hazte la foto en su banco.</li><li><b>Evita las horas centrales en verano</b>: en julio y agosto el calor en la plaza es muy fuerte.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/sevilla-que-ver.html">qué ver en Sevilla</a>, <a href="/blog/setas-de-sevilla.html">Setas de Sevilla</a> y <a href="/blog/catedral-de-sevilla.html">Catedral de Sevilla</a>.</p>
 
 <!--faq-->
 

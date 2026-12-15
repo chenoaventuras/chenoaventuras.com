@@ -3,7 +3,7 @@ title: 'Qué ver en Mahón (Maó): el gran puerto natural de Menorca, su herenci
 seoTitle: 'Qué ver en Mahón (Menorca): puerto, ginebra y fortalezas'
 seoDescription: 'Qué ver en Mahón y alrededores (Menorca): el paseo en barco por el puerto, la Illa del Rei, La Mola, Santa María, la ginebra Xoriguer, Es Castell y calas.'
 date: 2026-10-12T13:00:00.000Z
-updated: 2026-12-07
+updated: 2026-12-15
 lugar: 'Mahón'
 provincia: Islas Baleares
 lat: 39.8885
@@ -103,6 +103,8 @@ Te cuento qué ver, cómo recorrer el puerto, la herencia británica que se nota
 <p>Si quieres conocer el otro extremo de la isla, te cuento <a href="/blog/ciutadella-que-ver.html">qué ver en Ciutadella</a>, y las mejores playas en <a href="/blog/menorca-calas.html">qué ver en Menorca</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz el paseo en barco</b>: el puerto se entiende desde el agua.</li><li><b>Madruga en Es Castell</b>: ver el primer amanecer de España merece el despertador.</li><li><b>Prueba la ginebra en Xoriguer</b>: y llévate una botella con forma de garrafa.</li><li><b>Sube por la Costa de ses Voltes</b> al atardecer: las vistas del puerto son preciosas.</li><li><b>Combina con los talayots</b>: Talatí está a 5 minutos.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/binibeca-vell-que-ver.html">qué ver en Binibeca Vell</a>, <a href="/blog/favaritx-albufera-des-grau.html">Favàritx (Menorca)</a> y <a href="/blog/cala-macarella.html">Cala Macarella</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

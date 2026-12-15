@@ -3,7 +3,7 @@ title: 'Riaño: los «fiordos leoneses» y los pueblos que se tragó el embalse'
 seoTitle: 'Qué ver en Riaño: fiordos leoneses, miradores y pueblos inundados'
 seoDescription: 'Qué ver en Riaño (León), los «fiordos leoneses»: el embalse entre picos de la Montaña de Riaño, los miradores de Las Hazas y Valcayo, las iglesias trasladadas piedra a piedra y la historia de los 9 pueblos inundados en 1987.'
 date: 2026-11-19T11:00:00.000Z
-updated: 2026-12-07
+updated: 2026-12-15
 lugar: 'Riaño'
 provincia: 'León'
 lat: 42.9773
@@ -79,6 +79,8 @@ Te cuento qué ver, dónde están los mejores miradores y lo que pasó con los p
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve al amanecer o al atardecer</b>: la luz sobre el agua es lo mejor.</li><li><b>Mira el nivel del embalse</b> antes de ir: lleno es mucho más bonito.</li><li><b>Para en los apartaderos</b>, nunca en mitad de los puentes.</li><li><b>Lleva abrigo</b>: incluso en verano refresca al caer la tarde.</li></ul></div>
 
 <!--actividades-->
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/cangas-de-onis-que-ver.html">qué ver en Cangas de Onís</a>, <a href="/blog/sotres-que-ver.html">qué ver en Sotres</a> y <a href="/blog/lagos-de-covadonga.html">Lagos de Covadonga</a>.</p>
 
 <!--faq-->
 

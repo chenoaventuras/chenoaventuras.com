@@ -2,7 +2,7 @@
 title: 'Cañón del Sil: catamarán, miradores y viñedos imposibles en la Ribeira Sacra'
 seoTitle: 'Cañón del Sil: catamarán, miradores y qué ver en la Ribeira Sacra'
 date: 2026-10-10T08:00:00.000Z
-updated: 2026-12-08
+updated: 2026-12-15
 lugar: 'Cañón del Sil'
 lat: 42.406
 lng: -7.665
@@ -118,6 +118,8 @@ La mejor forma de verlo es desde dos sitios: **desde el río, en catamarán**, y
 <p>📍 <strong>Cerca:</strong> a unos 18 km está Ourense. Te cuento todo lo que ver en mi <a href="/blog/ourense-que-ver.html">guía de Ourense</a>.</p>
 
 <p>📍 <strong>Cerca:</strong> A unos 44 km de Parada de Sil está <a href="/blog/monforte-de-lemos-que-ver.html">Monforte de Lemos</a>, la capital de la Ribeira Sacra, con dos cuadros de El Greco.</p>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/allariz-que-ver.html">qué ver en Allariz</a>, <a href="/blog/castro-caldelas-que-ver.html">qué ver en Castro Caldelas</a> y <a href="/blog/portomarin.html">Portomarín</a>.</p>
 
 <!--faq-->
 

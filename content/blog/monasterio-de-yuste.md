@@ -95,6 +95,8 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ruta del Emperador</b>: sendero que sigue el camino que hizo Carlos V desde Tornavacas hasta Jarandilla.</li><li><b>Gargantas de La Vera</b>: pozas naturales para bañarse en verano.</li><li><b>Pimentón</b>: La Vera es la tierra del pimentón: llévate una lata.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/hervas-que-ver.html">qué ver en Hervás</a>, <a href="/blog/los-pilones-jerte.html">Los Pilones</a> y <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

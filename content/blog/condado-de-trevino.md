@@ -106,6 +106,8 @@ Te cuento por qué pasa esto y qué ver allí 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el mapa</b>: es curioso ver cómo los carteles cambian de Álava a Burgos y viceversa.</li><li><b>Sube al cerro</b>: la mejor forma de entender el enclave.</li><li><b>Visita Ochate</b>: si te gustan los misterios.</li><li><b>Come en Vitoria</b>: o en La Puebla de Arganzón, junto al río Zadorra.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/elciego-que-ver.html">qué ver en Elciego</a>, <a href="/blog/vitoria-gasteiz-que-ver.html">qué ver en Vitoria-Gasteiz</a> y <a href="/blog/laguardia-que-ver.html">qué ver en Laguardia</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/merindades-burgos-que-ver.html">Las Merindades de Burgos</a>.</div>

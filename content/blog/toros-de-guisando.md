@@ -3,7 +3,7 @@ title: 'Toros de Guisando: los verracos de piedra donde Isabel la Católica se c
 seoTitle: 'Toros de Guisando (Ávila): qué son, historia y cómo llegar'
 seoDescription: 'Los Toros de Guisando son cuatro verracos de granito en El Tiemblo (Ávila), de época vetona. Entrada de 2 € (gratis algunos días), abre de viernes a domingo y festivos. En 1468 Enrique IV reconoció aquí a Isabel como heredera.'
 date: 2026-11-20T12:00:00.000Z
-updated: 2026-12-11
+updated: 2026-12-15
 lugar: 'El Tiemblo'
 provincia: 'Ávila'
 lat: 40.3545
@@ -77,6 +77,8 @@ Te cuento qué ver 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Hazlo de camino</b> a Gredos o al Valle del Tiétar.</li><li><b>Busca los otoños</b> los castañares de El Tiemblo están muy cerca.</li><li><b>Lee la historia antes</b> así la visita gana mucho.</li></ul></div>
 
 <!--actividades-->
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>, <a href="/blog/illan-de-vacas.html">Illán de Vacas</a> y <a href="/blog/fresnedillas-apolo-11.html">Fresnedillas de la Oliva</a>.</p>
 
 <!--faq-->
 

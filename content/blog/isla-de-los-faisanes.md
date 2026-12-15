@@ -112,6 +112,8 @@ Y aquí se firmó la paz entre España y Francia en 1659. Te lo cuento 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el calendario</b>: si vas de febrero a julio, estás mirando una isla española; de agosto a enero, francesa.</li><li><b>Pregunta por visitas guiadas</b>: las oficinas de turismo de Irun y Hendaya las anuncian alguna vez.</li><li><b>Combínalo con <a href="/blog/hondarribia-que-ver.html">Hondarribia</a></b>: uno de los pueblos más bonitos de Gipuzkoa.</li><li><b>Cruza a Francia</b>: Hendaya y su playa están al otro lado del puente.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/guia-monte-igueldo.html">Monte Igueldo</a>, <a href="/blog/pasaia-que-ver.html">qué ver en Pasaia</a> y <a href="/blog/cuevas-de-zugarramurdi.html">Zugarramurdi</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

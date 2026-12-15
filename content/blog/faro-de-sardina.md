@@ -77,6 +77,8 @@ Te cuento cómo llegar y qué esperar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve al atardecer</b>: y lleva una chaqueta ligera: en el cabo sopla viento.</li><li><b>Calzado cómodo</b>: la costa es de roca volcánica.</li><li><b>Cuidado con el mar</b>: con oleaje no te acerques a los bordes.</li><li><b>Combínalo con Gáldar</b>: su centro histórico y la Cueva Pintada están a pocos kilómetros.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/gran-canaria-que-ver.html">qué ver en Gran Canaria</a>, <a href="/blog/puerto-de-mogan.html">Puerto de Mogán</a> y <a href="/blog/roque-nublo.html">Roque Nublo</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

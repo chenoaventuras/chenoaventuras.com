@@ -3,7 +3,7 @@ title: 'Cueva del Tesoro (Málaga): la cueva que se formó bajo el mar'
 seoTitle: 'Cueva del Tesoro: entradas, horario y la leyenda del tesoro'
 seoDescription: 'Cueva del Tesoro en Rincón de la Victoria (Málaga): una de las tres cuevas de origen marino conocidas en el mundo. Precio (6 €), horario, reserva obligatoria y la leyenda del tesoro almorávide.'
 date: 2026-11-11T13:00:00.000Z
-updated: 2026-12-07
+updated: 2026-12-15
 lugar: 'Cueva del Tesoro'
 provincia: 'Málaga'
 lat: 36.7198
@@ -86,6 +86,8 @@ Está en **Rincón de la Victoria**, a 15 minutos de Málaga. Te cuento cómo es
 <p>Combínala en el mismo día con <a href="/blog/malaga-que-ver.html">Málaga</a> y su <a href="/blog/alcazaba-de-malaga.html">Alcazaba</a>, o sigue por la costa hacia <a href="/blog/frigiliana-que-ver.html">Frigiliana</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva antes</b>: sin reserva no entras.</li><li><b>Auriculares</b>: la audioguía va en tu móvil.</li><li><b>Calzado cerrado</b>: hay escaleras y el suelo puede estar húmedo.</li><li><b>Ve entre semana a primera hora</b>: es gratis si reservas esa franja.</li><li><b>Mira hacia arriba</b>: las formas del techo son las más raras.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/castillo-de-colomares.html">Castillo de Colomares</a>, <a href="/blog/cueva-de-nerja.html">Cueva de Nerja</a> y <a href="/blog/torcal-de-antequera.html">Torcal de Antequera</a>.</p>
 
 <!--faq-->
 

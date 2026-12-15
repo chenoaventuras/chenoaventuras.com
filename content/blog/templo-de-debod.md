@@ -58,7 +58,7 @@ comer:
     t: "Restaurante italiano"
     d: "C. del Espíritu Santo, 16"
 comerFecha: "octubre de 2026"
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 Tiene más de **2.000 años**, viene de las orillas del **Nilo** y está en pleno centro de **Madrid**. El **Templo de Debod** es un templo egipcio auténtico, piedra a piedra, y su atardecer es uno de los más famosos de la ciudad.
 
@@ -106,6 +106,8 @@ Te cuento su historia y cómo visitarlo (también por dentro) 👇
 <div class="guide__howto"><p>En <strong>metro</strong>, paradas Plaza de España o Ventura Rodríguez, a 5 minutos andando. Muchas líneas de autobús paran en Plaza de España y en la calle Ferraz.</p><p>En coche, mejor aparcar en un parking público de la zona: en superficie es zona SER.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Templo%20de%20Debod%2C%20Madrid" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Entra por la mañana</b>: el interior tiene aforo muy pequeño y por la tarde se hacen colas.</li><li><b>Ojo con los lunes</b>: el interior cierra los lunes (el exterior está siempre abierto).</li><li><b>Atardecer</b>: llega con tiempo para coger sitio en el mirador.</li><li><b>Combínalo</b>: con el Palacio Real, los jardines de Sabatini y el teleférico.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/palacio-real-de-madrid.html">Palacio Real de Madrid</a>, <a href="/blog/torre-de-cristal-madrid.html">Torre de Cristal</a> y <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>.</p>
 
 <!--faq-->
 

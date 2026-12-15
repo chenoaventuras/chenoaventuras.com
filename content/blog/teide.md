@@ -108,6 +108,8 @@ Pero llegar al cráter no es tan simple como coger el teleférico: hace falta un
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva con semanas de antelación</b>: tanto el permiso al pico como el teleférico se agotan.</li><li><b>Sube sin prisas</b>: a más de 3.500 metros falta el aire: camina despacio y bebe agua.</li><li><b>Abrigo aunque sea verano</b>: arriba puede hacer frío y viento, y en invierno hay nieve.</li><li><b>Para en los Roques de García</b>: el mirador más famoso del parque, con el Teide detrás.</li><li><b>Si tienes problemas de corazón o respiratorios</b>: consulta antes: la altura no perdona.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/tenerife-que-ver.html">qué ver en Tenerife</a>, <a href="/blog/piramides-de-guimar.html">Pirámides de Güímar</a> y <a href="/blog/lago-martianez-puerto-de-la-cruz.html">Lago Martiánez</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

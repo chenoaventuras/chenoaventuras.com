@@ -86,6 +86,8 @@ Las plazas vuelan, así que te cuento cómo conseguir entradas 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Compra la entrada con tiempo</b>: el aforo es limitado y en verano y puentes se agota.</li><li><b>Llega pronto</b>: los grupos salen a hora fija.</li><li><b>Calzado cómodo</b>: se camina por galerías de mina.</li><li><b>Combínalo con la playa</b>: San Juan de los Terreros y sus calas están a 10 minutos.</li></ul></div>
 
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/mojacar-que-ver.html">qué ver en Mojácar</a> y <a href="/blog/palomares-bombas.html">Palomares</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

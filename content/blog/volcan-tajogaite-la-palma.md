@@ -2,7 +2,7 @@
 title: 'Volcán Tajogaite: la tierra más nueva de España'
 seoTitle: 'Visitar el volcán Tajogaite: por libre, miradores y ruta'
 seoDescription: 'Cómo visitar el volcán Tajogaite de La Palma: qué miradores puedes ver por libre, la ruta guiada al cono desde Llano del Jable, precio y qué llevar.'
-updated: 2026-10-31
+updated: 2026-12-15
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Volcán Tajogaite, La Palma'
 lat: 28.6128
@@ -131,6 +131,8 @@ Te cuento qué pasó, cómo está ahora y cómo verlo con respeto 👇
 <div class="guide__howto"><p>Desde <strong>Santa Cruz de La Palma</strong> o el aeropuerto hay unos <strong>40 minutos</strong> en coche hasta El Paso por la LP-3 (el túnel de la cumbre). La guagua <strong>línea 300</strong> une Santa Cruz con El Paso y Los Llanos.</p><p>Para los miradores lo más práctico es el coche. Para la ruta guiada, la empresa te dará el punto de encuentro.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Volc%C3%A1n%20Tajogaite%2C%20El%20Paso%2C%20La%20Palma" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Ver en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve con guía</b>: te contarán la erupción en primera persona.</li><li><b>Apoya lo local</b>: comer y dormir en la zona ayuda a su recuperación.</li><li><b>Cielo de estrellas</b>: La Palma es uno de los mejores cielos del mundo para ver estrellas.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/roque-de-los-muchachos.html">Roque de los Muchachos (La Palma)</a>, <a href="/blog/que-hacer-en-la-palma.html">qué ver en La Palma</a> y <a href="/blog/charco-azul-la-palma.html">Charco Azul (La Palma)</a>.</p>
 
 <!--faq-->
 

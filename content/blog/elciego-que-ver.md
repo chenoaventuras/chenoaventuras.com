@@ -43,7 +43,7 @@ faq:
     a: "Laguardia, el Valle Salado de Añana y Vitoria-Gasteiz."
 guia: /assets/guias/guia-alava-chenoaventuras.pdf
 guiaTitulo: 'Guía Álava en PDF'
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 Un **hotel de titanio** diseñado por **Frank Gehry** en mitad de viñedos, una bodega centenaria y un pueblo pequeño de la Rioja Alavesa. **Elciego**, en Álava, es el lugar para ver arquitectura de vanguardia y vino, y se visita bien en **medio día**.
 
@@ -102,6 +102,8 @@ Te cuento qué ver, cómo visitar la bodega y qué más hay cerca 👇
 <div class="guide__howto"><p><strong>En coche:</strong> Elciego queda en la Rioja Alavesa, a pocos minutos de Laguardia. Hay aparcamiento cerca del hotel.</p><p><strong>Consejo:</strong> reserva la bodega con antelación y no conduzcas si vas a catar vino.</p><p><strong>Con cata guiada:</strong> en Laguardia, a pocos minutos, hay un <a href="https://www.civitatis.com/es/laguardia/tour-laguardia-visita-bodega-cata/?aid=110968" target="_blank" rel="noopener sponsored">tour por el pueblo con visita a una bodega y cata</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Elciego, Álava" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Elciego en medio día</h2><ul><li><b>Mañana</b>: Visita guiada a la bodega Marqués de Riscal.</li><li><b>Mediodía</b>: Comida en la zona con vinos de Rioja.</li><li><b>Tarde</b>: Paseo por Elciego y fotos del hotel.</li><li><b>Atardecer</b>: Luz sobre el edificio de Gehry.</li><li><b>Si tienes más días</b>: Laguardia y Vitoria-Gasteiz.</li></ul></div>
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>, <a href="/blog/san-millan-de-la-cogolla.html">San Millán de la Cogolla</a> y <a href="/blog/haro-que-ver.html">qué ver en Haro</a>.</p>
 
 <!--faq-->
 

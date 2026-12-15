@@ -4,7 +4,7 @@ seoDescription: '¿Pica la medusa huevo frito? Casi no pica y no es peligrosa. M
 seoTitle: 'Medusa huevo frito: ¿pica? Qué hacer si te roza y si es peligrosa'
 date: 2026-09-16T18:46:23.000Z
 destino: cabo-de-palos
-updated: 2026-12-14
+updated: 2026-12-15
 lugar: 'Cabo de Palos'
 lat: 37.6313
 lng: -0.6948
@@ -94,6 +94,8 @@ Si te encuentras con una concentración grande, lo razonable es respetar su espa
 ## Una medusa con la que sí puedes convivir
 
 Entre todas las medusas que te puedes encontrar en el Mediterráneo, la huevo frito es probablemente una de las más agradecidas: vistosa, curiosa por dentro y por fuera, y prácticamente inofensiva. Es de esos animales que enseñan una lección bastante clara: el aspecto no siempre coincide con el peligro real. Si te la cruzas nadando, tómatelo como una oportunidad para observarla de cerca, no como un motivo para salir del agua.
+
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/laguna-rosa-torrevieja.html">Laguna Rosa de Torrevieja</a>, <a href="/blog/bateria-castillitos-cartagena.html">Batería de Castillitos</a> y <a href="/blog/cormoran-cabo-de-palos.html">Cabo de Palos</a>.</p>
 
 <!--faq-->
 
