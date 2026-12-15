@@ -11,7 +11,7 @@ tags:
   - Spots
   - Canarias
 wide: true
-updated: 2026-11-23
+updated: 2026-12-15
 faq:
   - q: "¿Cuánto cuesta la entrada a Timanfaya?"
     a: "Según el CACT, la entrada a las Montañas del Fuego cuesta 30 € por adulto e incluye la Ruta de los Volcanes en guagua. Los niños de 0 a 6 años no pagan. Hay que reservar día y hora online."
@@ -36,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/arrecife/excursion-timanfaya-jameos-agua/"
   - t: "Visita guiada por las Salinas de Janubio"
     u: "https://www.civitatis.com/es/yaiza/visita-guiada-salinas-janubio/"
+  - t: "Tour por lo mejor de Lanzarote con entradas"
+    u: "https://www.civitatis.com/es/arrecife/tour-lanzarote-completo/"
 comer:
   - n: "Restaurante Majo Picón"
     r: 4.8

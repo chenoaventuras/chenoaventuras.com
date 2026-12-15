@@ -14,6 +14,10 @@ wide: true
 actividades:
   - t: "Tour por el interior de La Gomera"
     u: "https://www.civitatis.com/es/san-sebastian-de-la-gomera/tour-interior-gomera/"
+  - t: "Free tour por San Sebastián de La Gomera"
+    u: "https://www.civitatis.com/es/san-sebastian-de-la-gomera/free-tour-san-sebastian-gomera/"
+  - t: "Avistamiento de delfines y ballenas en el sur de La Gomera"
+    u: "https://www.civitatis.com/es/valle-gran-rey/avistamiento-cetaceos-valle-gran-rey/"
 faqTitulo: "Dudas sobre San Sebastián de La Gomera"
 faq:
   - q: "¿Qué ver en San Sebastián de La Gomera?"

@@ -31,6 +31,10 @@ actividades:
     u: "https://www.civitatis.com/es/maspalomas/tour-segway-maspalomas/"
   - t: "Avistamiento de delfines y ballenas en barco con fondo de cristal"
     u: "https://www.civitatis.com/es/maspalomas/avistamiento-delfines-ballenas/"
+  - t: "Excursión a Puerto de Mogán y su mercadillo"
+    u: "https://www.civitatis.com/es/maspalomas/excursion-puerto-mogan/"
+  - t: "Excursión por las cumbres de Gran Canaria"
+    u: "https://www.civitatis.com/es/maspalomas/excursion-cumbres-gran-canaria/"
 comer:
   - n: "Restaurante Parque Romántico"
     r: 4.8

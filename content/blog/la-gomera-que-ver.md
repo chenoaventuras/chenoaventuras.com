@@ -27,6 +27,8 @@ actividades:
     u: "https://www.civitatis.com/es/valle-gran-rey/avistamiento-cetaceos-valle-gran-rey/"
   - t: "Tour por el interior de La Gomera y Garajonay"
     u: "https://www.civitatis.com/es/san-sebastian-de-la-gomera/tour-interior-gomera/"
+  - t: "Paseo en barco por Los Órganos y el oeste de La Gomera desde Valle Gran Rey"
+    u: "https://www.civitatis.com/es/valle-gran-rey/paseo-barco-organos-oeste-gomera/"
 comer:
   - n: "Bar Restaurante Los Leones"
     r: 4.6

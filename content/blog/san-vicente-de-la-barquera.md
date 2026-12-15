@@ -48,6 +48,12 @@ actividades:
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/tour-kayak-san-vicente-barquera/"
   - t: "Free tour por San Vicente de la Barquera"
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/free-tour-san-vicente-barquera/"
+  - t: "Excursión a la Costa Occidental de Cantabria en grupo reducido desde Santander"
+    u: "https://www.civitatis.com/es/santander/excursion-costa-occidental-cantabria/"
+  - t: "Excursión a Comillas y el Capricho de Gaudí desde Santander"
+    u: "https://www.civitatis.com/es/santander/excursion-comillas-capricho-gaudi/"
+  - t: "Excursión a los Picos de Europa: Potes, Santo Toribio y Fuente Dé desde Santander"
+    u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
 guia: /assets/guias/guia-cantabria-occidental-chenoaventuras.pdf
 guiaTitulo: 'Guía Comillas, San Vicente y El Soplao en PDF'
 ---

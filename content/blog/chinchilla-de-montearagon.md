@@ -15,6 +15,10 @@ wide: true
 actividades:
   - t: "Visita guiada por Chinchilla de Montearagón"
     u: "https://www.civitatis.com/es/chinchilla-de-montearagon/visita-guiada-chinchilla-montearagon/"
+  - t: "Free tour por Albacete"
+    u: "https://www.civitatis.com/es/albacete/free-tour-albacete/"
+  - t: "Visita guiada por Albacete"
+    u: "https://www.civitatis.com/es/albacete/visita-guiada-albacete/"
 faqTitulo: "Dudas sobre Chinchilla de Montearagón"
 faq:
   - q: "¿Qué ver en Chinchilla de Montearagón?"

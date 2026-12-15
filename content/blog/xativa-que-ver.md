@@ -29,6 +29,10 @@ faq:
 actividades:
   - t: "Visita al castillo de Xàtiva"
     u: "https://www.getyourguide.es/valencia-l49/visita-al-castell-de-xativa-t1192801/"
+  - t: "Excursión a La Albufera desde Valencia"
+    u: "https://www.civitatis.com/es/valencia/excursion-albufera/"
+  - t: "Free tour por Valencia"
+    u: "https://www.civitatis.com/es/valencia/free-tour-valencia/"
 comer:
   - n: "Restaurante El Pipistrel Xàtiva"
     r: 4.8

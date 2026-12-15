@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/mogan/kayak-snorkel-cuevas-taurito/"
   - t: "Paseo en barco por Puerto de Mogán + snorkel"
     u: "https://www.civitatis.com/es/puerto-de-mogan/paseo-barco-puerto-mogan-snorkel/"
+  - t: "Excursión a Puerto de Mogán y su mercadillo"
+    u: "https://www.civitatis.com/es/maspalomas/excursion-puerto-mogan/"
+  - t: "Excursión por las cumbres de Gran Canaria"
+    u: "https://www.civitatis.com/es/maspalomas/excursion-cumbres-gran-canaria/"
 faqTitulo: "Dudas sobre Los Azulejos de Veneguera"
 faq:
   - q: "¿Por qué los Azulejos son de colores?"

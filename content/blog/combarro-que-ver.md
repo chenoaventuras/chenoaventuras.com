@@ -18,6 +18,12 @@ actividades:
     u: "https://www.civitatis.com/es/combarro/free-tour-combarro/"
   - t: "Tour de las meigas de Combarro"
     u: "https://www.civitatis.com/es/combarro/tour-meigas-combarro/"
+  - t: "Barco a la isla de Ons desde Pontevedra"
+    u: "https://www.civitatis.com/es/pontevedra/barco-isla-ons/"
+  - t: "Free tour por Pontevedra"
+    u: "https://www.civitatis.com/es/pontevedra/free-tour-pontevedra/"
+  - t: "Tour gastronómico por Pontevedra"
+    u: "https://www.civitatis.com/es/pontevedra/tour-gastronomico-pontevedra/"
 faqTitulo: "Dudas sobre Combarro"
 faq:
   - q: "¿Cuántos hórreos hay en Combarro?"

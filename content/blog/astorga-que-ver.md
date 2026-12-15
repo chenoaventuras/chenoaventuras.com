@@ -31,6 +31,8 @@ actividades:
     u: "https://www.civitatis.com/es/astorga/visita-guiada-palacio-episcopal-astorga/"
   - t: "Free tour por Astorga"
     u: "https://www.civitatis.com/es/astorga/free-tour-astorga/"
+  - t: "Visita guiada por la catedral de Astorga"
+    u: "https://www.civitatis.com/es/astorga/visita-guiada-catedral-astorga/"
 comer:
   - n: "Las Termas"
     r: 4.8

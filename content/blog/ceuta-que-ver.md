@@ -38,6 +38,10 @@ actividades:
     u: "https://www.civitatis.com/es/ceuta/free-tour-ceuta/"
   - t: "Free tour de los misterios y leyendas de Ceuta"
     u: "https://www.civitatis.com/es/ceuta/free-tour-misterios-leyendas-ceuta/"
+  - t: "Paseo en barco por la bahía de Ceuta"
+    u: "https://www.civitatis.com/es/ceuta/paseo-barco-ceuta/"
+  - t: "Alquiler de kayak en Ceuta"
+    u: "https://www.civitatis.com/es/ceuta/alquiler-kayak-ceuta/"
 comer:
   - n: "Mesón Restaurante Alberto Ceuta"
     r: 4.7
