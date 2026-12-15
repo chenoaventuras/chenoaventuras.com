@@ -249,6 +249,8 @@ function readPosts() {
         ? data.faq.filter((f) => f && f.q && f.a).map((f) => ({ q: String(f.q).trim(), a: String(f.a).trim() }))
         : [],
       faqTitulo: data.faqTitulo ? String(data.faqTitulo).trim() : "",
+      // relacionados: [slug, …] → bloque «Más planes de Navidad» con esos posts (sustituye a «Más planes cerca» y «Sigue explorando»)
+      relacionados: Array.isArray(data.relacionados) ? data.relacionados.map(String) : [],
       // actividades: [{ t, u }] → bloque «Actividades recomendadas» (Civitatis / GetYourGuide con afiliado)
       // actividadesTitulo: cambia el h2 cuando las actividades no son del propio lugar (p. ej. «Otras actividades en Madrid»)
       actividadesTitulo: data.actividadesTitulo ? String(data.actividadesTitulo).trim() : "",
@@ -439,6 +441,16 @@ function withNearby(body, box) {
   if (!box) return body;
   const i = body.indexOf('<div class="guide__cta">');
   return i === -1 ? body + "\n" + box : body.slice(0, i) + box + "\n" + body.slice(i);
+}
+
+function relacionadosBox(slugs, posts) {
+  const list = slugs.map((sl) => posts.find((q) => q.slug === sl)).filter(Boolean);
+  if (!list.length) return "";
+  return `<div class="guide__head"><span class="eyebrow"><span class="eyebrow__emoji" aria-hidden="true">🎄</span><span>Sigue explorando</span></span><h2>Más planes de Navidad</h2></div>
+<ul class="nearby" style="--n:${list.length}">${list
+    .map((q) => `<li><a href="/blog/${q.slug}.html"><img src="${esc(thumbOf(q.cover))}" alt="${esc(q.title.split(":")[0])}" loading="lazy" decoding="async" /><span>${esc(q.title.split(":")[0])}</span></a></li>`)
+    .join("")}</ul>
+`;
 }
 
 function nearbyBox(list, current) {
@@ -797,7 +809,7 @@ function renderPost(p, tagColorMap, nextPost, related = [], destino = null, near
       <section class="section">
         <div class="container">
 ${guideBox(p)}          <div class="article__body${p.wide ? " article__body--wide" : ""}">
-${withIg(p, withNearby(spreadActivities(p.html.includes("<!--faq-->") ? p.html : p.html + "<!--faq-->", p).replace("<!--guia-->", "").replace("<!--actividades-->", () => activitiesBox(p)).replace("<!--faq-->", () => (p.html.includes("<!--actividades-->") ? "" : activitiesBox(p)) + carBox(p) + eatBox(p) + faqBox(p)), nearbyBox(nearby, p)))}
+${withIg(p, withNearby(spreadActivities(p.html.includes("<!--faq-->") ? p.html : p.html + "<!--faq-->", p).replace("<!--guia-->", "").replace("<!--actividades-->", () => activitiesBox(p)).replace("<!--faq-->", () => (p.html.includes("<!--actividades-->") ? "" : activitiesBox(p)) + carBox(p) + eatBox(p) + faqBox(p)), p.relBox || nearbyBox(nearby, p)))}
           </div>
 ${authorBox()}${
   related.length
@@ -1457,8 +1469,10 @@ for (let i = 0; i < posts.length; i++) {
   const p = posts[i];
   p.html = autoLink(p.html, p.slug, linkMap);
   const nextPost = posts[i + 1] || null;
-  const nearby = nearbyPosts(p, posts);
-  writeFileSync(join(OUT_DIR, `${p.slug}.html`), renderPost(p, tagColorMap, nextPost, relatedPosts(p, posts, 3, nearby.map((x) => x.q.slug)), destinoOf(p), nearby));
+  const fijos = p.relacionados.length > 0;
+  const nearby = fijos ? [] : nearbyPosts(p, posts);
+  p.relBox = fijos ? relacionadosBox(p.relacionados, posts) : "";
+  writeFileSync(join(OUT_DIR, `${p.slug}.html`), renderPost(p, tagColorMap, nextPost, fijos ? [] : relatedPosts(p, posts, 3, nearby.map((x) => x.q.slug)), destinoOf(p), nearby));
 }
 rmSync(DEST_DIR, { recursive: true, force: true });
 mkdirSync(DEST_DIR, { recursive: true });
