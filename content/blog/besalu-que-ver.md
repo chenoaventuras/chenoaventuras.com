@@ -30,6 +30,10 @@ faq:
 actividades:
   - t: "Vuelo en globo sobre los volcanes de la Garrotxa"
     u: "https://www.getyourguide.es/costa-brava-l473/vuelo-en-globo-sobre-los-volcanes-de-la-costa-brava-desde-santa-pau-t35210/"
+  - t: "Free tour por Besalú"
+    u: "https://www.civitatis.com/es/besalu/free-tour-besalu/"
+  - t: "Tour por el barrio judío de Besalú"
+    u: "https://www.civitatis.com/es/besalu/tour-barrio-judio-besalu/"
 comer:
   - n: "Restaurant Pont Vell"
     r: 4.6

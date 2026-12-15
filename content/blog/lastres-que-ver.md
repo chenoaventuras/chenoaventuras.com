@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/lastres/free-tour-lastres/"
   - t: "Excursión a Covadonga, Cangas de Onís y Lastres desde Gijón"
     u: "https://www.civitatis.com/es/gijon/excursion-covadonga-cangas-lastres/"
+  - t: "Covadonga, Cangas de Onís y Lastres desde Oviedo"
+    u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
 faqTitulo: "Dudas sobre Lastres"
 faq:
   - q: "¿Qué serie se rodó en Lastres?"
@@ -34,7 +36,7 @@ faq:
     a: "Entre medio día y un día, según si comes allí."
   - q: "¿Cómo se llega?"
     a: "Por la A-8 hasta Colunga y de ahí a Lastres."
-updated: 2026-12-09
+updated: 2026-12-15
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---

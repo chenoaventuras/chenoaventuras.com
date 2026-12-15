@@ -18,6 +18,12 @@ actividades:
     u: "https://www.civitatis.com/es/leon/excursion-cueva-valporquero/"
   - t: "Visita guiada por la Catedral de León"
     u: "https://www.civitatis.com/es/leon/visita-guiada-catedral-leon/"
+  - t: "Free tour por León"
+    u: "https://www.civitatis.com/es/leon/free-tour-leon/"
+  - t: "Excursión a Las Médulas desde León"
+    u: "https://www.civitatis.com/es/leon/excursion-medulas-ponferrada/"
+  - t: "Entrada a la Casa Botines"
+    u: "https://www.civitatis.com/es/leon/entrada-casa-botines-audioguia/"
 faqTitulo: "Dudas sobre Valporquero"
 faq:
   - q: "¿Cuándo se abrió la Cueva de Valporquero?"
@@ -36,7 +42,7 @@ faq:
     a: "Del 1 de marzo al 13 de diciembre. De marzo a abril y de octubre a diciembre solo abre de jueves a domingo y festivos; de mayo a septiembre, todos los días. Confirma los horarios en la web oficial."
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 Una cueva con **salas enormes llenas de estalactitas**, un recorrido iluminado a unos **7 grados** todo el año y un paisaje de montaña en la Reserva de la Biosfera de los Argüellos. La **Cueva de Valporquero**, en León, es una de las cuevas turísticas más espectaculares del norte de España y se visita en **un par de horas**.
 

@@ -15,6 +15,12 @@ wide: true
 actividades:
   - t: "Excursión a Sóller y Valldemossa desde Palma"
     u: "https://www.civitatis.com/es/palma-mallorca/excusion-soller-valldemosa/"
+  - t: "Visita guiada a la Catedral de Palma"
+    u: "https://www.civitatis.com/es/palma-mallorca/visita-guiada-catedral-palma/"
+  - t: "Cuevas del Drach con concierto"
+    u: "https://www.civitatis.com/es/palma-mallorca/excursion-cuevas-drach-medio-dia/"
+  - t: "Free tour por Palma"
+    u: "https://www.civitatis.com/es/palma-mallorca/free-tour-palma-mallorca/"
 faqTitulo: "Dudas sobre Valldemossa"
 faq:
   - q: "¿Qué ver en Valldemossa?"

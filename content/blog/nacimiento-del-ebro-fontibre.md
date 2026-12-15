@@ -3,7 +3,7 @@ title: 'Nacimiento del Ebro: Fontibre, donde empieza el río más caudaloso de E
 seoTitle: 'Dónde nace el Ebro: Fontibre (Cantabria), cómo llegar y qué ver'
 seoDescription: 'El Ebro nace en La Fuentona de Fontibre, a pocos minutos de Reinosa (Cantabria). La visita es gratis y dura unos 30 minutos. Por qué el nacimiento real está un poco más arriba.'
 date: 2026-11-19T12:00:00.000Z
-updated: 2026-12-11
+updated: 2026-12-15
 lugar: 'Fontibre'
 provincia: 'Cantabria'
 lat: 43.0081
@@ -20,6 +20,12 @@ actividades:
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
   - t: "Excursión a Cabárceno desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-cabarceno/"
+  - t: "Excursión a Altamira y Santillana del Mar"
+    u: "https://www.civitatis.com/es/santander/excursion-altamira-santillana-del-mar/"
+  - t: "Cueva del Soplao en grupo reducido"
+    u: "https://www.civitatis.com/es/santander/excursion-cueva-soplao/"
+  - t: "Free tour por Santander"
+    u: "https://www.civitatis.com/es/santander/free-tour-santander/"
 actividadesTitulo: 'Actividades en Cantabria'
 faqTitulo: "Dudas sobre el Nacimiento del Ebro"
 faq:
