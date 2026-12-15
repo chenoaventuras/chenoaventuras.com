@@ -21,6 +21,10 @@ faq:
     a: "Es una forma fácil de probar la gastronomía local con guía."
   - q: "¿Cuánto tiempo hace falta en Zaragoza?"
     a: "Con un día ves lo principal."
+  - q: "¿Cuánto cuesta entrar a la Aljafería?"
+    a: "Unos 7 €, según el post de Zaragoza con datos oficiales."
+  - q: "¿Es gratis el Pilar?"
+    a: "Sí, entrar a la Basílica del Pilar es gratis."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Zaragoza lo más fácil de reservar es la <strong>visita guiada por la Basílica del Pilar</strong>, los <strong>free tours</strong> y el <strong>tour de tapas</strong>. Si quieres naturaleza, la <strong>excursión a Ordesa y Monte Perdido</strong> es un día largo desde Zaragoza.</div>
 
@@ -30,6 +34,15 @@ Zaragoza se recorre muy bien a pie, y casi todo lo importante está entre el Pil
 
 Zaragoza se ve a pie en un día. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/zaragoza-que-ver.html">qué ver en Zaragoza</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Zaragoza</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Basílica del Pilar:</strong> entrada gratis</li>
+<li><strong>Torre del Pilar:</strong> unos 4 €</li>
+<li><strong>La Seo:</strong> unos 7 €</li>
+<li><strong>Aljafería:</strong> unos 7 €</li>
+<li><strong>Desde Madrid:</strong> en AVE tardas aproximadamente 1 hora y cuarto, y Zaragoza queda a mitad de camino entre Madrid y Barcelona</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-basilica-pilar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Basílica del Pilar</a></strong></li>
@@ -48,6 +61,11 @@ Zaragoza se ve a pie en un día. Esto es lo que yo reservaría. Para el itinerar
 <p><strong>Después, la Aljafería.</strong> Es un palacio de origen islámico con un patio de arcos precioso y, más tarde, estancias de época cristiana. Se agradece ir con guía, porque a simple vista es fácil quedarse en «qué bonito» sin saber lo que se está viendo.</p>
 <p><strong>Para terminar, paseo junto al Ebro.</strong> Cruzar el río y ver la ciudad con la basílica al fondo es un buen cierre, sobre todo con luz de tarde.</p>
 <p>Con un solo día, haz centro por la mañana y Aljafería por la tarde. Con dos, dedica el segundo a las <a href="/blog/zaragoza-que-ver.html">otras visitas de Zaragoza</a> o a una excursión por los alrededores.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>No hace falta reservar casi nada en Zaragoza.</strong> El Pilar es gratis y las demás entradas son baratas y de aforo amplio. Lo que más se agradece es una visita guiada a la Aljafería, para entender sus capas islámica y cristiana.</p>
+<p><strong>Un free tour al principio</strong> ordena la ciudad: Zaragoza tiene romanos, mudéjar, Goya y modernismo en pocas calles, y es fácil que se mezcle todo.</p>
+<p><strong>Si te queda tiempo, sal de la ciudad.</strong> Hay excursiones a los alrededores que merecen una mañana o un día entero, según lo que busques.</p>
+<p>Y deja un hueco para el tapeo del Tubo, que no necesita reserva pero sí hambre.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Ordesa:</strong> es un día largo; confirma el acceso al valle en temporada alta.</li>

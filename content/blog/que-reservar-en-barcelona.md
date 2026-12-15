@@ -21,6 +21,10 @@ faq:
     a: "Según su web oficial, las entradas solo se venden online. Conviene comprarlas con antelación, sobre todo en fines de semana y puentes."
   - q: "¿Qué excursiones se hacen desde Barcelona?"
     a: "Montserrat, Girona y Figueres (con el Museo Dalí) son las más populares."
+  - q: "¿Hay que reservar la Sagrada Família?"
+    a: "Sí: se compra online con franja horaria y es el monumento más visitado de España, así que conviene hacerlo con antelación."
+  - q: "¿El Park Güell es gratis?"
+    a: "La zona monumental es de pago y se entra con hora reservada; los jardines y el bosque que la rodean son gratuitos."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Barcelona reserva antes de viajar la <strong>Sagrada Família</strong> (las entradas solo se compran online), la zona monumental del <strong>Park Güell</strong> (con hora), la <strong>Casa Batlló</strong> y <strong>La Pedrera</strong>. Las excursiones a Montserrat, Girona o Figueres se reservan con menos antelación.</div>
 
@@ -30,6 +34,16 @@ Barcelona tiene mucho que ver y mucho que reservar. La regla práctica: las entr
 
 Barcelona se llena todo el año y lo de Gaudí se agota. Esto es lo que yo reservaría antes de ir. Si aún estás organizando el viaje, mira <a href="/blog/barcelona-que-ver.html">qué ver en Barcelona</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Barcelona</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Sagrada Família:</strong> entrada básica de unos 26 € y con torres de unos 36 €, con franja horaria; es el monumento más visitado de España</li>
+<li><strong>Park Güell:</strong> zona monumental 18 € con hora reservada; abre desde las 9:30. Los jardines y el bosque que la rodean son gratis</li>
+<li><strong>Casa Batlló:</strong> visita general desde unos 29 € y nocturna desde unos 39 €; dura unos 75 minutos y los niños de 0 a 12 años entran gratis</li>
+<li><strong>La Pedrera:</strong> entrada desde unos 29 €</li>
+<li><strong>Búnkers del Carmel:</strong> gratis; la zona vallada abre solo de día y hay unos 15 minutos andando cuesta arriba desde el barrio</li>
+<li><strong>Montserrat:</strong> a unos 60 km, con tren FGC R5 desde Plaça Espanya; entrar al recinto es gratis y se pagan los transportes y el museo</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Gaudí</span><h2>Entradas y visitas que se agotan</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/barcelona/visita-guiada-sagrada-familia/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada a la Sagrada Familia</a></strong>: más en el post de la <a href="/blog/sagrada-familia.html">Sagrada Família</a></li>
@@ -59,6 +73,11 @@ Barcelona se llena todo el año y lo de Gaudí se agota. Esto es lo que yo reser
 <p><strong>Día 2: Barrio Gótico y Born.</strong> Catedral, plaza Sant Jaume, calles medievales y el mercado. Un free tour te lo cuenta bien y sin gastar mucho.</p>
 <p><strong>Día 3: Montjuïc y playa.</strong> Castillo, jardines y vistas por la mañana; Barceloneta por la tarde si hace buen tiempo.</p>
 <p>Desde Barcelona salen buenas excursiones a Montserrat o a la Costa Brava. Más en <a href="/blog/barcelona-que-ver.html">qué ver en Barcelona</a>.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>Reserva con antelación la Sagrada Família, el Park Güell y las casas de Gaudí.</strong> Todas funcionan con franja horaria y en temporada alta se agotan las mejores horas. Intenta no dejarlo para el mismo día.</p>
+<p><strong>Combina bien los horarios.</strong> Sagrada Família por la mañana, casa modernista a mediodía y Park Güell al final de la tarde funciona muy bien, porque las tres se hacen sin prisa y con la mejor luz.</p>
+<p><strong>No hace falta reservar el Barrio Gótico, el Born ni la Barceloneta.</strong> Son zonas para caminar y perderse. Un free tour ayuda a situarte el primer día. Los Búnkers del Carmel son gratis y regalan una de las mejores vistas de la ciudad al atardecer.</p>
+<p>Con un día extra, Montserrat o Girona se hacen en tren sin complicaciones y salen de Barcelona en menos de una hora.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Sagrada Família:</strong> las entradas solo se compran online; según su web oficial, la básica cuesta 26 € y la que incluye torres, 36 €. Antes de ir, mira en su web que la basílica esté abierta ese día, porque a veces cierra temporalmente.</li>

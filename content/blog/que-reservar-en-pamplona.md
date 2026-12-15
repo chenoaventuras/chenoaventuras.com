@@ -21,6 +21,10 @@ faq:
     a: "Sí, con la excursión organizada desde Pamplona."
   - q: "¿Qué ver cerca de Pamplona?"
     a: "Olite, Leyre, Javier, Ujué, Baztán y la Selva de Irati."
+  - q: "¿Cuánto cuesta el Palacio Real de Olite?"
+    a: "La entrada individual de adulto cuesta 4,40 €, según su web oficial."
+  - q: "¿A cuánto está Irati de Pamplona?"
+    a: "A unas 1 h 30 min en coche."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Pamplona el <strong>free tour</strong> y el <strong>tour de los Sanfermines</strong> son lo más fácil de reservar. Si quieres naturaleza, la <strong>Selva de Irati</strong> y el <strong>valle del Baztán</strong> se hacen en excursión de un día, y en otoño conviene reservar con antelación por el color del bosque.</div>
 
@@ -30,6 +34,13 @@ Pamplona es una ciudad pequeña y cómoda, pero muy distinta según la época. E
 
 Pamplona se ve en medio día; lo mejor de Navarra queda alrededor. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/pamplona-que-ver.html">qué ver en Pamplona</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Pamplona y alrededores</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Selva de Irati:</strong> a unas 1 h 30 min de Pamplona; el bosque es libre, pero el aparcamiento de los accesos principales es de pago en temporada. Una ruta corta lleva 2-3 horas y para disfrutarlo bien conviene un día completo</li>
+<li><strong>Olite:</strong> a unos 45 km (35 minutos por la AP-15); el Palacio Real cuesta 4,40 € la entrada individual de adulto, según su web oficial</li>
+<li><strong>Casco antiguo:</strong> la calle Estafeta, la plaza del Castillo y las murallas se recorren a pie sin entrada</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Tours</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/pamplona/free-tour-pamplona/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Pamplona</a></strong></li>
@@ -52,6 +63,11 @@ Pamplona se ve en medio día; lo mejor de Navarra queda alrededor. Esto es lo qu
 <p><strong>Visita la Catedral y las murallas.</strong> El claustro gótico es de lo más bonito de Pamplona, y el paseo por las murallas y la Ciudadela baja el ritmo del día.</p>
 <p><strong>Si tienes tiempo, sal de la ciudad.</strong> Irati, el Baztán y los valles pirenaicos están a poca distancia en coche, y se disfrutan más con un día entero que con prisas.</p>
 <p>Si vas en julio, consulta antes <a href="/blog/pamplona-que-ver.html">qué ver en Pamplona</a> y reserva alojamiento con mucha antelación.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>En Pamplona hay poco que reservar, salvo en San Fermín.</strong> En julio, alojamiento y entradas para actividades se agotan con meses de antelación. El resto del año, la ciudad se visita con calma.</p>
+<p><strong>Irati y Olite sí piden organización.</strong> Irati es un plan de día completo y el aparcamiento puede llenarse en temporada, y Olite se ve bien en una mañana o una tarde, pero es mejor mirar horarios del Palacio Real.</p>
+<p><strong>Un tour por el recorrido del encierro</strong> es buena idea si no vas en fiestas y quieres entender el tramo, la Estafeta y la historia.</p>
+<p>Para combinar, un día de ciudad y otro de excursión es el equilibrio perfecto.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Irati en otoño:</strong> es cuando más gente va; reserva con antelación.</li>

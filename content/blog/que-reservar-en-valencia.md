@@ -21,6 +21,10 @@ faq:
     a: "Sí, con la excursión en barca desde Valencia."
   - q: "¿Qué excursión hacer desde Valencia?"
     a: "Bocairent y la Albufera son dos opciones muy distintas."
+  - q: "¿Cuánto cuesta L'Oceanogràfic?"
+    a: "Cambia según el día: la general ronda entre unos 36 y 43 €, con precio reducido para niños y mayores de 65."
+  - q: "¿Cuánto se tarda en ver la Albufera?"
+    a: "Con medio día basta para el paseo en barca, la comida o el atardecer."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Valencia compra online las entradas del <strong>Oceanogràfic</strong>, de la <strong>Ciudad de las Artes y las Ciencias</strong> y del <strong>Bioparc</strong>, sobre todo en fines de semana, puentes y vacaciones escolares. El paseo en barca por la <strong>Albufera</strong> y los free tours se reservan con menos antelación.</div>
 
@@ -30,6 +34,14 @@ Valencia es llana, luminosa y fácil de recorrer en bici o a pie. Lo que más se
 
 Valencia combina ciudad, parques y naturaleza. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/valencia-que-ver.html">qué ver en Valencia</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Valencia</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>L'Oceanogràfic:</strong> entrada general de unos 36 a 43 € según el día; infantil y mayores de 65, de unos 27 a 32 €; menores de 4, gratis. Calcula de 3 a 4 horas</li>
+<li><strong>Bioparc:</strong> general desde 29,50 € y de 4 a 12 años y mayores de 65 desde 23,50 €; abre todos los días y el horario cambia por temporada</li>
+<li><strong>La Albufera:</strong> a unos 15-20 km al sur de la ciudad; se ve en medio día con barca, comida o atardecer</li>
+<li><strong>Bocairent:</strong> pueblo del interior, a un día de excursión para ver el casco, las Covetes y la plaza de toros</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Parques y museos</span><h2>Entradas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/valencia/entrada-oceanografic/?aid=110968" target="_blank" rel="noopener sponsored">Entrada al Oceanogràfic</a></strong>: más en el post del <a href="/blog/oceanografic-valencia.html">Oceanogràfic</a></li>
@@ -56,6 +68,11 @@ Valencia combina ciudad, parques y naturaleza. Esto es lo que yo reservaría. Pa
 <p><strong>Mediodía: paella.</strong> Mejor en la Albufera o en una casa de arroces de confianza que en cualquier local turístico.</p>
 <p><strong>Tarde: Ciudad de las Artes y las Ciencias.</strong> Aunque no entres a nada, pasear por el conjunto de Calatrava ya merece la pena. Y si te gusta, Hemisfèric y Oceanogràfic son planes para media jornada.</p>
 <p>Para el atardecer, la Albufera en barca es un cierre difícil de superar. Más ideas en <a href="/blog/valencia-que-ver.html">qué ver en Valencia</a>.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>Reserva con antelación L'Oceanogràfic si vas en fin de semana o en vacaciones.</strong> Es una visita larga y conviene llegar con tiempo para los pases de delfines. El precio cambia según el día, así que mira el calendario antes de comprar.</p>
+<p><strong>La Albufera pide un plan, no una entrada.</strong> Lo mejor es elegir el paseo en barca al atardecer y dejar la comida de paella para después, en un sitio de arroces de confianza.</p>
+<p><strong>El centro histórico no necesita reserva.</strong> La Lonja, el Mercado Central, las Torres de Serranos o el Miguelete se recorren sin cita previa. Un free tour sirve para ordenar lo que quieres ver.</p>
+<p>Si tienes tiempo para una excursión, Bocairent es un pueblo con mucha personalidad, pero necesita coche y un día entero.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Compra online</strong> las entradas de los parques: ahorrarás cola.</li>

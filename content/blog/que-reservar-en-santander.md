@@ -21,6 +21,10 @@ faq:
     a: "Altamira con Santillana del Mar es la más clásica; Picos de Europa pide un día entero."
   - q: "¿Se puede visitar el Palacio de la Magdalena?"
     a: "Sí, con visita guiada; confirma los horarios al reservar."
+  - q: "¿Cuánto cuesta la cueva de El Soplao?"
+    a: "La visita turística cuesta 15 € para adultos y 12,50 € para niños de 4 a 16 años; la espeleológica, 36 €."
+  - q: "¿Se puede visitar Santillana del Mar en un día desde Santander?"
+    a: "Sí, está a unos 30 km y el pueblo se ve en 2-3 horas; con la Neocueva de Altamira, el día se completa."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Santander lo que más compensa reservar son las <strong>excursiones</strong>: <strong>Cabárceno</strong>, <strong>Altamira y Santillana del Mar</strong>, la cueva de <strong>El Soplao</strong> y <strong>Picos de Europa</strong>. En la ciudad, el <strong>Palacio de la Magdalena</strong> y el <strong>paseo en barco</strong> son lo más fácil de reservar.</div>
 
@@ -30,6 +34,14 @@ Santander mezcla ciudad y playa, así que el plan cambia mucho según la meteoro
 
 Santander es una buena base para Cantabria. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/santander-que-ver.html">qué ver en Santander</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Santander y alrededores</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Santillana del Mar:</strong> a unos 30 km (media hora en coche); pasear es gratis, la colegiata tiene entrada y el Museo de Altamira cuesta unos 3 € (gratis los sábados por la tarde y los domingos)</li>
+<li><strong>Cueva de El Soplao:</strong> a unos 45 minutos de Santander; la visita turística cuesta 15 € adulto y 12,50 € de 4 a 16 años (12 € reducida) y dura alrededor de una hora; la visita espeleológica cuesta 36 €</li>
+<li><strong>Potes y Santo Toribio:</strong> a unos 115 km (1 h 45 min); entrar al monasterio es gratis</li>
+<li><strong>Península de la Magdalena y playas:</strong> se recorren a pie y sin entrada</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/santander/free-tour-santander/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Santander</a></strong></li>
@@ -49,6 +61,11 @@ Santander es una buena base para Cantabria. Esto es lo que yo reservaría. Para 
 <p><strong>Si el día sale gris:</strong> el Centro Botín, el Museo Marítimo o el mercado de la Esperanza resuelven bien las horas de lluvia. Santander es una ciudad que aguanta el mal tiempo.</p>
 <p><strong>Si tienes más de un día:</strong> dedica uno a los pueblos de Cantabria. Santillana del Mar, Comillas o Cabárceno son visitas largas que conviene organizar con tiempo, sobre todo en verano.</p>
 <p>Para completar la ruta, lee <a href="/blog/santander-que-ver.html">qué ver en Santander</a>.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>El Soplao es lo que más sentido tiene reservar.</strong> Tiene visitas con horarios y aforo y conviene fijar la hora antes de organizar la excursión.</p>
+<p><strong>Santillana y Comillas se hacen mejor con coche o con tour.</strong> Si vas por libre, sal temprano, porque en verano se llenan. El Museo de Altamira es una visita corta, con la neocueva y la exposición.</p>
+<p><strong>En Santander ciudad casi no hace falta reservar.</strong> El Centro Botín, el paseo de Pereda y las playas del Sardinero son de libre acceso. Con lluvia, el museo y el mercado de la Esperanza resuelven la tarde.</p>
+<p>Para un fin de semana, sale bien combinar un día de ciudad con otro de pueblos de Cantabria.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Altamira:</strong> la visita se centra en la neocueva y el museo; confirma el acceso en su web oficial.</li>

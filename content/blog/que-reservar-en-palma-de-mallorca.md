@@ -21,6 +21,10 @@ faq:
     a: "18,50 € online para adultos y 19,50 € en taquilla, según su web oficial."
   - q: "¿Merece la pena el paseo en barco por la bahía?"
     a: "Es un plan tranquilo para ver Palma desde el mar."
+  - q: "¿Cuánto cuestan las Cuevas del Drach?"
+    a: "18,50 € online y 19,50 € en taquilla; incluye concierto y barca."
+  - q: "¿Cuánto cuesta la Cartuja de Valldemossa?"
+    a: "12,50 € la entrada general, según su web oficial; la celda de Chopin y George Sand se paga aparte."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Mallorca reserva con antelación las <strong>cuevas del Drach</strong> (18,50 € online para adultos, según su web oficial) y la excursión a <strong>Sóller y Valldemossa</strong> en temporada alta. La catedral de Palma, el paseo en barco y los free tours se resuelven con menos tiempo.</div>
 
@@ -30,6 +34,16 @@ Palma es mucho más que playa: tiene un casco histórico con una catedral espect
 
 Palma se ve a pie, pero lo mejor de la isla queda fuera. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/palma-de-mallorca-que-ver.html">qué ver en Palma de Mallorca</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Palma y alrededores</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Catedral:</strong> en torno a 10-11 €</li>
+<li><strong>Palacio de la Almudaina:</strong> unos 8 €</li>
+<li><strong>Castillo de Bellver:</strong> unos pocos euros, con domingos gratis</li>
+<li><strong>Cuevas del Drach:</strong> 18,50 € online (19,50 € en taquilla); niños de 3 a 12 años, 11,50 €. Concierto y barca incluidos; la visita dura una hora y conviene llegar 15 minutos antes</li>
+<li><strong>Sóller:</strong> a unos 30 km; el tren sale de Palma y tarda alrededor de una hora. Consulta precios y horarios en su web</li>
+<li><strong>Valldemossa:</strong> a 20-25 minutos en coche de Palma; la Cartuja cuesta 12,50 € la entrada general (menores de 10 años, gratis)</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">En Palma</span><h2>Catedral y tours</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/palma-mallorca/entradas-catedral-palma-museo-arte-sacro/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a la Catedral de Palma</a></strong></li>
@@ -50,6 +64,11 @@ Palma se ve a pie, pero lo mejor de la isla queda fuera. Esto es lo que yo reser
 <p><strong>Mediodía: casco histórico.</strong> Callejones, patios y los baños árabes, uno de los pocos restos de la época musulmana que se conservan en la isla.</p>
 <p><strong>Tarde: Bellver o el paseo marítimo.</strong> El castillo circular de Bellver tiene unas vistas preciosas de la bahía y se llega en bus o taxi.</p>
 <p>Si te queda un día más, no dejes pasar la Tramuntana ni las calas del sur. Y en verano, reserva con tiempo. Mira también <a href="/blog/palma-de-mallorca-que-ver.html">qué ver en Palma</a>.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>Reserva las Cuevas del Drach y el tren de Sóller en verano.</strong> Tienen horarios concretos y se llenan, y los dos son planes de medio día que conviene fijar con tiempo.</p>
+<p><strong>Para Valldemossa, llega pronto o al final del día.</strong> A mediodía se concentra la mayor multitud, y la Cartuja y la celda de Chopin y George Sand se pagan por separado.</p>
+<p><strong>Palma centro no pide reserva.</strong> La Catedral y la Almudaina son de pago; el casco histórico, el paseo marítimo y el Parc de la Mar son gratis.</p>
+<p>Si alquilas coche, la sierra de Tramuntana y las calas del sur dan para varios días.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Cuevas del Drach:</strong> compra online, que sale algo más barato según su web oficial (18,50 € online y 19,50 € en taquilla).</li>

@@ -21,6 +21,10 @@ faq:
     a: "10 € con torre y 7 € sin ella, según su tarifario oficial."
   - q: "¿Cuánto tiempo hace falta en Segovia?"
     a: "Con un día ves lo principal; La Granja pide media jornada más."
+  - q: "¿Cuánto cuesta el Alcázar de Segovia?"
+    a: "10 € con palacio, museo y torre y 7 € sin la torre; los menores de 6 años no pagan."
+  - q: "¿Se puede ver el Acueducto gratis?"
+    a: "Sí, se ve y se rodea gratis a cualquier hora y por la noche está iluminado."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Segovia, el <strong>Alcázar</strong> cuesta <strong>10 €</strong> con torre y <strong>7 €</strong> sin ella, según su tarifario oficial. Para el resto —catedral, free tours y rutas de leyendas— basta reservar con unos días; y si añades el <strong>Palacio de La Granja</strong>, compra su entrada aparte.</div>
 
@@ -30,6 +34,14 @@ Segovia es pequeña y se ve en un día, pero tiene tres piezas que no conviene i
 
 Segovia se ve en un día desde Madrid. Esto es lo que yo reservaría. Mira también mi post del <a href="/blog/alcazar-de-segovia.html">Alcázar de Segovia</a> y del <a href="/blog/acueducto-de-segovia.html">Acueducto</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Segovia</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Alcázar:</strong> 10 € con Palacio, Museo y Torre y 7 € sin la torre (reducidas 8 y 5 €); menores de 6, gratis. De noviembre a marzo abre de 10:00 a 18:00 y de abril a octubre de 10:00 a 19:30, todos los días</li>
+<li><strong>Acueducto:</strong> gratis verlo y rodearlo a cualquier hora, y está iluminado de noche</li>
+<li><strong>Palacio de La Granja:</strong> 9 € (reducida 4 €); de octubre a marzo abre de martes a domingo de 10:00 a 18:00 y los lunes cierra. Gratis miércoles y domingos de 15:00 a 18:00; los jardines son gratis, y las fuentes solo funcionan en primavera y verano</li>
+<li><strong>Desde Madrid:</strong> Segovia queda a menos de media hora en AVE</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas guiadas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por Segovia con Catedral y Alcázar</a></strong></li>
@@ -48,6 +60,11 @@ Segovia se ve en un día desde Madrid. Esto es lo que yo reservaría. Mira tambi
 <p><strong>Sigue por la calle Real hasta la Catedral y el Alcázar.</strong> Es un paseo cuesta arriba, pero lleno de rincones. En el Alcázar, la visita guiada ayuda a no perderse entre salas, armaduras y leyendas.</p>
 <p><strong>Si te sobra tiempo, el Palacio de La Granja.</strong> Está a pocos kilómetros y sus jardines con fuentes son un plan distinto al del casco histórico.</p>
 <p>Y ojo con la comida: el cochinillo es el plato estrella, y en fin de semana se llenan los restaurantes. Más datos en <a href="/blog/acueducto-de-segovia.html">el post del Acueducto</a> y <a href="/blog/alcazar-de-segovia.html">el del Alcázar</a>.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>El Alcázar es lo único que merece reserva con antelación.</strong> Elige si quieres entrar con la torre: las vistas desde arriba compensan los escalones.</p>
+<p><strong>El Acueducto no necesita entrada.</strong> Lo mejor es verlo desde varios puntos y de noche, cuando está iluminado.</p>
+<p><strong>Mira las fuentes de La Granja antes de ir.</strong> Los jardines son gratis, pero las fuentes monumentales solo funcionan en su temporada y la diferencia es enorme: si vas en invierno, céntrate en el palacio.</p>
+<p>Con un día completo sale redondo: Acueducto, calle Real, Catedral y Alcázar por la mañana; cochinillo a mediodía y La Granja por la tarde.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Alcázar:</strong> la torre de Juan II tiene 152 escalones.</li>

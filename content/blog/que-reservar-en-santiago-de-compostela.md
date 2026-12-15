@@ -21,6 +21,10 @@ faq:
     a: "Es complicado, por eso las excursiones organizadas desde Santiago son una opción muy cómoda."
   - q: "¿Qué otra excursión hacer desde Santiago?"
     a: "A Coruña y Betanzos, en un día."
+  - q: "¿Es gratis entrar a la Catedral de Santiago?"
+    a: "Sí, de 7:00 a 21:00 todos los días y sin mochilas; el museo y el Pórtico de la Gloria son de pago."
+  - q: "¿Funciona el botafumeiro en 2026?"
+    a: "Según la web oficial, en 2026 está parado por restauración; confirma el estado actual antes de ir."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Santiago lo que más ayuda reservar es una <strong>visita guiada o audioguía de la catedral</strong> y, si tienes un día más, una <strong>excursión a Finisterre y Muxía</strong>, que sin coche son difíciles de hacer por libre. El free tour de la ciudad se reserva con pocos días.</div>
 
@@ -30,6 +34,14 @@ En Santiago hay una parte que se ve gratis (la plaza del Obradoiro, las calles d
 
 Santiago se recorre a pie en un día, pero la Costa da Morte pide transporte. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/santiago-de-compostela-que-ver.html">qué ver en Santiago de Compostela</a> y mi post de la <a href="/blog/catedral-de-santiago.html">Catedral de Santiago</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Santiago</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Catedral:</strong> entrar es gratis todos los días de 7:00 a 21:00 (sin mochilas)</li>
+<li><strong>Museo y Pórtico de la Gloria:</strong> 23 € (reducida 19 €)</li>
+<li><strong>Cubiertas:</strong> visita a las cubiertas, 15 €</li>
+<li><strong>Obras en 2026:</strong> según la web oficial hay obras: las misas del peregrino se han trasladado y el botafumeiro está parado por restauración</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Catedral y ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-museo-catedral-santiago/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Catedral de Santiago</a></strong></li>
@@ -50,6 +62,11 @@ Santiago se recorre a pie en un día, pero la Costa da Morte pide transporte. Es
 <p><strong>A mediodía, a pie.</strong> Rúa do Franco, Rúa do Vilar y las callejuelas de la zona vieja. Es un buen momento para sentarte a comer pulpo o empanada.</p>
 <p><strong>Por la tarde, un mirador.</strong> El parque de la Alameda regala una de las mejores vistas de la catedral con la ciudad detrás.</p>
 <p>Con un día extra, las excursiones a la Costa da Morte y a Finisterre son un plan redondo. Más sobre la ciudad en <a href="/blog/santiago-de-compostela-que-ver.html">qué ver en Santiago</a>.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>Compra con antelación el museo y el Pórtico de la Gloria.</strong> Es la parte de pago de la catedral y la que más se agradece con tiempo. Entrar a la nave principal es gratis, pero sin mochila.</p>
+<p><strong>Confirma el estado de las obras antes de ir.</strong> En 2026 el botafumeiro está parado y las misas del peregrino se han trasladado. Si lo que buscas es verlo en acción, comprueba si ya se ha reanudado.</p>
+<p><strong>Para las cubiertas, guía y reserva.</strong> La visita es corta y con vistas espectaculares, pero tiene grupos y horarios.</p>
+<p>El resto de Santiago, las plazas, la Rúa do Franco y el parque de la Alameda, se recorre a pie y sin entrada.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Lleva paraguas:</strong> en Galicia la lluvia es habitual todo el año.</li>

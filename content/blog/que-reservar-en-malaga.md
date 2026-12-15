@@ -21,6 +21,10 @@ faq:
     a: "La entrada general cuesta 7 € y los domingos desde las 14:00 es gratis. Confirma horarios en la web oficial."
   - q: "¿Qué excursiones se pueden hacer desde Málaga?"
     a: "Caminito del Rey, Nerja y Frigiliana, y Antequera con El Torcal."
+  - q: "¿Cuánto cuesta el Caminito del Rey?"
+    a: "10 € la entrada general y 18 € la visita guiada oficial; se compra en su web y en fines de semana de primavera se agota."
+  - q: "¿Cuándo es gratis la Alcazaba de Málaga?"
+    a: "Los domingos desde las 14:00, según el post de la Alcazaba con datos oficiales."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Málaga, la <strong>Alcazaba</strong> cuesta <strong>7 €</strong> (los domingos desde las 14:00 es gratis) y lo que más conviene reservar con antelación es la excursión al <strong>Caminito del Rey</strong>. Nerja, Frigiliana, Antequera y El Torcal se hacen en excursión de un día desde la ciudad.</div>
 
@@ -30,6 +34,15 @@ Málaga reúne ciudad monumental, museos y playa. Lo que suele convenir reservar
 
 Málaga se ve a pie, pero las mejores excursiones salen desde aquí. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/malaga-que-ver.html">qué ver en Málaga</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Málaga</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Alcazaba:</strong> entrada general 7 € (Alcazaba y Gibralfaro, 10 €; reducida 3 €); los domingos desde las 14:00 es gratis. Abre de 9:00 a 18:00 del 1 de noviembre al 31 de marzo y de 9:00 a 20:00 de abril a octubre</li>
+<li><strong>Catedral:</strong> en torno a unos 12 €</li>
+<li><strong>Caminito del Rey:</strong> la entrada general cuesta 10 € (visita guiada oficial, 18 €) y se compra en la web oficial. Son 8 km lineales de Ardales a El Chorro, con bus lanzadera de 2,50 € ida y vuelta</li>
+<li><strong>El Torcal de Antequera:</strong> entrada gratis; la lanzadera cuesta 3 € y el centro de visitantes abre de 9:30 a 17:00</li>
+<li><strong>Frigiliana:</strong> a unos 6 km de Nerja y una hora de Málaga; pasear es gratis</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">En la ciudad</span><h2>Alcazaba y free tours</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Alcazaba y el Teatro Romano</a></strong>: más en el post de la <a href="/blog/alcazaba-de-malaga.html">Alcazaba de Málaga</a></li>
@@ -50,6 +63,11 @@ Málaga se ve a pie, pero las mejores excursiones salen desde aquí. Esto es lo 
 <p><strong>Mediodía: centro y mercado.</strong> Calle Larios, la Catedral y el mercado de Atarazanas, con sus puestos de pescado y fruta.</p>
 <p><strong>Tarde: playa y espetos.</strong> La Malagueta es la playa urbana más cómoda; si vas a comer espetos de sardinas, mejor en un chiringuito de la costa que en pleno centro.</p>
 <p>Si te quedas más días, las excursiones a Ronda, Nerja o el Caminito del Rey son clásicos. Mira también <a href="/blog/malaga-que-ver.html">qué ver en Málaga</a>.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>El Caminito del Rey es lo primero que reservar.</strong> En primavera y fines de semana se agota, así que compra pronto en la web oficial y recuerda que es una ruta en un solo sentido, con transporte aparte para volver.</p>
+<p><strong>Para la Alcazaba, hay trucos sencillos.</strong> Si vas en domingo después de las 14:00 es gratis, aunque con más gente. Con visita guiada entiendes mejor la fortaleza, el Teatro Romano y la historia de la ciudad.</p>
+<p><strong>No necesitas reservar el centro ni la playa.</strong> Calle Larios, el mercado de Atarazanas, la Malagueta y el paseo del puerto son de acceso libre. Si quieres espetos, mejor en un chiringuito de la costa.</p>
+<p>Frigiliana y El Torcal son excursiones fáciles de combinar con coche. En El Torcal sube temprano: si el aparcamiento se llena, cortan el acceso.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Alcazaba:</strong> el horario cambia entre invierno y verano; confírmalo en la web oficial.</li>

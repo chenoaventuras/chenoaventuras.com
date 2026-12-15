@@ -21,6 +21,10 @@ faq:
     a: "Sí, con la excursión organizada desde Oviedo."
   - q: "¿Cuánto tiempo hace falta en Oviedo?"
     a: "Con un día ves la ciudad; el resto de Asturias pide más días."
+  - q: "¿Cuánto se tarda en ver Covadonga?"
+    a: "El santuario se ve en 1-2 horas; con los Lagos, un día completo."
+  - q: "¿Hay que reservar la Playa de las Catedrales?"
+    a: "En temporada alta sí, y además hace falta marea baja para recorrerla."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Oviedo la ciudad se ve a pie con un <strong>free tour</strong> o una <strong>visita guiada</strong>, y lo que más compensa reservar son las <strong>excursiones</strong>: Covadonga, la costa de Llanes y Tazones o Cudillero y Luarca. Sin coche, son la forma más cómoda de verlo.</div>
 
@@ -30,6 +34,15 @@ Oviedo es una de las capitales más agradables de caminar: peatonal, limpia y co
 
 Oviedo es el mejor punto de partida para Asturias. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/oviedo-que-ver.html">qué ver en Oviedo</a> y la <a href="/blog/ruta-del-alba.html">Ruta del Alba</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Oviedo y alrededores</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Covadonga:</strong> a unos 10 km de Cangas de Onís; la Santa Cueva y la basílica son gratis y el autobús a los Lagos en temporada es de pago. El santuario se ve en 1-2 horas y con los Lagos, un día completo</li>
+<li><strong>Cudillero:</strong> a unos 45 minutos de Oviedo; el pueblo se ve en 2-3 horas y con la playa del Silencio y una buena comida, sale un día redondo</li>
+<li><strong>Luarca:</strong> a unos 90 km de Oviedo; conviene confirmar reservas de restaurantes en verano</li>
+<li><strong>Ribadeo y Playa de las Catedrales:</strong> la playa exige marea baja y reserva de acceso en temporada alta</li>
+<li><strong>Ruta del Alba:</strong> sendero PR-AS 62 de unos 7 km; es muy popular, así que consulta normas y aforo en la web del parque antes de ir</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/oviedo/free-tour-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Oviedo</a></strong></li>
@@ -49,6 +62,11 @@ Oviedo es el mejor punto de partida para Asturias. Esto es lo que yo reservaría
 <p><strong>Tarde en el Naranco.</strong> Las iglesias prerrománicas de Santa María del Naranco y San Miguel de Lillo son únicas en Europa y se ven bien en una hora o dos.</p>
 <p><strong>Para cenar, una sidrería.</strong> El bulevar de la calle Gascona es el sitio clásico. Si pides sidra, deja que te la escancien: tiene su propio ritual.</p>
 <p>Con más días, Oviedo es una base excelente para el resto de Asturias. Más ideas en <a href="/blog/oviedo-que-ver.html">qué ver en Oviedo</a>.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>Reserva el acceso a la Playa de las Catedrales y mira las mareas.</strong> Es lo que más se estropea por improvisar: sin marea baja no se puede pasear por la playa.</p>
+<p><strong>Los Lagos de Covadonga y la Ruta del Alba piden planificación.</strong> En temporada hay autobús a los Lagos y la ruta del Alba limita el acceso, así que mira las normas antes de decidir el día.</p>
+<p><strong>Oviedo en sí se disfruta sin reservas.</strong> Catedral, Fontán, calles peatonales y estatuas se recorren caminando, y las iglesias del Naranco encajan muy bien en una tarde.</p>
+<p>Con base en Oviedo puedes hacer excursiones a la costa y a la montaña en el mismo viaje.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Playa de Las Catedrales:</strong> solo se ve bien con marea baja, así que mira las mareas antes de ir.</li>

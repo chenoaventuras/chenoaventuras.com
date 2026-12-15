@@ -21,6 +21,10 @@ faq:
     a: "15 € adultos y gratis para menores de 18 años, según su web oficial."
   - q: "¿Qué excursiones se hacen desde Bilbao?"
     a: "Gaztelugatxe con Guernica y Bermeo, y San Sebastián con Hondarribia y Getaria."
+  - q: "¿Cuánto cuesta el Guggenheim?"
+    a: "15 € adultos; 7,50 € estudiantes de 18 a 25 años y mayores de 65; los menores de 18 entran gratis."
+  - q: "¿Hay que reservar Gaztelugatxe?"
+    a: "Es gratis, pero en Semana Santa, puentes, fines de semana de primavera y otoño y todos los días de verano hay que reservar en la web de la Diputación."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Bilbao, la entrada del <strong>Museo Guggenheim</strong> cuesta <strong>15 €</strong> para adultos según su web oficial (menores de 18, gratis). Para <strong>San Juan de Gaztelugatxe</strong> hace falta reservar el acceso, y una excursión organizada evita complicarse con el transporte.</div>
 
@@ -30,6 +34,12 @@ Bilbao se disfruta caminando: el Casco Viejo, la ría y el Guggenheim están a u
 
 Bilbao se ve en un día y las mejores escapadas salen desde aquí. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/bilbao-que-ver.html">qué ver en Bilbao</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Bilbao</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Museo Guggenheim:</strong> 15 € adultos; 7,50 € estudiantes (18-25) y mayores de 65; menores de 18, gratis. Abre de martes a domingo de 10:00 a 19:00 y el lunes cierra salvo excepciones. No tiene parking propio</li>
+<li><strong>San Juan de Gaztelugatxe:</strong> entrar es gratis, pero hay que reservar en la web de la Diputación de Bizkaia en Semana Santa, puentes, fines de semana de primavera y otoño y todos los días de verano. Son casi 3 km y unos 75 minutos entre ida y vuelta, con fuerte desnivel</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Guggenheim</span><h2>Entradas y visita guiada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/bilbao/entradas-museo-guggenheim/?aid=110968" target="_blank" rel="noopener sponsored">Entrada al Museo Guggenheim Bilbao</a></strong>: más en el post del <a href="/blog/museo-guggenheim-bilbao.html">Guggenheim</a></li>
@@ -51,6 +61,11 @@ Bilbao se ve en un día y las mejores escapadas salen desde aquí. Esto es lo qu
 <p><strong>Mediodía: Casco Viejo.</strong> Las Siete Calles y la plaza Nueva son el sitio para el pintxo-pote. Con un free tour entiendes de dónde viene cada rincón y qué locales merecen la pena.</p>
 <p><strong>Tarde: miradores.</strong> Subir a Artxanda (hay funicular) regala la mejor panorámica de la ciudad. Si el día se da, es un plan que no cuesta casi nada.</p>
 <p>Con más días, la costa vasca queda muy cerca. Mira el resto de <a href="/blog/bilbao-que-ver.html">qué ver en Bilbao</a> para completar la ruta.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>Gaztelugatxe es lo que más depende de la reserva.</strong> Es gratis, pero en buena parte del año hay que sacar el acceso por adelantado. Si vas en un puente o en verano, hazlo antes de cerrar el resto del plan.</p>
+<p><strong>Para el Guggenheim, mira el día y la hora.</strong> Cierra los lunes y no tiene parking propio, así que lo más cómodo es llegar caminando junto a la ría. Con entrada anticipada evitas colas en fines de semana.</p>
+<p><strong>El Casco Viejo no necesita reserva.</strong> Las Siete Calles, la plaza Nueva y el Arenal se disfrutan sin horario. Un free tour sirve para saber qué pintxo-pote merece la pena.</p>
+<p>Si te sobra un día, la costa vasca ofrece muchas excursiones de medio día en coche o con tour organizado.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Guggenheim:</strong> mira su horario oficial antes de ir, sobre todo los lunes.</li>

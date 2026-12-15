@@ -21,6 +21,10 @@ faq:
     a: "La entrada básica cuesta 12 € y la reducida 8 €, según su web oficial."
   - q: "¿Cuántas horas hacen falta en Toledo?"
     a: "Con un día ves lo principal; con una noche, además, sus rutas de leyendas."
+  - q: "¿Cuánto cuesta la Catedral de Toledo?"
+    a: "12 € la básica, 8 € la reducida y 6 € de 8 a 14 años; los menores de 8 entran gratis."
+  - q: "¿Cuánto se tarda de Madrid a Toledo?"
+    a: "Unos 30-35 minutos en tren Avant desde Atocha."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Toledo, la <strong>Catedral Primada</strong> cuesta <strong>12 €</strong> la entrada básica según su web oficial (lunes a sábado de 10:00 a 18:30; domingos de 14:00 a 18:30). Lo demás —free tours, rutas subterráneas y nocturnas— se reserva con pocos días, y para <strong>Puy du Fou</strong> conviene comprar con antelación.</div>
 
@@ -30,6 +34,14 @@ Toledo se ve en un día, pero tiene tantas capas que merece ir con guía: catedr
 
 Toledo se ve en un día, pero con guía se entiende mucho mejor. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/toledo-que-ver.html">qué ver en Toledo</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Toledo</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Catedral:</strong> 12 € la entrada básica, 8 € la reducida y 6 € de 8 a 14 años; menores de 8, gratis. De lunes a sábado de 10:00 a 18:30 y domingos de 14:00 a 18:30; se puede acceder hasta 30 minutos antes del cierre</li>
+<li><strong>Llegar desde Madrid:</strong> en tren Avant desde Atocha tardas unos 30-35 minutos; en autobús, alrededor de una hora</li>
+<li><strong>De la estación al casco:</strong> hay una cuesta: cuenta de 20 a 30 minutos a pie o toma un autobús urbano</li>
+<li><strong>Puy du Fou:</strong> a unos 75 km de Madrid; la temporada 2026 acaba el 5 de enero de 2027 y la de 2027 empieza el 13 de marzo. Entrada de día desde unos 31 € y con espectáculo nocturno desde unos 54 €</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Monumentos</span><h2>Catedral y tres culturas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/toledo/visita-guiada-catedral-toledo/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Catedral de Toledo</a></strong>: más en el post de la <a href="/blog/catedral-de-toledo.html">Catedral de Toledo</a></li>
@@ -52,6 +64,11 @@ Toledo se ve en un día, pero con guía se entiende mucho mejor. Esto es lo que 
 <p><strong>A mediodía, comer sin prisa.</strong> Toledo tiene buenos restaurantes de cocina manchega y, por supuesto, mazapán para llevarte a casa.</p>
 <p><strong>Por la tarde, el Tajo y los miradores.</strong> Si caminas por el río hasta alguno de los miradores, entiendes el porqué de la ciudad amurallada sobre la roca.</p>
 <p>Si puedes quedarte a dormir, ve de noche: Toledo es otra ciudad sin los grupos de turistas. Más en <a href="/blog/toledo-que-ver.html">qué ver en Toledo</a>.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>Reserva la Catedral y las visitas guiadas en fin de semana.</strong> Llegan muchos grupos desde Madrid y los domingos la catedral abre solo por la tarde, así que no te dejes ese dato para el último momento.</p>
+<p><strong>Con guía se entiende mucho mejor Toledo.</strong> Las tres culturas, las sinagogas, la mezquita del Cristo de la Luz y las leyendas de los callejones tienen más sentido contadas por alguien. Si prefieres ir por libre, el Tajo y los miradores no cuestan nada.</p>
+<p><strong>Puy du Fou es un plan aparte.</strong> Necesita todo el día, hay que mirar el calendario porque no abre a diario y se disfruta más con el espectáculo nocturno.</p>
+<p>Si puedes, duerme en Toledo: de noche, sin los grupos, es otra ciudad.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Catedral:</strong> el 24 y el 31 de diciembre abre de 10:00 a 14:00 y el 25 de diciembre y el 1 de enero está cerrada, según su web oficial.</li>

@@ -21,6 +21,10 @@ faq:
     a: "15 € la general y 12 € la reducida, según su web oficial."
   - q: "¿Se puede entrar gratis a la Mezquita?"
     a: "De lunes a sábado de 8:30 a 9:30, salvo celebraciones extraordinarias."
+  - q: "¿Cuánto tiempo hace falta para visitar la Mezquita de Córdoba?"
+    a: "Entre una hora y hora y media para lo esencial; más si subes a la torre o haces visita guiada."
+  - q: "¿Medina Azahara es gratis?"
+    a: "La entrada es gratuita para ciudadanos de la UE; el autobús desde Córdoba y la lanzadera sí se pagan. Cierra los lunes."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Córdoba, la entrada general de la <strong>Mezquita-Catedral</strong> cuesta <strong>15 €</strong> (12 € reducida; menores de 10 años, gratis) según su web oficial. También puedes entrar gratis de lunes a sábado de 8:30 a 9:30, salvo celebraciones. <strong>Medina Azahara</strong> merece una reserva aparte.</div>
 
@@ -30,6 +34,15 @@ Córdoba es una de esas ciudades donde un día bien organizado cunde el triple. 
 
 Córdoba se ve a pie, pero Medina Azahara queda fuera de la ciudad. Esto es lo que yo reservaría. Para el itinerario, mira <a href="/blog/cordoba-que-ver.html">qué ver en Córdoba</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Córdoba</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Mezquita-Catedral:</strong> general 15 € y reducida 12 € (menores de 10 años, gratis); la torre campanario cuesta 4 € más y la visita nocturna «El Alma de Córdoba», 25 €</li>
+<li><strong>Entrada gratis:</strong> de lunes a sábado de 8:30 a 9:30, salvo celebraciones extraordinarias; el acceso se cierra unos 10 minutos antes</li>
+<li><strong>Horario general:</strong> suele ser de 10:00 a 19:00, pero cambia según el día; la venta se corta media hora antes del cierre</li>
+<li><strong>Medina Azahara:</strong> la entrada es gratuita para ciudadanos de la UE; lo que se paga es el transporte: unos 9-10 € el autobús ida y vuelta desde Córdoba y unos 2,50-3 € la lanzadera</li>
+<li><strong>Cuándo abre Medina Azahara:</strong> de martes a domingo; los lunes cierra. Calcula entre 2 y 3 horas con el museo y el yacimiento</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Mezquita</span><h2>Entradas y visita guiada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/cordoba/entradas-mezquita-cordoba/?aid=110968" target="_blank" rel="noopener sponsored">Entradas a la Mezquita-Catedral de Córdoba</a></strong>: más datos en el post de la <a href="/blog/mezquita-de-cordoba.html">Mezquita de Córdoba</a></li>
@@ -51,6 +64,11 @@ Córdoba se ve a pie, pero Medina Azahara queda fuera de la ciudad. Esto es lo q
 <p><strong>A mediodía, a pie por la judería y los patios.</strong> Las callejas blancas, la antigua sinagoga y los rincones con macetas se disfrutan mejor caminando sin horario. Si vas en <a href="/blog/cordoba-patios-juderia.html">época de patios</a>, apunta bien las fechas, porque las casas abren solo unos días.</p>
 <p><strong>Por la tarde, el Alcázar y el puente.</strong> Los jardines del Alcázar de los Reyes Cristianos y el paseo por el Puente Romano al atardecer cierran bien el día. Medina Azahara, en cambio, mejor en media jornada aparte, con transporte previsto.</p>
 <p>Si solo tienes un día, mi orden sería: Mezquita a primera hora, comida, judería, Alcázar y puente al final. Si tienes dos, dedica el segundo a Medina Azahara y a perderte por los barrios.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>Reserva sí o sí la hora de la Mezquita si no vas a la entrada gratuita.</strong> Es el monumento que concentra a casi todos los visitantes. Si quieres verla con calma y con explicaciones, la visita guiada compensa, porque el recinto tiene siglos de historia superpuestos y es fácil recorrerlo sin entender qué parte es de cada época.</p>
+<p><strong>Medina Azahara pide más planificación que cualquier otra cosa en Córdoba.</strong> No se llega en coche hasta las ruinas: hay que aparcar en el Centro de Visitantes y subir en lanzadera, o ir en el autobús desde la ciudad, que tiene pocas salidas al día. Por eso conviene mirar horarios antes de decidir qué día lo metes, y recordar que los lunes está cerrado.</p>
+<p><strong>No hace falta reservar nada para el resto.</strong> El puente romano, la judería, la calleja de las Flores y los patios (cuando abren) se recorren a pie y sin entrada. Un free tour es buena idea si es tu primera vez y quieres que te cuenten la historia, pero no es obligatorio.</p>
+<p>Si vas en pocos días, dedica una mañana a la Mezquita, una tarde a pasear la judería y el puente y, si te sobra tiempo, otra media jornada a Medina Azahara.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Mezquita:</strong> si quieres la entrada gratuita de la mañana, llega con tiempo y confirma en su web que no hay celebraciones.</li>

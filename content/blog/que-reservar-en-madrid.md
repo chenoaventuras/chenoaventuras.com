@@ -21,6 +21,10 @@ faq:
     a: "Es una buena forma de orientarte el primer día. Se paga la voluntad al final, y conviene reservar plaza con antelación."
   - q: "¿Qué excursiones se pueden hacer desde Madrid?"
     a: "Toledo, Segovia, El Escorial y, en temporada de lavanda, los campos de Brihuega son las más populares."
+  - q: "¿Qué museos de Madrid son gratis?"
+    a: "Varios tienen tramos gratuitos, como el Prado y el Reina Sofía en ciertas franjas; los horarios cambian, así que confírmalos en sus webs oficiales."
+  - q: "¿Cuánto cuesta el Museo del Prado?"
+    a: "La entrada general cuesta 15 € y la reducida 7,50 €, con pase horario al comprar."
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Madrid compra online la entrada del <strong>Palacio Real</strong> y del <strong>Museo del Prado</strong>, sobre todo en fines de semana y puentes: ahorras cola. Para el resto, los <strong>free tours</strong> y las <strong>excursiones</strong> a Toledo, Segovia o El Escorial se reservan sin problema con unos días de antelación.</div>
 
@@ -30,6 +34,15 @@ Madrid tiene tantos museos y palacios que sin planificar se pierde mucho tiempo 
 
 Madrid tiene mucho que ver y no todo hace falta reservarlo. Esto es lo que yo compraría antes de ir y lo que dejaría para decidir allí. Si todavía no sabes qué visitar, empieza por <a href="/blog/madrid-que-ver.html">qué ver en Madrid en 2 días</a>.
 
+<div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Madrid</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Museo del Prado:</strong> general 15 € y reducida 7,50 €; al comprar eliges pase horario. Abre de lunes a sábado de 10:00 a 20:00 y domingos y festivos de 10:00 a 19:00</li>
+<li><strong>Palacio Real:</strong> 18 € (reducida 9 €); de octubre a marzo es gratis de lunes a jueves de 16:00 a 18:00, con último acceso a las 17:00. En invierno abre de lunes a sábado de 10:00 a 18:00</li>
+<li><strong>Reina Sofía:</strong> 12 € la general; gratis de lunes a sábado de 19:00 a 21:00 (los martes cierra) y los domingos de 12:30 a 14:30 reservando entrada</li>
+<li><strong>El Escorial:</strong> 14 € (reducida 7 €); de octubre a marzo abre de martes a domingo de 10:00 a 18:00 y cierra los lunes. Es gratis miércoles y domingos de 15:00 a 18:00 con documento de la UE</li>
+<li><strong>Toledo desde Madrid:</strong> unos 30-35 minutos en tren Avant desde Atocha; con autobús o coche, en torno a una hora</li>
+</ul>
+<p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Imprescindibles</span><h2>Lo que conviene comprar online</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/madrid/entrada-palacio-real-madrid/?aid=110968" target="_blank" rel="noopener sponsored">Entrada al Palacio Real de Madrid</a></strong>: la visita más popular; mira antes si hay actos oficiales que cierren salas</li>
@@ -62,6 +75,11 @@ Madrid tiene mucho que ver y no todo hace falta reservarlo. Esto es lo que yo co
 <p><strong>Mediodía: tapas y paseo.</strong> La Latina y el Rastro (los domingos) para comer algo sin prisas.</p>
 <p><strong>Tarde: Prado y Retiro.</strong> Una hora y media de museo y luego el parque. Si el día lo permite, termina en el Templo de Debod para ver la puesta de sol.</p>
 <p>Si tienes más días, Toledo, Segovia o El Escorial son excursiones muy fáciles. Más en <a href="/blog/madrid-que-ver.html">qué ver en Madrid</a>.</p>
+<div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
+<p><strong>Compra online el Prado y el Palacio Real.</strong> Al comprar el Prado eliges pase horario, y el Palacio Real es de los monumentos que más cola acumula. Ir con la entrada en el móvil ahorra bastante tiempo de pie.</p>
+<p><strong>Las entradas gratuitas funcionan, pero con colas.</strong> Los tramos gratis del Prado, el Palacio Real o el Reina Sofía ahorran dinero, pero también reúnen a mucha gente. Si tu tiempo vale más que la entrada, elige una franja de pago a primera hora.</p>
+<p><strong>No hace falta reservar para pasear.</strong> La Plaza Mayor, la Puerta del Sol, Cibeles, el Retiro o el Templo de Debod son gratis y de libre acceso. Para ver los barrios con contexto, un free tour o una ruta de leyendas por el centro funciona muy bien.</p>
+<p>Si tienes un tercer día, El Escorial, Toledo o Segovia son excursiones muy cómodas que conviene dejar atadas con antelación.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Compra online</strong> el Palacio Real y el Prado: ahorrarás cola, sobre todo fines de semana y puentes.</li>
