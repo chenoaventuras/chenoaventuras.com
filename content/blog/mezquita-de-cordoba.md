@@ -31,6 +31,14 @@ actividades:
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-mezquita-cordoba/"
   - t: "Entradas a la Mezquita-Catedral con audioguía"
     u: "https://www.civitatis.com/es/cordoba/entradas-mezquita-cordoba/"
+  - t: "Free tour por Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-cordoba/"
+  - t: "Visita guiada al Alcázar de los Reyes Cristianos"
+    u: "https://www.civitatis.com/es/cordoba/alcazar-reyes-cristianos/"
+  - t: "Excursión a Medina Azahara"
+    u: "https://www.civitatis.com/es/cordoba/medina-azahara/"
+  - t: "Espectáculo flamenco en Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/espectaculo-flamenco/"
 comer:
   - n: "Bodegas Mezquita Ribera"
     r: 4.8

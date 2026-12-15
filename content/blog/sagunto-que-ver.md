@@ -16,6 +16,12 @@ wide: true
 actividades:
   - t: "Visita guiada por Sagunto"
     u: "https://www.civitatis.com/es/sagunto/visita-guiada-sagunto/"
+  - t: "Free tour por Valencia"
+    u: "https://www.civitatis.com/es/valencia/free-tour-valencia/"
+  - t: "Entrada al Oceanogràfic"
+    u: "https://www.civitatis.com/es/valencia/entrada-oceanografic/"
+  - t: "Excursión a la Albufera"
+    u: "https://www.civitatis.com/es/valencia/excursion-albufera/"
 faqTitulo: "Dudas sobre Sagunto"
 faq:
   - q: "¿Por qué es famoso el asedio de Sagunto?"

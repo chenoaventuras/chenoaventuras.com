@@ -26,6 +26,12 @@ faq:
 actividades:
   - t: "Visita a Bodegas Bilbaínas"
     u: "https://www.civitatis.com/es/haro/visita-bodegas-bilbainas/"
+  - t: "Laguardia: visita a bodega y cata"
+    u: "https://www.civitatis.com/es/logrono/excursion-laguardia-visita-bodega-cata/"
+  - t: "Visita a las bodegas Campo Viejo"
+    u: "https://www.civitatis.com/es/logrono/visita-bodegas-campo-viejo/"
+  - t: "Free tour por Logroño"
+    u: "https://www.civitatis.com/es/logrono/free-tour-logrono/"
 comer:
   - n: "Restaurante Alboroque Haro"
     r: 4.9

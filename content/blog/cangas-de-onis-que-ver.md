@@ -18,8 +18,12 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
   - t: "Barranquismo en Arriondas"
     u: "https://www.civitatis.com/es/arriondas/barranquismo-arriondas/"
+  - t: "Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/ribadesella/descenso-sella/"
+  - t: "Covadonga, Cangas de Onís y Lastres desde Oviedo"
+    u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
 faqTitulo: "Dudas sobre Cangas de Onís"
-updated: 2026-12-09
+updated: 2026-12-15
 faq:
   - q: "¿Cuánto tiempo fue capital Cangas de Onís?"
     a: "Según varias fuentes, hasta el año 774, cuando la corte se trasladó a Pravia; después Oviedo se convertiría en la capital definitiva. Los historiadores recuerdan que la corte fue itinerante en los primeros tiempos."
