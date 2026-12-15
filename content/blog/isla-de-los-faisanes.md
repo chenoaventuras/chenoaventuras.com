@@ -114,6 +114,9 @@ Y aquí se firmó la paz entre España y Francia en 1659. Te lo cuento 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/guia-monte-igueldo.html">Monte Igueldo</a>, <a href="/blog/pasaia-que-ver.html">qué ver en Pasaia</a> y <a href="/blog/cuevas-de-zugarramurdi.html">Zugarramurdi</a>.</p>
 
+<div class="guide__head"><span class="eyebrow">El traspaso</span><h2>Cómo cambia de país cada seis meses</h2></div>
+<p>Cada <strong>1 de febrero</strong> pasa a España y cada <strong>1 de agosto</strong> a Francia. Mientras escribo esto (diciembre de 2026) la administra Francia, y <strong>el 1 de febrero de 2027</strong> volverá a manos españolas. La responsabilidad recae en los comandantes navales de <strong>San Sebastián</strong> y <strong>Bayona</strong>, que actúan como representantes de cada Estado. Según la prensa, el relevo se hace en una ceremonia sencilla, con poca gente, y hasta 2012 se hacía por correspondencia. Las fuentes no coinciden del todo en cómo es el acto, así que no esperes un evento público: la isla sigue cerrada al visitante.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

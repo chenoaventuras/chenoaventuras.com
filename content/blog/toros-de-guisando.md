@@ -74,6 +74,8 @@ Te cuento qué ver 👇
 
 <p>Muy cerca tienes la <a href="/blog/sierra-de-gredos.html">Sierra de Gredos</a> y, ya en la capital, <a href="/blog/avila-que-ver.html">Ávila</a>.</p>
 
+<div class="guide__note"><strong>Para confirmar o pedir visita fuera de horario:</strong> el portal de turismo de Castilla y León da el teléfono <strong>918 625 002</strong> y, para visitas fuera de horario, el correo <strong>visitastorosguisando@gmail.com</strong>. Enfrente, en la falda del cerro, está el <strong>monasterio de San Jerónimo de Guisando</strong>, que se visita con cita previa.</div>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Hazlo de camino</b> a Gredos o al Valle del Tiétar.</li><li><b>Busca los otoños</b> los castañares de El Tiemblo están muy cerca.</li><li><b>Lee la historia antes</b> así la visita gana mucho.</li></ul></div>
 
 <!--actividades-->

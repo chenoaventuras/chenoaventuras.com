@@ -101,6 +101,14 @@ Te cuento por qué pasa esto y qué ver allí 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ochate-pueblo-maldito/san-vicentejo.webp" alt="Ermita románica de San Vicentejo en el Condado de Treviño" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La ermita de San Vicentejo</h3><p>Una ermita <strong>románica</strong> pequeña y muy poco conocida, de camino a Ochate.</p></div></li>
 </ol>
 
+<div class="guide__head"><span class="eyebrow">Más cosas que ver</span><h2>Las Gobas de Laño y San Formerio</h2></div>
+<p>Además del pueblo de Treviño y Ochate, el condado esconde dos paradas que merecen el desvío:</p>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🕳️ Las Gobas de Laño</h3><p>Un conjunto de <strong>cuevas excavadas a mano</strong> en la roca por eremitas en la Alta Edad Media. Según las rutas, son unas 13 en Laño y otras 18 en la zona de Santorkaria, y por ellas la zona se conoce como la <strong>«Capadocia vasca»</strong>. Es un paseo corto; lleva calzado con agarre si ha llovido.</p></div>
+<div class="guide__tip"><h3>⛪ Ermita de San Formerio</h3><p>En Pangua, sobre una colina, es el santuario del patrón del condado y da <strong>vistas a toda la comarca</strong>. Su romería se celebra hacia el <strong>25 de septiembre</strong> (algunas fuentes la sitúan en el domingo más cercano; confirma la fecha en el Ayuntamiento). Se llega en coche y allí no hay bares.</p></div>
+<div class="guide__tip"><h3>🕯️ Romería de Santa Marina</h3><p>En Laño, el <strong>18 de julio</strong>: procesión, misa en la ermita y merienda, con visita a las cuevas. Confirma el programa cada año.</p></div>
+</div>
+
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Condado de Treviño</h2></div>
 <div class="guide__howto"><p>Desde <strong>Vitoria-Gasteiz</strong>, por la A-2622 hacia el sur: en 20 minutos estás en Treviño. Desde Burgos, por la A-1 hasta La Puebla de Arganzón (algo más de 1 hora).</p><p>Para llegar a Ochate, en su post te explico el camino.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Trevi%C3%B1o%2C%20Burgos" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
