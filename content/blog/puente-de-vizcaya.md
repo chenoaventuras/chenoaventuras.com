@@ -30,6 +30,10 @@ faq:
     a: "Sí, la barquilla colgada lleva coches y personas de una orilla a otra. También puedes cruzar a pie por arriba, a 45 metros de altura."
   - q: "¿Dónde está el Puente de Vizcaya?"
     a: "Une Portugalete y Las Arenas (Getxo), a ambos lados de la ría de Bilbao."
+  - q: "¿Quién diseñó el Puente de Vizcaya?"
+    a: "El arquitecto Alberto de Palacio, discípulo de la escuela de Eiffel. Se inauguró en 1893."
+  - q: "¿Cuánto tarda la barquilla en cruzar?"
+    a: "Un par de minutos aproximadamente, según las guías. El precio varía; confírmalo en la web oficial."
 actividades:
   - t: "Puente de Vizcaya: tour en grupo reducido por Getxo"
     u: "https://www.getyourguide.es/bilbao-l93/bilbao-tour-en-grupo-reducido-por-getxo-y-el-puente-de-vizcaya-t350176/"
@@ -90,6 +94,9 @@ Además, puedes cruzarlo por arriba, a 45 metros de altura. Te cuento precios y 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Puente de Vizcaya</h2></div>
 <div class="guide__howto"><p>En <strong>metro de Bilbao</strong>, parada Portugalete (lado izquierdo) o Areeta (lado de Getxo), a pocos minutos andando del puente.</p><p>En coche puedes cruzar en la barquilla pagando el billete del vehículo.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Puente%20de%20Vizcaya%2C%20Portugalete" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<div class="guide__head"><span class="eyebrow">Datos</span><h2>Quién lo diseñó y cómo funciona</h2></div>
+<p>El puente lo diseñó el arquitecto <strong>Alberto de Palacio</strong>, que se formó con la escuela de Eiffel, y se inauguró en <strong>1893</strong> para unir las dos orillas de la ría sin estorbar a los barcos. Tiene una pasarela alta para peatones y una <strong>barquilla</strong> que cruza colgada de los cables, en un viaje de un par de minutos.</p>
+<p>Según varias guías, la barquilla cruza por <strong>alrededor de 1 €</strong> y subir a la pasarela alta se paga aparte, pero los precios cambian: consulta la web oficial antes de ir.</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz las dos</b>: cruza abajo en barquilla y vuelve por arriba en la pasarela.</li><li><b>Día despejado</b>: desde la pasarela se ve hasta el mar Cantábrico.</li><li><b>Si te da vértigo</b>: el suelo de la pasarela es de rejilla: lo verás todo bajo tus pies.</li><li><b>Pintxos en Portugalete</b>: termina en el casco viejo.</li></ul></div>
 
 <!--faq-->

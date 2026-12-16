@@ -31,6 +31,10 @@ faq:
     a: "En coche, en 1 hora y cuarto por la C-32 y Lloret de Mar."
   - q: "¿Qué es el Pelegrí de Tossa?"
     a: "Una peregrinación a pie de 40 km que se hace cada 20 de enero desde Tossa de Mar hasta Santa Coloma de Farners, por un voto a San Sebastián de hace más de 500 años."
+  - q: "¿Dónde está la estatua de Ava Gardner en Tossa?"
+    a: "En la Vila Vella, en un mirador de la zona amurallada. Se llega andando desde la playa grande."
+  - q: "¿Cuánto se tarda en ver la Vila Vella?"
+    a: "Entre una y dos horas, subiendo a las torres y al faro y paseando por las callejuelas."
 actividades:
   - t: "Tossa de Mar: kayak guiado y snorkel"
     u: "https://www.getyourguide.es/tossa-de-mar-l90930/tossa-de-mar-excursion-guiada-en-kayak-y-snorkel-t475482/"
@@ -101,6 +105,9 @@ Te cuento la historia y qué ver en su espectacular **Vila Vella** amurallada �
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Tossa de Mar</h2></div>
 <div class="guide__howto"><p>Desde <strong>Barcelona</strong>, 1 hora y cuarto por la C-32 y Lloret. Desde Girona, unos 45 minutos.</p><p>En verano el aparcamiento es complicado: llega pronto.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Vila%20Vella%2C%20Tossa%20de%20Mar" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<div class="guide__head"><span class="eyebrow">Datos</span><h2>Murallas, torres y faro</h2></div>
+<p>La <strong>Vila Vella</strong> es un recinto amurallado de origen medieval, levantado entre los siglos XII y XIV para defenderse de los piratas. La torre más conocida es la <strong>Torre d'en Jonàs</strong>, y arriba del todo está el faro, con un pequeño museo sobre señales marítimas.</p>
+<p>Las fuentes no coinciden en el año del rodaje de <em>Pandora y el holandés errante</em> (1950 o 1951), así que no lo fijo. Lo que sí está en la Vila Vella es la <strong>estatua de Ava Gardner</strong> en un mirador, un buen sitio para la foto.</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve temprano</b>: en verano la Vila Vella se llena.</li><li><b>Camino de ronda</b>: senderos costeros a calas escondidas.</li><li><b>Barco</b>: hay excursiones en barco a otras calas de la Costa Brava.</li></ul></div>
 
 <!--faq-->
