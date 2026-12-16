@@ -29,6 +29,10 @@ faq:
     a: "En Vilanova de Sau (Osona), a unos 25 minutos de Vic."
   - q: "¿Cómo llegar a Sant Romà de Sau?"
     a: "En coche hasta Vilanova de Sau (Osona, Barcelona), a unos 25 minutos de Vic."
+  - q: "¿Cuándo se construyó la iglesia de Sant Romà de Sau?"
+    a: "Es del siglo XI; las fuentes dan 1061 como año de consagración."
+  - q: "¿Cuándo se ve la iglesia fuera del agua?"
+    a: "Cuando el nivel del pantano de Sau baja mucho por la sequía. Consulta el nivel en la Agència Catalana de l'Aigua antes de ir."
 comer:
   - n: "Restaurant Fussimanya"
     r: 4.6
@@ -89,6 +93,9 @@ Te cuento su historia y desde dónde verla 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Sant Romà de Sau</h2></div>
 <div class="guide__howto"><p>Desde <strong>Vic</strong>, unos 25 minutos hacia Vilanova de Sau. Desde Barcelona, 1 hora y cuarto por la C-17.</p><p>Hay zonas de aparcamiento junto al pantano y caminos hasta la orilla.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Sant%20Rom%C3%A0%20de%20Sau%2C%20Vilanova%20de%20Sau" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<div class="guide__head"><span class="eyebrow">Datos</span><h2>La iglesia: más de 900 años</h2></div>
+<p>La iglesia es un templo <strong>románico lombardo del siglo XI</strong>, consagrado en <strong>1061</strong> según las fuentes (alguna data la torre en 1062). En el siglo XVIII perdió el ábside y el campanario se cubrió con un tejado piramidal. La torre se restauró en <strong>1999</strong> porque la estructura corría riesgo.</p>
+<p>Ojo con las fechas del embalse: unas fuentes dicen que el pueblo quedó bajo el agua en 1962 y otras en 1965. Y si vas, ten en cuenta que la iglesia solo asoma cuando el pantano baja mucho, por la sequía; mira el nivel actual en la Agència Catalana de l'Aigua antes de desplazarte.</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el nivel antes</b>: las webs de embalses de Cataluña lo dan al día.</li><li><b>Tavertet</b>: un pueblo de piedra al borde del acantilado, a 30 minutos.</li><li><b>Rupit</b>: otro de los pueblos más bonitos de Osona, muy cerca.</li></ul></div>
 
 <!--faq-->

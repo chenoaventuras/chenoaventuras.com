@@ -48,7 +48,7 @@ Imagina vivir en España pero tener que **salir del país** cada vez que quieres
 
 Es lo que se llama un *pene-enclave*. Te cuento cómo es y cómo visitarlo 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Os de Civís</strong> (Lleida) solo tiene carretera <strong>desde Andorra</strong> (a 10 km de Sant Julià de Lòria), a casi 1.500 m de altitud y con unos 25 habitantes. Lleva el <strong>DNI</strong>: entras y sales de Andorra con su aduana.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Os de Civís</strong> (Lleida) solo tiene carretera <strong>desde Andorra</strong> (a 10 km de Sant Julià de Lòria), a casi 1.500 m de altitud y con pocas decenas de habitantes (las cifras varían según la fuente). Lleva el <strong>DNI</strong>: entras y sales de Andorra con su aduana.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🇫🇷</b><span>Pasar por Francia</span></div><div><b>🛂</b><span>Documentación</span></div><div><b>🏘️</b><span>Pueblo</span></div><div><b>❄️</b><span>Invierno</span></div><div><b>🏔️</b><span>Montaña</span></div></div>
@@ -56,7 +56,7 @@ Es lo que se llama un *pene-enclave*. Te cuento cómo es y cómo visitarlo 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Os de Civís</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Alt Urgell (Lleida)</strong>, a casi 1.500 m de altitud, a 10 km de <strong>Sant Julià de Lòria</strong> (Andorra).</p></div>
-<div class="guide__tip"><h3>👥 Vecinos</h3><p>Apenas <strong>25 habitantes</strong> censados según el INE.</p></div>
+<div class="guide__tip"><h3>👥 Vecinos</h3><p>Pocas decenas de <strong>habitantes</strong> (la cifra varía según la fuente) censados según el INE.</p></div>
 <div class="guide__tip"><h3>🛂 Documentación</h3><p>Lleva <strong>DNI</strong>: entras y sales de Andorra, con su aduana.</p></div>
 </div>
 
