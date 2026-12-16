@@ -72,7 +72,7 @@ guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
 <div class="guide__head"><span class="eyebrow">Las luces</span><h2>Qué se sabe del encendido</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📅 Fecha</h3><p><strong>Miércoles 16 de diciembre</strong> de 2026.</p></div>
-<div class="guide__tip"><h3>📍 Lugar</h3><p>La <strong>Plaza Mayor</strong>, en una gala que presenta <strong>Jesús Vázquez</strong>, embajador de la iniciativa, con el alcalde y directivos de Ferrero Rocher.</p></div>
+<div class="guide__tip"><h3>📍 Lugar</h3><p>La <strong>Plaza Mayor</strong>, en una gala que presentó <strong>Jesús Vázquez</strong>, embajador de la iniciativa, con el alcalde y directivos de Ferrero Rocher.</p></div>
 <div class="guide__tip"><h3>🕖 Hora</h3><p>La gala arrancó sobre las <strong>20:00 h</strong> y el encendido llegó hacia las <strong>20:30 h</strong>, tras la cuenta atrás. Ahora las luces ya están puestas: lo mejor es ir al anochecer.</p></div>
 <div class="guide__tip"><h3>⏳ Hasta cuándo</h3><p>Un medio apunta que podrían verse hasta después de Reyes, sin fecha oficial.</p></div>
 </div>
