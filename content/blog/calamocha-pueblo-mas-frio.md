@@ -31,6 +31,10 @@ faq:
     a: "De día sí, pero las noches son frescas."
   - q: "¿Dónde está Calamocha?"
     a: "En el valle del Jiloca (Teruel), a medio camino entre Teruel y Zaragoza, junto a la A-23."
+  - q: "¿Dónde se midieron exactamente los -30 °C?"
+    a: "En el observatorio Calamocha-VOR (término de Fuentes Claras, Teruel), el 17 de diciembre de 1963, según AEMET."
+  - q: "¿Es el récord absoluto de frío de España?"
+    a: "Es el récord en una zona habitada. En una estación de montaña sin población (Estany Gento, Lleida) se registraron -32 °C en 1956."
 comer:
   - n: "Casa Domingo- Jamón de Calamocha"
     r: 4.6
@@ -78,6 +82,9 @@ Te cuento qué es el «triángulo del frío», por qué en verano se está tan b
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Calamocha</h2></div>
 <div class="guide__howto"><p>Por la <strong>A-23</strong> (Autovía Mudéjar): 1 hora desde Zaragoza y 50 minutos desde Teruel.</p><p>Molina de Aragón está a unos 50 minutos por carretera.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Calamocha%2C%20Teruel" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<div class="guide__head"><span class="eyebrow">Datos</span><h2>El récord de los -30 °C, con precisión</h2></div>
+<p>Según AEMET, el <strong>17 de diciembre de 1963</strong> se midieron <strong>-30 °C</strong> en el observatorio <strong>Calamocha-VOR</strong>, que en realidad estaba en el término de <strong>Fuentes Claras</strong>, junto a Calamocha. Es la temperatura más baja registrada en España en una zona habitada. Ese mismo día se hablaba de unos -28 °C en la cercana Molina de Aragón.</p>
+<p>El récord absoluto del país es aún más bajo (-32 °C en la estación de Estany Gento, en Lleida, en 1956), pero es un punto de montaña sin población. En tiempos recientes, la mínima más baja de Calamocha en la serie de AEMET es de <strong>-21,3 °C</strong> (12 de enero de 2021).</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Abrígate de verdad</b>: si vas en invierno, sobre todo al amanecer.</li><li><b>Prueba el jamón</b>: pide jamón de Teruel en cualquier bar.</li><li><b>Laguna de Gallocanta</b>: en invierno se llena de miles de grullas, a media hora.</li></ul></div>
 
 <!--faq-->

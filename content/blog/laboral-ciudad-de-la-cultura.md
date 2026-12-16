@@ -1,7 +1,7 @@
 ---
 title: 'Laboral Ciudad de la Cultura en Gijón: la antigua Universidad Laboral, su torre y cómo visitarla'
 seoTitle: 'Universidad Laboral de Gijón: horarios, precios y subir a la torre'
-seoDescription: 'Universidad Laboral de Gijón: horarios y precios (visita guiada 5 €, torre 2 €), cómo subir a la torre de 117 m, su historia y cómo llegar.'
+seoDescription: 'Universidad Laboral de Gijón: horarios y precios (visita guiada desde 6 €), cómo subir a la torre de 117 m, su historia y cómo llegar.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Laboral Ciudad de la Cultura'
 lat: 43.5245
@@ -33,11 +33,15 @@ faq:
   - q: "¿Cuánto mide la torre?"
     a: "Unos 117,6 m sobre el patio central."
   - q: "¿Cuánto cuesta visitarla?"
-    a: "Según Turismo Asturias, unos 5 € la visita guiada y 2 € la torre; confirma precios."
+    a: "Según la web oficial, la visita guiada cuesta 6 € (4,50 € reducida) y dura entre 75 y 90 minutos; los precios cambian, confirma antes de ir."
   - q: "¿Se puede subir a la torre?"
     a: "Sí, con horario propio."
   - q: "¿Dónde está?"
     a: "En Gijón."
+  - q: "¿Qué era antes la Laboral de Gijón?"
+    a: "Un orfanato minero que acabó convertido en la primera Universidad Laboral de España; hoy es Laboral Ciudad de la Cultura."
+  - q: "¿Es Bien de Interés Cultural?"
+    a: "Sí, fue declarada BIC con la categoría de monumento el 19 de mayo de 2016."
 guia: /assets/guias/guia-asturias-centro-chenoaventuras.pdf
 guiaTitulo: 'Guía Centro de Asturias en PDF'
 ---
@@ -45,7 +49,7 @@ Un **edificio monumental** de piedra, con una **torre de 117 metros** y un patio
 
 Te cuento qué ver, cómo visitarla y cuánto cuesta aproximadamente 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Laboral Ciudad de la Cultura</strong> (Gijón) es la antigua Universidad Laboral, con una <strong>torre de unos 117 m</strong>. Hay visitas guiadas y subida a la torre (según Turismo Asturias, unos 5 € la visita y 2 € la torre). Confirma horarios y precios en la web oficial.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Laboral Ciudad de la Cultura</strong> (Gijón) es la antigua Universidad Laboral, con una <strong>torre de unos 117 m</strong>. Hay visitas guiadas y subida a la torre (según la web oficial, la visita guiada cuesta 6 € general y 4,50 € reducida). Confirma horarios y precios en la web oficial.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Antigua Universidad Laboral</span></div><div><b>🗼</b><span>Torre</span></div><div><b>🎟️</b><span>Visitas</span></div><div><b>⛪</b><span>Iglesia</span></div><div><b>🪨</b><span>Piedra</span></div></div>
@@ -54,7 +58,7 @@ Te cuento qué ver, cómo visitarla y cuánto cuesta aproximadamente 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>🏗️ Qué es</h3><p>La antigua Universidad Laboral de Gijón, hoy Laboral Ciudad de la Cultura.</p></div>
 <div class="guide__tip"><h3>🗼 La torre</h3><p>Mide unos 117,6 m sobre el patio central, con una aguja de 17 m, y es el símbolo del conjunto.</p></div>
-<div class="guide__tip"><h3>🎟️ Visitas</h3><p>Hay visitas guiadas y subida a la torre con horarios por temporada; según Turismo Asturias, unos 5 € la visita y 2 € la torre. <strong>Confirma precios y horarios</strong> en la web oficial.</p></div>
+<div class="guide__tip"><h3>🎟️ Visitas</h3><p>Hay visitas guiadas y subida a la torre con horarios por temporada; según la web oficial, la visita guiada cuesta 6 € (4,50 € reducida) y dura unos 75-90 minutos. Algunos espacios, como la iglesia, no siempre son accesibles. <strong>Confirma precios y horarios</strong> en la web oficial.</p></div>
 <div class="guide__tip"><h3>📍 Dónde</h3><p>En Gijón, a unos minutos del centro en coche.</p></div>
 </div>
 
@@ -80,6 +84,9 @@ Te cuento qué ver, cómo visitarla y cuánto cuesta aproximadamente 👇
 <p>Dejó de ser universidad a finales del siglo XX y, tras una importante rehabilitación, en <strong>2007</strong> reabrió como <strong>Laboral Ciudad de la Cultura</strong>, un centro con exposiciones, teatro, conciertos y visitas guiadas. Hoy es uno de los lugares más visitados de la ciudad.</p>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>La iglesia:</strong> con planta ovalada y una gran cúpula, está pensada para que se oiga bien sin micrófonos.</li><li><strong>El teatro:</strong> con capacidad para unas 1.500 personas.</li><li><strong>Los patios:</strong> tiene un patio central y varios patios más pequeños, con fuentes y jardines.</li></ul>
 
+<div class="guide__head"><span class="eyebrow">Historia</span><h2>De orfanato minero a Ciudad de la Cultura</h2></div>
+<p>El edificio nació como <strong>orfanato minero</strong>, pero durante las obras el Ministerio de Trabajo decidió crear las <strong>Universidades Laborales</strong>, y la de Gijón fue la primera de España. La dirección estuvo en manos de los jesuitas hasta 1978.</p>
+<p>El <strong>19 de mayo de 2016</strong> fue declarada <strong>Bien de Interés Cultural</strong> con la categoría de monumento.</p>
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde el centro de Gijón por la carretera de Villaviciosa, unos 10 minutos (aprox.).</p><p><strong>Sin coche:</strong> hay autobuses urbanos hasta la Laboral; <strong>confirma líneas y horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Laboral+Ciudad+de+la+Cultura" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
