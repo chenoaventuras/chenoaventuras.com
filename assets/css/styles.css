@@ -418,7 +418,7 @@ p { margin: 0 0 1em; }
   background: var(--teal-deep);
   overflow: hidden;
 }
-.pagehead__media { position: absolute; inset: 0; }
+.pagehead__media { position: absolute; inset: 0 0 -48px 0; } /* se alarga por debajo (el .pagehead recorta) para que ninguna franja oscura asome sobre el borde de papel */
 .pagehead__media img { width: 100%; height: 100%; object-fit: cover; object-position: center 68%; }
 .pagehead__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,58,92,.72), rgba(30,58,92,.46)); }
 .pagehead__inner { position: relative; z-index: 3; }
