@@ -72,11 +72,19 @@ guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
 <div class="guide__head"><span class="eyebrow">Las luces</span><h2>Qué se sabe del encendido</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📅 Fecha</h3><p><strong>Miércoles 16 de diciembre</strong> de 2026.</p></div>
-<div class="guide__tip"><h3>📍 Lugar</h3><p>La <strong>Plaza Mayor</strong>, según las noticias del anuncio.</p></div>
-<div class="guide__tip"><h3>🕖 Hora</h3><p>No he encontrado la hora exacta; confírmala con el Ayuntamiento.</p></div>
+<div class="guide__tip"><h3>📍 Lugar</h3><p>La <strong>Plaza Mayor</strong>, en una gala que presenta <strong>Jesús Vázquez</strong>, embajador de la iniciativa, con el alcalde y directivos de Ferrero Rocher.</p></div>
+<div class="guide__tip"><h3>🕖 Hora</h3><p><strong>18:00 h</strong>, según el bando del Ayuntamiento (15 de diciembre).</p></div>
 <div class="guide__tip"><h3>⏳ Hasta cuándo</h3><p>Un medio apunta que podrían verse hasta después de Reyes, sin fecha oficial.</p></div>
 </div>
-<p>Las noticias hablan de una iluminación que quiere poner el foco en el patrimonio de la ciudad, como el recinto amurallado, la catedral o el castillo, pero ninguna detalla qué calles o edificios se iluminarán. En cuanto haya programa oficial lo actualizo aquí.</p>
+<p>Las noticias hablan de una iluminación que quiere poner el foco en el patrimonio de la ciudad, como el recinto amurallado, la catedral o el castillo, pero ninguna detalla qué calles o edificios se iluminarán. Por ahora, el bando municipal confirma que la gala desvelará por primera vez la decoración del premio y que será <strong>el segundo encendido navideño</strong> de la ciudad este mes. Según una noticia, las luces quedarán en propiedad del municipio para futuras Navidades.</p>
+<div class="guide__head"><span class="eyebrow">Si vas hoy</span><h2>Medidas del Ayuntamiento para la gala</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong>Tráfico:</strong> desde las 8:00 del lunes 14 hasta las 8:00 del jueves 17 de diciembre no se puede circular ni aparcar en la Plaza Mayor, calle Cardenal Pacheco, calle Colada (n.º 1 al 5) y Rúa del Sol (n.º 1 al 18).</li>
+<li><strong>Terrazas:</strong> no hay terrazas en la Plaza Mayor ni en la calle Cardenal Tavera (n.º 1 al 8) durante ese periodo.</li>
+<li><strong>Drones:</strong> el miércoles habrá sobrevuelos autorizados para la grabación de Ferrero Rocher.</li>
+<li><strong>Vecinos:</strong> adornos rojos fuera de la Plaza Mayor retirados, luces particulares apagadas y, desde las 18:00, ventanas con persianas subidas y sin luz.</li>
+</ul>
+<p class="guide__note">Fuente: bando del Ayuntamiento de Ciudad Rodrigo publicado el 15 de diciembre de 2026 (Noticias Ciudad Rodrigo). Pueden añadirse medidas de seguridad el mismo día.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Más allá de las luces</h2></div>
 
