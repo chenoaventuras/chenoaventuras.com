@@ -8,7 +8,7 @@ provincia: Salamanca
 lugar: 'Ciudad Rodrigo'
 lat: 40.599
 lng: -6.533
-excerpt: 'Ciudad Rodrigo (Salamanca) ha ganado el pueblo de Navidad de Ferrero Rocher 2026. Las luces se encienden el 16 de diciembre en la Plaza Mayor. Cómo llegar, qué ver y un plan para visitarla.'
+excerpt: 'Ciudad Rodrigo (Salamanca) ha ganado el pueblo de Navidad de Ferrero Rocher 2026. Las luces se encendieron el 16 de diciembre en la Plaza Mayor. Cómo llegar, qué ver y un plan para visitarla.'
 cover: /assets/img/blog/ciudad-rodrigo-que-ver/portada.webp
 tags:
   - Spots
@@ -20,8 +20,8 @@ faqTitulo: "Dudas sobre Ciudad Rodrigo y Ferrero Rocher"
 faq:
   - q: "¿Quién ha ganado Ferrero Rocher 2026?"
     a: "Ciudad Rodrigo (Salamanca), que se impuso a Cazorla (Jaén) en la final. El resultado se conoció el lunes 14 de diciembre de 2026."
-  - q: "¿Cuándo se encienden las luces de Ciudad Rodrigo?"
-    a: "El miércoles 16 de diciembre, en la Plaza Mayor, según las noticias publicadas tras el anuncio. No he encontrado la hora exacta."
+  - q: "¿Cuándo se encendieron las luces de Ciudad Rodrigo?"
+    a: "El miércoles 16 de diciembre de 2026, en la Plaza Mayor. La gala empezó sobre las 20:00 y el botón se pulsó hacia las 20:30, según La Gaceta de Salamanca. Llovió, pero la plaza se llenó."
   - q: "¿Hasta cuándo estarán las luces?"
     a: "Un medio apunta que, según las previsiones, podrán verse hasta después de Reyes, pero no he encontrado una fecha oficial. Confirma con el Ayuntamiento antes de ir."
   - q: "¿Qué se lleva el pueblo ganador?"
@@ -58,7 +58,7 @@ guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
 ---
 **Ciudad Rodrigo** ha ganado el pueblo de Navidad de **Ferrero Rocher 2026**. Se impuso a **Cazorla** en la final del concurso «Juntos brillamos más», y el resultado se conoció el **lunes 14 de diciembre**. Si estás pensando en ir a ver sus luces, aquí tienes todo lo que sé 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> las luces de Ciudad Rodrigo se encienden el <strong>miércoles 16 de diciembre</strong> en la <strong>Plaza Mayor</strong>. Está a una hora de Salamanca por la A-62 y a unas tres de Madrid. Se recorre a pie en medio día: muralla, catedral, castillo y Plaza Mayor.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> las luces de Ciudad Rodrigo se encendieron el <strong>miércoles 16 de diciembre</strong> en la <strong>Plaza Mayor</strong>, con un bombón gigante de luz como protagonista, y siguen puestas estas Navidades. Está a una hora de Salamanca por la A-62 y a unas tres de Madrid. Se recorre a pie en medio día: muralla, catedral, castillo y Plaza Mayor.</div>
 
 <!--guia-->
 
@@ -73,11 +73,13 @@ guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
 <div class="guide__tips">
 <div class="guide__tip"><h3>📅 Fecha</h3><p><strong>Miércoles 16 de diciembre</strong> de 2026.</p></div>
 <div class="guide__tip"><h3>📍 Lugar</h3><p>La <strong>Plaza Mayor</strong>, en una gala que presenta <strong>Jesús Vázquez</strong>, embajador de la iniciativa, con el alcalde y directivos de Ferrero Rocher.</p></div>
-<div class="guide__tip"><h3>🕖 Hora</h3><p><strong>20:00 h</strong>, la hora que dan los medios locales para la gala y el encendido. Desde las 18:00 la plaza ya está en preparación, así que llega con tiempo para coger sitio.</p></div>
+<div class="guide__tip"><h3>🕖 Hora</h3><p>La gala arrancó sobre las <strong>20:00 h</strong> y el encendido llegó hacia las <strong>20:30 h</strong>, tras la cuenta atrás. Ahora las luces ya están puestas: lo mejor es ir al anochecer.</p></div>
 <div class="guide__tip"><h3>⏳ Hasta cuándo</h3><p>Un medio apunta que podrían verse hasta después de Reyes, sin fecha oficial.</p></div>
 </div>
 <p>Las noticias hablan de una iluminación que quiere poner el foco en el patrimonio de la ciudad, como el recinto amurallado, la catedral o el castillo, pero ninguna detalla qué calles o edificios se iluminarán. Por ahora, el bando municipal confirma que la gala desvelará por primera vez la decoración del premio y que será <strong>el segundo encendido navideño</strong> de la ciudad este mes. La iluminación de Ferrero Rocher es un <strong>regalo del premio</strong>: todo el alumbrado queda en propiedad de la ciudad, que podrá reutilizarlo en futuras Navidades. Los trabajos de instalación empezaron el lunes 14, nada más conocerse el resultado, y Jesús Vázquez llegó a la ciudad el martes para los preparativos de la grabación.</p>
-<div class="guide__head"><span class="eyebrow">Si vas hoy</span><h2>Medidas del Ayuntamiento para la gala</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo fue</span><h2>Así fue el encendido y las medidas de la gala</h2></div>
+<p>Según las crónicas de <em>La Gaceta de Salamanca</em>, <em>Salamancahoy</em> y <em>SALAMANCArtv</em>, la Plaza Mayor se llenó de vecinos y visitantes, también llegados de Portugal, pese a la lluvia. Con <strong>Jesús Vázquez</strong> de maestro de ceremonias y tras la cuenta atrás, el alcalde, <strong>Marcos Iglesias</strong>, pulsó el botón y se encendió la iluminación entre música y fuegos artificiales. La imagen principal es un <strong>bombón gigante de luz</strong> en la plaza, junto a un árbol navideño de bombones luminosos y las letras de Ferrero Rocher en el Ayuntamiento.</p>
+<p>Estas fueron las medidas que tomó el Ayuntamiento para la gala:</p>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Tráfico:</strong> desde las 8:00 del lunes 14 hasta las 8:00 del jueves 17 de diciembre no se puede circular ni aparcar en la Plaza Mayor, calle Cardenal Pacheco, calle Colada (n.º 1 al 5) y Rúa del Sol (n.º 1 al 18).</li>
 <li><strong>Terrazas:</strong> no hay terrazas en la Plaza Mayor ni en la calle Cardenal Tavera (n.º 1 al 8) durante ese periodo.</li>
