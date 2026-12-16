@@ -21,7 +21,7 @@ faq:
   - q: "¿Quién ha ganado Ferrero Rocher 2026?"
     a: "Ciudad Rodrigo (Salamanca), que se impuso a Cazorla (Jaén) en la final. El resultado se conoció el lunes 14 de diciembre de 2026."
   - q: "¿Cuándo se encendieron las luces de Ciudad Rodrigo?"
-    a: "El miércoles 16 de diciembre de 2026, en la Plaza Mayor. La gala empezó sobre las 20:00 y el botón se pulsó hacia las 20:30, según La Gaceta de Salamanca. Llovió, pero la plaza se llenó."
+    a: "El miércoles 16 de diciembre de 2026, en la Plaza Mayor. La gala empezó sobre las 20:00 y el botón se pulsó hacia las 20:30, según La Gaceta de Salamanca."
   - q: "¿Hasta cuándo estarán las luces?"
     a: "Un medio apunta que, según las previsiones, podrán verse hasta después de Reyes, pero no he encontrado una fecha oficial. Confirma con el Ayuntamiento antes de ir."
   - q: "¿Qué se lleva el pueblo ganador?"
@@ -78,7 +78,7 @@ guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
 </div>
 <p>Las noticias hablan de una iluminación que quiere poner el foco en el patrimonio de la ciudad, como el recinto amurallado, la catedral o el castillo, pero ninguna detalla qué calles o edificios se iluminarán. Por ahora, el bando municipal confirma que la gala desvelará por primera vez la decoración del premio y que será <strong>el segundo encendido navideño</strong> de la ciudad este mes. La iluminación de Ferrero Rocher es un <strong>regalo del premio</strong>: todo el alumbrado queda en propiedad de la ciudad, que podrá reutilizarlo en futuras Navidades. Los trabajos de instalación empezaron el lunes 14, nada más conocerse el resultado, y Jesús Vázquez llegó a la ciudad el martes para los preparativos de la grabación.</p>
 <div class="guide__head"><span class="eyebrow">Cómo fue</span><h2>Así fue el encendido y las medidas de la gala</h2></div>
-<p>Según las crónicas de <em>La Gaceta de Salamanca</em>, <em>Salamancahoy</em> y <em>SALAMANCArtv</em>, la Plaza Mayor se llenó de vecinos y visitantes, también llegados de Portugal, pese a la lluvia. Con <strong>Jesús Vázquez</strong> de maestro de ceremonias y tras la cuenta atrás, el alcalde, <strong>Marcos Iglesias</strong>, pulsó el botón y se encendió la iluminación entre música y fuegos artificiales. La imagen principal es un <strong>bombón gigante de luz</strong> en la plaza, junto a un árbol navideño de bombones luminosos y las letras de Ferrero Rocher en el Ayuntamiento.</p>
+<p>Según las crónicas de <em>La Gaceta de Salamanca</em>, <em>Salamancahoy</em> y <em>SALAMANCArtv</em>, la Plaza Mayor se llenó de vecinos y visitantes, también llegados de Portugal. Con <strong>Jesús Vázquez</strong> de maestro de ceremonias y tras la cuenta atrás, el alcalde, <strong>Marcos Iglesias</strong>, pulsó el botón y se encendió la iluminación entre música y fuegos artificiales. La imagen principal es un <strong>bombón gigante de luz</strong> en la plaza, junto a un árbol navideño de bombones luminosos y las letras de Ferrero Rocher en el Ayuntamiento.</p>
 <p>Estas fueron las medidas que tomó el Ayuntamiento para la gala:</p>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Tráfico:</strong> desde las 8:00 del lunes 14 hasta las 8:00 del jueves 17 de diciembre no se puede circular ni aparcar en la Plaza Mayor, calle Cardenal Pacheco, calle Colada (n.º 1 al 5) y Rúa del Sol (n.º 1 al 18).</li>
