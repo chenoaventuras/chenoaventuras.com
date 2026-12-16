@@ -23,7 +23,7 @@ faq:
   - q: "¿Cuándo se encendieron las luces de Ciudad Rodrigo?"
     a: "El miércoles 16 de diciembre de 2026, en la Plaza Mayor. La gala empezó sobre las 20:00 y el botón se pulsó hacia las 20:30, según La Gaceta de Salamanca."
   - q: "¿Hasta cuándo estarán las luces?"
-    a: "Un medio apunta que, según las previsiones, podrán verse hasta después de Reyes, pero no he encontrado una fecha oficial. Confirma con el Ayuntamiento antes de ir."
+    a: "Hasta el 7 de enero, según el programa municipal «Estrella de Navidad» de Ciudad Rodrigo. Las luces del premio son ya del Ayuntamiento y forman parte de esa programación."
   - q: "¿Qué se lleva el pueblo ganador?"
     a: "Según Ferrero Rocher, una gran iluminación navideña, la propiedad de las luces para futuras Navidades y el distintivo de «Pueblo ganador Ferrero Rocher 2026»."
   - q: "¿Cuántas ciudades participaban?"
@@ -74,7 +74,7 @@ guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
 <div class="guide__tip"><h3>📅 Fecha</h3><p><strong>Miércoles 16 de diciembre</strong> de 2026.</p></div>
 <div class="guide__tip"><h3>📍 Lugar</h3><p>La <strong>Plaza Mayor</strong>, en una gala que presentó <strong>Jesús Vázquez</strong>, embajador de la iniciativa, con el alcalde y directivos de Ferrero Rocher.</p></div>
 <div class="guide__tip"><h3>🕖 Hora</h3><p>La gala arrancó sobre las <strong>20:00 h</strong> y el encendido llegó hacia las <strong>20:30 h</strong>, tras la cuenta atrás. Ahora las luces ya están puestas: lo mejor es ir al anochecer.</p></div>
-<div class="guide__tip"><h3>⏳ Hasta cuándo</h3><p>Un medio apunta que podrían verse hasta después de Reyes, sin fecha oficial.</p></div>
+<div class="guide__tip"><h3>⏳ Hasta cuándo</h3><p>Hasta el <strong>7 de enero</strong>, dentro del programa municipal «Estrella de Navidad». Las luces ya son de la ciudad.</p></div>
 </div>
 <p>Las noticias hablan de una iluminación que quiere poner el foco en el patrimonio de la ciudad, como el recinto amurallado, la catedral o el castillo, pero ninguna detalla qué calles o edificios se iluminarán. Por ahora, el bando municipal confirma que la gala desvelará por primera vez la decoración del premio y que será <strong>el segundo encendido navideño</strong> de la ciudad este mes. La iluminación de Ferrero Rocher es un <strong>regalo del premio</strong>: todo el alumbrado queda en propiedad de la ciudad, que podrá reutilizarlo en futuras Navidades. Los trabajos de instalación empezaron el lunes 14, nada más conocerse el resultado, y Jesús Vázquez llegó a la ciudad el martes para los preparativos de la grabación.</p>
 <div class="guide__head"><span class="eyebrow">Cómo fue</span><h2>Así fue el encendido y las medidas de la gala</h2></div>
