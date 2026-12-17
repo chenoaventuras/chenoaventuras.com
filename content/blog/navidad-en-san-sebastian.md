@@ -29,6 +29,12 @@ actividadesTitulo: 'Planes para combinar con la Navidad'
 actividades:
   - t: "Tour por la costa de Gipuzkoa desde San Sebastián"
     u: "https://www.civitatis.com/es/san-sebastian/tour-costa-guipuzcoa/"
+  - t: "Free tour por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/"
+  - t: "Visita guiada por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/visita-guiada-san-sebastian/"
+  - t: "Free tour por Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/"
 faqTitulo: "Dudas sobre la Navidad en San Sebastián"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de San Sebastián en 2026?"

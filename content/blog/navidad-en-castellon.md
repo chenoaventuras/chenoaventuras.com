@@ -29,6 +29,12 @@ actividadesTitulo: 'Planes en Castellón de la Plana para estas Navidades'
 actividades:
   - t: "Free tour por Castellón de la Plana"
     u: "https://www.civitatis.com/es/castellon-de-la-plana/free-tour-castellon/"
+  - t: "Free tour por Peñíscola"
+    u: "https://www.civitatis.com/es/peniscola/free-tour-peniscola/"
+  - t: "Visita guiada por Peñíscola"
+    u: "https://www.civitatis.com/es/peniscola/visita-guiada-peniscola/"
+  - t: "Free tour por Valencia"
+    u: "https://www.civitatis.com/es/valencia/free-tour-valencia/"
 faqTitulo: "Dudas sobre la Navidad en Castellón de la Plana"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Castellón en 2026?"

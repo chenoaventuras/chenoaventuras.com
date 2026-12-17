@@ -29,6 +29,10 @@ actividadesTitulo: 'Planes en Lleida para estas Navidades'
 actividades:
   - t: "Visita guiada por Lleida"
     u: "https://www.civitatis.com/es/lerida/visita-guiada-lerida/"
+  - t: "Free tour por Barcelona"
+    u: "https://www.civitatis.com/es/barcelona/free-tour-barcelona/"
+  - t: "Free tour por Tarragona"
+    u: "https://www.civitatis.com/es/tarragona/free-tour-tarragona/"
 faqTitulo: "Dudas sobre la Navidad en Lleida"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Lleida en 2026?"

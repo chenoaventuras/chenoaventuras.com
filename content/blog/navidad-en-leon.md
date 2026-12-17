@@ -19,6 +19,12 @@ actividadesTitulo: 'Planes para combinar con la Navidad'
 actividades:
   - t: "Visita al Museo de San Isidoro"
     u: "https://www.civitatis.com/es/leon/visita-museo-san-isidoro-leon/"
+  - t: "Free tour por León"
+    u: "https://www.civitatis.com/es/leon/free-tour-leon/"
+  - t: "Visita guiada por la Catedral de León"
+    u: "https://www.civitatis.com/es/leon/visita-guiada-catedral-leon/"
+  - t: "Free tour por Astorga"
+    u: "https://www.civitatis.com/es/astorga/free-tour-astorga/"
 faqTitulo: "Dudas sobre la Navidad en León"
 faq:
   - q: "¿Cuándo se encendieron las luces de Navidad de León en 2026?"

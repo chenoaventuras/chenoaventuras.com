@@ -29,6 +29,10 @@ actividadesTitulo: 'Planes para combinar con la Navidad'
 actividades:
   - t: "Visita guiada por la Universidad de Salamanca"
     u: "https://www.civitatis.com/es/salamanca/visita-guiada-universidad-salamanca/"
+  - t: "Free tour por Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
+  - t: "Free tour por Ávila"
+    u: "https://www.civitatis.com/es/avila/free-tour-avila/"
 faqTitulo: "Dudas sobre la Navidad en Salamanca"
 updated: 2026-12-15
 faq:

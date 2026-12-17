@@ -29,6 +29,12 @@ actividadesTitulo: 'Planes en Guadalajara para estas Navidades'
 actividades:
   - t: "Free tour por Guadalajara"
     u: "https://www.civitatis.com/es/guadalajara/free-tour-guadalajara/"
+  - t: "Visita guiada por Alcalá de Henares"
+    u: "https://www.civitatis.com/es/alcala-de-henares/visita-guiada-alcala-de-henares/"
+  - t: "Ruta Cervantes por Alcalá de Henares"
+    u: "https://www.civitatis.com/es/alcala-de-henares/ruta-cervantes/"
+  - t: "Tour privado por Sigüenza"
+    u: "https://www.civitatis.com/es/siguenza/tour-privado-siguenza/"
 faqTitulo: "Dudas sobre la Navidad en Guadalajara"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Guadalajara en 2026?"
