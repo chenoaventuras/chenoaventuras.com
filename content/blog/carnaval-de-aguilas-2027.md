@@ -1,0 +1,98 @@
+---
+title: 'Carnaval de Águilas 2027: fechas, desfiles y la Mussona'
+seoTitle: 'Carnaval de Águilas 2027: fechas, desfiles y Quema de Don Carnal'
+seoDescription: 'Carnaval de Águilas 2027 (Murcia): del 30 de enero al 20 de febrero. Suelta de la Mussona el 4 de febrero, grandes desfiles el 7, 9 y 13, y Quema de Don Carnal. Qué ver y cómo llegar.'
+date: 2026-12-18T12:00:00.000Z
+lugar: 'Carnaval de Águilas'
+provincia: 'Murcia'
+lat: 37.4063
+lng: -1.5853
+evento: true
+eventoInfo:
+  nombre: 'Carnaval de Águilas 2027'
+  inicio: '2027-01-30T10:00:00+00:00'
+  fin: '2027-02-20T23:59:00+00:00'
+  lugar: 'Centro de Águilas'
+  localidad: 'Águilas'
+  cp: '30880'
+  region: 'Región de Murcia'
+  organizador: 'Ayuntamiento de Águilas'
+  web: 'https://carnavaldeaguilas.org/'
+  precioMin: 0
+excerpt: 'El Carnaval de Águilas 2027 va del 30 de enero al 20 de febrero: Suelta de la Mussona el 4 de febrero, grandes desfiles el 7, 9 y 13, y Quema de Don Carnal. Fechas y qué ver.'
+cover: /assets/img/blog/carnaval-de-aguilas-2027/portada.webp
+tags:
+  - Actividades
+  - Murcia
+wide: true
+actividadesTitulo: 'Planes cerca de Águilas'
+actividades:
+  - t: "Free tour por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
+  - t: "Paseo en barco por la bahía de Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
+  - t: "Teatro Romano, Foro y Castillo de la Concepción"
+    u: "https://www.civitatis.com/es/cartagena/teatro-romano-foro-castillo-concepcion/"
+  - t: "Entrada al Museo-Refugio de la Guerra Civil"
+    u: "https://www.civitatis.com/es/cartagena/entrada-museo-refugio-guerra-civil/"
+faqTitulo: "Dudas sobre el Carnaval de Águilas"
+faq:
+  - q: "¿Cuándo es el Carnaval de Águilas 2027?"
+    a: "Del 30 de enero al 20 de febrero de 2027, según el programa presentado, que es provisional."
+  - q: "¿Cuándo son los grandes desfiles?"
+    a: "El domingo 7, el martes 9 y el sábado 13 de febrero de 2027. El del sábado termina con la Quema de Don Carnal y fuegos artificiales."
+  - q: "¿Qué es la Mussona?"
+    a: "El personaje más emblemático del carnaval, descrito como una especie de hombre-oso. Su suelta da comienzo a la fiesta: en 2027, el jueves 4 de febrero."
+  - q: "¿Desde cuándo es Fiesta de Interés Turístico Internacional?"
+    a: "Desde 2015, según las fuentes consultadas."
+  - q: "¿Cuándo es la final de chirigotas?"
+    a: "El 20 de febrero de 2027, con un grupo invitado del Carnaval de Cádiz, según el programa provisional."
+  - q: "¿Es gratis ver el carnaval de Águilas?"
+    a: "Los desfiles y el ambiente de calle se ven gratis. Algunos actos, como el certamen de chirigotas, pueden requerir entrada; consulta el programa oficial."
+---
+El **Carnaval de Águilas** (Murcia) es de los más vistosos y menos conocidos de España. Es **Fiesta de Interés Turístico Internacional** desde **2015**, tiene más de 200 años de historia según su web y gira en torno a personajes como la **Mussona**, **Don Carnal** y **Doña Cuaresma**.
+
+En **2027** va del **30 de enero al 20 de febrero**, con tres grandes desfiles. Te cuento las fechas y qué ver 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Carnaval de Águilas 2027</strong> va del <strong>30 de enero al 20 de febrero</strong>. La <strong>Suelta de la Mussona</strong> es el <strong>jueves 4 de febrero</strong>, los <strong>grandes desfiles</strong> son el <strong>7, el 9 y el 13 de febrero</strong>, y el sábado 13 acaba con la <strong>Quema de Don Carnal</strong>. <em>El programa es provisional: confirma horas en la web oficial.</em></div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🐻</b><span>La Mussona</span></div><div><b>🎭</b><span>Don Carnal y Doña Cuaresma</span></div><div><b>🥁</b><span>3 grandes desfiles</span></div><div><b>🔥</b><span>Quema de Don Carnal</span></div><div><b>🎤</b><span>Chirigotas</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario del Carnaval de Águilas 2027</h2><p>Según el programa presentado, que tiene carácter provisional.</p></div>
+<ol class="guide__timeline">
+<li><b>4 feb</b><span>Suelta de la Mussona (jueves)</span></li>
+<li><b>5-6 feb</b><span>Batallas y pregones de Don Carnal y Doña Cuaresma</span></li>
+<li><b>7 feb</b><span>Primer gran desfile (domingo)</span></li>
+<li><b>9 feb</b><span>Segundo gran desfile (martes)</span></li>
+<li><b>12 feb</b><span>Desfile de peñas foráneas</span></li>
+<li><b>13 feb</b><span>Tercer gran desfile, Quema de Don Carnal y fuegos artificiales</span></li>
+<li><b>20 feb</b><span>Final del certamen de chirigotas, con un grupo invitado del Carnaval de Cádiz</span></li>
+</ol>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/portada.webp" alt="Grupo con trajes dorados y plumas en el desfile del Carnaval de Águilas" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Los grandes desfiles</h3><p>Son tres: los <strong>domingo 7</strong>, <strong>martes 9</strong> y <strong>sábado 13 de febrero</strong>. Peñas con trajes de plumas y lentejuelas y carrozas recorren el centro de Águilas. El del sábado acaba con la Quema de Don Carnal y fuegos artificiales.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/carroza.webp" alt="Carroza iluminada del Carnaval de Águilas de noche" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Las carrozas</h3><p>Se preparan durante meses y desfilan iluminadas de noche, entre mucho público.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/plumas.webp" alt="Comparsa con plumas verdes en el desfile del Carnaval de Águilas" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Peñas y comparsas</h3><p>Cada peña diseña sus trajes y su coreografía. El <strong>jueves 12</strong> hay además un desfile de peñas foráneas.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/calle.webp" alt="Grupo disfrazado de época por las calles de Águilas durante el carnaval" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El carnaval de calle</h3><p>Además de los desfiles, el centro se llena de gente disfrazada hasta tarde. Aquí participa casi todo el mundo, no solo se mira.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/egipcias.webp" alt="Grupo de mujeres con disfraces a juego en una calle de Águilas" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Disfraces de grupo</h3><p>Es muy típico ir con un disfraz a juego entre amigos, y los hay muy elaborados.</p></div></li>
+</ol>
+
+<div class="guide__head"><span class="eyebrow">Personajes</span><h2>La Mussona, Don Carnal y Doña Cuaresma</h2></div>
+<p>La fiesta arranca con la <strong>suelta de la Mussona</strong>, el personaje más emblemático, descrito como una especie de hombre-oso. Después llega la batalla entre <strong>Don Carnal</strong> (el color, la alegría y la crítica) y <strong>Doña Cuaresma</strong> (lo austero, vestida de luto), con sus pregones. Oficiosamente el carnaval acaba con la <strong>Quema de Don Carnal</strong> el sábado, y oficialmente con el certamen de chirigotas.</p>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
+<div class="guide__howto"><p><strong>En coche:</strong> Águilas está en el sur de Murcia, a unos 100 km de la capital. Es la mejor opción, pero en los días de desfile hay cortes y aparcar cuesta: deja el coche fuera del centro.</p><p><strong>Alojamiento:</strong> reserva con tiempo, porque los fines de semana de desfile se llena. Si no hay sitio, mira las poblaciones cercanas.</p></div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva alojamiento pronto</b>: los tres desfiles se concentran en dos semanas.</li><li><b>Disfrázate</b>: en Águilas lo hace casi todo el mundo.</li><li><b>Aprovecha el día</b>: Águilas tiene playas, y por la zona hay pueblos y calas para pasear entre noche y noche.</li><li><b>Combínalo con Cartagena</b>: mira <a href="/blog/cartagena-que-ver.html">qué ver en Cartagena</a>.</li></ul></div>
+
+<p>Para comparar, mira los <a href="/blog/carnavales-espana-2027.html">mejores carnavales de España en 2027</a>, el <a href="/blog/carnaval-de-badajoz-2027.html">de Badajoz</a> o el <a href="/blog/carnaval-de-cadiz.html">de Cádiz</a>.</p>
+
+<!--actividades-->
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Fechas según el programa presentado por el Ayuntamiento y recogido por la prensa (consultadas el 18 de diciembre de 2026); es provisional y puede cambiar. Historia y personajes según la web del Carnaval de Águilas. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Desfile-%C3%A1guilas-2019.jpg" target="_blank" rel="noopener">ConchiArroyo</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_%C3%81guilas_03.jpg" target="_blank" rel="noopener">Marsan</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Murcia_Spain_Carnival.jpg" target="_blank" rel="noopener">Mistersasou</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Carnaval_Monday_Street_Party_2017_61_(33351478292).jpg" target="_blank" rel="noopener">Carnaval.com Studios from The Inner Mission San Francisco, Earth</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Carnaval_Monday_Street_Party_2017_35_(33379463391).jpg" target="_blank" rel="noopener">Carnaval.com Studios from The Inner Mission San Francisco, Earth</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Carnaval_Monday_Street_Party_2017_46_(33124382820).jpg" target="_blank" rel="noopener">Carnaval.com Studios from The Inner Mission San Francisco, Earth</a> (CC BY 2.0).</p>
