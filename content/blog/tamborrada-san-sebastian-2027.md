@@ -1,0 +1,95 @@
+---
+title: 'Tamborrada de San Sebastián 2027: fecha, horarios y cómo vivirla'
+seoTitle: 'Tamborrada de San Sebastián 2027: fecha, horarios e izado de bandera'
+seoDescription: 'Tamborrada de San Sebastián 2027: miércoles 20 de enero. Izado de la bandera a medianoche en la plaza de la Constitución, 24 horas de tambores y Tamborrada infantil. Cómo vivirla.'
+date: 2026-12-19T15:00:00.000Z
+lugar: 'San Sebastián'
+provincia: 'Gipuzkoa'
+lat: 43.3183
+lng: -1.9853
+evento: true
+eventoInfo:
+  nombre: 'Tamborrada de San Sebastián 2027'
+  inicio: '2027-01-19T23:00:00+00:00'
+  fin: '2027-01-20T23:00:00+00:00'
+  lugar: 'Plaza de la Constitución y casco viejo'
+  localidad: 'San Sebastián'
+  cp: '20003'
+  region: 'País Vasco'
+  organizador: 'Ayuntamiento de San Sebastián'
+  web: 'https://www.sansebastianturismo.com/'
+  precioMin: 0
+excerpt: 'La Tamborrada de San Sebastián 2027 es el miércoles 20 de enero: izado de la bandera a medianoche en la plaza de la Constitución y 24 horas de tambores. Fechas, qué ver y cómo vivirla.'
+cover: /assets/img/blog/tamborrada-san-sebastian-2027/portada.webp
+tags:
+  - Actividades
+  - País Vasco
+wide: true
+actividadesTitulo: 'Para aprovechar el viaje a San Sebastián'
+actividades:
+  - t: "Free tour por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/"
+  - t: "Tour de pintxos y vinos por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/tour-pintxos-vinos-san-sebastian/"
+  - t: "Visita guiada por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/visita-guiada-san-sebastian/"
+  - t: "Paseo en barco por la bahía de La Concha"
+    u: "https://www.civitatis.com/es/san-sebastian/paseo-barco-bahia-concha-pasajes/"
+faqTitulo: "Dudas sobre la Tamborrada"
+faq:
+  - q: "¿Cuándo es la Tamborrada de San Sebastián 2027?"
+    a: "El miércoles 20 de enero de 2027. La fiesta empieza a medianoche de la noche del 19 al 20, con el izado de la bandera."
+  - q: "¿Dónde empieza la Tamborrada?"
+    a: "En la plaza de la Constitución, en el casco viejo de San Sebastián, con el izado de la bandera a medianoche."
+  - q: "¿Cuánto dura?"
+    a: "24 horas: del izado de la bandera a medianoche hasta el arriado, a las 24:00 del día 20, según los horarios habituales."
+  - q: "¿Qué es la Tamborrada infantil?"
+    a: "El desfile de las compañías infantiles de los colegios de la ciudad, el día 20 por la mañana. Confirma la hora exacta en el programa."
+  - q: "¿De dónde viene la Tamborrada?"
+    a: "Muchas fuentes la sitúan en 1836, como una comparsa de carnaval. Hay otra versión que la liga a la ocupación napoleónica, que los historiadores no confirman."
+  - q: "¿Es gratis?"
+    a: "Sí, los desfiles y el ambiente de calle se ven gratis."
+---
+Cada **20 de enero**, **San Sebastián** suena como ninguna otra ciudad: durante **24 horas** miles de personas vestidas de soldados y cocineros recorren las calles tocando tambores y barriles. Es la **Tamborrada**, la fiesta grande de Donostia.
+
+En **2027** el Día de San Sebastián es el **miércoles 20 de enero**. Te cuento cuándo empieza, qué ver y cómo planearlo 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Tamborrada de San Sebastián 2027</strong> es el <strong>miércoles 20 de enero</strong>. Empieza con el <strong>izado de la bandera</strong> a <strong>medianoche</strong> (noche del 19 al 20) en la <strong>plaza de la Constitución</strong> y los tambores suenan <strong>24 horas</strong>. <em>El programa de 2027 aún no está publicado: los horarios que se citan son los de ediciones anteriores, confírmalos en el Ayuntamiento.</em></div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🥁</b><span>24 horas de tambores</span></div><div><b>👨‍🍳</b><span>Cocineros y soldados</span></div><div><b>🚩</b><span>Izado de bandera</span></div><div><b>👧</b><span>Tamborrada infantil</span></div><div><b>🍴</b><span>Pintxos</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Cuándo es la Tamborrada 2027</h2><p>Los horarios son los habituales de otros años; el programa de 2027 aún no está publicado.</p></div>
+<ol class="guide__timeline">
+<li><b>19-20 ene, 00:00</b><span>Izado de la bandera en la plaza de la Constitución</span></li>
+<li><b>20 ene, mañana</b><span>Tamborrada infantil (según las guías, a lo largo de la mañana o al mediodía)</span></li>
+<li><b>20 ene, todo el día</b><span>Desfiles de las compañías por la ciudad</span></li>
+<li><b>20 ene, 24:00</b><span>Arriado de la bandera: fin de fiesta</span></li>
+</ol>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tamborrada-san-sebastian-2027/portada.webp" alt="Soldados con uniforme tocando el tambor en la plaza de la Constitución de San Sebastián" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El izado de la bandera</h3><p>A la medianoche del 19 al 20 de enero se iza la bandera en la <strong>plaza de la Constitución</strong> y empiezan a sonar los tambores. Es el comienzo oficial, con la plaza llena de donostiarras.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tamborrada-san-sebastian-2027/cocineros.webp" alt="Cocineros con barriles y palillos durante la Tamborrada de San Sebastián" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Soldados y cocineros</h3><p>Quienes participan van vestidos de <strong>soldados</strong> o de <strong>cocineros</strong>, con barril y palillos o con tambor. Casi nadie va de paisano.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tamborrada-san-sebastian-2027/infantil.webp" alt="Niños con uniformes de la Tamborrada infantil de San Sebastián" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Tamborrada infantil</h3><p>Por la mañana del día 20 desfilan las compañías infantiles de los colegios de la ciudad. Es la parte más tierna de la fiesta; confirma la hora exacta en el programa.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tamborrada-san-sebastian-2027/noche.webp" alt="Cocineros y vecinos tocando de noche en el casco viejo de San Sebastián" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Las calles del casco viejo</h3><p>Durante 24 horas suenan tambores por todo el centro: cada compañía recorre la ciudad tocando la Marcha de San Sebastián.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tamborrada-san-sebastian-2027/escultura.webp" alt="Escultura a la Tamborrada con un soldado tamborilero y una cocinera" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El monumento</h3><p>Un conjunto escultórico recuerda la tradición: un tamborilero y una cocinera, símbolos de la fiesta.</p></div></li>
+</ol>
+
+<div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>De dónde viene la Tamborrada</h2></div>
+<p>Muchas fuentes sitúan su origen en <strong>1836</strong>, como una comparsa de carnaval, aunque una versión popular la ata a la ocupación napoleónica (1808-1813) y los historiadores no se ponen de acuerdo. La <strong>Marcha de San Sebastián</strong>, la melodía que se toca, la compuso <strong>Raimundo Sarriegui</strong> hacia 1860-1861 (según la fuente), con letra de Serafín Zubiri. La primera tamborrada oficial se considera la de la sociedad <strong>Gaztelubide</strong> en <strong>1924</strong>.</p>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
+<div class="guide__howto"><p><strong>En tren o autobús:</strong> San Sebastián tiene buena conexión con Bilbao, Pamplona y Madrid. Reserva con antelación, porque ese día la ciudad se llena.</p><p><strong>Por la ciudad:</strong> el casco viejo es peatonal y se hace a pie. En 2027 el 20 de enero vuelve a ser fiesta local, y el tráfico está muy limitado.</p></div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llega pronto a la plaza</b>: para el izado de medianoche se llena.</li><li><b>Abrígate</b>: es enero y se pasa mucho rato en la calle.</li><li><b>Ve de pintxos</b>: en el casco viejo, entre desfile y desfile. Mira <a href="/blog/san-sebastian-que-ver.html">qué ver en San Sebastián</a>.</li><li><b>Reserva alojamiento ya</b>: faltan pocas semanas.</li></ul></div>
+
+<p>Si vas en fechas navideñas, mira la <a href="/blog/navidad-en-san-sebastian.html">Navidad en San Sebastián</a>, o planea un fin de semana con <a href="/blog/bilbao-que-ver.html">Bilbao</a>.</p>
+
+<!--actividades-->
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Fechas y horarios según guías y calendarios de fiestas locales de Gipuzkoa (consultados el 19 de diciembre de 2026); el programa de 2027 puede cambiar. Historia según fuentes de turismo de la ciudad y Euskal Billera. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Donostiako_danborrada_5.jpg" target="_blank" rel="noopener">Ebaki</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian-Tamborrada_Festival.jpg" target="_blank" rel="noopener">SanSe at Polish Wikipedia</a> (Public domain), <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian_Tamborrada_Infantil.jpg" target="_blank" rel="noopener">bichuas</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Conjunto_escult%C3%B3rico_a_la_Tamborrada..jpg" target="_blank" rel="noopener">Dandradem1977</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Donostiako_danborrada_4.jpg" target="_blank" rel="noopener">Ebaki</a> (CC BY-SA 4.0).</p>

@@ -82,6 +82,8 @@ Te cuento dónde verlo, cómo llegar y qué más hay hasta Reyes 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para el día del encendido</h2><ul><li><b>Llega pronto</b>: la barandilla de La Concha se llena; a las 19:00 ya hay que estar.</li><li><b>Mira la marea</b>: si está baja, la playa es el mejor sitio para ver los drones.</li><li><b>Abrígate</b>: en la bahía sopla el viento.</li><li><b>Después</b>: paseo por Alderdi Eder y pintxos en la Parte Vieja. Más ideas en <a href="/blog/san-sebastian-que-ver.html">qué ver en San Sebastián</a>, y si sigues ruta, la <a href="/blog/navidad-en-bilbao.html">Navidad en Bilbao</a> está a una hora.</li></ul></div>
 
 
+<p>Y si te quedas hasta enero, no te pierdas la <a href="/blog/tamborrada-san-sebastian-2027.html">Tamborrada de San Sebastián 2027</a>, el 20 de enero.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->
