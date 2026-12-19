@@ -71,6 +71,8 @@ Las **Fallas de Valencia** son una de las fiestas más espectaculares de España
 
 <!--actividades-->
 
+<p>Si te gustan las fiestas valencianas, mira también la <a href="/blog/magdalena-castellon-2027.html">Magdalena de Castellón 2027</a> (27 de febrero al 7 de marzo), con romería, gaiatas y mascletàs.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
