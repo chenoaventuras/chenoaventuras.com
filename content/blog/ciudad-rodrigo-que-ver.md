@@ -61,7 +61,7 @@ Te cuento qué ver y por qué su carnaval es de los más especiales de España �
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla de 2 km</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🐂</b><span>Carnaval del Toro</span></div><div><b>🥩</b><span>Gastronomía</span></div></div>
 
-<div class="guide__legend"><h3>🏆 Pueblo ganador de Ferrero Rocher 2026</h3><p><strong>Ciudad Rodrigo</strong> ha ganado «Juntos Brillamos Más» en la final contra Cazorla, según se anunció el 14 de diciembre. Sus luces de Navidad se encienden el <strong>miércoles 16 de diciembre</strong> en la Plaza Mayor. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo fue el concurso</a> y <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">todo sobre sus luces y cómo visitarla</a>.</p></div>
+<div class="guide__legend"><h3>🏆 Pueblo ganador de Ferrero Rocher 2026</h3><p><strong>Ciudad Rodrigo</strong> ha ganado «Juntos Brillamos Más» en la final contra Cazorla, según se anunció el 14 de diciembre. Sus luces se encendieron el <strong>16 de diciembre</strong> en la Plaza Mayor y siguen puestas estas fiestas; la cabalgata de Reyes es el <strong>5 de enero a las 18:30</strong>. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo fue el concurso</a> y <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">sus luces y el programa de Navidad</a>.</p></div>
 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ciudad Rodrigo</h2></div>
