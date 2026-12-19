@@ -96,6 +96,7 @@ const isExcluded = (m) =>
  * El orden de la inicio es el de fecha (el más reciente primero).
  */
 const SHOW_ON_HOME = [
+  "DgvVV4MRR-J", // Tirolina más rápida del mundo (Fiscal)
   "Df-BVf4xq54", // Mirador de Gibralfaro
   "Df7KWYTxbrC", // Alcazaba de Málaga
   "Df71Sd1RpXd", // Cueva del Tesoro
