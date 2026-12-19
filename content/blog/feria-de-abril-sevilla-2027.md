@@ -86,6 +86,8 @@ En **2027** las fechas más habituales son del **13 al 18 de abril**, con el **a
 
 <p>Si vienes por Semana Santa, mira la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a>, y para conocer más la ciudad, tienes <a href="/blog/que-reservar-en-sevilla.html">qué reservar en Sevilla</a>.</p>
 
+<p>Si te gustan las ferias andaluzas, la <a href="/blog/feria-del-caballo-jerez-2027.html">Feria del Caballo de Jerez</a> es otra gran opción, con casetas públicas y mucho caballo.</p>
+
 <!--actividades-->
 
 <!--faq-->
