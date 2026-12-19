@@ -90,6 +90,8 @@ La **Serra de Tramuntana** es Patrimonio de la Humanidad. Te dejo mis imprescind
 </ol>
 
 
+<p>En <strong>enero</strong>, la isla vive <a href="/blog/sant-antoni-mallorca-2027.html">Sant Antoni</a> con hogueras, dimonis y el piromusical de sa Pobla.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Mallorca</h2></div>

@@ -61,6 +61,8 @@ Te cuento qué ver y cuándo ir 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/muro-mallorca-que-ver/playa-de-muro.webp" alt="Playa de arena blanca en la bahía de Alcúdia con las montañas al fondo" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La playa de Muro</h3><p>Kilómetros de arena blanca y agua poco profunda en la <strong>bahía de Alcúdia</strong>, justo delante de s'Albufera.</p></div></li>
 </ol>
 
+<p>Si vas en enero, no te pierdas <a href="/blog/sant-antoni-mallorca-2027.html">Sant Antoni en Mallorca</a>: foguerons y dimonis.</p>
+
 <!--actividades-->
 
 <div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Muro representó a las <strong>Illes Balears</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
