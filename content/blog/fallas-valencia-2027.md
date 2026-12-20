@@ -69,6 +69,8 @@ Las **Fallas de Valencia** son una de las fiestas más espectaculares de España
 <li><strong>Qué más ver:</strong> mira <a href="/blog/valencia-que-ver.html">qué ver en Valencia</a>, el <a href="/blog/oceanografic-valencia.html">Oceanogràfic</a> y la <a href="/blog/albufera-valencia.html">Albufera</a> para repartir los días.</li>
 </ul>
 
+<p>Si te gustan las fiestas del fuego, mira también las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan de Alicante</a>.</p>
+
 <!--actividades-->
 
 <p>Si te gustan las fiestas valencianas, mira también la <a href="/blog/magdalena-castellon-2027.html">Magdalena de Castellón 2027</a> (27 de febrero al 7 de marzo), con romería, gaiatas y mascletàs.</p>
