@@ -20,6 +20,12 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/visita-guiada-sevilla/"
   - t: "Free tour de los misterios y leyendas de Sevilla"
     u: "https://www.civitatis.com/es/sevilla/free-tour-misterios-leyendas-sevilla/"
+  - t: "Visita guiada por la Catedral de Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/visita-guiada-catedral-sevilla/"
+  - t: "Entradas al Real Alcázar de Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/entradas-real-alcazar-sevilla/"
+  - t: "Espectáculo flamenco en un tablao"
+    u: "https://www.civitatis.com/es/sevilla/espectaculo-flamenco-tablao-cantaora/"
 actividadesTitulo: 'Entradas y tours por Sevilla'
 faqTitulo: "Dudas sobre las Setas de Sevilla"
 faq:

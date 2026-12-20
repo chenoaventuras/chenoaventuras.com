@@ -38,6 +38,12 @@ actividades:
     u: "https://www.civitatis.com/es/tarifa/excursion-tanger/"
   - t: "Free tour por las ruinas de Baelo Claudia"
     u: "https://www.civitatis.com/es/tarifa/free-tour-bolonia-baelo-claudia/"
+  - t: "Excursión a Vejer y Medina Sidonia"
+    u: "https://www.civitatis.com/es/cadiz/excursion-vejer-medina-sidonia/"
+  - t: "Paseo en catamarán por la bahía de Cádiz"
+    u: "https://www.civitatis.com/es/cadiz/paseo-catamaran-bahia-cadiz/"
+  - t: "Free tour por Cádiz"
+    u: "https://www.civitatis.com/es/cadiz/free-tour-cadiz/"
 comer:
   - n: "Restaurante Los Argentinos"
     r: 4.9

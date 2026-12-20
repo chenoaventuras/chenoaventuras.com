@@ -33,6 +33,12 @@ comerFecha: "octubre de 2026"
 actividades:
   - t: "Entrada al Parque de la Naturaleza de Cabárceno"
     u: "https://www.getyourguide.es/santander-l95/obregon-ticket-de-entrada-al-parque-de-la-naturaleza-de-cabarceno-t485562/"
+  - t: "Excursión a Cabárceno desde Santander"
+    u: "https://www.civitatis.com/es/santander/excursion-cabarceno/"
+  - t: "Excursión a Altamira y Santillana del Mar"
+    u: "https://www.civitatis.com/es/santander/excursion-altamira-santillana-del-mar/"
+  - t: "San Vicente de la Barquera y bosque de secuoyas"
+    u: "https://www.civitatis.com/es/santander/san-vicente-barquera-bosque-secuoyas/"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 ---

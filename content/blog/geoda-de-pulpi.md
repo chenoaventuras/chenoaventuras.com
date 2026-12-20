@@ -33,6 +33,12 @@ faq:
 actividades:
   - t: "Visita a la finca Oleo Almanzora con cata de aceite"
     u: "https://www.civitatis.com/es/pulpi/visita-finca-oleo-almanzora-cata-aceite/"
+  - t: "Excursión a Cabo de Gata"
+    u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
+  - t: "Visita guiada por Mojácar"
+    u: "https://www.civitatis.com/es/mojacar/visita-guiada-mojacar/"
+  - t: "Paseo en catamarán por Cabo de Gata"
+    u: "https://www.civitatis.com/es/carboneras/paseo-catamaran-cabo-de-gata/"
 comer:
   - n: "Come y calla"
     r: 4.8

@@ -39,6 +39,10 @@ faq:
 actividades:
   - t: "Paseo en barco por los cañones del Sil (Castro Caldelas)"
     u: "https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/"
+  - t: "Excursión a la Ribeira Sacra"
+    u: "https://www.civitatis.com/es/orense/excursion-ribeira-sacra/"
+  - t: "Free tour por el Ourense termal"
+    u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
 comer:
   - n: "Restaurante O Campanario"
     r: 4.7

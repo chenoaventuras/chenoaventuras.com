@@ -20,6 +20,12 @@ actividades:
     u: "https://www.civitatis.com/es/san-antonio-abad/barco-cala-bassa-conta/"
   - t: "Excursión a Formentera desde Ibiza"
     u: "https://www.civitatis.com/es/san-antonio-abad/excursion-formentera/"
+  - t: "Paseo en barco por las calas de Ibiza"
+    u: "https://www.civitatis.com/es/san-antonio-abad/paseo-calas-ibiza/"
+  - t: "Barco a Cala Salada y Saladeta"
+    u: "https://www.civitatis.com/es/san-antonio-abad/barco-cala-salada-saladeta/"
+  - t: "Paseo en barco al atardecer"
+    u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-atardecer/"
 faqTitulo: "Dudas sobre Es Vedrà"
 faq:
   - q: "¿Se puede subir a Es Vedrà?"

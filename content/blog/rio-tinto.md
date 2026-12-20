@@ -16,6 +16,12 @@ wide: true
 actividades:
   - t: "Desde Sevilla: Aracena y Minas de Riotinto en un día"
     u: "https://www.getyourguide.es/sevilla-l48/desde-sevilla-tour-de-un-dia-de-aracena-y-minas-de-riotinto-t82914/"
+  - t: "Visita guiada por Aracena y su castillo"
+    u: "https://www.civitatis.com/es/aracena/visita-guiada-aracena-castillo/"
+  - t: "Ruta del jamón ibérico en Aracena"
+    u: "https://www.civitatis.com/es/aracena/ruta-jamon-iberico/"
+  - t: "Excursión a la Sierra de Aracena desde Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/excursion-sierra-aracena/"
 faqTitulo: "Dudas sobre el Río Tinto"
 faq:
   - q: "¿Por qué el Río Tinto es rojo?"

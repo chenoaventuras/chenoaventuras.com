@@ -34,6 +34,12 @@ actividades:
     u: "https://www.getyourguide.es/salamanca-l1637/salamanca-cathedral-of-salamanca-ticket-with-audio-guide-t478516/"
   - t: "Tour Salamanca Monumental"
     u: "https://www.getyourguide.es/salamanca-l1637/tour-salamanca-monumental-tu-primera-toma-de-contacto-con-salamanca-t1205380/"
+  - t: "Visita guiada por la Catedral de Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/visita-guiada-catedral-salamanca/"
+  - t: "Free tour de misterios y leyendas de Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/free-tour-misterios-leyendas/"
+  - t: "Paseo en globo por Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/paseo-globo-salamanca/"
 comer:
   - n: "Restaurante Isidro"
     r: 4.7

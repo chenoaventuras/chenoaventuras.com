@@ -18,6 +18,12 @@ actividadesTitulo: 'Actividades cerca de Valderrobres'
 actividades:
   - t: "Visita guiada por Valderrobres"
     u: "https://www.civitatis.com/es/valderrobres/visita-guiada-valderrobres/"
+  - t: "Free tour por Teruel"
+    u: "https://www.civitatis.com/es/teruel/free-tour-teruel/"
+  - t: "Visita guiada por Morella"
+    u: "https://www.civitatis.com/es/morella/visita-guiada-morella/"
+  - t: "Visita guiada por Peñíscola"
+    u: "https://www.civitatis.com/es/peniscola/visita-guiada-peniscola/"
 faqTitulo: "Dudas sobre Valderrobres"
 faq:
   - q: "¿Qué ver en Valderrobres?"

@@ -20,6 +20,10 @@ actividades:
     u: "https://www.civitatis.com/es/tarragona/visita-guiada-tarragona-romana/"
   - t: "Free tour por Tarragona"
     u: "https://www.civitatis.com/es/tarragona/free-tour-tarragona/"
+  - t: "Visita a la Catedral de Tarragona"
+    u: "https://www.civitatis.com/es/tarragona/visita-catedral-tarragona/"
+  - t: "Anfiteatro romano de Tarragona"
+    u: "https://www.civitatis.com/es/tarragona/anfiteatro-romano/"
 actividadesTitulo: 'Actividades en Tarragona'
 faqTitulo: "Dudas sobre Poblet"
 faq:

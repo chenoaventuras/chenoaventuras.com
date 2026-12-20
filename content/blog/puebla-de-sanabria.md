@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/zamora/visita-guiada-zamora/"
   - t: "Free tour por Zamora"
     u: "https://www.civitatis.com/es/zamora/free-tour-zamora/"
+  - t: "Tour de Zamora medieval"
+    u: "https://www.civitatis.com/es/zamora/tour-zamora-medieval/"
+  - t: "Visita guiada por Zamora y su castillo"
+    u: "https://www.civitatis.com/es/zamora/visita-guiada-zamora-castillo/"
 actividadesTitulo: 'Actividades en Zamora'
 faqTitulo: "Dudas sobre el Lago de Sanabria"
 faq:

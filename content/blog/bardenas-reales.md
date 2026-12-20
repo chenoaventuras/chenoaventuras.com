@@ -38,6 +38,12 @@ actividades:
     u: "https://www.civitatis.com/es/arguedas/tour-4x4-bardenas-reales/"
   - t: "Tour en buggy por las Bardenas Reales desde Tudela"
     u: "https://www.civitatis.com/es/tudela/tour-buggy-bardenas-reales/"
+  - t: "Free tour por Tudela"
+    u: "https://www.civitatis.com/es/tudela/free-tour-tudela/"
+  - t: "Excursión a Olite, Leyre y Javier"
+    u: "https://www.civitatis.com/es/pamplona/olite-leyre-castillo-javier-ujue/"
+  - t: "Free tour por Pamplona"
+    u: "https://www.civitatis.com/es/pamplona/free-tour-pamplona/"
 guia: /assets/guias/guia-navarra-chenoaventuras.pdf
 guiaTitulo: 'Guía Navarra en PDF'
 ---

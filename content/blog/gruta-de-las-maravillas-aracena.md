@@ -34,6 +34,8 @@ actividades:
     u: "https://www.civitatis.com/es/aracena/ruta-jamon-iberico/"
   - t: "Desde Sevilla: tour de un día de Aracena y Minas de Riotinto"
     u: "https://www.getyourguide.es/sevilla-l48/desde-sevilla-tour-de-un-dia-de-aracena-y-minas-de-riotinto-t82914/"
+  - t: "Excursión a la Sierra de Aracena desde Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/excursion-sierra-aracena/"
 comer:
   - n: "Jesus Carrion Restaurante"
     r: 4.7
