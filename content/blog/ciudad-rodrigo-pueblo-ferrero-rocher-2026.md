@@ -3,7 +3,7 @@ title: 'Ciudad Rodrigo, pueblo de Navidad de Ferrero Rocher 2026: luces el 16 de
 seoTitle: 'Ciudad Rodrigo, ganador Ferrero Rocher 2026: luces y qué ver'
 seoDescription: 'Ciudad Rodrigo gana Ferrero Rocher 2026: luces de Navidad el 16 de diciembre en la Plaza Mayor, cómo llegar, qué ver y planes para visitarla estas fiestas.'
 date: 2026-12-14T13:00:00.000Z
-updated: 2026-12-19
+updated: 2026-12-20
 provincia: Salamanca
 lugar: 'Ciudad Rodrigo'
 lat: 40.599
@@ -92,17 +92,15 @@ guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
 <p class="guide__note">Fuente: bando del Ayuntamiento de Ciudad Rodrigo publicado el 15 de diciembre de 2026 (Noticias Ciudad Rodrigo). Pueden añadirse medidas de seguridad el mismo día.</p>
 
 <div class="guide__head" id="programa"><span class="eyebrow">Programa</span><h2>Qué hay en Ciudad Rodrigo estas Navidades</h2></div>
-<p>Estos son los actos del programa municipal «Estrella de Navidad» que quedan desde el 19 de diciembre, con las fechas en las que coinciden la web del Ayuntamiento y la prensa local:</p>
+<p>Estos son los actos del programa municipal «Estrella de Navidad» que quedan desde el 21 de diciembre, con las fechas en las que coinciden la web del Ayuntamiento y la prensa local:</p>
 <ul class="checklist" style="margin:0 0 1rem;">
-<li><strong>Sábado 19 de diciembre, 18:00:</strong> belén viviente de El Botón Charro en la plazuela del Buen Alcalde.</li>
-<li><strong>Domingo 20 de diciembre:</strong> Nochevieja de los Abuelos (18:00 a 22:00, Sala de Tiro con Arco) con concierto de Juan Carlos Vegas, y belén viviente de la Asociación de Vecinos Barrio Nuevo a las 19:00.</li>
 <li><strong>Del 22 de diciembre al 6 de enero:</strong> Navilandia en el Pabellón de Foxá, y del 22 de diciembre al 1 de enero, actividades infantiles en la Plaza Mayor y la plazuela del Buen Alcalde.</li>
 <li><strong>Sábado 26 de diciembre:</strong> concierto de la Banda de Música a las 20:00 y «Nochevieja Joven» a las 21:00 en la Plaza Mayor. Ojo: no es el 31.</li>
 <li><strong>Sábado 2 de enero:</strong> Cartero Real a las 17:00 y sorteo de un coche a las 20:30 en la Plaza Mayor.</li>
 <li><strong>Martes 5 de enero, 18:30:</strong> Gran Cabalgata de Reyes, del Paseo de Carmelitas a la Plaza Mayor. Al acabar, recepción de los Reyes a los niños en la galería baja de la Casa Consistorial.</li>
 </ul>
-<p>El <strong>mercado navideño</strong> fue del 4 al 8 de diciembre, así que ya no está. No he encontrado pista de hielo ni campanadas organizadas en el programa. Hay también ludotecas y talleres para niños con inscripción previa: los horarios exactos están en el PDF del programa en la web del Ayuntamiento.</p>
-<p class="guide__note">Fuentes: «¿Qué hacer esta Navidad en Ciudad Rodrigo?», web del Ayuntamiento de Ciudad Rodrigo (4 de diciembre de 2026), y programa completo publicado por Noticias Ciudad Rodrigo y La Gaceta de Salamanca. Actualizado el 19 de diciembre de 2026. Algunos horarios menores difieren entre fuentes: confírmalos antes de ir.</p>
+<p>El primer fin de semana con las luces de Ferrero Rocher (19 y 20 de diciembre) llenó la Plaza Mayor, según <em>Noticias Ciudad Rodrigo</em>; el belén viviente del Barrio Nuevo previsto para el domingo 20 se suspendió. El <strong>mercado navideño</strong> fue del 4 al 8 de diciembre, así que ya no está. No he encontrado pista de hielo ni campanadas organizadas en el programa. Hay también ludotecas y talleres para niños con inscripción previa: los horarios exactos están en el PDF del programa en la web del Ayuntamiento.</p>
+<p class="guide__note">Fuentes: «¿Qué hacer esta Navidad en Ciudad Rodrigo?», web del Ayuntamiento de Ciudad Rodrigo (4 de diciembre de 2026), y programa completo publicado por Noticias Ciudad Rodrigo y La Gaceta de Salamanca. Actualizado el 20 de diciembre de 2026. Algunos horarios menores difieren entre fuentes: confírmalos antes de ir.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Más allá de las luces</h2></div>
 
