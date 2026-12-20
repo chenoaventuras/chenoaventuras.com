@@ -20,6 +20,12 @@ actividades:
     u: "https://www.civitatis.com/es/palma-mallorca/free-tour-palma-mallorca/"
   - t: "Visita guiada por la catedral de Palma de Mallorca"
     u: "https://www.civitatis.com/es/palma-mallorca/visita-guiada-catedral-palma/"
+  - t: "Barco a Sa Calobra desde Sóller"
+    u: "https://www.civitatis.com/es/soller/barco-sa-calobra/"
+  - t: "Paseo en lancha a Sa Calobra y Cala Tuent"
+    u: "https://www.civitatis.com/es/soller/paseo-lancha-calobra-cala-tuent/"
+  - t: "Excursión a las cuevas del Drach"
+    u: "https://www.civitatis.com/es/palma-mallorca/excursion-cuevas-drach-medio-dia/"
 faqTitulo: "Dudas sobre Sa Calobra"
 faq:
   - q: "¿Cómo se llega a Sa Calobra?"

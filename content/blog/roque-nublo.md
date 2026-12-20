@@ -17,6 +17,12 @@ actividades:
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-teror-roque-nublo-bandama/"
   - t: "Excursión por las cumbres de Gran Canaria"
     u: "https://www.civitatis.com/es/maspalomas/excursion-cumbres-gran-canaria/"
+  - t: "Excursión a Maspalomas, Mogán y Guayadeque"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-maspalomas-mogan-barranco-guayadeque/"
+  - t: "Excursión al valle de Agaete"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-valle-agaete/"
+  - t: "Avistamiento de delfines y ballenas"
+    u: "https://www.civitatis.com/es/maspalomas/avistamiento-delfines-ballenas/"
 faqTitulo: "Dudas sobre el Roque Nublo"
 faq:
   - q: "¿Cómo se formó el Roque Nublo?"

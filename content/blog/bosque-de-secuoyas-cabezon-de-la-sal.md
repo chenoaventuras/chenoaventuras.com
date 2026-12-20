@@ -19,6 +19,12 @@ actividades:
     u: "https://www.civitatis.com/es/santillana-del-mar/visita-guiada-altamira/"
   - t: "Excursión a Altamira y Santillana del Mar desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-altamira-santillana-del-mar/"
+  - t: "San Vicente de la Barquera y bosque de secuoyas"
+    u: "https://www.civitatis.com/es/santander/san-vicente-barquera-bosque-secuoyas/"
+  - t: "Free tour por San Vicente de la Barquera"
+    u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/free-tour-san-vicente-barquera/"
+  - t: "Excursión a la cueva de El Soplao"
+    u: "https://www.civitatis.com/es/santander/excursion-cueva-soplao/"
 faqTitulo: "Dudas sobre el bosque de secuoyas"
 updated: 2026-12-09
 faq:

@@ -21,6 +21,12 @@ actividades:
     u: "https://www.civitatis.com/es/soria/tour-soria-completo/"
   - t: "Free tour por el río Duero"
     u: "https://www.civitatis.com/es/soria/free-tour-rio-duero/"
+  - t: "Free tour de misterios y leyendas de Soria"
+    u: "https://www.civitatis.com/es/soria/free-tour-misterios-leyendas-soria/"
+  - t: "Tour panorámico por El Burgo de Osma"
+    u: "https://www.civitatis.com/es/el-burgo-de-osma/tour-panoramico-burgo-osma/"
+  - t: "Entrada a Castilla Termal en El Burgo de Osma"
+    u: "https://www.civitatis.com/es/el-burgo-de-osma/entrada-castilla-termal-burgo-osma/"
 faqTitulo: "Dudas sobre Numancia"
 faq:
   - q: "¿Qué horario tiene Numancia en invierno?"

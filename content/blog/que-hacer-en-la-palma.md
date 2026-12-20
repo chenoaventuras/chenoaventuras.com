@@ -37,6 +37,14 @@ actividades:
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/senderismo-roque-muchachos/"
   - t: "Senderismo por el volcán Tajogaite"
     u: "https://www.civitatis.com/es/el-paso/senderismo-volcan-cumbre-vieja/"
+  - t: "Excursión al Roque de los Muchachos y la Caldera de Taburiente"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-roque-muchachos-caldera-taburiente/"
+  - t: "Senderismo por la Caldera de Taburiente"
+    u: "https://www.civitatis.com/es/los-llanos-de-aridane/senderismo-caldera-taburiente/"
+  - t: "Paseo en catamarán por la costa de La Palma"
+    u: "https://www.civitatis.com/es/tazacorte/paseo-catamaran-palma/"
+  - t: "Visita a las bodegas de Teneguía"
+    u: "https://www.civitatis.com/es/fuencaliente-de-la-palma/visita-bodegas-teneguia/"
 relacionados:
   - la-gomera-que-ver
   - el-hierro-que-ver

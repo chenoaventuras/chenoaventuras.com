@@ -30,6 +30,14 @@ actividades:
     u: "https://www.civitatis.com/es/orzola/excursion-isla-graciosa/"
   - t: "Visita guiada por las Salinas de Janubio"
     u: "https://www.civitatis.com/es/yaiza/visita-guiada-salinas-janubio/"
+  - t: "Tour de César Manrique por Lanzarote"
+    u: "https://www.civitatis.com/es/arrecife/tour-cesar-manrique-lanzarote/"
+  - t: "Excursión en velero a las playas de Papagayo"
+    u: "https://www.civitatis.com/es/playa-blanca/excursion-velero-playas-papagayo/"
+  - t: "Paseo en submarino por Lanzarote"
+    u: "https://www.civitatis.com/es/arrecife/paseo-submarino-lanzarote/"
+  - t: "Free tour por Teguise"
+    u: "https://www.civitatis.com/es/teguise/free-tour-teguise/"
 comer:
   - n: "Bar Andalucía 1960"
     r: 4.7

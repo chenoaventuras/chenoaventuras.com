@@ -21,6 +21,12 @@ actividades:
     u: "https://www.civitatis.com/es/granada/excursion-sierra-nevada/"
   - t: "Visita guiada por la Alhambra y los Palacios Nazaríes"
     u: "https://www.civitatis.com/es/granada/tour-alhambra-palacios-nazaries/"
+  - t: "Excursión a la Alpujarra"
+    u: "https://www.civitatis.com/es/granada/excursion-alpujarra/"
+  - t: "Free tour por el Albaicín"
+    u: "https://www.civitatis.com/es/granada/free-tour-albaicin/"
+  - t: "Senderismo por los Cahorros de Monachil"
+    u: "https://www.civitatis.com/es/granada/senderismo-cahorros-monachil/"
 actividadesTitulo: 'Planes en la nieve y en Granada'
 faqTitulo: "Dudas sobre Sierra Nevada"
 faq:

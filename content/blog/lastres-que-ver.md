@@ -20,6 +20,12 @@ actividades:
     u: "https://www.civitatis.com/es/gijon/excursion-covadonga-cangas-lastres/"
   - t: "Covadonga, Cangas de Onís y Lastres desde Oviedo"
     u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
+  - t: "Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/arriondas/descenso-sella-canoa/"
+  - t: "Free tour por Gijón"
+    u: "https://www.civitatis.com/es/gijon/free-tour-gijon/"
+  - t: "Visita a un llagar de sidra"
+    u: "https://www.civitatis.com/es/gijon/visita-llagar-sidra-jr/"
 faqTitulo: "Dudas sobre Lastres"
 faq:
   - q: "¿Qué serie se rodó en Lastres?"

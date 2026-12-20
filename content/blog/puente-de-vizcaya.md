@@ -37,6 +37,12 @@ faq:
 actividades:
   - t: "Puente de Vizcaya: tour en grupo reducido por Getxo"
     u: "https://www.getyourguide.es/bilbao-l93/bilbao-tour-en-grupo-reducido-por-getxo-y-el-puente-de-vizcaya-t350176/"
+  - t: "Paseo en barco de Bilbao a Portugalete"
+    u: "https://www.civitatis.com/es/bilbao/paseo-barco-bilbao-portugalete/"
+  - t: "Free tour por Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/"
+  - t: "Entradas al Museo Guggenheim de Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/entradas-museo-guggenheim/"
 comer:
   - n: "Casa Leotta - Getxo"
     r: 4.7

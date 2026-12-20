@@ -31,6 +31,12 @@ actividades:
     u: "https://www.civitatis.com/es/soller/barco-sa-calobra/"
   - t: "Paseo en lancha por Sa Calobra y Cala Tuent desde Sóller"
     u: "https://www.civitatis.com/es/soller/paseo-lancha-calobra-cala-tuent/"
+  - t: "Free tour por Palma"
+    u: "https://www.civitatis.com/es/palma-mallorca/free-tour-palma-mallorca/"
+  - t: "Excursión a las cuevas del Drach"
+    u: "https://www.civitatis.com/es/palma-mallorca/excursion-cuevas-drach-medio-dia/"
+  - t: "Tour de tapas por Palma"
+    u: "https://www.civitatis.com/es/palma-mallorca/tour-tapas-palma/"
 comer:
   - n: "Tres Llunes"
     r: 4.9

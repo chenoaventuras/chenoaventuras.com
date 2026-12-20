@@ -21,6 +21,12 @@ actividades:
     u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
   - t: "Free tour por Lugo"
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
+  - t: "Excursión al Parque Natural de Somiedo"
+    u: "https://www.civitatis.com/es/oviedo/excursion-parque-natural-somiedo/"
+  - t: "Excursión a Avilés, Cudillero y Luarca"
+    u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
+  - t: "Excursión a Covadonga desde Oviedo"
+    u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
 faqTitulo: "Dudas sobre Muniellos"
 faq:
   - q: "¿Desde cuándo es Reserva de la Biosfera Muniellos?"

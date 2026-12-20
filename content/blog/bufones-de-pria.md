@@ -19,6 +19,12 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
   - t: "Tour en kayak por Llanes"
     u: "https://www.civitatis.com/es/llanes/tour-kayak-llanes/"
+  - t: "Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/ribadesella/descenso-sella/"
+  - t: "Degustación de sidra y quesos en cuevas"
+    u: "https://www.civitatis.com/es/ribadesella/degustacion-sidra-quesos-cuevas-agua/"
+  - t: "Excursión a Covadonga y Cangas de Onís"
+    u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
 faqTitulo: "Dudas sobre los Bufones de Pría"
 faq:
   - q: "¿Cuándo es mejor ver los Bufones de Pría?"

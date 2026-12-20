@@ -18,6 +18,12 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/tour-kayak-llanes/"
   - t: "Excursión a Llanes, Ribadesella y Tazones + Mirador del Fitu"
     u: "https://www.civitatis.com/es/gijon/excursion-llanes-ribadesella-santillana-mar/"
+  - t: "Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/ribadesella/descenso-sella/"
+  - t: "Paddle surf en Ribadesella"
+    u: "https://www.civitatis.com/es/ribadesella/tour-paddle-surf-ribadesella/"
+  - t: "Excursión a Covadonga y Cangas de Onís"
+    u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
 faqTitulo: "Dudas sobre Gulpiyuri"
 faq:
   - q: "¿Cómo se formó la playa de Gulpiyuri?"

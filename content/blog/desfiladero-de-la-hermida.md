@@ -38,6 +38,12 @@ actividades:
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/visita-guiada-cueva-soplao/"
   - t: "Excursión a los Picos de Europa: Potes, Santo Toribio y Fuente Dé desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
+  - t: "Descenso de cañones en Potes"
+    u: "https://www.civitatis.com/es/potes/descenso-canones-potes/"
+  - t: "Visita guiada por Potes"
+    u: "https://www.civitatis.com/es/potes/visita-guiada-potes/"
+  - t: "Teleférico de Fuente Dé"
+    u: "https://www.civitatis.com/es/fuente-de/entrada-teleferico-fuente-de/"
 guia: /assets/guias/guia-liebana-chenoaventuras.pdf
 guiaTitulo: 'Guía Picos de Europa en PDF'
 ---

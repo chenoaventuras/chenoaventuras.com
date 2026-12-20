@@ -36,6 +36,12 @@ actividades:
     u: "https://www.getyourguide.es/bilbao-l93/bilbao-tour-en-grupo-reducido-por-getxo-y-el-puente-de-vizcaya-t350176/"
   - t: "Paseo en barco a San Juan de Gaztelugatxe desde Bermeo"
     u: "https://www.civitatis.com/es/bermeo/paseo-barco-san-juan-gaztelugatxe/"
+  - t: "Paseo en barco por la costa de Urdaibai"
+    u: "https://www.civitatis.com/es/bermeo/paseo-barco-costa-urdaibai/"
+  - t: "Entradas al Museo Guggenheim de Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/entradas-museo-guggenheim/"
+  - t: "Free tour por Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/"
 comer:
   - n: "La Cantine Bakio"
     r: 4.8
