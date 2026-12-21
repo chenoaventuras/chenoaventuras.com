@@ -30,7 +30,7 @@ faq:
   - q: "¿Qué belenes vivientes de Madrid son gratis?"
     a: "La mayoría: Pezuela de las Torres, Mataelpino, El Molar, Valdepiélagos, Colmenar de Oreja, El Berrueco, Villalbilla y Alalpardo son gratuitos. En El Berrueco hay que recoger entrada en el Ayuntamiento el mismo día desde las 11:00."
   - q: "¿Qué belén viviente de Madrid se puede ver el 19 de diciembre?"
-    a: "El sábado 19 de diciembre coinciden Buitrago (entradas agotadas), Anchuelo, Mataelpino, El Molar, Valdepiélagos, Colmenar de Oreja, El Berrueco y Colmenar Viejo. Es el mejor día para ver más de uno."
+    a: "El sábado 19 de diciembre coinciden Buitrago (entradas agotadas), Anchuelo, Mataelpino, El Molar, Colmenar de Oreja, El Berrueco y Colmenar Viejo. Es el mejor día para ver más de uno. Valdepiélagos se aplazó por el tiempo al 2 de enero."
   - q: "¿Hay belén viviente en Madrid después de Navidad?"
     a: "Sí: El Berrueco repite el 26 de diciembre, Alalpardo lo representa el 25 y el 26, y Serranillos del Valle el 5 de enero desde las 17:00. Chapinería suele hacerlo también el 5 de enero, pendiente de confirmar."
   - q: "¿Qué belén viviente se hace en cuevas en Madrid?"
@@ -59,7 +59,7 @@ Aquí tienes todos ordenados por fecha, con horario y lo que hay que saber de ca
 <li><span><strong>Anchuelo</strong> · centro histórico</span><b>18 dic 19:00 · 19 dic 18:00</b></li>
 <li><span><strong>Mataelpino</strong> · plaza del pueblo</span><b>18 y 19 dic · 18:30–21:30</b></li>
 <li><span><strong>El Molar</strong> · Cuevas del Charcón</span><b>19 dic 18–22 h · 20 dic 18–21 h</b></li>
-<li><span><strong>Valdepiélagos</strong> · plaza Mayor</span><b>19 dic · desde 19:00</b></li>
+<li><span><strong><a href="/blog/belen-viviente-valdepielagos.html">Valdepiélagos</a></strong> · plaza Mayor · aplazado por el tiempo</span><b>2 ene (antes 19 dic) · hora por confirmar</b></li>
 <li><span><strong>Colmenar de Oreja</strong> · plaza Mayor</span><b>19 dic · 19:00</b></li>
 <li><span><strong>El Berrueco</strong> · plaza del Ayuntamiento</span><b>19 y 26 dic · desde 18:00</b></li>
 <li><span><strong>Colmenar Viejo</strong> · junto a la basílica</span><b>19 dic – 7 ene</b></li>
