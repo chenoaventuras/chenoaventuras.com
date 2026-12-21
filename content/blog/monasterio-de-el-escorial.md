@@ -1,6 +1,6 @@
 ---
 title: 'Monasterio de El Escorial: precio, horario, cuándo es gratis y qué ver'
-seoTitle: 'Monasterio de El Escorial: precio, horario y entrada gratis'
+seoTitle: 'Monasterio de El Escorial: tarifas, horario y cuándo es gratis'
 seoDescription: 'Real Monasterio de El Escorial: precio (14 €), horario de invierno, entrada gratis miércoles y domingos por la tarde, qué ver (Biblioteca, Panteones, Basílica) y cómo llegar desde Madrid.'
 date: 2026-11-22T23:30:00.000Z
 lugar: 'Monasterio de El Escorial'

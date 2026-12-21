@@ -1,6 +1,6 @@
 ---
 title: 'El astronauta de la Catedral de Salamanca y la rana de la suerte'
-seoTitle: 'Astronauta de la Catedral de Salamanca y la rana: dónde están'
+seoTitle: 'Astronauta de la Catedral de Salamanca: dónde está y cómo verlo'
 date: 2026-10-10T08:20:00.000Z
 lugar: 'Catedral Nueva de Salamanca'
 lat: 40.9604

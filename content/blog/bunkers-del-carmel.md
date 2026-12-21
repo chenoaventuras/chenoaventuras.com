@@ -1,7 +1,7 @@
 ---
 title: 'Búnkers del Carmel: las mejores vistas de Barcelona'
 seoDescription: 'Los Búnkers del Carmel son gratis y solo abren de día desde 2023. Cómo llegar en autobús (15 minutos andando cuesta arriba), qué son realmente y mejor hora para subir.'
-seoTitle: 'Búnkers del Carmel: horario, cómo llegar y mejor hora'
+seoTitle: 'Búnkers del Carmel: cómo llegar, horario y cuándo ir (atardecer)'
 date: 2026-10-10T09:40:00.000Z
 updated: 2026-12-15
 lugar: 'Búnkers del Carmel'

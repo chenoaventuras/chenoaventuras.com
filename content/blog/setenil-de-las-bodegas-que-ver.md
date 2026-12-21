@@ -1,6 +1,6 @@
 ---
 title: 'Setenil de las Bodegas: qué ver en el pueblo construido bajo la roca'
-seoTitle: 'Cómo llegar a Setenil de las Bodegas: en coche, bus y dónde aparcar'
+seoTitle: 'Cómo llegar a Setenil de las Bodegas, dónde aparcar y qué ver'
 seoDescription: 'Cómo llegar a Setenil de las Bodegas desde Sevilla, Málaga, Ronda y Cádiz, con tiempos en coche, opciones en autobús y los aparcamientos gratuitos. Y qué ver en el pueblo bajo la roca.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Setenil de las Bodegas'

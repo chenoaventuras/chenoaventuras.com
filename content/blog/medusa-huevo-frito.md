@@ -1,7 +1,7 @@
 ---
 title: 'Medusa huevo frito: ¿pica o es peligrosa? Guía completa'
 seoDescription: '¿Pica la medusa huevo frito? Casi no pica y no es peligrosa. Mide 30-40 cm, por qué es amarilla, dónde se ve y qué hacer si te roza.'
-seoTitle: 'Medusa huevo frito: ¿pica? Qué hacer si te roza y si es peligrosa'
+seoTitle: 'Medusa huevo frito: ¿pica o es peligrosa? Qué hacer si te roza'
 date: 2026-09-16T18:46:23.000Z
 destino: cabo-de-palos
 updated: 2026-12-15

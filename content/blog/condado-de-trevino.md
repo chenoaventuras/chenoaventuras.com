@@ -1,6 +1,6 @@
 ---
 title: 'Condado de Treviño: un trozo de Burgos rodeado por Álava'
-seoTitle: 'Condado de Treviño: por qué es de Burgos si está en Álava (mapa)'
+seoTitle: 'Condado de Treviño: qué es, por qué es de Burgos y mapa'
 seoDescription: 'El Condado de Treviño es de Burgos (Castilla y León) pero está rodeado por Álava (País Vasco). Mapa del enclave, por qué es burgalés, municipios y distancia a Vitoria (15 km).'
 date: 2026-10-10T11:30:00.000Z
 lugar: 'Condado de Treviño'
