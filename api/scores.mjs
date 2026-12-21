@@ -1,5 +1,8 @@
 /**
- * Ranking del minijuego de la 404.
+ * Ranking del minijuego (tabla `scores` de Supabase).
+ *   - Viaje por España (?juego=espana): el juego que se ve ahora en /minijuego.
+ *   - juego clásico (sin ?juego): guardado sin enlazar en minijuego-clasico.html.
+ *   Los dos escriben en la misma tabla; cada uno con su propia comprobación de puntos.
  * GET            -> top 5 (puntuaciones más altas)
  * GET  ?run=1    -> "ficha" firmada de inicio de partida (la web la pide al empezar)
  * POST { name, score, run } -> valida y guarda una marca
@@ -17,24 +20,36 @@ import { originOk, rateLimiter } from "./_proteccion.mjs";
 
 const SUPABASE_URL = process.env.SUPABASE_URL;
 const SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
-const REST = SUPABASE_URL ? SUPABASE_URL.replace(/\/+$/, "") + "/rest/v1/scores" : null;
+const BASE = SUPABASE_URL ? SUPABASE_URL.replace(/\/+$/, "") + "/rest/v1/" : null;
 
 const MIN_AGE = 4000; // una partida dura al menos 4 s
 const MAX_AGE = 30 * 60 * 1000; // y la ficha caduca a los 30 min
 const SCORE_MAX = 30000;
 const PTS_PER_SEC = 19; // el juego da ~11 pts/s; margen x1.7 para rachas buenas
 
+/* Viaje por España: 7 sellos x1000, 112 monedas x10, 26 enemigos x100, toro 300
+   (hasta 3 veces si mueres y repites Navarra) = 11.620 como mucho jugando.
+   Al llegar a la meta con los 7 sellos: +3000 menos 10 por segundo, y +500 por vida (3). */
+const ES_JUEGO_MAX = 11620;
+const ES_SCORE_MAX = ES_JUEGO_MAX + 3000 + 1500;
+const ES_PTS_PER_SEC = 250; // el jugador más rápido saca unos 150 pts/s antes del extra final
+function espanaPosible(score, ageSec) {
+  // lo que se gana jugando necesita tiempo; el extra final (como mucho 4.500) va aparte
+  return score <= ES_SCORE_MAX && score <= ageSec * ES_PTS_PER_SEC + 4500 + 25;
+}
+
 const tooMany = rateLimiter(5, 30);
 const used = new Map(); // fichas ya canjeadas (en memoria): una puntuación por partida
 
-const sign = (ts) => createHmac("sha256", "scores:" + SERVICE_KEY).update(String(ts)).digest("base64url");
+// la ficha va firmada para un juego concreto: no sirve la de un juego en el otro
+const sign = (ts, juego) => createHmac("sha256", (juego === "espana" ? "scores:espana:" : "scores:") + SERVICE_KEY).update(String(ts)).digest("base64url");
 
-function readRun(token) {
+function readRun(token, juego) {
   if (typeof token !== "string") return null;
   const [t, sig] = token.split(".");
   const ts = Number(t);
   if (!Number.isFinite(ts) || !sig) return null;
-  const a = Buffer.from(sig), b = Buffer.from(sign(ts));
+  const a = Buffer.from(sig), b = Buffer.from(sign(ts, juego));
   return a.length === b.length && timingSafeEqual(a, b) ? ts : null;
 }
 
@@ -55,15 +70,17 @@ export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   const send = (code, obj) => { res.statusCode = code; res.json(obj); };
 
-  if (!REST || !SERVICE_KEY) return send(500, { error: "ranking sin configurar" });
+  if (!BASE || !SERVICE_KEY) return send(500, { error: "ranking sin configurar" });
   const H = { apikey: SERVICE_KEY, Authorization: "Bearer " + SERVICE_KEY };
+  const q = new URL(req.url, "https://x").searchParams;
+  const juego = q.get("juego") === "espana" ? "espana" : "clasico";
+  const REST = BASE + "scores";
 
   try {
     if (req.method === "GET") {
-      const q = new URL(req.url, "https://x").searchParams;
       if (q.get("run")) {
         const ts = Date.now();
-        return send(200, { run: ts + "." + sign(ts) });
+        return send(200, { run: ts + "." + sign(ts, juego) });
       }
       const r = await fetch(REST + "?select=name,score&order=score.desc&limit=5", { headers: H });
       const data = await r.json();
@@ -78,17 +95,19 @@ export default async function handler(req, res) {
       if (typeof body === "string") { try { body = JSON.parse(body); } catch (e) { body = {}; } }
       body = body || {};
 
-      const ts = readRun(body.run);
+      const ts = readRun(body.run, juego);
       if (ts === null) return send(400, { error: "partida no válida" });
       const now = Date.now();
       const age = now - ts;
       if (age < MIN_AGE || age > MAX_AGE) return send(400, { error: "partida no válida" });
       for (const [k, exp] of used) if (exp < now) used.delete(k);
-      if (used.has(ts)) return send(400, { error: "esa partida ya se guardó" });
+      if (used.has(juego + ts)) return send(400, { error: "esa partida ya se guardó" });
 
       const score = Math.floor(Number(body.score));
-      if (!Number.isFinite(score) || score < 0 || score > SCORE_MAX) return send(400, { error: "puntuación no válida" });
-      if (score > (age / 1000) * PTS_PER_SEC + 25) return send(400, { error: "puntuación imposible para el tiempo jugado" });
+      const max = juego === "espana" ? ES_SCORE_MAX : SCORE_MAX;
+      if (!Number.isFinite(score) || score < 0 || score > max) return send(400, { error: "puntuación no válida" });
+      const posible = juego === "espana" ? espanaPosible(score, age / 1000) : score <= (age / 1000) * PTS_PER_SEC + 25;
+      if (!posible) return send(400, { error: "puntuación imposible para el tiempo jugado" });
 
       const r = await fetch(REST, {
         method: "POST",
@@ -96,7 +115,7 @@ export default async function handler(req, res) {
         body: JSON.stringify({ name: cleanName(body.name), score }),
       });
       if (!r.ok) return send(502, { error: "no se pudo guardar" });
-      used.set(ts, now + MAX_AGE);
+      used.set(juego + ts, now + MAX_AGE);
       return send(201, { ok: true });
     }
 

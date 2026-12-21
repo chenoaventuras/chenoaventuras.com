@@ -128,6 +128,35 @@
     .g404__actions #theme-toggle { --btn-bg: #fff; --btn-fg: #14140f; border-color: #fff; }
     .g404__actions #theme-toggle:hover { background: #eee; border-color: #eee; }
   </style>
+  <style>
+    .viaje { max-width: 980px; margin: 26px auto 0; }
+    .viaje__frame { position: relative; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(20,30,50,.18); border: 3px solid #1f2430; background: #7cc6f5; }
+    .viaje canvas { display: block; width: 100%; aspect-ratio: 16 / 9; touch-action: none; user-select: none; -webkit-user-select: none; }
+    .viaje__mute { position: absolute; right: 10px; bottom: 10px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: rgba(255,255,255,.75); font-size: 16px; cursor: pointer; }
+    .viaje__pad { display: none; justify-content: space-between; gap: 12px; margin-top: 14px; user-select: none; -webkit-user-select: none; }
+    .viaje__pad button { touch-action: none; border: 3px solid #1f2430; border-radius: 14px; background: #fff; color: #274c78; font: 800 22px/1 Poppins, sans-serif; height: 64px; }
+    .viaje__pad .dirs { display: flex; gap: 12px; }
+    .viaje__pad .dirs button { width: 76px; }
+    .viaje__pad #vj-jump { flex: 1; max-width: 200px; background: #274c78; color: #fff; font-size: 17px; }
+    .viaje__hint { margin: 14px 4px 0; font-size: .9rem; font-weight: 600; opacity: .8; }
+    @media (max-width: 620px) { .viaje canvas { aspect-ratio: 4 / 3; } }
+    .viaje__rotate { display: none; margin: 10px 4px 0; font-size: .88rem; font-weight: 600; opacity: .75; }
+    @media (pointer: coarse) {
+      .viaje__pad { display: flex; } .viaje__hint { display: none; }
+      .viaje__mute { bottom: auto; top: 16%; width: 32px; height: 32px; }
+      .viaje__pad button { height: 78px; font-size: 26px; border-radius: 18px; }
+      .viaje__pad .dirs button { width: 84px; }
+      .viaje__pad #vj-jump { max-width: 170px; font-size: 19px; border-radius: 40px; }
+    }
+    @media (pointer: coarse) and (orientation: portrait) { .viaje__rotate { display: block; } }
+    /* Móvil en horizontal: el juego ocupa la pantalla y se juega tocándolo */
+    @media (pointer: coarse) and (orientation: landscape) and (max-height: 520px) {
+      .viaje { max-width: none; margin-top: 10px; }
+      .viaje__frame { width: fit-content; max-width: 100%; margin: 0 auto; }
+      .viaje canvas { height: calc(100svh - 20px); width: auto; max-width: 100%; aspect-ratio: 16 / 9; }
+      .viaje__pad { display: none; }
+    }
+  </style>
 </head>
 <body>
 
@@ -157,27 +186,33 @@
       <div class="pagehead__inner container g404__inner">
         <span class="eyebrow" data-g404-eyebrow><span class="eyebrow__emoji" aria-hidden="true">🧭</span><span>Error 404</span></span>
         <h1 data-g404-title>Página<br />no encontrada</h1>
-        <p class="lead" data-g404-lead>Esta página no existe o se movió de sitio. Ya que estás aquí, ayuda a Cheno a cruzar el país saltando obstáculos.</p>
+        <p class="lead" data-g404-lead>Esta página no existe o se movió de sitio. Ya que estás aquí, ayuda a Cheno a recorrer España.</p>
         <script>
-          /* Si se llega desde el enlace "Minijuego" (URL /404 o /404.html), texto de juego.
-             En un 404 real (URL inválida) se queda el texto por defecto de arriba. */
+          /* Desde el enlace "Minijuego" (URL /minijuego, /404 o /404.html): textos del juego.
+             En un 404 real (URL inválida) se quedan los de arriba. */
           (function () {
             if (!/\/(404(?:\.html)?|minijuego)\/?$/.test(location.pathname)) return;
             var eb = document.querySelector("[data-g404-eyebrow]");
             var ti = document.querySelector("[data-g404-title]");
             var le = document.querySelector("[data-g404-lead]");
+            document.title = "Minijuego: Viaje por España · Chenoaventuras";
             if (eb) eb.innerHTML = '<span class="eyebrow__emoji" aria-hidden="true">🎮</span><span>Minijuego</span>';
-            if (ti) ti.textContent = "¡Nos vamos de ruta!";
-            if (le) le.innerHTML = "Cheno se ha propuesto recorrer España para descubrir todo lo que esconde. Ayúdalo a seguir avanzando, esquiva los obstáculos y recorre todo lo que puedas.<br><br><strong>¿Tienes lo necesario para llegar al TOP 5? 👀</strong>";
+            if (ti) ti.textContent = "Viaje por España";
+            if (le) le.innerHTML = "Cheno se ha propuesto recorrer España para descubrir todo lo que esconde. Ayúdalo a llegar a la meta y consigue todos los sellos de su pasaporte.<br><br><strong>¿Tienes lo necesario para llegar al TOP 5? 👀</strong>";
           })();
         </script>
-
-        <div class="runner">
-          <canvas id="run-game" role="img" aria-label="Minijuego: el senderista salta obstáculos"></canvas>
-          <button type="button" id="raptor-toggle" class="raptor-toggle" aria-label="Activar modo velocirraptor" aria-pressed="false">🦖</button>
-          <button type="button" id="run-jump" class="btn runner__jump">EMPEZAR</button>
+        <div class="viaje">
+          <div class="viaje__frame">
+            <canvas id="viaje-game" role="img" aria-label="Minijuego de plataformas: Cheno recorre España"></canvas>
+            <button type="button" id="vj-mute" class="viaje__mute" aria-label="Silenciar" aria-pressed="false">🔊</button>
+          </div>
+          <div class="viaje__pad">
+            <div class="dirs"><button type="button" id="vj-left" aria-label="Izquierda">◀</button><button type="button" id="vj-right" aria-label="Derecha">▶</button></div>
+            <button type="button" id="vj-jump">SALTAR</button>
+          </div>
+          <p class="viaje__rotate">📱 También puedes tocar la pantalla del juego: mitad izquierda para andar, mitad derecha para saltar. Gira el móvil para verlo más grande.</p>
           <form id="score-form" class="score-form" hidden>
-            <label for="score-name">¡Estás en el top 5! Escribe tu nombre:</label>
+            <label for="score-name">¡Estás en el Top 5! Escribe tu nombre:</label>
             <div class="score-form__row">
               <input id="score-name" type="text" maxlength="14" autocomplete="off" placeholder="Tu nombre" />
               <button type="submit" class="btn">Guardar</button>
@@ -185,17 +220,13 @@
             <p class="score-form__legal">Tu nombre se publicará en el ranking: mejor un apodo. <a href="politica-privacidad.html">Privacidad</a></p>
           </form>
           <div class="scoreboard" hidden>
-            <h2 class="scoreboard__title">Top 5 mundial</h2>
+            <h2 class="scoreboard__title">Top 5 · Viaje por España</h2>
             <ol id="score-board"></ol>
           </div>
-          <p class="runner__hint">También sirve ESPACIO o ↑ para saltar.</p>
-          <p class="runner__hint">Pulsa D para activar el modo velocirraptor 🦖.</p>
+          <p class="viaje__hint">← → (o A / D) para andar · ESPACIO o ↑ para saltar. Mantén pulsado para saltar más alto.</p>
         </div>
-
         <div class="g404__actions">
           <a class="btn" href="index.html">Volver al inicio</a>
-          <a class="btn btn--ghost" href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">Ver Instagram</a>
-          <button type="button" class="btn btn--ghost" id="theme-toggle" aria-pressed="false">Modo oscuro</button>
         </div>
       </div>
     </section>
@@ -224,917 +255,51 @@
 
   <script src="assets/js/main.js?v=mr3"></script>
   <script defer src="/_vercel/insights/script.js"></script>
-  <script>
-  /* ============================================================
-     Minijuego 404: el senderista salta obstáculos (estilo dino).
-     Vanilla JS + canvas. Sin dependencias.
-     ============================================================ */
+  <script src="assets/js/viaje-espana.js?v=7"></script>
+<script>
+  /* Top 5 del Viaje por España: ranking online (/api/scores?juego=espana) con copia local de respaldo */
   (function () {
-    var canvas = document.getElementById("run-game");
-    if (!canvas || !canvas.getContext) return;
-    var ctx = canvas.getContext("2d");
-    var DPR = Math.min(window.devicePixelRatio || 1, 2);
-
-    var W = 0, H = 0, isMobile = false, speedScale = 1;
-    function resize() {
-      W = canvas.clientWidth;
-      H = canvas.clientHeight;
-      canvas.width = Math.round(W * DPR);
-      canvas.height = Math.round(H * DPR);
-      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-      GROUND = H - 28;
-      isMobile = W < 620;
-      speedScale = isMobile ? 0.72 : 1;   // en móvil todo más lento: da tiempo a ver
-      if (player) player.y = Math.min(player.y, GROUND - player.h);
+    var API = "/api/scores?juego=espana", TOP_KEY = "cheno-viaje-top";
+    var form = document.getElementById("score-form"), input = document.getElementById("score-name");
+    var board = document.getElementById("score-board"), wrap = document.querySelector(".scoreboard");
+    var top = [], runToken = "", pending = 0, pendingRun = "";
+    function norm(l) { return (l || []).map(function (e) { return { name: String(e.name || "Anónimo").slice(0, 14), score: e.score | 0 }; }).sort(function (a, b) { return b.score - a.score; }).slice(0, 5); }
+    function loadLocal() { try { var a = JSON.parse(localStorage.getItem(TOP_KEY)); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+    function saveLocal() { try { localStorage.setItem(TOP_KEY, JSON.stringify(top)); } catch (e) {} }
+    function render() {
+      if (!top.length) { wrap.hidden = true; return; }
+      wrap.hidden = false; board.innerHTML = "";
+      top.forEach(function (e, i) {
+        var li = document.createElement("li"), n = document.createElement("span"), s = document.createElement("span");
+        n.className = "n"; n.textContent = (i + 1) + ". " + e.name; s.className = "s"; s.textContent = String(e.score);
+        li.appendChild(n); li.appendChild(s); board.appendChild(li);
+      });
     }
-
-    /* --- sprites del senderista --- */
-    var frames = [];
-    for (var i = 1; i <= 8; i++) {
-      var im = new Image();
-      im.src = "assets/img/walker/" + i + ".webp";
-      frames.push(im);
+    function refresh() {
+      return fetch(API, { headers: { Accept: "application/json" } }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+        .then(function (d) { if (Array.isArray(d)) { top = norm(d); saveLocal(); } render(); });
     }
-    /* --- sorpresa: el gato, cada 100 puntos --- */
-    var catImg = new Image();
-    catImg.src = "assets/img/gato-salto.webp";
-
-    /* --- fondos ilustrados: cambian cada 280 puntos, orden al azar por
-       partida (no siempre el mismo), y si pierdes sigues con el mismo
-       fondo en el que ibas (no se reinicia al reintentar). --- */
-    var BG_NAMES = ["pais-vasco-bn", "navarra-bardenas-bn", "barcelona-bn", "madrid-bn", "consuegra-bn", "valencia-oceanographic-bn", "cuzcurrita-bn"];
-    for (var bi = BG_NAMES.length - 1; bi > 0; bi--) {
-      var bj = Math.floor(Math.random() * (bi + 1));
-      var btmp = BG_NAMES[bi]; BG_NAMES[bi] = BG_NAMES[bj]; BG_NAMES[bj] = btmp;
-    }
-    var bgImages = BG_NAMES.map(function (n) {
-      var im = new Image();
-      im.src = "assets/img/minijuego-fondos/" + n + ".webp";
-      return im;
-    });
-    var bgIndex = 0, bgNextScore = 280, bgFadeFrom = 0, bgFadeT = 1;
-
-    var GROUND = 0;
-    var groundOffset = 0;
-
-    var PLAYER_X_BASE = 52, PLAYER_X_ENCIERRO = 92;   // más adelantado durante el encierro (Navarra)
-    var player = { x: PLAYER_X_BASE, y: 0, w: 44, h: 60, vy: 0, onGround: true, frame: 0, frameT: 0 };
-    // toro del encierro: persigue detrás del senderista y salta los mismos
-    // obstáculos que él, un poco después (le llegan más tarde, al ir detrás).
-    var TORO_W = 46, TORO_H = 34, TORO_GAP = 26, TORO_LEAD = 35;
-    var toroVy = 0, toroYOff = 0, toroOnGround = true;
-
-    var GRAV = 2650;      // px/s^2
-    var JUMP_V = -800;    // px/s
-    var BASE_SPEED = 322; // px/s
-
-    var obstacles = [];
-    var meteors = [], meteorT = 0; // lluvia de meteoritos: solo con el modo velocirraptor
-    var spawnT = 0, nextSpawn = 1.1, spawnKind = 0;
-    var speed = BASE_SPEED;
-    var raptorMode = false; // tecla D: modo velocirraptor, todo a x1.4
-    var started = false, running = false, over = false;
-    var retryLockUntil = 0;   // tras perder, el botón tarda un momento en dejar reintentar (evita pulsarlo sin querer)
-    var score = 0, best = 0;
-    // el hueco hasta el próximo gato varía cada vez (no siempre a 300 en punto)
-    function nextCatGap() { return Math.round(270 + Math.random() * 60); } // 270–330
-    var nextCat = nextCatGap(), flashT = 0, flashMsg = "";
-    var level = 1, nextLevel = 650;   // a partir de 650 sube de nivel cada 100
-    // pasados los 1100, unos pocos empujones más pequeños y espaciados, y
-    // luego se congela del todo (ver el "else if" en loop()).
-    var HARD_CHECKPOINTS = [1600, 2000, 2350, 2700];
-    var hardCheckpoint = 0;
-    var prevKind = null;   // para no repetir tipo de obstáculo seguido
-    var COL = { ground: "#274c78", dash: "rgba(39,76,120,.32)", mtn: "rgba(39,76,120,.09)",
-                hud: "#23231f", hudSoft: "#55564d", rock: "#3f4a2e" };
-    try { best = parseInt(localStorage.getItem("cheno-run-best") || "0", 10) || 0; } catch (e) {}
-
-    // Tipos que se van alternando.
-    var KINDS = ["roca", "tronco", "molino", "barril", "valla", "queso", "osomadrono", "banco", "paellera"];
-    // obstáculo temático que sale con cada fondo, algo típico de allí.
-    var REGION_KIND = {
-      "consuegra-bn": "molino",
-      "cuzcurrita-bn": "barril",
-      "navarra-bardenas-bn": "valla",
-      "pais-vasco-bn": "queso",
-      "madrid-bn": "osomadrono",
-      "barcelona-bn": "banco",
-      "valencia-oceanographic-bn": "paellera"
+    window.onViajeStart = function () {
+      runToken = ""; form.hidden = true;
+      fetch(API + "&run=1", { headers: { Accept: "application/json" } }).then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { if (j && j.run) runToken = j.run; }).catch(function () {});
     };
-
-    var jumpBtn = document.getElementById("run-jump");
-    function syncBtn() {
-      if (!jumpBtn) return;
-      var locked = over && Date.now() < retryLockUntil;
-      jumpBtn.textContent = !started ? "EMPEZAR" : (over ? (locked ? "…" : "REINTENTAR") : "SALTAR");
-      jumpBtn.style.opacity = locked ? ".45" : "";
-    }
-
-    /* --- top 5 mundial: ranking online en Supabase, con copia local de respaldo --- */
-    var TOP_KEY = "cheno-run-top";
-    var scoreForm = document.getElementById("score-form");
-    var scoreName = document.getElementById("score-name");
-    var scoreBoard = document.getElementById("score-board");
-    var boardWrap = document.querySelector(".scoreboard");
-    var pendingScore = 0;
-    var pendingPlayed = 0;
-    var pendingRun = "";
-    var runStart = 0;
-    var topCache = [];
-
-    function loadLocal() {
-      try {
-        var a = JSON.parse(localStorage.getItem(TOP_KEY));
-        return Array.isArray(a) ? a.filter(function (e) { return e && typeof e.score === "number"; }) : [];
-      } catch (e) { return []; }
-    }
-    function saveLocal(list) {
-      try { localStorage.setItem(TOP_KEY, JSON.stringify(list)); } catch (e) {}
-    }
-    function normalize(list) {
-      return (list || [])
-        .map(function (e) { return { name: String(e.name || "Anónimo").slice(0, 14), score: e.score | 0 }; })
-        .sort(function (a, b) { return b.score - a.score; })
-        .slice(0, 5);
-    }
-
-    function fetchTopOnline() {
-      if (!window.fetch) return Promise.resolve(null);
-      // Solo por /api/scores; si falla se usa la copia local.
-      return fetch("/api/scores", { headers: { Accept: "application/json" } })
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .catch(function () { return null; });
-    }
-    // Ficha firmada de la partida: la emite el servidor al empezar y es la que
-    // permite comprobar (con su propio reloj) que la puntuación es posible.
-    var runToken = "";
-    function getRunToken() {
-      runToken = "";
-      if (!window.fetch) return;
-      fetch("/api/scores?run=1", { headers: { Accept: "application/json" } })
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (j) { if (j && j.run) runToken = j.run; })
-        .catch(function () {});
-    }
-    function submitOnline(name, score, run) {
-      if (!window.fetch) return Promise.resolve(false);
-      // Solo por /api/scores: valida la puntuación con el tiempo medido por el
-      // servidor, limita envíos por IP y sanea el nombre.
-      return fetch("/api/scores", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: name, score: score, run: run || "" })
-      }).then(function (r) { return r.ok; })
-        .catch(function () { return false; });
-    }
-
-    function renderBoard(list) {
-      if (!scoreBoard || !boardWrap) return;
-      list = normalize(list || topCache);
-      if (!list.length) { boardWrap.hidden = true; return; }
-      boardWrap.hidden = false;
-      scoreBoard.innerHTML = "";
-      list.forEach(function (e, i) {
-        var li = document.createElement("li");
-        var n = document.createElement("span"); n.className = "n";
-        n.textContent = (i + 1) + ". " + e.name;
-        var s = document.createElement("span"); s.className = "s";
-        s.textContent = String(e.score).padStart(4, "0");
-        li.appendChild(n); li.appendChild(s);
-        scoreBoard.appendChild(li);
-      });
-    }
-    function refreshTop() {
-      return fetchTopOnline().then(function (data) {
-        if (Array.isArray(data)) {
-          topCache = normalize(data);
-          saveLocal(topCache);
-        } else if (!topCache.length) {
-          topCache = normalize(loadLocal());
-        }
-        if (topCache.length) best = Math.max(best, topCache[0].score);
-        renderBoard(topCache);
-        return topCache;
-      });
-    }
-    function qualifies(sc) {
-      if (sc <= 0) return false;
-      return topCache.length < 5 || sc > topCache[topCache.length - 1].score;
-    }
-    function offerNameEntry(sc) {
-      if (!scoreForm) return;
-      pendingScore = sc;
-      scoreForm.hidden = false;
-      if (scoreName) { scoreName.value = ""; try { scoreName.focus(); } catch (e) {} }
-    }
-    if (scoreForm) {
-      scoreForm.addEventListener("submit", function (e) {
-        e.preventDefault();
-        if (scoreForm.hidden || pendingScore <= 0) return;
-        var name = ((scoreName && scoreName.value) || "").trim().slice(0, 14) || "Anónimo";
-        var sc = pendingScore;
-        var run = pendingRun;
-        scoreForm.hidden = true;
-        // pinta ya la marca de forma optimista
-        topCache = normalize(topCache.concat([{ name: name, score: sc }]));
-        saveLocal(topCache);
-        best = Math.max(best, topCache[0].score);
-        renderBoard(topCache);
-        // guarda en el servidor y recarga el ranking real
-        submitOnline(name, sc, run).then(function () { return refreshTop(); });
-      });
-    }
-    topCache = normalize(loadLocal());
-    renderBoard(topCache);
-    refreshTop();
-
-    function reset() {
-      obstacles = [];
-      meteors = []; meteorT = 0;
-      spawnT = 0; nextSpawn = 0.8 + Math.random() * 0.8;   // arranque distinto cada vez
-      speed = BASE_SPEED;
-      player.y = GROUND - player.h; player.vy = 0; player.onGround = true;
-      player.frame = 0; player.frameT = 0;
-      score = 0; over = false; started = true; running = true;
-      nextCat = nextCatGap(); flashT = 0; spawnKind = 0;
-      level = 1; nextLevel = 650; hardCheckpoint = 0;
-      prevKind = null;
-      runStart = Date.now();
-      getRunToken();
-      if (scoreForm) scoreForm.hidden = true;
-    }
-
-    /* --- sonido: "miau" sintetizado al saltar a Francho --- */
-    var actx = null;
-    function audioReady() {
-      try {
-        if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
-        if (actx && actx.state === "suspended") actx.resume();
-      } catch (e) { actx = null; }
-    }
-    function meow() {
-      if (!actx) return;
-      var t0 = actx.currentTime;
-      var o = actx.createOscillator(), g = actx.createGain(), f = actx.createBiquadFilter();
-      o.type = "sawtooth";
-      f.type = "lowpass"; f.frequency.value = 1700; f.Q.value = 7;
-      o.frequency.setValueAtTime(520, t0);
-      o.frequency.exponentialRampToValueAtTime(910, t0 + 0.10);
-      o.frequency.exponentialRampToValueAtTime(560, t0 + 0.34);
-      g.gain.setValueAtTime(0.0001, t0);
-      g.gain.exponentialRampToValueAtTime(0.22, t0 + 0.04);
-      g.gain.exponentialRampToValueAtTime(0.15, t0 + 0.22);
-      g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.42);
-      var lfo = actx.createOscillator(), lg = actx.createGain();
-      lfo.frequency.value = 24; lg.gain.value = 20;
-      lfo.connect(lg); lg.connect(o.frequency);
-      o.connect(f); f.connect(g); g.connect(actx.destination);
-      o.start(t0); lfo.start(t0);
-      o.stop(t0 + 0.44); lfo.stop(t0 + 0.44);
-    }
-
-    /* --- sonido: musiquita al activar/desactivar el modo velocirraptor --- */
-    function raptorJingle(on) {
-      if (!actx) return;
-      var t0 = actx.currentTime;
-      var notes = on ? [440, 587, 740, 880] : [660, 494, 392];
-      var step = 0.08;
-      notes.forEach(function (freq, i) {
-        var o = actx.createOscillator(), g = actx.createGain();
-        o.type = "square";
-        o.frequency.value = freq;
-        var t = t0 + i * step;
-        g.gain.setValueAtTime(0.0001, t);
-        g.gain.exponentialRampToValueAtTime(0.16, t + 0.015);
-        g.gain.exponentialRampToValueAtTime(0.0001, t + step * 0.92);
-        o.connect(g); g.connect(actx.destination);
-        o.start(t); o.stop(t + step);
-      });
-    }
-
-    function action() {
-      audioReady();
-      if (over && Date.now() < retryLockUntil) return;
-      if (!started || over) { reset(); syncBtn(); return; }
-      if (player.onGround) { player.vy = JUMP_V; player.onGround = false; }
-    }
-
-    function spawn() {
-      // el tercer tipo posible es siempre el típico del fondo que toca ahora.
-      var themedKind = REGION_KIND[BG_NAMES[bgIndex]] || "molino";
-      var clusterP = 0.12 + Math.min(score / 1900, 0.20);
-      var cluster = Math.random() < clusterP ? 2 : 1;
-      var gap = 0;
-      for (var c = 0; c < cluster; c++) {
-        // tipo al azar (roca la más común); nunca el mismo dos veces seguidas.
-        var kind;
-        do {
-          var rk = Math.random();
-          kind = rk < 0.5 ? "roca" : (rk < 0.8 ? "tronco" : themedKind);
-        } while (kind === prevKind);
-        prevKind = kind;
-        var w, h;
-        if (kind === "roca") {
-          var big = Math.random() < 0.28;
-          h = Math.round(big ? 28 + Math.random() * 16 : 16 + Math.random() * 12);
-          w = Math.round(big ? 24 + Math.random() * 18 : 15 + Math.random() * 12);
-        } else if (kind === "tronco") {
-          h = Math.round(20 * (0.9 + Math.random() * 0.25));
-          w = Math.round(50 * (0.85 + Math.random() * 0.4));
-        } else if (kind === "molino") {
-          h = Math.round(44 * (0.92 + Math.random() * 0.18));
-          w = 26;
-        } else if (kind === "barril") {
-          h = Math.round(26 * (0.9 + Math.random() * 0.2));
-          w = 20;
-        } else if (kind === "valla") {
-          h = Math.round(26 * (0.9 + Math.random() * 0.15));
-          w = Math.round(38 * (0.9 + Math.random() * 0.2));
-        } else if (kind === "queso") {
-          h = Math.round(20 * (0.9 + Math.random() * 0.2));
-          w = h;
-        } else if (kind === "osomadrono") {
-          h = Math.round(40 * (0.9 + Math.random() * 0.15));
-          w = 30;
-        } else if (kind === "banco") {
-          h = 22;
-          w = Math.round(44 * (0.9 + Math.random() * 0.2));
-        } else { // paellera
-          h = 16;
-          w = Math.round(34 * (0.9 + Math.random() * 0.2));
-        }
-        obstacles.push({ x: W + 26 + gap, y: GROUND - h, w: w, h: h, kind: kind, ph: Math.random() * 6 });
-        gap += w + 20;
-      }
-    }
-
-    function spawnCat() {
-      // el gato siempre con hueco libre a ambos lados: nunca pegado a otro obstáculo
-      var GAP = 200 + speed * 0.12;
-      var catX = W + 40;
-      var rightmost = 0;
-      for (var i = 0; i < obstacles.length; i++) {
-        if (obstacles[i].cat) continue;
-        var re = obstacles[i].x + obstacles[i].w;
-        if (re > rightmost) rightmost = re;
-      }
-      if (rightmost + GAP > catX) catX = rightmost + GAP;
-      obstacles.push({ x: catX, y: GROUND - 40, w: 40, h: 34, cat: true, bob: 0 });
-      // y que la siguiente roca no salga pegada por detrás del gato
-      spawnT = 0;
-      nextSpawn = (GAP + catX + 14 - W) / Math.max(speed, 1) + 0.3;
-    }
-
-    function hit(o) {
-      var px = player.x + 9, pw = player.w - 20;
-      var py = player.y + 6, ph = player.h - 8;
-      var padX = o.cat ? 6 : 3, padTop = o.cat ? 10 : 2, padBot = o.cat ? 12 : 2;
-      var ox = o.x + padX, ow = o.w - padX * 2;
-      var oy = o.y + padTop, oh = o.h - padTop - padBot;
-      return px < ox + ow && px + pw > ox && py < oy + oh && py + ph > oy;
-    }
-
-    function rockPath(o) {
-      var r = Math.min(7, o.h / 2, o.w / 2);
-      ctx.beginPath();
-      ctx.moveTo(o.x + r, o.y);
-      ctx.arcTo(o.x + o.w, o.y, o.x + o.w, o.y + o.h, r);
-      ctx.arcTo(o.x + o.w, o.y + o.h, o.x, o.y + o.h, r);
-      ctx.arcTo(o.x, o.y + o.h, o.x, o.y, r);
-      ctx.arcTo(o.x, o.y, o.x + o.w, o.y, r);
-      ctx.closePath();
-    }
-
-    function rrect(x, y, w, h, r) {
-      r = Math.min(r, w / 2, h / 2);
-      ctx.beginPath();
-      ctx.moveTo(x + r, y);
-      ctx.arcTo(x + w, y, x + w, y + h, r);
-      ctx.arcTo(x + w, y + h, x, y + h, r);
-      ctx.arcTo(x, y + h, x, y, r);
-      ctx.arcTo(x, y, x + w, y, r);
-      ctx.closePath();
-    }
-
-    /* --- dibujos de los obstáculos (formas simples, paleta del sitio) --- */
-    function drawMolino(o) {                    // molino manchego
-      var cx = o.x + o.w / 2, base = o.y + o.h;
-      ctx.fillStyle = "#d9d3c5";
-      ctx.beginPath();
-      ctx.moveTo(o.x + 2, base);
-      ctx.lineTo(o.x + o.w - 2, base);
-      ctx.lineTo(cx + o.w * 0.30, o.y + o.h * 0.30);
-      ctx.lineTo(cx - o.w * 0.30, o.y + o.h * 0.30);
-      ctx.closePath(); ctx.fill();
-      ctx.fillStyle = "#5f6d3e";
-      ctx.beginPath();
-      ctx.moveTo(cx - o.w * 0.36, o.y + o.h * 0.30);
-      ctx.lineTo(cx + o.w * 0.36, o.y + o.h * 0.30);
-      ctx.lineTo(cx, o.y + o.h * 0.04);
-      ctx.closePath(); ctx.fill();
-      var ang = performance.now() / 240 + o.ph;
-      var hx = cx, hy = o.y + o.h * 0.20;
-      ctx.strokeStyle = "#37372f"; ctx.lineWidth = 3; ctx.lineCap = "round";
-      for (var a = 0; a < 4; a++) {
-        var an = ang + a * Math.PI / 2;
-        ctx.beginPath(); ctx.moveTo(hx, hy);
-        ctx.lineTo(hx + Math.cos(an) * o.h * 0.44, hy + Math.sin(an) * o.h * 0.44);
-        ctx.stroke();
-      }
-      ctx.lineCap = "butt";
-    }
-    function drawTronco(o) {                    // tronco
-      var r = o.h / 2;
-      ctx.fillStyle = "#6b4a30";
-      rrect(o.x, o.y, o.w, o.h, r); ctx.fill();
-      ctx.strokeStyle = "#8c6139"; ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.arc(o.x + o.w - r, o.y + r, r * 0.55, 0, Math.PI * 2); ctx.stroke();
-      ctx.beginPath(); ctx.arc(o.x + o.w - r, o.y + r, r * 0.26, 0, Math.PI * 2); ctx.stroke();
-    }
-    function drawRoca(o) {                      // roca verde (como al principio)
-      rockPath(o);
-      ctx.fillStyle = COL.rock;
-      ctx.fill();
-      ctx.fillStyle = "rgba(255,255,255,.10)";
-      ctx.fillRect(o.x + 3, o.y + 2, Math.max(2, o.w - 6), 3);
-    }
-    function drawBarril(o) {                    // barril de vino (La Rioja / Cuzcurrita)
-      var r = Math.min(6, o.w / 2);
-      ctx.fillStyle = "#7a4a26";
-      rrect(o.x, o.y, o.w, o.h, r); ctx.fill();
-      ctx.strokeStyle = "#4a2f18"; ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.moveTo(o.x, o.y + o.h * 0.32); ctx.lineTo(o.x + o.w, o.y + o.h * 0.32); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(o.x, o.y + o.h * 0.68); ctx.lineTo(o.x + o.w, o.y + o.h * 0.68); ctx.stroke();
-      ctx.fillStyle = "rgba(255,255,255,.12)";
-      ctx.fillRect(o.x + 2, o.y + o.h * 0.38, 2, o.h * 0.24);
-    }
-    function drawValla(o) {                      // valla de madera del encierro (Navarra)
-      ctx.fillStyle = "#7a5a36";
-      ctx.fillRect(o.x, o.y, o.w * 0.12, o.h);
-      ctx.fillRect(o.x + o.w * 0.88, o.y, o.w * 0.12, o.h);
-      ctx.fillStyle = "#8a6a42";
-      ctx.fillRect(o.x, o.y + o.h * 0.10, o.w, o.h * 0.18);
-      ctx.fillRect(o.x, o.y + o.h * 0.62, o.w, o.h * 0.18);
-      ctx.strokeStyle = "#5c4326"; ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.moveTo(o.x + o.w * 0.16, o.y + o.h * 0.28); ctx.lineTo(o.x + o.w * 0.84, o.y + o.h * 0.80); ctx.stroke();
-    }
-    function drawToro(o) {                      // toro (encierro, Navarra) — mira hacia el senderista
-      ctx.save();
-      ctx.translate(o.x + o.w, o.y);              // se dibuja en espejo: cabeza a la derecha
-      ctx.scale(-1, 1);
-      ctx.fillStyle = "#2b2320";
-      ctx.beginPath();
-      ctx.ellipse(o.w * 0.58, o.h * 0.62, o.w * 0.40, o.h * 0.38, 0, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.beginPath();
-      ctx.ellipse(o.w * 0.16, o.h * 0.50, o.w * 0.16, o.h * 0.24, 0, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.strokeStyle = "#e8e2d5"; ctx.lineWidth = 2.5; ctx.lineCap = "round";
-      ctx.beginPath(); ctx.moveTo(o.w * 0.10, o.h * 0.30); ctx.lineTo(0, o.h * 0.10); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(o.w * 0.22, o.h * 0.28); ctx.lineTo(o.w * 0.30, o.h * 0.06); ctx.stroke();
-      ctx.lineCap = "butt";
-      ctx.fillStyle = "#2b2320";
-      ctx.fillRect(o.w * 0.32, o.h * 0.86, o.w * 0.09, o.h * 0.16);
-      ctx.fillRect(o.w * 0.70, o.h * 0.86, o.w * 0.09, o.h * 0.16);
-      ctx.restore();
-    }
-    function drawQueso(o) {                      // rueda de queso Idiazabal (País Vasco)
-      rrect(o.x, o.y, o.w, o.h, Math.min(6, o.h / 2));
-      ctx.fillStyle = "#c99a4b"; ctx.fill();
-      ctx.strokeStyle = "#8a6423"; ctx.lineWidth = 2;
-      ctx.strokeRect(o.x + 2, o.y + 2, o.w - 4, o.h - 4);
-      ctx.beginPath(); ctx.moveTo(o.x + o.w * 0.5, o.y); ctx.lineTo(o.x + o.w * 0.64, o.y + o.h); ctx.stroke();
-    }
-    function drawOsoMadrono(o) {                 // el oso y el madroño (Madrid)
-      var cx = o.x + o.w * 0.34;
-      ctx.strokeStyle = "#5b5750"; ctx.lineWidth = Math.max(3, o.w * 0.10); ctx.lineCap = "round";
-      ctx.beginPath(); ctx.moveTo(cx + o.w * 0.16, o.y + o.h * 0.50); ctx.lineTo(o.x + o.w * 0.62, o.y); ctx.stroke();
-      ctx.lineCap = "butt";
-      ctx.fillStyle = "#a13a2e";
-      ctx.beginPath(); ctx.arc(o.x + o.w * 0.66, o.y + o.h * 0.08, 4, 0, Math.PI * 2); ctx.fill();
-      ctx.beginPath(); ctx.arc(o.x + o.w * 0.80, o.y + o.h * 0.16, 4, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = "#5b5750";
-      rrect(o.x, o.y + o.h * 0.55, o.w * 0.5, o.h * 0.45, 4); ctx.fill();
-      ctx.beginPath(); ctx.arc(cx, o.y + o.h * 0.42, o.w * 0.18, 0, Math.PI * 2); ctx.fill();
-    }
-    function drawBanco(o) {                      // banco de mosaico (Park Güell, Barcelona)
-      rrect(o.x, o.y + o.h * 0.35, o.w, o.h * 0.65, 6);
-      ctx.fillStyle = "#3f6d8c"; ctx.fill();
-      var tileColors = ["#e0b23c", "#c9483f", "#4f8c5b", "#e8e2d5"];
-      var seg = (o.w - 6) / 5;
-      for (var ti = 0; ti < 5; ti++) {
-        ctx.fillStyle = tileColors[ti % tileColors.length];
-        ctx.fillRect(o.x + 3 + ti * seg, o.y + o.h * 0.35, seg - 2, o.h * 0.18);
-      }
-    }
-    function drawPaellera(o) {                   // paellera (Valencia)
-      ctx.strokeStyle = "#6b7076"; ctx.lineWidth = 2.5;
-      ctx.beginPath(); ctx.moveTo(o.x, o.y + o.h * 0.55); ctx.lineTo(o.x - 5, o.y + o.h * 0.48); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(o.x + o.w, o.y + o.h * 0.55); ctx.lineTo(o.x + o.w + 5, o.y + o.h * 0.48); ctx.stroke();
-      ctx.fillStyle = "#9aa0a6";
-      ctx.beginPath(); ctx.ellipse(o.x + o.w / 2, o.y + o.h * 0.6, o.w * 0.48, o.h * 0.4, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = "#e8c15a";
-      ctx.beginPath(); ctx.ellipse(o.x + o.w / 2, o.y + o.h * 0.55, o.w * 0.36, o.h * 0.26, 0, 0, Math.PI * 2); ctx.fill();
-    }
-    function drawObstacle(o) {
-      if (o.kind === "molino") return drawMolino(o);
-      if (o.kind === "tronco") return drawTronco(o);
-      if (o.kind === "barril") return drawBarril(o);
-      if (o.kind === "valla") return drawValla(o);
-      if (o.kind === "queso") return drawQueso(o);
-      if (o.kind === "osomadrono") return drawOsoMadrono(o);
-      if (o.kind === "banco") return drawBanco(o);
-      if (o.kind === "paellera") return drawPaellera(o);
-      return drawRoca(o);
-    }
-
-    function drawCover(img, alpha) {
-      if (!img || !img.complete || !img.naturalWidth) return;
-      var ir = img.naturalWidth / img.naturalHeight, cr = W / H, dw, dh, dx, dy;
-      // se ancla abajo (no se centra verticalmente): así el suelo de la
-      // ilustración queda a la altura del camino del juego, no la mitad del cielo.
-      if (ir > cr) { dh = H; dw = H * ir; dx = (W - dw) / 2; dy = 0; }
-      else {
-        dw = W; dh = W / ir; dx = 0;
-        // un empujón hacia abajo para no cortar la parte de arriba de la imagen
-        dy = (H - dh) + Math.min(30, Math.max(0, dh - H));
-      }
-      ctx.globalAlpha = alpha;
-      ctx.drawImage(img, dx, dy, dw, dh);
-      ctx.globalAlpha = 1;
-    }
-    function drawBg() {
-      if (bgFadeT < 1) drawCover(bgImages[bgFadeFrom], 1);
-      drawCover(bgImages[bgIndex], bgFadeT < 1 ? bgFadeT : 1);
-    }
-
-    function text(str, x, y, weight, size, color) {
-      ctx.fillStyle = color;
-      ctx.font = weight + " " + size + "px Poppins, 'Helvetica Neue', Arial, sans-serif";
-      ctx.fillText(str, x, y);
-    }
-
-    var last = 0;
-    function loop(t) {
-      var dt = last ? Math.min((t - last) / 1000, 0.05) : 0;
-      last = t;
-
-      if (bgFadeT < 1) bgFadeT = Math.min(1, bgFadeT + dt / 1.4); // fundido suave entre fondos
-
-      if (running) {
-        score += dt * 11 * (raptorMode ? 1.4 : 1);
-
-        // a partir de 650, subimos el nivel cada 100 puntos hasta 1100.
-        if (Math.floor(score) >= nextLevel && Math.floor(score) < 1100) {
-          level++;
-          flashMsg = "¡Subimos el nivel!";
-          flashT = 2.0;
-          nextLevel += 100;
-        } else if (
-          hardCheckpoint < HARD_CHECKPOINTS.length &&
-          Math.floor(score) >= HARD_CHECKPOINTS[hardCheckpoint]
-        ) {
-          // de ahí en adelante, solo unos pocos empujones sueltos y pequeños
-          // (no cada 100 puntos): así una partida larga puede ir rápido pero
-          // sigue siendo jugable, no imposible por física.
-          level++;
-          flashMsg = "¡Subimos el nivel!";
-          flashT = 2.0;
-          hardCheckpoint++;
-        }
-
-        // fondo ilustrado siguiente cada 280 puntos, con fundido suave
-        if (Math.floor(score) >= bgNextScore) {
-          bgFadeFrom = bgIndex;
-          bgIndex = (bgIndex + 1) % bgImages.length;
-          bgFadeT = 0;
-          bgNextScore += 280;
-        }
-
-        var ramp = Math.min(score * 2.7, 470) + (level - 1) * 46;
-        speed = (BASE_SPEED + ramp) * speedScale * (raptorMode ? 1.4 : 1);
-        groundOffset = (groundOffset + speed * dt) % 38;
-
-        // sorpresa: el gato Francho, cada ~300 puntos (hueco variable, ver nextCatGap)
-        if (Math.floor(score) >= nextCat) {
-          spawnCat();
-          flashMsg = "¡NO PISES A FRANCHO!";
-          flashT = 2.2;
-          nextCat += nextCatGap();
-        }
-
-        spawnT += dt;
-        if (spawnT >= nextSpawn) {
-          spawn();
-          spawnT = 0;
-          var gapMin = Math.max(0.56, 1.12 - score / 230) - (level - 1) * 0.03;
-          // más variación en el ritmo: cada partida distinta, con algún respiro suelto
-          nextSpawn = Math.max(0.4, gapMin) + Math.random() * 0.95
-            + (Math.random() < 0.14 ? 0.35 + Math.random() * 0.4 : 0);
-        }
-
-        // lluvia de meteoritos: solo de fondo, no chocan (modo velocirraptor)
-        if (raptorMode) {
-          meteorT -= dt;
-          if (meteorT <= 0) {
-            meteors.push({
-              x: Math.random() * W,
-              y: -20,
-              vx: -50 - Math.random() * 50,
-              vy: 260 + Math.random() * 160,
-              len: 22 + Math.random() * 18,
-            });
-            meteorT = 0.16 + Math.random() * 0.22;
-          }
-        }
-        for (var mi = meteors.length - 1; mi >= 0; mi--) {
-          var mt = meteors[mi];
-          mt.x += mt.vx * dt;
-          mt.y += mt.vy * dt;
-          if (mt.y - mt.len > GROUND || mt.x < -60) meteors.splice(mi, 1);
-        }
-
-        player.vy += GRAV * dt;
-        player.y += player.vy * dt;
-        if (player.y >= GROUND - player.h) { player.y = GROUND - player.h; player.vy = 0; player.onGround = true; }
-
-        // en Navarra el senderista corre más adelantado, con el toro
-        // persiguiéndole justo detrás (encierro): un pequeño avance suave
-        // de posición, no un salto brusco al cambiar de fondo.
-        var inEncierro = BG_NAMES[bgIndex] === "navarra-bardenas-bn";
-        var playerTargetX = inEncierro ? PLAYER_X_ENCIERRO : PLAYER_X_BASE;
-        player.x += (playerTargetX - player.x) * Math.min(1, dt * 3);
-        var toroX = player.x - TORO_W - TORO_GAP;
-
-        if (flashT > 0) flashT -= dt;
-
-        for (var k = obstacles.length - 1; k >= 0; k--) {
-          var o = obstacles[k];
-          o.x -= speed * dt;
-          if (o.cat) o.bob += dt * 9;
-          // el toro también salta el mismo obstáculo, un poco después
-          // (va detrás, así que le llega más tarde que al senderista).
-          if (inEncierro && toroOnGround && !o.cat &&
-              o.x <= toroX + TORO_W + TORO_LEAD && o.x + o.w >= toroX) {
-            toroVy = JUMP_V; toroOnGround = false;
-          }
-          // saltaste a Francho y lo dejaste atrás -> ¡miau!
-          if (o.cat && !o.cleared && (o.x + o.w) < player.x) {
-            o.cleared = true;
-            if (!over) meow();
-          }
-          if (o.x + o.w < -30) { obstacles.splice(k, 1); continue; }
-          if (hit(o)) {
-            running = false; over = true;
-            retryLockUntil = Date.now() + 1400;
-            setTimeout(syncBtn, 1450);
-
-            var finalScore = Math.floor(score);
-            pendingPlayed = runStart ? Math.max(0, Date.now() - runStart) : 0;
-            pendingRun = runToken;
-            best = Math.max(best, finalScore);
-            try { localStorage.setItem("cheno-run-best", String(best)); } catch (e) {}
-            syncBtn();
-            // trae el top mundial más reciente antes de decidir si entra
-            refreshTop().then(function () {
-              if (!over) return;                 // ya reinició
-              if (qualifies(finalScore)) offerNameEntry(finalScore);
-            });
-          }
-        }
-
-        if (inEncierro) {
-          toroVy += GRAV * dt;
-          toroYOff += toroVy * dt;
-          if (toroYOff >= 0) { toroYOff = 0; toroVy = 0; toroOnGround = true; }
-        }
-
-        if (player.onGround) {
-          player.frameT += dt;
-          if (player.frameT > 0.07) { player.frameT = 0; player.frame = (player.frame + 1) % frames.length; }
-        }
-      }
-
-      /* ---- dibujo ---- */
-      var dark = document.documentElement.getAttribute("data-theme") === "dark";
-      COL = dark
-        ? { mtn: "rgba(120,150,190,.10)", ground: "#5b7fb0", dash: "rgba(150,180,220,.30)",
-            hud: "#e7ebf2", hudSoft: "#aeb6c4", rock: "#6a7a4b" }
-        : { mtn: "rgba(39,76,120,.09)", ground: "#274c78", dash: "rgba(39,76,120,.32)",
-            hud: "#23231f", hudSoft: "#55564d", rock: "#3f4a2e" };
-
-      ctx.clearRect(0, 0, W, H);
-
-      // fondo ilustrado (cambia cada 280 puntos, con fundido)
-      drawBg();
-
-      // meteoritos (modo velocirraptor): solo decorativos, de fondo
-      for (var mj = 0; mj < meteors.length; mj++) {
-        var mm = meteors[mj];
-        var ang = Math.atan2(mm.vy, mm.vx);
-        var tx = mm.x - Math.cos(ang) * mm.len, ty = mm.y - Math.sin(ang) * mm.len;
-        var mgrad = ctx.createLinearGradient(mm.x, mm.y, tx, ty);
-        mgrad.addColorStop(0, "rgba(255,150,60,.9)");
-        mgrad.addColorStop(1, "rgba(255,150,60,0)");
-        ctx.strokeStyle = mgrad;
-        ctx.lineWidth = 3;
-        ctx.beginPath();
-        ctx.moveTo(mm.x, mm.y);
-        ctx.lineTo(tx, ty);
-        ctx.stroke();
-        ctx.fillStyle = "#fff3d6";
-        ctx.beginPath();
-        ctx.arc(mm.x, mm.y, 2.4, 0, Math.PI * 2);
-        ctx.fill();
-      }
-
-      // suelo
-      ctx.strokeStyle = COL.ground;
-      ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.moveTo(0, GROUND); ctx.lineTo(W, GROUND); ctx.stroke();
-      ctx.strokeStyle = COL.dash;
-      ctx.lineWidth = 3;
-      for (var x = (38 - groundOffset) - 38; x < W; x += 38) {
-        ctx.beginPath(); ctx.moveTo(x, GROUND + 8); ctx.lineTo(x + 13, GROUND + 8); ctx.stroke();
-      }
-
-      // obstáculos
-      for (var j = 0; j < obstacles.length; j++) {
-        var ob = obstacles[j];
-        if (ob.cat) {
-          var by = Math.abs(Math.sin(ob.bob)) * 6;         // el gato da botecitos
-          var cw = 54, ch = 68;                             // el dibujo desborda la caja de choque
-          var cx = ob.x + ob.w / 2 - cw / 2;
-          var cy = (ob.y + ob.h) - ch - by;
-          ctx.fillStyle = "rgba(39,76,120,.16)";
-          ctx.beginPath();
-          ctx.ellipse(ob.x + ob.w / 2, ob.y + ob.h + 2, 18 - by * 0.4, 4, 0, 0, Math.PI * 2);
-          ctx.fill();
-          if (catImg.complete && catImg.naturalWidth) {
-            ctx.drawImage(catImg, cx, cy, cw, ch);
-          } else {
-            ctx.fillStyle = "#7a6a58"; rockPath(ob); ctx.fill();
-          }
-          continue;
-        }
-        // sombra
-        ctx.fillStyle = "rgba(39,76,120,.14)";
-        ctx.beginPath();
-        ctx.ellipse(ob.x + ob.w / 2, ob.y + ob.h + 2, ob.w * 0.5, 4, 0, 0, Math.PI * 2);
-        ctx.fill();
-        drawObstacle(ob);
-      }
-
-      // el toro persiguiendo por detrás, solo durante el encierro (Navarra)
-      if (BG_NAMES[bgIndex] === "navarra-bardenas-bn") {
-        var toroObj = {
-          x: player.x - TORO_W - TORO_GAP,
-          y: GROUND - TORO_H + toroYOff,
-          w: TORO_W, h: TORO_H
-        };
-        ctx.fillStyle = "rgba(39,76,120,.16)";
-        ctx.beginPath();
-        ctx.ellipse(toroObj.x + toroObj.w / 2, GROUND + 2, toroObj.w * 0.42, 5, 0, 0, Math.PI * 2);
-        ctx.fill();
-        drawToro(toroObj);
-      }
-
-      // sombra del senderista
-      ctx.fillStyle = "rgba(39,76,120,.16)";
-      ctx.beginPath();
-      ctx.ellipse(player.x + player.w / 2, GROUND + 2, player.w * 0.42, 5, 0, 0, Math.PI * 2);
-      ctx.fill();
-
-      // senderista
-      var fr = player.onGround ? frames[player.frame] : (frames[2] || frames[0]);
-      if (fr && fr.complete && fr.naturalWidth) {
-        ctx.drawImage(fr, player.x, player.y, player.w, player.h);
-      } else {
-        ctx.fillStyle = "#b98a10";
-        ctx.fillRect(player.x, player.y, player.w, player.h);
-      }
-
-      // modo oscuro: es de noche, pero la linterna de Cheno alumbra
-      // TODO el recorrido hacia delante para que dé tiempo a ver los obstáculos
-      if (dark) {
-        var lx = player.x + player.w * 0.72, ly = player.y + player.h * 0.42;
-        // atenuación general suave: se ve todo, solo da ambiente nocturno
-        ctx.fillStyle = "rgba(8,10,16,.30)";
-        ctx.fillRect(0, 0, W, H);
-        // haz de la linterna: abanico que llega hasta el borde derecho
-        ctx.save();
-        ctx.beginPath();
-        ctx.moveTo(lx - 6, ly - 4);
-        ctx.lineTo(W + 60, ly - H);
-        ctx.lineTo(W + 60, ly + H);
-        ctx.closePath();
-        ctx.clip();
-        var bg = ctx.createLinearGradient(lx, 0, W, 0);
-        bg.addColorStop(0, "rgba(255,246,220,.32)");
-        bg.addColorStop(0.5, "rgba(255,244,214,.18)");
-        bg.addColorStop(1, "rgba(255,244,214,.12)");
-        ctx.fillStyle = bg;
-        ctx.fillRect(0, 0, W, H);
-        ctx.restore();
-      }
-
-      // marcador
-      ctx.textAlign = "right";
-      text((best ? "MÁX " + String(best).padStart(4, "0") + "   " : "") + String(Math.floor(score)).padStart(4, "0"),
-           W - 10, 22, "600", 13, COL.hud);
-
-      // el botón 🦖 (arriba a la izquierda) ya indica el modo activo
-      // poniéndose rojo, así que no hace falta texto adicional aquí.
-
-      // overlays
-      ctx.textAlign = "center";
-      if (!started) {
-        if (isMobile) {
-          text("Pulsa EMPEZAR para comenzar la ruta", W / 2, H / 2, "700", 15, COL.hud);
-        } else {
-          text("Pulsa EMPEZAR, ESPACIO o ↑ para empezar", W / 2, H / 2 - 4, "700", 15, COL.hud);
-          text("Si pulsas D activas el modo 🦖", W / 2, H / 2 + 16, "500", 12, COL.hudSoft);
-        }
-      } else if (over) {
-        text("¡Te tropezaste!   Puntos: " + Math.floor(score), W / 2, H / 2 - 4, "700", 16, COL.hud);
-        text("Pulsa el botón REINTENTAR para otra partida", W / 2, H / 2 + 16, "500", 12, COL.hudSoft);
-      }
-
-      // aviso de la sorpresa del gato
-      if (flashT > 0 && !over) {
-        ctx.globalAlpha = Math.max(0, Math.min(1, flashT / 0.6));
-        text(flashMsg, W / 2, 44, "700", 15, "#b98a10");
-        ctx.globalAlpha = 1;
-      }
-      ctx.textAlign = "left";
-
-      requestAnimationFrame(loop);
-    }
-
-    /* ---- botón claro / oscuro ---- */
-    var themeBtn = document.getElementById("theme-toggle");
-    function paintThemeBtn() {
-      var isDark = document.documentElement.getAttribute("data-theme") === "dark";
-      if (themeBtn) {
-        themeBtn.textContent = isDark ? "Modo claro" : "Modo oscuro";
-        themeBtn.setAttribute("aria-pressed", isDark ? "true" : "false");
-      }
-    }
-    paintThemeBtn();
-    if (themeBtn) {
-      themeBtn.addEventListener("click", function () {
-        var isDark = document.documentElement.getAttribute("data-theme") === "dark";
-        if (isDark) document.documentElement.removeAttribute("data-theme");
-        else document.documentElement.setAttribute("data-theme", "dark");
-        try { localStorage.setItem("cheno-404-theme", isDark ? "light" : "dark"); } catch (e) {}
-        paintThemeBtn();
-      });
-    }
-
-    /* ---- controles ----
-       Tras perder, espacio/toque NO reinician: hay que pulsar el botón
-       REINTENTAR a propósito (evita reiniciar de los nervios al morir). */
-    function tapAction() {
-      if (over) return;
-      action();
-    }
-    var raptorBtn = document.getElementById("raptor-toggle");
-    function toggleRaptor() {
-      audioReady();
-      raptorMode = !raptorMode;
-      raptorJingle(raptorMode);
-      flashMsg = raptorMode ? "🦖 MODO VELOCIRRAPTOR" : "Modo velocirraptor desactivado";
-      flashT = raptorMode ? 2.2 : 1.4;
-      if (raptorBtn) raptorBtn.setAttribute("aria-pressed", String(raptorMode));
-    }
-    window.addEventListener("keydown", function (e) {
-      var tag = (e.target && e.target.tagName || "").toLowerCase();
-      if (tag === "input" || tag === "textarea" || tag === "select") return;
-      if (e.code === "Space" || e.code === "ArrowUp" || e.key === " " || e.key === "ArrowUp" || e.key === "Spacebar") {
-        e.preventDefault();
-        tapAction();
-      }
-      if ((e.key === "d" || e.key === "D") && !e.ctrlKey && !e.metaKey && !e.altKey) {
-        toggleRaptor();
-      }
+    window.onViajeEnd = function (score) {
+      if (score <= 0 || (top.length >= 5 && score <= top[top.length - 1].score)) return;
+      pending = score; pendingRun = runToken; form.hidden = false; input.value = "";
+      form.scrollIntoView({ block: "center", behavior: "smooth" });
+    };
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (form.hidden || pending <= 0) return;
+      var name = (input.value || "").trim().slice(0, 14) || "Anónimo", sc = pending, run = pendingRun;
+      form.hidden = true; pending = 0; input.blur();
+      top = norm(top.concat([{ name: name, score: sc }])); saveLocal(); render();
+      fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: name, score: sc, run: run }) })
+        .catch(function () {}).then(refresh);
     });
-    if (raptorBtn) {
-      raptorBtn.addEventListener("pointerdown", function (e) { e.preventDefault(); e.stopPropagation(); toggleRaptor(); });
-    }
-    canvas.addEventListener("pointerdown", function (e) { e.preventDefault(); tapAction(); });
-    canvas.addEventListener("touchstart", function (e) { e.preventDefault(); tapAction(); }, { passive: false });
-    if (jumpBtn) {
-      // el botón reinicia siempre a la primera (es una acción deliberada)
-      jumpBtn.addEventListener("pointerdown", function (e) { e.preventDefault(); action(); });
-      jumpBtn.addEventListener("click", function (e) { e.preventDefault(); });
-    }
-
-    window.addEventListener("resize", resize);
-    resize();
-    player.y = GROUND - player.h;
-    syncBtn();
-    requestAnimationFrame(loop);
+    top = norm(loadLocal()); render(); refresh();
   })();
-  </script>
+</script>
 </body>
 </html>
