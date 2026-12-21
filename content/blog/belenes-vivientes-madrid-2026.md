@@ -59,7 +59,7 @@ Aquí tienes todos ordenados por fecha, con horario y lo que hay que saber de ca
 <li><span><strong>Anchuelo</strong> · centro histórico</span><b>18 dic 19:00 · 19 dic 18:00</b></li>
 <li><span><strong>Mataelpino</strong> · plaza del pueblo</span><b>18 y 19 dic · 18:30–21:30</b></li>
 <li><span><strong>El Molar</strong> · Cuevas del Charcón</span><b>19 dic 18–22 h · 20 dic 18–21 h</b></li>
-<li><span><strong><a href="/blog/belen-viviente-valdepielagos.html">Valdepiélagos</a></strong> · plaza Mayor · aplazado por el tiempo</span><b>2 ene (antes 19 dic) · hora por confirmar</b></li>
+<li><span><strong><a href="/blog/belen-viviente-valdepielagos.html">Valdepiélagos</a></strong> · plaza Mayor · aplazado por el tiempo</span><b>2 ene 19:00 (antes 19 dic)</b></li>
 <li><span><strong>Colmenar de Oreja</strong> · plaza Mayor</span><b>19 dic · 19:00</b></li>
 <li><span><strong>El Berrueco</strong> · plaza del Ayuntamiento</span><b>19 y 26 dic · desde 18:00</b></li>
 <li><span><strong>Colmenar Viejo</strong> · junto a la basílica</span><b>19 dic – 7 ene</b></li>

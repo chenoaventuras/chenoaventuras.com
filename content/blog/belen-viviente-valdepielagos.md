@@ -38,9 +38,9 @@ actividades:
 faqTitulo: "Dudas sobre el Belén Viviente de Valdepiélagos"
 faq:
   - q: "¿Cuándo es el Belén Viviente de Valdepiélagos 2026?"
-    a: "Estaba previsto el sábado 19 de diciembre, pero por causas meteorológicas se ha aplazado al 2 de enero de 2027, según la información que ha llegado al blog. Confirma la hora en el Instagram oficial @belenvaldepielagos."
+    a: "Sábado 2 de enero de 2027, a las 19:00 h. Estaba previsto el 19 de diciembre, pero el Ayuntamiento lo aplazó el viernes 18 por la previsión de lluvia y viento."
   - q: "¿A qué hora empieza?"
-    a: "La nota de prensa original fijaba las 19:00 h. Para el 2 de enero no tengo la hora confirmada; compruébala en el Instagram del belén o en el Ayuntamiento."
+    a: "A las 19:00 h, según la nota de prensa del Ayuntamiento del 21 de diciembre."
   - q: "¿Cuánto cuesta la entrada?"
     a: "Es gratuita, según la nota de prensa del Ayuntamiento."
   - q: "¿Cuántas escenas tiene?"
@@ -52,9 +52,9 @@ faq:
   - q: "¿Cuánta gente va?"
     a: "Más de 2.000 asistentes al año, en un pueblo de unos 600 habitantes, según el Ayuntamiento."
 ---
-El **Belén Viviente de Valdepiélagos**, un pueblo de la sierra norte de Madrid, llega a su **XV edición**. Estaba previsto para el sábado **19 de diciembre**, pero **por causas meteorológicas se ha aplazado al 2 de enero**.
+El **Belén Viviente de Valdepiélagos**, un pueblo de la sierra norte de Madrid, llega a su **XV edición**. Estaba previsto para el sábado **19 de diciembre**, pero el Ayuntamiento lo **aplazó el viernes 18 por la previsión de lluvia y viento** y ahora será el **2 de enero**.
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> nueva fecha, <strong>sábado 2 de enero de 2027</strong>. <strong>Entrada gratuita</strong>, 25 escenas y roscón al final. La hora no está confirmada para la nueva fecha (la original era las <strong>19:00</strong>): míralo en el Instagram <strong>@belenvaldepielagos</strong>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> nueva fecha, <strong>sábado 2 de enero de 2027, a las 19:00 h</strong>. <strong>Entrada gratuita</strong>, 25 escenas y roscón al final. Novedades en el Instagram <strong>@belenvaldepielagos</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>25 escenas</span></div><div><b>🔨</b><span>Oficios antiguos</span></div><div><b>🆓</b><span>Entrada gratis</span></div><div><b>♿</b><span>Accesible</span></div><div><b>🥐</b><span>Roscón</span></div></div>
@@ -71,7 +71,7 @@ El **Belén Viviente de Valdepiélagos**, un pueblo de la sierra norte de Madrid
 
 <div class="guide__howto"><h3>Cómo llegar</h3><p>Valdepiélagos está a unos 40 km de Madrid capital, cerca de Algete y El Molar. Lo más cómodo es ir <strong>en coche</strong>. En estos belenes el aparcamiento se llena y suele haber que dejar el coche a las afueras; ve con tiempo.</p></div>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo</h2><ul><li><b>Confirma la hora</b> en el Instagram del belén: es una fecha nueva.</li><li><b>Abrígate</b>: es de noche y al aire libre, y en enero hace frío.</li><li><b>Mira el tiempo</b>: ya se aplazó una vez por la meteorología.</li><li><b>Lleva efectivo</b> por si quieres comprar roscón.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo</h2><ul><li><b>Sigue el Instagram del belén</b> (@belenvaldepielagos) por si hay cambios.</li><li><b>Abrígate</b>: es de noche y al aire libre, y en enero hace frío.</li><li><b>Mira el tiempo</b>: ya se aplazó una vez por la meteorología.</li><li><b>Lleva efectivo</b> por si quieres comprar roscón.</li></ul></div>
 
 <p>El pueblo forma parte del programa <em>Pueblos con Vida</em>, patrocinado por la Comunidad de Madrid. Si quieres ver más belenes, mira la lista de <a href="/blog/belenes-vivientes-madrid-2026.html">belenes vivientes de Madrid 2026</a>, el de <a href="/blog/belen-viviente-buitrago-del-lozoya.html">Buitrago del Lozoya</a> y los <a href="/blog/belenes-de-madrid-2026.html">belenes de Madrid</a>.</p>
 
@@ -81,4 +81,4 @@ El **Belén Viviente de Valdepiélagos**, un pueblo de la sierra norte de Madrid
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fuente: nota de prensa del Ayuntamiento de Valdepiélagos (noviembre de 2026) y aviso del cambio de fecha del 19 de diciembre al 2 de enero recibido el 21 de diciembre; la hora del 2 de enero no está confirmada. Fotos de Wikimedia Commons (del pueblo, no del belén): <a href="https://commons.wikimedia.org/wiki/File:Valdepi%C3%A9lagos.jpg" target="_blank" rel="noopener">Daniel Chicharro</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Iglesia_en_Valdepi%C3%A9lagos.jpg" target="_blank" rel="noopener">Dirección General de Turismo. Consejería de Economía e Innovación Tecnológica. Comunidad de Madrid</a> (CC BY 3.0 es), <a href="https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Valdepi%C3%A9lagos.jpg" target="_blank" rel="noopener">Dirección General de Turismo. Consejería de Economía e Innovación Tecnológica. Comunidad de Madrid</a> (CC BY 3.0 es).</p>
+<p class="guide__note">Fuente: notas de prensa del Ayuntamiento de Valdepiélagos (noviembre de 2026 y 21 de diciembre de 2026, esta última con la nueva fecha). Fotos de Wikimedia Commons (del pueblo, no del belén): <a href="https://commons.wikimedia.org/wiki/File:Valdepi%C3%A9lagos.jpg" target="_blank" rel="noopener">Daniel Chicharro</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Iglesia_en_Valdepi%C3%A9lagos.jpg" target="_blank" rel="noopener">Dirección General de Turismo. Consejería de Economía e Innovación Tecnológica. Comunidad de Madrid</a> (CC BY 3.0 es), <a href="https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Valdepi%C3%A9lagos.jpg" target="_blank" rel="noopener">Dirección General de Turismo. Consejería de Economía e Innovación Tecnológica. Comunidad de Madrid</a> (CC BY 3.0 es).</p>
