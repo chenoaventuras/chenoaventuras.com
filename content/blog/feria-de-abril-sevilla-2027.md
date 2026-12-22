@@ -84,7 +84,7 @@ En **2027** las fechas más habituales son del **13 al 18 de abril**, con el **a
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: se anda mucho, con tierra y albero.</li><li><b>Sin invitación, mira las casetas públicas</b>: también hay alguna abierta a todos.</li><li><b>Combina con la ciudad</b>: <a href="/blog/sevilla-que-ver.html">qué ver en Sevilla</a>, el <a href="/blog/real-alcazar-sevilla.html">Real Alcázar</a> o la <a href="/blog/plaza-de-espana-sevilla.html">Plaza de España</a>.</li><li><b>Reserva pronto</b>: alojamiento y transporte se llenan.</li></ul></div>
 
-<p>Si vienes por Semana Santa, mira la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a>, y para conocer más la ciudad, tienes <a href="/blog/que-reservar-en-sevilla.html">qué reservar en Sevilla</a>.</p>
+<p>Si vienes por Semana Santa, mira la <a href="/blog/semana-santa-sevilla-2027.html">Semana Santa de Sevilla 2027</a> (o la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a> en general), y para conocer más la ciudad, tienes <a href="/blog/que-reservar-en-sevilla.html">qué reservar en Sevilla</a>.</p>
 
 <p>Si te gustan las ferias andaluzas, la <a href="/blog/feria-del-caballo-jerez-2027.html">Feria del Caballo de Jerez</a> es otra gran opción, con casetas públicas y mucho caballo.</p>
 

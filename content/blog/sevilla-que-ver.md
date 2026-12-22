@@ -90,7 +90,7 @@ Una **catedral gótica con un antiguo minarete**, un **palacio mudéjar** todav�
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/plaza-de-espana-sevilla.html">Plaza de España (Sevilla)</a>, <a href="/blog/setas-de-sevilla.html">Setas de Sevilla</a> y <a href="/blog/catedral-de-sevilla.html">Catedral de Sevilla</a>.</p>
 
-<p>Si vas a Sevilla en primavera, mira también la <a href="/blog/feria-de-abril-sevilla-2027.html">Feria de Abril 2027</a>, dos semanas después de la Semana Santa.</p>
+<p>Si vas a Sevilla en Semana Santa, mira la <a href="/blog/semana-santa-sevilla-2027.html">Semana Santa de Sevilla 2027</a>. En primavera, mira también la <a href="/blog/feria-de-abril-sevilla-2027.html">Feria de Abril 2027</a>, dos semanas después de la Semana Santa.</p>
 
 <!--faq-->
 
