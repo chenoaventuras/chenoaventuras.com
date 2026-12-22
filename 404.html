@@ -79,7 +79,10 @@
       font: inherit; padding: .6em .9em; border: 1px solid rgba(20,20,15,.28);
       border-radius: 10px; background: #fff; color: #14140f; min-width: 190px;
     }
-    .scoreboard { margin: 16px auto 2px; max-width: 340px; }
+    .scoreboard {
+      margin: 16px auto 2px; max-width: 340px; padding: 14px 16px 12px;
+      background: #fff; border-radius: 14px; box-shadow: 0 10px 28px rgba(0,0,0,.22);
+    }
     .scoreboard__title {
       font-family: var(--font-head); text-transform: uppercase; letter-spacing: .16em;
       font-size: .78rem; font-weight: 600; color: #55564d; text-align: center; margin: 0 0 8px;
@@ -117,10 +120,8 @@
     :root[data-theme="dark"] .site-header--solid { background: #0f1622; }
     :root[data-theme="dark"] .score-form { color: #e7ebf2; }
     :root[data-theme="dark"] .score-form input { background: #0d131c; color: #e7ebf2; border-color: rgba(255,255,255,.28); }
-    :root[data-theme="dark"] .scoreboard__title { color: #aeb6c4; }
-    :root[data-theme="dark"] #score-board li { color: #e7ebf2; }
-    :root[data-theme="dark"] #score-board li:nth-child(odd) { background: rgba(255,255,255,.06); }
-    :root[data-theme="dark"] #score-board li .s { color: #9bab68; }
+    /* El top 5 va en recuadro blanco también en modo oscuro, para que se lea bien */
+    :root[data-theme="dark"] .scoreboard { box-shadow: 0 10px 28px rgba(0,0,0,.5); }
     /* Con el fondo ilustrado, los botones de contorno perdían contraste
        (claro u oscuro): mejor con relleno sólido, siempre igual. */
     .g404__actions a.btn--ghost { --btn-bg: #14140f; --btn-fg: #fff; border-color: #14140f; }
