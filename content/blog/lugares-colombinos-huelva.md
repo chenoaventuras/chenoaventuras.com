@@ -35,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/huelva/paseo-barco-muelle-carabelas/"
   - t: "Free tour por Huelva"
     u: "https://www.civitatis.com/es/huelva/free-tour-huelva/"
+  - t: "Visita guiada por el Parque Nacional de Doñana"
+    u: "https://www.civitatis.com/es/almonte/visita-guiada-donana/"
 guia: /assets/guias/guia-huelva-chenoaventuras.pdf
 guiaTitulo: 'Guía Huelva en PDF'
 ---

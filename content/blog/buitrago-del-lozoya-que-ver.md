@@ -29,6 +29,8 @@ faq:
 actividades:
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
+  - t: "Free tour por Madrid"
+    u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:

@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/merida/visita-teatro-anfiteatro/"
   - t: "Tour de los misterios y leyendas de Mérida"
     u: "https://www.civitatis.com/es/merida/tour-misterios-leyendas-merida/"
+  - t: "Tour de castillos de Badajoz y Elvas"
+    u: "https://www.civitatis.com/es/badajoz/tour-castillos-badajoz-elvas/"
 faqTitulo: "Dudas sobre Zafra"
 faq:
   - q: "¿Por qué llaman a Zafra la «Sevilla chica»?"

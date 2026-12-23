@@ -37,6 +37,10 @@ actividades:
     u: "https://www.civitatis.com/es/alcala-de-henares/free-tour-alcala-henares-desconocida/"
   - t: "Ruta de Cervantes por Alcalá de Henares"
     u: "https://www.civitatis.com/es/alcala-de-henares/ruta-cervantes/"
+  - t: "Free tour por Guadalajara"
+    u: "https://www.civitatis.com/es/guadalajara/free-tour-guadalajara/"
+  - t: "Free tour por Madrid"
+    u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
 actividadesTitulo: 'Actividades cerca de Pastrana'
 ---
 Un palacio renacentista donde una princesa con parche en el ojo pasó sus últimos años presa por orden del rey, una plaza que debe su nombre a esa historia y unos tapices góticos que muchos museos querrían para sí. **Pastrana**, en plena **Alcarria** de Guadalajara, es una villa ducal de calles de piedra con más historia que muchas ciudades.

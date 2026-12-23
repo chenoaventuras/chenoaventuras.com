@@ -33,6 +33,12 @@ faq:
 actividades:
   - t: "Visita al Museo de San Isidoro"
     u: "https://www.civitatis.com/es/leon/visita-museo-san-isidoro-leon/"
+  - t: "Visita guiada a la catedral de León"
+    u: "https://www.civitatis.com/es/leon/visita-guiada-catedral-leon/"
+  - t: "Free tour por León"
+    u: "https://www.civitatis.com/es/leon/free-tour-leon/"
+  - t: "Excursión a la cueva de Valporquero"
+    u: "https://www.civitatis.com/es/leon/excursion-cueva-valporquero/"
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
 ---

@@ -20,6 +20,10 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/visita-guiada-catedral-toledo/"
   - t: "Entrada a Puy du Fou España + El Sueño de Toledo"
     u: "https://www.civitatis.com/es/toledo/entrada-puy-fou-sueno-toledo/"
+  - t: "Visita guiada por Almagro"
+    u: "https://www.civitatis.com/es/almagro/visita-guiada-almagro/"
+  - t: "Tour del Quijote en Ciudad Real"
+    u: "https://www.civitatis.com/es/ciudad-real/tour-quijote-ciudad-real/"
 faqTitulo: "Dudas sobre Cabañeros"
 faq:
   - q: "¿Dónde está el Parque Nacional de Cabañeros?"

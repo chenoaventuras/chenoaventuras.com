@@ -15,6 +15,12 @@ wide: true
 actividades:
   - t: "Tour por la costa de Gipuzkoa desde San Sebastián"
     u: "https://www.civitatis.com/es/san-sebastian/tour-costa-guipuzcoa/"
+  - t: "Free tour por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/"
+  - t: "Tour de pintxos y vinos por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/tour-pintxos-vinos-san-sebastian/"
+  - t: "Paseo en barco por la bahía de la Concha"
+    u: "https://www.civitatis.com/es/san-sebastian/paseo-barco-bahia-concha-pasajes/"
 actividadesTitulo: 'Actividades en San Sebastián'
 faqTitulo: "Dudas sobre San Sebastián"
 faq:

@@ -20,6 +20,12 @@ actividades:
     u: "https://www.civitatis.com/es/guadix/tour-4x4-geoparque-granada/"
   - t: "Tren turístico de Guadix"
     u: "https://www.civitatis.com/es/guadix/tren-turistico-guadix/"
+  - t: "Excursión a Mini Hollywood"
+    u: "https://www.civitatis.com/es/almeria/excursion-mini-hollywood/"
+  - t: "Free tour por Granada Albaicín"
+    u: "https://www.civitatis.com/es/granada/free-tour-albaicin/"
+  - t: "Tour de la Alhambra y los Palacios Nazaríes"
+    u: "https://www.civitatis.com/es/granada/tour-alhambra-palacios-nazaries/"
 actividadesTitulo: 'Actividades en Guadix'
 faqTitulo: "Dudas sobre Guadix"
 faq:

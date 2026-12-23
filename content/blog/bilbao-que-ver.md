@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/"
   - t: "Paseo en barco por Bilbao y Portugalete"
     u: "https://www.civitatis.com/es/bilbao/paseo-barco-bilbao-portugalete/"
+  - t: "Entradas al Museo Guggenheim"
+    u: "https://www.civitatis.com/es/bilbao/entradas-museo-guggenheim/"
 faqTitulo: "Dudas sobre Bilbao"
 faq:
   - q: "¿Cuánto cuesta la entrada al Guggenheim de Bilbao?"

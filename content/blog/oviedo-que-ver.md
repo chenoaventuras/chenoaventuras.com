@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/visita-guiada-catedral-oviedo/"
   - t: "Excursión a Covadonga desde Oviedo"
     u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
+  - t: "Excursión a Avilés, Cudillero y Luarca"
+    u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
 faqTitulo: "Dudas sobre Oviedo"
 faq:
   - q: "¿Qué ver en Oviedo en un día?"

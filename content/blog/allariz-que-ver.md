@@ -16,6 +16,8 @@ wide: true
 actividades:
   - t: "Free tour por Ourense termal"
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
+  - t: "Excursión a la Ribeira Sacra"
+    u: "https://www.civitatis.com/es/orense/excursion-ribeira-sacra/"
 actividadesTitulo: 'Actividades en Ourense'
 faqTitulo: "Dudas sobre Allariz"
 faq:

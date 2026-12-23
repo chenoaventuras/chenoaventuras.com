@@ -14,6 +14,10 @@ igPermalink: 'https://www.instagram.com/reel/DcZMPGpRAHv/'
 actividades:
   - t: "Excursión a Guadalest y Altea desde Alicante"
     u: "https://www.civitatis.com/es/alicante/excursion-guadalest-altea/"
+  - t: "Ferry a la isla de Tabarca"
+    u: "https://www.civitatis.com/es/alicante/ferry-isla-tabarca/"
+  - t: "Taller de paella en Alicante"
+    u: "https://www.civitatis.com/es/alicante/taller-paella/"
 faq:
   - q: "¿Dónde está Altea?"
     a: "En la Costa Blanca, en la provincia de Alicante, entre Benidorm y Calpe. Desde el Mirador de los Cronistas, en días claros, se ve el perfil de Benidorm."

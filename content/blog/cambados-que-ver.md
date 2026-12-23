@@ -39,6 +39,8 @@ actividades:
     u: "https://www.civitatis.com/es/cambados/visita-bodegas-vionta/"
   - t: "Barco por la ría + degustación de mejillones desde O Grove"
     u: "https://www.civitatis.com/es/el-grove/paseo-barco-ria-degustacion-mejillones/"
+  - t: "Visita a las bodegas Martín Códax"
+    u: "https://www.civitatis.com/es/cambados/visita-bodegas-martin-codax/"
 ---
 Una plaza de granito enorme cerrada por un pazo señorial, viñedos que llegan casi hasta el mar, una iglesia gótica sin techo convertida en cementerio y una torre en ruinas sobre un islote de la ría. **Cambados**, en la **ría de Arousa**, es la capital del vino **Albariño** y uno de los pueblos más bonitos de las Rías Baixas.
 

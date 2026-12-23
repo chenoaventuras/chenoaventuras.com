@@ -32,6 +32,8 @@ faq:
 actividades:
   - t: "Senderismo por los Cahorros de Monachil"
     u: "https://www.civitatis.com/es/granada/senderismo-cahorros-monachil/"
+  - t: "Free tour por el Albaicín"
+    u: "https://www.civitatis.com/es/granada/free-tour-albaicin/"
 comer:
   - n: "Merendero Sangarrito"
     r: 4.5

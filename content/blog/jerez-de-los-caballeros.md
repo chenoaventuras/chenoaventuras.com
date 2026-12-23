@@ -20,6 +20,12 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/excursion-sierra-aracena/"
   - t: "Visita guiada por Aracena y su castillo"
     u: "https://www.civitatis.com/es/aracena/visita-guiada-aracena-castillo/"
+  - t: "Visita guiada por Mérida"
+    u: "https://www.civitatis.com/es/merida/visita-guiada-merida/"
+  - t: "Free tour por Badajoz"
+    u: "https://www.civitatis.com/es/badajoz/free-tour-badajoz/"
+  - t: "Tour de castillos de Badajoz y Elvas"
+    u: "https://www.civitatis.com/es/badajoz/tour-castillos-badajoz-elvas/"
 faqTitulo: "Dudas sobre Jerez de los Caballeros"
 faq:
   - q: "¿Qué ver en Jerez de los Caballeros?"

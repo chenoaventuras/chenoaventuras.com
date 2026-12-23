@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/granada/tour-alhambra-palacios-nazaries/"
   - t: "Senderismo por los Cahorros de Monachil"
     u: "https://www.civitatis.com/es/granada/senderismo-cahorros-monachil/"
+  - t: "Excursión a la Alpujarra"
+    u: "https://www.civitatis.com/es/granada/excursion-alpujarra/"
 faqTitulo: "Dudas sobre la Alpujarra"
 faq:
   - q: "¿Cuáles son los pueblos más bonitos de la Alpujarra?"
