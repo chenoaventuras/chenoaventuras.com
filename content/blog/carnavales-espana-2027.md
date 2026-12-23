@@ -12,6 +12,16 @@ cover: /assets/img/blog/carnavales-espana-2027/portada.webp
 tags:
   - Actividades
 wide: true
+actividadesTitulo: "Actividades cerca"
+actividades:
+  - t: "Free tour del Carnaval de Las Palmas de Gran Canaria"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/free-tour-carnaval-las-palmas-gran-canaria/"
+  - t: "Free tour por Cádiz"
+    u: "https://www.civitatis.com/es/cadiz/free-tour-cadiz/"
+  - t: "Free tour por Santa Cruz de Tenerife"
+    u: "https://www.civitatis.com/es/santa-cruz-de-tenerife/free-tour-santa-cruz-tenerife/"
+  - t: "Free tour por Las Palmas de Gran Canaria"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/free-tour-las-palmas/"
 faqTitulo: "Dudas sobre el Carnaval 2027"
 faq:
   - q: "¿Cuándo es Carnaval en 2027?"

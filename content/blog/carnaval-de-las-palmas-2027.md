@@ -35,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/visita-guiada-barrio-vegueta/"
   - t: "Excursión a Teror, Roque Nublo y Bandama"
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-teror-roque-nublo-bandama/"
+  - t: "Free tour del Carnaval de Las Palmas de Gran Canaria"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/free-tour-carnaval-las-palmas-gran-canaria/"
 faqTitulo: "Dudas sobre el Carnaval de Las Palmas"
 faq:
   - q: "¿Cuándo es el Carnaval de Las Palmas de Gran Canaria 2027?"
