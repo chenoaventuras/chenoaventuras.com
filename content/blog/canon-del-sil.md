@@ -41,6 +41,12 @@ actividades:
     u: "https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/"
   - t: "Free tour por el Ourense termal"
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
+  - t: "Excursión a la Ribeira Sacra"
+    u: "https://www.civitatis.com/es/orense/excursion-ribeira-sacra/"
+  - t: "Galaico Expreso, tren turístico entre la Ribeira Sacra y Orense"
+    u: "https://www.civitatis.com/es/orense/galaico-expreso/"
+  - t: "Excursión a la Ribeira Sacra desde Lugo"
+    u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
 comer:
   - n: "Restaurante O Campanario"
     r: 4.7

@@ -17,6 +17,10 @@ wide: true
 actividades:
   - t: "Free tour por Málaga"
     u: "https://www.civitatis.com/es/malaga/free-tour-malaga/"
+  - t: "Visita guiada por la alcazaba y el teatro romano"
+    u: "https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/"
+  - t: "Paseo en catamarán por la bahía de Málaga"
+    u: "https://www.civitatis.com/es/malaga/paseo-catamaran-bahia-malaga/"
 actividadesTitulo: 'Más planes en Málaga'
 faqTitulo: "Dudas sobre la Navidad en Málaga"
 updated: 2026-12-09

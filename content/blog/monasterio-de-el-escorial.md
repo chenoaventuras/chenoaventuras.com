@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/el-escorial/tour-el-escorial-completo/"
   - t: "Visita guiada por San Lorenzo de El Escorial (el pueblo)"
     u: "https://www.civitatis.com/es/el-escorial/visita-guiada-san-lorenzo-escorial/"
+  - t: "Entradas al monasterio de El Escorial"
+    u: "https://www.civitatis.com/es/el-escorial/entrada-monasterio-escorial/"
+  - t: "Entrada al Valle de Cuelgamuros"
+    u: "https://www.civitatis.com/es/el-escorial/entrada-valle-cuelgamuros/"
 faqTitulo: "Dudas sobre el Monasterio de El Escorial"
 updated: 2026-12-15
 faq:

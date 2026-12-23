@@ -39,6 +39,8 @@ faq:
 actividades:
   - t: "Entrada a las Pirámides de Güímar"
     u: "https://www.civitatis.com/es/guimar/entrada-piramides-guimar/"
+  - t: "Excursión a Candelaria, La Orotava, Garachico y Masca"
+    u: "https://www.civitatis.com/es/costa-adeje/tour-tenerife/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

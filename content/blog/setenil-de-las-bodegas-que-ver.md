@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/ronda/visita-guiada-ronda/"
   - t: "Free tour por Ronda"
     u: "https://www.civitatis.com/es/ronda/free-tour-ronda/"
+  - t: "Excursión a Ronda y Setenil"
+    u: "https://www.civitatis.com/es/malaga/excursion-ronda-setenil/"
+  - t: "Excursión a los pueblos blancos y Ronda"
+    u: "https://www.civitatis.com/es/sevilla/excursion-pueblos-blancos-ronda/"
 faq:
   - q: "¿Cuándo se conquistó Setenil?"
     a: "El 21 de septiembre de 1484, por los Reyes Católicos."

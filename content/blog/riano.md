@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/leon/free-tour-leon/"
   - t: "Visita guiada por la catedral de León"
     u: "https://www.civitatis.com/es/leon/visita-guiada-catedral-leon/"
+  - t: "Excursión a los Picos de Europa: Potes, Santo Toribio y Fuente Dé"
+    u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
 actividadesTitulo: 'Actividades en la provincia de León'
 faqTitulo: "Dudas sobre Riaño"
 faq:
