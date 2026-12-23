@@ -39,15 +39,20 @@ actividades:
 comer:
   - n: "Tango Fusion Restorante"
     r: 4.7
-    o: 388
+    o: 429
     t: "Restaurante de fusión"
     d: "Pl. Zuloaga, 21"
   - n: "Restaurante El Embalse"
     r: 4.5
-    o: 1934
+    o: 1989
     t: "Restaurante de cocina española"
     d: "C. Alta, 11"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante Casa Belío"
+    r: 4.7
+    o: 907
+    t: "Restaurante de cocina española"
+    d: "Cam. del Pueyo, S/N"
+comerFecha: "diciembre de 2026"
 ---
 Puentes colgantes sobre el **río Caldarés**, rodeados de montañas y desfiladeros, con vistas que dan algo de vértigo incluso a quien no suele tenerlo: así son las **Pasarelas de Panticosa**, una de las rutas más espectaculares y accesibles del <a href="/blog/pirineo-aragones-que-ver.html">Pirineo Aragonés</a>.
 

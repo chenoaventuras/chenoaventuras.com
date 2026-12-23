@@ -31,8 +31,6 @@ faq:
   - q: "¿Cuándo se descubrió la Geoda de Pulpí?"
     a: "En diciembre de 1999, durante una exploración de la Mina Rica a unos 60 metros de profundidad."
 actividades:
-  - t: "Visita a la finca Oleo Almanzora con cata de aceite"
-    u: "https://www.civitatis.com/es/pulpi/visita-finca-oleo-almanzora-cata-aceite/"
   - t: "Excursión a Cabo de Gata"
     u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
   - t: "Visita guiada por Mojácar"
@@ -42,19 +40,19 @@ actividades:
 comer:
   - n: "Come y calla"
     r: 4.8
-    o: 87
+    o: 96
     d: "Av. los Antones, 58"
   - n: "Cafe Bar La Tasca"
     r: 4.5
-    o: 99
+    o: 100
     t: "Bar"
     d: "C. el Convoy, 126"
   - n: "Meson la cascada"
     r: 4.4
-    o: 181
+    o: 185
     t: "Bar restaurante"
 updated: 2026-12-15
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
 ---

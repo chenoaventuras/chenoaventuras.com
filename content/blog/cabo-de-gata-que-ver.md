@@ -40,9 +40,9 @@ comer:
     d: "Carr. Cabo de Gata, 49"
   - n: "Restaurante El Faro"
     r: 4.4
-    o: 1631
+    o: 1664
     t: "Restaurante mediterráneo"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
 ---

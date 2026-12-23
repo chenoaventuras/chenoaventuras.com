@@ -17,12 +17,6 @@ wide: true
 actividades:
   - t: "Free tour por Mahón"
     u: "https://www.civitatis.com/es/mahon/free-tour-mahon/"
-  - t: "Tour por Menorca"
-    u: "https://www.civitatis.com/es/mahon/tour-menorca/"
-  - t: "Paseo en barco por el este de Menorca"
-    u: "https://www.civitatis.com/es/mahon/paseo-barco-este-menorca/"
-  - t: "Barco con visión submarina desde Mahón"
-    u: "https://www.civitatis.com/es/mahon/barco-vision-submarina-mahon/"
 faqTitulo: "Dudas sobre Mahón"
 faq:
   - q: "¿Qué ver en Mahón en un día?"

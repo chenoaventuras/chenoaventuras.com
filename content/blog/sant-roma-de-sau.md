@@ -36,18 +36,18 @@ faq:
 comer:
   - n: "Restaurant Fussimanya"
     r: 4.6
-    o: 5274
+    o: 5347
     d: "Ctra. Parador, km 7"
   - n: "Ferrer de Tall"
     r: 4.6
-    o: 1796
+    o: 1826
     t: "Restaurante de cocina catalana"
     d: "Passeig Jacint Verdaguer, 6"
   - n: "Bar Restaurant Nou Can Morilla"
     r: 4.5
-    o: 1434
+    o: 1454
     d: "N141D, km 18"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-barcelona-chenoaventuras.pdf
 guiaTitulo: 'Guía Barcelona en PDF'
 updated: 2026-10-31

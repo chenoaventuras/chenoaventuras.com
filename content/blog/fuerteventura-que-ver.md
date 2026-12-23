@@ -35,21 +35,22 @@ actividades:
   - t: "Tour 4x4 por la península de Jandía"
     u: "https://www.civitatis.com/es/corralejo/tour-4x4-peninsula-jandia/"
 comer:
-  - n: "Casa Manolo"
-    r: 4.8
-    o: 1534
-    d: "C. María González Carballo, 13 (Corralejo)"
   - n: "El Rincón - Restobar Argentino"
     r: 4.7
-    o: 1445
+    o: 1499
     t: "Restaurante argentino"
     d: "C. la Ballena, 6 (Corralejo)"
   - n: "Restaurante El Patio Argentino"
     r: 4.7
-    o: 1391
+    o: 1466
     t: "Restaurante argentino"
     d: "C. la Red, 2 (Corralejo)"
-comerFecha: "octubre de 2026"
+  - n: "Chirate Restaurante"
+    r: 4.9
+    o: 458
+    t: "Restaurante"
+    d: "Agua de bueyes 39, FV-20"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-fuerteventura-chenoaventuras.pdf
 guiaTitulo: 'Guía Fuerteventura en PDF'
 relacionados:

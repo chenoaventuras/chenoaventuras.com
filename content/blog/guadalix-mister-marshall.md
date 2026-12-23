@@ -13,8 +13,6 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Guadalix de la Sierra'
 actividades:
-  - t: "Free tour por Buitrago del Lozoya"
-    u: "https://www.civitatis.com/es/buitrago-lozoya/free-tour-buitrago-lozoya/"
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
   - t: "Paseo con raquetas de nieve por la Sierra de Guadarrama"
@@ -40,19 +38,19 @@ guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
   - n: "la Gastroneta de Joe"
     r: 4.8
-    o: 185
+    o: 205
     t: "Bar restaurante"
     d: "Pl. Consistorial, 6"
   - n: "Asador Junco"
     r: 4.4
-    o: 3162
+    o: 3196
     d: "Av. Alejandro Rubio, 101"
   - n: "Bar restaurante chiqui"
     r: 4.4
-    o: 1673
+    o: 1689
     t: "Bar restaurante"
     d: "Av. Alejandro Rubio, 14"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 «Americanos, os recibimos con alegría...». La canción más famosa del cine español sonó por primera vez en las calles de **Guadalix de la Sierra**, a 50 km de Madrid. Aquí rodó **Luis García Berlanga** en 1952 *¡Bienvenido, Mister Marshall!*, una de las mejores películas españolas de la historia.
 

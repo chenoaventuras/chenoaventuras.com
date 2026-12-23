@@ -15,12 +15,8 @@ tags:
 wide: true
 actividadesTitulo: 'Entradas y visitas a El Escorial'
 actividades:
-  - t: "Entradas al Real Monasterio de San Lorenzo de El Escorial"
-    u: "https://www.civitatis.com/es/el-escorial/entrada-monasterio-escorial/"
   - t: "Visita guiada por el monasterio de El Escorial"
     u: "https://www.civitatis.com/es/el-escorial/tour-el-escorial-completo/"
-  - t: "Excursión a El Escorial en el tren de Felipe II desde Madrid"
-    u: "https://www.civitatis.com/es/madrid/excursion-escorial-felipe-ii/"
   - t: "Visita guiada por San Lorenzo de El Escorial (el pueblo)"
     u: "https://www.civitatis.com/es/el-escorial/visita-guiada-san-lorenzo-escorial/"
 faqTitulo: "Dudas sobre el Monasterio de El Escorial"
@@ -49,7 +45,6 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>14 €</strong> (reducida 7 €; guía 8 €, audioguía 5 €). De octubre a marzo abre de <strong>martes a domingo de 10:00 a 18:00</strong> (último acceso a las 16:45) y <strong>cierra los lunes</strong> y los días 24, 25 y 31 de diciembre y 1 y 6 de enero. Es <strong>gratis los miércoles y domingos de 15:00 a 18:00</strong> (con documento de la UE, Iberoamérica o de residente, solo en taquilla), y los Museos de Pintura y Arquitectura son gratis por separado hasta el 31 de diciembre de 2026. Se compra online en la web de Patrimonio Nacional o en el Centro de Recepción de Visitantes, frente a la fachada norte.</div>
 
-<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entradas al Real Monasterio de San Lorenzo de El Escorial. <a class="btn" href="https://www.civitatis.com/es/el-escorial/entrada-monasterio-escorial/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📚</b><span>Biblioteca</span></div><div><b>👑</b><span>Panteón de Reyes</span></div><div><b>⛪</b><span>Basílica</span></div><div><b>🏰</b><span>Palacios</span></div><div><b>🆓</b><span>Gratis algunas tardes</span></div></div>
@@ -80,9 +75,9 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a El Escorial desde Madrid</h2></div>
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>🚌 En autobús</h3><p>Líneas <strong>661 y 664</strong> desde el intercambiador de <strong>Moncloa</strong>.</p></div>
-<div class="guide__tip"><h3>🚆 En tren</h3><p><strong>Cercanías C-8</strong> hasta El Escorial. O, como plan especial, la <a href="https://www.civitatis.com/es/madrid/excursion-escorial-felipe-ii/?aid=110968" target="_blank" rel="noopener sponsored">excursión en el tren de Felipe II</a>.</p></div>
+<div class="guide__tip"><h3>🚆 En tren</h3><p><strong>Cercanías C-8</strong> hasta El Escorial. O, como plan especial, la excursión en el tren de Felipe II.</p></div>
 <div class="guide__tip"><h3>🚗 En coche</h3><p>A-6 hasta la <strong>salida 29</strong> y la M-505; o por la AP-6 hasta la salida 47 y la M-600.</p></div>
-<div class="guide__tip"><h3>🎟️ Entradas</h3><p>Hay que llevarla comprada: online, en taquilla (frente a la fachada norte) o con la <a href="https://www.civitatis.com/es/el-escorial/entrada-monasterio-escorial/?aid=110968" target="_blank" rel="noopener sponsored">entrada de Civitatis</a>.</p></div>
+<div class="guide__tip"><h3>🎟️ Entradas</h3><p>Hay que llevarla comprada: online o en la taquilla (frente a la fachada norte).</p></div>
 </div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve con guía o audioguía</b>: el edificio es enorme y sin explicaciones se pierde mucho. Hay una <a href="https://www.civitatis.com/es/el-escorial/tour-el-escorial-completo/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada en español</a>.</li><li><b>Los lunes está cerrado</b>.</li><li><b>Sin mochila</b>: no es recomendable para la visita.</li><li><b>Abrígate en invierno</b>: dentro hace frío.</li><li><b>Combínalo con</b> el <a href="/blog/nieve-cerca-de-madrid.html">plan de nieve cerca de Madrid</a> o el resto de <a href="/blog/madrid-que-ver.html">Madrid</a>.</li></ul></div>

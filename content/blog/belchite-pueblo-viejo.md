@@ -27,13 +27,13 @@ faq:
 comer:
   - n: "Restaurante Aguas Vivas"
     r: 4.3
-    o: 1118
+    o: 1136
     d: "C. Portal de la Villa, 24-b"
   - n: "Bar Ernesto"
     r: 4.3
-    o: 717
+    o: 720
     d: "C. San Ramón, 6"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-zaragoza-chenoaventuras.pdf
 guiaTitulo: 'Guía Zaragoza en PDF'
 actividadesTitulo: 'Actividades cerca de Belchite'

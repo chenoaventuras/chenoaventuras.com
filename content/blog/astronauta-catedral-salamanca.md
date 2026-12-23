@@ -38,24 +38,22 @@ actividades:
     u: "https://www.civitatis.com/es/salamanca/visita-guiada-catedral-salamanca/"
   - t: "Free tour de misterios y leyendas de Salamanca"
     u: "https://www.civitatis.com/es/salamanca/free-tour-misterios-leyendas/"
-  - t: "Paseo en globo por Salamanca"
-    u: "https://www.civitatis.com/es/salamanca/paseo-globo-salamanca/"
 comer:
   - n: "Restaurante Isidro"
     r: 4.7
-    o: 3643
+    o: 3728
     d: "C. Pozo Amarillo, 23"
   - n: "Plaza Mayor"
     r: 4.6
-    o: 2372
+    o: 2482
     t: "Restaurante de cocina castellana"
     d: "Pl. Mayor, 11"
   - n: "Restaurante Portal del lino"
     r: 4.8
-    o: 286
+    o: 339
     t: "Restaurante de cocina castellana"
     d: "C. San Juan de la Cruz, 6"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
 guiaTitulo: 'Guía Salamanca en PDF'
 ---

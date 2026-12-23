@@ -39,27 +39,25 @@ faq:
 actividades:
   - t: "Paseo en barco por los cañones del Sil (Castro Caldelas)"
     u: "https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/"
-  - t: "Excursión a la Ribeira Sacra"
-    u: "https://www.civitatis.com/es/orense/excursion-ribeira-sacra/"
   - t: "Free tour por el Ourense termal"
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
 comer:
   - n: "Restaurante O Campanario"
     r: 4.7
-    o: 3286
+    o: 3331
     t: "Restaurante gallego"
     d: "Praza de Luintra, 9"
   - n: "O recuncho de Valdomar"
     r: 4.9
-    o: 460
+    o: 503
     t: "Bar"
     d: "Cam. de Valdomar, 2"
   - n: "Meson San Roque"
-    r: 4.3
-    o: 1070
+    r: 4.4
+    o: 1143
     t: "Restaurante gallego"
     d: "Santo Estevo de Ribas de Sil, 7"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-lugo-ourense-chenoaventuras.pdf
 guiaTitulo: 'Guía Lugo y Ourense en PDF'
 ---

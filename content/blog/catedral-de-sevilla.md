@@ -33,17 +33,22 @@ actividades:
 comer:
   - n: "El Sella"
     r: 4.7
-    o: 5619
+    o: 5905
     d: "C. Pureza, 4"
   - n: "MALQUERER Restaurante"
     r: 4.7
-    o: 2736
+    o: 2832
     d: "C. Reinoso, 8"
   - n: "Restaurante La Entrañable"
     r: 4.7
-    o: 940
+    o: 958
     d: "C. Callao, 5"
-comerFecha: "octubre de 2026"
+  - n: "La Barca de Calderón"
+    r: 4.8
+    o: 4763
+    t: "Restaurante"
+    d: "Paseo de Ntra. Sra. de la O, 41010 Sevilla"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-sevilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Sevilla en PDF'
 ---

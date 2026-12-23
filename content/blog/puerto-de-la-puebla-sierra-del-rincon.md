@@ -13,12 +13,8 @@ tags:
 igPermalink: 'https://www.instagram.com/reel/DUlwz4MjDhZ/'
 actividadesTitulo: 'Actividades cerca de Sierra del Rincón'
 actividades:
-  - t: "Free tour por Buitrago del Lozoya"
-    u: "https://www.civitatis.com/es/buitrago-lozoya/free-tour-buitrago-lozoya/"
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
-  - t: "Entradas al castillo de Pedraza con audioguía"
-    u: "https://www.civitatis.com/es/pedraza/entradas-castillo-pedraza/"
 faqTitulo: "Dudas sobre la Sierra del Rincón"
 faq:
   - q: "¿Dónde está la Sierra del Rincón?"
@@ -40,20 +36,25 @@ guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
   - n: "Bar El Rincón"
     r: 4.6
-    o: 1014
+    o: 1043
     t: "Bar restaurante"
     d: "C. Real, 8"
   - n: "Mesón El Hayedo"
     r: 4.5
-    o: 1495
+    o: 1523
     t: "Restaurante familiar"
     d: "C. Turco, 13"
   - n: "Restaurante Serbal"
     r: 4.8
-    o: 105
+    o: 139
     t: "Restaurante de comida rural"
     d: "C. del Rosario, 1"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante Recuenco"
+    r: 4.9
+    o: 255
+    t: "Restaurante de comida madrileña"
+    d: "Calle Real, 12"
+comerFecha: "diciembre de 2026"
 ---
 En la esquina noreste de la Comunidad de Madrid, la **Sierra del Rincón** esconde un paso de montaña que une tres pueblos muy distintos, cada uno con su propio motivo para visitarlo. Es el **Puerto de la Puebla**, y es igual de bonito recorrerlo en coche que parar en cada uno de sus extremos.
 

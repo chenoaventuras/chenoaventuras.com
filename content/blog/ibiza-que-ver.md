@@ -26,28 +26,24 @@ faq:
   - q: "¿Cómo ir de Ibiza a Formentera?"
     a: "En ferry desde el puerto de Ibiza hasta La Savina, en unos 30-60 minutos según el barco."
 actividades:
-  - t: "Paseo en barco por Cala Bassa y Cala Conta desde San Antonio"
-    u: "https://www.civitatis.com/es/san-antonio-abad/barco-cala-bassa-conta/"
   - t: "Paseo en barco por Es Vedrá desde San Antonio Abad"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-es-vedra/"
-  - t: "Excursión a Formentera desde Ibiza"
-    u: "https://www.civitatis.com/es/san-antonio-abad/excursion-formentera/"
 comer:
   - n: "Cremat Beach"
     r: 4.9
-    o: 3072
+    o: 3098
     d: "(Eivissa)"
   - n: "Mariner"
     r: 4.7
-    o: 1238
+    o: 1233
     t: "Restaurante mediterráneo"
     d: "Carrer Lluís Tur i Palau, 22 (Eivissa)"
   - n: "Restaurante Bona Brasa"
     r: 4.8
-    o: 258
+    o: 269
     t: "Parrilla"
     d: "Av. d'Isidor Macabich, 66 (Eivissa)"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-ibiza-chenoaventuras.pdf
 guiaTitulo: 'Guía Ibiza en PDF'
 ---

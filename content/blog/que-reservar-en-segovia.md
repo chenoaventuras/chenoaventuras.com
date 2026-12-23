@@ -50,7 +50,7 @@ Segovia se ve en un día desde Madrid. Esto es lo que yo reservaría. Mira tambi
 </ul>
 <div class="guide__head"><span class="eyebrow">La Granja</span><h2>Palacio y jardines</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
-<li><strong><a href="https://www.civitatis.com/es/segovia/entrada-palacio-granja-san-ildefonso/?aid=110968" target="_blank" rel="noopener sponsored">Entrada al Palacio Real de La Granja de San Ildefonso</a></strong>: más en el post del <a href="/blog/palacio-real-la-granja.html">Palacio de La Granja</a></li>
+
 <li><strong><a href="https://www.civitatis.com/es/segovia/visita-guiada-palacio-real-granja/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por el Palacio Real de La Granja</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/segovia/free-tour-jardines-palacio-la-granja/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por los jardines del Palacio Real de La Granja</a></strong></li>
 </ul>

@@ -28,14 +28,14 @@ faq:
 comer:
   - n: "Restaurante Los Ángeles"
     r: 4.6
-    o: 558
+    o: 572
     t: "Restaurante extremeño"
     d: "Ctra de Salamanca, 120"
   - n: "El Rincón Hurdano Brasería"
     r: 4.6
-    o: 218
+    o: 222
     d: "Av. Rocandelario, 1D"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-norte-de-caceres-chenoaventuras.pdf
 guiaTitulo: 'Guía Norte de Cáceres en PDF'
 actividadesTitulo: 'Actividades cerca de Meandro del Melero'

@@ -33,19 +33,19 @@ actividades:
 comer:
   - n: "Asador Coriu"
     r: 4.8
-    o: 1205
+    o: 1323
     t: "Parrilla"
     d: "C. Suarez Inclan, 51"
   - n: "Sidrería El Remo"
     r: 4.6
-    o: 3906
+    o: 3971
     d: "C. Fuente de Abajo, 9"
   - n: "Mesón El Carbayu"
     r: 4.6
-    o: 2795
+    o: 2819
     t: "Restaurante asturiano"
     d: "La Atalaya, 8"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 updated: 2026-12-15
 guia: /assets/guias/guia-asturias-occidente-chenoaventuras.pdf
 guiaTitulo: 'Guía Occidente de Asturias en PDF'

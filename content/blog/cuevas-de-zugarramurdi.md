@@ -26,20 +26,25 @@ guia: /assets/guias/guia-navarra-chenoaventuras.pdf
 comer:
   - n: "Restaurant Urtxola"
     r: 4.7
-    o: 1016
+    o: 1027
     t: "Cocina vasca"
     d: "Route des ventas, s/n (junto a la frontera)"
   - n: "Muga Gabe"
     r: 4.7
-    o: 468
+    o: 495
     t: "Cocina vasca"
     d: "C. Lapiztegia, 1 (Zugarramurdi)"
   - n: "Restaurante Urbia"
     r: 4.4
-    o: 655
+    o: 671
     t: "Parrilla"
     d: "Salvatore Karrika, 33 (Urdax)"
-comerFecha: "octubre de 2026"
+  - n: "Venta Halty"
+    r: 4.7
+    o: 1017
+    t: "Parrilla"
+    d: "31710 Zugarramurdi, Navarra"
+comerFecha: "diciembre de 2026"
 guiaTitulo: 'Guía Navarra en PDF'
 actividadesTitulo: 'Actividades cerca de Zugarramurdi'
 actividades:

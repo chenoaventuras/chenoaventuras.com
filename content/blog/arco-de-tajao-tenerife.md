@@ -43,19 +43,19 @@ guiaTitulo: 'Guía Tenerife en PDF'
 comer:
   - n: "Restaurante Delicias del Mar"
     r: 4.7
-    o: 2804
+    o: 2868
     t: "Marisquería"
     d: "Av. Cabildo Insular, 5"
   - n: "Marisquería Agua y Sal"
     r: 4.5
-    o: 6951
+    o: 7075
     t: "Marisquería"
     d: "C. Callao Hondo, 22"
   - n: "Restaurante Tajao Tabaibarril"
     r: 4.5
-    o: 1563
+    o: 1579
     d: "C. el Charco, 16"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 En el sur de Tenerife, a un paso de la autopista y casi sin que nadie lo sepa, hay un arco de roca que parece sacado de otro planeta. Es el **Arco de Tajao**, y si te gustan los sitios fotogénicos y poco masificados, apúntatelo: es de esas paradas que te sacan una sonrisa.
 

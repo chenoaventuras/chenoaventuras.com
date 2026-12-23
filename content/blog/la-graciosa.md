@@ -32,14 +32,19 @@ actividades:
 comer:
   - n: "Rosa´s la lía"
     r: 4.7
-    o: 1051
+    o: 1073
     d: "C. Noray, 10"
   - n: "Bar Restaurante Enriqueta"
     r: 4.3
-    o: 2440
+    o: 2484
     t: "Bar restaurante"
     d: "C. Mar de Barlovento, 6"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante La Maresia"
+    r: 4.6
+    o: 2112
+    t: "Restaurante"
+    d: "C. la Quemadita, 18"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
 ---

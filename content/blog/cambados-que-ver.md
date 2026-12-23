@@ -12,11 +12,6 @@ tags:
   - Pueblos
   - Galicia
 wide: true
-actividades:
-  - t: "Visita a las bodegas Martín Códax"
-    u: "https://www.civitatis.com/es/cambados/visita-bodegas-martin-codax/"
-  - t: "Paseo en barco por la ría + mejillones desde La Toja"
-    u: "https://www.civitatis.com/es/isla-de-la-toja/paseo-barco-ria-degustacion-mejillones/"
 faqTitulo: "Dudas sobre Cambados"
 faq:
   - q: "¿Qué ver en Cambados?"
@@ -37,6 +32,13 @@ faq:
     a: "Combarro y sus hórreos junto al mar, la isla de A Toxa, O Grove, la ciudad de Pontevedra y la ruta da Pedra e da Auga, en Meis."
 guia: /assets/guias/guia-pontevedra-chenoaventuras.pdf
 guiaTitulo: 'Guía Pontevedra en PDF'
+actividades:
+  - t: "Free tour por Cambados"
+    u: "https://www.civitatis.com/es/cambados/free-tour-cambados/"
+  - t: "Visita a las bodegas Vionta"
+    u: "https://www.civitatis.com/es/cambados/visita-bodegas-vionta/"
+  - t: "Barco por la ría + degustación de mejillones desde O Grove"
+    u: "https://www.civitatis.com/es/el-grove/paseo-barco-ria-degustacion-mejillones/"
 ---
 Una plaza de granito enorme cerrada por un pazo señorial, viñedos que llegan casi hasta el mar, una iglesia gótica sin techo convertida en cementerio y una torre en ruinas sobre un islote de la ría. **Cambados**, en la **ría de Arousa**, es la capital del vino **Albariño** y uno de los pueblos más bonitos de las Rías Baixas.
 

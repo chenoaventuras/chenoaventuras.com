@@ -34,27 +34,30 @@ actividades:
     u: "https://www.civitatis.com/es/arrecife/tour-cesar-manrique-lanzarote/"
   - t: "Excursión en velero a las playas de Papagayo"
     u: "https://www.civitatis.com/es/playa-blanca/excursion-velero-playas-papagayo/"
-  - t: "Paseo en submarino por Lanzarote"
-    u: "https://www.civitatis.com/es/arrecife/paseo-submarino-lanzarote/"
   - t: "Free tour por Teguise"
     u: "https://www.civitatis.com/es/teguise/free-tour-teguise/"
 comer:
   - n: "Bar Andalucía 1960"
     r: 4.7
-    o: 1001
+    o: 1017
     t: "Restaurante de fusión"
     d: "C. Inspector Luis Martín, 5 (Arrecife)"
   - n: "Restaurante La Chalana del Charco"
     r: 4.6
-    o: 1764
+    o: 1832
     t: "Restaurante de fusión"
     d: "C. Braulio de León, 2 (Arrecife)"
   - n: "Restaurante Casa Víctor"
     r: 4.8
-    o: 145
+    o: 168
     t: "Restaurante de cocina española"
     d: "Calle Esperanza, 14 (Arrecife)"
-comerFecha: "octubre de 2026"
+  - n: "La Despensa de María"
+    r: 4.7
+    o: 1249
+    t: "Restaurante"
+    d: "C. las Perdices, 8"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
 relacionados:

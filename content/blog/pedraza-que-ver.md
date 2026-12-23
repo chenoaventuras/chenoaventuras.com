@@ -27,24 +27,26 @@ faq:
   - q: "¿Cuándo son los Conciertos de las Velas de Pedraza?"
     a: "Los dos primeros sábados de julio. El pueblo se ilumina con miles de velas y hay concierto en la explanada del castillo."
 actividades:
-  - t: "Entradas al castillo de Pedraza con audioguía"
-    u: "https://www.civitatis.com/es/pedraza/entradas-castillo-pedraza/"
+  - t: "Free tour por Segovia"
+    u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
+  - t: "Visita guiada por Segovia + Catedral y Alcázar"
+    u: "https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/"
 comer:
   - n: "Restaurante La Parada"
     r: 4.7
-    o: 530
+    o: 567
     t: "Restaurante de cocina castellana"
     d: "C. Real, 12D"
   - n: "El Corral de Joaquina"
     r: 4.5
-    o: 2744
+    o: 2793
     d: "C. Iscar, 3"
   - n: "Restaurante El Soportal"
     r: 4.4
-    o: 4313
+    o: 4382
     t: "Asador de cordero"
     d: "Pl. Mayor, 7"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-segovia-chenoaventuras.pdf
 guiaTitulo: 'Guía Segovia en PDF'
 ---

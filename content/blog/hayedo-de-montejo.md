@@ -13,12 +13,8 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Hayedo de Montejo'
 actividades:
-  - t: "Free tour por Buitrago del Lozoya"
-    u: "https://www.civitatis.com/es/buitrago-lozoya/free-tour-buitrago-lozoya/"
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
-  - t: "Entradas al castillo de Pedraza con audioguía"
-    u: "https://www.civitatis.com/es/pedraza/entradas-castillo-pedraza/"
 faqTitulo: "Dudas sobre el Hayedo de Montejo"
 faq:
   - q: "¿Hay que reservar para entrar al Hayedo de Montejo?"
@@ -38,15 +34,20 @@ guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
   - n: "Restaurante Recuenco"
     r: 4.9
-    o: 212
+    o: 255
     t: "Restaurante de comida madrileña"
     d: "Calle Real, 12"
   - n: "Mesón El Hayedo"
     r: 4.5
-    o: 1495
+    o: 1523
     t: "Restaurante familiar"
     d: "C. Turco, 13"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante Monte del Tejo"
+    r: 4.6
+    o: 590
+    t: "Restaurante"
+    d: "C. Pozo, 23"
+comerFecha: "diciembre de 2026"
 ---
 A una hora y poco de Madrid hay un bosque de hayas que es **Patrimonio de la Humanidad**. Uno de los hayedos más al sur de Europa, escondido en la Sierra del Rincón, y en otoño se convierte en un espectáculo de amarillos y rojos.
 

@@ -25,20 +25,20 @@ faq:
 comer:
   - n: "Restaurante D'Alvaro"
     r: 4.6
-    o: 337
+    o: 356
     t: "Parrilla"
     d: "C. Baria, 6"
   - n: "El Tipico Italiano"
     r: 4.7
-    o: 187
+    o: 192
     t: "Restaurante napolitano"
     d: "Pl. de Los Conteros, 1"
   - n: "Casa Perú Beach"
     r: 4.5
-    o: 580
+    o: 586
     t: "Restaurante peruano"
     d: "AL-7107, 49"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
 actividadesTitulo: 'Actividades cerca de Palomares'

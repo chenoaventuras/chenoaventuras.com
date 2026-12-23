@@ -33,19 +33,19 @@ actividades:
 comer:
   - n: "Restaurante Arroka Berri"
     r: 4.7
-    o: 3278
+    o: 3305
     t: "Restaurante vasco"
     d: "Cam. Higer, 6"
   - n: "La Hermandad de Pescadores"
     r: 4.7
-    o: 2595
+    o: 2624
     t: "Restaurante vasco"
     d: "Zuloaga Kalea, 12"
   - n: "Mika Jatetxea Hondarribia"
     r: 4.7
-    o: 781
+    o: 809
     d: "Harma Plaza, 2"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-gipuzkoa-chenoaventuras.pdf
 guiaTitulo: 'Guía Gipuzkoa en PDF'
 ---

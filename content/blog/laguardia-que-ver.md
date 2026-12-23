@@ -36,20 +36,20 @@ actividades:
     u: "https://www.civitatis.com/es/logrono/excursion-laguardia-visita-bodega-cata/"
 comer:
   - n: "Restaurante SVGAR carnes a la brasa"
-    r: 4.7
-    o: 2098
+    r: 4.8
+    o: 2194
     t: "Parrilla"
     d: "Paganos Kalea, 35"
   - n: "Restaurante Amelibia Jatetxea"
     r: 4.7
-    o: 1056
+    o: 1081
     t: "Restaurante vasco"
     d: "La Barbacana Errepidea, 14"
   - n: "Villa Lucía - Espacio Gastronómico"
     r: 4.6
-    o: 1780
+    o: 1809
     t: "Parrilla"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-alava-chenoaventuras.pdf
 guiaTitulo: 'Guía Álava en PDF'
 ---

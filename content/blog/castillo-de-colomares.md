@@ -46,17 +46,17 @@ actividades:
 comer:
   - n: "Asador Restaurante Cafe Bar Casa Miguel"
     r: 4.9
-    o: 3121
+    o: 3211
     d: "Av. de la Constitución, 61"
   - n: "Asador El Quebracho Parrilla Argentina"
     r: 4.7
-    o: 2665
+    o: 2737
     d: "Av. las Palmeras, 6"
   - n: "EnBoca Gastrobar"
     r: 4.7
-    o: 711
+    o: 732
     d: "C. San Telmo, 18"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
 ---

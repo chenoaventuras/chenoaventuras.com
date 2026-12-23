@@ -33,8 +33,6 @@ actividades:
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
   - t: "Visita guiada por Ribadavia"
     u: "https://www.civitatis.com/es/ribadavia/visita-guiada-ribadavia/"
-  - t: "Excursión a la Ribeira Sacra"
-    u: "https://www.civitatis.com/es/orense/excursion-ribeira-sacra/"
 faqTitulo: "Dudas sobre el Entroido de Ourense"
 faq:
   - q: "¿Cuándo es el Entroido en Ourense en 2027?"

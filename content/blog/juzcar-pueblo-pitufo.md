@@ -32,15 +32,15 @@ actividades:
 comer:
   - n: "Bar ParribaPabajo"
     r: 4.5
-    o: 455
+    o: 475
     t: "Restaurante familiar"
     d: "Av. Havaral, 1"
   - n: "Bar Torricheli"
-    r: 4.3
-    o: 912
+    r: 4.4
+    o: 925
     t: "Bar de tapas"
     d: "Av. Havaral, 7"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
 ---

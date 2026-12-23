@@ -29,10 +29,6 @@ actividadesTitulo: 'Planes cerca de Águilas'
 actividades:
   - t: "Free tour por Cartagena"
     u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
-  - t: "Paseo en barco por la bahía de Cartagena"
-    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
-  - t: "Teatro Romano, Foro y Castillo de la Concepción"
-    u: "https://www.civitatis.com/es/cartagena/teatro-romano-foro-castillo-concepcion/"
   - t: "Entrada al Museo-Refugio de la Guerra Civil"
     u: "https://www.civitatis.com/es/cartagena/entrada-museo-refugio-guerra-civil/"
 faqTitulo: "Dudas sobre el Carnaval de Águilas"

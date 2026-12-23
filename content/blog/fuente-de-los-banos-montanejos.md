@@ -36,15 +36,15 @@ faq:
 comer:
   - n: "Restaurante San Jaime 35"
     r: 4.5
-    o: 1376
+    o: 1401
     t: "Restaurante de cocina española"
     d: "C. San Jaime, 35"
   - n: "L'Ermita"
     r: 4.3
-    o: 344
+    o: 350
     t: "Restaurante de cocina valenciana"
     d: "C. de los Desamparados, 40"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-castellon-chenoaventuras.pdf
 guiaTitulo: 'Guía Castellón en PDF'
 ---

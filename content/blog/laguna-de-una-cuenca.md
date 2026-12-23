@@ -38,13 +38,13 @@ faq:
 comer:
   - n: "Casa Raquel"
     r: 4.6
-    o: 644
+    o: 654
     d: "C. Eras Altas, 9"
   - n: "Restaurante Agua-Riscas"
     r: 4.5
-    o: 2198
+    o: 2270
     d: "C. Egido, 23"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 updated: 2026-10-31
 ---
 Aguas verdes y turquesas, pasarelas de madera entre los juncos y enormes paredes de roca alrededor: la **Laguna de Uña** es de esos sitios que no esperas encontrarte en plena **Serranía de Cuenca**. Y lo mejor es que está a solo 15 minutos de la Ciudad Encantada.

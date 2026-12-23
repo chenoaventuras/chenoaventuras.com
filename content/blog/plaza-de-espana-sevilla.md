@@ -43,19 +43,24 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/espectaculo-museo-baile-flamenco/"
 comer:
   - n: "Bendala Brasería"
-    r: 4.8
-    o: 4131
+    r: 4.7
+    o: 4469
     d: "P.º de Catalina de Ribera, 4"
   - n: "Gascona"
     r: 4.8
-    o: 3202
+    o: 3581
     t: "Restaurante asturiano"
     d: "C. Castilla, 22"
   - n: "MALQUERER Restaurante"
     r: 4.7
-    o: 2736
+    o: 2832
     d: "C. Reinoso, 8"
-comerFecha: "octubre de 2026"
+  - n: "La Barca de Calderón"
+    r: 4.8
+    o: 4763
+    t: "Restaurante"
+    d: "Paseo de Ntra. Sra. de la O, 41010 Sevilla"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-sevilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Sevilla en PDF'
 updated: 2026-12-15

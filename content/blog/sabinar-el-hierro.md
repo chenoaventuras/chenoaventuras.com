@@ -30,11 +30,13 @@ faq:
     a: "Está en la punta oeste de la isla, junto al lugar por donde durante siglos pasó el meridiano cero en muchos mapas europeos, antes de que se adoptara el de Greenwich."
   - q: "¿Cuánto tiempo hace falta?"
     a: "Medio día para El Sabinar, el Mirador de Bascos y la ermita. Si añades el faro de Orchilla, cuenta casi un día, porque las carreteras de esta zona son lentas."
-actividades:
-  - t: "Free tour por Valverde"
-    u: "https://www.civitatis.com/es/valverde/free-tour-valverde/"
 guia: /assets/guias/guia-el-hierro-chenoaventuras.pdf
 guiaTitulo: 'Guía El Hierro en PDF'
+actividades:
+  - t: "Paseo en barco con snorkel desde La Restinga"
+    u: "https://www.civitatis.com/es/la-restinga/paseo-barco-snorkel/"
+  - t: "Bautismo de buceo en La Restinga"
+    u: "https://www.civitatis.com/es/la-restinga/bautismo-buceo-hierro/"
 ---
 Árboles doblados hasta casi tocar el suelo, con troncos blanquecinos retorcidos como si fueran de goma, en una ladera pelada mirando al Atlántico. **El Sabinar** es el paisaje más famoso de **El Hierro**, y su sabina retorcida es el símbolo de la isla: la verás en logotipos, postales y recuerdos.
 

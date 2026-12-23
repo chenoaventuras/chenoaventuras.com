@@ -37,14 +37,19 @@ faq:
 comer:
   - n: "Restaurant Pont Del Gat"
     r: 4.5
-    o: 2263
+    o: 2304
     t: "Restaurante de cocina catalana"
   - n: "Bar Restaurante Bartomeu"
     r: 4.6
-    o: 226
+    o: 240
     t: "Bar restaurante"
     d: "Carrer de Balmes, 14"
-comerFecha: "octubre de 2026"
+  - n: "Restaurant La Font gran"
+    r: 4.8
+    o: 242
+    t: "Restaurante de cocina catalana"
+    d: "Plaça de la Font Gran, 8"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-barcelona-chenoaventuras.pdf
 guiaTitulo: 'Guía Barcelona en PDF'
 ---

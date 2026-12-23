@@ -21,8 +21,6 @@ actividades:
     u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
   - t: "Entrada a la Muralla, Museo, Foro y Teatro Romano de Cartagena"
     u: "https://www.civitatis.com/es/cartagena/entrada-muralla-museo-foro-teatro-romano/"
-  - t: "Paseo en barco por la bahía de Cartagena"
-    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
 faqTitulo: "Dudas sobre la Navidad en Murcia"
 faq:
   - q: "¿A qué hora es la Cabalgata de Reyes de Murcia 2027?"

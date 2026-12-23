@@ -52,17 +52,17 @@ actividades:
 comer:
   - n: "La Garganta Hotel y Restaurante"
     r: 4.4
-    o: 3741
+    o: 3774
   - n: "Savia Restaurante"
-    r: 4.9
-    o: 89
+    r: 4.8
+    o: 124
     t: "Restaurante mediterráneo"
-  - n: "Bar Restaurante La Ermita"
-    r: 4.3
-    o: 612
+  - n: "Mesón Carrión"
+    r: 4.6
+    o: 3308
     t: "Restaurante andaluz"
-    d: "Carretera del Chorro, 23"
-comerFecha: "octubre de 2026"
+    d: "El Chorro, Álora"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
 ---

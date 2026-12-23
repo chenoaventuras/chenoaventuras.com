@@ -42,17 +42,17 @@ actividades:
 comer:
   - n: "Bodegas Mezquita Ribera"
     r: 4.8
-    o: 20581
+    o: 21895
     d: "Rda. de Isasa, 10"
   - n: "Taberna La Montillana"
     r: 4.8
-    o: 19578
+    o: 20288
     d: "C. San Álvaro, 5"
   - n: "Restaurante Damasco"
     r: 4.8
-    o: 4830
+    o: 5048
     d: "C. Romero, 4"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cordoba-chenoaventuras.pdf
 guiaTitulo: 'Guía Córdoba en PDF'
 ---

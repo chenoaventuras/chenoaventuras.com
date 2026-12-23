@@ -29,24 +29,27 @@ faq:
 actividades:
   - t: "Excursión a San Juan de Gaztelugatxe, Guernica y Bermeo desde Bilbao"
     u: "https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe/"
-  - t: "Paseo en barco por la costa de Urdaibai desde Bermeo"
-    u: "https://www.civitatis.com/es/bermeo/paseo-barco-costa-urdaibai/"
   - t: "Gernika: tour a pie «Guerra y paz»"
     u: "https://www.getyourguide.es/guernica-l7936/tour-a-piedi-di-gernika-guerra-e-pace-t459126/"
 comer:
   - n: "Castillo de Arteaga Hotel Restaurante"
     r: 4.7
-    o: 922
+    o: 929
   - n: "Baserri Maitea"
     r: 4.6
-    o: 1291
+    o: 1315
     t: "Parrilla"
   - n: "Lezika"
     r: 4.5
-    o: 2243
+    o: 2283
     t: "Parrilla"
     d: "Basondo Auzoa, 8"
-comerFecha: "octubre de 2026"
+  - n: "Arita Berri Jatetxea"
+    r: 4.7
+    o: 958
+    t: "Parrilla"
+    d: "Barrio Basetxetas Atxoste 23, 48313 Elexalde"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
 ---

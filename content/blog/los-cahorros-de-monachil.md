@@ -35,18 +35,23 @@ actividades:
 comer:
   - n: "Merendero Sangarrito"
     r: 4.5
-    o: 557
+    o: 565
     t: "Restaurante andaluz"
   - n: "La Chistera"
     r: 4.4
-    o: 1615
+    o: 1644
     t: "Pizzería"
   - n: "Cafetería La Abuela Serafina"
     r: 4.5
-    o: 127
+    o: 135
     t: "Cafetería"
     d: "Calle Carlos Carreras, 20"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante Ruta del Veleta"
+    r: 4.7
+    o: 1902
+    t: "Restaurante"
+    d: "Av. de la Sierra Nevada, 146"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-granada-chenoaventuras.pdf
 guiaTitulo: 'Guía Granada en PDF'
 ---

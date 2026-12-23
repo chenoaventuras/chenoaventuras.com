@@ -48,17 +48,17 @@ actividades:
 comer:
   - n: "Casa Portoles"
     r: 4.6
-    o: 106
+    o: 112
     t: "Restaurante de cocina española"
   - n: "El Internacional"
     r: 4.4
-    o: 195
+    o: 201
   - n: "Venta Casa Domec"
     r: 4.4
-    o: 158
+    o: 159
     t: "Restaurante de cocina española"
     d: "C. Única, 10"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 updated: 2026-12-15
 ---
 Un lago de alta montaña que refleja un pico puntiagudo y, al fondo, la silueta del **Midi d'Ossau** ya en Francia: la postal de los **ibones de Anayet** es de las más famosas de todo el Pirineo. Y lo mejor es que se llega con una ruta asequible desde **Formigal**, en el Valle de Tena.

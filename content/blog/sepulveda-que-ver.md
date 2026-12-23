@@ -30,10 +30,6 @@ faq:
     a: "San Salvador, de 1093 según algunas fuentes, con la torre separada de la nave."
 actividadesTitulo: 'Actividades en Sepúlveda y alrededores'
 actividades:
-  - t: "Alquiler de kayak en las Hoces del Duratón"
-    u: "https://www.civitatis.com/es/san-miguel-de-bernuy/alquiler-kayak-hoces-duraton/"
-  - t: "Entradas al castillo de Pedraza con audioguía"
-    u: "https://www.civitatis.com/es/pedraza/entradas-castillo-pedraza/"
   - t: "Free tour por Segovia"
     u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
   - t: "Visitas guiadas y entradas al Alcázar de Segovia"

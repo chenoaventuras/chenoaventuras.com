@@ -37,20 +37,20 @@ faq:
 comer:
   - n: "Casa Martín 1920"
     r: 4.8
-    o: 1045
+    o: 1061
     t: "Restaurante andaluz"
     d: "Plaza España, 18"
   - n: "La Merina • Asador & Brasa Autóctona"
     r: 4.8
-    o: 1010
+    o: 1064
     t: "Parrilla"
     d: "Avenida Juan de La rosa, 1"
   - n: "Restaurante La cocina del Gaidovar"
     r: 4.9
-    o: 481
+    o: 524
     t: "Restaurante andaluz"
     d: "Plaza España, 5 b"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cadiz-chenoaventuras.pdf
 guiaTitulo: 'Guía Cádiz en PDF'
 updated: 2026-10-31

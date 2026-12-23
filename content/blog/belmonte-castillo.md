@@ -32,15 +32,15 @@ actividades:
 comer:
   - n: "Casa Carlos"
     r: 4.9
-    o: 324
+    o: 339
     t: "Bar restaurante"
     d: "Calle Nueva, 2"
   - n: "Bar Pizzería El Arco"
     r: 4.6
-    o: 573
+    o: 597
     t: "Pizzería"
     d: "C/ los Tintes, 14"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cuenca-mancha-chenoaventuras.pdf
 guiaTitulo: 'Guía La Mancha de Cuenca en PDF'
 ---

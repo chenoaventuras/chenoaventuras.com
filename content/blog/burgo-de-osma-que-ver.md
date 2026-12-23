@@ -38,19 +38,19 @@ actividades:
 comer:
   - n: "Cervecería-Bar Alquimia de Arevaka"
     r: 4.7
-    o: 1597
+    o: 1612
     t: "Bar"
     d: "Pl. Santo Domingo, 17"
   - n: "Bar El Mellizo"
     r: 4.9
-    o: 240
+    o: 254
     t: "Bar"
   - n: "Restaurante \"Los Girasoles de Muñecas\""
     r: 4.7
-    o: 302
+    o: 367
     t: "Restaurante de cocina castellana"
     d: "C. Mayor, 1"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-soria-chenoaventuras.pdf
 guiaTitulo: 'Guía Soria en PDF'
 ---

@@ -34,30 +34,24 @@ faq:
   - q: "¿Cuándo son las fiestas de Ceuta?"
     a: "La fiesta grande es el 5 de agosto, día de la Virgen de África, patrona de la ciudad, con la Feria en esas fechas. El 2 de septiembre es el Día de Ceuta."
 actividades:
-  - t: "Free tour por Ceuta"
-    u: "https://www.civitatis.com/es/ceuta/free-tour-ceuta/"
   - t: "Free tour de los misterios y leyendas de Ceuta"
     u: "https://www.civitatis.com/es/ceuta/free-tour-misterios-leyendas-ceuta/"
-  - t: "Paseo en barco por la bahía de Ceuta"
-    u: "https://www.civitatis.com/es/ceuta/paseo-barco-ceuta/"
-  - t: "Alquiler de kayak en Ceuta"
-    u: "https://www.civitatis.com/es/ceuta/alquiler-kayak-ceuta/"
 comer:
   - n: "Mesón Restaurante Alberto Ceuta"
     r: 4.7
-    o: 694
+    o: 717
     t: "Restaurante de cocina española"
     d: "Av. de África"
   - n: "Luz y Brasa"
     r: 4.7
-    o: 169
+    o: 176
     t: "Parrilla"
   - n: "Restaurante Teatro Apolo"
-    r: 4.6
-    o: 187
+    r: 4.7
+    o: 388
     t: "Restaurante mediterráneo"
     d: "C. González de la Vega, 4"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-ceuta-melilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Ceuta y Melilla en PDF'
 ---

@@ -17,8 +17,6 @@ actividadesTitulo: "Reserva actividades en Galicia"
 actividades:
   - t: "Excursión a la playa de las Catedrales"
     u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
-  - t: "Excursión a la Ribeira Sacra"
-    u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
   - t: "Free tour por Lugo"
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
 faqTitulo: "Dudas sobre Viveiro"

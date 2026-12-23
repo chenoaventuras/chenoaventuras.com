@@ -30,10 +30,10 @@ comer:
     o: 83
   - n: "Restaurante Café la Esquinita"
     r: 4.3
-    o: 204
+    o: 205
     t: "Cafetería"
     d: "C. Malpica, 2"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-toledo-chenoaventuras.pdf
 guiaTitulo: 'Guía Toledo en PDF'
 actividadesTitulo: 'Actividades cerca de Illán de Vacas'

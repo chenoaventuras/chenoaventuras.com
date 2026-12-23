@@ -34,13 +34,13 @@ faq:
 comer:
   - n: "Restaurante Hotel Os de Civís"
     r: 4.7
-    o: 1741
+    o: 1760
     d: "Carrer Sant Julia, 13"
   - n: "L'Era del Julià"
     r: 4.7
-    o: 679
+    o: 687
     t: "Restaurante de cocina catalana"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-lleida-chenoaventuras.pdf
 guiaTitulo: 'Guía Lleida en PDF'
 ---

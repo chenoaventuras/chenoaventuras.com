@@ -34,10 +34,6 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe/"
   - t: "Puente de Vizcaya, Gaztelugatxe y bodega de txakoli desde Bilbao"
     u: "https://www.getyourguide.es/bilbao-l93/bilbao-tour-en-grupo-reducido-por-getxo-y-el-puente-de-vizcaya-t350176/"
-  - t: "Paseo en barco a San Juan de Gaztelugatxe desde Bermeo"
-    u: "https://www.civitatis.com/es/bermeo/paseo-barco-san-juan-gaztelugatxe/"
-  - t: "Paseo en barco por la costa de Urdaibai"
-    u: "https://www.civitatis.com/es/bermeo/paseo-barco-costa-urdaibai/"
   - t: "Entradas al Museo Guggenheim de Bilbao"
     u: "https://www.civitatis.com/es/bilbao/entradas-museo-guggenheim/"
   - t: "Free tour por Bilbao"
@@ -45,14 +41,14 @@ actividades:
 comer:
   - n: "La Cantine Bakio"
     r: 4.8
-    o: 782
+    o: 801
     t: "Pizzería"
     d: "Sabino Arana, 2"
   - n: "Cafetería Restaurante Doniene"
     r: 4.5
-    o: 752
+    o: 765
     d: "San Pelaioko Bide Nagusia, 19"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
 updated: 2026-12-15

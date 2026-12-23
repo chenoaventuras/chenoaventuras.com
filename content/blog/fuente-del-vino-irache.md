@@ -34,17 +34,17 @@ faq:
 comer:
   - n: "Hotel Restaurante Casa Luisa"
     r: 4.4
-    o: 817
+    o: 830
   - n: "Bar el sitio"
     r: 4.5
-    o: 96
+    o: 99
     t: "Bar restaurante"
     d: "C. Merkatondoa, 16"
   - n: "Cafetería Restaurante Camping Iratxe"
-    r: 4.4
-    o: 148
+    r: 4.5
+    o: 174
     d: "Av. Prado de Irache, 14"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-navarra-chenoaventuras.pdf
 guiaTitulo: 'Guía Navarra en PDF'
 ---

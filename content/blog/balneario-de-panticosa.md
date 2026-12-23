@@ -39,18 +39,18 @@ actividades:
 comer:
   - n: "Restaurante Casa Patro"
     r: 4.7
-    o: 752
+    o: 758
     d: "C. Mayor, 3"
   - n: "La Brasserie"
-    r: 4.7
-    o: 440
+    r: 4.8
+    o: 749
     t: "Parrilla"
     d: "Carretera del balneario, km 10"
   - n: "Tango Fusion Restorante"
     r: 4.7
-    o: 388
+    o: 429
     t: "Restaurante de fusión"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 A **1.636 metros de altitud**, rodeado de montañas, cascadas y un lago de origen glaciar, el **Balneario de Panticosa** ofrece una de las experiencias termales más completas del <a href="/blog/pirineo-aragones-que-ver.html">Pirineo Aragonés</a>, con aguas conocidas y aprovechadas ya desde tiempos romanos.
 

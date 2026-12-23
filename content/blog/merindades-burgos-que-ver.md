@@ -34,18 +34,18 @@ faq:
 comer:
   - n: "Ortiz Bar Restaurante"
     r: 4.3
-    o: 1817
+    o: 1847
     t: "Restaurante de cocina española"
     d: "C. del Mercado, 19"
   - n: "Restaurante A Fuego Lento"
     r: 4.3
-    o: 1092
+    o: 1130
     d: "C. del Mercado, 21"
   - n: "Bar-Restaurante Entre Pozas"
     r: 4.3
-    o: 683
+    o: 711
     d: "C. de Burgos, 23"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
 ---

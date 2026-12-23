@@ -25,17 +25,17 @@ faq:
 comer:
   - n: "Casa Pardina"
     r: 4.8
-    o: 1960
+    o: 1991
     d: "C. Medio, 13"
   - n: "Restaurante Cueva Reina"
     r: 4.7
-    o: 1713
+    o: 1734
     t: "Restaurante mediterráneo"
     d: "C. Baja, 42"
   - n: "Le Petit Bistro"
     r: 4.6
-    o: 910
-comerFecha: "octubre de 2026"
+    o: 943
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-prepirineo-huesca-chenoaventuras.pdf
 guiaTitulo: 'Guía Loarre, Alquézar y Guara en PDF'
 actividadesTitulo: 'Actividades cerca de Alquézar'
@@ -44,8 +44,6 @@ actividades:
     u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
   - t: "Barranquismo de 3 horas en los Pirineos y la Sierra de Guara"
     u: "https://www.getyourguide.es/huesca-l101520/huesca-experiencia-de-barranquismo-de-3-horas-en-los-pirineos-t380269/"
-  - t: "Visita guiada por Huesca"
-    u: "https://www.civitatis.com/es/huesca/visita-guiada-huesca/"
 ---
 Pasarelas metálicas colgadas de la roca, un río de aguas turquesas por debajo y, al final, uno de los pueblos más bonitos de España. Las **Pasarelas de Alquézar** son la ruta más popular de la Sierra de Guara, y con razón.
 

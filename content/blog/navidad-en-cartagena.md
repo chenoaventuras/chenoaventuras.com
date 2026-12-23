@@ -31,8 +31,6 @@ actividades:
     u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
   - t: "Entrada a la Muralla, Museo, Foro y Teatro Romano"
     u: "https://www.civitatis.com/es/cartagena/entrada-muralla-museo-foro-teatro-romano/"
-  - t: "Paseo en barco por la bahía de Cartagena"
-    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
   - t: "Tour panorámico por Cartagena"
     u: "https://www.civitatis.com/es/cartagena/tour-panoramico-cartagena/"
 faqTitulo: "Dudas sobre la Navidad en Cartagena"

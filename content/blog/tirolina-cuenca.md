@@ -35,17 +35,17 @@ actividades:
 comer:
   - n: "Restaurante Casa Manzar"
     r: 4.8
-    o: 587
+    o: 645
     d: "Rda. Julián Romero, 6"
   - n: "PARANOIA Restaurante"
     r: 4.8
-    o: 561
+    o: 568
     d: "C. Princesa Zaida, 13"
   - n: "Restaurante Olea Comedor"
     r: 4.7
-    o: 795
+    o: 808
     d: "Av. de Castilla-la Mancha, 3"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cuenca-chenoaventuras.pdf
 guiaTitulo: 'Guía de Cuenca en PDF'
 ---

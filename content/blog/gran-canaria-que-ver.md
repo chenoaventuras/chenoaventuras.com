@@ -39,19 +39,24 @@ actividades:
 comer:
   - n: "Chao Chao Noodles & Gyoza"
     r: 4.8
-    o: 1806
+    o: 1901
     t: "Restaurante asiático"
     d: "C. San Pedro, 9 (Vegueta)"
   - n: "La Esquinita de Vegueta"
     r: 4.8
-    o: 612
+    o: 637
     t: "Restaurante italiano"
     d: "Calle El Progreso, 3 (Vegueta)"
   - n: "Restaurante Dos Balcones"
     r: 4.7
-    o: 732
+    o: 745
     d: "C. Domingo Doreste, 12 (Vegueta)"
-comerFecha: "octubre de 2026"
+  - n: "El Alpendre de Félix"
+    r: 4.8
+    o: 1301
+    t: "Restaurante de cocina española"
+    d: "GC-651, 22"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
 relacionados:

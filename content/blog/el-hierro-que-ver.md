@@ -24,25 +24,29 @@ faq:
   - q: "¿Se puede bucear en El Hierro?"
     a: "Sí: La Restinga y la reserva marina del Mar de las Calmas son de los mejores sitios de buceo de España."
 actividades:
-  - t: "Free tour por Valverde"
-    u: "https://www.civitatis.com/es/valverde/free-tour-valverde/"
+  - t: "Paseo en barco con snorkel desde La Restinga"
+    u: "https://www.civitatis.com/es/la-restinga/paseo-barco-snorkel/"
+  - t: "Bautismo de buceo en La Restinga"
+    u: "https://www.civitatis.com/es/la-restinga/bautismo-buceo-hierro/"
+  - t: "Avistamiento de cetáceos en La Restinga"
+    u: "https://www.civitatis.com/es/la-restinga/avistamiento-cetaceos-restinga/"
 comer:
   - n: "Pizzería El Horno de Merese"
     r: 4.7
-    o: 330
+    o: 333
     t: "Pizzería"
     d: "C. Merese, 22"
   - n: "Restaurante La Bodeguita de Fa`"
     r: 4.6
-    o: 462
+    o: 474
     t: "Restaurante italiano"
     d: "C. los Corchos, 1A"
   - n: "Restaurante Tropical"
     r: 4.5
-    o: 443
+    o: 457
     t: "Restaurante familiar"
     d: "Cam. Merese, 45"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-el-hierro-chenoaventuras.pdf
 guiaTitulo: 'Guía El Hierro en PDF'
 relacionados:

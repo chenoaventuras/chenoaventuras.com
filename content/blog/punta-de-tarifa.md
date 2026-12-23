@@ -32,8 +32,6 @@ faq:
   - q: "¿Cómo llegar a la Punta de Tarifa?"
     a: "Desde el puerto de Tarifa sale el camino a la Isla de las Palomas. Hasta la entrada es libre, y allí está el cartel que separa los dos mares."
 actividades:
-  - t: "Avistamiento de cetáceos en Tarifa"
-    u: "https://www.civitatis.com/es/tarifa/avistamiento-cetaceos/"
   - t: "Excursión a Tánger desde Tarifa"
     u: "https://www.civitatis.com/es/tarifa/excursion-tanger/"
   - t: "Free tour por las ruinas de Baelo Claudia"
@@ -47,18 +45,23 @@ actividades:
 comer:
   - n: "Restaurante Los Argentinos"
     r: 4.9
-    o: 697
+    o: 702
     d: "C. Numancia, 4"
   - n: "Un Lugar Cocina Italo-Chilena"
     r: 4.8
-    o: 567
+    o: 607
     t: "Restaurante italiano"
     d: "C. Colón, 14"
   - n: "Silos 19"
     r: 4.7
     o: 1225
     d: "C. Silos, 19"
-comerFecha: "octubre de 2026"
+  - n: "Dock Tarifa"
+    r: 4.9
+    o: 591
+    t: "Restaurante"
+    d: "Av. Fuerza Armadas, 1"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cadiz-chenoaventuras.pdf
 guiaTitulo: 'Guía Cádiz en PDF'
 ---

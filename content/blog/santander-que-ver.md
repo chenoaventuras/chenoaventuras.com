@@ -40,19 +40,24 @@ faq:
 comer:
   - n: "Parrilla La Leña Santander"
     r: 4.8
-    o: 1025
+    o: 1069
     t: "Parrilla"
   - n: "Cadelo Restaurante"
     r: 4.7
-    o: 1645
+    o: 1664
     t: "Restaurante"
     d: "Calle Sta. Lucía, 33"
   - n: "Restaurante La Gruta de José"
     r: 4.7
-    o: 1571
+    o: 1596
     t: "Restaurante"
     d: "Pl. Cabildos, 9"
-comerFecha: "octubre de 2026"
+  - n: "Casa Cirana"
+    r: 4.9
+    o: 421
+    t: "Restaurante cántabro"
+    d: "C. Bonifaz, 13"
+comerFecha: "diciembre de 2026"
 actividades:
   - t: "Paseo en barco por la bahía de Santander"
     u: "https://www.civitatis.com/es/santander/paseo-barco-bahia-santander/"

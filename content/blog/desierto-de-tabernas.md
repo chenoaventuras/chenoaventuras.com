@@ -32,21 +32,17 @@ faq:
   - q: "¿Qué se puede ver gratis en el Desierto de Tabernas?"
     a: "Recorrer el paraje, sus ramblas y miradores es gratis. Los poblados del oeste tienen entrada."
 actividades:
-  - t: "Excursión a Oasys Mini Hollywood desde Almería"
-    u: "https://www.civitatis.com/es/almeria/excursion-mini-hollywood/"
-  - t: "Tour en 4x4 por el desierto de Tabernas"
-    u: "https://www.civitatis.com/es/tabernas/tour-desierto-tabernas/"
   - t: "Excursión al Parque natural Cabo de Gata desde Almería"
     u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
 comer:
   - n: "La Dalía Gastrobar"
     r: 4.5
-    o: 901
+    o: 920
     d: "Av. Acacias, 3"
   - n: "Las Eras Antonio Gázquez"
     r: 4.5
-    o: 824
-comerFecha: "octubre de 2026"
+    o: 825
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
 updated: 2026-12-15

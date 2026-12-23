@@ -37,20 +37,20 @@ actividades:
 comer:
   - n: "Restaurante El Mirador"
     r: 4.6
-    o: 6234
+    o: 6308
     t: "Restaurante de cocina castellana"
     d: "Apertura: 12:00"
   - n: "Restaurante Eliá"
-    r: 4.6
-    o: 829
+    r: 4.7
+    o: 1691
     t: "Restaurante de cocina castellana"
     d: "Calle Berrocal, 20"
   - n: "Restaurante Fogones El Chato"
     r: 4.5
-    o: 3257
+    o: 3305
     t: "Parrilla"
     d: "C. Malvas, 18"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-albacete-chenoaventuras.pdf
 guiaTitulo: 'Guía Albacete en PDF'
 ---

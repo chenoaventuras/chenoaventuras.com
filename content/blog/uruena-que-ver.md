@@ -17,8 +17,6 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
   - t: "Visita guiada por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
-  - t: "Tour de tapas por Valladolid"
-    u: "https://www.civitatis.com/es/valladolid/tour-tapas-valladolid/"
 actividadesTitulo: 'Actividades en Valladolid'
 faq:
   - q: "¿Por qué Urueña es Villa del Libro?"
@@ -36,13 +34,13 @@ faq:
 comer:
   - n: "Restaurante Entretierras"
     r: 4.6
-    o: 816
+    o: 841
     d: "Paseo de Ote., 7"
   - n: "La Real"
     r: 4.7
-    o: 324
+    o: 333
     d: "C. Real, 11"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-valladolid-chenoaventuras.pdf
 guiaTitulo: 'Guía Valladolid en PDF'
 ---

@@ -46,19 +46,24 @@ actividades:
 comer:
   - n: "Arroenia - cuisine Basque"
     r: 4.7
-    o: 1012
+    o: 1030
     t: "Restaurante vasco"
     d: "17 Rue Iturbidea Pausu, Behobie"
   - n: "Aranaztarra"
     r: 4.8
-    o: 229
+    o: 233
     t: "Bar restaurante"
     d: "Korrokoitz Karrika, 21"
   - n: "Restaurante Mikel"
     r: 4.5
-    o: 2344
+    o: 2366
     d: "Av. Iparralde, 59"
-comerFecha: "octubre de 2026"
+  - n: "A Pedir de Boca"
+    r: 4.8
+    o: 711
+    t: "Restaurante"
+    d: "Kalea, Berrotarán Kalea"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-gipuzkoa-chenoaventuras.pdf
 guiaTitulo: 'Guía Gipuzkoa en PDF'
 updated: 2026-12-15

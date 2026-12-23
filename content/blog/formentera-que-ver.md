@@ -27,24 +27,22 @@ faq:
 actividades:
   - t: "Paseo en barco por las calas de Formentera desde La Savina"
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
-  - t: "Excursión a Formentera desde Ibiza"
-    u: "https://www.civitatis.com/es/san-antonio-abad/excursion-formentera/"
 comer:
   - n: "Pastis"
     r: 4.8
-    o: 718
+    o: 720
     t: "Restaurante francés"
     d: "Carrer d'es Vedrà, 1"
   - n: "Tap.ita by Lucky"
     r: 4.9
-    o: 265
+    o: 270
     t: "Restaurante italiano"
   - n: "Mama Carmen"
     r: 4.6
-    o: 790
+    o: 799
     t: "Restaurante de brunch"
     d: "Carrer de Santa Maria, 14"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-formentera-chenoaventuras.pdf
 guiaTitulo: 'Guía Formentera en PDF'
 ---

@@ -40,14 +40,19 @@ actividades:
 comer:
   - n: "Mamma Grazia"
     r: 4.6
-    o: 1099
+    o: 1164
     t: "Pizzería"
     d: "C. Cueva de los Verdes, 66"
   - n: "Restaurante Tahoyo"
     r: 4.5
-    o: 1621
+    o: 1672
     d: "C. Pared del Agua, 14"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante El Amanecer"
+    r: 4.5
+    o: 6279
+    t: "Restaurante de pescados"
+    d: "C. la Garita, 46"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
 ---

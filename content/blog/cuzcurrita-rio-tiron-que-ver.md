@@ -29,18 +29,23 @@ actividades:
 comer:
   - n: "Lumbre Restaurante"
     r: 4.8
-    o: 763
+    o: 776
     d: "Tr.ª Jardines, 15"
   - n: "Asador AKER"
     r: 4.5
-    o: 1141
+    o: 1162
     t: "Parrilla"
   - n: "Restaurante Bodega Pimiento"
     r: 4.4
-    o: 1261
+    o: 1280
     t: "Parrilla"
     d: "C. Salvador, 8"
-comerFecha: "octubre de 2026"
+  - n: "La Vieja Bodega"
+    r: 4.7
+    o: 3044
+    t: "Restaurante"
+    d: "Av. de La Rioja, 17"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-la-rioja-chenoaventuras.pdf
 guiaTitulo: 'Guía La Rioja en PDF'
 ---

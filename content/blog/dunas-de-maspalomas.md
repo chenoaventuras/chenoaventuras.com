@@ -38,17 +38,17 @@ actividades:
 comer:
   - n: "Restaurante Parque Romántico"
     r: 4.8
-    o: 1324
+    o: 1354
     d: "C. Dinamarca, 4"
   - n: "Restaurante Kilómetro 00"
     r: 4.8
-    o: 703
+    o: 723
     t: "Restaurante italiano"
   - n: "Restaurante Lola"
     r: 4.7
-    o: 1681
+    o: 1693
     d: "Avenida de Tirajana, 17"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
 ---

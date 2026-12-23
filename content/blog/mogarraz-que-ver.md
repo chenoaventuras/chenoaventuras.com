@@ -15,8 +15,6 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Mogarraz'
 actividades:
-  - t: "Free tour por Mogarraz"
-    u: "https://www.civitatis.com/es/mogarraz/visita-guiada-mogarraz/"
   - t: "Visita guiada por Miranda del Castañar"
     u: "https://www.civitatis.com/es/miranda-del-castanar/visita-guiada-miranda-castanar/"
   - t: "Visita guiada por San Martín del Castañar"

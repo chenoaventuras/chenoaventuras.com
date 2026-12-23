@@ -33,20 +33,25 @@ actividades:
 comer:
   - n: "Era Coquela"
     r: 4.7
-    o: 2019
+    o: 2034
     t: "Restaurante de alta cocina"
     d: "Avenguda Garona, 29 (Vielha)"
   - n: "LaCondesa Vielha"
     r: 4.8
-    o: 588
+    o: 594
     t: "Restaurante de fusión"
     d: "Av. deth Pas d'Arró, 25 (Vielha)"
   - n: "Restaurante Indecente"
     r: 4.8
-    o: 557
+    o: 576
     t: "Parrilla"
     d: "Av. deth Pas d'Arró, 52 (Vielha)"
-comerFecha: "octubre de 2026"
+  - n: "Tinku Gastrobar"
+    r: 4.9
+    o: 720
+    t: "Restaurante"
+    d: "Carrèr Major, 5"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-lleida-chenoaventuras.pdf
 guiaTitulo: 'Guía Lleida en PDF'
 ---

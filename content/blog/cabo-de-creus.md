@@ -40,20 +40,25 @@ faq:
 comer:
   - n: "Celeste"
     r: 4.8
-    o: 1717
+    o: 1746
     t: "Restaurante italiano"
     d: "Carrer Nou, 1"
   - n: "El Rebost de Cadaqués"
-    r: 4.8
-    o: 600
+    r: 4.7
+    o: 624
     t: "Restaurante de cocina catalana"
     d: "Carrer Miquel Rosset, 13"
   - n: "Es Balconet"
     r: 4.6
-    o: 2750
+    o: 2938
     t: "Restaurante mediterráneo"
     d: "Carrer de Sant Antoni, 2"
-comerFecha: "octubre de 2026"
+  - n: "Restaurant Gula Cadaqués"
+    r: 4.9
+    o: 382
+    t: "Restaurante mediterráneo"
+    d: "Carrer Horta d'en Sanés, 4"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-girona-chenoaventuras.pdf
 guiaTitulo: 'Guía Girona en PDF'
 ---

@@ -28,24 +28,22 @@ faq:
     a: 'El guiso marinero típico de San Vicente: bonito, patata, cebolla y pimiento, cocinado a fuego lento. Lo hacían los pescadores en el barco y lo sirven muchos restaurantes del puerto.'
 comer:
   - n: "Restaurante Sotavento"
-    r: 4.8
-    o: 1272
+    r: 4.9
+    o: 1292
     t: "Restaurante"
     d: "Av. Miramar, 16"
   - n: "Al Lío Cafeteria Restaurante"
     r: 4.7
-    o: 3944
+    o: 4128
     t: "Restaurante"
     d: "Pl. Mayor del Fuero, 6"
   - n: "Café-Bar El Recreo Restaurante"
     r: 4.8
-    o: 600
+    o: 617
     t: "Restaurante"
     d: "C. Mata Linares, 11"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 actividades:
-  - t: "Tour en kayak por la ría de San Vicente"
-    u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/tour-kayak-san-vicente-barquera/"
   - t: "Free tour por San Vicente de la Barquera"
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/free-tour-san-vicente-barquera/"
   - t: "Excursión a la Costa Occidental de Cantabria en grupo reducido desde Santander"

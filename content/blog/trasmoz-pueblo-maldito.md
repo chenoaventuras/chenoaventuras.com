@@ -32,13 +32,13 @@ actividades:
     u: "https://www.getyourguide.es/zaragoza-l1630/zaragoza-unico-pueblo-excomulgado-y-maldito-con-brujas-en-espana-y-comida-t815164/"
 comer:
   - n: "El Hayedo de Sofía"
-    r: 4.7
-    o: 182
+    r: 4.5
+    o: 63
   - n: "Mesón Asador Queiles"
-    r: 4.3
-    o: 926
+    r: 4.5
+    o: 63
     d: "Av. Navarra, 18"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-zaragoza-chenoaventuras.pdf
 guiaTitulo: 'Guía Zaragoza en PDF'
 ---

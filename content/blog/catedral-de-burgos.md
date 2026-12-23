@@ -17,8 +17,6 @@ actividadesTitulo: 'Visitas guiadas en Burgos'
 actividades:
   - t: "Visita guiada por la catedral de Burgos"
     u: "https://www.civitatis.com/es/burgos/visita-guiada-catedral-burgos/"
-  - t: "Visita guiada por el monasterio de las Huelgas"
-    u: "https://www.civitatis.com/es/burgos/visita-guiada-monasterio-huelgas/"
   - t: "Free tour por Burgos"
     u: "https://www.civitatis.com/es/burgos/free-tour-burgos/"
   - t: "Tour de los misterios y leyendas de Burgos"

@@ -33,19 +33,19 @@ actividades:
 comer:
   - n: "GHOA"
     r: 4.8
-    o: 287
+    o: 303
     d: "Av. de la Laguna, 9"
   - n: "Gastrotasca Sin Bulli"
     r: 4.5
-    o: 1980
+    o: 1986
     t: "Bar de tapas"
     d: "C. Padre Lerchundi, 26"
   - n: "CASA MANOLO Peña El Chusco"
     r: 4.5
-    o: 1097
+    o: 1106
     t: "Taberna"
     d: "C. Padre Lerchundi, 13"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cadiz-chenoaventuras.pdf
 guiaTitulo: 'Guía Cádiz en PDF'
 ---

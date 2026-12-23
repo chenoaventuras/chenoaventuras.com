@@ -24,20 +24,20 @@ faq:
 comer:
   - n: "Restaurante La Nueva Santuca"
     r: 4.8
-    o: 814
+    o: 854
     t: "Restaurante cántabro"
     d: "Bo. Arroyo, 7"
   - n: "Restaurante Gran Duque"
     r: 4.7
-    o: 2278
+    o: 2316
     t: "Restaurante cántabro"
     d: "C. Jesús Otero, 7"
   - n: "Restaurante Palacio Mijares"
     r: 4.6
-    o: 1009
+    o: 1013
     t: "Alta cocina"
     d: "Mijares, Barrio Iglesia"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 actividades:
   - t: "Visita guiada por la Neocueva y el Museo de Altamira"
     u: "https://www.civitatis.com/es/santillana-del-mar/visita-guiada-altamira/"

@@ -41,15 +41,15 @@ actividades:
 comer:
   - n: "Restaurante Majo Picón"
     r: 4.8
-    o: 1013
+    o: 1039
     t: "Restaurante especializado en tapas"
     d: "C. Miguel Lantigua, 18"
   - n: "Restaurante Grill Casa Satorno"
     r: 4.7
-    o: 1708
+    o: 1770
     t: "Parrilla"
     d: "Tinguatón, 24"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
 ---

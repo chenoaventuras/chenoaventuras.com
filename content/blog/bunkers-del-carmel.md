@@ -41,17 +41,22 @@ actividades:
 comer:
   - n: "Restaurante Saó BCN"
     r: 4.7
-    o: 1134
+    o: 1166
     d: "Carrer de Cesare Cantú, 2"
   - n: "El Racó de Dalt"
-    r: 4.7
-    o: 380
+    r: 4.8
+    o: 415
     t: "Restaurante de cocina catalana"
     d: "Trav. de Dalt, 52"
   - n: "El Tribut"
     r: 4.5
-    o: 6387
-comerFecha: "octubre de 2026"
+    o: 6723
+  - n: "Restaurant Gaudeix"
+    r: 4.7
+    o: 5191
+    t: "Restaurante mediterráneo"
+    d: "Av. de Gaudí, 52"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-barcelona-chenoaventuras.pdf
 guiaTitulo: 'Guía Barcelona en PDF'
 ---

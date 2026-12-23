@@ -39,18 +39,18 @@ actividades:
 comer:
   - n: "Jesus Carrion Restaurante"
     r: 4.7
-    o: 1735
+    o: 1771
     t: "Restaurante andaluz"
     d: "C. Pozo de la Nieve, 35"
   - n: "Restaurante Del Tinto al Odiel"
     r: 4.7
-    o: 807
+    o: 824
     t: "Parrilla"
   - n: "Restaurante Russes Gastrobar"
     r: 4.6
-    o: 1107
+    o: 1124
     d: "C. Noria, 1"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-huelva-chenoaventuras.pdf
 guiaTitulo: 'Guía Huelva en PDF'
 updated: 2026-12-15

@@ -34,19 +34,19 @@ faq:
 comer:
   - n: "Restaurante Gran Duque"
     r: 4.7
-    o: 2273
+    o: 2316
     t: "Restaurante cántabro"
     d: "C. Jesús Otero, 7"
   - n: "Pizzería Bitinia"
     r: 4.6
-    o: 3828
+    o: 3876
     t: "Pizzería"
     d: "Plaza del Rey, 3"
   - n: "Restaurante Palacio Mijares"
     r: 4.6
-    o: 1008
+    o: 1013
     t: "Restaurante mediterráneo"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cantabria-occidental-chenoaventuras.pdf
 guiaTitulo: 'Guía Comillas, San Vicente y El Soplao en PDF'
 ---

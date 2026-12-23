@@ -13,12 +13,8 @@ tags:
 igPermalink: 'https://www.instagram.com/reel/DVWktJLDPZS/'
 actividadesTitulo: 'Actividades cerca de Chorrera de los Litueros'
 actividades:
-  - t: "Free tour por Buitrago del Lozoya"
-    u: "https://www.civitatis.com/es/buitrago-lozoya/free-tour-buitrago-lozoya/"
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
-  - t: "Entradas al castillo de Pedraza con audioguía"
-    u: "https://www.civitatis.com/es/pedraza/entradas-castillo-pedraza/"
 faqTitulo: "Dudas sobre la Chorrera de los Litueros"
 faq:
   - q: "¿Dónde está la Chorrera de los Litueros?"
@@ -40,15 +36,20 @@ guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
   - n: "Mesón El Hayedo"
     r: 4.5
-    o: 1495
+    o: 1523
     t: "Restaurante familiar"
     d: "C. Turco, 13"
   - n: "Rincón del Cárabo"
     r: 4.4
-    o: 423
+    o: 432
     t: "Restaurante de comida madrileña"
     d: "C. Pozas, 40"
-comerFecha: "octubre de 2026"
+  - n: "El Fogón de las Leyendas"
+    r: 4.6
+    o: 467
+    t: "Restaurante"
+    d: "Carretera Irún, 0"
+comerFecha: "diciembre de 2026"
 ---
 En la sierra de Madrid, junto al **puerto de Somosierra**, el agua se despeña en varios saltos que suman unos **40 metros** de caída. Es la **Chorrera de los Litueros**, considerada una de las cascadas más espectaculares de la Comunidad de Madrid, y lo mejor es que se llega con un paseo muy corto.
 

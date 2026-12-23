@@ -44,13 +44,13 @@ faq:
 comer:
   - n: "Restaurante la Terraza"
     r: 4.5
-    o: 1570
+    o: 1589
     t: "Restaurante de cocina castellana"
   - n: "Bar Restaurante El Majo"
     r: 4.4
-    o: 485
+    o: 489
     t: "Parrilla"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-zamora-chenoaventuras.pdf
 guiaTitulo: 'Guía Zamora en PDF'
 ---

@@ -34,8 +34,6 @@ faq:
   - q: "¿Dónde comer cerca de la Playa de las Catedrales?"
     a: "Lo más cómodo es Ribadeo, a unos 10 minutos en coche, con restaurantes de marisco y cocina gallega muy bien valorados. Abajo tienes los mejores según las opiniones de Google Maps."
 actividades:
-  - t: "Paseo en lancha por la playa de Las Catedrales"
-    u: "https://www.civitatis.com/es/foz/paseo-lancha-playa-catedrales/"
   - t: "Excursión a la playa de las Catedrales desde Lugo"
     u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
   - t: "Excursión a la playa de las Catedrales, Tapia y Ribadeo desde Oviedo"
@@ -45,24 +43,24 @@ actividades:
 comer:
   - n: "Restaurante O Piano"
     r: 4.6
-    o: 3214
+    o: 3229
     t: "Marisco y carne a la brasa"
     d: "Avenida de las Américas (Ribadeo)"
   - n: "Restaurante San Miguel"
     r: 4.5
-    o: 2171
+    o: 2192
     t: "Marisco, con vistas a la ría"
     d: "Puerto deportivo de Porcillán (Ribadeo)"
   - n: "O Lar de Manolo"
     r: 4.5
-    o: 2085
+    o: 2107
     t: "Cocina gallega"
     d: "Rúa Irmáns Moreno Ulloa, 8 (Ribadeo)"
   - n: "A Horta de San Roque"
     r: 4.6
-    o: 1744
+    o: 1764
     d: "Rúa de San Roque, 48 (Ribadeo)"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-lugo-ourense-chenoaventuras.pdf
 guiaTitulo: 'Guía Lugo y Ourense en PDF'
 ---

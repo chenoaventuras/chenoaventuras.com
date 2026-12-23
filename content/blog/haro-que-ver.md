@@ -35,19 +35,24 @@ actividades:
 comer:
   - n: "Restaurante Alboroque Haro"
     r: 4.9
-    o: 456
+    o: 463
     d: "Pl. de la Paz, 8"
   - n: "Nublo Restaurant"
     r: 4.7
-    o: 634
+    o: 649
     t: "Restaurante de alta cocina"
     d: "Pl. San Martín, 5"
   - n: "Restaurante El Rincón del Noble"
-    r: 4.6
-    o: 1115
+    r: 4.5
+    o: 1124
     t: "Restaurante de cocina española"
     d: "C. Martínez Lacuesta, 11"
-comerFecha: "octubre de 2026"
+  - n: "Sabai Restaurante"
+    r: 4.8
+    o: 792
+    t: "Restaurante"
+    d: "Av. Bretón de los Herreros, 1"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-la-rioja-chenoaventuras.pdf
 guiaTitulo: 'Guía La Rioja en PDF'
 ---

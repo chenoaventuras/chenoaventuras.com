@@ -18,8 +18,6 @@ actividades:
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
   - t: "Visita guiada por Ribadavia"
     u: "https://www.civitatis.com/es/ribadavia/visita-guiada-ribadavia/"
-  - t: "Excursión a la Ribeira Sacra"
-    u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
 actividadesTitulo: 'Actividades en Ourense'
 faqTitulo: "Dudas sobre Ourense"
 faq:
@@ -72,8 +70,7 @@ Un **puente romano** con cinco arcos, una catedral con un pórtico que recuerda 
 <p style="margin:1.2rem 0 .5rem;font-weight:700">🎟️ Actividades para reservar</p><ul class="actbox" style="margin-bottom:2rem"><li><a href="https://www.civitatis.com/es/orense/free-tour-orense/?aid=110968" target="_blank" rel="sponsored noopener"><span class="actbox__plat actbox__plat--civ">Civitatis</span><span class="actbox__name">Free tour por Orense</span><span class="actbox__go" aria-hidden="true">Ver &rarr;</span></a></li><li><a href="https://www.civitatis.com/es/orense/visita-guiada-orense-catedral/?aid=110968" target="_blank" rel="sponsored noopener"><span class="actbox__plat actbox__plat--civ">Civitatis</span><span class="actbox__name">Visita guiada por Orense y su Catedral</span><span class="actbox__go" aria-hidden="true">Ver &rarr;</span></a></li><li><a href="https://www.civitatis.com/es/orense/tour-catedral-orense/?aid=110968" target="_blank" rel="sponsored noopener"><span class="actbox__plat actbox__plat--civ">Civitatis</span><span class="actbox__name">Tour por la Catedral de Orense con subida a la torre</span><span class="actbox__go" aria-hidden="true">Ver &rarr;</span></a></li><li><a href="https://www.civitatis.com/es/orense/free-tour-orense-termal/?aid=110968" target="_blank" rel="sponsored noopener"><span class="actbox__plat actbox__plat--civ">Civitatis</span><span class="actbox__name">Free tour por el Orense termal</span><span class="actbox__go" aria-hidden="true">Ver &rarr;</span></a></li></ul>
 
 <div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Si tienes más días</span><h2>Ribeira Sacra, Outariz y Sil</h2></div>
-<p>Las <a href="/blog/pozas-de-outariz-ourense.html">Pozas de Outariz</a> y el <a href="/blog/canon-del-sil.html">Cañón del Sil</a> están muy cerca, y a media hora tienes <a href="/blog/ribadavia-que-ver.html">Ribadavia</a>, la villa judía del vino del Ribeiro; hay una <a href="https://www.civitatis.com/es/orense/excursion-ribeira-sacra/?aid=110968" target="_blank" rel="noopener sponsored">excursión a la Ribeira Sacra</a>.</p>
-<p style="margin:1.2rem 0 .5rem;font-weight:700">🎟️ Actividades para reservar</p><ul class="actbox" style="margin-bottom:2rem"><li><a href="https://www.civitatis.com/es/orense/excursion-ribeira-sacra/?aid=110968" target="_blank" rel="sponsored noopener"><span class="actbox__plat actbox__plat--civ">Civitatis</span><span class="actbox__name">Excursión a la Ribeira Sacra</span><span class="actbox__go" aria-hidden="true">Ver &rarr;</span></a></li></ul>
+<p>Las <a href="/blog/pozas-de-outariz-ourense.html">Pozas de Outariz</a> y el <a href="/blog/canon-del-sil.html">Cañón del Sil</a> están muy cerca, y a media hora tienes <a href="/blog/ribadavia-que-ver.html">Ribadavia</a>, la villa judía del vino del Ribeiro; hay una excursión a la Ribeira Sacra.</p>
 
 <div style="clear:both"></div><!--enr-->
 <div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>La ciudad de las aguas calientes</h2></div>

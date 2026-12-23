@@ -30,11 +30,13 @@ faq:
     a: "Un sirope que se obtiene cociendo el guarapo, la savia de la palmera canaria. Es típico de La Gomera, sobre todo de Vallehermoso, y se usa en postres y quesos."
   - q: "¿Cuándo son las fiestas de Valle Gran Rey?"
     a: "Del 5 al 7 de enero, con la cabalgata de Reyes y la fiesta de la Virgen de los Reyes, patrona del valle."
-actividades:
-  - t: "Avistamiento de cetáceos en Valle Gran Rey"
-    u: "https://www.civitatis.com/es/valle-gran-rey/avistamiento-cetaceos-valle-gran-rey/"
 guia: /assets/guias/guia-la-gomera-chenoaventuras.pdf
 guiaTitulo: 'Guía La Gomera en PDF'
+actividades:
+  - t: "Tour por el interior de La Gomera"
+    u: "https://www.civitatis.com/es/san-sebastian-de-la-gomera/tour-interior-gomera/"
+  - t: "Entrada al Parque Etnográfico de La Gomera"
+    u: "https://www.civitatis.com/es/hermigua/tour-parque-etnografico-gomera/"
 ---
 Un barranco gigantesco que baja desde las cumbres de La Gomera hasta el mar, con laderas cubiertas de bancales de piedra y miles de palmeras, pueblos blancos colgados de las paredes y playas de arena negra donde el sol se esconde cada tarde sobre el Atlántico. **Valle Gran Rey** es el rincón más famoso de La Gomera, y el sitio donde muchos viajeros llegaron un día y se quedaron.
 

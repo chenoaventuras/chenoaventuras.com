@@ -24,17 +24,15 @@ faq:
 comer:
   - n: "Pokey"
     r: 4.9
-    o: 333
+    o: 331
     d: "C. Serna Occina, Bajo 10"
   - n: "Vento Gastrobar"
     r: 4.7
-    o: 387
+    o: 391
     t: "Cocina italiana"
     d: "C. Gral. Salinas, 2"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 actividades:
-  - t: "Paseo en barco desde Santoña hasta el Faro del Caballo"
-    u: "https://www.civitatis.com/es/santona/paseo-barco-costa-santona/"
   - t: "Visita a una fábrica de anchoas con degustación"
     u: "https://www.civitatis.com/es/santona/visita-fabrica-anchoas-degustacion/"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf

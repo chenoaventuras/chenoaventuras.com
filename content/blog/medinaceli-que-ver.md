@@ -27,17 +27,17 @@ faq:
 comer:
   - n: "Bavieca"
     r: 4.5
-    o: 2380
+    o: 2455
     d: "C. Campo de San Nicolás, 6"
   - n: "El Aljibe"
     r: 4.5
-    o: 2128
+    o: 2183
     d: "C. Campo de San Nicolás, 11"
   - n: "Restaurante Duque"
     r: 4.5
-    o: 1345
+    o: 1366
     d: "Av. Madrid, 29"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-soria-chenoaventuras.pdf
 guiaTitulo: 'Guía Soria en PDF'
 actividadesTitulo: 'Actividades cerca de Medinaceli'

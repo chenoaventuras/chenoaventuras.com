@@ -36,8 +36,8 @@ faq:
 comer:
   - n: "Restaurante Nelia"
     r: 4.4
-    o: 1430
-comerFecha: "octubre de 2026"
+    o: 1449
+comerFecha: "diciembre de 2026"
 updated: 2026-10-31
 ---
 Una cueva en la roca con dos enormes ventanas que se asoman al vacío, y abajo, a casi 200 metros, el río Júcar serpenteando entre pinares: así es el **mirador del Ventano del Diablo**, uno de los balcones naturales más espectaculares de la **Serranía de Cuenca**.

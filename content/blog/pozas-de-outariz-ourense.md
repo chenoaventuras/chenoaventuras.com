@@ -18,8 +18,6 @@ actividades:
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
   - t: "Visita guiada por Ribadavia"
     u: "https://www.civitatis.com/es/ribadavia/visita-guiada-ribadavia/"
-  - t: "Excursión a la Ribeira Sacra"
-    u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
 faqTitulo: "Dudas sobre las pozas de Outariz"
 faq:
   - q: "¿Las pozas de Outariz son gratis?"

@@ -32,21 +32,26 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/tour-leyendas-toledo/"
 comer:
   - n: "Restaurante La Manuela Toledo"
-    r: 4.9
-    o: 1406
+    r: 4.8
+    o: 1524
     t: "Restaurante de cocina castellana"
     d: "C. Taller del Moro, 5"
   - n: "Restaurante El Peñón"
     r: 4.7
-    o: 2867
+    o: 2910
     t: "Bar restaurante"
     d: "Cl. Carrera, 31"
   - n: "Taberna Asturiana Zapico"
     r: 4.7
-    o: 1246
+    o: 1260
     t: "Restaurante asturiano"
     d: "C. del Salto del Caballo, 8"
-comerFecha: "octubre de 2026"
+  - n: "Bar Restaurante Morena"
+    r: 4.8
+    o: 870
+    t: "Restaurante de cocina castellana"
+    d: "Pl. Padre Juan de Mariana, 7"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-toledo-chenoaventuras.pdf
 guiaTitulo: 'Guía Toledo en PDF'
 ---

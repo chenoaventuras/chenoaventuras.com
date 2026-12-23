@@ -18,8 +18,6 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
   - t: "Paseo en el barco La Leyenda del Pisuerga"
     u: "https://www.civitatis.com/es/valladolid/paso-barco-leyenda-pisuerga/"
-  - t: "Tour de tapas por Valladolid"
-    u: "https://www.civitatis.com/es/valladolid/tour-tapas-valladolid/"
 actividadesTitulo: 'Actividades en Valladolid'
 faqTitulo: "Dudas sobre el Parque Mudéjar"
 faq:

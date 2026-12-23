@@ -36,17 +36,22 @@ actividades:
 comer:
   - n: "Gran Pic restaurante"
     r: 4.8
-    o: 713
+    o: 741
     d: "C. Juan de Lanuza, 4"
   - n: "Asador Casa Marton"
     r: 4.7
-    o: 921
+    o: 939
     d: "Pl. Valle de Tena, 5"
   - n: "Asador Casa Jaimico"
     r: 4.6
-    o: 1008
+    o: 1024
     d: "C. Espadilla, 22"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante Vidocq"
+    r: 4.8
+    o: 817
+    t: "Restaurante"
+    d: "Edificio Jacetania, Av. de Huesca"
+comerFecha: "diciembre de 2026"
 ---
 Rodeado de montañas y con un embalse de aguas turquesas a sus pies, **Lanuza** tiene una de esas historias que cuesta creer hasta que se conoce entera: un pueblo que quedó despoblado por completo y que, décadas después, sus propios vecinos consiguieron devolverle la vida.
 

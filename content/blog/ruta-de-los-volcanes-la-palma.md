@@ -14,10 +14,6 @@ tags:
   - Canarias
 wide: true
 actividades:
-  - t: "Ruta de los volcanes de La Palma"
-    u: "https://www.civitatis.com/es/fuencaliente-de-la-palma/ruta-volcanes-la-palma/"
-  - t: "Ruta de los volcanes de La Palma"
-    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/ruta-volcanes-la-palma/"
   - t: "Tour en 4x4 por el centro y sur de La Palma desde Santa Cruz"
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/tour-4x4-la-palma/"
   - t: "Excursión al volcán Tajogaite"
@@ -75,7 +71,7 @@ Te cuento cómo es, cuánto se tarda, qué llevar y cómo organizar la vuelta �
 
 <div class="guide__head"><span class="eyebrow">Prepárala</span><h2>Cómo organizarla</h2></div>
 
-<p>La logística es lo más importante: la ruta empieza en El Pilar y termina en <strong>Los Canarios</strong>, así que hay que resolver cómo volver. Lo más cómodo es contratar una <a href="https://www.civitatis.com/es/fuencaliente-de-la-palma/ruta-volcanes-la-palma/?aid=110968" target="_blank" rel="noopener sponsored">excursión guiada por la Ruta de los Volcanes</a>, que se ocupa del transporte. Si vas por tu cuenta, deja un coche al final, usa taxi o combina horarios de guagua. Lleva dos litros de agua como mínimo, comida, gorra, crema y una capa de abrigo, porque en la cumbre hace viento.</p>
+<p>La logística es lo más importante: la ruta empieza en El Pilar y termina en <strong>Los Canarios</strong>, así que hay que resolver cómo volver. Lo más cómodo es contratar una excursión guiada por la Ruta de los Volcanes, que se ocupa del transporte. Si vas por tu cuenta, deja un coche al final, usa taxi o combina horarios de guagua. Lleva dos litros de agua como mínimo, comida, gorra, crema y una capa de abrigo, porque en la cumbre hace viento.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Ruta de los Volcanes</h2></div>
 

@@ -40,8 +40,8 @@ faq:
 comer:
   - n: "Restaurante Nelia"
     r: 4.4
-    o: 1430
-comerFecha: "octubre de 2026"
+    o: 1449
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cuenca-chenoaventuras.pdf
 guiaTitulo: 'Guía de Cuenca en PDF'
 ---

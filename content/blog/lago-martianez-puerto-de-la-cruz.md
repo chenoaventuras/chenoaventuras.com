@@ -45,20 +45,25 @@ guiaTitulo: 'Guía Tenerife en PDF'
 comer:
   - n: "Casa Mediterránea"
     r: 4.8
-    o: 1492
+    o: 1533
     t: "Restaurante mediterráneo"
     d: "C. Benjamin J.Miranda, 5"
   - n: "Restaurante Xauen 'Sabor andaluz'"
     r: 4.7
-    o: 1084
+    o: 1118
     t: "Restaurante andaluz"
     d: "C. del Lomo, 12"
   - n: "Restaurante Jorgen Rivera"
     r: 4.7
-    o: 970
+    o: 1018
     t: "Restaurante especializado en comida ecléctica"
     d: "Pl. del Charco, 15"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante El Taller Seve Diaz"
+    r: 4.9
+    o: 1141
+    t: "Restaurante de alta cocina"
+    d: "Calle San Felipe, 32"
+comerFecha: "diciembre de 2026"
 ---
 En **Puerto de la Cruz**, al norte de Tenerife, el arte y el Atlántico se juntan en un complejo de **piscinas de agua de mar** diseñado por **César Manrique**. Se llama **Lago Martiánez**, y si buscas un plan de playa sin arena negra, con las olas rompiendo al lado y un diseño que no verás en ningún otro sitio, es aquí.
 

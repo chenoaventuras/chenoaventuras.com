@@ -27,8 +27,6 @@ faq:
 actividades:
   - t: "Excursión a Sóller y Valldemossa"
     u: "https://www.civitatis.com/es/palma-mallorca/excusion-soller-valldemosa/"
-  - t: "Excursión por libre a Sa Calobra en Mallorca"
-    u: "https://www.civitatis.com/es/soller/barco-sa-calobra/"
   - t: "Paseo en lancha por Sa Calobra y Cala Tuent desde Sóller"
     u: "https://www.civitatis.com/es/soller/paseo-lancha-calobra-cala-tuent/"
   - t: "Free tour por Palma"
@@ -40,18 +38,18 @@ actividades:
 comer:
   - n: "Tres Llunes"
     r: 4.9
-    o: 626
+    o: 642
     d: "Carrer de sa Lluna, 102"
   - n: "La Romaguera Restaurant"
     r: 4.7
-    o: 1496
+    o: 1509
     d: "Carrer de Sa Mar, 26"
   - n: "Miga de Nube"
     r: 4.7
-    o: 1149
+    o: 1165
     t: "Restaurante de brunch"
     d: "Carrer de sa Lluna, 70"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-mallorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Mallorca en PDF'
 ---

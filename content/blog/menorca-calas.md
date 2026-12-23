@@ -37,18 +37,18 @@ actividades:
 comer:
   - n: "Cas Safrà Restaurant"
     r: 4.8
-    o: 1134
+    o: 1143
     d: "Carrer de sa Carnisseria, 9 (Ciutadella)"
   - n: "Entre Suros"
     r: 4.8
-    o: 998
+    o: 1020
     d: "Carrer de Sant Pere, 16 (Ciutadella)"
   - n: "Restaurant Vegetarià Fang i Aram"
     r: 4.7
-    o: 1209
+    o: 1211
     t: "Restaurante vegetariano"
     d: "Carrer de Gabriel Martí i Bella, 11 (Ciutadella)"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-menorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Menorca en PDF'
 ---

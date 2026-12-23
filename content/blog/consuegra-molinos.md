@@ -42,19 +42,19 @@ actividades:
 comer:
   - n: "Restaurante Tapería Gaudy"
     r: 4.7
-    o: 2670
+    o: 2737
     t: "Restaurante de cocina castellana"
     d: "C. Plus Ultra, 7"
   - n: "Cuchara de Lú"
     r: 4.8
-    o: 776
+    o: 817
     t: "Restaurante de fusión"
     d: "C. Arco, 11"
   - n: "Abrasador Canela y Limón del Pesca"
     r: 4.7
-    o: 2107
+    o: 2213
     d: "Pl. España, 14"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-toledo-chenoaventuras.pdf
 guiaTitulo: 'Guía Toledo en PDF'
 ---

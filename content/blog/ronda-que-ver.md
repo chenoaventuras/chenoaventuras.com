@@ -30,19 +30,19 @@ actividades:
 comer:
   - n: "Restaurante Las Tablas"
     r: 4.9
-    o: 1319
+    o: 1368
     d: "C. Armiñán, 46"
   - n: "Restaurante Tropicana"
     r: 4.8
-    o: 2580
+    o: 2625
     t: "Restaurante mediterráneo"
     d: "C. Virgen de los Dolores, 11"
   - n: "Puerta Grande"
     r: 4.7
-    o: 1896
+    o: 1941
     t: "Restaurante andaluz"
     d: "C. Nueva, 10"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
 ---

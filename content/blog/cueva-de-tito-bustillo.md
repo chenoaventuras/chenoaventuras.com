@@ -13,11 +13,6 @@ tags:
   - Spots
   - Asturias
 actividadesTitulo: 'Más planes en Ribadesella'
-actividades:
-  - t: "Espeleología en las cuevas de los Picos de Europa"
-    u: "https://www.civitatis.com/es/ribadesella/espeleologia-cuevas-picos-europa/"
-  - t: "Paddle surf en Ribadesella"
-    u: "https://www.civitatis.com/es/ribadesella/tour-paddle-surf-ribadesella/"
 faqTitulo: "Dudas sobre la Cueva de Tito Bustillo"
 faq:
   - q: "¿Cuándo se puede visitar la Cueva de Tito Bustillo?"
@@ -36,6 +31,11 @@ faq:
     a: "No: están prohibidas las fotos y los vídeos, igual que comer, beber o entrar con mascotas. Tampoco hay taquillas, así que mejor no llevar mochila."
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
+actividades:
+  - t: "Tour privado por Ribadesella"
+    u: "https://www.civitatis.com/es/ribadesella/tour-privado-ribadesella/"
+  - t: "Excursión a los Lagos de Covadonga desde Cangas de Onís"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
 ---
 En la orilla del Sella, en plena **Ribadesella**, está una de las cuevas con arte rupestre más importantes de Europa: **Tito Bustillo**. Sus pinturas de caballos y ciervos tienen **más de 15.000 años** y es **Patrimonio Mundial** desde 2008.
 

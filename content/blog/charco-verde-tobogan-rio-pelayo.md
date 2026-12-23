@@ -40,18 +40,18 @@ faq:
 comer:
   - n: "La Bodeguilla del Cuco"
     r: 4.8
-    o: 536
+    o: 547
     t: "Bar"
   - n: "El Sur de Gredos Restaurante"
     r: 4.6
-    o: 717
+    o: 730
     d: "Calle Dr. Lorenzo Velázquez, 12"
   - n: "Mediterráneo Arenas"
     r: 4.6
-    o: 413
+    o: 433
     t: "Bar restaurante"
     d: "Pl. Federico Fernández, 6"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-avila-chenoaventuras.pdf
 guiaTitulo: 'Guía Ávila en PDF'
 ---

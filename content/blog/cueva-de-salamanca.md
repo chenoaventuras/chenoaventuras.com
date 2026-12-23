@@ -31,19 +31,19 @@ actividades:
 comer:
   - n: "Restaurante Isidro"
     r: 4.7
-    o: 3643
+    o: 3728
     d: "C. Pozo Amarillo, 23"
   - n: "Restaurante Corte & Cata"
     r: 4.6
-    o: 2617
+    o: 2722
     t: "Restaurante especializado en tapas"
     d: "C. Serranos, 1"
   - n: "Plaza Mayor"
     r: 4.6
-    o: 2372
+    o: 2482
     t: "Restaurante de cocina castellana"
     d: "Pl. Mayor, 11"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
 guiaTitulo: 'Guía Salamanca en PDF'
 ---

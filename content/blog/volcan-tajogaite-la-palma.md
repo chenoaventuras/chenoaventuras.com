@@ -38,17 +38,17 @@ faq:
 comer:
   - n: "Restaurante Franchipani"
     r: 4.7
-    o: 688
+    o: 698
     t: "Restaurante de fusión"
     d: "Ctra. General Empalme Dos Pinos, 57"
   - n: "Bodegón Tamanca"
     r: 4.6
-    o: 2121
+    o: 2179
     t: "Restaurante mediterráneo"
     d: "LP-2, 74"
   - n: "Bonita Gastro Restaurante"
     r: 4.7
-    o: 337
+    o: 352
     d: "Calle Empalme Tajuya, 1"
 actividadesTitulo: 'Excursiones al volcán Tajogaite'
 actividades:
@@ -58,9 +58,7 @@ actividades:
     u: "https://www.civitatis.com/es/el-paso/atardecer-tajogaite-mirador-llanos-jable/"
   - t: "Excursión al volcán Tajogaite"
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-volcan-tajogaite/"
-  - t: "Ruta de los volcanes de La Palma"
-    u: "https://www.civitatis.com/es/los-llanos-de-aridane/ruta-volcanes-la-palma/"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-la-palma-chenoaventuras.pdf
 guiaTitulo: 'Guía La Palma en PDF'
 ---

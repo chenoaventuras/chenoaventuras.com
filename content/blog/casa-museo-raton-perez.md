@@ -33,18 +33,23 @@ guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:
   - n: "Brisket Restaurante"
     r: 4.8
-    o: 2047
+    o: 2193
     d: "C. de Moreto, 7"
   - n: "Restaurante Bel Mondo"
     r: 4.7
-    o: 51369
+    o: 53390
     t: "Restaurante italiano"
     d: "Calle Velázquez, 39"
   - n: "Inclán Brutal Bar"
     r: 4.7
-    o: 20818
+    o: 21174
     d: "C. de Álvarez Gato, 4"
-comerFecha: "octubre de 2026"
+  - n: "Asado Central"
+    r: 4.8
+    o: 12758
+    t: "Restaurante especializado en filetes"
+    d: "C. de la Victoria, 12"
+comerFecha: "diciembre de 2026"
 ---
 Si alguna vez te preguntaste dónde vive el **Ratoncito Pérez**, la respuesta es: en la **calle del Arenal, 8**, de Madrid, a dos minutos de la Puerta del Sol. Hasta tiene una **placa oficial** del Ayuntamiento.
 

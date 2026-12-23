@@ -38,14 +38,19 @@ faq:
 comer:
   - n: "Casa Domingo- Jamón de Calamocha"
     r: 4.6
-    o: 624
+    o: 657
     d: "Ctra Sagunto Burgos, km 190"
   - n: "Restaurante El Rincón de Luis"
     r: 4.5
-    o: 1268
+    o: 1283
     t: "Restaurante de cocina española"
     d: "Pl. España, 8"
-comerFecha: "octubre de 2026"
+  - n: "Bar Restaurante Carlos Arguiñano"
+    r: 4.5
+    o: 2264
+    t: "Bar restaurante"
+    d: "C. Teruel, 5"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-teruel-chenoaventuras.pdf
 guiaTitulo: 'Guía Teruel en PDF'
 ---

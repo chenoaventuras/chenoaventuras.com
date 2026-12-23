@@ -35,9 +35,9 @@ actividades:
 comer:
   - n: "Restaurante Hikei Orduña"
     r: 4.5
-    o: 432
+    o: 435
     d: "Kale Barria Kalea, 13"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
 ---

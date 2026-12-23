@@ -33,20 +33,25 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/tour-leyendas-toledo/"
 comer:
   - n: "Restaurante La Manuela Toledo"
-    r: 4.9
-    o: 1406
+    r: 4.8
+    o: 1524
     t: "Restaurante de cocina castellana"
     d: "C. Taller del Moro, 5"
   - n: "Restaurante Aqui"
     r: 4.7
-    o: 1138
+    o: 1196
     d: "Pl. Corral de Don Diego, 5"
   - n: "La Cábala Restaurante"
     r: 4.7
-    o: 860
+    o: 873
     t: "Restaurante de cocina europea"
     d: "C. Sinagoga, 6"
-comerFecha: "octubre de 2026"
+  - n: "Bar Restaurante Morena"
+    r: 4.8
+    o: 870
+    t: "Restaurante de cocina castellana"
+    d: "Pl. Padre Juan de Mariana, 7"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-toledo-chenoaventuras.pdf
 guiaTitulo: 'Guía Toledo en PDF'
 updated: 2026-11-21

@@ -34,17 +34,17 @@ actividades:
 comer:
   - n: "Meseguera"
     r: 4.7
-    o: 1274
+    o: 1372
     d: "Pl. Mayor, 27"
   - n: "El 7 De Sillerias"
     r: 4.6
-    o: 2168
+    o: 2211
     d: "C. Sillerías, 7"
   - n: "Restaurante Alberca"
     r: 4.6
-    o: 1867
+    o: 1889
     d: "C. de la Victoria, 8"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-caceres-trujillo-chenoaventuras.pdf
 guiaTitulo: 'Guía Cáceres, Trujillo y Monfragüe en PDF'
 ---

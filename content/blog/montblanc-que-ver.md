@@ -37,17 +37,17 @@ faq:
 comer:
   - n: "Cúmul"
     r: 4.6
-    o: 414
+    o: 441
     d: "Carrer del Ducat, 1"
   - n: "Rosa dels Vents"
     r: 4.5
-    o: 526
+    o: 563
     d: "Carrer Poblet i Teixidó, 10"
   - n: "Olivera"
     r: 4.5
-    o: 517
+    o: 548
     d: "Ctra. d'Artesa de Segre, 3"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-tarragona-chenoaventuras.pdf
 guiaTitulo: 'Guía Tarragona en PDF'
 ---

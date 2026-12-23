@@ -28,8 +28,6 @@ tags:
   - Comunidad de Madrid
 wide: true
 actividades:
-  - t: "Free tour por Buitrago del Lozoya"
-    u: "https://www.civitatis.com/es/buitrago-lozoya/free-tour-buitrago-lozoya/"
   - t: "Tour navideño por Madrid: Plaza Mayor, Cortylandia y luces"
     u: "https://www.civitatis.com/es/madrid/tour-navidad-madrid/"
 actividadesTitulo: 'Actividades en Buitrago y Madrid'

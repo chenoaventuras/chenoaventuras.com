@@ -24,14 +24,19 @@ faq:
 comer:
   - n: "Restaurante La Portilla"
     r: 4.7
-    o: 2346
+    o: 2360
     t: "Restaurante cántabro"
   - n: "Restaurante Casa Jandro"
     r: 4.6
-    o: 1768
+    o: 1792
     t: "Restaurante cántabro"
     d: "CA-181, km 14,5"
-comerFecha: "octubre de 2026"
+  - n: "La Coteruca"
+    r: 4.7
+    o: 1208
+    t: "Restaurante"
+    d: "Gandarilla, 49"
+comerFecha: "diciembre de 2026"
 actividades:
   - t: "Visita guiada por la Cueva El Soplao"
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/visita-guiada-cueva-soplao/"

@@ -17,8 +17,6 @@ wide: true
 actividades:
   - t: "Paseo en barco por los Cañones del Sil (Castro Caldelas)"
     u: "https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/"
-  - t: "Excursión a la Ribeira Sacra"
-    u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
   - t: "Free tour por Ourense termal"
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
 actividadesTitulo: 'Actividades en Castro Caldelas y la Ribeira Sacra'

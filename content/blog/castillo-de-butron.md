@@ -42,20 +42,20 @@ faq:
 comer:
   - n: "Bakea"
     r: 4.8
-    o: 245
+    o: 254
     t: "Restaurante de alta cocina"
     d: "Olalde Beresia Kalea, 1"
   - n: "Erreka Meet Point"
     r: 4.6
-    o: 555
+    o: 591
     t: "Parrilla"
     d: "Usandizaga Eresgille Kalea, 13"
   - n: "ALBOKA Taberna"
     r: 4.6
-    o: 530
+    o: 533
     t: "Bar"
     d: "Luberrietaondo Auzategia, 48"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
 updated: 2026-12-15

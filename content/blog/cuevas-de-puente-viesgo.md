@@ -22,15 +22,20 @@ faq:
 comer:
   - n: "Bar Puente Viesgo"
     r: 4.9
-    o: 208
+    o: 254
     t: "Restaurante"
     d: "Bo. el Cuco, 10"
   - n: "Restaurante La Unión"
     r: 4.5
-    o: 3895
+    o: 3923
     t: "Restaurante cántabro"
     d: "Carretera General, 18"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante Mores"
+    r: 4.8
+    o: 781
+    t: "Restaurante"
+    d: "Bo. el Acebal, 27"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 actividadesTitulo: 'Actividades cerca de Puente Viesgo'

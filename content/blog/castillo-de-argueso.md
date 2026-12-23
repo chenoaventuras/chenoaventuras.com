@@ -15,8 +15,6 @@ tags:
   - Cantabria
 wide: true
 actividades:
-  - t: "Visita guiada por el Poblado Cántabro de Argüeso"
-    u: "https://www.civitatis.com/es/argueso/visita-guiada-poblado-cantabro-argueso/"
   - t: "Excursión a Potes, Santo Toribio y Fuente Dé desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
 actividadesTitulo: 'Actividades en Argüeso y Cantabria'

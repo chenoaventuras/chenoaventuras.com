@@ -45,20 +45,25 @@ actividades:
     u: "https://www.civitatis.com/es/barcelona/visita-sagrada-familia-torres/"
 comer:
   - n: "Micu Maku"
-    r: 4.9
-    o: 6550
+    r: 4.7
+    o: 9489
     d: "Carrer de los Castillejos, 208"
   - n: "EdeNova Restaurant Barcelona"
-    r: 4.8
-    o: 1966
+    r: 4.9
+    o: 2084
     t: "Restaurante mediterráneo"
     d: "Carrer del Rosselló, 209"
   - n: "El Tastet de l'Artur"
-    r: 4.8
-    o: 1485
+    r: 4.7
+    o: 1600
     t: "Bar restaurante"
     d: "Carrer de Lepant, 273"
-comerFecha: "octubre de 2026"
+  - n: "Abanic Restaurant"
+    r: 4.8
+    o: 12893
+    t: "Restaurante de cocina española"
+    d: "Carrer del Rosselló, 207"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-barcelona-chenoaventuras.pdf
 guiaTitulo: 'Guía Barcelona en PDF'
 ---

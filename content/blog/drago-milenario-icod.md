@@ -31,20 +31,20 @@ guiaTitulo: 'Guía Tenerife en PDF'
 comer:
   - n: "Bonet’s Grill"
     r: 4.8
-    o: 1775
+    o: 1807
     t: "Parrilla"
     d: "C. Siervo de Dios, 40"
   - n: "El Localito"
     r: 4.9
-    o: 444
+    o: 470
     t: "Restaurante italiano"
     d: "C. los franceses, 5"
   - n: "Tikismikis food&Drinks"
     r: 4.8
-    o: 526
+    o: 569
     t: "Restaurante de fusión"
     d: "C. de la Parada, 3"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 Parece un árbol sacado de la época de los dinosaurios. El **Drago Milenario** de Icod de los Vinos, en Tenerife, es el **drago más grande y longevo conocido del mundo**: unos **18 metros** de alto y 20 de perímetro en la base.
 

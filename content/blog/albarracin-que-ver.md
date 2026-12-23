@@ -45,17 +45,22 @@ actividades:
 comer:
   - n: "Alizia Casa de Comidas"
     r: 4.9
-    o: 1272
+    o: 1338
     d: "C. Postigo, 6"
   - n: "La Peculiar Restaurante"
     r: 4.8
-    o: 734
+    o: 782
     d: "C. Chorro, 9"
   - n: "Restaurante Señorío de Albarracín"
     r: 4.6
-    o: 2109
+    o: 2154
     d: "C. Puentes, 1"
-comerFecha: "octubre de 2026"
+  - n: "La Zahora Albarracín"
+    r: 4.7
+    o: 2005
+    t: "Restaurante"
+    d: "Carrera Huertos, nº 4"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-teruel-chenoaventuras.pdf
 guiaTitulo: 'Guía Teruel en PDF'
 updated: 2026-11-23

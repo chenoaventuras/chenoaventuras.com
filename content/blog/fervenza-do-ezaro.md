@@ -36,11 +36,11 @@ faq:
 comer:
   - n: "restaurante landua"
     r: 4.8
-    o: 263
+    o: 265
   - n: "Restaurante Mar e Terra"
     r: 4.5
-    o: 1893
-comerFecha: "octubre de 2026"
+    o: 1927
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-a-coruna-chenoaventuras.pdf
 guiaTitulo: 'Guía A Coruña en PDF'
 ---

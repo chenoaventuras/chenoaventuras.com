@@ -35,21 +35,21 @@ actividades:
     u: "https://www.getyourguide.es/teruel-l99909/teruel-guided-tour-to-the-cathedral-museum-of-sacred-art-t1244524/"
 comer:
   - n: "Tachán Restaurante"
-    r: 5.0
-    o: 356
+    r: 5
+    o: 411
     t: "Restaurante de alta cocina"
     d: "C. Hartzembusch, 10"
   - n: "Restaurante Locavore"
     r: 4.7
-    o: 2149
+    o: 2176
     t: "Restaurante mediterráneo"
     d: "C. Bartolomé Esteban, 10"
   - n: "Asador La Ronda Argentina"
     r: 4.9
-    o: 358
+    o: 391
     t: "Restaurante argentino"
     d: "Rda. de Ambeles, 36"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-teruel-chenoaventuras.pdf
 guiaTitulo: 'Guía Teruel en PDF'
 ---

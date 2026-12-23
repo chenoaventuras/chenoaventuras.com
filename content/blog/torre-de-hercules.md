@@ -31,20 +31,25 @@ actividades:
 comer:
   - n: "O Rueiro"
     r: 4.7
-    o: 2031
+    o: 2113
     t: "Restaurante de cocina española"
     d: "Rúa Miguel Servet, 10"
   - n: "Restaurante Pracer"
     r: 4.7
-    o: 1098
+    o: 1109
     t: "Restaurante de fusión"
     d: "Rúa Salgado Somoza, 13"
   - n: "Restaurante Salitre"
     r: 4.6
-    o: 603
+    o: 616
     t: "Restaurante gallego"
     d: "P.º Marítimo Alcalde Francisco Vázquez, 25"
-comerFecha: "octubre de 2026"
+  - n: "La Sifoneria Gastrobar"
+    r: 4.8
+    o: 540
+    t: "Restaurante gallego"
+    d: "Rúa Franja, 25"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-a-coruna-chenoaventuras.pdf
 guiaTitulo: 'Guía A Coruña en PDF'
 ---

@@ -40,18 +40,18 @@ faq:
 comer:
   - n: "Bar - Restaurante Arraigo"
     r: 4.9
-    o: 1319
+    o: 1389
     d: "Av. de los Almendros, 29"
   - n: "Bar Restaurante Roque Nublo"
     r: 4.7
-    o: 869
+    o: 892
     t: "Bar restaurante"
     d: "GC-608, 27, Tejeda"
   - n: "Restaurante Gayfa"
     r: 4.7
-    o: 452
+    o: 505
     d: "C. Tomás Arroyo Cardoso, 7"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
 updated: 2026-12-15

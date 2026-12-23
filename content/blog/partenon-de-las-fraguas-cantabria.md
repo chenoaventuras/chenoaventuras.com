@@ -37,13 +37,18 @@ faq:
 comer:
   - n: "Mesón El Nogalón"
     r: 4.5
-    o: 997
+    o: 1009
   - n: "Taberna Ytria"
     r: 4.4
-    o: 425
+    o: 427
     t: "Taberna"
     d: "Pl. la Bolera, 2"
-comerFecha: "octubre de 2026"
+  - n: "Casón de la Marquesa"
+    r: 4.5
+    o: 1001
+    t: "Restaurante"
+    d: "C. Collantes, 65"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cantabria-interior-chenoaventuras.pdf
 guiaTitulo: 'Guía Cantabria interior en PDF'
 ---

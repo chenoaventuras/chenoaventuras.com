@@ -31,8 +31,6 @@ actividades:
     u: "https://www.civitatis.com/es/elche/free-tour-elche/"
   - t: "Visita guiada a la Basílica de Santa María y su torre"
     u: "https://www.civitatis.com/es/elche/visita-guiada-basilica-santa-maria-torre/"
-  - t: "Tour de misterios y leyendas de Elche"
-    u: "https://www.civitatis.com/es/elche/tour-misterios-leyendas-elche/"
   - t: "Excursión a Guadalest y Altea desde Alicante"
     u: "https://www.civitatis.com/es/alicante/excursion-guadalest-altea/"
 faqTitulo: "Dudas sobre la Navidad en Elche"

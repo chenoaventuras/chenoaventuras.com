@@ -32,20 +32,20 @@ faq:
 comer:
   - n: "Restaurante La Nueva Santuca"
     r: 4.8
-    o: 807
+    o: 854
     t: "Restaurante cántabro"
     d: "Bo. Arroyo, 7"
   - n: "Restaurante Gran Duque"
     r: 4.7
-    o: 2273
+    o: 2316
     t: "Restaurante cántabro"
     d: "C. Jesús Otero, 7"
   - n: "Restaurante Celina Bonita"
     r: 4.6
-    o: 373
+    o: 399
     t: "Restaurante cántabro"
     d: "C. de la Carrera, 6"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 ---

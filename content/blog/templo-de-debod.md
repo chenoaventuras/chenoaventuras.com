@@ -46,18 +46,18 @@ guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:
   - n: "Restaurante Han"
     r: 4.9
-    o: 1106
+    o: 1144
     d: "C. de Bordadores, 4"
   - n: "Inclán Brutal Bar"
     r: 4.7
-    o: 20818
+    o: 21174
     d: "C. de Álvarez Gato, 4"
   - n: "My Pasta My Art"
     r: 4.7
-    o: 19795
+    o: 20564
     t: "Restaurante italiano"
     d: "C. del Espíritu Santo, 16"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 updated: 2026-12-15
 ---
 Tiene más de **2.000 años**, viene de las orillas del **Nilo** y está en pleno centro de **Madrid**. El **Templo de Debod** es un templo egipcio auténtico, piedra a piedra, y su atardecer es uno de los más famosos de la ciudad.

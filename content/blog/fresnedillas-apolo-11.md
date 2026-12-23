@@ -36,7 +36,7 @@ guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
   - n: "La Cantina Jaranda de Pedro"
     r: 4.7
-    o: 284
+    o: 295
     d: "C. de la Iglesia, 8"
   - n: "La Real Restaurante"
     r: 4.7
@@ -44,10 +44,10 @@ comer:
     d: "C. de Robledo, 2"
   - n: "Bar Amador"
     r: 4.5
-    o: 1047
+    o: 1068
     t: "Restaurante de comida madrileña"
     d: "C. Real, 57"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 En julio de 1969, mientras el mundo miraba la Luna, unas antenas en un pueblo de la sierra de Madrid estaban trabajando. Junto a **Fresnedillas de la Oliva** funcionaba una **estación de seguimiento de la NASA** que ayudó a comunicar con las misiones **Apolo**.
 

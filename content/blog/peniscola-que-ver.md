@@ -34,20 +34,20 @@ actividades:
 comer:
   - n: "Restaurante Ventdesal"
     r: 4.8
-    o: 2304
+    o: 2785
     t: "Restaurante mediterráneo"
     d: "C. Príncipe, 3"
   - n: "Restaurante El Cañar"
     r: 4.8
-    o: 872
+    o: 908
     t: "Restaurante de cocina valenciana"
     d: "Carrer del Mestre Roca, 47"
   - n: "Restaurante Camino de Santiago"
     r: 4.7
-    o: 2432
+    o: 2485
     t: "Restaurante de comida sin gluten"
     d: "Av. d'Espanya, 5"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-castellon-chenoaventuras.pdf
 guiaTitulo: 'Guía Castellón en PDF'
 ---

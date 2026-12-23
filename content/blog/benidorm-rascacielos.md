@@ -27,27 +27,30 @@ faq:
 actividades:
   - t: "Free tour por Benidorm"
     u: "https://www.civitatis.com/es/benidorm/free-tour-benidorm/"
-  - t: "Tour en moto de agua por Benidorm"
-    u: "https://www.civitatis.com/es/benidorm/tour-moto-agua-benidorm/"
   - t: "Benidorm: parasailing con vistas al skyline"
     u: "https://www.getyourguide.es/benidorm-l2317/benidorm-passeio-de-barco-parapente-com-vista-para-a-costa-blanca-t445685/"
 comer:
   - n: "BenGen Restaurant"
     r: 4.8
-    o: 871
+    o: 886
     t: "Restaurante griego"
     d: "Av. de Madrid, 26"
   - n: "Restaurante 22"
-    r: 4.8
-    o: 442
+    r: 4.9
+    o: 480
     t: "Restaurante de cocina valenciana"
     d: "C. de Roldán, 3"
   - n: "Restaurante La Fava"
     r: 4.7
-    o: 707
+    o: 716
     t: "Restaurante de cocina valenciana"
     d: "Calle La Palma, 41"
-comerFecha: "octubre de 2026"
+  - n: "Pistazi Gastrolounge"
+    r: 4.9
+    o: 1894
+    t: "Restaurante"
+    d: "Av. de Panamá, 1"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
 ---

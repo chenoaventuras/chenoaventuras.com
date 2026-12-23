@@ -35,18 +35,18 @@ actividades:
 comer:
   - n: "Tenacitas seafood"
     r: 4.7
-    o: 633
+    o: 693
     t: "Marisquería"
     d: "Pl. Mayor, 14"
   - n: "Restaurante Americano Monroe's"
     r: 4.7
-    o: 289
+    o: 306
     d: "C. de Benito Hortelano, 34"
   - n: "Restaurante La Casita"
     r: 4.6
-    o: 500
+    o: 598
     d: "C. de los Carpinteros, 5"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 ---

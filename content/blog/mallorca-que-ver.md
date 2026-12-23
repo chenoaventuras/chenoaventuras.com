@@ -34,19 +34,24 @@ actividades:
 comer:
   - n: "El Rinconcito del Norte"
     r: 4.9
-    o: 649
+    o: 672
     d: "Carrer de Vallseca, 7 (Palma)"
   - n: "Origen Tapas Concept"
     r: 4.7
-    o: 1407
+    o: 1458
     t: "Restaurante especializado en tapas"
     d: "Plaça Nova de la Ferreria, 6 (Palma)"
   - n: "El Marino Portixol"
     r: 4.7
-    o: 864
+    o: 979
     t: "Marisquería"
     d: "Carrer de la Sirena, 1 (Palma)"
-comerFecha: "octubre de 2026"
+  - n: "DAICA Restaurant"
+    r: 4.8
+    o: 717
+    t: "Restaurante"
+    d: "Carrer de la Farinera, 7"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-mallorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Mallorca en PDF'
 ---

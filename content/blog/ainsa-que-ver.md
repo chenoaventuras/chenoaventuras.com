@@ -33,21 +33,21 @@ actividades:
     u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
 comer:
   - n: "Callizo"
-    r: 4.7
-    o: 1459
+    r: 4.8
+    o: 1472
     t: "Restaurante de alta cocina"
     d: "Apertura: 13:00"
   - n: "Restaurante Sanchez"
     r: 4.5
-    o: 451
+    o: 479
     t: "Restaurante de cocina española"
     d: "Av. Sobrarbe, 10"
   - n: "Restaurante Mora Nuei"
     r: 4.5
-    o: 324
+    o: 341
     t: "Restaurante de cocina española"
     d: "C. Portal de Abajo, 2"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 Calles empedradas, casas de piedra, una plaza medieval con soportales y las montañas del Pirineo de fondo: **Aínsa** es de esos pueblos que parecen detenidos en el tiempo. En 2023, National Geographic lo eligió como **el pueblo más bonito de España**, y forma parte de la red de Los Pueblos Más Bonitos de España.
 

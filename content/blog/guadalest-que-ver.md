@@ -43,19 +43,24 @@ actividades:
 comer:
   - n: "Restaurante Venta La Montaña"
     r: 4.8
-    o: 2140
+    o: 2211
     t: "Restaurante de cocina valenciana"
     d: "Ctra. d'Alcoi, 9"
   - n: "Mesón Ca Rafel Benimantell"
     r: 4.7
-    o: 990
+    o: 1017
     t: "Restaurante de cocina valenciana"
     d: "Ctra. d'Alcoi, 13"
   - n: "al Ras"
     r: 4.7
-    o: 630
+    o: 668
     d: "Calle Sol, 12"
-comerFecha: "octubre de 2026"
+  - n: "Tapetece? Gastrobar"
+    r: 4.8
+    o: 541
+    t: "Bar restaurante"
+    d: "Avenida de Alicante, 5"
+comerFecha: "diciembre de 2026"
 updated: 2026-12-15
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'

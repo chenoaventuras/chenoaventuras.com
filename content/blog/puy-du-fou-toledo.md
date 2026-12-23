@@ -45,13 +45,18 @@ actividades:
 comer:
   - n: "Restaurante Matilde"
     r: 4.7
-    o: 1053
+    o: 1155
   - n: "Tara Restaurante"
-    r: 4.9
-    o: 175
+    r: 4.8
+    o: 216
     t: "Restaurante de cocina castellana"
     d: "C. Cristo de la Luz, 29"
-comerFecha: "octubre de 2026"
+  - n: "Entre Dos Fuegos Restaurante Toledo"
+    r: 4.7
+    o: 357
+    t: "Restaurante de alta cocina"
+    d: "Pl. Santo Domingo el Antiguo, 2"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-toledo-chenoaventuras.pdf
 guiaTitulo: 'Guía Toledo en PDF'
 ---

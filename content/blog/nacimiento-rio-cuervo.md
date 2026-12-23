@@ -41,14 +41,14 @@ faq:
 comer:
   - n: "Restaurante Sierra Alta"
     r: 4.6
-    o: 1695
+    o: 1728
     d: "CM-2106, 60"
   - n: "Bar - Restaurante “El Rincón”"
     r: 4.6
-    o: 724
+    o: 740
     t: "Bar restaurante"
     d: "La Cueva b, 3"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 Agua que brota de la roca entre musgo verde intenso y cae en pequeñas cascadas hasta formar un río cristalino: el **Nacimiento del río Cuervo** es uno de los rincones más bonitos de toda la provincia de Cuenca. Y en invierno, si hiela, sus cascadas se quedan congeladas como estalactitas.
 

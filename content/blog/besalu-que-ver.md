@@ -37,20 +37,20 @@ actividades:
 comer:
   - n: "Restaurant Pont Vell"
     r: 4.6
-    o: 1325
+    o: 1356
     t: "Restaurante mediterráneo"
     d: "Carrer del Pont Vell, 24"
   - n: "L'Alternativa"
     r: 4.6
-    o: 622
+    o: 640
     t: "Restaurante especializado en comida ecléctica"
     d: "Carrer Abat Safont, 8"
   - n: "Restaurant Cúria Reial"
     r: 4.5
-    o: 1881
+    o: 1938
     t: "Restaurante de cocina catalana"
     d: "Plaça de la Llibertat, 8"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-girona-chenoaventuras.pdf
 guiaTitulo: 'Guía Girona en PDF'
 ---

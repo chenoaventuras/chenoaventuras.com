@@ -29,8 +29,6 @@ actividadesTitulo: 'Planes en Huesca para estas Navidades'
 actividades:
   - t: "Free tour por Huesca"
     u: "https://www.civitatis.com/es/huesca/free-tour-huesca/"
-  - t: "Visita guiada por Huesca"
-    u: "https://www.civitatis.com/es/huesca/visita-guiada-huesca/"
   - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido"
     u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
 faqTitulo: "Dudas sobre la Navidad en Huesca"

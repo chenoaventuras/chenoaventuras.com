@@ -27,10 +27,15 @@ actividades:
 comer:
   - n: "Ca'n Pescador - Port de Pollença"
     r: 4.7
-    o: 4738
+    o: 4931
     t: "Restaurante mediterráneo"
     d: "Passeig Vora Mar, 1"
-comerFecha: "octubre de 2026"
+  - n: "ARUX"
+    r: 4.8
+    o: 948
+    t: "Restaurante"
+    d: "Carrer Ecònom Torres, 17"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-mallorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Mallorca en PDF'
 ---

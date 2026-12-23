@@ -29,8 +29,6 @@ tags:
 wide: true
 actividadesTitulo: 'Planes cerca de Valdepiélagos'
 actividades:
-  - t: "Free tour por Buitrago del Lozoya"
-    u: "https://www.civitatis.com/es/buitrago-lozoya/free-tour-buitrago-lozoya/"
   - t: "Visita guiada por Alcalá de Henares"
     u: "https://www.civitatis.com/es/alcala-de-henares/visita-guiada-alcala-de-henares/"
   - t: "Tour navideño por Madrid: Plaza Mayor, Cortylandia y luces"

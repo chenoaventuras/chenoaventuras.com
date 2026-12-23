@@ -36,19 +36,19 @@ faq:
 comer:
   - n: "Restaurante y Pizzería La Mole"
     r: 4.6
-    o: 835
+    o: 843
     t: "Restaurante italiano"
     d: "C. San Justo, 4"
   - n: "Restaurante Brasería La Cabaña"
     r: 4.5
-    o: 1285
+    o: 1294
     d: "C. Juan José Ruano, 4"
   - n: "Bar Restaurante El Cid"
     r: 4.5
-    o: 241
+    o: 246
     t: "Bar restaurante"
     d: "C. Ángel de los Ríos, 14"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cantabria-interior-chenoaventuras.pdf
 guiaTitulo: 'Guía Cantabria interior en PDF'
 ---

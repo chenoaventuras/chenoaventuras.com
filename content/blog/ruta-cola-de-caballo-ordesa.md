@@ -42,17 +42,17 @@ actividades:
 comer:
   - n: "Restaurante Balcón del Pirineo Aragonés"
     r: 4.7
-    o: 1200
+    o: 1271
     d: "C. Vita, 48"
   - n: "Restaurante El Duende"
     r: 4.6
-    o: 2327
+    o: 2374
   - n: "Bar Restaurante Atalaya"
-    r: 4.6
-    o: 740
+    r: 4.9
+    o: 58
     t: "Bar restaurante"
     d: "Calle A'rruata, 45"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 Si solo vas a hacer **una ruta en el Pirineo Aragonés**, que sea esta. La **ruta a la Cola de Caballo** recorre el valle de Ordesa de punta a punta, junto al río Arazas, entre hayedos, cascadas y paredes de roca de cientos de metros, hasta llegar al circo de Soaso, donde cae la cascada más famosa del Parque Nacional.
 

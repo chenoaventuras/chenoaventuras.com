@@ -36,19 +36,24 @@ faq:
 comer:
   - n: "Més Que Beure"
     r: 4.8
-    o: 459
+    o: 470
     t: "Restaurante de cocina catalana"
     d: "Carrer Frederic Bernades, 27"
   - n: "Restaurant Cal Cofa"
     r: 4.6
-    o: 4701
+    o: 4807
     d: "Carrer Frederic Bernades, 1"
   - n: "Restaurante Can Ventura"
     r: 4.6
-    o: 1557
+    o: 1590
     t: "Restaurante de cocina catalana"
     d: "Plaça Major, 1"
-comerFecha: "octubre de 2026"
+  - n: "Restaurant Trumfes"
+    r: 4.7
+    o: 1346
+    t: "Restaurante de cocina catalana"
+    d: "Carrer del Raval, 27"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-girona-chenoaventuras.pdf
 guiaTitulo: 'Guía Girona en PDF'
 ---

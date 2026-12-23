@@ -42,19 +42,19 @@ actividades:
 comer:
   - n: "Restaurante El Rodeo"
     r: 4.7
-    o: 1187
+    o: 1262
     t: "Restaurante de cocina castellana"
     d: "C. Gigantes, 10"
   - n: "La tabernita de manu"
     r: 4.8
-    o: 252
+    o: 290
     t: "Restaurante familiar"
   - n: "Mesón La Paloma"
     r: 4.5
-    o: 3270
+    o: 3304
     t: "Parrilla"
     d: "C. Paloma, 3"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
 guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
 ---

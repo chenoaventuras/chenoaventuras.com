@@ -22,7 +22,7 @@ faq:
 comer:
   - n: "Bellota y Garnacha"
     r: 4.6
-    o: 1851
+    o: 1881
     t: "Taberna"
     d: "Bo. Sorriba, 6"
   - n: "Bocatería JaMar"
@@ -30,7 +30,12 @@ comer:
     o: 494
     t: "Bocatería"
     d: "Bo. la Iglesia, 2"
-comerFecha: "octubre de 2026"
+  - n: "Laila Restaurante"
+    r: 4.8
+    o: 323
+    t: "Restaurante"
+    d: "C. Navalia, N- 10"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 actividadesTitulo: 'Actividades cerca de la Costa Quebrada'

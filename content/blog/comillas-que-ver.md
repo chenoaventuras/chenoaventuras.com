@@ -39,7 +39,7 @@ actividades:
 comer:
   - n: "Restaurante Gurea"
     r: 4.7
-    o: 1777
+    o: 1823
   - n: "Adolfo"
     r: 4.6
     o: 1753
@@ -47,9 +47,9 @@ comer:
     d: "C. las Infantas, 9"
   - n: "La Secret"
     r: 4.8
-    o: 255
+    o: 261
     d: "C. las Infantas, 19"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cantabria-occidental-chenoaventuras.pdf
 guiaTitulo: 'Guía Comillas, San Vicente y El Soplao en PDF'
 updated: 2026-12-15

@@ -12,8 +12,6 @@ tags:
   - Aragón
 wide: true
 actividades:
-  - t: "Visita guiada por Huesca"
-    u: "https://www.civitatis.com/es/huesca/visita-guiada-huesca/"
   - t: "Free tour por Huesca"
     u: "https://www.civitatis.com/es/huesca/free-tour-huesca/"
   - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido desde Huesca"
@@ -35,9 +33,9 @@ faq:
     a: "Cambia según la temporada y suele cerrar los lunes en temporada baja: consulta su web antes de ir."
 comer:
   - n: "Hospedería de Loarre"
-    r: 4.5
-    o: 275
-comerFecha: "octubre de 2026"
+    r: 4.4
+    o: 287
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-prepirineo-huesca-chenoaventuras.pdf
 guiaTitulo: 'Guía Loarre, Alquézar y Guara en PDF'
 ---

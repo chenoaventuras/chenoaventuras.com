@@ -25,19 +25,19 @@ faq:
 comer:
   - n: "Asador Llorente"
     r: 4.7
-    o: 2654
+    o: 2694
     t: "Restaurante cántabro"
     d: "Pob. San Roque, 1"
   - n: "Las Mañanitas"
     r: 4.8
-    o: 1804
+    o: 1822
     d: "C. Obispo, 1"
   - n: "Anybun?"
     r: 4.9
-    o: 1465
+    o: 1492
     t: "Hamburguesería"
     d: "C. Cántabra, 4"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 actividades:
   - t: "Descenso de cañones en Potes"
     u: "https://www.civitatis.com/es/potes/descenso-canones-potes/"

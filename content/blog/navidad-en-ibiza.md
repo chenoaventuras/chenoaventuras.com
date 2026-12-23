@@ -27,12 +27,8 @@ tags:
 wide: true
 actividadesTitulo: 'Planes en Ibiza para estas Navidades'
 actividades:
-  - t: "Excursión a Formentera desde Ibiza"
-    u: "https://www.civitatis.com/es/san-antonio-abad/excursion-formentera/"
   - t: "Paseo en barco por Es Vedrá desde San Antonio Abad"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-es-vedra/"
-  - t: "Paseo en barco por Cala Bassa y Cala Conta desde San Antonio"
-    u: "https://www.civitatis.com/es/san-antonio-abad/barco-cala-bassa-conta/"
 faqTitulo: "Dudas sobre la Navidad en Ibiza"
 faq:
   - q: "¿Cuándo empezó la Navidad en Ibiza en 2026?"

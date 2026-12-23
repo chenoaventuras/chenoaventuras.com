@@ -40,19 +40,19 @@ guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:
   - n: "Tasca Faracho"
-    r: 4.8
-    o: 1304
+    r: 4.7
+    o: 1333
     d: "C. Santo Domingo, 26 (La Laguna)"
   - n: "La Hormiga"
     r: 4.8
-    o: 733
+    o: 753
     t: "Taberna"
     d: "C. Anchieta, 7 (La Laguna)"
   - n: "La Abadía Gastrobar & Lounge"
     r: 4.7
-    o: 1309
+    o: 1376
     d: "C. Adelantado, 16 (La Laguna)"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 updated: 2026-12-15
 relacionados:
   - navidad-en-santa-cruz-de-tenerife

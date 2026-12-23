@@ -14,8 +14,6 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Charco Azul (El Hierro)'
 actividades:
-  - t: "Free tour por Valverde"
-    u: "https://www.civitatis.com/es/valverde/free-tour-valverde/"
   - t: "Avistamiento de cetáceos en La Restinga"
     u: "https://www.civitatis.com/es/la-restinga/avistamiento-cetaceos-restinga/"
 faqTitulo: "Dudas sobre las piscinas naturales de El Hierro"

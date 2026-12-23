@@ -13,8 +13,6 @@ tags:
   - Asturias
 wide: true
 actividades:
-  - t: "Tour en kayak por Llanes"
-    u: "https://www.civitatis.com/es/llanes/tour-kayak-llanes/"
   - t: "Free tour por Llanes"
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
 faqTitulo: "Dudas sobre Torimbia"

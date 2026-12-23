@@ -45,17 +45,17 @@ actividades:
 comer:
   - n: "Bodegas Mezquita Corregidor"
     r: 4.8
-    o: 16240
+    o: 17138
     d: "C. Corregidor Luis de la Cerda, 45"
   - n: "Restaurante Hnas. Gálvez"
     r: 4.7
-    o: 318
+    o: 324
     d: "C. Compositora María Escribano, 18C"
   - n: "Restaurante Bar Casa Matías"
     r: 4.4
-    o: 1929
+    o: 1983
     d: "Ctra. Palma del Río, km 7"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cordoba-chenoaventuras.pdf
 guiaTitulo: 'Guía Córdoba en PDF'
 ---

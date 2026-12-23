@@ -45,18 +45,18 @@ faq:
 comer:
   - n: "La Fábrica"
     r: 4.5
-    o: 1816
+    o: 1867
     t: "Restaurante familiar"
     d: "C. Jose Nogales, 11"
   - n: "Restaurante Club Inglés Bella Vista"
-    r: 4.7
-    o: 183
+    r: 4.6
+    o: 216
   - n: "Cervecería La Kedá"
     r: 4.5
-    o: 188
+    o: 192
     t: "Bar"
     d: "Plaza el Minero, 8"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-huelva-chenoaventuras.pdf
 guiaTitulo: 'Guía Huelva en PDF'
 ---

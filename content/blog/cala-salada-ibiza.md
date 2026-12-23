@@ -19,8 +19,6 @@ actividades:
     u: "https://www.civitatis.com/es/san-antonio-abad/barco-cala-salada-saladeta/"
   - t: "Paseo en barco al atardecer por Sant Antoni"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-atardecer/"
-  - t: "Free tour por Sant Antoni"
-    u: "https://www.civitatis.com/es/san-antonio-abad/free-tour-san-antonio-abad/"
 faqTitulo: "Dudas sobre Cala Salada"
 faq:
   - q: "¿Cómo llegar a Cala Salada?"

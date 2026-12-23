@@ -33,8 +33,8 @@ actividades:
 comer:
   - n: "Chiringuito Jabalí"
     r: 4.4
-    o: 737
-comerFecha: "octubre de 2026"
+    o: 742
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-jaen-chenoaventuras.pdf
 guiaTitulo: 'Guía Jaén en PDF'
 ---

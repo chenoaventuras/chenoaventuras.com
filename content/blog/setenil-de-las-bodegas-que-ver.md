@@ -13,8 +13,6 @@ tags:
   - Andalucía
 wide: true
 actividades:
-  - t: "Visita guiada por Setenil de las Bodegas"
-    u: "https://www.civitatis.com/es/setenil-bodegas/visita-guiada-setenil-bodegas/"
   - t: "Free tour por Setenil de las Bodegas"
     u: "https://www.civitatis.com/es/setenil-bodegas/free-tour-setenil-bodegas/"
   - t: "Visita guiada por Ronda"
@@ -39,16 +37,21 @@ faq:
 comer:
   - n: "Restaurante Come ve y Dile"
     r: 4.7
-    o: 837
+    o: 869
   - n: "Bar Frasquito"
     r: 4.6
-    o: 3817
+    o: 3914
     t: "Bar restaurante"
     d: "C. Cuevas del Sol, 75"
   - n: "Restaurante El Mirador"
     r: 4.7
-    o: 654
-comerFecha: "octubre de 2026"
+    o: 664
+  - n: "Las Delicias de Loli"
+    r: 4.8
+    o: 733
+    t: "Restaurante andaluz"
+    d: "C. Maestro Jiménez, 6"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cadiz-chenoaventuras.pdf
 guiaTitulo: 'Guía Cádiz en PDF'
 updated: 2026-12-15
@@ -59,7 +62,6 @@ Te cuento qué ver, el origen de su curioso nombre y cómo llegar 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Setenil de las Bodegas</strong> está en la <strong>provincia de Cádiz</strong>, en el límite con Málaga y a unos <strong>20 minutos de Ronda</strong> en coche. Con <strong>2-3 horas</strong> recorres el pueblo, famoso por sus <strong>casas construidas bajo la roca</strong> que excavó el río Trejo.</div>
 
-<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Setenil de las Bodegas. <a class="btn" href="https://www.civitatis.com/es/setenil-bodegas/visita-guiada-setenil-bodegas/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏠</b><span>Casas bajo la roca</span></div><div><b>🕳️</b><span>Cuevas de la Sombra</span></div><div><b>☀️</b><span>Cuevas del Sol</span></div><div><b>🗼</b><span>Torre del Homenaje</span></div><div><b>🌄</b><span>Miradores</span></div></div>
@@ -103,7 +105,7 @@ Te cuento qué ver, el origen de su curioso nombre y cómo llegar 👇
 <li><span>Desde <strong>Sevilla</strong></span><b>115 km · 1 h 45 min</b></li>
 <li><span>Desde <strong>Cádiz</strong></span><b>135 km · 2 h</b></li>
 <li><span>Desde <strong>Granada</strong></span><b>170 km · 2 h 20 min</b></li>
-</ul><p>Dentro del pueblo las calles son estrechas y aparcar es complicado. Lo mejor es dejar el coche en los <strong>aparcamientos de la entrada</strong> del pueblo y entrar andando.</p><p><strong>Con guía:</strong> para conocer la historia de las casas bajo la roca, hay una <a href="https://www.civitatis.com/es/setenil-bodegas/visita-guiada-setenil-bodegas/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Setenil de las Bodegas</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Setenil+de+las+Bodegas" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+</ul><p>Dentro del pueblo las calles son estrechas y aparcar es complicado. Lo mejor es dejar el coche en los <strong>aparcamientos de la entrada</strong> del pueblo y entrar andando.</p><p><strong>Con guía:</strong> para conocer la historia de las casas bajo la roca, hay una visita guiada por Setenil de las Bodegas.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Setenil+de+las+Bodegas" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve entre semana</b>: los fines de semana y puentes se llena de visitantes.</li><li><b>Prueba los productos locales</b>: chacinas, quesos de la sierra y aceite: los bares bajo la roca son el sitio perfecto.</li><li><b>Combínalo con Ronda</b>: están a 20 minutos y juntos hacen un día redondo.</li><li><b>Aparca fuera</b>: entrar con el coche por las calles estrechas es una aventura que no merece la pena.</li></ul></div>
 

@@ -15,8 +15,6 @@ tags:
 wide: true
 actividadesTitulo: 'Entradas y visitas a La Granja'
 actividades:
-  - t: "Entrada al Palacio Real de La Granja de San Ildefonso"
-    u: "https://www.civitatis.com/es/segovia/entrada-palacio-granja-san-ildefonso/"
   - t: "Visita guiada por el Palacio Real de La Granja"
     u: "https://www.civitatis.com/es/segovia/visita-guiada-palacio-real-granja/"
   - t: "Free tour por los jardines del Palacio Real de La Granja"
@@ -85,7 +83,7 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario de los jardines y cómo 
 <div class="guide__tip"><h3>🚗 En coche</h3><p>Desde Madrid, A-6/AP-6/AP-61 hasta Segovia y la <strong>M-601</strong> hasta San Ildefonso; o la M-601 desde Villalba, cruzando la sierra.</p></div>
 <div class="guide__tip"><h3>🚄 En tren + bus</h3><p>AVE o regional hasta <strong>Segovia</strong> y autobús de <strong>Linecar</strong> a San Ildefonso.</p></div>
 <div class="guide__tip"><h3>🚌 En autobús</h3><p>Autobuses <strong>Avanza</strong> Madrid-Segovia y, desde Segovia, Linecar.</p></div>
-<div class="guide__tip"><h3>🎟️ Entradas</h3><p>En las taquillas del Patio de Coches o con la <a href="https://www.civitatis.com/es/segovia/entrada-palacio-granja-san-ildefonso/?aid=110968" target="_blank" rel="noopener sponsored">entrada de Civitatis</a>. Con guía: <a href="https://www.civitatis.com/es/segovia/visita-guiada-palacio-real-granja/?aid=110968" target="_blank" rel="noopener sponsored">visita al palacio</a>.</p></div>
+<div class="guide__tip"><h3>🎟️ Entradas</h3><p>En las taquillas del Patio de Coches o en la web de Patrimonio Nacional. Con guía: <a href="https://www.civitatis.com/es/segovia/visita-guiada-palacio-real-granja/?aid=110968" target="_blank" rel="noopener sponsored">visita al palacio</a>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>Cómo nació La Granja: el capricho de un rey</h2></div>

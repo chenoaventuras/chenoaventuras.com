@@ -15,8 +15,6 @@ tags:
   - Andalucía
 wide: true
 actividades:
-  - t: "Paseo con raquetas de nieve por Sierra Nevada"
-    u: "https://www.civitatis.com/es/sierra-nevada/paseo-raquetas-nieve-sierra-nevada/"
   - t: "Excursión a Sierra Nevada en 4x4"
     u: "https://www.civitatis.com/es/granada/excursion-sierra-nevada/"
   - t: "Visita guiada por la Alhambra y los Palacios Nazaríes"

@@ -30,11 +30,11 @@ faq:
     a: "En el istmo que une el centro de Ceuta con el continente, a pocos minutos andando del puerto donde llega el ferry de Algeciras y junto al Parador Hotel La Muralla."
   - q: "¿Son Patrimonio de la Humanidad?"
     a: "No. Son Bien de Interés Cultural desde 1985 y en varias ocasiones se ha pedido su candidatura a la UNESCO, pero de momento no están en la lista."
-actividades:
-  - t: "Free tour por Ceuta"
-    u: "https://www.civitatis.com/es/ceuta/free-tour-ceuta/"
 guia: /assets/guias/guia-ceuta-melilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Ceuta y Melilla en PDF'
+actividades:
+  - t: "Free tour de los misterios y leyendas de Ceuta"
+    u: "https://www.civitatis.com/es/ceuta/free-tour-misterios-leyendas-ceuta/"
 ---
 Una muralla de piedra que cae a plomo sobre un canal de **agua de mar**, de lado a lado de la ciudad, con barcas y kayaks pasando por debajo de un puente. Así reciben las **Murallas Reales** a quien llega a Ceuta desde el puerto. Es una de las fortificaciones más impresionantes de España y, a la vez, una de las menos conocidas fuera de la ciudad.
 

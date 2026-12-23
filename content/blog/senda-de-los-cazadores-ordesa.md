@@ -36,17 +36,17 @@ actividades:
 comer:
   - n: "Restaurante Balcón del Pirineo Aragonés"
     r: 4.7
-    o: 1200
+    o: 1271
     d: "C. Vita, 48"
   - n: "Restaurante El Duende"
     r: 4.6
-    o: 2327
+    o: 2374
   - n: "Bar Restaurante Atalaya"
-    r: 4.6
-    o: 740
+    r: 4.9
+    o: 58
     t: "Bar restaurante"
     d: "Calle A'rruata, 45"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 updated: 2026-10-31
 ---
 Hay rutas que se ganan las vistas a pulso, y la **Senda de los Cazadores** es la reina. En solo 2 kilómetros sube más de 600 metros en zigzag desde la Pradera de Ordesa hasta el **mirador de Calcilarruego**, un balcón a casi 2.000 metros desde el que ves todo el valle de Ordesa con Monte Perdido al fondo.

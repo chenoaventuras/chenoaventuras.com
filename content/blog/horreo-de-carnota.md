@@ -13,10 +13,6 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Hórreo de Carnota'
 actividades:
-  - t: "Visita a las bodegas Martín Códax"
-    u: "https://www.civitatis.com/es/cambados/visita-bodegas-martin-codax/"
-  - t: "Paseo en barco por la ría + mejillones desde La Toja"
-    u: "https://www.civitatis.com/es/isla-de-la-toja/paseo-barco-ria-degustacion-mejillones/"
   - t: "Free tour por Santiago de Compostela"
     u: "https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-santiago-compostela/"
 faqTitulo: "Dudas sobre el hórreo de Carnota"
@@ -34,20 +30,20 @@ faq:
 comer:
   - n: "O Cuberto"
     r: 4.6
-    o: 2250
+    o: 2259
     t: "Bar restaurante"
     d: "Rúa Igrexas, 27"
   - n: "Mar da Morosa"
     r: 4.6
-    o: 1501
+    o: 1513
     t: "Marisquería"
     d: "Rua Mallou, 182"
   - n: "Casa Fandiño"
     r: 4.6
-    o: 677
+    o: 687
     t: "Restaurante gallego"
     d: "Rua as Breas, 26"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-a-coruna-chenoaventuras.pdf
 guiaTitulo: 'Guía A Coruña en PDF'
 ---

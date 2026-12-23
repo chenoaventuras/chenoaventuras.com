@@ -17,8 +17,6 @@ actividadesTitulo: 'Clases y planes en la nieve'
 actividades:
   - t: "Clase de esquí o snowboard en Baqueira Beret"
     u: "https://www.civitatis.com/es/baqueira/clase-esqui-snowboard-baqueira-beret/"
-  - t: "Paseo con raquetas de nieve por Sierra Nevada"
-    u: "https://www.civitatis.com/es/sierra-nevada/paseo-raquetas-nieve-sierra-nevada/"
   - t: "Paseo con raquetas de nieve por la Sierra de Guadarrama"
     u: "https://www.civitatis.com/es/navacerrada/paseo-raquetas-nieve-sierra-guadarrama/"
 faqTitulo: "Dudas sobre la apertura de la temporada de esquí"

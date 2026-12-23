@@ -36,15 +36,15 @@ actividades:
 comer:
   - n: "Versátil"
     r: 4.9
-    o: 2175
+    o: 2228
     t: "Restaurante de alta cocina"
     d: "C. el Lagar, 6"
   - n: "Restaurante Asador El Cordel"
     r: 4.5
-    o: 1107
+    o: 1122
     t: "Parrilla"
     d: "Ctra. Guijo, 4"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-norte-de-caceres-chenoaventuras.pdf
 guiaTitulo: 'Guía Norte de Cáceres en PDF'
 ---

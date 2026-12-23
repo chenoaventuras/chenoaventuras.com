@@ -22,15 +22,20 @@ faq:
 comer:
   - n: "Restaurante El Ojo del Ábrego"
     r: 4.5
-    o: 1752
+    o: 1775
     t: "Restaurante"
     d: "C. Cam. Real, 22"
   - n: "Corner Burguer"
     r: 4.5
-    o: 526
+    o: 529
     t: "Hamburguesería"
     d: "Jan Curtius, 2"
-comerFecha: "octubre de 2026"
+  - n: "Bar Restaurante Los Cañones de La Cavada"
+    r: 4.6
+    o: 842
+    t: "Bar restaurante"
+    d: "Av. Alisas, 39"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 actividadesTitulo: 'Actividades cerca de Liérganes'

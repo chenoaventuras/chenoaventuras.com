@@ -34,30 +34,20 @@ faq:
     a: "Desde Santa Pola, el trayecto más corto, unos 25-30 minutos en barco. También hay barcos desde Alicante."
 actividadesTitulo: 'Excursiones y snorkel en Tabarca'
 actividades:
-  - t: "Excursión a Tabarca en barco + snorkel desde Santa Pola"
-    u: "https://www.civitatis.com/es/santa-pola/excursion-tabarca-snorkel/"
-  - t: "Excursión a Tabarca en barco con visión submarina"
-    u: "https://www.civitatis.com/es/santa-pola/tabarca-barco-vision-submarina/"
-  - t: "Excursión a Tabarca en barco desde Santa Pola"
-    u: "https://www.civitatis.com/es/santa-pola/excursion-tabarca-barco/"
   - t: "Ferry a la isla de Tabarca desde Alicante"
     u: "https://www.civitatis.com/es/alicante/ferry-isla-tabarca/"
-  - t: "Bautismo de buceo en Santa Pola"
-    u: "https://www.civitatis.com/es/santa-pola/bautismo-buceo-santa-pola/"
-  - t: "Excursión privada a Tabarca en velero"
-    u: "https://www.civitatis.com/es/alicante/excursion-privada-tabarca-velero/"
 comer:
   - n: "Restaurante La Muralla"
     r: 4.3
-    o: 2881
+    o: 2966
     t: "Restaurante de cocina española"
     d: "Pl. Pou del Pal, 7"
   - n: "Restaurante Tere"
     r: 4.3
-    o: 1074
+    o: 1086
     t: "Bar restaurante"
     d: "Playa Central, Local 5"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
 updated: 2026-12-15
@@ -68,7 +58,6 @@ Te cuento cómo llegar, dónde meterte al agua y qué ver en la isla 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> a <strong>Tabarca</strong> se llega en barco; el trayecto más corto sale de <strong>Santa Pola</strong> y dura unos 25-30 minutos (también hay barcos desde Alicante y, en temporada, desde Torrevieja o Benidorm). La isla mide menos de 2 km, así que un día da para recorrerla, hacer snorkel en la reserva marina y comer un caldero.</div>
 
-<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Excursión a Tabarca en barco + snorkel desde Santa Pola. <a class="btn" href="https://www.civitatis.com/es/santa-pola/excursion-tabarca-snorkel/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛴️</b><span>Barco</span></div><div><b>🤿</b><span>Snorkel</span></div><div><b>🐠</b><span>Reserva marina</span></div><div><b>🧱</b><span>Pueblo amurallado</span></div><div><b>🏖️</b><span>Calas</span></div></div>
@@ -99,7 +88,7 @@ Te cuento cómo llegar, dónde meterte al agua y qué ver en la isla 👇
 </div>
 <div class="guide__legend"><h3>⚠️ Normas de la reserva</h3><p>La <strong>pesca recreativa está prohibida</strong> y no se puede sacar nada vivo del fondo. El <strong>buceo con botella necesita autorización</strong> (los centros de buceo de Santa Pola y Alicante la gestionan). En la <strong>reserva integral</strong>, la zona más oriental y profunda, no se permite ningún uso.</p></div>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Snorkel seguro</span><h2>Consejos para el snorkel</h2><ul><li><b>No te metas con oleaje, corrientes o agua turbia.</b></li><li><b>Lleva boya</b>: te ven los barcos y te ayuda a flotar.</li><li><b>Ojo con las embarcaciones</b>, sobre todo en verano junto al puerto.</li><li><b>Chaleco de flotación</b> si no nadas con soltura o vas con niños.</li><li><b>No toques ni des de comer a los peces</b>, ni saques estrellas de mar del agua.</li><li><b>Mejor de junio a octubre</b>, con el agua más templada; a primera hora el agua está más clara y hay menos gente.</li></ul></div>
-<p>¿Prefieres ir con guía y el equipo incluido? Hay una <a href="https://www.civitatis.com/es/santa-pola/excursion-tabarca-snorkel/?aid=110968" target="_blank" rel="noopener sponsored">excursión en barco desde Santa Pola con snorkel guiado</a>, y si te apetece probar con botella, un <a href="https://www.civitatis.com/es/santa-pola/bautismo-buceo-santa-pola/?aid=110968" target="_blank" rel="noopener sponsored">bautismo de buceo en Santa Pola</a>.</p>
+<p>¿Prefieres ir con guía y el equipo incluido? Hay una excursión en barco desde Santa Pola con snorkel guiado, y si te apetece probar con botella, un bautismo de buceo en Santa Pola.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Tabarca</h2><p>Una isla pequeña, pero con mucho que ver… arriba y abajo del agua.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -116,10 +105,10 @@ Te cuento cómo llegar, dónde meterte al agua y qué ver en la isla 👇
 
 <div class="guide__head"><span class="eyebrow">Excursiones en barco</span><h2>Excursiones en barco a Tabarca</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>⛴️ Barco desde Santa Pola</h3><p>El trayecto más corto. <a href="https://www.civitatis.com/es/santa-pola/excursion-tabarca-barco/?aid=110968" target="_blank" rel="noopener sponsored">Excursión en barco a Tabarca</a> con tiempo libre en la isla.</p></div>
-<div class="guide__tip"><h3>🐠 Con visión submarina</h3><p>Barcos con <a href="https://www.civitatis.com/es/santa-pola/tabarca-barco-vision-submarina/?aid=110968" target="_blank" rel="noopener sponsored">visión submarina</a> para ver el fondo sin mojarte.</p></div>
+<div class="guide__tip"><h3>⛴️ Barco desde Santa Pola</h3><p>El trayecto más corto. Excursión en barco a Tabarca con tiempo libre en la isla.</p></div>
+<div class="guide__tip"><h3>🐠 Con visión submarina</h3><p>Barcos con visión submarina para ver el fondo sin mojarte.</p></div>
 <div class="guide__tip"><h3>🚢 Ferry desde Alicante</h3><p>Más largo pero cómodo si duermes en la ciudad: <a href="https://www.civitatis.com/es/alicante/ferry-isla-tabarca/?aid=110968" target="_blank" rel="noopener sponsored">ferry Alicante–Tabarca</a>.</p></div>
-<div class="guide__tip"><h3>⛵ En velero privado</h3><p>Para grupos o parejas: <a href="https://www.civitatis.com/es/alicante/excursion-privada-tabarca-velero/?aid=110968" target="_blank" rel="noopener sponsored">velero privado desde Alicante</a>, con paradas para bañarse.</p></div>
+<div class="guide__tip"><h3>⛵ En velero privado</h3><p>Para grupos o parejas: velero privado desde Alicante, con paradas para bañarse.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Tabarca</h2></div>

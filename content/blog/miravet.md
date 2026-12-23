@@ -25,14 +25,16 @@ faq:
   - q: "¿Qué fiesta típica tiene Miravet?"
     a: "La Fira Miravet, que une la fiesta de la cereza y la feria de alfareros. En agosto, las fiestas de Sant Domingo."
 actividades:
-  - t: "Tour en kayak por el río Ebro hacia Miravet"
-    u: "https://www.civitatis.com/es/mora-la-nueva/tour-kayak-rio-ebro/"
+  - t: "Tour de los templarios teatralizado por Tortosa"
+    u: "https://www.civitatis.com/es/tortosa/tour-templarios-teatralizado/"
+  - t: "Visita guiada por Tortosa"
+    u: "https://www.civitatis.com/es/tortosa/visita-guiada-tortosa/"
 comer:
   - n: "El Rebost de l'Estel"
     r: 4.3
-    o: 1123
+    o: 1175
     d: "Plaça Major, 2"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-tarragona-chenoaventuras.pdf
 guiaTitulo: 'Guía Tarragona en PDF'
 ---

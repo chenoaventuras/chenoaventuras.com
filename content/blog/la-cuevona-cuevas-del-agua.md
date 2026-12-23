@@ -13,9 +13,6 @@ tags:
   - Spots
   - Asturias
 wide: true
-actividades:
-  - t: "Espeleología en las cuevas de los Picos de Europa"
-    u: "https://www.civitatis.com/es/ribadesella/espeleologia-cuevas-picos-europa/"
 faqTitulo: "Dudas sobre La Cuevona"
 faq:
   - q: "¿Se puede entrar en coche en la Cuevona?"
@@ -37,6 +34,11 @@ faq:
 updated: 2026-12-15
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
+actividades:
+  - t: "Tour privado por Ribadesella"
+    u: "https://www.civitatis.com/es/ribadesella/tour-privado-ribadesella/"
+  - t: "Excursión a los Lagos de Covadonga desde Cangas de Onís"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
 ---
 Un pueblo al que solo se entra **atravesando una cueva**: la carretera pasa por dentro de una cavidad natural de unos **300 metros**. **La Cuevona**, en Cuevas del Agua (Ribadesella), es una de las curiosidades más sorprendentes del oriente asturiano.
 

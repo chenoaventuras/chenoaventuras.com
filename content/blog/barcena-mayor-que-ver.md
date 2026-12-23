@@ -29,19 +29,24 @@ faq:
 comer:
   - n: "Restaurante La Solana de Bárcena Mayor"
     r: 4.6
-    o: 4620
+    o: 4674
     t: "Restaurante cántabro"
     d: "Calle Iglesia, 25"
   - n: "Restaurante La Bolera"
     r: 4.6
-    o: 2090
+    o: 2088
     t: "Restaurante cántabro"
   - n: "Mesón Río Argoza"
     r: 4.6
-    o: 1966
+    o: 2009
     t: "Restaurante"
     d: "Barrio el Puente, 68"
-comerFecha: "octubre de 2026"
+  - n: "Mesón La Florida"
+    r: 4.7
+    o: 873
+    t: "Restaurante cántabro"
+    d: "Carretera General, Poblado Saja"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cantabria-interior-chenoaventuras.pdf
 guiaTitulo: 'Guía Cantabria interior en PDF'
 ---

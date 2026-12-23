@@ -35,10 +35,10 @@ actividades:
 comer:
   - n: "Mesón Julio Casarejos"
     r: 4.5
-    o: 887
+    o: 901
     t: "Restaurante de cocina castellana"
     d: "C. Centro, 6"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-soria-chenoaventuras.pdf
 guiaTitulo: 'Guía Soria en PDF'
 ---

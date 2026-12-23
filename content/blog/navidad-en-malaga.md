@@ -17,8 +17,6 @@ wide: true
 actividades:
   - t: "Free tour por Málaga"
     u: "https://www.civitatis.com/es/malaga/free-tour-malaga/"
-  - t: "Entrada a la Cueva del Tesoro"
-    u: "https://www.civitatis.com/es/rincon-de-la-victoria/entrada-cueva-tesoro/"
 actividadesTitulo: 'Más planes en Málaga'
 faqTitulo: "Dudas sobre la Navidad en Málaga"
 updated: 2026-12-09

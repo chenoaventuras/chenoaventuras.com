@@ -19,8 +19,6 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
   - t: "Llanes, Ribadesella y Tazones + Mirador del Fitu"
     u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
-  - t: "Descenso del Sella en canoa"
-    u: "https://www.civitatis.com/es/ribadesella/descenso-sella/"
 faqTitulo: "Dudas sobre Colombres"
 faq:
   - q: "¿Qué ver en Colombres?"

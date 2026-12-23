@@ -29,18 +29,18 @@ faq:
 comer:
   - n: "Sidrería Casa Niembro"
     r: 4.8
-    o: 2095
+    o: 2129
     t: "Restaurante asturiano"
   - n: "Bar la Fuentina"
     r: 4.6
-    o: 738
+    o: 745
     t: "Bar"
     d: "Camarmeña"
   - n: "Bar El Carteru La Bolera"
     r: 4.6
-    o: 469
+    o: 479
     d: "Tielve, 1"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---

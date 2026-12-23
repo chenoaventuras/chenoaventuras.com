@@ -29,17 +29,22 @@ guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:
   - n: "Restaurante Han"
     r: 4.9
-    o: 1106
+    o: 1144
     d: "C. de Bordadores, 4"
   - n: "Brisket Restaurante"
     r: 4.8
-    o: 2047
+    o: 2193
     d: "C. de Moreto, 7"
   - n: "Inclán Brutal Bar"
     r: 4.7
-    o: 20818
+    o: 21174
     d: "C. de Álvarez Gato, 4"
-comerFecha: "octubre de 2026"
+  - n: "La Taberna de Peñalver Cava Baja"
+    r: 4.8
+    o: 12870
+    t: "Restaurante"
+    d: "C. de la Cava Baja, 36"
+comerFecha: "diciembre de 2026"
 ---
 En la calle Cuchilleros, a dos pasos de la Plaza Mayor, hay un restaurante que aparece en el **Libro Guinness de los Récords** como el **más antiguo del mundo**. Se llama **Sobrino de Botín** y dice tener el horno encendido desde **1725**.
 

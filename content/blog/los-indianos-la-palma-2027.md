@@ -33,8 +33,6 @@ actividades:
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-roque-muchachos-caldera-taburiente/"
   - t: "Excursión al volcán Tajogaite"
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-volcan-tajogaite/"
-  - t: "Ruta de los volcanes de La Palma"
-    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/ruta-volcanes-la-palma/"
 faqTitulo: "Dudas sobre Los Indianos"
 faq:
   - q: "¿Cuándo es Los Indianos 2027?"

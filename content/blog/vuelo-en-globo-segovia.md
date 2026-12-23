@@ -36,18 +36,23 @@ actividades:
 comer:
   - n: "Asador Maribel"
     r: 4.7
-    o: 7791
+    o: 8006
     d: "Av. Padre Claret, 16"
   - n: "Restaurante José María"
     r: 4.6
-    o: 19584
+    o: 19913
     d: "C. Cronista Lecea, 11"
   - n: "El Sitio"
     r: 4.6
-    o: 8778
+    o: 8941
     t: "Restaurante de cocina castellana"
     d: "C. de la Infanta Isabel, 9"
-comerFecha: "octubre de 2026"
+  - n: "Asador Acueducto 25"
+    r: 4.8
+    o: 2974
+    t: "Restaurante de cocina castellana"
+    d: "Av. Acueducto, 25"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-segovia-chenoaventuras.pdf
 guiaTitulo: 'Guía Segovia en PDF'
 ---

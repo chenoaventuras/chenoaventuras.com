@@ -36,18 +36,18 @@ guiaTitulo: 'Guía Región de Murcia en PDF'
 comer:
   - n: "Restaurante Ganso Manso"
     r: 4.9
-    o: 531
+    o: 550
     t: "Restaurante de cocina española"
     d: "C. de los Frailes, 8"
   - n: "Tarradellas Restaurante"
     r: 4.7
-    o: 980
+    o: 989
     t: "Restaurante de cocina española"
     d: "C. Quevedo, 21"
   - n: "La Boca Te Lía - Cieza"
-    r: 4.8
-    o: 432
-comerFecha: "octubre de 2026"
+    r: 4.7
+    o: 460
+comerFecha: "diciembre de 2026"
 ---
 Junto al **río Segura**, en el campo de **Cieza**, hay un rincón donde el agua **sale a borbotones** desde las profundidades de la tierra. Se llama **Fuente del Gorgotón**, y aunque es una parada corta, tiene algo hipnótico: te quedas mirando cómo burbujea el agua sin darte cuenta del tiempo.
 

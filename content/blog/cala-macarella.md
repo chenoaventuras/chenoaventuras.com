@@ -14,13 +14,6 @@ tags:
   - Islas Baleares
 wide: true
 actividadesTitulo: 'Excursiones a Macarella y las calas del sur'
-actividades:
-  - t: "Snorkel en Macarella y Cala Trebalúger"
-    u: "https://www.civitatis.com/es/cala-galdana/snorkel-macarella-cala-trebaluger/"
-  - t: "Paseo en barco por las calas del sur desde Cala Galdana"
-    u: "https://www.civitatis.com/es/cala-galdana/paseo-barco-cala-galdana/"
-  - t: "Tour de Menorca: la vuelta a la isla"
-    u: "https://www.civitatis.com/es/cala-galdana/tour-menorca/"
 faqTitulo: "Dudas sobre Cala Macarella"
 faq:
   - q: "¿Cómo llegar a Cala Macarella?"
@@ -39,6 +32,13 @@ faq:
     a: "Sí, sobre todo junto a las rocas de los extremos de la cala. También hay excursiones en barco con snorkel que paran en Macarella y en Cala Trebalúger."
 guia: /assets/guias/guia-menorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Menorca en PDF'
+actividades:
+  - t: "Snorkel en Cala en Brut desde Ciudadela"
+    u: "https://www.civitatis.com/es/ciudadela/snorkel-cala-en-brut/"
+  - t: "Bautismo de buceo en la costa de Ciudadela"
+    u: "https://www.civitatis.com/es/ciudadela/bautismo-buceo-menorca/"
+  - t: "Free tour por Ciudadela"
+    u: "https://www.civitatis.com/es/ciudadela/free-tour-ciudadela/"
 ---
 Arena blanca, agua turquesa, pinos que llegan hasta la orilla y acantilados de piedra clara a los lados. **Cala Macarella** es la postal de **Menorca**, y a diez minutos andando tiene a su hermana pequeña, **Macarelleta**, todavía más recogida.
 
@@ -74,7 +74,7 @@ Te cuento cómo llegar (ojo con el verano), cómo pasar a Macarelleta y cómo di
 <div class="guide__tip"><h3>🚌 En bus (temporada alta)</h3><p>Desde <strong>Ciutadella</strong> sale un autobús lanzadera a Macarella mientras el aparcamiento está cerrado a los coches. Consulta horarios y precio del año antes de ir.</p></div>
 <div class="guide__tip"><h3>🚗 En coche (fuera de temporada)</h3><p>Desde Ciutadella hay unos <strong>14 km</strong> hasta el aparcamiento. Cuando el bus funciona, el parking se cierra a los particulares.</p></div>
 <div class="guide__tip"><h3>🥾 A pie</h3><p>Por el <strong>Camí de Cavalls</strong> desde Cala Galdana o Cala en Turqueta. Lleva agua y calzado cómodo: hay subidas y bajadas por roca.</p></div>
-<div class="guide__tip"><h3>⛵ En barco</h3><p>La forma más cómoda en verano: un <a href="https://www.civitatis.com/es/cala-galdana/paseo-barco-cala-galdana/?aid=110968" target="_blank" rel="noopener sponsored">paseo en barco por las calas del sur</a> o una <a href="https://www.civitatis.com/es/cala-galdana/snorkel-macarella-cala-trebaluger/?aid=110968" target="_blank" rel="noopener sponsored">excursión de snorkel en Macarella y Trebalúger</a>, ambos desde Cala Galdana.</p></div>
+<div class="guide__tip"><h3>⛵ En barco</h3><p>La forma más cómoda en verano: un paseo en barco por las calas del sur o una excursión de snorkel en Macarella y Trebalúger, ambos desde Cala Galdana.</p></div>
 </div>
 <div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cala+Macarella+Menorca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar a Cala Macarella</a></div>
 

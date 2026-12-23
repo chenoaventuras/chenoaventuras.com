@@ -12,11 +12,6 @@ tags:
   - Pueblos
   - Asturias
 wide: true
-actividades:
-  - t: "Paddle surf en Ribadesella"
-    u: "https://www.civitatis.com/es/ribadesella/tour-paddle-surf-ribadesella/"
-  - t: "Espeleología en las cuevas de los Picos de Europa"
-    u: "https://www.civitatis.com/es/ribadesella/espeleologia-cuevas-picos-europa/"
 faqTitulo: "Dudas sobre Ribadesella"
 faq:
   - q: "¿Cuándo se fundó Ribadesella?"
@@ -38,6 +33,13 @@ faq:
 updated: 2026-12-15
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
+actividades:
+  - t: "Tour privado por Ribadesella"
+    u: "https://www.civitatis.com/es/ribadesella/tour-privado-ribadesella/"
+  - t: "Excursión a los Lagos de Covadonga desde Cangas de Onís"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
+  - t: "Free tour por Lastres"
+    u: "https://www.civitatis.com/es/lastres/free-tour-lastres/"
 ---
 La villa del **Descenso Internacional del Sella**, una playa urbana enorme, un paseo con ilustraciones de Mingote y una de las cuevas de arte rupestre más importantes del mundo: **Tito Bustillo**. **Ribadesella** reúne mar, historia y naturaleza en un solo día.
 

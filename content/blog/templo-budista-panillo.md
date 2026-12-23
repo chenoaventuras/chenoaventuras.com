@@ -34,17 +34,17 @@ faq:
 comer:
   - n: "Restaurante La Bodega de Sabores"
     r: 4.8
-    o: 532
+    o: 584
     d: "C. Salamero, 6 (Graus)"
   - n: "Restaurante Casa Portoles"
     r: 4.8
-    o: 185
+    o: 230
     d: "Av. Pirineos, 12 (Graus)"
   - n: "El Criticón Restaurante"
-    r: 4.5
-    o: 361
+    r: 4.4
+    o: 369
     d: "Pl. Coreche, 2 (Graus)"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-prepirineo-huesca-chenoaventuras.pdf
 guiaTitulo: 'Guía Loarre, Alquézar y Guara en PDF'
 ---

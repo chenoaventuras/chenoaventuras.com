@@ -49,20 +49,20 @@ guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:
   - n: "Alright"
     r: 4.7
-    o: 5913
+    o: 5967
     t: "Restaurante americano"
     d: "C. de Pedro Rico, 41"
   - n: "Casa Narcisa"
     r: 4.7
-    o: 4026
+    o: 4571
     d: "P.º de la Castellana, 254"
   - n: "Taberna La Ilustración"
     r: 4.7
-    o: 857
+    o: 882
     t: "Restaurante especializado en tapas"
     d: "C. de Pedro Rico, 41"
 updated: 2026-12-15
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 Al norte de la Castellana hay cuatro gigantes que se ven desde casi todo Madrid. El más alto es la **Torre de Cristal**: **249 metros** y **50 plantas**. Es el **edificio más alto de España** y uno de los más altos de la Unión Europea.
 

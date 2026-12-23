@@ -13,8 +13,6 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Farga de l''''Arion, Ulldecona'
 actividades:
-  - t: "Tour en 4x4 y paseo en barco por el Delta del Ebro + degustación"
-    u: "https://www.civitatis.com/es/deltebre/tour-4x4-barco-delta-ebro/"
   - t: "Avistamiento de flamencos en el Delta del Ebro al atardecer"
     u: "https://www.civitatis.com/es/poblenou-del-delta/avistamiento-flamencos-delta-ebro-atardecer/"
   - t: "Visita guiada por Peñíscola y el Castillo del Papa Luna"
@@ -32,19 +30,19 @@ faq:
 comer:
   - n: "Restaurante Les Moles"
     r: 4.7
-    o: 1608
+    o: 1625
     t: "Restaurante de alta cocina"
     d: "Carr. de la Sénia, km 2"
   - n: "Lo Paseo"
     r: 4.7
-    o: 982
+    o: 988
     d: "Passeig Estació, 39"
   - n: "Bistró Amunt"
     r: 4.8
-    o: 214
+    o: 226
     t: "Restaurante de cocina catalana"
     d: "Carretera Ulldecona, km 10"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-tarragona-chenoaventuras.pdf
 guiaTitulo: 'Guía Tarragona en PDF'
 ---

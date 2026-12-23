@@ -31,8 +31,6 @@ actividades:
     u: "https://www.civitatis.com/es/la-coruna/free-tour-coruna/"
   - t: "Free tour por la Torre de Hércules"
     u: "https://www.civitatis.com/es/la-coruna/free-tour-torre-hercules/"
-  - t: "Paseo en barco por la ría de A Coruña"
-    u: "https://www.civitatis.com/es/la-coruna/paseo-barco-coruna/"
   - t: "Tour gastronómico por A Coruña"
     u: "https://www.civitatis.com/es/la-coruna/tour-coruna-comida-gallega/"
   - t: "Excursión a Finisterre y la Costa da Morte"

@@ -17,8 +17,6 @@ wide: true
 actividades:
   - t: "Raquetas de nieve en el Valle de Tena con guía (3 h, recogida incluida)"
     u: "https://www.getyourguide.es/senegue-espana-l290115/raquetas-de-nieve-en-el-valle-de-tena-t1148839/"
-  - t: "Paseo con raquetas de nieve por el Valle de Tena (desde Biescas)"
-    u: "https://www.civitatis.com/es/biescas/paseo-raquetas-nieve-valle-tena/"
   - t: "Visita guiada por la estación de tren de Canfranc"
     u: "https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/"
 actividadesTitulo: 'Raquetas con guía en el Pirineo'
@@ -65,7 +63,7 @@ Te dejo **siete rutas del Pirineo de Huesca**, de la más sencilla a las de nive
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/raquetas-de-nieve-pirineo/portada.webp" alt="Grupo caminando con raquetas por una ladera nevada entre abetos" loading="lazy" decoding="async" /><span class="gcard__n">07</span></div><div class="gcard__body"><h3>Valle de Pineta</h3><p class="gcard__meta"><span class="gcard__price">Fácil</span><span class="gcard__age">Varias rutas</span></p><p>A los pies de la cara norte del <strong>Monte Perdido</strong>, cerca de Bielsa. Varias rutas por el fondo del valle, con poco desnivel y aptas para familias. En el refugio de Pineta alquilan raquetas y organizan salidas guiadas.</p></div></li>
 </ol>
 
-<div class="guide__howto"><h3>🧭 Con guía</h3><p>Si es tu primera vez, lo más cómodo es ir con guía. La <a href="https://www.getyourguide.es/senegue-espana-l290115/raquetas-de-nieve-en-el-valle-de-tena-t1148839/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">salida con raquetas por el Valle de Tena de GetYourGuide</a> dura unas 3 horas, en grupos de máximo 8, con guía de media montaña y recogida incluida; eligen la ruta (Portalet, Sallent o Biescas) según la nieve. El <a href="https://www.civitatis.com/es/biescas/paseo-raquetas-nieve-valle-tena/?aid=110968" target="_blank" rel="noopener sponsored">paseo con raquetas desde Biescas de Civitatis</a> es más largo, unas 5 horas, desde unos 60 €, con raquetas, bastones y fotos (mayores de 12 años). Hoy todavía no tiene fechas: se abren cuando empieza la temporada. Para completar el día, la <a href="https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por la estación de Canfranc</a>.</p></div>
+<div class="guide__howto"><h3>🧭 Con guía</h3><p>Si es tu primera vez, lo más cómodo es ir con guía. La <a href="https://www.getyourguide.es/senegue-espana-l290115/raquetas-de-nieve-en-el-valle-de-tena-t1148839/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">salida con raquetas por el Valle de Tena de GetYourGuide</a> dura unas 3 horas, en grupos de máximo 8, con guía de media montaña y recogida incluida; eligen la ruta (Portalet, Sallent o Biescas) según la nieve. El paseo con raquetas desde Biescas de Civitatis es más largo, unas 5 horas, desde unos 60 €, con raquetas, bastones y fotos (mayores de 12 años). Hoy todavía no tiene fechas: se abren cuando empieza la temporada. Para completar el día, la <a href="https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por la estación de Canfranc</a>.</p></div>
 
 <!--actividades-->
 

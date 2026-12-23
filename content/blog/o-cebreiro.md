@@ -15,8 +15,6 @@ tags:
   - Galicia
 wide: true
 actividades:
-  - t: "Excursión a la Ribeira Sacra"
-    u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
   - t: "Free tour por Lugo"
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
 actividadesTitulo: 'Actividades en Lugo'

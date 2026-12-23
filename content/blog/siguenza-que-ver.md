@@ -32,17 +32,17 @@ actividades:
 comer:
   - n: "Nöla Restaurante"
     r: 4.7
-    o: 1351
+    o: 1388
     d: "C. Arcedianos, 20"
   - n: "El Doncel Restaurante"
     r: 4.7
-    o: 1203
+    o: 1220
   - n: "El Fogaril Gastrobar"
     r: 4.9
-    o: 320
+    o: 346
     t: "Bar"
     d: "C. de Vicente Moñux, 5"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-guadalajara-chenoaventuras.pdf
 guiaTitulo: 'Guía Guadalajara en PDF'
 ---

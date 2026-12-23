@@ -36,14 +36,14 @@ faq:
 comer:
   - n: "Ca Luisa"
     r: 4.8
-    o: 543
+    o: 560
     t: "Cafetería"
     d: "Calle Ntra. Sra. de Regla, 19"
   - n: "Restaurante Casa Isaitas"
     r: 4.7
-    o: 517
+    o: 556
     d: "C. Guise, 7"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-fuerteventura-chenoaventuras.pdf
 guiaTitulo: 'Guía Fuerteventura en PDF'
 ---

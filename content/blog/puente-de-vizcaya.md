@@ -46,19 +46,19 @@ actividades:
 comer:
   - n: "Casa Leotta - Getxo"
     r: 4.7
-    o: 935
+    o: 1015
     t: "Restaurante italiano"
     d: "Gobelaurre Kalea, 47"
   - n: "El bar de Rafa"
     r: 4.6
-    o: 1522
+    o: 1539
     t: "Bar restaurante"
     d: "Ibaigane Kalea, 17"
   - n: "Baste Taberna"
     r: 4.7
-    o: 319
+    o: 330
     d: "Kresaltzu Kalea, 1"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
 ---

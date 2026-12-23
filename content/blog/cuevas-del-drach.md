@@ -17,8 +17,6 @@ actividadesTitulo: 'Excursiones a las cuevas de Porto Cristo'
 actividades:
   - t: "Excursión a las cuevas del Drach con concierto desde el sur de Mallorca"
     u: "https://www.civitatis.com/es/palma-mallorca/excursion-cuevas-drach-medio-dia/"
-  - t: "Entradas a las Cuevas dels Hams (Porto Cristo)"
-    u: "https://www.civitatis.com/es/porto-cristo/entradas-cuevas-hams/"
 faqTitulo: "Dudas sobre las Cuevas del Drach"
 faq:
   - q: "¿Cuánto cuesta entrar a las Cuevas del Drach?"
@@ -78,7 +76,7 @@ Te cuento cuánto cuestan, los horarios, cómo es el concierto y cómo llegar �
 <div class="guide__tip"><h3>🧭 Con excursión</h3><p>Desde el sur de la isla, la <a href="https://www.civitatis.com/es/palma-mallorca/excursion-cuevas-drach-medio-dia/?aid=110968" target="_blank" rel="noopener sponsored">excursión a las cuevas del Drach con concierto</a> incluye el transporte.</p></div>
 </div>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlas al máximo</h2><ul><li><b>Compra online</b>: ahorras 1 € por entrada y puedes elegir pase hasta 30 días antes.</li><li><b>No grabes el concierto</b>: está prohibido y te lo recordarán.</li><li><b>Coge la barca</b>: es corto, pero es lo más bonito de la visita.</li><li><b>Si te sabe a poco</b>, muy cerca están las <a href="https://www.civitatis.com/es/porto-cristo/entradas-cuevas-hams/?aid=110968" target="_blank" rel="noopener sponsored">Cuevas dels Hams</a>.</li><li><b>Más Mallorca:</b> <a href="/blog/valldemossa-que-ver.html">Valldemossa</a>, <a href="/blog/sa-calobra.html">Sa Calobra</a> y la <a href="/blog/mallorca-que-ver.html">guía de Mallorca</a>.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlas al máximo</h2><ul><li><b>Compra online</b>: ahorras 1 € por entrada y puedes elegir pase hasta 30 días antes.</li><li><b>No grabes el concierto</b>: está prohibido y te lo recordarán.</li><li><b>Coge la barca</b>: es corto, pero es lo más bonito de la visita.</li><li><b>Más Mallorca:</b> <a href="/blog/valldemossa-que-ver.html">Valldemossa</a>, <a href="/blog/sa-calobra.html">Sa Calobra</a> y la <a href="/blog/mallorca-que-ver.html">guía de Mallorca</a>.</li></ul></div>
 
 <!--faq-->
 

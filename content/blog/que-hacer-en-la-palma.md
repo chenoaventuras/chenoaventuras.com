@@ -14,19 +14,19 @@ wide: true
 comer:
   - n: "Restaurante Los Olivos"
     r: 4.6
-    o: 836
+    o: 855
     t: "Restaurante especializado en comida ecléctica"
     d: "Avenida Princesa de Tinabana, 27"
   - n: "Restaurante Chipi-Chipi"
     r: 4.5
-    o: 9654
+    o: 9832
     t: "Parrilla"
     d: "Calle Juan Mayor, 42"
   - n: "Tasca Barbanera"
-    r: 4.5
-    o: 438
+    r: 4.6
+    o: 461
     d: "Av. Islas Canarias, 42"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-la-palma-chenoaventuras.pdf
 guiaTitulo: 'Guía La Palma en PDF'
 actividadesTitulo: 'Actividades cerca de La Palma'

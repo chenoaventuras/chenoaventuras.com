@@ -14,8 +14,6 @@ tags:
   - Castilla y León
 wide: true
 actividades:
-  - t: "Visita guiada por el Real Monasterio de Santa Clara"
-    u: "https://www.civitatis.com/es/tordesillas/visita-guiada-real-monasterio-santa-clara/"
   - t: "Tour de Juana la Loca por Tordesillas"
     u: "https://www.civitatis.com/es/tordesillas/tour-juana-loca-tordesillas/"
 actividadesTitulo: 'Actividades en Tordesillas'

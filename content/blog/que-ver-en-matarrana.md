@@ -19,15 +19,20 @@ actividades:
 comer:
   - n: "Gastrobar Elías"
     r: 4.7
-    o: 649
+    o: 680
     t: "Bar restaurante"
     d: "C. San Cristóbal, 11"
   - n: "Restaurante Baudilio"
     r: 4.7
-    o: 437
+    o: 450
     t: "Restaurante de alta cocina"
     d: "Av. Hispanidad, 43 (Valderrobres)"
-comerFecha: "octubre de 2026"
+  - n: "Matarraña Al Gust"
+    r: 4.5
+    o: 729
+    t: "Restaurante de cocina española"
+    d: "Av. Cortes de Aragón, 8"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-teruel-chenoaventuras.pdf
 guiaTitulo: 'Guía Teruel en PDF'
 ---

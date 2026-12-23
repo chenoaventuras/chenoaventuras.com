@@ -38,8 +38,6 @@ faq:
 actividades:
   - t: "Tossa de Mar: kayak guiado y snorkel"
     u: "https://www.getyourguide.es/tossa-de-mar-l90930/tossa-de-mar-excursion-guiada-en-kayak-y-snorkel-t475482/"
-  - t: "Visita guiada por Tossa de Mar"
-    u: "https://www.civitatis.com/es/tossa-de-mar/visita-guiada-tossa-mar/"
   - t: "Kayak y snorkel en Tossa de Mar"
     u: "https://www.civitatis.com/es/tossa-de-mar/kayak-snorkel-tossa-mar/"
   - t: "Tour en 4x4 por el Macizo de les Cadiretes desde Tossa de Mar"
@@ -47,18 +45,18 @@ actividades:
 comer:
   - n: "Brasas Portal"
     r: 4.9
-    o: 554
+    o: 561
     t: "Restaurante argentino"
     d: "Carrer del Portal, 4"
   - n: "Restaurante Tursia"
     r: 4.8
-    o: 1011
+    o: 1015
     d: "Carrer Barcelona, 9"
   - n: "Popa Tapas & Drinks"
     r: 4.7
-    o: 2653
+    o: 2675
     d: "Avinguda Sant Raimon de Penyafort, 7"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-girona-chenoaventuras.pdf
 guiaTitulo: 'Guía Girona en PDF'
 updated: 2026-12-15

@@ -37,19 +37,19 @@ guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
   - n: "Restaurante El Corral de la Abuela"
     r: 4.7
-    o: 3185
+    o: 3336
     d: "C. de la Reina, 2"
   - n: "Restaurante Postas Taperia"
     r: 4.7
-    o: 1068
+    o: 1092
     t: "Restaurante especializado en tapas"
     d: "C. de San Antonio, 116"
   - n: "Restaurante Esmeraldas"
     r: 4.6
-    o: 1831
+    o: 1902
     t: "Restaurante especializado en comida ecléctica"
     d: "C. de la Florida, nº 4"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 <div class="article__callout"><strong>🎄 ¿Vas en Navidad?</strong> Mira el programa de <a href="/blog/navidad-en-aranjuez.html">Navidad en Aranjuez 2026</a>: luces, pista de hielo, drones y Cabalgata de Reyes.</div>
 

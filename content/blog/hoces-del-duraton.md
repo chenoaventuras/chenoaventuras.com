@@ -33,8 +33,6 @@ faq:
   - q: "¿Cuánto cuesta visitar las Hoces del Duratón?"
     a: "Es gratis. Para San Frutos, ve hasta Villaseca, sigue la pista de 4 km hasta el aparcamiento y camina unos 20 minutos."
 actividades:
-  - t: "Alquiler de kayak en las Hoces del Duratón"
-    u: "https://www.civitatis.com/es/san-miguel-de-bernuy/alquiler-kayak-hoces-duraton/"
   - t: "Entradas a la catedral y el palacio episcopal de Segovia"
     u: "https://www.civitatis.com/es/segovia/entrada-catedral-palacio-episcopal/"
   - t: "Free tour por Segovia"
@@ -44,19 +42,19 @@ actividades:
 comer:
   - n: "Asador El Alcaudón"
     r: 4.7
-    o: 475
+    o: 484
     t: "Parrilla"
     d: "Calle Iglesia, 10"
   - n: "Bar Restaurante Zacarías"
-    r: 4.7
-    o: 314
+    r: 4.6
+    o: 317
     t: "Bar restaurante"
     d: "C. Barranco, 11"
   - n: "Restaurante El Rincón de las Hoces"
     r: 4.4
-    o: 341
+    o: 349
     d: "Agregado Burgomillodo, 2"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-segovia-chenoaventuras.pdf
 guiaTitulo: 'Guía Segovia en PDF'
 ---

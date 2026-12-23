@@ -41,19 +41,24 @@ actividades:
 comer:
   - n: "Pizzería la Tea de Broto"
     r: 4.7
-    o: 1929
+    o: 2000
     t: "Pizzería"
     d: "Paseo del rio, 1"
   - n: "Restaurante Casa Joaquín"
     r: 4.6
-    o: 1656
+    o: 1705
     t: "Bar restaurante"
     d: "Av. Ordesa, 10"
   - n: "Restaurante Mesón Sorrosal"
     r: 4.6
-    o: 962
+    o: 992
     d: "Av. Ordesa, 10"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante Balcón del Pirineo Aragonés"
+    r: 4.7
+    o: 1271
+    t: "Restaurante"
+    d: "C. Vita, 48"
+comerFecha: "diciembre de 2026"
 updated: 2026-10-31
 ---
 Una cascada de unos **80 metros** cayendo en dos saltos… a **5 minutos andando del pueblo**. La **Cascada del Sorrosal**, en **Broto**, es probablemente la cascada más fácil de ver de todo el Pirineo Aragonés, y una de las más espectaculares.

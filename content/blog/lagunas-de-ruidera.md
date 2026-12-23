@@ -36,9 +36,9 @@ faq:
 comer:
   - n: "Restaurante Abrasador los Batanes"
     r: 4.4
-    o: 623
+    o: 625
     d: "Ctra. Lagunas de Ruidera, km 8"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-albacete-chenoaventuras.pdf
 guiaTitulo: 'Guía Albacete en PDF'
 ---

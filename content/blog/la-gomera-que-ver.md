@@ -23,29 +23,25 @@ faq:
   - q: "¿Es Garajonay Patrimonio de la Humanidad?"
     a: "Sí, el Parque Nacional de Garajonay es Patrimonio de la Humanidad desde 1986 por su bosque de laurisilva."
 actividades:
-  - t: "Avistamiento de delfines y ballenas en el sur de La Gomera"
-    u: "https://www.civitatis.com/es/valle-gran-rey/avistamiento-cetaceos-valle-gran-rey/"
   - t: "Tour por el interior de La Gomera y Garajonay"
     u: "https://www.civitatis.com/es/san-sebastian-de-la-gomera/tour-interior-gomera/"
-  - t: "Paseo en barco por Los Órganos y el oeste de La Gomera desde Valle Gran Rey"
-    u: "https://www.civitatis.com/es/valle-gran-rey/paseo-barco-organos-oeste-gomera/"
 comer:
   - n: "Bar Restaurante Los Leones"
     r: 4.6
-    o: 655
+    o: 695
     t: "Restaurante de cocina española"
     d: "C. de Ruiz de Padrón, 114 (San Sebastián)"
   - n: "Restaurante Ambigú"
     r: 4.6
-    o: 617
+    o: 653
     t: "Restaurante de cocina española"
     d: "Plaza de las Américas, 12 (San Sebastián)"
   - n: "Larrife Restaurante"
     r: 4.8
-    o: 217
+    o: 230
     t: "Restaurante de alta cocina"
     d: "C. Lomo del Clavo, 188 (San Sebastián)"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-la-gomera-chenoaventuras.pdf
 guiaTitulo: 'Guía La Gomera en PDF'
 relacionados:

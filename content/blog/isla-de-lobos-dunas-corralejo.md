@@ -30,14 +30,14 @@ actividades:
 comer:
   - n: "Alma Brunch"
     r: 4.6
-    o: 1918
+    o: 2094
     t: "Restaurante de brunch"
     d: "Av. Ntra. Sra. del Carmen, 3"
   - n: "Restaurante Gregorio El Pescador"
     r: 4.5
-    o: 3740
+    o: 3802
     d: "Calle Iglesia, 11"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-fuerteventura-chenoaventuras.pdf
 guiaTitulo: 'Guía Fuerteventura en PDF'
 ---

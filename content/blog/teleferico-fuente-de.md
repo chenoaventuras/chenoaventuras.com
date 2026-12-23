@@ -29,16 +29,16 @@ actividades:
 comer:
   - n: "Restaurante del Hostal Remoña"
     r: 4.8
-    o: 373
+    o: 374
     t: "Restaurante cántabro"
   - n: "Vicente Campo Restaurante"
     r: 4.6
-    o: 1827
+    o: 1851
     t: "Restaurante cántabro"
   - n: "Parador de Fuente Dé"
     r: 4.4
-    o: 1993
-comerFecha: "octubre de 2026"
+    o: 2038
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-liebana-chenoaventuras.pdf
 guiaTitulo: 'Guía Picos de Europa en PDF'
 ---

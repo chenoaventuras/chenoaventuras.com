@@ -18,8 +18,6 @@ actividades:
     u: "https://www.civitatis.com/es/laguardia/tour-laguardia-visita-bodega-cata/"
   - t: "Visita a las bodegas Campillo (Laguardia)"
     u: "https://www.civitatis.com/es/laguardia/visita-bodegas-campillo/"
-  - t: "Visita a la bodega 1808 Casa Garabitero (Laguardia)"
-    u: "https://www.civitatis.com/es/laguardia/visita-bodegas-1808-casa-garabitero/"
   - t: "Visita a las bodegas Solar de Samaniego"
     u: "https://www.civitatis.com/es/laguardia/visita-bodegas-solar-samaniego/"
 actividadesTitulo: 'Bodegas y visitas cerca de Elciego'
@@ -92,7 +90,7 @@ Te cuento qué ver, cómo visitar la bodega y qué más hay cerca 👇
 <div class="guide__tip"><h3>🍷 Luberri Monje Amestoy</h3><p>Bodega familiar fundada en <strong>1995</strong>, con visita y cata de lunes a viernes.</p></div>
 <div class="guide__tip"><h3>🍷 Viña Salceda</h3><p>Fundada en Elciego en <strong>1969</strong>, junto al Ebro; desde 1998 pertenece al grupo Chivite. Consulta en su web las visitas disponibles.</p></div>
 </div>
-<p>¿No quieres conducir entre bodegas? Hay un <a href="https://www.civitatis.com/es/laguardia/tour-laguardia-visita-bodega-cata/?aid=110968" target="_blank" rel="noopener sponsored">tour por Laguardia con visita a una bodega y cata</a>, y a 10 minutos de Elciego puedes visitar las <a href="https://www.civitatis.com/es/laguardia/visita-bodegas-campillo/?aid=110968" target="_blank" rel="noopener sponsored">bodegas Campillo</a> o una <a href="https://www.civitatis.com/es/laguardia/visita-bodegas-1808-casa-garabitero/?aid=110968" target="_blank" rel="noopener sponsored">bodega subterránea en el casco de Laguardia</a>.</p>
+<p>¿No quieres conducir entre bodegas? Hay un <a href="https://www.civitatis.com/es/laguardia/tour-laguardia-visita-bodega-cata/?aid=110968" target="_blank" rel="noopener sponsored">tour por Laguardia con visita a una bodega y cata</a>, y a 10 minutos de Elciego puedes visitar las <a href="https://www.civitatis.com/es/laguardia/visita-bodegas-campillo/?aid=110968" target="_blank" rel="noopener sponsored">bodegas Campillo</a> o una bodega subterránea en el casco de Laguardia.</p>
 <p>Si quieres encadenar varias, la <strong>Ruta del Vino de Rioja Alavesa</strong> reúne bodegas, restaurantes y alojamientos de la comarca, y Laguardia y Samaniego quedan a pocos minutos.</p>
 
 <div class="guide__head"><span class="eyebrow">El pueblo</span><h2>Qué ver en el casco de Elciego</h2></div>

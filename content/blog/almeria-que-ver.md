@@ -39,8 +39,6 @@ actividades:
     u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
   - t: "Free tour por el centro histórico de Almería"
     u: "https://www.civitatis.com/es/almeria/free-tour-almeria/"
-  - t: "Excursión al MiniHollywood Oasys desde Almería"
-    u: "https://www.civitatis.com/es/almeria/excursion-mini-hollywood/"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
 ---

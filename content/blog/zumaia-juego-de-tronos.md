@@ -32,20 +32,20 @@ actividades:
     u: "https://www.civitatis.com/es/zumaia/paseo-barco-flysch-zumaia/"
 comer:
   - n: "Muina Taberna"
-    r: 4.8
-    o: 297
+    r: 4.7
+    o: 322
     t: "Bar restaurante"
     d: "Eusebio Gurrutxaga Plaza, 8"
   - n: "Restaurante XL Taberna"
     r: 4.7
-    o: 395
+    o: 410
     d: "Plaza Ondartxo, 4"
   - n: "Restaurante Idoia"
     r: 4.5
-    o: 3614
+    o: 3679
     t: "Bar restaurante"
     d: "Julio Beobide Ibilbidea, 2"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-gipuzkoa-chenoaventuras.pdf
 guiaTitulo: 'Guía Gipuzkoa en PDF'
 ---

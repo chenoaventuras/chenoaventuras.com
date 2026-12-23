@@ -19,8 +19,6 @@ actividades:
     u: "https://www.civitatis.com/es/cartagena/entrada-museo-refugio-guerra-civil/"
   - t: "Free tour por Cartagena"
     u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
-  - t: "Paseo en barco por la bahía de Cartagena"
-    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
 faqTitulo: "Dudas sobre la Batería de Castillitos"
 faq:
   - q: "¿Cómo se llega a la Batería de Castillitos?"
@@ -44,18 +42,18 @@ guiaTitulo: 'Guía Región de Murcia en PDF'
 comer:
   - n: "Ecoturismo Cabo Tiñoso"
     r: 4.7
-    o: 627
+    o: 655
     t: "Restaurante mediterráneo"
     d: "Cam. a cabo tiñoso, s/n"
   - n: "Restaurante Casa Del Nono"
-    r: 4.5
-    o: 1325
+    r: 4.4
+    o: 1335
     d: "Pasaje los Agueras, 1"
   - n: "Deskaro by Bongora"
     r: 4.4
-    o: 1775
+    o: 1779
     d: "C. Botavara, 9"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 ---
 Hay sitios que sorprenden por las vistas, otros por la historia, y luego está la **Batería de Castillitos**, en Cabo Tiñoso (Cartagena), que te da las dos cosas a la vez y encima con unos cañones que parecen sacados de una peli. Un castillo de cuento al borde de un acantilado, con el Mediterráneo a 250 metros por debajo.
 

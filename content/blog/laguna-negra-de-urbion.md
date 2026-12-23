@@ -42,10 +42,10 @@ actividades:
 comer:
   - n: "Mesón Don Pancho"
     r: 4.4
-    o: 531
+    o: 547
     t: "Parrilla"
     d: "C. Burgos, 8"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-soria-chenoaventuras.pdf
 guiaTitulo: 'Guía Soria en PDF'
 ---

@@ -28,20 +28,20 @@ faq:
 comer:
   - n: "El Negro Parrilla Restaurante"
     r: 4.7
-    o: 2663
+    o: 2796
     t: "Parrilla"
     d: "C. Sta. Bárbara, 4"
   - n: "Quel Que Quieres"
     r: 4.8
-    o: 582
+    o: 590
     t: "Restaurante italiano"
     d: "Carrer d'Alcoi, 2"
   - n: "Restaurante Almàssera de Guillem"
     r: 4.8
-    o: 431
+    o: 445
     t: "Restaurante de cocina valenciana"
     d: "Partida el Pla de Castell, 96"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
 ---

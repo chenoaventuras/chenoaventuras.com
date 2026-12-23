@@ -30,8 +30,6 @@ faq:
   - q: "¿Cuánto se tarda en ver Las Médulas?"
     a: "Medio día da para una ruta a pie y subir al Mirador de Orellán."
 actividades:
-  - t: "Visita guiada por Las Médulas"
-    u: "https://www.civitatis.com/es/las-medulas/visita-guiada-medulas/"
   - t: "Excursión a Las Médulas desde León"
     u: "https://www.civitatis.com/es/leon/excursion-medulas-ponferrada/"
   - t: "Visita guiada por el castillo de Ponferrada"
@@ -39,17 +37,17 @@ actividades:
 comer:
   - n: "O Palleiro do Pe do Forno"
     r: 4.8
-    o: 1293
+    o: 1315
   - n: "Mesón Durandarte"
     r: 4.6
-    o: 488
+    o: 506
     t: "Bar restaurante"
     d: "Calle General, 10"
   - n: "Restaurante El Lagar De Las Médulas"
     r: 4.5
-    o: 161
+    o: 164
     d: "C. Leirancos, 12"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
 updated: 2026-12-15

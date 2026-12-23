@@ -32,17 +32,17 @@ actividades:
 comer:
   - n: "Restaurante La rala"
     r: 4.6
-    o: 329
+    o: 361
     d: "C. López de Ayala, 7"
   - n: "Asador Tierra de Toros"
     r: 4.4
-    o: 272
+    o: 286
     d: "Crt Badajoz Olivenza km 28"
   - n: "Cafe Bar Santa María"
     r: 4.4
-    o: 184
+    o: 186
     t: "Bar"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-badajoz-chenoaventuras.pdf
 guiaTitulo: 'Guía Badajoz en PDF'
 ---

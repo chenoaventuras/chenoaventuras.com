@@ -45,15 +45,15 @@ faq:
 comer:
   - n: "La Riojana Restaurante & Bar"
     r: 4.4
-    o: 2137
+    o: 2158
     t: "Bar restaurante"
     d: "Urbanización Molino de San Martín, 2"
   - n: "Casa Mariuca"
     r: 4.4
-    o: 1409
+    o: 1444
     t: "Bar restaurante"
     d: "Bo. Carrejo, 11"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cantabria-occidental-chenoaventuras.pdf
 guiaTitulo: 'Guía Comillas, San Vicente y El Soplao en PDF'
 ---

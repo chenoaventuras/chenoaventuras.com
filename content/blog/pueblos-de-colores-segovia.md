@@ -13,13 +13,6 @@ tags:
   - Castilla y León
 wide: true
 actividadesTitulo: 'Actividades cerca de Pueblos de colores (Riaza, Segovia)'
-actividades:
-  - t: "Alquiler de kayak en las Hoces del Duratón"
-    u: "https://www.civitatis.com/es/san-miguel-de-bernuy/alquiler-kayak-hoces-duraton/"
-  - t: "Entradas al castillo de Pedraza con audioguía"
-    u: "https://www.civitatis.com/es/pedraza/entradas-castillo-pedraza/"
-  - t: "Free tour por Buitrago del Lozoya"
-    u: "https://www.civitatis.com/es/buitrago-lozoya/free-tour-buitrago-lozoya/"
 faqTitulo: "Dudas sobre los pueblos de colores de Segovia"
 faq:
   - q: "¿Cuáles son los pueblos de colores de Segovia?"
@@ -40,6 +33,11 @@ faq:
     a: "Riaza está a unos 120 km de Madrid, alrededor de hora y media por la A-1. Es una escapada perfecta de fin de semana."
 guia: /assets/guias/guia-segovia-chenoaventuras.pdf
 guiaTitulo: 'Guía Segovia en PDF'
+actividades:
+  - t: "Visita guiada por Buitrago del Lozoya"
+    u: "https://www.civitatis.com/es/buitrago-lozoya/visita-guiada-buitrago-lozoya/"
+  - t: "Free tour por Segovia"
+    u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
 ---
 Pueblos enteros de piedra roja, como si estuvieran hechos de barro cocido; otros oscuros como el carbón, de pizarra de arriba abajo; y otros de un amarillo pálido que se confunde con el monte. En la **sierra de Ayllón**, al nordeste de **Segovia**, cada pueblo tiene el color de la tierra sobre la que se levanta. Son los **pueblos rojos, negros y amarillos**, una de las rutas más curiosas y fotogénicas cerca de Madrid.
 

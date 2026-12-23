@@ -22,20 +22,20 @@ faq:
 comer:
   - n: "Origen Castro-Urdiales"
     r: 4.7
-    o: 572
+    o: 593
     t: "Restaurante cántabro"
     d: "C. Antonio Hurtado de Mendoza, 3"
   - n: "La Buena Vida"
     r: 4.7
-    o: 328
+    o: 426
     t: "Parrilla"
     d: "C. la Mar, 4"
   - n: "Café Bar Luna"
-    r: 4.7
-    o: 309
+    r: 4.8
+    o: 319
     t: "Parrilla"
     d: "C. Leonardo Rucabado, 2"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 actividades:
   - t: "Visita guiada por Castro Urdiales"
     u: "https://www.civitatis.com/es/castro-urdiales/visita-guiada-castro-urdiales/"

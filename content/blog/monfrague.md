@@ -34,10 +34,10 @@ actividades:
 comer:
   - n: "Al Mofrag Terraza & Restaurante"
     r: 4.5
-    o: 625
+    o: 654
     t: "Bar restaurante"
     d: "Villarreal de San Carlos, 40"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-caceres-trujillo-chenoaventuras.pdf
 guiaTitulo: 'Guía Cáceres, Trujillo y Monfragüe en PDF'
 ---

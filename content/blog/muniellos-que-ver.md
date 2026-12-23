@@ -17,8 +17,6 @@ actividadesTitulo: 'Actividades cerca de Reserva de Muniellos'
 actividades:
   - t: "Free tour por Oviedo"
     u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
-  - t: "Excursión a la Ribeira Sacra"
-    u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
   - t: "Free tour por Lugo"
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
   - t: "Excursión al Parque Natural de Somiedo"

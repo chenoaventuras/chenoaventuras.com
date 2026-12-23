@@ -40,14 +40,14 @@ faq:
 comer:
   - n: "Mesón de Frutos"
     r: 4.6
-    o: 720
+    o: 746
     d: "C. de la Iglesia, 19"
   - n: "Cafe Bar Paco"
     r: 4.5
-    o: 263
+    o: 265
     t: "Cafetería"
     d: "C. el Rio, 2"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
 ---

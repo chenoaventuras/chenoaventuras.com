@@ -29,17 +29,17 @@ faq:
 comer:
   - n: "Los Puri 1978"
     r: 4.5
-    o: 694
+    o: 713
     d: "Pl. Mayor, 15"
   - n: "Restaurante Museo Vostell"
     r: 4.4
-    o: 952
+    o: 959
     t: "Bar restaurante"
   - n: "Bar Piper"
     r: 4.8
-    o: 81
+    o: 83
     d: "C. Fajardo, 58"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-caceres-trujillo-chenoaventuras.pdf
 guiaTitulo: 'Guía Cáceres, Trujillo y Monfragüe en PDF'
 actividadesTitulo: 'Actividades cerca de Los Barruecos'

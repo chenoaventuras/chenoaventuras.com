@@ -36,19 +36,19 @@ actividades:
 comer:
   - n: "Restaurante El Pipistrel Xàtiva"
     r: 4.8
-    o: 411
+    o: 421
     t: "Restaurante italiano"
     d: "Carrer de l'Hort de l'Almunia, 3"
   - n: "El Buey Madurado"
     r: 4.8
-    o: 390
+    o: 425
     t: "Hamburguesería"
     d: "Carrer de la Reina, 41"
   - n: "Restaurante El Túnel"
     r: 4.6
-    o: 1778
+    o: 1798
     d: "C. Portal Valencia, 22"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
 ---

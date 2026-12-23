@@ -41,8 +41,6 @@ actividades:
     u: "https://www.civitatis.com/es/malaga/tour-malaga-completo/"
   - t: "Excursión al Caminito del Rey desde Málaga"
     u: "https://www.civitatis.com/es/malaga/excursion-caminito-rey/"
-  - t: "Entrada a la Cueva del Tesoro (Rincón de la Victoria)"
-    u: "https://www.civitatis.com/es/rincon-de-la-victoria/entrada-cueva-tesoro/"
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
 ---

@@ -34,20 +34,20 @@ actividades:
 comer:
   - n: "Las Ánimas del Tiempo Restaurante"
     r: 4.8
-    o: 1402
+    o: 1455
     t: "Restaurante extremeño"
     d: "Av. Alfonso Onceno, 16"
   - n: "Mesón El Zaguán"
     r: 4.6
-    o: 616
+    o: 633
     t: "Restaurante extremeño"
     d: "Av. Eusebio González, 8"
   - n: "Trattoria Polky"
     r: 4.8
-    o: 216
+    o: 231
     t: "Restaurante italiano"
     d: "C. Fray Eloy Uribe, 1"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-caceres-trujillo-chenoaventuras.pdf
 guiaTitulo: 'Guía Cáceres, Trujillo y Monfragüe en PDF'
 ---

@@ -27,8 +27,6 @@ faq:
   - q: "¿Cuándo es el Belén Viviente de Buitrago?"
     a: "En Navidad. La edición de 2026 es los días 12, 13, 19 y 20 de diciembre. Tiene casi 40 escenas dentro del recinto amurallado y más de 200 vecinos participando. Se necesita entrada: consulta horarios y disponibilidad en belenvivientebuitrago.es."
 actividades:
-  - t: "Free tour por Buitrago del Lozoya"
-    u: "https://www.civitatis.com/es/buitrago-lozoya/free-tour-buitrago-lozoya/"
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
@@ -36,19 +34,24 @@ guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
   - n: "Chulachef Burguer Gourmet"
     r: 4.9
-    o: 1007
+    o: 1076
     d: "C. Real, 44"
   - n: "Pizzcolabis"
     r: 4.7
-    o: 1203
+    o: 1230
     t: "Pizzería"
     d: "C. del Matadero, 4C"
   - n: "Taberna la villa"
     r: 4.4
-    o: 504
+    o: 515
     t: "Bar"
     d: "C. de la Villa, 19"
-comerFecha: "octubre de 2026"
+  - n: "Buitrago Grill"
+    r: 4.7
+    o: 2245
+    t: "Restaurante"
+    d: "C. del Arco, 6"
+comerFecha: "diciembre de 2026"
 updated: 2026-11-09
 ---
 A poco más de una hora de Madrid capital hay un pueblo que conserva algo que ningún otro de la comunidad puede presumir: su muralla medieval completa, casi abrazada por un río. Se llama Buitrago del Lozoya, y es de esas escapadas que no hace falta planear con meses de antelación.

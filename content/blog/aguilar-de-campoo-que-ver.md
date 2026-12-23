@@ -37,20 +37,20 @@ faq:
 comer:
   - n: "Restaurante La Carbonara"
     r: 4.8
-    o: 743
+    o: 767
     t: "Restaurante italiano"
     d: "Apertura: 13:30"
   - n: "Nune Restaurante"
     r: 4.8
-    o: 183
+    o: 209
     t: "Restaurante de cocina castellana"
     d: "Pl. España, 7, 1ª Planta"
   - n: "Restaurante El Burgalés"
     r: 4.4
-    o: 1462
+    o: 1493
     t: "Bar restaurante"
     d: "C. Matias Bo. y Mier, 23"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-palencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Palencia en PDF'
 ---

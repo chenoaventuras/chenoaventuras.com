@@ -43,19 +43,19 @@ actividades:
 comer:
   - n: "Restaurante La Chalana Del Charco"
     r: 4.6
-    o: 1764
+    o: 1832
     t: "Restaurante de fusión"
     d: "Calle Braulio de León, 2"
   - n: "KOI"
     r: 4.7
-    o: 533
+    o: 544
     t: "Restaurante especializado en fusión asiática"
     d: "Barceló Lanzarote Active Resort, Av. del Mar, 5"
   - n: "Restaurante Lilium Arrecife"
     r: 4.6
-    o: 1022
+    o: 1045
     t: "Restaurante de alta cocina"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
 ---

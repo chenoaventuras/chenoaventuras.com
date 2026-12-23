@@ -30,20 +30,25 @@ actividades:
 comer:
   - n: "Restaurante Más Que Parrilla"
     r: 4.9
-    o: 1107
+    o: 1124
     t: "Restaurante extremeño"
     d: "C. Matías Pérez Marcos, 7"
   - n: "Azacán Hervás"
     r: 4.7
-    o: 710
+    o: 736
     t: "Restaurante extremeño"
     d: "C. Asensio Neila, 1"
   - n: "Taberna La Callejilla"
     r: 4.6
-    o: 1701
+    o: 1757
     t: "Bar restaurante"
     d: "C. Rabilero, 5"
-comerFecha: "octubre de 2026"
+  - n: "Llaut Arroceria"
+    r: 5
+    o: 277
+    t: "Restaurante"
+    d: "Tr.ª de España, 7"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-norte-de-caceres-chenoaventuras.pdf
 guiaTitulo: 'Guía Norte de Cáceres en PDF'
 ---

@@ -23,14 +23,19 @@ faq:
 comer:
   - n: "La Juana"
     r: 4.8
-    o: 1028
+    o: 1067
     t: "Restaurante cántabro"
     d: "Carretera General, La Hermida"
   - n: "Posada La Cuadrona"
     r: 4.8
-    o: 814
+    o: 837
     t: "Restaurante"
-comerFecha: "octubre de 2026"
+  - n: "El Garaje"
+    r: 4.6
+    o: 446
+    t: "Restaurante cántabro"
+    d: "Pob. Linares, 39580 Linares"
+comerFecha: "diciembre de 2026"
 actividades:
   - t: "Vía ferrata en el desfiladero de La Hermida"
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/via-ferrata-desfiladero-hermida/"
@@ -40,8 +45,6 @@ actividades:
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
   - t: "Descenso de cañones en Potes"
     u: "https://www.civitatis.com/es/potes/descenso-canones-potes/"
-  - t: "Visita guiada por Potes"
-    u: "https://www.civitatis.com/es/potes/visita-guiada-potes/"
   - t: "Teleférico de Fuente Dé"
     u: "https://www.civitatis.com/es/fuente-de/entrada-teleferico-fuente-de/"
 guia: /assets/guias/guia-liebana-chenoaventuras.pdf

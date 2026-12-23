@@ -30,20 +30,25 @@ actividades:
 comer:
   - n: "Restaurante Mar de Alborán"
     r: 4.5
-    o: 637
+    o: 650
     t: "Restaurante de cocina española"
     d: "C. Gral. Prim, 24"
   - n: "L’Italia a Tavola"
     r: 4.8
-    o: 106
+    o: 139
     t: "Restaurante italiano"
     d: "C. Miguel de Cervantes, 8"
   - n: "La Juana"
-    r: 4.6
-    o: 111
+    r: 4.7
+    o: 133
     t: "Restaurante de cocina española"
     d: "C/ Carlos Ramírez de Arellano, 4"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante Don Quijote II"
+    r: 4.7
+    o: 1079
+    t: "Restaurante"
+    d: "C. Teniente Bragado, 5"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-ceuta-melilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Ceuta y Melilla en PDF'
 ---

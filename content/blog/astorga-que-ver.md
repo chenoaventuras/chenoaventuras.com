@@ -36,19 +36,19 @@ actividades:
 comer:
   - n: "Las Termas"
     r: 4.8
-    o: 3935
+    o: 4019
     t: "Restaurante de cocina castellana"
     d: "C. Santiago, 1"
   - n: "Restaurante Casa Maragata I"
     r: 4.8
-    o: 2296
+    o: 2357
     d: "C. Húsar Tiburcio, 2"
   - n: "Diferent Astorga — Restaurante"
-    r: 4.7
-    o: 1509
+    r: 4.6
+    o: 1583
     t: "Parrilla"
     d: "C. los Sitios, 7B"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
 ---

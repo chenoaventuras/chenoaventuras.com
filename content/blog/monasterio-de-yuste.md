@@ -41,15 +41,15 @@ actividades:
 comer:
   - n: "Restaurante La Fuente"
     r: 4.8
-    o: 564
+    o: 598
     t: "Restaurante especializado en comida ecléctica"
     d: "C. Chorrillo, 28"
   - n: "Bar La Cueva"
     r: 4.5
-    o: 1114
+    o: 1128
     t: "Bar restaurante"
     d: "C. Rodeo, 20"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-norte-de-caceres-chenoaventuras.pdf
 guiaTitulo: 'Guía Norte de Cáceres en PDF'
 ---

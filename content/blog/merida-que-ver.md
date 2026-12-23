@@ -34,18 +34,23 @@ actividades:
 comer:
   - n: "Restaurante Agallas Gastro & Food"
     r: 4.7
-    o: 2561
+    o: 2608
     t: "Restaurante especializado en tapas"
     d: "C. Suárez Somonte, 2"
   - n: "Restaurante El Puchero de la Nieta"
     r: 4.6
-    o: 2754
+    o: 2798
     d: "C/ José Ramón Mélida, 14"
   - n: "Restaurante Concepto"
     r: 4.9
-    o: 200
+    o: 235
     d: "Calle Sagasta, 20"
-comerFecha: "octubre de 2026"
+  - n: "Malcriao Restaurante"
+    r: 4.7
+    o: 2082
+    t: "Restaurante"
+    d: "C. Sta. Eulalia, 1"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-badajoz-chenoaventuras.pdf
 guiaTitulo: 'Guía Badajoz en PDF'
 ---

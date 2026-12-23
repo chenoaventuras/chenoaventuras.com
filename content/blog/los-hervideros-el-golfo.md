@@ -19,8 +19,6 @@ actividades:
     u: "https://www.civitatis.com/es/playa-blanca/excursion-velero-playas-papagayo/"
   - t: "Timanfaya, Jameos del Agua y Charco de los Clicos"
     u: "https://www.civitatis.com/es/arrecife/excursion-timanfaya-jameos-agua/"
-  - t: "Paseo en submarino por Puerto Calero"
-    u: "https://www.civitatis.com/es/arrecife/paseo-submarino-lanzarote/"
 faqTitulo: "Dudas sobre Los Hervideros y El Golfo"
 updated: 2026-12-15
 faq:

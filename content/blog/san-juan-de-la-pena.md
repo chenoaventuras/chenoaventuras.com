@@ -27,12 +27,12 @@ faq:
 comer:
   - n: "Espantabrujas Restaurante"
     r: 4.5
-    o: 656
+    o: 661
   - n: "Restaurante O'fogaril"
     r: 4.3
-    o: 927
+    o: 937
     d: "C. Baja, 6"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-prepirineo-huesca-chenoaventuras.pdf
 guiaTitulo: 'Guía Loarre, Alquézar y Guara en PDF'
 ---

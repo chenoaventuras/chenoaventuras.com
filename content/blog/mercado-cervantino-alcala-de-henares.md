@@ -38,17 +38,22 @@ guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
   - n: "Restaurante Fino Bar"
     r: 4.8
-    o: 3713
+    o: 3831
     d: "C. Carmen Calzado, 15"
   - n: "Restaurante La Zarza"
     r: 4.8
-    o: 2623
+    o: 2709
     d: "Pl. Rodríguez Marín, 3"
   - n: "Ebano Gastro Experience"
     r: 4.7
-    o: 3287
+    o: 3335
     d: "C. San Diego, 5"
-comerFecha: "octubre de 2026"
+  - n: "Radical Restaurante"
+    r: 4.8
+    o: 1491
+    t: "Restaurante"
+    d: "C. Mayor, 75"
+comerFecha: "diciembre de 2026"
 updated: 2026-11-02
 ---
 Una vez al año, el casco histórico de **Alcalá de Henares** viaja al siglo XVI: puestos ambientados, oficios de época, pasacalles y, como colofón, un **torneo de justas** con caballeros a caballo. Es el **Mercado Cervantino**, el mercado de época más grande de Europa según sus organizadores, y en 2026 la **Semana Cervantina** ha sido declarada **Fiesta de Interés Turístico Internacional**.

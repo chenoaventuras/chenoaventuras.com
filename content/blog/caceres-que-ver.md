@@ -32,17 +32,17 @@ actividades:
 comer:
   - n: "Restaurante alBalat"
     r: 4.7
-    o: 4803
+    o: 4912
     d: "Av. Ruta de la Plata, 4"
   - n: "Nolasco"
     r: 4.8
-    o: 882
+    o: 918
     d: "C. Adarve del Padre Rosalío, 14"
   - n: "Borona Bistró"
     r: 4.9
-    o: 479
+    o: 499
     d: "Calle Gral. Ezponda, 3"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-caceres-trujillo-chenoaventuras.pdf
 guiaTitulo: 'Guía Cáceres, Trujillo y Monfragüe en PDF'
 ---

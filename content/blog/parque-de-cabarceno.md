@@ -25,11 +25,21 @@ faq:
     a: 'Las taquillas abren de 9:30 a 18:00 de marzo a octubre (desde las 9:00 en julio y agosto). De noviembre a febrero cierran a las 17:00 entre semana. Conviene confirmarlo en la web oficial antes de ir.'
 comer:
   - n: "Restaurante los Renos"
-    r: 4.3
-    o: 2239
+    r: 4.4
+    o: 2283
     t: "Parrilla"
     d: "C. Vía, 8 (Obregón)"
-comerFecha: "octubre de 2026"
+  - n: "Restaurante La Yerbita"
+    r: 4.8
+    o: 2139
+    t: "Restaurante"
+    d: "C. el Dueso, 3"
+  - n: "Taberna La Mina Obregón"
+    r: 4.7
+    o: 995
+    t: "Restaurante cántabro"
+    d: "Bo. el Pino, 47"
+comerFecha: "diciembre de 2026"
 actividades:
   - t: "Entrada al Parque de la Naturaleza de Cabárceno"
     u: "https://www.getyourguide.es/santander-l95/obregon-ticket-de-entrada-al-parque-de-la-naturaleza-de-cabarceno-t485562/"

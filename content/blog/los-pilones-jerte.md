@@ -31,19 +31,24 @@ actividades:
 comer:
   - n: "El Siglo – Restaurante"
     r: 4.5
-    o: 761
+    o: 776
     t: "Restaurante de cocina española"
     d: "C. Gargantilla, 10"
   - n: "Bar Libelula"
     r: 4.7
-    o: 147
+    o: 150
     t: "Bar"
     d: "Ctra. de Plasencia, 8"
   - n: "La Cabaña del Jerte"
     r: 4.4
-    o: 2159
+    o: 2164
     d: "Av. Ramón y Cajal, 17"
-comerFecha: "octubre de 2026"
+  - n: "La Ermita"
+    r: 4.7
+    o: 1600
+    t: "Restaurante"
+    d: "Paraje Vadillo, 3"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-norte-de-caceres-chenoaventuras.pdf
 guiaTitulo: 'Guía Norte de Cáceres en PDF'
 ---

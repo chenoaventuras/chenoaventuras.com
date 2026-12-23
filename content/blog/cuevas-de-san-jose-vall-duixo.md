@@ -38,19 +38,19 @@ actividades:
 comer:
   - n: "Restaurante Monpiedra - San Isidro"
     r: 4.8
-    o: 14651
+    o: 14982
     t: "Restaurante de cocina valenciana"
     d: "Avinguda Cor de Jesús, 3"
   - n: "Restaurante El Guano"
     r: 4.7
-    o: 1201
+    o: 1209
     d: "Avinguda Jaume I, 59"
   - n: "Restaurante La Bodina"
     r: 4.7
-    o: 392
+    o: 396
     t: "Parrilla"
     d: "Plaça del Mercat, 4"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-castellon-chenoaventuras.pdf
 guiaTitulo: 'Guía Castellón en PDF'
 ---

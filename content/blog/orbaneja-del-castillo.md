@@ -20,8 +20,6 @@ actividades:
     u: "https://www.civitatis.com/es/burgos/visita-guiada-catedral-burgos/"
   - t: "Free tour por Burgos"
     u: "https://www.civitatis.com/es/burgos/free-tour-burgos/"
-  - t: "Visita guiada por el Monasterio de las Huelgas"
-    u: "https://www.civitatis.com/es/burgos/visita-guiada-monasterio-huelgas/"
 actividadesTitulo: 'Actividades en Burgos'
 faq:
   - q: "¿De dónde sale la cascada de Orbaneja del Castillo?"
@@ -46,19 +44,19 @@ faq:
     a: "A algo más de una hora en coche. Está en el norte de la provincia, casi en el límite con Cantabria."
 comer:
   - n: "Bar Mesón Valdelateja"
-    r: 4.8
-    o: 2604
+    r: 4.3
+    o: 379
     d: "Calle Maestro Santidrian, 15"
   - n: "Taberna Terraza El Risco"
-    r: 4.5
-    o: 844
+    r: 4.4
+    o: 854
     t: "Taberna"
   - n: "Restaurante La Puebla"
     r: 4.5
-    o: 227
+    o: 233
     t: "Bar restaurante"
     d: "C. de la Iglesia, 37"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
 updated: 2026-12-15

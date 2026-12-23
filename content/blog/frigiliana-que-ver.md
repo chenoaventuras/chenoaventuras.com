@@ -24,24 +24,27 @@ faq:
     a: "A una hora en coche. Desde Nerja son solo 6 km."
 comer:
   - n: "La Taberna del Sacristán"
-    r: 4.6
-    o: 2448
+    r: 4.5
+    o: 2489
     d: "Pl. de la Iglesia, 3"
   - n: "El Boquetillo Street Food Bar"
     r: 4.6
-    o: 802
+    o: 817
     d: "C. San Sebastián, 8"
   - n: "Rest. Puerto Blanquillo Frigiliana"
     r: 4.6
-    o: 667
+    o: 685
     d: "Av. de Andalucía, 45"
-comerFecha: "octubre de 2026"
+  - n: "El Punto de encuentro"
+    r: 4.7
+    o: 997
+    t: "Bar restaurante"
+    d: "C. Real, 42a"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
 actividadesTitulo: 'Actividades cerca de Frigiliana'
 actividades:
-  - t: "Entrada a la Cueva del Tesoro"
-    u: "https://www.civitatis.com/es/rincon-de-la-victoria/entrada-cueva-tesoro/"
   - t: "Free tour por Málaga"
     u: "https://www.civitatis.com/es/malaga/free-tour-malaga/"
   - t: "Excursión a Nerja y Frigiliana desde Málaga"

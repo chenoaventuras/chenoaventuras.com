@@ -36,9 +36,9 @@ faq:
 comer:
   - n: "Chalet Pedro Iraty"
     r: 4.5
-    o: 455
+    o: 459
     t: "Restaurante vasco"
-comerFecha: "octubre de 2026"
+comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-navarra-chenoaventuras.pdf
 guiaTitulo: 'Guía Navarra en PDF'
 ---
