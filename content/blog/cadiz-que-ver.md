@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/cadiz/paseo-catamaran-bahia-cadiz/"
   - t: "Tour de tapas por Cádiz"
     u: "https://www.civitatis.com/es/cadiz/tour-tapas-cadiz/"
+  - t: "Excursión por los pueblos blancos de Cádiz"
+    u: "https://www.civitatis.com/es/cadiz/excursion-pueblos-blancos/"
 faqTitulo: "Dudas sobre Cádiz"
 faq:
   - q: "¿Qué ver en Cádiz en un día?"

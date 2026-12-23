@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/barcelona/abadia-montserrat/"
   - t: "Free tour por Barcelona, tour a pie gratuito"
     u: "https://www.civitatis.com/es/barcelona/free-tour-barcelona/"
+  - t: "Excursión a Montserrat, Gerona y Costa Brava"
+    u: "https://www.civitatis.com/es/barcelona/montserrat-gerona-costa-brava/"
 faq:
   - q: "¿Cuándo se fundó el monasterio de Montserrat?"
     a: "En 1025, por impulso del abad Oliba."

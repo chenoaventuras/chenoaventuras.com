@@ -27,6 +27,10 @@ actividades:
     u: "https://www.civitatis.com/es/corralejo/ferry-isla-lobos/"
   - t: "Ferry a la isla de Lobos + snorkel"
     u: "https://www.civitatis.com/es/corralejo/excursion-isla-lobos/"
+  - t: "Excursión en catamarán a la isla de Lobos"
+    u: "https://www.civitatis.com/es/corralejo/excursion-catamaran-isla-lobos/"
+  - t: "Senderismo por la isla de Lobos"
+    u: "https://www.civitatis.com/es/corralejo/senderismo-isla-lobos/"
 comer:
   - n: "Alma Brunch"
     r: 4.6

@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/san-sebastian/tour-costa-guipuzcoa/"
   - t: "Excursión a San Sebastián, Hondarribia y Getaria desde Bilbao"
     u: "https://www.civitatis.com/es/bilbao/excursion-san-sebastian/"
+  - t: "Excursión a una sidrería vasca"
+    u: "https://www.civitatis.com/es/san-sebastian/excursion-sidreria-guipuzcoana/"
 actividadesTitulo: 'Actividades en la costa de Gipuzkoa'
 faqTitulo: "Dudas sobre Getaria"
 faq:

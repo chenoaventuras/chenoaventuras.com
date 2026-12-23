@@ -43,6 +43,10 @@ actividades:
     u: "https://www.civitatis.com/es/barcelona/visita-guiada-sagrada-familia/"
   - t: "Tour por la Sagrada Familia con subida a las torres"
     u: "https://www.civitatis.com/es/barcelona/visita-sagrada-familia-torres/"
+  - t: "Tour por la Sagrada Familia y el Parque Güell"
+    u: "https://www.civitatis.com/es/barcelona/visita-parque-guell-sagrada-familia/"
+  - t: "Entrada a La Pedrera sin colas"
+    u: "https://www.civitatis.com/es/barcelona/entrada-la-pedrera/"
 comer:
   - n: "Micu Maku"
     r: 4.7

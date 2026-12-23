@@ -22,6 +22,10 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/ruta-subterranea-toledo/"
   - t: "Entrada a Puy du Fou España + El Sueño de Toledo"
     u: "https://www.civitatis.com/es/toledo/entrada-puy-fou-sueno-toledo/"
+  - t: "Tirolina de Toledo"
+    u: "https://www.civitatis.com/es/toledo/tirolina-toledo/"
+  - t: "Entrada a Puy du Fou España"
+    u: "https://www.civitatis.com/es/toledo/entrada-puy-du-fou/"
 faqTitulo: "Dudas sobre Toledo"
 faq:
   - q: "¿Qué ver en Toledo en un día?"

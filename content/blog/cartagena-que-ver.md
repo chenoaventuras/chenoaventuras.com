@@ -20,6 +20,10 @@ actividades:
     u: "https://www.civitatis.com/es/cartagena/entrada-muralla-museo-foro-teatro-romano/"
   - t: "Entrada al Museo Refugio de la Guerra Civil"
     u: "https://www.civitatis.com/es/cartagena/entrada-museo-refugio-guerra-civil/"
+  - t: "Entrada al Museo del Teatro Romano"
+    u: "https://www.civitatis.com/es/cartagena/entrada-museo-teatro-romano/"
+  - t: "Paseo en barco por la bahía de Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
 faqTitulo: "Dudas sobre Cartagena"
 faq:
   - q: "¿Quién fundó Cartagena?"

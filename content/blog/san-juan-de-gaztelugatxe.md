@@ -38,6 +38,10 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/entradas-museo-guggenheim/"
   - t: "Free tour por Bilbao"
     u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/"
+  - t: "Excursión a Gaztelugatxe, Guernica y Mundaka"
+    u: "https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe-mundaka/"
+  - t: "Excursión a Gaztelugatxe y Guernica desde San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/excursion-san-juan-gaztelugatxe-guernica/"
 comer:
   - n: "La Cantine Bakio"
     r: 4.8

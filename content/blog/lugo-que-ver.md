@@ -18,6 +18,12 @@ actividades:
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
   - t: "Excursión al Castro de Viladonga desde Lugo"
     u: "https://www.civitatis.com/es/lugo/excursion-castro-viladonga/"
+  - t: "Visita guiada por Lugo"
+    u: "https://www.civitatis.com/es/lugo/visita-guiada-lugo/"
+  - t: "Excursión a la playa de Las Catedrales"
+    u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
+  - t: "Excursión a la Ribeira Sacra"
+    u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
 faqTitulo: "Dudas sobre Lugo"
 faq:
   - q: "¿Cuándo se construyó la muralla de Lugo?"
