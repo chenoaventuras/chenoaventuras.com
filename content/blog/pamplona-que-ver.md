@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/pamplona/tour-sanfermines/"
   - t: "Excursión a la Selva de Irati y Ochagavía"
     u: "https://www.civitatis.com/es/pamplona/excursion-selva-irati-ochagavia/"
+  - t: "Excursión al valle del Baztán"
+    u: "https://www.civitatis.com/es/pamplona/excursion-valle-baztan/"
 faqTitulo: "Dudas sobre Pamplona"
 faq:
   - q: "¿Cuándo son los Sanfermines?"

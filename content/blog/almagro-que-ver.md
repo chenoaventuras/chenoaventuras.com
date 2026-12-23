@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/almagro/tour-almagro-completo/"
   - t: "Cata de aceite de oliva en Almagro"
     u: "https://www.civitatis.com/es/almagro/cata-aceite-oliva/"
+  - t: "Tour del Quijote en Ciudad Real"
+    u: "https://www.civitatis.com/es/ciudad-real/tour-quijote-ciudad-real/"
 actividadesTitulo: 'Actividades en Almagro'
 faqTitulo: "Dudas sobre Almagro"
 updated: 2026-11-23

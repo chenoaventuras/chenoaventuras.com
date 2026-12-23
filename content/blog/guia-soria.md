@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/soria/tour-soria-completo/"
   - t: "Free tour por Soria"
     u: "https://www.civitatis.com/es/soria/free-tour-soria/"
+  - t: "Free tour por el río Duero"
+    u: "https://www.civitatis.com/es/soria/free-tour-rio-duero/"
 guia: /assets/guias/guia-soria-chenoaventuras.pdf
 guiaTitulo: 'Guía Soria completa en PDF'
 faqTitulo: "Dudas sobre Soria"

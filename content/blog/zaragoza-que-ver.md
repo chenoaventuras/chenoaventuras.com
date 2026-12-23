@@ -19,6 +19,14 @@ actividades:
     u: "https://www.civitatis.com/es/zaragoza/catedral-basilica-pilar/"
   - t: "Excursión a Ordesa y Monte Perdido desde Zaragoza"
     u: "https://www.civitatis.com/es/zaragoza/excursion-ordesa-monte-perdido/"
+  - t: "Visita guiada a la basílica del Pilar"
+    u: "https://www.civitatis.com/es/zaragoza/visita-guiada-basilica-pilar/"
+  - t: "Tour de tapas por Zaragoza"
+    u: "https://www.civitatis.com/es/zaragoza/tour-tapas-zaragoza/"
+  - t: "Visita guiada al palacio de la Aljafería"
+    u: "https://www.civitatis.com/es/zaragoza/visita-guiada-palacio-aljaferia/"
+  - t: "Free tour de misterios y leyendas de Zaragoza"
+    u: "https://www.civitatis.com/es/zaragoza/free-tour-misterios-leyendas-zaragoza/"
 actividadesTitulo: 'Actividades en Zaragoza'
 faqTitulo: "Dudas sobre Zaragoza"
 faq:

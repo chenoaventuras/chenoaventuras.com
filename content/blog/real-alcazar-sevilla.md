@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/visita-guiada-alcazar/"
   - t: "Visita guiada por la catedral de Sevilla"
     u: "https://www.civitatis.com/es/sevilla/visita-guiada-catedral-sevilla/"
+  - t: "Free tour por Triana"
+    u: "https://www.civitatis.com/es/sevilla/free-tour-triana/"
 faqTitulo: "Dudas sobre el Real Alcázar de Sevilla"
 updated: 2026-11-23
 faq:

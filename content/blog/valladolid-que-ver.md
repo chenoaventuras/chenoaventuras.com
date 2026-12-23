@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/paso-barco-leyenda-pisuerga/"
   - t: "Visita guiada por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
+  - t: "Tour de tapas por Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/tour-tapas-valladolid/"
 faqTitulo: "Dudas sobre Valladolid"
 faq:
   - q: "¿Qué ver en Valladolid en un día?"

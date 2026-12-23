@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/pontevedra/tour-pontevedra-luces-navidad-vigo/"
   - t: "Tour gastronómico por Pontevedra"
     u: "https://www.civitatis.com/es/pontevedra/tour-gastronomico-pontevedra/"
+  - t: "Barco a las islas Ons"
+    u: "https://www.civitatis.com/es/pontevedra/barco-isla-ons/"
 faqTitulo: "Dudas sobre Pontevedra"
 faq:
   - q: "¿Por qué Pontevedra es famosa por no tener coches?"

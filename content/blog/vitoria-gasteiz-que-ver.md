@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/vitoria/visita-guiada-catedral-vitoria/"
   - t: "Tour por Vitoria con degustación de pinchos"
     u: "https://www.civitatis.com/es/vitoria/tour-pinchos-vitoria/"
+  - t: "Cata de vinos en Eguren Ugarte"
+    u: "https://www.civitatis.com/es/vitoria/cata-vinos-eguren-ugarte/"
 faqTitulo: "Dudas sobre Vitoria-Gasteiz"
 faq:
   - q: "¿Quién fundó Vitoria?"

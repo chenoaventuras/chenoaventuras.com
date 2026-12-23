@@ -39,6 +39,10 @@ actividades:
     u: "https://www.civitatis.com/es/granada/free-tour-albaicin/"
   - t: "Free tour de los misterios y leyendas de Granada"
     u: "https://www.civitatis.com/es/granada/free-tour-misterios-leyendas-granada/"
+  - t: "Espectáculo flamenco en una cueva"
+    u: "https://www.civitatis.com/es/granada/espectaculo-flamenco-cueva-rocio/"
+  - t: "Excursión a la Alpujarra"
+    u: "https://www.civitatis.com/es/granada/excursion-alpujarra/"
 guia: /assets/guias/guia-granada-chenoaventuras.pdf
 guiaTitulo: 'Guía Granada en PDF'
 ---

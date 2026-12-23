@@ -65,6 +65,10 @@ actividades:
     u: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/"
   - t: "Free tour por Santander"
     u: "https://www.civitatis.com/es/santander/free-tour-santander/"
+  - t: "Excursión a Altamira y Santillana del Mar"
+    u: "https://www.civitatis.com/es/santander/excursion-altamira-santillana-del-mar/"
+  - t: "Excursión a los Picos de Europa"
+    u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 ---

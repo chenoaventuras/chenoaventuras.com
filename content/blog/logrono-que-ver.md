@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/logrono/visita-bodegas-campo-viejo/"
   - t: "Excursión a Laguardia + visita a una bodega con cata"
     u: "https://www.civitatis.com/es/logrono/excursion-laguardia-visita-bodega-cata/"
+  - t: "Tour por las Bodegas Franco-Españolas"
+    u: "https://www.civitatis.com/es/logrono/tour-bodegas-franco-espanolas/"
 faqTitulo: "Dudas sobre Logroño"
 faq:
   - q: "¿Qué fue lo primero que hizo Logroño famoso?"

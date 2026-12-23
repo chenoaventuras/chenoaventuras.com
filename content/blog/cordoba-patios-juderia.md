@@ -33,6 +33,16 @@ faq:
 actividades:
   - t: "Free tour por Córdoba"
     u: "https://www.civitatis.com/es/cordoba/free-tour-cordoba/"
+  - t: "Visita guiada por los patios de Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/visita-guiada-patios-cordoba/"
+  - t: "Visita a los patios del Palacio de Viana"
+    u: "https://www.civitatis.com/es/cordoba/visita-patios-palacio-viana/"
+  - t: "Espectáculo flamenco en la Judería"
+    u: "https://www.civitatis.com/es/cordoba/espectaculo-flamenco-patio-juderia/"
+  - t: "Entradas a la Mezquita de Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/entradas-mezquita-cordoba/"
+  - t: "Visita guiada a la Mezquita y la Judería"
+    u: "https://www.civitatis.com/es/cordoba/visita-guiada-mezquita-juderia/"
 guia: /assets/guias/guia-cordoba-chenoaventuras.pdf
 guiaTitulo: 'Guía Córdoba en PDF'
 ---

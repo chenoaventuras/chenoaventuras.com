@@ -33,6 +33,12 @@ faq:
 actividades:
   - t: "Free tour de los misterios y leyendas de Ceuta"
     u: "https://www.civitatis.com/es/ceuta/free-tour-misterios-leyendas-ceuta/"
+  - t: "Free tour por Ceuta"
+    u: "https://www.civitatis.com/es/ceuta/free-tour-ceuta/"
+  - t: "Paseo en barco por Ceuta"
+    u: "https://www.civitatis.com/es/ceuta/paseo-barco-ceuta/"
+  - t: "Alquiler de kayak en Ceuta"
+    u: "https://www.civitatis.com/es/ceuta/alquiler-kayak-ceuta/"
 guia: /assets/guias/guia-ceuta-melilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Ceuta y Melilla en PDF'
 ---

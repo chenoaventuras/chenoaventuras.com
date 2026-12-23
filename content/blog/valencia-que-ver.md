@@ -39,6 +39,10 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/entrada-oceanografic/"
   - t: "Free tour de los misterios y leyendas de Valencia"
     u: "https://www.civitatis.com/es/valencia/tour-misterios-leyendas-valencia/"
+  - t: "Entrada a la Ciudad de las Artes y las Ciencias"
+    u: "https://www.civitatis.com/es/valencia/entrada-ciudad-artes-ciencias/"
+  - t: "Excursión a la Albufera"
+    u: "https://www.civitatis.com/es/valencia/excursion-albufera/"
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
 ---
