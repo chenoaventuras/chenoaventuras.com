@@ -22,6 +22,10 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
   - t: "Tour de tapas por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/tour-tapas-valladolid/"
+  - t: "Tour de criptas y ruinas de Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/tour-criptas-valladolid/"
+  - t: "Visita a la torre de la catedral"
+    u: "https://www.civitatis.com/es/valladolid/visita-torre-catedral-valladolid/"
 faqTitulo: "Dudas sobre Valladolid"
 faq:
   - q: "¿Qué ver en Valladolid en un día?"

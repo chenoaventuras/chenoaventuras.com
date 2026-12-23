@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/logrono/excursion-laguardia-visita-bodega-cata/"
   - t: "Tour por las Bodegas Franco-Españolas"
     u: "https://www.civitatis.com/es/logrono/tour-bodegas-franco-espanolas/"
+  - t: "Free tour de las brujas de Logroño"
+    u: "https://www.civitatis.com/es/logrono/free-tour-brujas-logrono/"
 faqTitulo: "Dudas sobre Logroño"
 faq:
   - q: "¿Qué fue lo primero que hizo Logroño famoso?"

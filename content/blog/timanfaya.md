@@ -38,6 +38,8 @@ actividades:
     u: "https://www.civitatis.com/es/yaiza/visita-guiada-salinas-janubio/"
   - t: "Tour por lo mejor de Lanzarote con entradas"
     u: "https://www.civitatis.com/es/arrecife/tour-lanzarote-completo/"
+  - t: "Excursión al Parque Nacional de Timanfaya"
+    u: "https://www.civitatis.com/es/arrecife/excursion-expres-sur-lanzarote/"
 comer:
   - n: "Restaurante Majo Picón"
     r: 4.8

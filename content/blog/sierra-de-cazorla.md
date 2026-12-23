@@ -44,6 +44,8 @@ actividades:
     u: "https://www.civitatis.com/es/cazorla/tour-cazorla-monumental/"
   - t: "Visita a un olivar y una almazara con cata de aceites"
     u: "https://www.civitatis.com/es/cazorla/visita-olivar-almazara-cata-aceites/"
+  - t: "Cata de aceite de oliva en Cazorla"
+    u: "https://www.civitatis.com/es/cazorla/cata-aceite-oliva/"
 guia: /assets/guias/guia-jaen-chenoaventuras.pdf
 guiaTitulo: 'Guía Jaén en PDF'
 ---

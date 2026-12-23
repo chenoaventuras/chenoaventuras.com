@@ -39,6 +39,8 @@ actividades:
     u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
   - t: "Free tour por el centro histórico de Almería"
     u: "https://www.civitatis.com/es/almeria/free-tour-almeria/"
+  - t: "Espeleología en las Cuevas de Sorbas"
+    u: "https://www.civitatis.com/es/almeria/espeleologia-cuevas-sorbas/"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
 ---

@@ -30,6 +30,8 @@ faq:
 actividades:
   - t: "Excursión a Masca y Los Gigantes con avistamiento de ballenas y delfines"
     u: "https://www.civitatis.com/es/costa-adeje/excursion-masca-gigantes/"
+  - t: "Excursión a Candelaria, La Orotava, Garachico y Masca"
+    u: "https://www.civitatis.com/es/costa-adeje/tour-tenerife/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

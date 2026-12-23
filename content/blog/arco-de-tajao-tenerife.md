@@ -20,6 +20,10 @@ actividades:
     u: "https://www.getyourguide.es/tenerife-l350/volcan-del-teide-tour-de-medio-dia-y-billete-de-teleferico-t351351/"
   - t: "Teleférico del Teide + senderismo al pico"
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/entrada-teleferico-teide-senderismo-pico/"
+  - t: "Paseo en goleta con avistamiento de cetáceos"
+    u: "https://www.civitatis.com/es/costa-adeje/paseo-goleta-avistamiento-cetaceos/"
+  - t: "Excursión al Teide con teleférico"
+    u: "https://www.civitatis.com/es/costa-adeje/excursion-teide-entrada-teleferico-sur/"
 faqTitulo: "Dudas sobre el Arco de Tajao"
 faq:
   - q: "¿Dónde está el Arco de Tajao?"

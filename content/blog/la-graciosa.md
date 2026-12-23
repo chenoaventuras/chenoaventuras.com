@@ -29,6 +29,8 @@ actividades:
     u: "https://www.civitatis.com/es/orzola/excursion-isla-graciosa/"
   - t: "Alquiler de bicicleta en La Graciosa"
     u: "https://www.civitatis.com/es/la-graciosa/alquiler-bicicleta-la-graciosa/"
+  - t: "Excursión a La Graciosa + paseo en velero"
+    u: "https://www.civitatis.com/es/arrecife/excursion-isla-graciosa/"
 comer:
   - n: "Rosa´s la lía"
     r: 4.7

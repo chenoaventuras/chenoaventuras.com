@@ -35,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/maspalomas/excursion-puerto-mogan/"
   - t: "Excursión por las cumbres de Gran Canaria"
     u: "https://www.civitatis.com/es/maspalomas/excursion-cumbres-gran-canaria/"
+  - t: "Tour de Gran Canaria al completo"
+    u: "https://www.civitatis.com/es/maspalomas/tour-gran-canaria/"
 comer:
   - n: "Restaurante Parque Romántico"
     r: 4.8

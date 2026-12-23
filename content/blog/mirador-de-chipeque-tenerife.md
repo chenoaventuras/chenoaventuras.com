@@ -31,6 +31,10 @@ faq:
 actividades:
   - t: "Observación de estrellas en el Teide"
     u: "https://www.civitatis.com/es/las-canadas-del-teide/observacion-estrellas-teide-planetario/"
+  - t: "Excursión al Teide con teleférico desde el sur"
+    u: "https://www.civitatis.com/es/costa-adeje/excursion-teide-entrada-teleferico-sur/"
+  - t: "Paseo en goleta con avistamiento de cetáceos"
+    u: "https://www.civitatis.com/es/costa-adeje/paseo-goleta-avistamiento-cetaceos/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

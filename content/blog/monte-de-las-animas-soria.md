@@ -26,6 +26,10 @@ actividades:
     u: "https://www.civitatis.com/es/soria/tour-misterios-leyendas/"
   - t: "Tour de Soria al completo con entradas"
     u: "https://www.civitatis.com/es/soria/tour-soria-completo/"
+  - t: "Free tour de misterios y leyendas de Soria"
+    u: "https://www.civitatis.com/es/soria/free-tour-misterios-leyendas-soria/"
+  - t: "Free tour por Soria"
+    u: "https://www.civitatis.com/es/soria/free-tour-soria/"
 guia: /assets/guias/guia-soria-chenoaventuras.pdf
 guiaTitulo: 'Guía Soria en PDF'
 ---

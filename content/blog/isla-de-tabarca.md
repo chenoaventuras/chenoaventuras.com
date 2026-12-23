@@ -36,6 +36,14 @@ actividadesTitulo: 'Excursiones y snorkel en Tabarca'
 actividades:
   - t: "Ferry a la isla de Tabarca desde Alicante"
     u: "https://www.civitatis.com/es/alicante/ferry-isla-tabarca/"
+  - t: "Excursión a Tabarca en barco + snorkel"
+    u: "https://www.civitatis.com/es/santa-pola/excursion-tabarca-snorkel/"
+  - t: "Tabarca en barco con visión submarina"
+    u: "https://www.civitatis.com/es/santa-pola/tabarca-barco-vision-submarina/"
+  - t: "Excursión a Tabarca y el palmeral de Elche"
+    u: "https://www.civitatis.com/es/alicante/excursion-isla-tabarca-palmeral-elche/"
+  - t: "Paseo en velero por Alicante"
+    u: "https://www.civitatis.com/es/alicante/paseo-velero-alicante/"
 comer:
   - n: "Restaurante La Muralla"
     r: 4.3

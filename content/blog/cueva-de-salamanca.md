@@ -28,6 +28,8 @@ faq:
 actividades:
   - t: "Free tour de las leyendas de Salamanca"
     u: "https://www.civitatis.com/es/salamanca/free-tour-misterios-leyendas/"
+  - t: "Tour nocturno por Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/tour-nocturno-salamanca/"
 comer:
   - n: "Restaurante Isidro"
     r: 4.7

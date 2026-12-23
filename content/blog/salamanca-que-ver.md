@@ -37,6 +37,8 @@ actividades:
     u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
   - t: "Visita guiada por la catedral de Salamanca"
     u: "https://www.civitatis.com/es/salamanca/visita-guiada-catedral-salamanca/"
+  - t: "Entrada al Palacio de Monterrey"
+    u: "https://www.civitatis.com/es/salamanca/entrada-palacio-monterrey/"
 guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
 guiaTitulo: 'Guía Salamanca en PDF'
 ---

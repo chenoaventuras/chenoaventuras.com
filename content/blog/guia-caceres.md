@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/caceres/tour-misterios-leyendas-caceres/"
   - t: "Tour histórico por Monfragüe"
     u: "https://www.civitatis.com/es/torrejon-el-rubio/tour-historico-monfrague/"
+  - t: "Excursión a Monfragüe, Plasencia y Yuste"
+    u: "https://www.civitatis.com/es/caceres/excursion-monfrague-plasencia-yuste/"
+  - t: "Excursión al Valle del Jerte"
+    u: "https://www.civitatis.com/es/caceres/excursion-valle-jerte/"
 guia: /assets/guias/guia-caceres-chenoaventuras.pdf
 guiaTitulo: 'Guía Cáceres completa en PDF'
 faqTitulo: "Dudas sobre la guía"

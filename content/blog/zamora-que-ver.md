@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/zamora/free-tour-zamora/"
   - t: "Tour por la Zamora medieval"
     u: "https://www.civitatis.com/es/zamora/tour-zamora-medieval/"
+  - t: "Tour por la Zamora modernista"
+    u: "https://www.civitatis.com/es/zamora/tour-zamora-modernista/"
 faqTitulo: "Dudas sobre Zamora"
 faq:
   - q: "¿Qué ver en Zamora en un día?"

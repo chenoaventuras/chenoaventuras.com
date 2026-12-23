@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/teruel/visita-guiada-teruel/"
   - t: "Tour nocturno por Teruel"
     u: "https://www.civitatis.com/es/teruel/tour-nocturno-teruel/"
+  - t: "Tour de misterios y leyendas de Teruel"
+    u: "https://www.civitatis.com/es/teruel/tour-misterios-leyendas-teruel/"
 actividadesTitulo: 'Entradas y actividades en Teruel'
 faqTitulo: "Dudas sobre Dinópolis"
 faq:

@@ -29,6 +29,12 @@ actividades:
     u: "https://www.civitatis.com/es/caceres/tour-misterios-leyendas-caceres/"
   - t: "Tour en 4x4 por la dehesa de Cáceres"
     u: "https://www.civitatis.com/es/caceres/tour-dehesa-caceres/"
+  - t: "Tour de Cáceres al completo con entradas"
+    u: "https://www.civitatis.com/es/caceres/tour-caceres-completo/"
+  - t: "Excursión a Mérida"
+    u: "https://www.civitatis.com/es/caceres/excursion-merida/"
+  - t: "Excursión a Guadalupe y Trujillo"
+    u: "https://www.civitatis.com/es/caceres/excursion-guadalupe-trujillo/"
 comer:
   - n: "Restaurante alBalat"
     r: 4.7
