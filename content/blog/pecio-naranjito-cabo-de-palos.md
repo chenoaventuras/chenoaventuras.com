@@ -28,6 +28,10 @@ actividades:
     u: "https://www.civitatis.com/es/cabo-de-palos/free-tour-cabo-palos/"
   - t: "Kayak y snorkel en Cabo de Palos"
     u: "https://www.civitatis.com/es/cabo-de-palos/kayak-snorkel-cabo-palos/"
+  - t: "Paseo en barco por la bahía de Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
+  - t: "Free tour por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
 guiaTitulo: 'Guía Región de Murcia en PDF'
 ---

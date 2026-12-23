@@ -31,6 +31,10 @@ actividades:
     u: "https://www.civitatis.com/es/cabo-de-palos/free-tour-cabo-palos/"
   - t: "Kayak y snorkel en Cabo de Palos"
     u: "https://www.civitatis.com/es/cabo-de-palos/kayak-snorkel-cabo-palos/"
+  - t: "Paseo en barco por la bahía de Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
+  - t: "Paseo en catamarán por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/paseo-catamaran-cartagena/"
 ---
 Buceando por [Cabo de Palos](/blog/snorkel-cabo-de-palos.html) es fácil cruzarte con una medusa que parece sacada de una sartén: centro amarillo brillante rodeado de un cuerpo blanquecino, flotando tranquila cerca de la superficie. No es casualidad que la conozcan como medusa huevo frito. Y aunque la primera vez que la ves de cerca impone (puede rozar los 40 centímetros), es de las medusas más tranquilas que te vas a encontrar en el Mediterráneo.
 

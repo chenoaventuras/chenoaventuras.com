@@ -20,6 +20,10 @@ actividades:
     u: "https://www.civitatis.com/es/penafiel/visita-bodega-convento-oreja/"
   - t: "Cata de vino, queso y aceite en la Bodega Matarromera"
     u: "https://www.civitatis.com/es/valbuena-duero/cata-vino-queso-aceite-bodega-matarromera/"
+  - t: "Visita guiada por Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
+  - t: "Free tour por Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
 faqTitulo: "Dudas sobre Peñafiel"
 faq:
   - q: "¿Cuánto cuesta entrar al castillo de Peñafiel?"

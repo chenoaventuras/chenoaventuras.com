@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/avila/free-tour-avila/"
   - t: "Visita guiada por Ávila y su catedral"
     u: "https://www.civitatis.com/es/avila/catedral-avila-basilica-san-vicente/"
+  - t: "Visita guiada por Segovia"
+    u: "https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/"
 actividadesTitulo: 'Actividades en Ávila'
 faqTitulo: "Dudas sobre Arévalo"
 faq:

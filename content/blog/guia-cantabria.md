@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/santander/excursion-altamira-santillana-del-mar/"
   - t: "Excursión a los Picos de Europa desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
+  - t: "Excursión a la cueva de El Soplao"
+    u: "https://www.civitatis.com/es/santander/excursion-cueva-soplao/"
+  - t: "Visita guiada al Palacio de la Magdalena"
+    u: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/"
 guia: /assets/guias/guia-cantabria-chenoaventuras.pdf
 guiaTitulo: 'Guía Cantabria completa en PDF'
 faqTitulo: "Dudas sobre la guía"

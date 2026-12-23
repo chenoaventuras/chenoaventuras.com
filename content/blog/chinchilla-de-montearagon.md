@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/albacete/free-tour-albacete/"
   - t: "Visita guiada por Albacete"
     u: "https://www.civitatis.com/es/albacete/visita-guiada-albacete/"
+  - t: "Free tour por Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/free-tour-cuenca/"
 faqTitulo: "Dudas sobre Chinchilla de Montearagón"
 faq:
   - q: "¿Qué ver en Chinchilla de Montearagón?"

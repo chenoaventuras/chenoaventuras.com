@@ -16,6 +16,10 @@ actividades:
     u: "https://www.civitatis.com/es/valderrobres/visita-guiada-valderrobres/"
   - t: "Visita guiada por la Cueva del Agua de Fuentespalda"
     u: "https://www.civitatis.com/es/fuentespalda/visita-guiada-cueva-agua/"
+  - t: "Free tour por Teruel"
+    u: "https://www.civitatis.com/es/teruel/free-tour-teruel/"
+  - t: "Visita guiada por Teruel"
+    u: "https://www.civitatis.com/es/teruel/visita-guiada-teruel/"
 comer:
   - n: "Gastrobar Elías"
     r: 4.7

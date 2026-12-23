@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/palencia/visita-guiada-catedral/"
   - t: "Free tour por Palencia"
     u: "https://www.civitatis.com/es/palencia/free-tour-palencia/"
+  - t: "Free tour por Burgos"
+    u: "https://www.civitatis.com/es/burgos/free-tour-burgos/"
+  - t: "Visita guiada a la catedral de Burgos"
+    u: "https://www.civitatis.com/es/burgos/visita-guiada-catedral-burgos/"
 actividadesTitulo: 'Actividades en Palencia'
 faq:
   - q: "¿Quién creó las galletas Fontaneda?"

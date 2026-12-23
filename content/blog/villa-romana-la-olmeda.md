@@ -37,6 +37,10 @@ actividades:
     u: "https://www.civitatis.com/es/palencia/free-tour-palencia/"
   - t: "Visita guiada por la catedral de Palencia"
     u: "https://www.civitatis.com/es/palencia/visita-guiada-catedral/"
+  - t: "Free tour por Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
+  - t: "Visita guiada por Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
 actividadesTitulo: 'Actividades en Palencia'
 ---
 Verano de 1968. Un agricultor de Palencia, **Javier Cortes**, decide allanar un pequeño cerro de sus tierras para poder regar mejor. Al poco de empezar, los trabajadores dan con algo duro a unos 65 centímetros de profundidad: un **suelo de mosaico romano**. Siguieron excavando y apareció un palacio entero.

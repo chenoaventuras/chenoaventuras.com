@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/siguenza/tour-privado-siguenza/"
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
+  - t: "Free tour por Guadalajara"
+    u: "https://www.civitatis.com/es/guadalajara/free-tour-guadalajara/"
+  - t: "Free tour por Madrid"
+    u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
 faqTitulo: "Dudas sobre los pueblos negros"
 faq:
   - q: "¿Cuáles son los pueblos negros de Guadalajara?"

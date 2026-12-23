@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/entrada-oceanografic/"
   - t: "Free tour de los misterios y leyendas de Valencia"
     u: "https://www.civitatis.com/es/valencia/tour-misterios-leyendas-valencia/"
+  - t: "Excursión a la Albufera"
+    u: "https://www.civitatis.com/es/valencia/excursion-albufera/"
 faqTitulo: "Dudas sobre Chulilla"
 faq:
   - q: "¿Cómo es la ruta de los puentes colgantes de Chulilla?"

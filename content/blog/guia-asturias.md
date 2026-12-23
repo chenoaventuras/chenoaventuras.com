@@ -16,6 +16,22 @@ tags:
 wide: true
 guia: /assets/guias/guia-asturias-chenoaventuras.pdf
 guiaTitulo: 'Guía Asturias completa en PDF'
+actividadesTitulo: "Actividades cerca"
+actividades:
+  - t: "Free tour por Oviedo"
+    u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
+  - t: "Excursión a Covadonga"
+    u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
+  - t: "Excursión a Avilés, Cudillero y Luarca"
+    u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
+  - t: "Excursión a Llanes, Ribadesella y Santillana del Mar"
+    u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
+  - t: "Excursión a la playa de las Catedrales"
+    u: "https://www.civitatis.com/es/oviedo/excursion-playa-catedrales-tapia-ribadeo/"
+  - t: "Picos de Europa y cueva del queso de Cabrales"
+    u: "https://www.civitatis.com/es/gijon/picos-europa-cueva-queso-cabrales/"
+  - t: "Visita a un llagar de sidra"
+    u: "https://www.civitatis.com/es/gijon/visita-llagar-sidra-jr/"
 faqTitulo: "Dudas sobre la guía"
 faq:
   - q: "¿La guía de Asturias es gratis?"

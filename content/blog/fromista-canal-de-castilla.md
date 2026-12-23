@@ -20,6 +20,10 @@ actividades:
     u: "https://www.civitatis.com/es/palencia/free-tour-palencia/"
   - t: "Visita guiada por Palencia"
     u: "https://www.civitatis.com/es/palencia/visita-guiada-palencia/"
+  - t: "Free tour por Burgos"
+    u: "https://www.civitatis.com/es/burgos/free-tour-burgos/"
+  - t: "Free tour por Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
 faqTitulo: "Dudas sobre Frómista y el Canal de Castilla"
 faq:
   - q: "¿Cuándo se construyó la iglesia de San Martín de Frómista?"

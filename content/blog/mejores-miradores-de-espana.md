@@ -8,6 +8,14 @@ cover: /assets/img/blog/mejores-miradores-de-espana/portada.webp
 tags:
   - Spots
 wide: true
+actividadesTitulo: "Actividades cerca"
+actividades:
+  - t: "Tour de la Alhambra y los Palacios Nazaríes"
+    u: "https://www.civitatis.com/es/granada/tour-alhambra-palacios-nazaries/"
+  - t: "Paseo en barco por la bahía de Santander"
+    u: "https://www.civitatis.com/es/santander/paseo-barco-bahia-santander/"
+  - t: "Free tour por Madrid"
+    u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
 ---
 Acantilados de más de 600 metros, volcanes, la Alhambra al atardecer y picos que parecen de otro planeta. España está llena de **miradores**, pero hay algunos que te dejan sin palabras.
 
