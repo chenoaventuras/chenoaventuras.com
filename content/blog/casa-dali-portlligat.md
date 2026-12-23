@@ -35,6 +35,10 @@ actividades:
     u: "https://www.getyourguide.es/port-lligat-l150580/cadaques-salvador-dali-boat-tour-with-swimming-stop-t1394437/"
   - t: "Casa-Museo Dalí en Portlligat: tour desde Barcelona"
     u: "https://www.getyourguide.es/barcelona-l45/barcelona-dali-portlligat-house-museum-cadaques-t871600/"
+  - t: "Museo Dalí, Cadaqués y Cabo de Creus"
+    u: "https://www.civitatis.com/es/gerona/tour-dali-figueras-cadaques-cabo-creus/"
+  - t: "Tour por Gerona + Museo Dalí de Figueras"
+    u: "https://www.civitatis.com/es/gerona/excursion-museo-dali-figueras/"
 comer:
   - n: "Celeste"
     r: 4.8

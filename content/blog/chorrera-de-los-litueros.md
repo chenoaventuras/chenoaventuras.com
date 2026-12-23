@@ -15,6 +15,8 @@ actividadesTitulo: 'Actividades cerca de Chorrera de los Litueros'
 actividades:
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
+  - t: "Excursión a Santander y Cantabria"
+    u: "https://www.civitatis.com/es/santander/excursion-costa-occidental-cantabria/"
 faqTitulo: "Dudas sobre la Chorrera de los Litueros"
 faq:
   - q: "¿Dónde está la Chorrera de los Litueros?"

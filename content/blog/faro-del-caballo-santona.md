@@ -35,6 +35,10 @@ comerFecha: "diciembre de 2026"
 actividades:
   - t: "Visita a una fábrica de anchoas con degustación"
     u: "https://www.civitatis.com/es/santona/visita-fabrica-anchoas-degustacion/"
+  - t: "Excursión a Santoña y Laredo"
+    u: "https://www.civitatis.com/es/santander/excursion-santona-laredo/"
+  - t: "Santoña con visita a fábrica de anchoas"
+    u: "https://www.civitatis.com/es/santander/tour-fabrica-anchoas-santona/"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 ---

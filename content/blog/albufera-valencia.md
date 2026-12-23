@@ -33,6 +33,8 @@ faq:
 actividades:
   - t: "Excursión a la Albufera con paseo en barca"
     u: "https://www.civitatis.com/es/valencia/excursion-albufera/"
+  - t: "Tour de Valencia al completo"
+    u: "https://www.civitatis.com/es/valencia/tour-valencia-completo/"
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
 ---

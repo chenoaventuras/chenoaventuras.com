@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Excursión a Avilés, Cudillero y Luarca"
     u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
+  - t: "Excursión a Avilés, Cudillero y Luarca"
+    u: "https://www.civitatis.com/es/gijon/excursion-aviles-cudillero-luarca/"
 faqTitulo: "Dudas sobre Cabo Busto"
 faq:
   - q: "¿Cuándo se construyó el faro de Cabo Busto?"

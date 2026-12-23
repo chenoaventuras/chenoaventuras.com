@@ -33,6 +33,10 @@ faq:
 actividades:
   - t: "Segovia: vuelo en globo con picnic y cava"
     u: "https://www.getyourguide.es/segovia-l1694/segovia-vuelo-en-globo-aerostatico-con-comida-y-cava-t406164/"
+  - t: "Viaje en globo por Segovia"
+    u: "https://www.civitatis.com/es/segovia/paseo-globo-segovia/"
+  - t: "Free tour por Segovia"
+    u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
 comer:
   - n: "Asador Maribel"
     r: 4.7

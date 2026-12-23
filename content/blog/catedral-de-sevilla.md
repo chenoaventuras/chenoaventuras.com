@@ -30,6 +30,8 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/visita-guiada-catedral-sevilla/"
   - t: "Catedral y Giralda: entrada con audioguía"
     u: "https://www.getyourguide.es/sevilla-l48/ticket-de-acceso-a-la-catedral-y-la-giralda-con-audioguia-t1014366/"
+  - t: "Entradas a la Catedral de Sevilla y la Giralda"
+    u: "https://www.civitatis.com/es/sevilla/entradas-catedral-sevilla/"
 comer:
   - n: "El Sella"
     r: 4.7

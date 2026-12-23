@@ -27,6 +27,10 @@ faq:
 actividades:
   - t: "Free tour nocturno por Hervás"
     u: "https://www.civitatis.com/es/hervas/free-tour-nocturno-hervas/"
+  - t: "Excursión a Hervás, La Alberca y Mogarraz"
+    u: "https://www.civitatis.com/es/caceres/excursion-alberca-hurdes-mogarraz/"
+  - t: "Excursión al Valle del Jerte"
+    u: "https://www.civitatis.com/es/caceres/excursion-valle-jerte/"
 comer:
   - n: "Restaurante Más Que Parrilla"
     r: 4.9

@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Excursión a Vejer y Conil de la Frontera"
     u: "https://www.civitatis.com/es/cadiz/excursion-vejer-medina-sidonia/"
+  - t: "Excursión a Tarifa, Vejer y Baelo Claudia"
+    u: "https://www.civitatis.com/es/cadiz/tarifa-zahara-atunes-baelo-claudia/"
 actividadesTitulo: 'Planes cerca de Bolonia'
 faqTitulo: "Dudas sobre Bolonia"
 faq:

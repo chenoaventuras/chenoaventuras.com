@@ -32,6 +32,8 @@ faq:
 actividades:
   - t: "Tour panorámico por El Burgo de Osma"
     u: "https://www.civitatis.com/es/el-burgo-de-osma/tour-panoramico-burgo-osma/"
+  - t: "Free tour por Soria"
+    u: "https://www.civitatis.com/es/soria/free-tour-soria/"
 comer:
   - n: "Mesón Julio Casarejos"
     r: 4.5

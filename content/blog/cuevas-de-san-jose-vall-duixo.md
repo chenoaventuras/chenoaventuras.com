@@ -35,6 +35,8 @@ faq:
 actividades:
   - t: "Cuevas de Sant Josep: paseo en barca por la cueva más larga de Europa"
     u: "https://www.getyourguide.es/valencia-l49/navega-a-traves-de-la-cueva-mas-larga-de-europa-las-cuevas-de-sant-josep-t1116430/"
+  - t: "Excursión a las cuevas de San José"
+    u: "https://www.civitatis.com/es/valencia/excursion-cuevas-san-jose/"
 comer:
   - n: "Restaurante Monpiedra - San Isidro"
     r: 4.8

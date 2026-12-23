@@ -37,6 +37,10 @@ actividades:
     u: "https://www.getyourguide.es/lanzarote-l421/tour-por-lanzarote-parque-de-timanfaya-jameos-del-agua-y-cueva-de-los-verdes-t49779/"
   - t: "Cueva de los Verdes y Jameos: tour exprés por el norte"
     u: "https://www.getyourguide.es/lanzarote-l421/tesoros-del-norte-expres-cueva-de-los-verdes-y-jameos-t430248/"
+  - t: "Excursión a los Jameos del Agua y la Cueva de los Verdes"
+    u: "https://www.civitatis.com/es/arrecife/excursion-norte-lanzarote/"
+  - t: "Tour de César Manrique por Lanzarote"
+    u: "https://www.civitatis.com/es/arrecife/tour-cesar-manrique-lanzarote/"
 comer:
   - n: "Mamma Grazia"
     r: 4.6

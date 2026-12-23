@@ -57,6 +57,8 @@ actividades:
     u: "https://www.getyourguide.es/costa-brava-l473/vuelo-en-globo-sobre-los-volcanes-de-la-costa-brava-desde-santa-pau-t35210/"
   - t: "Tossa de Mar: kayak guiado y snorkel"
     u: "https://www.getyourguide.es/tossa-de-mar-l90930/tossa-de-mar-excursion-guiada-en-kayak-y-snorkel-t475482/"
+  - t: "Excursión a Vic, Besalú, Santa Pau y Castellfollit"
+    u: "https://www.civitatis.com/es/barcelona/vic-besalu-santa-pau-castellfollit-roca/"
 ---
 En medio del pantano de **Sau** (Barcelona) asoma un **campanario románico**. Es lo que queda de **Sant Romà de Sau**, un pueblo que quedó bajo el agua en los años 60. Según llueva más o menos, la torre aparece entera, a medias... o se puede llegar andando hasta ella.
 

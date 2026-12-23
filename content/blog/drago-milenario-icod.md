@@ -26,6 +26,10 @@ faq:
 actividades:
   - t: "Drago Milenario de Icod: entrada y Jardín Botánico"
     u: "https://www.getyourguide.es/tenerife-l350/icod-de-los-vinos-entrada-para-el-drago-milenario-y-el-jardin-botanico-t406096/"
+  - t: "Excursión al Teide, Icod, Masca y Garachico"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/excursion-teide-icod-garachico-norte/"
+  - t: "Tour por la Isla Baja"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/tour-isla-baja/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:
