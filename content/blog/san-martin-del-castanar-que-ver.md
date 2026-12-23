@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/san-martin-del-castanar/visita-guiada-san-martin-castanar/"
   - t: "Visita guiada por Miranda del Castañar"
     u: "https://www.civitatis.com/es/miranda-del-castanar/visita-guiada-miranda-castanar/"
+  - t: "Visita a la Bodega Medieval"
+    u: "https://www.civitatis.com/es/san-martin-del-castanar/visita-bodega-medieval/"
 faqTitulo: "Dudas sobre San Martín del Castañar"
 faq:
   - q: "¿Qué ver en San Martín del Castañar?"

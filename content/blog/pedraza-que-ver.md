@@ -31,6 +31,8 @@ actividades:
     u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
   - t: "Visita guiada por Segovia + Catedral y Alcázar"
     u: "https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/"
+  - t: "Entradas al castillo de Pedraza con audioguía"
+    u: "https://www.civitatis.com/es/pedraza/entradas-castillo-pedraza/"
 comer:
   - n: "Restaurante La Parada"
     r: 4.7

@@ -25,6 +25,8 @@ faq:
 actividades:
   - t: "Tour por el interior de La Gomera y Garajonay"
     u: "https://www.civitatis.com/es/san-sebastian-de-la-gomera/tour-interior-gomera/"
+  - t: "Ferry a Tenerife"
+    u: "https://www.civitatis.com/es/san-sebastian-de-la-gomera/ferry-tenerife/"
 comer:
   - n: "Bar Restaurante Los Leones"
     r: 4.6

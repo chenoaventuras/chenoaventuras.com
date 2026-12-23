@@ -17,6 +17,10 @@ actividadesTitulo: 'Excursiones a las cuevas de Porto Cristo'
 actividades:
   - t: "Excursión a las cuevas del Drach con concierto desde el sur de Mallorca"
     u: "https://www.civitatis.com/es/palma-mallorca/excursion-cuevas-drach-medio-dia/"
+  - t: "Excursión a las cuevas del Drach"
+    u: "https://www.civitatis.com/es/porto-cristo/excursion-cuevas-drach-medio-dia/"
+  - t: "Entradas a las Cuevas dels Hams"
+    u: "https://www.civitatis.com/es/porto-cristo/entradas-cuevas-hams/"
 faqTitulo: "Dudas sobre las Cuevas del Drach"
 faq:
   - q: "¿Cuánto cuesta entrar a las Cuevas del Drach?"

@@ -37,6 +37,8 @@ actividades:
     u: "https://www.getyourguide.es/calasparra-l178427/calasparra-entrada-a-la-cueva-del-puerto-con-visita-guiada-t429157/"
   - t: "Rafting en el Cañón de Almadenes + Cueva del Puerto"
     u: "https://www.getyourguide.es/calasparra-l178427/calasparra-tour-de-rafting-en-el-canon-de-almadenes-y-cueva-del-puerto-t425787/"
+  - t: "Rafting en el cañón de Almadenes"
+    u: "https://www.civitatis.com/es/calasparra/rafting-canon-almadenes/"
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
 guiaTitulo: 'Guía Región de Murcia en PDF'
 ---

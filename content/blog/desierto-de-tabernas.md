@@ -36,6 +36,12 @@ actividades:
     u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
   - t: "Tour en 4x4 por Cabo de Gata"
     u: "https://www.civitatis.com/es/san-jose-espana/tour-4x4-cabo-gata/"
+  - t: "Tour en 4x4 por el desierto de Tabernas"
+    u: "https://www.civitatis.com/es/tabernas/tour-desierto-tabernas/"
+  - t: "Entradas para Fort Bravo"
+    u: "https://www.civitatis.com/es/tabernas/entradas-fort-bravo/"
+  - t: "Entrada al MiniHollywood Oasys"
+    u: "https://www.civitatis.com/es/tabernas/entrada-oasys-minihollywood/"
 comer:
   - n: "La Dalía Gastrobar"
     r: 4.5

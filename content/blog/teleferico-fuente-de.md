@@ -28,6 +28,8 @@ actividades:
     u: "https://www.getyourguide.es/potes-l143772/camaleao-passeio-de-teleferico-fuente-de-t833575/"
   - t: "Excursión a los Picos de Europa: Potes, Santo Toribio y Fuente Dé"
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
+  - t: "Entrada para el Teleférico de Fuente Dé"
+    u: "https://www.civitatis.com/es/fuente-de/entrada-teleferico-fuente-de/"
 comer:
   - n: "Restaurante del Hostal Remoña"
     r: 4.8

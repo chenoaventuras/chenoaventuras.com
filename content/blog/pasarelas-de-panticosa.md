@@ -38,6 +38,8 @@ actividades:
     u: "https://www.getyourguide.es/panticosa-l188186/vuelo-en-parapente-biplaza-en-el-pirineo-t1398071/"
   - t: "Barranquismo en el Pirineo aragonés"
     u: "https://www.civitatis.com/es/torla-ordesa/barranquismo-pirineo-aragones/"
+  - t: "Vía ferrata en el valle de Tena"
+    u: "https://www.civitatis.com/es/biescas/via-ferrata-valle-tena/"
 comer:
   - n: "Tango Fusion Restorante"
     r: 4.7

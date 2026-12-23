@@ -16,6 +16,10 @@ actividadesTitulo: 'Actividades cerca de La Restinga'
 actividades:
   - t: "Avistamiento de cetáceos en La Restinga"
     u: "https://www.civitatis.com/es/la-restinga/avistamiento-cetaceos-restinga/"
+  - t: "Bautismo de buceo en La Restinga"
+    u: "https://www.civitatis.com/es/la-restinga/bautismo-buceo-hierro/"
+  - t: "Paseo en barco con snorkel desde La Restinga"
+    u: "https://www.civitatis.com/es/la-restinga/paseo-barco-snorkel/"
 faqTitulo: "Dudas sobre La Restinga"
 faq:
   - q: "¿Dónde está La Restinga?"

@@ -37,6 +37,10 @@ actividades:
     u: "https://www.civitatis.com/es/almonte/visita-guiada-donana/"
   - t: "Paseo en calesa por Doñana y El Rocío"
     u: "https://www.civitatis.com/es/rocio/paseo-calesa-donana-rocio/"
+  - t: "Tour en 4x4 por el Parque Nacional de Doñana"
+    u: "https://www.civitatis.com/es/rocio/tour-4x4-donana/"
+  - t: "Free tour por El Rocío"
+    u: "https://www.civitatis.com/es/rocio/free-tour-rocio/"
 guia: /assets/guias/guia-huelva-chenoaventuras.pdf
 guiaTitulo: 'Guía Huelva en PDF'
 ---

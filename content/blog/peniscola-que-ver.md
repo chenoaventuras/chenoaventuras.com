@@ -31,6 +31,8 @@ actividades:
     u: "https://www.civitatis.com/es/peniscola/visita-guiada-peniscola/"
   - t: "Tour por Peñíscola con Indiana Jones"
     u: "https://www.civitatis.com/es/peniscola/tour-santo-grial-indiana-jones/"
+  - t: "Excursión a Morella"
+    u: "https://www.civitatis.com/es/peniscola/excursion-morella/"
 comer:
   - n: "Restaurante Ventdesal"
     r: 4.8
