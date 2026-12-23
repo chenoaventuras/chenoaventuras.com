@@ -84,6 +84,8 @@ Te cuento las fechas oficiales de 2026, los horarios y qué ver 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-barcelona/casa-mila.webp" alt="La Pedrera de Gaudí iluminada por la noche en Navidad" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Gaudí de noche</h3><p>Con las luces encendidas, el paseo de Gràcia es el mejor momento para ver la <strong>Casa Batlló</strong> y <strong>La Pedrera</strong> iluminadas, a pocos pasos una de otra.</p></div></li>
 </ol>
 
+<p>🍇 <strong>¿Dónde tomar las uvas?</strong> Horarios y accesos en <a href="/blog/nochevieja-2026-campanadas.html">Nochevieja 2026: dónde tomar las uvas en España</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Tradiciones</span><h2>Caganer y Tió: la Navidad más catalana</h2></div>

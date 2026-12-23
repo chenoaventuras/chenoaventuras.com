@@ -69,6 +69,8 @@ Te cuento los horarios de cada espectáculo y cómo verlo sin agobios 👇
 <ul class="guide__prices"><li><span>Domingo a miércoles</span><b>18:30-24:00</b></li><li><span>Jueves, viernes, sábados y vísperas</span><b>18:30-2:00</b></li><li><span>24 y 31 de diciembre</span><b>Hasta las 6:00</b></li></ul>
 <div class="guide__legend"><h3>👀 Para verlo sin agobios</h3><p>El día del encendido y los sábados la calle Larios se llena hasta arriba. Si puedes, ve <strong>entre semana</strong> al pase de las <strong>22:00</strong>. Y llega con tiempo al videomapping: 10 minutos antes ya no hay buen sitio.</p></div>
 
+<p>🍇 <strong>¿Dónde tomar las uvas?</strong> Horarios y accesos en <a href="/blog/nochevieja-2026-campanadas.html">Nochevieja 2026: dónde tomar las uvas en España</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a calle Larios</h2></div>

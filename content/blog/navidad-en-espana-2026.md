@@ -136,6 +136,8 @@ La Navidad de **2026** llena de luces, mercados y pistas de hielo casi todas las
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/navidad-en-las-palmas-de-gran-canaria.html">Las Palmas de Gran Canaria</a></strong>: Dos millones de luces, el espectáculo lumínico de la plaza de Santa Ana y Triana, la Ciudad de la Navidad con pista de hielo en la plaza de Canarias…</li><li><strong><a href="/blog/navidad-en-santa-cruz-de-tenerife.html">Santa Cruz de Tenerife</a></strong>: 2,3 millones de luces LED, mercadillo en la Alameda del Duque de Santa Elena, primera Cabalgata de Papá Noel, Fin de Año y Cabalgata de Reyes el 5 de…</li></ul>
 
 
+<p>🍇 <strong>¿Dónde tomar las uvas?</strong> Horarios y accesos en <a href="/blog/nochevieja-2026-campanadas.html">Nochevieja 2026: dónde tomar las uvas en España</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

@@ -93,6 +93,8 @@ Te cuento las fechas oficiales de 2026, los horarios y qué no perderte 👇
 <div class="guide__tip"><h3>🎠 Xtmas Park</h3><p>También en <strong>Fibes</strong>, del 4 de diciembre al 9 de enero, con entrada gratuita.</p></div>
 </div>
 
+<p>🍇 <strong>¿Dónde tomar las uvas?</strong> Horarios y accesos en <a href="/blog/nochevieja-2026-campanadas.html">Nochevieja 2026: dónde tomar las uvas en España</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Plan de Cheno</span><h2>La Navidad de Sevilla en una tarde</h2><ul><li><b>17:00:</b> Feria del Belén y alrededores de la Catedral, con la última luz del día.</li><li><b>18:30:</b> se encienden las luces: paseo por la Avenida de la Constitución.</li><li><b>19:00:</b> plaza de San Francisco para ver uno de los pases del mapping.</li><li><b>20:00:</b> bajada hasta la Avenida de Roma para el belén gigante de San Telmo.</li><li><b>Noche:</b> tapas en el centro o un <a href="https://www.civitatis.com/es/sevilla/tour-nocturno-sevilla/?aid=110968" target="_blank" rel="noopener sponsored">tour nocturno de misterios y leyendas</a> por el barrio de Santa Cruz.</li></ul></div>

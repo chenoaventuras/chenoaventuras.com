@@ -91,6 +91,8 @@ Te cuento las fechas de 2026, qué es gratis, qué se paga y cómo verlo todo en
 
 <div class="guide__howto"><h3>🎟️ Con guía</h3><p>Si prefieres que te lo cuenten, el <strong>tour navideño de Civitatis</strong> (unos 12,50 €, hora y media) recorre el mercado de la Plaza Mayor y Cortylandia, y en diciembre hay pases casi todos los días. Para ver las luces sin andar, el <strong>tuk-tuk eléctrico</strong> (desde 40 € por persona) pasa por Cibeles, el Prado y el Retiro con mantas para el frío. Los tienes abajo.</p></div>
 
+<p>🍇 <strong>¿Dónde tomar las uvas?</strong> Horarios y accesos en <a href="/blog/nochevieja-2026-campanadas.html">Nochevieja 2026: dónde tomar las uvas en España</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Navidad de Madrid en un día</h2><ul><li><b>Mañana</b>: mercado de la Plaza Mayor y paseo por la calle Mayor hasta Sol.</li><li><b>Mediodía</b>: Cortylandia en la calle Preciados (llega 15 minutos antes del pase).</li><li><b>Tarde</b>: Mágicas Navidades de Torrejón, en Cercanías C-2 o C-7 desde Atocha.</li><li><b>O al anochecer</b>: luces de Gran Vía, Alcalá y Cibeles, a partir de las 18:00.</li><li><b>Para cerrar</b>: chocolate con churros en el centro.</li></ul></div>

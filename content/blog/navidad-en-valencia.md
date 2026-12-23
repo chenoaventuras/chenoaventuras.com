@@ -98,6 +98,8 @@ Te cuento las fechas clave, qué tener en cuenta y los mejores planes 👇
 <div class="guide__tip"><h3>📍 Días de más ambiente</h3><p>27 y 28 de noviembre, 5, 12 y 13 de diciembre y del <strong>18 de diciembre al 6 de enero</strong>: son los días con cortes de tráfico en el centro.</p></div>
 </div>
 
+<p>🍇 <strong>¿Dónde tomar las uvas?</strong> Horarios y accesos en <a href="/blog/nochevieja-2026-campanadas.html">Nochevieja 2026: dónde tomar las uvas en España</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Plan de Cheno</span><h2>Un día de Navidad en Valencia</h2><ul><li><b>Mañana:</b> Mercado Central, la Lonja y la Catedral, con la <a href="/blog/valencia-que-ver.html">guía de qué ver en Valencia</a>.</li><li><b>Mediodía:</b> paella o arroz en el centro o en la Malvarrosa.</li><li><b>Tarde:</b> con niños, el <a href="https://www.civitatis.com/es/valencia/barco-navidad-valencia/?aid=110968" target="_blank" rel="noopener sponsored">barco navideño</a> del puerto o el <a href="/blog/oceanografic-valencia.html">Oceanogràfic</a>.</li><li><b>Al anochecer:</b> plaza del Ayuntamiento y paseo de luces hasta la plaza de la Reina.</li><li><b>Noche:</b> un <a href="https://www.civitatis.com/es/valencia/tour-misterios-leyendas-valencia/?aid=110968" target="_blank" rel="noopener sponsored">tour de misterios y leyendas</a> por el casco antiguo.</li></ul></div>

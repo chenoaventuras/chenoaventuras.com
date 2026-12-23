@@ -48,7 +48,7 @@ faq:
   - q: "¿Dónde se toman las uvas en Zaragoza?"
     a: "En la plaza del Pilar, con la Orquesta Impakto desde las 23:00 del 31 de diciembre."
   - q: "¿Por dónde pasa la Cabalgata de Reyes de Zaragoza?"
-    a: "En 2027 estrena un recorrido más largo: sale del Colegio San Agustín (camino de las Torres) y pasa por Tenor Fleta, avenida Goya, paseo Teruel, Hernán Cortés, César Augusto, Coso y calle Alfonso hasta la plaza del Pilar."
+    a: "En 2027 estrena un recorrido más largo: sale el 5 de enero a las 18:00 del Colegio San Agustín (camino de las Torres) y pasa por Tenor Fleta, avenida Goya, Hernán Cortés, César Augusto, Coso y calle Alfonso hasta la plaza del Pilar."
 guia: /assets/guias/guia-zaragoza-chenoaventuras.pdf
 guiaTitulo: 'Guía Zaragoza en PDF'
 relacionados:
@@ -81,6 +81,8 @@ Te cuento las fechas oficiales de 2026, los horarios y qué ver 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-zaragoza/pilar.webp" alt="Basílica del Pilar iluminada de noche junto al Ebro" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Las uvas en el Pilar</h3><p>En <strong>Nochevieja</strong>, la plaza del Pilar despide el año con la <strong>Orquesta Impakto</strong> desde las 23:00.</p></div></li>
 </ol>
 
+<p>🍇 <strong>¿Dónde tomar las uvas?</strong> Horarios y accesos en <a href="/blog/nochevieja-2026-campanadas.html">Nochevieja 2026: dónde tomar las uvas en España</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Más planes</span><h2>Más Navidad en Zaragoza 2026</h2></div>
@@ -89,7 +91,7 @@ Te cuento las fechas oficiales de 2026, los horarios y qué ver 👇
 <div class="guide__tip"><h3>🌟 La Estrella</h3><p>Nuevo espectáculo de luz en el <strong>Jardín Botánico</strong> del Parque Grande, a <strong>5 €</strong> por persona (1 € va a la asociación ARAELA).</p></div>
 <div class="guide__tip"><h3>🛍️ Mercado de la plaza Aragón</h3><p>Del <strong>5 de diciembre al 6 de enero</strong>, de 11:00 a 14:30 y de 17:00 a 21:00; vísperas y festivos, de 11:00 a 23:00.</p></div>
 <div class="guide__tip"><h3>✉️ Buzón Real</h3><p>En el zaguán del Ayuntamiento, en la plaza del Pilar, para dejar la carta a los Reyes. Allí mismo hay un belén artístico de la Asociación de Amigos del Belén.</p></div>
-<div class="guide__tip"><h3>👑 Nueva Cabalgata de Reyes</h3><p>Recorrido más largo: del Colegio San Agustín por Tenor Fleta, avenida Goya, paseo Teruel, Hernán Cortés, César Augusto, Coso y calle Alfonso hasta la plaza del Pilar.</p></div>
+<div class="guide__tip"><h3>👑 Nueva Cabalgata de Reyes</h3><p>Martes 5 de enero a las 18:00 (las carrozas comerciales, a las 17:40). Recorrido más largo: del Colegio San Agustín por Tenor Fleta, avenida Goya, Hernán Cortés, César Augusto, Coso y calle Alfonso hasta la plaza del Pilar.</p></div>
 <div class="guide__tip"><h3>🚂 Tren de los Reyes Magos</h3><p>Sale de la estación de Delicias durante las vacaciones escolares. Consulta días y horarios en la web municipal.</p></div>
 </div>
 

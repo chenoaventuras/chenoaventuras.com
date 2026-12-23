@@ -53,7 +53,7 @@ faq:
   - q: "¿Hay belén en Granada en Navidad?"
     a: "Sí: el alumbrado incluye un belén de cinco figuras en Puerta Real y otro con nueve figuras de hasta 4,1 metros en la plaza de las Pasiegas, junto a la catedral."
   - q: "¿Cuándo es la Cabalgata de Reyes de Granada?"
-    a: "Como cada año, la tarde del 5 de enero. El recorrido y el horario de 2027 todavía no se han publicado."
+    a: "El martes 5 de enero a las 17:00, desde la avenida de la Constitución (junto a los Jardines del Triunfo). Pasa por Gran Vía, Reyes Católicos, Acera del Darro, Camino de la Zubia y Fontiveros hasta el Puente Blanco, y vuelve por Acera del Darro y Reyes Católicos hasta la plaza del Carmen, donde los Reyes son recibidos en el Ayuntamiento."
 relacionados:
   - navidad-en-jaen
   - navidad-en-malaga
@@ -92,8 +92,8 @@ Te cuento a qué hora es el encendido, qué calles merecen la pena y cómo combi
 <li><span><strong>Luces encendidas</strong></span><b>2 dic – 6 ene</b></li>
 <li><span><strong>Nochebuena</strong>: luces hasta</span><b>5:00</b></li>
 <li><span><strong>Nochevieja</strong>: luces hasta</span><b>3:00</b></li>
-<li><span><strong>Cabalgata de Reyes</strong></span><b>5 ene (tarde)</b></li>
-</ul><p><strong>Inverland</strong>, el poblado navideño con <strong>pista de hielo</strong>, tirolina, carrusel y trenecito, abrió el 2 de diciembre en el <strong>Paseo del Salón</strong> y sigue hasta el 6 de enero, con horario de mañana y tarde. El <strong>mercadillo de belenes de Bib-Rambla</strong> está abierto hasta el 6 de enero. El recorrido de la Cabalgata aún no se ha publicado.</p></div>
+<li><span><strong>Cabalgata de Reyes</strong></span><b>5 ene, 17:00</b></li>
+</ul><p><strong>Inverland</strong>, el poblado navideño con <strong>pista de hielo</strong>, tirolina, carrusel y trenecito, abrió el 2 de diciembre en el <strong>Paseo del Salón</strong> y sigue hasta el 6 de enero, con horario de mañana y tarde. El <strong>mercadillo de belenes de Bib-Rambla</strong> está abierto hasta el 6 de enero. La Cabalgata de Reyes sale el 5 de enero a las 17:00 desde la avenida de la Constitución y acaba en la plaza del Carmen.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un día de Navidad en Granada</h2><ul><li><b>Por la mañana</b>: la Alhambra, con la entrada comprada con tiempo. En diciembre se agotan. Todo en mi guía de <a href="/blog/alhambra-entradas-que-ver.html">la Alhambra</a>.</li><li><b>Al atardecer</b>: sube al <strong>mirador de San Nicolás</strong> para ver la Alhambra con Sierra Nevada nevada detrás.</li><li><b>18:30</b>: baja a Plaza Nueva, que es cuando se encienden las luces, y sigue por Reyes Católicos hasta Puerta Real.</li><li><b>Para cenar</b>: tapas por el centro; en Granada te ponen una con cada bebida.</li><li><b>Al día siguiente</b>: más ideas en <a href="/blog/granada-que-ver.html">qué ver en Granada</a> o sube a la nieve a <a href="/blog/sierra-nevada-esqui.html">Sierra Nevada</a>.</li></ul></div>
 
