@@ -38,6 +38,8 @@ actividades:
     u: "https://www.civitatis.com/es/buitrago-lozoya/visita-guiada-buitrago-lozoya/"
   - t: "Free tour por Segovia"
     u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
+  - t: "Visita guiada por Segovia, catedral y alcázar"
+    u: "https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/"
 ---
 Pueblos enteros de piedra roja, como si estuvieran hechos de barro cocido; otros oscuros como el carbón, de pizarra de arriba abajo; y otros de un amarillo pálido que se confunde con el monte. En la **sierra de Ayllón**, al nordeste de **Segovia**, cada pueblo tiene el color de la tierra sobre la que se levanta. Son los **pueblos rojos, negros y amarillos**, una de las rutas más curiosas y fotogénicas cerca de Madrid.
 

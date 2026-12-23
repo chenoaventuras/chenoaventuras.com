@@ -16,6 +16,10 @@ actividadesTitulo: 'Actividades cerca de Cala Saona'
 actividades:
   - t: "Paseo en barco por las calas de Formentera desde La Savina"
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
+  - t: "Excursión a la isla de Espalmador"
+    u: "https://www.civitatis.com/es/formentera/excursion-isla-espalmador/"
+  - t: "Paseo en lancha con snorkel"
+    u: "https://www.civitatis.com/es/formentera/paseo-lancha-snorkel/"
 faqTitulo: "Dudas sobre Cala Saona"
 faq:
   - q: "¿Dónde está Cala Saona?"

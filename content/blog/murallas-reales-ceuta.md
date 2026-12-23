@@ -35,6 +35,10 @@ guiaTitulo: 'Guía Ceuta y Melilla en PDF'
 actividades:
   - t: "Free tour de los misterios y leyendas de Ceuta"
     u: "https://www.civitatis.com/es/ceuta/free-tour-misterios-leyendas-ceuta/"
+  - t: "Free tour por Ceuta"
+    u: "https://www.civitatis.com/es/ceuta/free-tour-ceuta/"
+  - t: "Paseo en barco por Ceuta"
+    u: "https://www.civitatis.com/es/ceuta/paseo-barco-ceuta/"
 ---
 Una muralla de piedra que cae a plomo sobre un canal de **agua de mar**, de lado a lado de la ciudad, con barcas y kayaks pasando por debajo de un puente. Así reciben las **Murallas Reales** a quien llega a Ceuta desde el puerto. Es una de las fortificaciones más impresionantes de España y, a la vez, una de las menos conocidas fuera de la ciudad.
 
