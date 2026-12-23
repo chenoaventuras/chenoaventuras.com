@@ -100,6 +100,8 @@ Aquí te dejo todo lo que he visitado y hecho allí: lo imprescindible de la ciu
 
 <!--faq-->
 
+<p>Si vas en primavera, mira la <a href="/blog/semana-santa-cuenca-2027.html">Semana Santa de Cuenca 2027</a>.</p>
+
 <div class="guide__cta">
 <h2>¿Quieres verlo antes de ir?</h2>
 <p>Todas mis aventuras en Cuenca están en vídeo en mi Instagram.</p>

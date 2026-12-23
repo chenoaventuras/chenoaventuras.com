@@ -76,6 +76,8 @@ En 2027 la Semana Santa cae pronto: del **21 al 28 de marzo**. Aquí tienes las 
 
 <p>Para organizar todos los puentes del año, mira <a href="/blog/puentes-y-festivos-2027.html">puentes y festivos 2027</a>.</p>
 
+<p>Si vas a Cuenca, mira la <a href="/blog/semana-santa-cuenca-2027.html">Semana Santa de Cuenca 2027</a>.</p>
+
 <p>Si vas a Valladolid, mira la <a href="/blog/semana-santa-valladolid-2027.html">Semana Santa de Valladolid 2027</a>.</p>
 
 <p>Si vas a Málaga, mira la <a href="/blog/semana-santa-malaga-2027.html">Semana Santa de Málaga 2027</a>. Si vas a Sevilla, tienes la guía de la <a href="/blog/semana-santa-sevilla-2027.html">Semana Santa de Sevilla 2027</a>. En primavera, mira también la <a href="/blog/feria-de-abril-sevilla-2027.html">Feria de Abril 2027</a>, dos semanas después de la Semana Santa.</p>
