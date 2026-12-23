@@ -91,7 +91,7 @@ Te cuento qué ver, cuándo entrar gratis en la Alcazaba, cómo subir a las cubi
 <p>Los <strong>espetos</strong> de sardinas (mejor de mayo a septiembre), el <strong>pescaíto frito</strong> (boquerones, calamares, salmonetes), la <strong>porra antequerana</strong>, el <strong>ajoblanco</strong>, y un vino dulce de Málaga. Y para pedir café, Málaga tiene su propio idioma: un «mitad», un «sombra», un «nube»… según la proporción de café y leche.</p>
 
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Semana Santa y la Feria</h2></div>
-<p>La <strong>Semana Santa</strong> de Málaga es famosa por sus enormes tronos, llevados por cientos de portadores. En agosto llega la <strong>Feria</strong> (en 2026, del 15 al 22 de agosto): de día en el centro, con verdiales y vino dulce por la calle Larios, y de noche en el recinto del Cortijo de Torres.</p>
+<p>La <strong>Semana Santa</strong> de Málaga (mira la <a href="/blog/semana-santa-malaga-2027.html">guía de la Semana Santa de Málaga 2027</a>) es famosa por sus enormes tronos, llevados por cientos de portadores. En agosto llega la <strong>Feria</strong> (en 2026, del 15 al 22 de agosto): de día en el centro, con verdiales y vino dulce por la calle Larios, y de noche en el recinto del Cortijo de Torres.</p>
 
 <!--enr-->
 <div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>Casi 3.000 años de historia</h2></div>
