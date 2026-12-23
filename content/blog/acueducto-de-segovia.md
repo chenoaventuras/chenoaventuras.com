@@ -104,6 +104,8 @@ Te cuento qué ver, las mejores vistas y algunos trucos para la visita 👇
 
 <!--faq-->
 
+<p>Si vas en febrero, mira la fiesta de <a href="/blog/santa-agueda-zamarramala-2027.html">Santa Águeda en Zamarramala 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Horarios del Alcázar consultados en octubre de 2026 en su web oficial; las tarifas aparecen allí actualizadas. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AAlc%C3%A1zar_de_Segovia_-_16.jpg" target="_blank" rel="noopener">Carlos Delgado</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACatedral_de_Segovia.jpg" target="_blank" rel="noopener">Óscar Ibáñez Fernández</a> (CC BY-SA 3.0).</p>
