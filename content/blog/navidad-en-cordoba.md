@@ -46,7 +46,7 @@ faq:
   - q: "¿Qué hay en Nochevieja en Córdoba?"
     a: "El 31 de diciembre hay campanadas infantiles de 10:00 a 14:00 en la plaza de las Tendillas, y la Fiesta de Fin de Año en la misma plaza, de 23:00 a 2:30."
   - q: "¿Cuándo es la Cabalgata de Reyes de Córdoba?"
-    a: "La tarde del 5 de enero de 2027. Como novedad, el 6 de enero hay cabalgatas en las barriadas."
+    a: "El martes 5 de enero a las 17:00 desde la plaza de Santa Teresa, con final en la avenida de las Ollerías hacia las 21:30 y adoración a las 22:00 en la plaza del Cristo de Gracia. Como novedad, el 6 de enero hay cabalgatas en las barriadas."
   - q: "¿Abren los patios de Córdoba en Navidad?"
     a: "Sí: según el Ayuntamiento, 39 patios abren del 4 de diciembre a Nochebuena, con actividades, música y baile."
 relacionados:

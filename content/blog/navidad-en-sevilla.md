@@ -52,7 +52,7 @@ faq:
   - q: "¿Qué planes de Navidad en Sevilla son gratis?"
     a: "Las luces, el mapping de San Francisco, el belén de la Avenida de Roma, la Feria del Belén, la venta de dulces de convento en el Alcázar, sus conciertos navideños y la Cabalgata de Reyes."
   - q: "¿Cuándo es la Cabalgata de Reyes de Sevilla?"
-    a: "La tarde del 5 de enero, organizada por el Ateneo de Sevilla. Consulta el recorrido de 2027 cuando se publique."
+    a: "El martes 5 de enero a las 16:00, organizada por el Ateneo de Sevilla: sale del entorno del Casino de la Exposición, pasa por la Campana hacia las 18:45 y vuelve por Triana. Confirma el itinerario en la web del Ateneo."
 guia: /assets/guias/guia-sevilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Sevilla en PDF'
 relacionados:

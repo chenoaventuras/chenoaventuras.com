@@ -84,7 +84,7 @@ Te cuento el programa del encendido, dónde patinar sobre hielo y cuándo abre e
 
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>🛍️ Mercado de Doña Casilda</h3><p>Según las bases municipales, del <strong>4 de diciembre al 5 de enero</strong> en el parque de Doña Casilda, con hasta <strong>35 casetas</strong>. Entrada libre.</p></div>
-<div class="guide__tip"><h3>🎅 Olentzero y Reyes</h3><p>En Bilbao los regalos los trae también el <strong>Olentzero</strong>, que baja el 24 de diciembre. La <strong>Cabalgata de Reyes</strong> es la tarde del 5 de enero; el horario de 2027 aún no está publicado.</p></div>
+<div class="guide__tip"><h3>🎅 Olentzero y Reyes</h3><p>En Bilbao los regalos los trae también el <strong>Olentzero</strong>, que baja el 24 de diciembre. La <strong>Cabalgata de Reyes</strong> sale el martes 5 de enero a las 18:00 por la Gran Vía y llega al Ayuntamiento hacia las 19:30.</p></div>
 </div>
 
 <!--actividades-->
