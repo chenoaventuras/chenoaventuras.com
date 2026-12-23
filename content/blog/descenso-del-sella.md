@@ -15,6 +15,10 @@ wide: true
 actividades:
   - t: "Barranquismo en Arriondas"
     u: "https://www.civitatis.com/es/arriondas/barranquismo-arriondas/"
+  - t: "Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/ribadesella/descenso-sella/"
+  - t: "Descenso del Sella desde Cangas de Onís"
+    u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
 faqTitulo: "Dudas sobre el Descenso del Sella"
 faq:
   - q: "¿Cuándo es el próximo Descenso del Sella?"

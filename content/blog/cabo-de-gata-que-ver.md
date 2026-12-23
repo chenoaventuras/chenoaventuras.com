@@ -33,6 +33,12 @@ actividades:
     u: "https://www.civitatis.com/es/san-jose-espana/paseo-barco-cabo-gata/"
   - t: "Tour en 4x4 por Cabo de Gata desde San José"
     u: "https://www.civitatis.com/es/san-jose-espana/tour-4x4-cabo-gata/"
+  - t: "Excursión por Cabo de Gata"
+    u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
+  - t: "Paseo en catamarán por Cabo de Gata"
+    u: "https://www.civitatis.com/es/carboneras/paseo-catamaran-cabo-de-gata/"
+  - t: "Kayak y snorkel en Cabo de Gata"
+    u: "https://www.civitatis.com/es/agua-amarga/kayak-snorkel-cabo-gata/"
 comer:
   - n: "Restaurante Blanca Brisa Cabo de Gata"
     r: 4.7

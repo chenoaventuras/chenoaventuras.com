@@ -14,6 +14,8 @@ wide: true
 actividades:
   - t: "Excursión a La Oliva, Betancuria y dunas de Corralejo"
     u: "https://www.civitatis.com/es/corralejo/excursion-la-oliva-betancuria-corralejo/"
+  - t: "Cuevas de Ajuy y Betancuria con museo del queso"
+    u: "https://www.civitatis.com/es/corralejo/cuevas-ajuy-betancuria-museo-queso/"
 faqTitulo: "Dudas sobre Betancuria"
 faq:
   - q: "¿Quién fundó Betancuria?"

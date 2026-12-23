@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/luarca/visita-guiada-jardin-fonte-baxa/"
   - t: "Excursión a Avilés, Cudillero y Luarca"
     u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
+  - t: "Excursión a Avilés, Cudillero y Luarca"
+    u: "https://www.civitatis.com/es/gijon/excursion-aviles-cudillero-luarca/"
 faqTitulo: "Dudas sobre Luarca"
 faq:
   - q: "¿Cuál es la leyenda del Puente del Beso de Luarca?"

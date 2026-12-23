@@ -30,6 +30,10 @@ faq:
 actividades:
   - t: "Paseo en globo por el norte de Marrakech"
     u: "https://www.civitatis.com/es/marrakech/paseo-globo/"
+  - t: "Excursión a las cascadas de Ouzoud"
+    u: "https://www.civitatis.com/es/marrakech/excursion-cascadas-ouzoud/"
+  - t: "Excursión a Essaouira"
+    u: "https://www.civitatis.com/es/marrakech/excursion-essaouira/"
 guia: /assets/guias/guia-marrakech-chenoaventuras.pdf
 guiaTitulo: 'Guía Marrakech y alrededores en PDF'
 comer:

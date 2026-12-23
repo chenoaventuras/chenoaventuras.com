@@ -24,6 +24,8 @@ faq:
 actividades:
   - t: "Free tour de los fantasmas de Madrid"
     u: "https://www.civitatis.com/es/madrid/tour-fantasmas-madrid/"
+  - t: "Tour de misterios y leyendas de Madrid"
+    u: "https://www.civitatis.com/es/madrid/tour-misterios-leyendas-madrid/"
 guia: /assets/guias/guia-madrid-curioso-chenoaventuras.pdf
 guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:

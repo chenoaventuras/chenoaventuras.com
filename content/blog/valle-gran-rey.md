@@ -37,6 +37,10 @@ actividades:
     u: "https://www.civitatis.com/es/san-sebastian-de-la-gomera/tour-interior-gomera/"
   - t: "Entrada al Parque Etnográfico de La Gomera"
     u: "https://www.civitatis.com/es/hermigua/tour-parque-etnografico-gomera/"
+  - t: "Avistamiento de cetáceos desde Valle Gran Rey"
+    u: "https://www.civitatis.com/es/valle-gran-rey/avistamiento-cetaceos-valle-gran-rey/"
+  - t: "Paseo en barco a los Órganos"
+    u: "https://www.civitatis.com/es/valle-gran-rey/paseo-barco-organos-oeste-gomera/"
 ---
 Un barranco gigantesco que baja desde las cumbres de La Gomera hasta el mar, con laderas cubiertas de bancales de piedra y miles de palmeras, pueblos blancos colgados de las paredes y playas de arena negra donde el sol se esconde cada tarde sobre el Atlántico. **Valle Gran Rey** es el rincón más famoso de La Gomera, y el sitio donde muchos viajeros llegaron un día y se quedaron.
 

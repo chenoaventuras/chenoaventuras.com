@@ -20,6 +20,10 @@ actividades:
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/senderismo-roque-muchachos/"
   - t: "Senderismo por el volcán Tajogaite"
     u: "https://www.civitatis.com/es/el-paso/senderismo-volcan-cumbre-vieja/"
+  - t: "Senderismo por la Caldera de Taburiente"
+    u: "https://www.civitatis.com/es/los-llanos-de-aridane/senderismo-caldera-taburiente/"
+  - t: "Excursión al Roque de los Muchachos y la Caldera"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-roque-muchachos-caldera-taburiente/"
 faqTitulo: "Dudas sobre la Caldera de Taburiente"
 faq:
   - q: "¿Cuál es la ruta más famosa de la Caldera de Taburiente?"
