@@ -27,6 +27,8 @@ faq:
 actividades:
   - t: "Paseo en barco por las calas de Formentera desde La Savina"
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
+  - t: "Bautismo de buceo en Formentera"
+    u: "https://www.civitatis.com/es/formentera/bautismo-buceo-formentera/"
 comer:
   - n: "Pastis"
     r: 4.8

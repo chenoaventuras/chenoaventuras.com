@@ -34,6 +34,8 @@ faq:
 actividades:
   - t: "Excursión al Parque natural Cabo de Gata desde Almería"
     u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
+  - t: "Tour en 4x4 por Cabo de Gata"
+    u: "https://www.civitatis.com/es/san-jose-espana/tour-4x4-cabo-gata/"
 comer:
   - n: "La Dalía Gastrobar"
     r: 4.5

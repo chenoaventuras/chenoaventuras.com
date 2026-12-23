@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/san-antonio-abad/barco-cala-salada-saladeta/"
   - t: "Paseo en barco al atardecer"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-atardecer/"
+  - t: "Paseo en barco por Es Vedrá y Formentera"
+    u: "https://www.civitatis.com/es/san-antonio-abad/excursion-barco-es-vedra/"
 faqTitulo: "Dudas sobre Es Vedrà"
 faq:
   - q: "¿Se puede subir a Es Vedrà?"

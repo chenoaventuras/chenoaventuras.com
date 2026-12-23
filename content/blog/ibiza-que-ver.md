@@ -28,6 +28,10 @@ faq:
 actividades:
   - t: "Paseo en barco por Es Vedrá desde San Antonio Abad"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-es-vedra/"
+  - t: "Paseo en barco por Cala Bassa y Cala Conta"
+    u: "https://www.civitatis.com/es/san-antonio-abad/barco-cala-bassa-conta/"
+  - t: "Excursión a Formentera"
+    u: "https://www.civitatis.com/es/san-antonio-abad/excursion-formentera/"
 comer:
   - n: "Cremat Beach"
     r: 4.9

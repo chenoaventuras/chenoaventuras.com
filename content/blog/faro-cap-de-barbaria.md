@@ -33,6 +33,8 @@ faq:
 actividades:
   - t: "Paseo en barco por las calas de Formentera"
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
+  - t: "Excursión a Formentera"
+    u: "https://www.civitatis.com/es/san-antonio-abad/excursion-formentera/"
 guia: /assets/guias/guia-formentera-chenoaventuras.pdf
 guiaTitulo: 'Guía Formentera en PDF'
 ---

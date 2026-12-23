@@ -30,6 +30,8 @@ faq:
 actividades:
   - t: "Free tour por Chinchón"
     u: "https://www.civitatis.com/es/chinchon/free-tour-chinchon/"
+  - t: "Visita a la Bodega del Nero"
+    u: "https://www.civitatis.com/es/chinchon/visita-bodega-nero/"
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:

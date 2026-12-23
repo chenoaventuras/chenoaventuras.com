@@ -31,6 +31,8 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe/"
   - t: "Gernika: tour a pie «Guerra y paz»"
     u: "https://www.getyourguide.es/guernica-l7936/tour-a-piedi-di-gernika-guerra-e-pace-t459126/"
+  - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido"
+    u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
 comer:
   - n: "Castillo de Arteaga Hotel Restaurante"
     r: 4.7

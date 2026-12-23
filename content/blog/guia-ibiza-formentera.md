@@ -13,6 +13,10 @@ wide: true
 actividades:
   - t: "Barco a Es Vedrà desde San Antonio"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-es-vedra/"
+  - t: "Paseo en barco por las calas de Formentera"
+    u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
+  - t: "Paseo en lancha con snorkel por Formentera"
+    u: "https://www.civitatis.com/es/formentera/paseo-lancha-snorkel/"
 guia: /assets/guias/guia-ibiza-formentera-chenoaventuras.pdf
 guiaTitulo: 'Guía Ibiza y Formentera completa en PDF'
 faqTitulo: "Dudas sobre la guía"

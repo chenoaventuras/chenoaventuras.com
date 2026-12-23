@@ -29,6 +29,8 @@ actividades:
     u: "https://www.civitatis.com/es/juzcar/barranquismo-sima-diablo/"
   - t: "Vía ferrata de Atajate (Valle del Genal)"
     u: "https://www.getyourguide.es/andalusia-l68/atajate-via-ferrata-guided-climbing-t586103/"
+  - t: "Free tour por Ronda"
+    u: "https://www.civitatis.com/es/ronda/free-tour-ronda/"
 comer:
   - n: "Bar ParribaPabajo"
     r: 4.5

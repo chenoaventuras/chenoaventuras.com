@@ -36,6 +36,8 @@ actividades:
     u: "https://www.getyourguide.es/senegue-espana-l290115/raquetas-de-nieve-en-el-valle-de-tena-t1148839/"
   - t: "Vuelo en parapente biplaza en el Pirineo"
     u: "https://www.getyourguide.es/panticosa-l188186/vuelo-en-parapente-biplaza-en-el-pirineo-t1398071/"
+  - t: "Barranquismo en el Pirineo aragonés"
+    u: "https://www.civitatis.com/es/torla-ordesa/barranquismo-pirineo-aragones/"
 comer:
   - n: "Tango Fusion Restorante"
     r: 4.7

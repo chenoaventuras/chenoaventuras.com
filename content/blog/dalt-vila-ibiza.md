@@ -16,6 +16,8 @@ actividadesTitulo: 'Actividades cerca de Dalt Vila'
 actividades:
   - t: "Paseo en barco por Es Vedrá desde San Antonio Abad"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-es-vedra/"
+  - t: "Paseo en barco por las calas de Ibiza"
+    u: "https://www.civitatis.com/es/san-antonio-abad/paseo-calas-ibiza/"
 faqTitulo: "Dudas sobre Dalt Vila"
 faq:
   - q: "¿Cuánto cuesta visitar Dalt Vila?"

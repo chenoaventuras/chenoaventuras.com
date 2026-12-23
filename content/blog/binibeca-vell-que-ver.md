@@ -15,6 +15,10 @@ wide: true
 actividades:
   - t: "Free tour por Mahón"
     u: "https://www.civitatis.com/es/mahon/free-tour-mahon/"
+  - t: "Tour de Menorca, la vuelta a la isla"
+    u: "https://www.civitatis.com/es/mahon/tour-menorca/"
+  - t: "Paseo en barco por las calas del sur de Menorca"
+    u: "https://www.civitatis.com/es/ciudadela/paseo-barco-menorca/"
 actividadesTitulo: 'Actividades en Mahón'
 faqTitulo: "Dudas sobre Binibeca Vell"
 faq:

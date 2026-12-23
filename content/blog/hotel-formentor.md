@@ -24,6 +24,8 @@ faq:
 actividades:
   - t: "Kayak, snorkel y coasteering en la bahía de Alcudia"
     u: "https://www.civitatis.com/es/alcudia/kayak-snorkel-coasteering-bahia-alcudia/"
+  - t: "Barco a Sa Calobra desde Sóller"
+    u: "https://www.civitatis.com/es/soller/barco-sa-calobra/"
 comer:
   - n: "Ca'n Pescador - Port de Pollença"
     r: 4.7

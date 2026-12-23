@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Free tour por Llanes"
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
+  - t: "Tour en kayak por Llanes"
+    u: "https://www.civitatis.com/es/llanes/tour-kayak-llanes/"
 faqTitulo: "Dudas sobre el Pindal"
 faq:
   - q: "¿Cuánto cuesta visitar la Cueva del Pindal?"
