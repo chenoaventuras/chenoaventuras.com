@@ -71,7 +71,7 @@ En <strong>2027</strong>, el Corpus Christi cae en <strong>jueves 27 de mayo</st
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva alojamiento pronto</b>: el Corpus atrae a mucha gente.</li><li><b>Llega temprano</b> para coger sitio en el recorrido.</li><li><b>Combina con la ciudad</b>: <a href="/blog/toledo-que-ver.html">qué ver en Toledo</a> y la <a href="/blog/catedral-de-toledo.html">Catedral de Toledo</a>.</li><li><b>Mayo ya aprieta el calor</b>: lleva agua y gorra.</li></ul></div>
 
-<p>Si te gustan las fiestas de primavera, mira también la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a> y la <a href="/blog/festival-patios-cordoba-2027.html">Festival de los Patios de Córdoba</a>.</p>
+<p>Si te gustan las fiestas de primavera, mira también la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a> y el <a href="/blog/festival-patios-cordoba-2027.html">Festival de los Patios de Córdoba</a>.</p>
 
 <!--actividades-->
 
