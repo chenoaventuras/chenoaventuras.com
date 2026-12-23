@@ -63,6 +63,7 @@ En este post te cuento todo lo que ver en Córdoba además de la Mezquita (que t
 </div>
 
 <div class="guide__head"><span class="eyebrow">Los patios</span><h2>La Fiesta de los Patios</h2></div>
+<p>Mira también el post del <a href="/blog/festival-patios-cordoba-2027.html">Festival de los Patios de Córdoba 2027</a>.</p>
 <p><img src="/assets/img/blog/cordoba-patios-juderia/patio.webp" alt="Patio cordobés con fuente y macetas de flores" loading="lazy" decoding="async" /></p>
 <p>Los patios de Córdoba nacieron de la necesidad: casas de vecinos con un patio central, un pozo o una fuente y plantas para refrescar el ambiente en el calor brutal del verano. Con el tiempo, cuidarlos se convirtió en un arte y en un orgullo. Desde <strong>1921</strong> hay un concurso municipal, y en <strong>2012</strong> la UNESCO declaró la <strong>Fiesta de los Patios</strong> Patrimonio Cultural Inmaterial de la Humanidad.</p>
 <p>Durante unos días de <strong>mayo</strong>, decenas de patios privados abren sus puertas <strong>gratis</strong>: paredes encaladas forradas de macetas de geranios, gitanillas y claveles, buganvillas, jazmines, pozos y suelos de chino. En 2026 fue del 4 al 17 de mayo, con horario de 11:00 a 14:00 y de 18:00 a 22:00.</p>
