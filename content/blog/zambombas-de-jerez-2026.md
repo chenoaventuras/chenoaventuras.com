@@ -1,14 +1,14 @@
 ---
-title: 'Zambombas de Jerez 2026: calendario, días fuertes y dónde ir'
-seoTitle: 'Zambombas de Jerez 2026: calendario y dónde ir cada día'
-seoDescription: 'Zambombas de Jerez 2026: del 20 de noviembre al 25 de diciembre. Calendario del puente (unas 18 zambombas el sábado 5 de diciembre), la Zambomba BIC del 12 en la plaza de la Asunción, dónde ir y las normas de este año.'
+title: 'Zambombas de Jerez: cómo son, dónde ir y cuándo (el periodo de 2026 acaba el 25 de diciembre)'
+seoTitle: 'Zambombas de Jerez: qué son, dónde ir y cuándo son'
+seoDescription: 'Zambombas de Jerez: qué son, dónde ir y cuándo son. El periodo de 2026 va del 20 de noviembre al 25 de diciembre; los días fuertes ya pasaron. Cómo planificar la próxima Navidad.'
 date: 2026-11-29T17:30:00.000Z
 evento: true
 lugar: 'Jerez de la Frontera'
 lat: 36.6866
 lng: -6.1372
 provincia: Cádiz
-excerpt: 'Las zambombas de Jerez 2026, del 20 de noviembre al 25 de diciembre: los días con más zambombas (el puente de diciembre, el 12 y el 19), la Zambomba BIC del 12 de diciembre, en qué plazas y a qué hora, y lo que hay que saber antes de ir.'
+excerpt: 'Las zambombas de Jerez: villancicos flamencos en plazas y bodegas. El periodo de 2026 acaba el 25 de diciembre; aquí tienes cómo son, dónde ir y cuándo planificar la próxima Navidad.'
 cover: /assets/img/blog/zambombas-de-jerez-2026/portada.webp
 tags:
   - Actividades
@@ -37,7 +37,7 @@ updated: 2026-12-24
 faqTitulo: "Dudas sobre las zambombas de Jerez"
 faq:
   - q: "¿Hasta cuándo hay zambombas en Jerez?"
-    a: "El periodo oficial termina el viernes 25 de diciembre de 2026. Los últimos fines de semana con muchas zambombas son el sábado 12 (con la Zambomba BIC a las 13:00 en la plaza de la Asunción) y el sábado 19 de diciembre."
+    a: "El periodo oficial termina el viernes 25 de diciembre de 2026. Los días con más zambombas de 2026 fueron el puente de diciembre y los sábados 12 (con la Zambomba BIC) y 19, que ya pasaron. Si vas hoy o mañana, quedan pocas: confirma con cada hermandad o peña."
   - q: "¿Cuándo son las zambombas de Jerez en 2026?"
     a: "El periodo oficial va del viernes 20 de noviembre al viernes 25 de diciembre de 2026. Los días con más zambombas son los sábados y el puente de diciembre."
   - q: "¿Qué día hay más zambombas en Jerez?"
@@ -54,11 +54,11 @@ relacionados:
   - navidad-en-huelva
   - pistas-de-hielo-navidad-2026
 ---
-Si hay una Navidad única en España es la de **Jerez**: villancicos flamencos alrededor de una candela, en patios, plazas y bodegas, con anís y pestiños. Las **zambombas de 2026** van del **20 de noviembre al 25 de diciembre**, y el día con más zambombas fue el **sábado 5 de diciembre**. Aún quedan dos sábados fuertes: el **12**, con la **Zambomba BIC** en la plaza de la Asunción, y el **19 de diciembre**.
+Si hay una Navidad única en España es la de **Jerez**: villancicos flamencos alrededor de una candela, en patios, plazas y bodegas, con anís y pestiños. Las **zambombas de 2026** van del **20 de noviembre al 25 de diciembre**, y el día con más zambombas fue el **sábado 5 de diciembre**. Los días fuertes (el puente, el **12** con la **Zambomba BIC** y el **19**) **ya pasaron**: hoy, 24, y mañana quedan pocas, así que lo mejor es planificar la próxima Navidad.
 
 Te dejo los días fuertes, dónde ir y lo que hay que saber 👇
 
-<div class="article__callout">🔥 <strong>Los mejores días:</strong> el <strong>puente de diciembre</strong> (sábado 5, domingo 6 y lunes 7), el <strong>sábado 12</strong> (con la Zambomba BIC a las 13:00 en la plaza de la Asunción) y el <strong>sábado 19</strong>. La mayoría empiezan a las <strong>14:00</strong>.</div>
+<div class="article__callout">🔥 <strong>Los mejores días de 2026 (ya pasaron):</strong> el <strong>puente de diciembre</strong> (5, 6 y 7), el <strong>sábado 12</strong> (Zambomba BIC) y el <strong>sábado 19</strong>. En otros años, los sábados y el puente son los mejores días y la mayoría empiezan a las <strong>14:00</strong>. El periodo de 2026 termina el <strong>25 de diciembre</strong>.</div>
 
 <div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
