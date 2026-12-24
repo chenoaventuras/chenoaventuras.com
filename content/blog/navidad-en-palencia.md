@@ -56,12 +56,15 @@ relacionados:
   - navidad-en-burgos
   - navidad-en-leon
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Palencia** celebra la Navidad hasta el **10 de enero** con un **Bosque Mágico** renovado, el nuevo parque infantil **Navipalencia**, circos y dos cabalgatas. El encendido fue el **3 de diciembre** en la Plaza Mayor, con fuegos artificiales.
 
 Te cuento las fechas, lo nuevo de 2026 y qué ver en la ciudad 👇
 
 <div class="article__callout">💡 <strong>Novedades de 2026:</strong> <strong>Bosque Mágico «Donde habitan las hadas»</strong> en la Huerta de Guadián (19 dic-3 ene) y <strong>Navipalencia</strong> (26 dic-7 ene, 4 € de entrada) en la plaza de la Inmaculada.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 3 dic</span></div><div><b>🧚</b><span>Bosque Mágico</span></div><div><b>🎪</b><span>Circo</span></div><div><b>🎅</b><span>Cabalgata de Papá Noel</span></div><div><b>👑</b><span>Cabalgata de Reyes</span></div><div><b>🕊️</b><span>Bautizo del Niño</span></div></div>

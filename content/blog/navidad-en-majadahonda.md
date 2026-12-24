@@ -56,12 +56,15 @@ relacionados:
   - navidad-en-alcorcon
   - cortylandia-2026
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Majadahonda** celebra la Navidad del **26 de noviembre al 5 de enero** con una gran novedad: una **pista de hielo** en la Plaza de los Jardinillos. Además vuelve la **Villa de la Navidad** al Parque de Colón, hay **belén municipal**, conciertos en las iglesias, la llegada de **Santa Claus** y una **Cabalgata de Reyes** el 5 de enero.
 
 Te dejo lo más importante del programa oficial del Ayuntamiento 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>Villa de la Navidad</strong> del 4 de diciembre al 5 de enero; <strong>pista de hielo</strong> del 18 de diciembre al 5 de enero; <strong>Santa Claus</strong> el 22 a las 17:00; <strong>Cabalgata</strong> el 5 de enero a las 18:00.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Villa de la Navidad</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🎄</b><span>Belén municipal</span></div><div><b>🎅</b><span>Santa Claus 22 dic</span></div><div><b>🚂</b><span>Tren navideño</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

@@ -54,12 +54,15 @@ relacionados:
   - cortylandia-2026
   - navidad-en-madrid
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **San Sebastián de los Reyes** (Sanse) vive la Navidad hasta el **6 de enero**, con **Mercado de Navidad** en la Plaza de la Constitución (**del 11 al 22 de diciembre**), espectáculos familiares, la carrera **Sanselvestre**, **preúvas** el 31 y una **Cabalgata de Reyes** que sale de Tempranales y termina en la plaza.
 
 Te dejo lo más importante del programa oficial 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>Mercado de Navidad</strong> del 11 al 22 de diciembre; <strong>Sanselvestre</strong> el 27 de diciembre; <strong>preúvas</strong> el 31 de diciembre; <strong>Cabalgata</strong> el 5 de enero a las 17:30 (llega a la plaza hacia las 20:30).</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛍️</b><span>Mercado 11-22 dic</span></div><div><b>✨</b><span>Luminalia</span></div><div><b>🏃</b><span>Sanselvestre 27 dic</span></div><div><b>🍇</b><span>Preúvas 31 dic</span></div><div><b>🎭</b><span>Teatro Marsillach</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

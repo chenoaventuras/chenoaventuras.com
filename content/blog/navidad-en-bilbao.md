@@ -54,12 +54,15 @@ relacionados:
   - navidad-en-santander
   - navidad-en-san-sebastian
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Bilbao enciende la Navidad el **lunes 30 de noviembre de 2026** a las **20:00** en la **Gran Vía**. Este año hay novedades: los árboles de la Gran Vía cambian el azul por el **tono champán** y las luces se encienden **de 18:00 a 22:00**, menos horas que el año pasado.
 
 Te cuento el programa del encendido, dónde patinar sobre hielo y cuándo abre el mercado 👇
 
 <div class="article__callout">🎄 <strong>Encendido:</strong> lunes <strong>30 de noviembre</strong>, Gran Vía 37. Música desde las <strong>19:00</strong>, villancicos a las 19:30 y encendido a las <strong>20:00</strong>. Las luces siguen hasta el <strong>8 de enero</strong>, de 18:00 a 22:00.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Encendido 30 nov</span></div><div><b>🌳</b><span>Gran Vía champán</span></div><div><b>⛸️</b><span>Hielo natural</span></div><div><b>🛍️</b><span>Mercado Doña Casilda</span></div><div><b>🌭</b><span>Santo Tomás</span></div><div><b>🕙</b><span>Hasta las 22:00</span></div></div>

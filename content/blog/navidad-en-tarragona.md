@@ -54,12 +54,15 @@ relacionados:
   - navidad-en-barcelona
   - navidad-en-girona
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Tarragona** encendió la Navidad el **3 de diciembre** en la plaça de la Font y mantiene las luces en unas **70 calles hasta el 7 de enero**. Tiene un **árbol giratorio de 14 metros**, las **ferias de Navidad y Artesanía** en la Rambla Nova y el **Parc de Nadal Fantàstic** para los niños.
 
 Te cuento fechas, qué ver y cómo combinarlo con la Tarraco romana 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces hasta el <strong>7 de enero</strong> en unas 70 calles; ferias de Navidad y Artesanía en la <strong>Rambla Nova desde el 4 de diciembre</strong>; <strong>árbol giratorio de 14 m</strong> en la plaça Verdaguer; <strong>Reyes el 5 de enero</strong>.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 3 dic</span></div><div><b>💡</b><span>70 calles iluminadas</span></div><div><b>🎄</b><span>Árbol giratorio 14 m</span></div><div><b>🛍️</b><span>Ferias en la Rambla Nova</span></div><div><b>🎠</b><span>Parc de Nadal Fantàstic</span></div><div><b>🏛️</b><span>Tarraco romana</span></div></div>

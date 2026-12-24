@@ -62,10 +62,13 @@ relacionados:
   - navidad-en-teruel
   - navidad-en-alicante
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Un árbol gigante frente al Ayuntamiento, calles llenas de luces y el puerto con un barco donde los niños entregan su carta. **Valencia** enciende la Navidad el **viernes 4 de diciembre de 2026**, casi dos semanas más tarde que el año pasado.
 
 Te cuento las fechas clave, qué tener en cuenta y los mejores planes 👇
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Encendido 4 dic</span></div><div><b>🎄</b><span>Árbol del Ayuntamiento</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🎆</b><span>Pirotecnia los sábados</span></div><div><b>⛵</b><span>Barco navideño</span></div><div><b>🏃</b><span>San Silvestre 30 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

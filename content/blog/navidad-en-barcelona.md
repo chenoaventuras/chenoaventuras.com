@@ -58,10 +58,13 @@ relacionados:
   - navidad-en-girona
   - navidad-en-lleida
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Barcelona en Navidad huele a castañas asadas, tiene un mercado de belenes con **240 años** de historia junto a la Catedral y unos personajes que no verás en ningún otro sitio: el **caganer** y el **Tió**. Las luces del **paseo de Gràcia** se encendieron el **26 de noviembre**.
 
 Te cuento las fechas oficiales de 2026, los horarios y qué ver 👇
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Luces desde el 26 nov</span></div><div><b>🎄</b><span>Fira de Santa Llúcia</span></div><div><b>⛪</b><span>Mercado de la Sagrada Família</span></div><div><b>✨</b><span>Proyección en Sant Jaume</span></div><div><b>🪵</b><span>Tió gigante</span></div></div>

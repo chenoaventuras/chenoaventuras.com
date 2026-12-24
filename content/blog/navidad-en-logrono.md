@@ -50,12 +50,15 @@ relacionados:
   - navidad-en-pamplona
   - navidad-en-soria
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Logroño enciende la Navidad el **jueves 3 de diciembre a las 19:00** en la **plaza del Mercado**, junto a La Redonda. Este año tiene **1,2 millones de luces** y una atracción que va a dar que hablar: un **árbol giratorio de casi 13 metros** en el Espolón al que te puedes subir.
 
 Te cuento el programa y lo que hay hasta Reyes 👇
 
 <div class="article__callout">💡 <strong>Encendido:</strong> jueves <strong>3 de diciembre</strong> a las <strong>19:00</strong> en la plaza del Mercado, con el espectáculo «Brillamos unidos» y <strong>chocolate caliente</strong> para todos. Al día siguiente, a la misma hora, se inaugura el <strong>Belén Monumental</strong>.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>1,2 millones de luces</span></div><div><b>🎄</b><span>Árbol giratorio</span></div><div><b>⭐</b><span>Belén Monumental</span></div><div><b>🛍️</b><span>Mercadillos</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

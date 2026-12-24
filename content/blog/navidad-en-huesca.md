@@ -50,12 +50,15 @@ relacionados:
   - navidad-en-lleida
   - navidad-en-pamplona
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Huesca** vive la Navidad con luces en **cerca de 40 calles y plazas**, un **encendido en la plaza López Allué** y un **mercado en la plaza de Santo Domingo**. El lema es «**Huesca vive la Navidad. La ciudad que siempre nos reúne**».
 
 Te cuento fechas, qué ver y cómo combinarlo con la sierra de Guara y el Pirineo 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> encendido el <strong>28 de noviembre a las 18:30</strong> en la plaza López Allué; luces en <strong>cerca de 40 calles y plazas</strong>; mercado en la plaza de Santo Domingo (18 de diciembre-6 de enero, según la prensa).</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 28 nov</span></div><div><b>💡</b><span>Luces en 40 calles</span></div><div><b>🍫</b><span>Chocolatada de 700 raciones</span></div><div><b>🛍️</b><span>Mercado de Santo Domingo</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>⛪</b><span>Catedral y San Pedro el Viejo</span></div></div>

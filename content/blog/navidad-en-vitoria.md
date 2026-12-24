@@ -23,7 +23,7 @@ actividades:
   - t: "Tour por Vitoria con degustación de pinchos"
     u: "https://www.civitatis.com/es/vitoria/tour-pinchos-vitoria/"
 faqTitulo: "Dudas sobre la Navidad en Vitoria"
-updated: 2026-12-09
+updated: 2026-12-24
 faq:
   - q: "¿Dónde está el mercado navideño de Vitoria en 2026?"
     a: "Hay varios: el Mercado Navideño municipal en la calle Independencia y la plaza Celedones de Oro (15 de diciembre-6 de enero), la feria de artesanía Lan ta Lan en la plaza de la Provincia (14 de diciembre-5 de enero) y el Mercado de Navidad de La Florida (18 de diciembre-6 de enero). El 17 de diciembre hay Mercado Agrícola en la Plaza Nueva."
@@ -54,6 +54,8 @@ Vitoria ya está iluminada: el **26 de noviembre** encendió sus luces en la **p
 Te dejo horarios, precios y qué ver 👇
 
 <div class="article__callout">🎡 <strong>Noria de la Virgen Blanca:</strong> <strong>5,50 €</strong> por persona, hasta el <strong>6 de enero</strong>. De lunes a jueves de 11:00 a 14:00 y de 16:00 a 22:00; los sábados, de 11:00 a 23:00 seguido.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>Árbol de 13 m</span></div><div><b>🎡</b><span>Noria de 30 m</span></div><div><b>🎠</b><span>Carrusel 1900</span></div><div><b>💡</b><span>Luces desde el 26 nov</span></div></div>

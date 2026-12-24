@@ -34,7 +34,7 @@ actividades:
   - t: "Free tour de los misterios y leyendas de Granada"
     u: "https://www.civitatis.com/es/granada/free-tour-misterios-leyendas-granada/"
 faqTitulo: "Dudas sobre la Navidad en Granada"
-updated: 2026-12-09
+updated: 2026-12-24
 faq:
   - q: "¿Hay pista de hielo en Granada en Navidad 2026?"
     a: "Sí, dentro de Inverland, el poblado navideño del Paseo del Salón, que abrió el 2 de diciembre y sigue hasta el 6 de enero. Además de la pista tiene tirolina, carrusel y trenecito."
@@ -65,6 +65,8 @@ En Granada las **luces de Navidad se encendieron el miércoles 2 de diciembre de
 Te cuento a qué hora es el encendido, qué calles merecen la pena y cómo combinarlo con la Alhambra 👇
 
 <div class="article__callout">🎄 <strong>Encendido:</strong> miércoles <strong>2 de diciembre</strong>. Música en Puerta Real desde las <strong>18:30</strong>, pasacalles desde la plaza del Carmen a las <strong>18:45</strong> y encendido oficial a las <strong>19:30</strong>. Las luces siguen hasta el <strong>6 de enero</strong>.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Encendido 2 dic</span></div><div><b>📍</b><span>Puerta Real</span></div><div><b>🎄</b><span>Abeto de 16,8 m</span></div><div><b>🌲</b><span>Bosque de luz</span></div><div><b>⭐</b><span>Dos belenes</span></div><div><b>🕒</b><span>Hasta las 3:00</span></div></div>

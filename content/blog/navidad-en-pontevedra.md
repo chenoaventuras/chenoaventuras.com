@@ -54,12 +54,15 @@ relacionados:
   - navidad-en-santiago-de-compostela
   - navidad-en-ourense
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Pontevedra** estrena una de sus Navidades más ambiciosas: un **árbol de unos 25 metros** en la Praza de España, **161 arcos de luz** y una **pista de hielo** con tobogán y tren infantil. El encendido fue el **4 de diciembre**, junto con la apertura del **Poboado de Nadal** de la Praza da Ferrería.
 
 Te cuento horarios, novedades y qué ver en el casco histórico 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces <strong>todos los días de 18:00 a 01:00</strong> (hasta las 03:00 en Fin de Año); <strong>árbol de 25 m</strong> en la Praza de España; <strong>pista de hielo, tobogán y tren infantil</strong> desde el 4 de diciembre; <strong>Poboado de Nadal</strong> en la Praza da Ferrería.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>🎄</b><span>Árbol de 25 m</span></div><div><b>💡</b><span>161 arcos de luz</span></div><div><b>⛸️</b><span>Pista y tobogán de hielo</span></div><div><b>🏘️</b><span>Poboado de Nadal</span></div><div><b>🏛️</b><span>Casco histórico</span></div></div>

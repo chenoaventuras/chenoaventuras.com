@@ -52,12 +52,15 @@ relacionados:
   - navidad-en-san-sebastian-de-los-reyes
   - navidad-en-guadalajara
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Alcalá de Henares**, la ciudad de Cervantes, vive la Navidad con un **mercado en la plaza de Cervantes** (con **pista de hielo**, tren y carrusel), el **Gran Belén Monumental** de la antigua Fábrica Gal, la novedad de la **Casa de la Navidad** y la **Cabalgata de Reyes** del 5 de enero. Está a 30 minutos de Madrid en Cercanías.
 
 Te dejo fechas, horarios y qué ver 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>mercado navideño</strong> en la plaza de Cervantes del 27 de noviembre al 6 de enero (32 puestos, pista de hielo, tren y carrusel); <strong>Gran Belén Monumental</strong> hasta el 4 de enero; <strong>Casa de la Navidad</strong> del 22 de diciembre al 5 de enero; <strong>Cabalgata</strong> el 5 de enero a las 17:30.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛍️</b><span>Mercado de Cervantes</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🕊️</b><span>Belén Monumental</span></div><div><b>🏠</b><span>Casa de la Navidad</span></div><div><b>🚂</b><span>Tren Navideño</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

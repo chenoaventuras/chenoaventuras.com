@@ -60,10 +60,13 @@ relacionados:
   - navidad-en-huelva
   - navidad-en-cadiz
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Más de **9 millones de luces LED** en 316 calles, un espectáculo de luz sobre el Ayuntamiento y un belén de figuras de hasta **9 metros** junto al Palacio de San Telmo. **Sevilla** enciende la Navidad el **27 de noviembre**.
 
 Te cuento las fechas oficiales de 2026, los horarios y qué no perderte 👇
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Luces desde el 27 nov</span></div><div><b>🎆</b><span>Mapping en San Francisco</span></div><div><b>⭐</b><span>Belén gigante</span></div><div><b>🎄</b><span>Feria del Belén</span></div><div><b>⛸️</b><span>Pista de hielo</span></div></div>

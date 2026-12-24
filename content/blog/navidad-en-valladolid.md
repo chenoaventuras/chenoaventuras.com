@@ -52,12 +52,15 @@ relacionados:
   - navidad-en-zamora
   - navidad-en-segovia
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Valladolid ha apostado fuerte esta Navidad: un **espectáculo de luz y sonido** en la calle Santiago, un **árbol transitable de 28 metros** en la Plaza Mayor y un **túnel de luz** en Portugalete. Las luces se encendieron el **26 de noviembre** y siguen hasta el **6 de enero**.
 
 Te dejo los horarios de cada pase, el mercado, la pista de hielo y los belenes 👇
 
 <div class="article__callout">💡 <strong>Lo que no te puedes perder:</strong> el espectáculo de la <strong>calle Santiago</strong> (19:30 y 20:45 cada día) y el <strong>videomapping</strong> de la iglesia de La Antigua, solo el <strong>18 y el 19 de diciembre</strong> a las 20:30, 21:00 y 21:30.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎶</b><span>Luz y sonido</span></div><div><b>🎄</b><span>Árbol de 28 m</span></div><div><b>🛍️</b><span>72 casetas</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>⭐</b><span>Belén Monumental</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

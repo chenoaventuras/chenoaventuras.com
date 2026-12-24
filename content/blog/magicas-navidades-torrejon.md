@@ -21,7 +21,7 @@ lugar: 'Mágicas Navidades de Torrejón'
 lat: 40.4497
 lng: -3.4749
 provincia: 'Madrid'
-updated: 2026-12-09
+updated: 2026-12-24
 excerpt: 'Navidad en Torrejón de Ardoz 2026: del 14 de noviembre al 10 de enero. Entrada de 5 a 10 €, días de la Familia, Papá Noel volando, calendario y cómo llegar.'
 cover: /assets/img/blog/magicas-navidades-torrejon/portada.webp
 tags:
@@ -122,6 +122,8 @@ Las **Mágicas Navidades de Torrejón de Ardoz**, que el parque presenta como **
 Aquí tienes todo: fechas, horarios, precios, qué incluye la entrada, qué se paga aparte, cómo llegar y trucos para no perderte nada 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el parque abre a las <strong>16:00</strong> y cierra a las <strong>23:00</strong> (a las <strong>00:00</strong> los viernes, los sábados y el 7 de diciembre). La entrada cuesta <strong>5, 7 o 10 €</strong> según el día, los <strong>menores de 2 años entran gratis</strong> y el aparcamiento es <strong>gratuito</strong>. Cierra el 24 y el 31 de diciembre. <a href="#horarios-espectaculos">Horarios de los espectáculos ↓</a> · <a href="#mapa-de-las-magicas-navidades">Mapa de accesos ↓</a></div>
+
+<div class="article__callout">📌 <strong>Lo que queda (a 24 de diciembre):</strong> hoy y el 31 de diciembre está <strong>cerrado</strong>. Abre el <strong>25 de diciembre</strong> (de 16:00 a 00:00, entrada a 7 €), el <strong>26</strong> (10 €) y los días siguientes hasta el <strong>10 de enero</strong>, con cierre también el 5 y el 7 de enero. El <strong>6 de enero</strong> abre con entrada a 7 €. Los Días de la Familia a 5 € de diciembre ya pasaron (el último fue el 22).</div>
 
 <div class="guide__head" id="horarios-espectaculos"><span class="eyebrow">Espectáculos</span><h2>Horarios de los espectáculos: Elfo Travieso, Vuelo de Santa y Rocking Christmas</h2><p>Los pases cambian según la hora de cierre del parque: 23:00 o 00:00 (mira el calendario más abajo).</p></div>
 <div style="overflow-x:auto;margin:0 0 1rem"><table style="width:100%;border-collapse:collapse;border:2px solid #26397a;border-radius:12px;overflow:hidden">

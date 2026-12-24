@@ -56,12 +56,15 @@ relacionados:
   - navidad-en-elche
   - navidad-en-alicante
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Cartagena** celebra «Cartagena Mágica en Navidad» con un **encendido con 300 drones**, un **jardín de luz y seda** (Lucidum Aqua), **cinco mercadillos**, tres belenes y una **Cabalgata de Reyes** a la que los Reyes llegan por mar. Y con Teatro Romano, murallas y puerto como fondo.
 
 Te dejo fechas, horarios y lugares 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces desde el <strong>5 de diciembre</strong>; <strong>Lucidum Aqua</strong> del 17 de diciembre al 9 de enero; <strong>Papá Noel</strong> el 22 de diciembre a las 18:30; <strong>Preúvas</strong> el 30 de diciembre; <strong>Cabalgata</strong> el 5 de enero a las 18:00 (llegada por mar a las 12:30).</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚁</b><span>Encendido con drones</span></div><div><b>🛍️</b><span>5 mercadillos</span></div><div><b>🕊️</b><span>3 belenes</span></div><div><b>✨</b><span>Lucidum Aqua</span></div><div><b>🍇</b><span>Preúvas 30 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

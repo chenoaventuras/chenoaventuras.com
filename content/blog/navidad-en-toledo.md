@@ -54,12 +54,15 @@ relacionados:
   - navidad-en-fuenlabrada
   - getavoli-getafe-2026
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Toledo ya brilla: el **28 de noviembre** encendió sus luces en **Zocodover** con fuegos artificiales, y la plaza tiene un **espectáculo de luz y sonido** hasta el 7 de enero. El plato fuerte llega en el puente: un **videomapping en la Puerta de Bisagra** el **4 y 5 de diciembre**.
 
 Te cuento las fechas, los horarios y lo que hay hasta Reyes 👇
 
 <div class="article__callout">✨ <strong>Videomapping «Sigue la estrella de Toledo»:</strong> viernes <strong>4</strong> y sábado <strong>5 de diciembre</strong> en la <strong>Puerta de Bisagra</strong>, con pases a las <strong>19:00, 19:30, 20:00 y 20:30</strong>. Gratis.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Videomapping 4 y 5 dic</span></div><div><b>🎶</b><span>Luz y sonido en Zocodover</span></div><div><b>⭐</b><span>Belenes desde el 11 dic</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🎪</b><span>Circo gratis</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

@@ -52,12 +52,15 @@ relacionados:
   - navidad-en-badajoz
   - navidad-en-salamanca
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Cáceres** ha encendido su Navidad con **más de un millón de luces LED**, un videomapping en la **Plaza Mayor** y una **pista de hielo de 600 m²** como gran atracción. La ciudad medieval, Patrimonio de la Humanidad, es un escenario especialmente bonito de noche.
 
 Te cuento qué hay, qué ver en la Ciudad Monumental y cómo organizarlo 👇
 
 <div class="article__callout">💡 <strong>La atracción de 2026:</strong> una <strong>pista de hielo natural de 600 m²</strong> en el corredor navideño del paseo de Cánovas a la Plaza Mayor, prevista del <strong>4 de diciembre al 7 de enero</strong> (según los pliegos del Ayuntamiento), con mercado, atracciones y poblado navideño.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>💡</b><span>+1 millón de LED</span></div><div><b>⛸️</b><span>Pista de hielo 600 m²</span></div><div><b>🛍️</b><span>Mercado de Navidad</span></div><div><b>🎠</b><span>Atracciones y poblado</span></div><div><b>🏰</b><span>Ciudad Monumental</span></div></div>

@@ -52,12 +52,15 @@ relacionados:
   - navidad-en-burgos
   - navidad-en-vitoria
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Soria** encendió la Navidad el **4 de diciembre** y trae este año **Casa de Papá Noel**, **Zoo Luminoso** en la Alameda, **pista de hielo** y el décimo aniversario del festival **Vive la Magia**. La Cabalgata de Reyes cierra las fiestas el 5 de enero.
 
 Te cuento fechas, horarios y qué ver en la ciudad 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>Casa de Papá Noel</strong> (9-24 de diciembre) en el Espacio San Nicolás; <strong>Zoo Luminoso</strong> en la Alameda (18 de diciembre-6 de enero); <strong>pista de hielo</strong> con sesiones hasta el 7 de enero; <strong>Cabalgata de Reyes</strong> el 5 de enero a las 19:00.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>🎅</b><span>Casa de Papá Noel</span></div><div><b>🦁</b><span>Zoo Luminoso</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🪄</b><span>Vive la Magia</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

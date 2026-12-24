@@ -54,10 +54,13 @@ relacionados:
   - navidad-en-sevilla
   - navidad-en-granada
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Arcos de luces, villancicos sonando entre las calles y la Mezquita-Catedral iluminada sobre el río. La **Navidad en Córdoba 2026** arrancó el **jueves 3 de diciembre** con la inauguración del **Belén Municipal** y el **encendido de luces** en la calle **Cruz Conde**, con su famoso espectáculo de luz y sonido. Hay más de 400 actividades hasta Reyes.
 
 Te cuento las fechas del programa oficial y qué no perderte 👇
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido el 3 de diciembre</span></div><div><b>🎶</b><span>Luz y sonido en Cruz Conde</span></div><div><b>🚁</b><span>Drones en la Ribera</span></div><div><b>🌿</b><span>39 patios abiertos</span></div><div><b>👑</b><span>Cabalgata el 5 de enero</span></div></div>

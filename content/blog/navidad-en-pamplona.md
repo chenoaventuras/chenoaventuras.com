@@ -34,7 +34,7 @@ actividades:
   - t: "Excursión a la Selva de Irati y Ochagavía"
     u: "https://www.civitatis.com/es/pamplona/excursion-selva-irati-ochagavia/"
 faqTitulo: "Dudas sobre la Navidad en Pamplona"
-updated: 2026-12-09
+updated: 2026-12-24
 faq:
   - q: "¿Cuándo es la Feria de Navidad de la plaza del Castillo?"
     a: "Del 11 de diciembre de 2026 al 6 de enero de 2027, con artesanía y productos locales. Abre de 10:30 a 14:00 y de 17:00 a 20:30, y cierra el 25 de diciembre y el 1 de enero."
@@ -65,6 +65,8 @@ Pamplona enciende la Navidad el **lunes 30 de noviembre de 2026** a las **18:30*
 Te cuento el programa, el horario de las luces y lo que hay hasta Reyes 👇
 
 <div class="article__callout">💡 <strong>Encendido:</strong> lunes <strong>30 de noviembre</strong>, plaza Consistorial. Música desde las <strong>17:50</strong>, Argiluna a las <strong>18:20</strong> y encendido a las <strong>18:30</strong>. Gratis y al aire libre.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Encendido 30 nov</span></div><div><b>🎻</b><span>Argiluna</span></div><div><b>🕓</b><span>Desde las 17:45</span></div><div><b>⭐</b><span>Belén del Ayuntamiento</span></div><div><b>🎅</b><span>Olentzero 24 dic</span></div></div>

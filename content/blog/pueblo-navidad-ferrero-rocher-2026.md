@@ -7,7 +7,7 @@ lugar: 'Pueblos candidatos de Ferrero Rocher 2026'
 lat: 40.4065
 lng: -1.4442
 evento: true
-excerpt: 'Ciudad Rodrigo (Salamanca) y Cazorla (Jaén) son los finalistas del pueblo de la Navidad de Ferrero Rocher 2026. Te cuento hasta cuándo se vota, cuándo se sabe el ganador y qué ver en cada uno.'
+excerpt: 'Ciudad Rodrigo (Salamanca) ha ganado el pueblo de la Navidad de Ferrero Rocher 2026 frente a Cazorla (Jaén). Cómo fue el concurso, qué ver en Ciudad Rodrigo y qué pueblos llegaron a la final.'
 cover: /assets/img/blog/cazorla-que-ver/portada.webp
 tags:
   - Pueblos

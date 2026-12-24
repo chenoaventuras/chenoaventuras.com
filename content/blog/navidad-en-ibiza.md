@@ -54,12 +54,15 @@ relacionados:
   - navidad-en-valencia
   - navidad-en-castellon
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Ibiza** no es solo verano: **Eivissa, Ciutat del Nadal** reúne **más de 190 actividades** hasta el **10 de enero**, con mercado y mercado gastronómico en **Vara de Rey**, **feria de atracciones**, tren navideño gratuito, Nochevieja con campanadas y **Cabalgata de Reyes** por el puerto. Y con Dalt Vila iluminada de fondo.
 
 Te dejo lo que necesitas saber, con fechas y horarios 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces encendidas desde el <strong>28 de noviembre</strong>; <strong>mercado de Navidad</strong> en Vara de Rey hasta el 6 de enero; <strong>feria</strong> en Sa Joveria hasta el 10 de enero; <strong>Nochevieja</strong> en Vara de Rey (22:30-03:00); <strong>Cabalgata de Reyes</strong> el 5 de enero a las 18:00.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Luces 28 nov</span></div><div><b>🛍️</b><span>Mercado Vara de Rey</span></div><div><b>🎡</b><span>Feria Sa Joveria</span></div><div><b>🚂</b><span>Tren de Piruleto</span></div><div><b>🎆</b><span>Nochevieja</span></div><div><b>👑</b><span>Reyes 5 ene</span></div></div>

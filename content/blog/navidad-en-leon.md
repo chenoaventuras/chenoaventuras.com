@@ -2,7 +2,7 @@
 title: 'Navidad en León 2026: luces, horarios, atracciones y el ramo leonés'
 seoTitle: 'Navidad en León 2026: horario de las luces y planes'
 seoDescription: 'Navidad en León 2026: luces encendidas desde el 26 de noviembre (2,6 millones de LED en más de cien calles), horario de cada día hasta el 6 de enero, atracciones infantiles a 1,50 € con hora silenciosa y el ramo leonés.'
-updated: 2026-12-15
+updated: 2026-12-24
 date: 2026-11-29T14:00:00.000Z
 evento: true
 lugar: 'León'
@@ -49,6 +49,8 @@ Te dejo el horario de cada día, dónde están las atracciones y qué ver en el 
 
 <div class="article__callout">💡 <strong>Horario de las luces:</strong> lunes a jueves de <strong>18:00 a 00:00</strong>; viernes, sábados y vísperas de <strong>17:30 a 2:00</strong>; domingos y festivos de <strong>17:30 a 00:00</strong>. El 24 y 31 de diciembre y el 1 y 5 de enero, hasta las <strong>4:00</strong>.</div>
 
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>2,6 millones de luces</span></div><div><b>🌳</b><span>122 árboles iluminados</span></div><div><b>🎠</b><span>16 atracciones a 1,50 €</span></div><div><b>🤫</b><span>Hora silenciosa</span></div><div><b>🌿</b><span>Ramo leonés</span></div></div>
 
@@ -66,7 +68,7 @@ Te dejo el horario de cada día, dónde están las atracciones y qué ver en el 
 <div class="guide__head"><span class="eyebrow">Apunta las fechas</span><h2>Pista de hielo y cabalgatas en León</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>⛸️ Pista de hielo</h3><p><strong>Ice4city</strong>, en el aparcamiento exterior de Espacio León. Horario según el programa municipal: de 11:00 a 15:00 y de 16:00 a 22:00. No he encontrado las tarifas.</p></div>
-<div class="guide__tip"><h3>🛷 La Cabalgaza</h3><p>El <strong>sábado 19 de diciembre a las 19:00</strong>, desde el paseo de Papalaguinda.</p></div>
+<div class="guide__tip"><h3>🛷 La Cabalgaza</h3><p>Se celebró el <strong>sábado 19 de diciembre</strong> desde el paseo de Papalaguinda. Ya pasó este año; las luces y la Cabalgata de Reyes siguen.</p></div>
 <div class="guide__tip"><h3>👑 Cabalgata de Reyes</h3><p>El <strong>5 de enero a las 18:00</strong>, desde la explanada de Pendones Leoneses.</p></div>
 </div>
 <p class="guide__note">Datos del programa municipal publicado por la prensa local (Diario de León y Leonoticias). Pueden cambiar: confírmalo en la web del Ayuntamiento.</p>

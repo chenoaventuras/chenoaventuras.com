@@ -50,12 +50,15 @@ relacionados:
   - navidad-en-a-coruna
   - navidad-en-santiago-de-compostela
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Lugo** enciende la Navidad el **4 de diciembre** con **1,3 millones de microLED**, un **belén luminoso y un Mercado de Nadal** en la **Praza Maior** y más de **cien actividades** hasta enero. La muralla romana, Patrimonio de la Humanidad, es el mejor escenario.
 
 Te cuento qué hay, fechas y cómo combinarlo con la muralla 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>1.313.757 microLED</strong> y 241 arcos; <strong>Mercado de Nadal</strong> en la Praza Maior (4 de diciembre-5 de enero); <strong>carruseles gratuitos</strong> con bono y <strong>carpa intergeneracional</strong> gratis en la Praza da Horta do Seminario.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>💡</b><span>1,3 millones de microLED</span></div><div><b>🛍️</b><span>Mercado de Nadal</span></div><div><b>🎠</b><span>Carruseles gratis</span></div><div><b>🎪</b><span>Carpa gratuita</span></div><div><b>🧱</b><span>Muralla romana</span></div></div>

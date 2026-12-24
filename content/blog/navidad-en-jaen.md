@@ -50,12 +50,15 @@ relacionados:
   - navidad-en-cordoba
   - navidad-en-malaga
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Jaén** estrena una Navidad con **seis millones de luces LED**, **250 arcos** y **125 actividades** entre el **4 de diciembre** y el **6 de enero**. El encendido fue en la calle **Bernabé Soriano**, con música en directo.
 
 Te cuento qué hay, las fechas de la Cabalgata y qué ver en la ciudad del Santo Reino 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces desde el <strong>4 de diciembre</strong> (6 millones de LED, 250 arcos, 300 árboles); programa de <strong>125 actividades hasta el 6 de enero</strong>; <strong>Heraldo de los Reyes</strong> el 2 de enero y <strong>Cabalgata el 5 de enero</strong> a las 18:30 desde la Plaza de Santa María.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>💡</b><span>6 millones de LED</span></div><div><b>🎭</b><span>125 actividades</span></div><div><b>👑</b><span>Heraldo 2 ene</span></div><div><b>🚋</b><span>Cabalgata 5 ene</span></div><div><b>🏰</b><span>Catedral y castillo</span></div></div>

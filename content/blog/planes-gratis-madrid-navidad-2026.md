@@ -52,12 +52,15 @@ relacionados:
   - navidad-en-madrid
   - cortylandia-2026
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Madrid tiene en Navidad **muchísimos planes que no cuestan nada**: **luces** en más de 250 calles, **Cortylandia**, el **mercado de la Plaza Mayor**, **belenes** en Sol, Cibeles y el Retiro, **villancicos** en la Puerta del Sol y la **Cabalgata de Reyes**.
 
 Te los dejo ordenados, con fechas y horarios 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces <strong>hasta el 6 de enero</strong> · Cortylandia <strong>hasta el 5 de enero</strong> · mercado de la Plaza Mayor <strong>hasta el 31 de diciembre</strong> · belén de Sol <strong>hasta el 6 de enero</strong> · Cabalgata <strong>el 5 de enero a las 18:00</strong>.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Luces hasta el 6 ene</span></div><div><b>🎶</b><span>Cortylandia</span></div><div><b>🛍️</b><span>Mercado de la Plaza Mayor</span></div><div><b>🕊️</b><span>Belenes</span></div><div><b>🎤</b><span>Villancicos en Sol</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

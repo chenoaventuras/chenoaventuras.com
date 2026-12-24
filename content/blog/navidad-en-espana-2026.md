@@ -3,7 +3,7 @@ title: 'Navidad en España 2026: qué hacer en cada ciudad, con luces, mercados 
 seoTitle: 'Navidad en España 2026: guía por ciudades (luces y planes)'
 seoDescription: 'Navidad en España 2026 ciudad por ciudad: encendidos de luces, mercados navideños, pistas de hielo, belenes y cabalgatas en 66 destinos, con fechas y horarios de los programas oficiales.'
 date: 2026-12-06T20:00:00.000Z
-updated: 2026-12-06
+updated: 2026-12-24
 evento: true
 lugar: 'España'
 lat: 40.4155
@@ -48,6 +48,8 @@ relacionados:
 La Navidad de **2026** llena de luces, mercados y pistas de hielo casi todas las ciudades de España. Aquí tienes una guía con **66 destinos**, ordenados por comunidad, con enlace a la guía de cada uno: **encendido de luces, horarios, mercados, belenes, cabalgatas y qué ver**. Cada post está hecho con los programas oficiales y la prensa local del año.
 
 <div class="article__callout">🎄 <strong>Guías de toda España:</strong> <a href="/blog/encendido-luces-navidad-2026.html">calendario de encendidos</a> · <a href="/blog/cabalgata-de-reyes-2027.html">cabalgatas de Reyes 2027</a> · <a href="/blog/pistas-de-hielo-navidad-2026.html">pistas de hielo</a> · <a href="/blog/mercadillos-navidenos-espana-2026.html">mercados navideños</a> · <a href="/blog/belenes-vivientes-madrid-2026.html">belenes vivientes de Madrid</a> · <a href="/blog/cortylandia-2026.html">Cortylandia</a> · <a href="/blog/zambombas-de-jerez-2026.html">zambombas de Jerez</a> · <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">pueblo de Ferrero Rocher</a> · <a href="/blog/puente-de-diciembre-2026.html">puente de diciembre</a></div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>66 destinos</span></div><div><b>✨</b><span>Fechas de encendido</span></div><div><b>⛸️</b><span>Pistas de hielo</span></div><div><b>🛍️</b><span>Mercados</span></div><div><b>👑</b><span>Cabalgatas de Reyes</span></div></div>

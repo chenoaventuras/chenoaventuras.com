@@ -58,12 +58,15 @@ relacionados:
   - navidad-en-madrid
   - cortylandia-2026
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Madrid llena la Navidad de **belenes**: el de la **Puerta del Sol**, el de **Cibeles**, el **Belén del Príncipe** del Palacio Real, un **napolitano** en el Museo de Historia y otro dentro del **Retiro**. Casi todos son **gratis** y se pueden ver en una ruta de un día.
 
 Te dejo los **horarios**, las fechas y cómo organizar la ruta 👇
 
 <div class="article__callout">💡 <strong>Los dos grandes, gratis:</strong> el de la <strong>Real Casa de Correos</strong> (Sol) abre del 26 de noviembre al 6 de enero de 10:00 a 22:00; el de <strong>CentroCentro</strong> (Cibeles) del 26 de noviembre al 5 de enero de 10:30 a 19:00 (cierra los lunes). Ambos cierran el 25 de diciembre y el 1 de enero.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⭐</b><span>Belén de Sol</span></div><div><b>🏛️</b><span>Belén de Cibeles</span></div><div><b>👑</b><span>Belén del Príncipe</span></div><div><b>🇮🇹</b><span>Belén napolitano</span></div><div><b>🌳</b><span>Belén del Retiro</span></div><div><b>🆓</b><span>Casi todos gratis</span></div></div>

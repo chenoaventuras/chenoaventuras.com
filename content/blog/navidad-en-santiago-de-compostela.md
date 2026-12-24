@@ -56,12 +56,15 @@ relacionados:
   - navidad-en-a-coruna
   - luces-navidad-vigo
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Santiago de Compostela** encendió la Navidad el **1 de diciembre** en la praza do Obradoiro, con un **árbol transitable de 20 metros**, 290 arcos de luz y dos mercados navideños. Las fiestas siguen con belenes, el Mercado da Estrela y la carrera de Papá Noel.
 
 Te dejo las fechas, los horarios de los mercados y qué ver sin perderte la catedral 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces desde el <strong>1 de diciembre</strong>; mercado de <strong>Carreira do Conde hasta el 5 de enero</strong> (12:00-14:00 y 16:30-21:00); mercado de <strong>Área Central del 21 de diciembre al 5 de enero</strong>; <strong>Mercado da Estrela del 18 al 20 de diciembre</strong>.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 1 dic</span></div><div><b>🎄</b><span>Árbol de 20 m</span></div><div><b>🛍️</b><span>2 mercados navideños</span></div><div><b>🕊️</b><span>Belén de 500 figuras</span></div><div><b>🎅</b><span>Carrera de Papá Noel</span></div><div><b>🏛️</b><span>Catedral y Obradoiro</span></div></div>

@@ -34,7 +34,7 @@ actividades:
   - t: "Free tour por Ávila"
     u: "https://www.civitatis.com/es/avila/free-tour-avila/"
 faqTitulo: "Dudas sobre la Navidad en Salamanca"
-updated: 2026-12-15
+updated: 2026-12-24
 faq:
   - q: "¿Cuándo se encendieron las luces de Navidad de Salamanca en 2026?"
     a: "El jueves 26 de noviembre de 2026 a las 18:30 en la Plaza Mayor, con la Banda Municipal de Música y corales de la ciudad. Hay más de mil adornos en más de un centenar de calles y plazas."
@@ -61,6 +61,8 @@ Salamanca ha preparado una de sus Navidades más ambiciosas: un **árbol de 23 m
 Te cuento qué ver, horarios y fechas clave 👇
 
 <div class="article__callout">🐸 <strong>No te lo pierdas:</strong> «<strong>La rana que detuvo la Navidad</strong>», luz y sonido en la Plaza Mayor todos los días hasta el 5 de enero (excepto el 17 de diciembre), con pases a las <strong>18:30 y 19:30</strong> y un tercero a las <strong>21:00</strong> del 18 de diciembre al 5 de enero (salvo el 24 y el 31) y el 11, 12 y 13 de diciembre; dura unos 10 minutos, y el <strong>Jardín de los Deseos</strong> en el Huerto de Calixto y Melibea, de 18:30 a 22:00. Todo gratis.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>Árbol de 23 m</span></div><div><b>🐸</b><span>Videomapping de la rana</span></div><div><b>✨</b><span>Jardines de luz</span></div><div><b>⭐</b><span>Ruta de belenes</span></div><div><b>🎶</b><span>14 conciertos</span></div><div><b>🆓</b><span>Casi todo gratis</span></div></div>

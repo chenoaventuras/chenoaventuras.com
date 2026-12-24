@@ -52,12 +52,15 @@ relacionados:
   - navidad-en-caceres
   - navidad-en-huelva
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Badajoz** encendió la Navidad el **26 de noviembre** con **casi 1,5 millones de luces LED**, un **árbol de 21 metros** en la Plaza de España y un mercado de **50 casetas** en el paseo de San Francisco. El programa tiene más de cien actividades y llega hasta la Cabalgata de Reyes.
 
 Te cuento qué hay, dónde y qué ver en el casco antiguo 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> mercado del <strong>paseo de San Francisco</strong> (50 casetas, carrusel, talleres) y de la <strong>Plaza Alta</strong> (10 casetas), abiertos <strong>hasta el 5 de enero</strong>; árbol de 21 m en la Plaza de España; Belén Monumental desde el 4 de diciembre.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 26 nov</span></div><div><b>💡</b><span>1,5 millones de LED</span></div><div><b>🌲</b><span>Árbol de 21 m</span></div><div><b>🛍️</b><span>2 mercados navideños</span></div><div><b>🕊️</b><span>Belén Monumental</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

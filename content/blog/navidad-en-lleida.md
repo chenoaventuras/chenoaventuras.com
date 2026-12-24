@@ -56,12 +56,15 @@ relacionados:
   - navidad-en-huesca
   - navidad-en-zaragoza
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Lleida** enciende este año **20,5 km de calles** con más de **mil motivos**, estrena una **bola LED gigante en la plaza Sant Joan**, un **videomapping en la Paeria** y mantiene la **pista de hielo**. El encendido fue el **27 de noviembre** y las fiestas llegan hasta el **6 de enero**.
 
 Te cuento qué hay, fechas y qué ver en la ciudad de la Seu Vella 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>20,5 km de luces</strong> y 1.011 elementos decorativos; <strong>videomapping «L'aventura d'un desig»</strong> en la Paeria (27 de noviembre, 4 y 11 de diciembre); <strong>pista de hielo</strong> en la plaza Sant Joan; <strong>Cavalcada de Reis</strong> el 5 de enero.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>💡</b><span>20,5 km de luces</span></div><div><b>🎬</b><span>Videomapping en la Paeria</span></div><div><b>⛸️</b><span>Pista en Sant Joan</span></div><div><b>🎭</b><span>Factoria dels Reixos</span></div><div><b>👑</b><span>Cavalcada 5 ene</span></div></div>

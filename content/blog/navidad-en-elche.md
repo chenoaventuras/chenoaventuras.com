@@ -56,12 +56,15 @@ relacionados:
   - navidad-en-murcia
   - navidad-en-cartagena
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Elche** celebra «La Navidad de siempre» con **más de 160 actividades** hasta el 6 de enero, **más de dos millones de luces LED**, el espectáculo de las **Coronas de los Reyes Magos** en el Paseo de Jaca, un **mercado navideño**, belenes y **8 cabalgatas de Reyes** entre casco urbano y pedanías. Y, de paso, Basílica de Santa María y Palmeral.
 
 Te dejo lo más importante con las fechas oficiales 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces hasta el <strong>6 de enero</strong>; <strong>Coronas de los Reyes Magos</strong> con pases a las 19:00 y 21:00; <strong>cabalgata de Papá Noel</strong> el 19 de diciembre; <strong>Nochevieja</strong> con campanadas el 31; <strong>Campamento Real</strong> del 3 al 5 de enero y <strong>Cabalgata</strong> el 5 de enero.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>+2 M de luces LED</span></div><div><b>👑</b><span>Coronas de los Reyes</span></div><div><b>🛍️</b><span>Mercado navideño</span></div><div><b>🎅</b><span>Papá Noel 19 dic</span></div><div><b>🏕️</b><span>Campamento Real</span></div><div><b>🎆</b><span>Nochevieja</span></div></div>

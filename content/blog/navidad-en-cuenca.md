@@ -52,12 +52,15 @@ relacionados:
   - puente-de-diciembre-2026
   - navidad-en-teruel
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Cuenca** enciende este año **dos millones de luces LED** y suma un segundo encendido en el **Casco Antiguo** por los **30 años como Ciudad Patrimonio de la Humanidad**. El **Mercado Navideño de Carretería** (51 puestos) y una cabalgata por el centro completan el programa de unas **150 actividades**.
 
 Te cuento fechas, qué ver y cómo combinarlo con las Casas Colgadas 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces desde el <strong>4 de diciembre</strong>; <strong>Mercado Navideño de Carretería</strong> hasta el <strong>6 de enero</strong> (51 puestos); <strong>preúvas infantiles</strong> el 30 de diciembre y <strong>Cabalgata de Reyes</strong> el 5 de enero.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>💡</b><span>2 millones de LED</span></div><div><b>🛍️</b><span>51 puestos en Carretería</span></div><div><b>🎶</b><span>150 actividades</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div><div><b>🏰</b><span>Casco Antiguo</span></div></div>

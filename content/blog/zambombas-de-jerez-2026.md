@@ -33,7 +33,7 @@ actividades:
     u: "https://www.civitatis.com/es/cadiz/excursion-vejer-medina-sidonia/"
   - t: "Paseo en catamarán por la bahía de Cádiz"
     u: "https://www.civitatis.com/es/cadiz/paseo-catamaran-bahia-cadiz/"
-updated: 2026-12-09
+updated: 2026-12-24
 faqTitulo: "Dudas sobre las zambombas de Jerez"
 faq:
   - q: "¿Hasta cuándo hay zambombas en Jerez?"
@@ -59,6 +59,8 @@ Si hay una Navidad única en España es la de **Jerez**: villancicos flamencos a
 Te dejo los días fuertes, dónde ir y lo que hay que saber 👇
 
 <div class="article__callout">🔥 <strong>Los mejores días:</strong> el <strong>puente de diciembre</strong> (sábado 5, domingo 6 y lunes 7), el <strong>sábado 12</strong> (con la Zambomba BIC a las 13:00 en la plaza de la Asunción) y el <strong>sábado 19</strong>. La mayoría empiezan a las <strong>14:00</strong>.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔥</b><span>Villancicos y candela</span></div><div><b>📅</b><span>20 nov – 25 dic</span></div><div><b>🎉</b><span>18 zambombas el 5 dic</span></div><div><b>🏛️</b><span>Zambomba BIC</span></div><div><b>🆓</b><span>Casi todas gratis</span></div></div>

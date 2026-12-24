@@ -52,12 +52,15 @@ relacionados:
   - navidad-en-vitoria
   - navidad-en-logrono
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Burgos enciende la Navidad el **viernes 4 de diciembre**, justo antes del puente. Este año estrena **tres ángeles de 11 metros** con luz y sonido en el **puente de Santa María** y, desde el 19 de diciembre, **diez flores gigantes de luz** a los pies de la **Catedral**.
 
 Te cuento el programa del encendido y todo lo que hay hasta Reyes 👇
 
 <div class="article__callout">💡 <strong>Encendido, viernes 4 de diciembre:</strong> a las <strong>18:00</strong> en Gamonal (calle Francisco Grandmontagne) y a las <strong>19:30</strong> en la <strong>Plaza Mayor</strong>, con el espectáculo «Todo comienza con una chispa» de circo, danza y videomapping.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Encendido 4 dic</span></div><div><b>👼</b><span>Ángeles de 11 m</span></div><div><b>🌸</b><span>Flores gigantes</span></div><div><b>🏘️</b><span>Pueblo Navideño</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🎶</b><span>Corales en el Espolón</span></div></div>

@@ -54,12 +54,15 @@ relacionados:
   - navidad-en-vitoria
   - navidad-en-bilbao
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 Este año San Sebastián da la bienvenida a la Navidad a lo grande: el **viernes 4 de diciembre a las 19:30**, un espectáculo de **luces láser y 1.000 drones** sobre la **bahía de La Concha**, el doble que el año pasado. Después se encienden las luces desde la terraza del Ayuntamiento.
 
 Te cuento dónde verlo, cómo llegar y qué más hay hasta Reyes 👇
 
 <div class="article__callout">🚁 <strong>Inauguración:</strong> viernes <strong>4 de diciembre, 19:30</strong>, en la bahía de La Concha. Gratis. El mejor sitio es la <strong>barandilla de La Concha</strong>, del Náutico a los relojes. Ve en transporte público: se corta el tráfico en todo el entorno.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚁</b><span>1.000 drones</span></div><div><b>🌲</b><span>Pino de 18 m</span></div><div><b>🔮</b><span>Bola de 12 m</span></div><div><b>🎡</b><span>Noria de 32 m</span></div><div><b>🛍️</b><span>67 casetas</span></div><div><b>🌭</b><span>Santo Tomás</span></div></div>

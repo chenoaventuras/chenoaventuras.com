@@ -1,7 +1,7 @@
 ---
-title: 'Navidad en Alcobendas 2026: Brilla Navibendas, pista de hielo, zambomba con David DeMaría y Cabalgata'
+title: 'Navidad en Alcobendas 2026: Navibendas, pista de hielo y Cabalgata de Reyes'
 seoTitle: 'Navidad en Alcobendas 2026: Navibendas, hielo y Cabalgata'
-seoDescription: 'Navidad en Alcobendas 2026: Navibendas y su pista de hielo (hasta el 10 ene), Brilla Navibendas con 8.000 guirnaldas LED, zambomba gratis el 20 dic con David DeMaría y Cabalgata de Reyes el 5 de enero.'
+seoDescription: 'Navidad en Alcobendas 2026: Navibendas y su pista de hielo (hasta el 10 ene), Brilla Navibendas con 8.000 guirnaldas LED, preúvas el 27 y 31 dic y Cabalgata de Reyes el 5 de enero.'
 date: 2026-12-06T12:00:00.000Z
 updated: 2026-12-15
 evento: true
@@ -20,7 +20,7 @@ lugar: 'Alcobendas'
 lat: 40.5475
 lng: -3.642
 provincia: Madrid
-excerpt: 'Navidad en Alcobendas 2026: Navibendas con pista de hielo hasta el 10 de enero, el recorrido de luz Brilla Navibendas, ocho osos luminosos, zambomba gratuita el 20 de diciembre y Cabalgata de Reyes con 21 carrozas.'
+excerpt: 'Navidad en Alcobendas 2026: Navibendas con pista de hielo hasta el 10 de enero, el recorrido de luz Brilla Navibendas, ocho osos luminosos, preúvas el 27 y el 31 de diciembre y Cabalgata de Reyes con 21 carrozas.'
 cover: /assets/img/blog/navidad-en-alcobendas/portada-navibendas.webp
 tags:
   - Actividades
@@ -62,10 +62,10 @@ faq:
 
 Te dejo lo más importante, con fechas y lugares 👇
 
-<div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>Navibendas</strong> abierto del 4 de diciembre al 5 de enero (pista de hielo hasta el <strong>10 de enero</strong>); <strong>zambomba</strong> gratis el <strong>20 de diciembre</strong> a las 18:00; <strong>preúvas</strong> el 27 de diciembre a las 11:15; <strong>Cabalgata</strong> el 5 de enero a las 18:00.</div>
+<div class="article__callout">💡 <strong>Lo que queda (a 24 de diciembre):</strong> <strong>Navibendas</strong> abierto hasta el 5 de enero (pista de hielo hasta el <strong>10 de enero</strong>); <strong>preúvas</strong> el 27 de diciembre a las 11:15 y el 31 a las 11:30; <strong>Cabalgata</strong> el 5 de enero a las 18:00. La zambomba gratuita del 20 de diciembre ya se celebró.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🎡</b><span>Navibendas</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>💡</b><span>Brilla Navibendas</span></div><div><b>🐻</b><span>8 osos luminosos</span></div><div><b>🎶</b><span>Zambomba 20 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
+<div class="etiles"><div><b>🎡</b><span>Navibendas</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>💡</b><span>Brilla Navibendas</span></div><div><b>🐻</b><span>8 osos luminosos</span></div><div><b>🎶</b><span>Preúvas 27 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Datos prácticos</span><h2>Navibendas: horarios, precios y cómo moverte</h2></div>
 <div class="guide__tips">
@@ -126,7 +126,7 @@ Te dejo lo más importante, con fechas y lugares 👇
 <li><span>Pista de hielo (600 m²)</span><b>Hasta el 10 ene</b></li>
 <li><span>Brilla Navibendas (Jardines de la Memoria)</span><b>Gratis, libre</b></li>
 <li><span>Gran Belén Municipal (Patio de Encuentros)</span><b>Hasta el 6 ene</b></li>
-<li><span>Zambomba de Jerez con David DeMaría, Juan Peña y Nuria Fergó (Plaza Mayor)</span><b>20 dic · 18:00</b></li>
+<li><span>Zambomba de Jerez con David DeMaría, Juan Peña y Nuria Fergó (Plaza Mayor)</span><b>20 dic · ya celebrada</b></li>
 <li><span>Preúvas (Plaza del Pueblo)</span><b>27 dic · 11:15</b></li>
 <li><span>Preúvas infantiles (Navibendas)</span><b>31 dic · 11:30</b></li>
 <li><span>Cabalgata de Reyes (Bulevar Salvador Allende)</span><b>5 ene · 18:00</b></li>
@@ -137,12 +137,12 @@ Te dejo lo más importante, con fechas y lugares 👇
 <li><strong>Con niños pequeños:</strong> ve a primera hora de la tarde, cuando hay menos gente, y deja la pista de hielo y las atracciones para antes de que anochezca.</li>
 <li><strong>Para ver las luces:</strong> espera a que oscurezca y haz Brilla Navibendas y, después, la ruta de los osos luminosos por el centro.</li>
 <li><strong>Si vas del 22 de diciembre al 5 de enero:</strong> el recinto abre seguido de 11 a 22 h, así que puedes ir a mediodía o por la noche.</li>
-<li><strong>Combínalo con la zambomba</strong> gratuita del 20 de diciembre en la Plaza Mayor, a las 18:00.</li>
+<li><strong>Combínalo con las preúvas</strong> del 27 de diciembre en la Plaza del Pueblo, a las 11:15.</li>
 </ul>
 
 <!--actividades-->
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un plan familiar en Alcobendas</h2><ul><li><b>Tarde</b>: Navibendas: atracciones, talleres y pista de hielo.</li><li><b>Al anochecer</b>: Brilla Navibendas en los Jardines de la Memoria.</li><li><b>Después</b>: Ruta de los osos luminosos por el centro.</li><li><b>Sábado 20 dic</b>: Zambomba gratuita en la Plaza Mayor.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un plan familiar en Alcobendas</h2><ul><li><b>Tarde</b>: Navibendas: atracciones, talleres y pista de hielo.</li><li><b>Al anochecer</b>: Brilla Navibendas en los Jardines de la Memoria.</li><li><b>Después</b>: Ruta de los osos luminosos por el centro.</li><li><b>27 dic, 11:15</b>: preúvas en la Plaza del Pueblo.</li></ul></div>
 
 
 <!--faq-->

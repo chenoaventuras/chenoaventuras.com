@@ -52,12 +52,15 @@ relacionados:
   - luces-navidad-vigo
   - navidad-en-lugo
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Ourense** enciende la Navidad el **4 de diciembre** en la **Alameda**, con la centenaria **Esperanza Cortiñas** pulsando el botón. Siguen un **mercado en el parque de San Lázaro**, el **Poblado de Navidad**, el **belén de Arturo Baltar**, un carrusel en la plaza Mayor y las visitas de Papá Noel hasta el **5 de enero**.
 
 Te cuento fechas, horarios y qué ver en la ciudad de las termas 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>mercado de San Lázaro</strong> del 4 de diciembre al 7 de enero (11:00-14:00 y 17:00-22:00); <strong>Poblado de Navidad</strong> y <strong>belén de Baltar</strong> del 17 de diciembre al 6 de enero; <strong>carrusel</strong> de la plaza Mayor del 18 de diciembre al 4 de enero.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>🛍️</b><span>Mercado de San Lázaro</span></div><div><b>🏘️</b><span>Poblado de Navidad</span></div><div><b>🕊️</b><span>Belén de Baltar</span></div><div><b>🎠</b><span>Carrusel y trenes</span></div><div><b>♨️</b><span>Termas de Ourense</span></div></div>

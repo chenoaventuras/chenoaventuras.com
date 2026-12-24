@@ -34,7 +34,7 @@ actividades:
   - t: "Free tour por Santander"
     u: "https://www.civitatis.com/es/santander/free-tour-santander/"
 faqTitulo: "Dudas sobre la Navidad en Santander"
-updated: 2026-12-09
+updated: 2026-12-24
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Santander en 2026?"
     a: "El viernes 4 de diciembre de 2026 en la plaza del Ayuntamiento, según la web municipal de Navidad. La prensa local sitúa el acto a las 18:30."
@@ -57,6 +57,8 @@ Santander enciende la Navidad el **viernes 4 de diciembre de 2026** en la **plaz
 Te cuento lo que ya está confirmado y lo que falta, que el Ayuntamiento aún no ha publicado su programa completo 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> las luces están encendidas desde el <strong>4 de diciembre</strong>. La <strong>pista de hielo</strong> de la plaza Porticada abre todos los días de <strong>10:00 a 22:00</strong> y el <strong>mercado navideño</strong> de los Jardines de Pereda, de <strong>10:30 a 14:30 y de 17:00 a 21:30</strong>, los dos hasta el 6 de enero. El parque de luces <strong>Navilia</strong> abre todos los días desde las <strong>17:30</strong> hasta el <strong>10 de enero</strong>. Programa completo en <a href="https://navidad.santander.es/programacion/" target="_blank" rel="noopener">navidad.santander.es</a>.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Encendido 4 dic</span></div><div><b>✨</b><span>Navilia</span></div><div><b>⛸️</b><span>Pista en la Porticada</span></div><div><b>🛍️</b><span>Mercado navideño</span></div></div>

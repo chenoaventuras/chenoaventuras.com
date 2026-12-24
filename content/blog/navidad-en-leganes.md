@@ -54,12 +54,15 @@ relacionados:
   - navidad-en-fuenlabrada
   - navidad-en-alcorcon
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Leganés** celebra la Navidad con el programa municipal **«Leganés tiene estrella»**, que arranca el **11 de diciembre** en la **Plaza Mayor** y se reparte también por los barrios de San Nicasio, La Fortuna y El Carrascal. Hay **Papá Noel**, **zambombá**, **preuvas**, **Tardevieja** y una **Gran Cabalgata de Reyes** el 5 de enero.
 
 Te dejo lo más importante del programa oficial 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>inauguración</strong> el 11 de diciembre a las 19:00; <strong>Papá Noel</strong> el 19; <strong>preuvas</strong> el 30; <strong>Gran Cabalgata</strong> el 5 de enero a las 17:30 de la Fuente Grecia a la Plaza Mayor.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌟</b><span>Inauguración 11 dic</span></div><div><b>🎅</b><span>Papá Noel 19 dic</span></div><div><b>🎶</b><span>Zambombá 22 dic</span></div><div><b>🍇</b><span>Preuvas 30 dic</span></div><div><b>✉️</b><span>Cartas 4 ene</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

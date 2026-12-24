@@ -52,12 +52,15 @@ relacionados:
   - zambombas-de-jerez-2026
   - navidad-en-cadiz
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Huelva** enciende este año **3,6 millones de luces LED** para celebrar sus **150 años de ciudad**. Las luces llegaron el **27 de noviembre**, con el **Techo Mágico** de la Gran Vía y la plaza de las Monjas y el nuevo **Belén de Autómatas** en la plaza de la Merced.
 
 Te cuento qué hay, los horarios de cada cosa y cómo combinarlo con la ruta colombina 👇
 
 <div class="article__callout">💡 <strong>Novedades de 2026:</strong> el <strong>Techo Mágico</strong> (pases de luz y sonido a las 19:00 y 20:00; a las 21:00 viernes, sábados, festivos y vísperas) y el <strong>Belén de Autómatas</strong> de la plaza de la Merced, con más de 50 pases semanales de diez minutos.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>💡</b><span>3,6 millones de LED</span></div><div><b>🏠</b><span>Techo Mágico</span></div><div><b>🕊️</b><span>Belén de Autómatas</span></div><div><b>⛸️</b><span>Pista en Isla Chica</span></div><div><b>❄️</b><span>6 nevadas artificiales</span></div></div>

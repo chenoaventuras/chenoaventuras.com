@@ -52,12 +52,15 @@ relacionados:
   - puente-de-diciembre-2026
   - navidad-en-cuenca
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Teruel** enciende la Navidad con **325.515 luces LED** y una fiesta infantil en la **Plaza del Torico**. El encendido fue el **3 de diciembre** y reúne villancicos, chocolatada y a cientos de escolares. La ciudad mudéjar con sus torres es un escenario único.
 
 Te cuento qué hay, qué ver y cómo combinar Navidad y patrimonio 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>325.515 luces LED</strong> en 310 figuras y motivos; nueva iluminación en la avenida Sagunto y cortinas de LED en la <strong>calle Amantes</strong>; el encendido fue el <strong>3 de diciembre a las 19:00</strong> en la Plaza del Torico.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 3 dic</span></div><div><b>💡</b><span>325.515 luces LED</span></div><div><b>🐂</b><span>Plaza del Torico</span></div><div><b>🎶</b><span>Villancicos infantiles</span></div><div><b>🍫</b><span>Chocolatada</span></div><div><b>🏰</b><span>Torres mudéjares</span></div></div>

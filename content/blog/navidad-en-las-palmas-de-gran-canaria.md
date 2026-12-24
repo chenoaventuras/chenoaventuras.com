@@ -50,12 +50,15 @@ relacionados:
   - navidad-en-santa-cruz-de-tenerife
   - tenerife-que-ver
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Las Palmas de Gran Canaria** enciende este año **dos millones de luces LED** y una **Ciudad de la Navidad** en la plaza de Canarias, con **pista de hielo natural**. El encendido fue el **26 de noviembre** en la plaza de Santa Ana. Este año **no habrá belén de arena** en Las Canteras.
 
 Te dejo horarios, qué ver y cómo combinarlo con Vegueta y Triana 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> espectáculo de luz en <strong>Santa Ana y Triana</strong> (27 de noviembre-5 de enero, 19:30 todos los días y 20:30 de jueves a domingo); <strong>Ciudad de la Navidad</strong> en la plaza de Canarias (4 de diciembre-5 de enero); <strong>sin belén de arena</strong> en 2026.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 26 nov</span></div><div><b>💡</b><span>2 millones de LED</span></div><div><b>🎇</b><span>Espectáculo en Triana</span></div><div><b>⛸️</b><span>Pista de hielo natural</span></div><div><b>🎡</b><span>Feria en El Refugio</span></div><div><b>🏖️</b><span>Sin belén de arena</span></div></div>

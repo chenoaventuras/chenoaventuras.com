@@ -3,7 +3,7 @@ title: 'Navidad en Alicante 2026: árbol de 19 metros, Belén Gigante y pista de
 seoTitle: 'Navidad en Alicante 2026: Belén Gigante, árbol y pista de hielo'
 seoDescription: 'Navidad en Alicante 2026: luces encendidas desde el 20 de noviembre (2,5 millones de LED y árbol de 19 m en la avenida de la Constitución), Belén Gigante inaugurado el 4 de diciembre, pista de hielo en la Plaza de Toros y mercados.'
 date: 2026-11-29T13:00:00.000Z
-updated: 2026-12-15
+updated: 2026-12-24
 evento: true
 lugar: 'Alicante'
 lat: 38.3452
@@ -56,6 +56,8 @@ Alicante ya está iluminada: el **20 de noviembre** encendió más de **2,5 mill
 Te cuento qué ver, fechas y lo que aún falta por confirmar 👇
 
 <div class="article__callout">⭐ <strong>Ya abierto:</strong> el <strong>Belén Monumental (récord Guinness)</strong> se inauguró el <strong>viernes 4 de diciembre a las 20:00</strong> en la plaza del Ayuntamiento, con espectáculo de luz y sonido. Del <strong>8 al 12 de diciembre</strong>, el espectáculo holográfico <strong>«El asombroso viaje de San Nicolás»</strong> en la Rambla (10 pases de 6 minutos entre las 19:00 y las 22:00). La <strong>Cabalgata de Reyes</strong> es el <strong>5 de enero a las 19:00</strong>.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>Árbol de 19 m</span></div><div><b>⭐</b><span>Belén Gigante</span></div><div><b>💡</b><span>2,5 millones de luces</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🛍️</b><span>Mercado de Artesanía</span></div></div>

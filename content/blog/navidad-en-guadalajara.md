@@ -56,12 +56,15 @@ relacionados:
   - magicas-navidades-torrejon
   - navidad-en-san-sebastian-de-los-reyes
   - pistas-de-hielo-navidad-2026
+updated: 2026-12-24
 ---
 **Guadalajara** enciende este año **1,5 millones de luces LED**, estrena **300 drones** el 2 y 3 de enero y mantiene el **Paseo de la Navidad** con pista de hielo, mercado y Papá Noel. La **Cabalgata de Reyes** recupera **animales**, con ocas y bueyes además de caballos y camellos.
 
 Te cuento fechas, qué ver y cómo es la Cabalgata 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces desde el <strong>4 de diciembre</strong>; <strong>drones</strong> el 2 y 3 de enero; <strong>Belén Monumental</strong> desde el 11 de diciembre; <strong>Cabalgata de Reyes</strong> el 5 de enero, con salida en el paseo de la Estación.</div>
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>💡</b><span>1,5 millones de LED</span></div><div><b>🚁</b><span>300 drones</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🕊️</b><span>Belén Monumental</span></div><div><b>👑</b><span>Cabalgata con animales</span></div></div>

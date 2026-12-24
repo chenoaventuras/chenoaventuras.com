@@ -3,7 +3,7 @@ title: 'Mercadillos navideños de España 2026: fechas y horarios de los mejores
 seoTitle: 'Mercadillos navideños 2026 en España: fechas y horarios'
 seoDescription: 'Los mercadillos de Navidad de España en 2026 con fechas, horarios y número de casetas: Santa Llúcia (Barcelona), Plaza Mayor de Madrid, Feria del Belén de Sevilla, Oviedo, Gijón, Valladolid, Bilbao, San Sebastián, Zaragoza, Palma, Vigo, Badajoz, Segovia, Santiago, Girona, Cuenca, Lugo y Ourense.'
 date: 2026-11-29T07:00:00.000Z
-updated: 2026-12-15
+updated: 2026-12-24
 evento: true
 lugar: 'España'
 lat: 40.4155
@@ -46,6 +46,8 @@ relacionados:
 Pocas cosas huelen más a Navidad que un **mercadillo**: castañas asadas, figuritas de belén, turrón y luces. Te dejo los **mejores mercadillos navideños de España en 2026**, con sus **fechas, horarios y casetas**, para que no llegues cuando ya han cerrado.
 
 Ojo: los de **Barcelona** y la **Feria del Belén de Sevilla** cierran antes de Navidad, y casi todos los del norte siguen hasta Reyes 👇
+
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>23 mercadillos</span></div><div><b>📅</b><span>Fechas 2026</span></div><div><b>🕓</b><span>Horarios</span></div><div><b>🆓</b><span>Entrada libre</span></div><div><b>⭐</b><span>Belenes y caganers</span></div></div>
