@@ -1,6 +1,6 @@
 ---
 title: 'Belenes de Madrid 2026: dónde verlos, horarios y los mejores gratis'
-seoTitle: 'Belenes de Madrid 2026: dónde verlos, horarios y gratis'
+seoTitle: 'Belenes en Madrid 2026: Palacio Real, Sol, horarios y ruta'
 seoDescription: 'Belenes de Madrid 2026: Real Casa de Correos (Sol), CentroCentro (Cibeles), Palacio Real, Museo de Historia, Retiro y la colección Basanta-Martín. Fechas, horarios y cuáles son gratis.'
 date: 2026-12-06T12:00:00.000Z
 evento: true

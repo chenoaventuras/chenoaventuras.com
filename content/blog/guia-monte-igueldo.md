@@ -1,6 +1,6 @@
 ---
 title: 'Guía del Monte Igueldo: las 19 atracciones y sus precios'
-seoTitle: 'Monte Igueldo: las 19 atracciones, precios y funicular'
+seoTitle: 'Monte Igueldo: parque de atracciones, precios y funicular'
 seoDescription: 'Atracciones del Monte Igueldo una a una, con precios, el funicular, la Montaña Suiza, el Paseo de la Risa, dónde comer y las mejores vistas de la Concha.'
 date: 2026-10-06T10:00:00.000Z
 lugar: 'Monte Igueldo'

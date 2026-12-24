@@ -1,6 +1,6 @@
 ---
 title: 'Cortylandia 2026: horarios de los pases, fechas y la nueva «Estación Invernal»'
-seoTitle: 'Cortylandia 2026: cuándo empieza, horarios de los pases y tema'
+seoTitle: 'Cortylandia 2026: horario de los pases en Madrid y cuánto dura'
 seoDescription: 'Cortylandia 2026 ya está en marcha: empezó el 20 de noviembre y dura hasta el 5 de enero. Horarios de todos los pases (12, 13, 14 y de 17 a 21 h), días sin función, la nueva «Estación Invernal», cómo llegar y trucos para verlo sin agobios.'
 date: 2026-11-24T23:30:00.000Z
 evento: true
