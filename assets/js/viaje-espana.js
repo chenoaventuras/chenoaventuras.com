@@ -59,6 +59,16 @@
       c.width = img.width; c.height = img.height;
       var g = c.getContext("2d");
       g.drawImage(img, 0, 0);
+      // los dibujos dejan una franja vacía abajo: se recorta para que el paisaje llegue hasta el suelo
+      z.cropH = img.height;
+      try {
+        var d = g.getImageData(0, 0, c.width, c.height).data, W = c.width, H = c.height, ink = [];
+        for (var yy = 0; yy < H; yy++) { var n = 0; for (var xx = 0; xx < W; xx += 4) { var o = (yy * W + xx) * 4; if (d[o] < 205) n++; } ink.push(n / (W / 4)); }
+        for (yy = Math.floor(H * 0.45); yy < H * 0.95; yy++) {
+          var empty = true; for (var k = yy; k < Math.min(H, yy + Math.floor(H * 0.06)); k++) if (ink[k] > 0.02) { empty = false; break; }
+          if (empty) { z.cropH = yy + 2; break; }
+        }
+      } catch (e) {}
       g.globalCompositeOperation = "multiply";
       var gr = g.createLinearGradient(0, 0, 0, c.height);
       gr.addColorStop(0, z.sky[0]); gr.addColorStop(1, z.sky[1]);
@@ -216,7 +226,7 @@
     [12, 20, 27, 34, 40].forEach(function (t) { block(t, 1, 1, "valla"); });
     coinArc(11, 1, 4); coinArc(19, 1, 4); coinArc(26, 1, 4); coinArc(33, 1, 4); coinArc(39, 1, 4);
     plat(45, 3, 3); plat(49, 4, 2); stamp(49.5, 5);
-    triggers.toroStart = X(4); triggers.toroEnd = X(53);
+    triggers.toroStart = X(4); triggers.toroEnd = X(53); triggers.corral = X(55) + 40;
 
     /* País Vasco */
     zone("euskadi");
@@ -239,7 +249,7 @@
     /* Valencia */
     zone("valencia");
     ground(0, 18); gapWater(18, 21); ground(21, 60);
-    deco("cartel", 5); deco("hemisferic", 7); deco("naranjo", 15); deco("naranjo", 27); deco("falla", 46); deco("naranjo", 55);
+    deco("cartel", 5); deco("naranjo", 15); deco("naranjo", 27); deco("falla", 46); deco("naranjo", 55);
     plat(18.3, 2, 2.4, "paella"); plat(24, 2, 3, "paella"); plat(30, 4, 3, "paella"); plat(36, 2, 3, "paella");
     enemy("naranja", 10); enemy("naranja", 28); enemy("naranja", 43); enemy("naranja", 52);
     coinRow(4, 1, 4); coinRow(24, 3, 3); coinRow(30, 5, 3); stamp(31, 6); coinRow(36, 3, 3);
@@ -261,7 +271,7 @@
   /* ---------- estado ---------- */
   var player, camX, keys = { l: false, r: false, j: false }, jumpHeld = false, jumpBuf = 0;
   var state = "intro"; // intro | play | dead | over | win
-  var score, nCoins, nStamps, nEn = 0, nToro = 0, lives, timeT, checkpoint, toro, sparks, sparkT, msg, msgT, zoneShown, particles, winT, best = 0, deadT;
+  var floats = [], score, nCoins, nStamps, nEn = 0, nToro = 0, lives, timeT, checkpoint, toro, sparks, sparkT, msg, msgT, zoneShown, particles, winT, best = 0, deadT;
   try { best = parseInt(localStorage.getItem("cheno-viaje-best") || "0", 10) || 0; } catch (e) {}
 
   /* El orden de los lugares cambia en cada partida, para que no se vean siempre
@@ -274,7 +284,7 @@
     shuffleZones();
     buildLevel();
     score = 0; nCoins = 0; nStamps = 0; nEn = 0; nToro = 0; lives = 3; winBonus = { time: 0, lives: 0, full: false }; timeT = 0; checkpoint = 2 * T;
-    sparks = []; sparkT = 0; particles = []; msg = ""; msgT = 0; zoneShown = -1; winT = 0;
+    sparks = []; sparkT = 0; particles = []; floats = []; msg = ""; msgT = 0; zoneShown = -1; winT = 0;
     spawnPlayer();
   }
   function spawnPlayer() {
@@ -310,6 +320,7 @@
   function overlap(a, b) { return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y; }
   function zoneAt(x) { return Math.max(0, Math.min(ZONES.length - 1, Math.floor(x / ZW))); }
   function say(t, d) { msg = t; msgT = d || 1.6; }
+  function pop(x, y, t, col) { floats.push({ x: x, y: y, t: 1, txt: t, col: col }); } // puntos que suben donde los ganas
   function puff(x, y, col, n) { for (var i = 0; i < (n || 8); i++) particles.push({ x: x, y: y, vx: (Math.random() - .5) * 220, vy: -Math.random() * 220, t: .6, col: col || "#fff" }); }
 
   function moveBody(b, dt, isPlayer) {
@@ -354,6 +365,7 @@
   /* ---------- actualización ---------- */
   function update(dt) {
     if (msgT > 0) msgT -= dt;
+    floats.forEach(function (f) { f.t -= dt; f.y -= 38 * dt; }); floats = floats.filter(function (f) { return f.t > 0; });
     particles.forEach(function (p) { p.t -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 900 * dt; });
     particles = particles.filter(function (p) { return p.t > 0; });
 
@@ -402,8 +414,8 @@
     if (z !== zoneShown) { zoneShown = z; if (z * ZW + 2 * T > checkpoint) checkpoint = z * ZW + 2 * T; }
 
     /* monedas y sellos */
-    for (var i = 0; i < coins.length; i++) { var c = coins[i]; if (!c.taken && Math.abs(c.x + 8 - (P.x + P.w / 2)) < 18 && Math.abs(c.y + 8 - (P.y + P.h / 2)) < 34) { c.taken = true; nCoins++; score += 10; sfx.coin(); } }
-    for (i = 0; i < stamps.length; i++) { var s = stamps[i]; if (!s.taken && overlap(P, { x: s.x, y: s.y, w: 22, h: 22 })) { s.taken = true; nStamps++; score += 1000; sfx.stamp(); say("¡Sello de " + ZONES[s.z].name + "! +1000", 2); puff(s.x + 11, s.y + 11, "#e0b23c", 14); } }
+    for (var i = 0; i < coins.length; i++) { var c = coins[i]; if (!c.taken && Math.abs(c.x + 8 - (P.x + P.w / 2)) < 18 && Math.abs(c.y + 8 - (P.y + P.h / 2)) < 34) { c.taken = true; nCoins++; score += 10; sfx.coin(); pop(c.x + 8, c.y, "+10", "#ffe08a"); } }
+    for (i = 0; i < stamps.length; i++) { var s = stamps[i]; if (!s.taken && overlap(P, { x: s.x, y: s.y, w: 22, h: 22 })) { s.taken = true; nStamps++; score += 1000; pop(s.x + 11, s.y - 4, "+1000", "#ffcf4a"); sfx.stamp(); say("¡Sello de " + ZONES[s.z].name + "! +1000", 2); puff(s.x + 11, s.y + 11, "#e0b23c", 14); } }
 
     /* enemigos */
     enemies.forEach(function (e) {
@@ -427,7 +439,7 @@
         var stomp = P.vy > 60 && P.y + P.h - e.y < 20 && def.stomp !== false;
         if (stomp) {
           e.alive = false; e.dead = 1.5; e.vy = def.fly ? -200 : -260; e.vx = def.fly ? 160 : 0;
-          P.vy = jumpHeld ? -560 : -400; score += 100; nEn++; sfx.stomp(); puff(e.x + e.w / 2, e.y, def.puff, 10);
+          P.vy = jumpHeld ? -560 : -400; score += 100; nEn++; pop(e.x + e.w / 2, e.y - 6, "+100", "#fff"); sfx.stomp(); puff(e.x + e.w / 2, e.y, def.puff, 10);
           if (def.say) say(def.say, 1);
         } else hurt();
       }
@@ -452,10 +464,15 @@
       toro.stuck = toro.x - bx < toro.vx * dt * 0.3 ? (toro.stuck || 0) + dt : 0;
       if (toro.y > GY + 40) { toro.x = camX - 20; toro.y = GY - toro.h; toro.vy = 0; } // si cae a un hueco, vuelve a salir
       if (toro.x < camX - 24) toro.x = camX - 24; // nunca se queda escondido detrás de la pantalla
+      if (toro.x + toro.w / 2 > triggers.corral) toro.x = triggers.corral - toro.w / 2; // nunca pasa de largo el corral
       if (overlap(P, { x: toro.x + 8, y: toro.y + 4, w: toro.w - 10, h: toro.h - 4 })) hurt();
-      if (P.x > triggers.toroEnd) { toro.active = false; toro.done = true; toro.gone = 1.5; score += 300; nToro++; sfx.ole(); say("¡Olé! El toro entra al corral +300", 2.2); }
+      if (P.x > triggers.toroEnd) { toro.active = false; toro.done = true; toro.gone = 4; toro.fade = 1; score += 300; nToro++; sfx.ole(); say("¡Olé! El toro entra al corral +300", 2.2); }
     }
-    if (toro.gone > 0) { toro.gone -= dt; toro.x += 140 * dt; }
+    if (toro.gone > 0) { // corre hasta el corral y se mete dentro
+      toro.gone -= dt;
+      if (toro.x + toro.w / 2 < triggers.corral) { toro.x += 180 * dt; toro.y = GY - toro.h; }
+      else { toro.fade -= dt * 2.5; if (toro.fade <= 0) toro.gone = 0; }
+    }
 
     /* mascletà: petardos que caen en Valencia */
     var m = triggers.mascleta;
@@ -533,35 +550,20 @@
     if (!e.alive) { ctx.globalAlpha = Math.max(0, e.dead / 1.5); }
     switch (e.kind) {
       case "paja": case "queso": case "naranja": case "barril": case "roca": case "fruta": case "manzana": {
-        var r = h / 2, cx = x + w / 2, cy = y + r, rot = -e.x / r;
+        var r = h / 2, cx = x + w / 2, cy = y + r, rot = -e.x / r, im = SPR[e.kind];
         ctx.translate(cx, cy); ctx.rotate(rot);
-        if (e.kind === "paja") { circle(0, 0, r, "#e3bd5c"); ctx.strokeStyle = "#b08a33"; ctx.lineWidth = 2; for (var k = 0; k < 4; k++) { ctx.beginPath(); ctx.arc(0, 0, r - 3 - k * 3, k, k + 3.5); ctx.stroke(); } ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); outline(); }
-        if (e.kind === "queso") { circle(0, 0, r, "#e2b45a"); circle(0, 0, r - 5, "#f4d38a"); ctx.strokeStyle = "#8a6423"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(-r + 5, 0); ctx.lineTo(r - 5, 0); ctx.moveTo(0, -r + 5); ctx.lineTo(0, r - 5); ctx.stroke(); ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); outline(); }
-        if (e.kind === "naranja") { circle(0, 0, r, "#f08a2a"); circle(-3, -4, 3, "#ffb565"); ctx.fillStyle = "#3f7a33"; ctx.fillRect(-2, -r - 3, 4, 5); ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); outline(); }
-        if (e.kind === "roca") { circle(0, 0, r, "#4a4241"); circle(-4, -5, 3, "#6a605e"); circle(5, 4, 2.5, "#2e2928"); circle(4, -6, 2, "#c9483f"); ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); outline(); }
-        if (e.kind === "fruta") { circle(0, 0, r, "#b8323a"); circle(-4, -4, 3, "#e0646a"); ctx.fillStyle = "#7a1f26"; ctx.beginPath(); ctx.moveTo(-4, -r - 4); ctx.lineTo(0, -r + 2); ctx.lineTo(4, -r - 4); ctx.lineTo(2, -r - 1); ctx.lineTo(-2, -r - 1); ctx.closePath(); ctx.fill(); ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); outline(); }
-        if (e.kind === "manzana") { circle(0, 0, r, "#8fbf3a"); circle(-3, -4, 3, "#c2e07a"); ctx.fillStyle = "#6b4a30"; ctx.fillRect(-1, -r - 4, 2, 5); ctx.fillStyle = "#4f8c3b"; ctx.fillRect(1, -r - 3, 5, 3); ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); outline(); }
-        if (e.kind === "barril") { circle(0, 0, r, "#8a5530"); ctx.strokeStyle = "#3b2a1c"; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(0, 0, r - 4, 0, 7); ctx.stroke(); ctx.fillStyle = "#5a361c"; ctx.fillRect(-2, -r + 3, 4, 2 * r - 6); ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); outline(); }
+        if (sprOk(e.kind)) { var sz = h * 1.12, iw = sz * im.naturalWidth / Math.max(im.naturalWidth, im.naturalHeight), ih = sz * im.naturalHeight / Math.max(im.naturalWidth, im.naturalHeight); ctx.drawImage(im, -iw / 2, -ih / 2, iw, ih); }
         ctx.restore();
-        // ojos fijos (no giran) para que se vea que son "malos"
-        if (e.alive) { circle(cx - 5, cy - 3, 3.2, "#fff"); circle(cx + 5, cy - 3, 3.2, "#fff"); circle(cx - 5 + dir, cy - 2, 1.6, "#1f2430"); circle(cx + 5 + dir, cy - 2, 1.6, "#1f2430"); ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(cx - 8, cy - 8); ctx.lineTo(cx - 2, cy - 6); ctx.moveTo(cx + 8, cy - 8); ctx.lineTo(cx + 2, cy - 6); ctx.stroke(); }
         return;
       }
       case "oveja": {
-        var leg = Math.sin(t * 10) * 3;
-        ctx.fillStyle = "#3a3330"; ctx.fillRect(x + 7, y + 18, 4, 8 + leg); ctx.fillRect(x + 23, y + 18, 4, 8 - leg);
-        ctx.beginPath(); for (var k2 = 0; k2 < 5; k2++) ctx.arc(x + 6 + k2 * 5.5, y + 10 + (k2 % 2) * 3, 8, 0, 7); ctx.fillStyle = "#fbf8f0"; ctx.fill(); ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 1.5; ctx.stroke();
-        var hx = dir < 0 ? x - 2 : x + w - 8; rr(hx, y + 4, 11, 12, 4); ctx.fillStyle = "#3a3330"; ctx.fill();
-        circle(hx + (dir < 0 ? 3 : 7), y + 9, 1.4, "#fff");
+        drawSpr("oveja", x + w / 2, y + h + 2 - Math.abs(Math.sin(t * 9)) * 2, 32, dir > 0);
         ctx.restore(); return;
       }
-      case "paloma": case "gaviota": {
-        var flap = Math.sin(t * 14) * 7, body = e.kind === "paloma" ? "#8d95a1" : "#f4f4f0";
-        ctx.translate(x + w / 2, y + h / 2); if (dir > 0) ctx.scale(-1, 1);
-        ctx.beginPath(); ctx.ellipse(0, 2, w / 2 - 2, h / 2 - 3, 0, 0, 7); ctx.fillStyle = body; ctx.fill(); outline();
-        ctx.beginPath(); ctx.moveTo(-2, 0); ctx.lineTo(6, -10 - flap); ctx.lineTo(12, 0); ctx.closePath(); ctx.fillStyle = e.kind === "paloma" ? "#6f7884" : "#cfd6dd"; ctx.fill(); outline();
-        circle(-w / 2 + 3, -1, 5, body); circle(-w / 2 + 2, -2, 1.4, "#1f2430");
-        ctx.beginPath(); ctx.moveTo(-w / 2 - 2, -1); ctx.lineTo(-w / 2 - 7, 1); ctx.lineTo(-w / 2 - 2, 2); ctx.fillStyle = "#e0a43a"; ctx.fill();
+      case "paloma": case "gaviota": { // aleteo: se estira un poco arriba y abajo
+        var fl = 1 + Math.sin(t * 14) * 0.12;
+        ctx.translate(x + w / 2, y + h / 2); ctx.scale(dir > 0 ? -1 : 1, fl);
+        if (sprOk(e.kind)) { var bh = e.kind === "paloma" ? 26 : 26, bw = bh * SPR[e.kind].naturalWidth / SPR[e.kind].naturalHeight; ctx.drawImage(SPR[e.kind], -bw / 2, -bh / 2, bw, bh); }
         ctx.restore(); return;
       }
       case "chulapo": case "armadura": case "vaca": case "patinete": case "rana": {
@@ -575,25 +577,21 @@
     ctx.restore();
   }
 
-  function drawToro(tx, ty, w, h, run) {
-    var leg = run ? Math.sin(performance.now() / 50) * 4 : 0;
-    ctx.save(); ctx.translate(tx, ty);
-    ctx.fillStyle = "#2b2320";
-    ctx.fillRect(w * .28, h * .74, 6, h * .3 + leg); ctx.fillRect(w * .66, h * .74, 6, h * .3 - leg);
-    ctx.beginPath(); ctx.ellipse(w * .45, h * .55, w * .38, h * .34, 0, 0, 7); ctx.fill(); outline();
-    ctx.beginPath(); ctx.ellipse(w * .86, h * .42, w * .15, h * .22, 0, 0, 7); ctx.fill(); outline();
-    ctx.strokeStyle = "#efe7d4"; ctx.lineWidth = 3; ctx.lineCap = "round";
-    ctx.beginPath(); ctx.moveTo(w * .82, h * .24); ctx.quadraticCurveTo(w * .78, h * .02, w * .9, -h * .04); ctx.moveTo(w * .94, h * .26); ctx.quadraticCurveTo(w * 1.05, h * .08, w * 1.02, -h * .02); ctx.stroke();
-    ctx.lineCap = "butt";
-    circle(w * .92, h * .4, 2, "#fff"); ctx.fillStyle = "#c9483f"; ctx.fillRect(w * .5, h * .2, 6, 6); // divisa
-    ctx.strokeStyle = "#2b2320"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(w * .08, h * .45); ctx.quadraticCurveTo(-4, h * .5, w * .02, h * .8); ctx.stroke();
+  function drawToro(tx, ty, w, h, run) { // el toro corre hacia la derecha (la imagen mira a la izquierda)
+    var bob = run ? Math.abs(Math.sin(performance.now() / 70)) * 3 : 0;
+    ctx.save(); if (toro.fade !== undefined) ctx.globalAlpha = Math.max(0, toro.fade);
+    drawSpr("toro", tx + w / 2 + 4, ty + h + 3 - bob, h * 1.35, true);
     ctx.restore();
   }
 
   /* ---------- decorados ---------- */
   /* figuras ilustradas (assets/img/minijuego-sprites) */
   var SPR = {};
-  ["falla", "chulapo", "quijote", "castell", "oso", "armadura", "rana", "vaca", "patinete"].forEach(function (k) { var im = new Image(); im.src = "assets/img/minijuego-sprites/" + k + ".webp"; SPR[k] = im; });
+  ["falla", "chulapo", "quijote", "castell", "oso", "armadura", "rana", "vaca", "patinete",
+   "molino", "aspas", "olivo", "naranjo", "manzano", "palmera", "cipres", "vina", "km0", "farola", "casa", "sagrada", "banco",
+   "caserio", "ermita", "corral", "casita", "fuente", "horreo", "faro", "bodega", "chimenea", "toro", "paella",
+   "oveja", "paloma", "gaviota", "paja", "queso", "barril", "roca", "naranja", "fruta", "manzana",
+   "bpaja", "bbarril", "valla", "muro", "harri", "toldo", "madera", "piedra"].concat(ZONES.map(function (z) { return "sello-" + z.id; })).forEach(function (k) { var im = new Image(); im.src = "assets/img/minijuego-sprites/" + k + ".webp"; SPR[k] = im; });
   function sprOk(k) { var im = SPR[k]; return im && im.complete && im.naturalWidth; }
   // dibuja la figura con la base en (cx, bottom) y alto dh; flip la gira (las figuras miran a la izquierda)
   function drawSpr(k, cx, bottom, dh, flip) {
@@ -602,6 +600,8 @@
     ctx.save(); ctx.translate(cx, bottom); if (flip) ctx.scale(-1, 1);
     ctx.drawImage(im, -dw / 2, -dh, dw, dh); ctx.restore(); return true;
   }
+  // dibuja la figura estirada a una caja (bloques y plataformas)
+  function drawBox(k, x, y, w, h) { if (!sprOk(k)) return false; ctx.drawImage(SPR[k], x, y, w, h); return true; }
   function drawDeco(d) {
     var x = d.x, s = d.s || 1, g = GY;
     switch (d.kind) {
@@ -612,22 +612,13 @@
         ctx.fillText(ZONES[d.z].name.toUpperCase(), x + 23, g - 58); ctx.font = "600 7px Poppins, sans-serif"; ctx.fillText((d.z + 1) + " / " + NZ, x + 23, g - 47); ctx.textAlign = "left";
         return;
       }
-      case "molino": {
-        var H = 120 * s, W = 46 * s, cx = x + W / 2, top = g - H;
-        ctx.beginPath(); ctx.moveTo(x, g); ctx.lineTo(x + W, g); ctx.lineTo(x + W * .84, top + H * .25); ctx.lineTo(x + W * .16, top + H * .25); ctx.closePath(); ctx.fillStyle = "#f7f3ea"; ctx.fill(); outline();
-        ctx.beginPath(); ctx.moveTo(x + W * .08, top + H * .26); ctx.lineTo(x + W * .92, top + H * .26); ctx.lineTo(cx, top + H * .06); ctx.closePath(); ctx.fillStyle = "#5b4a3a"; ctx.fill(); outline();
-        rr(cx - 5, g - 22 * s, 10, 22 * s, 4); ctx.fillStyle = "#274c78"; ctx.fill();
-        ctx.fillStyle = "#274c78"; ctx.fillRect(cx - 4, top + H * .45, 8, 9);
-        var ang = performance.now() / 900, hy = top + H * .2;
-        for (var a = 0; a < 4; a++) {
-          var an = ang + a * Math.PI / 2, L = H * .55;
-          ctx.save(); ctx.translate(cx, hy); ctx.rotate(an);
-          ctx.fillStyle = "#6b4a30"; ctx.fillRect(0, -1.5, L, 3);
-          ctx.strokeStyle = "#6b4a30"; ctx.lineWidth = 1; ctx.strokeRect(L * .3, 1.5, L * .7, 9 * s);
-          ctx.fillStyle = "rgba(247,243,234,.85)"; ctx.fillRect(L * .3, 1.5, L * .7, 9 * s);
-          ctx.restore();
+      case "molino": { // torre ilustrada + aspas que giran
+        var MH = 120 * s;
+        if (sprOk("molino")) {
+          var mw = MH * SPR.molino.naturalWidth / SPR.molino.naturalHeight;
+          ctx.drawImage(SPR.molino, x + 23 * s - mw / 2, g - MH + 2, mw, MH);
+          if (sprOk("aspas")) { var AS = MH * 1.05; ctx.save(); ctx.translate(x + 23 * s + mw * 0.22, g - MH * 0.8); ctx.rotate(performance.now() / 900); ctx.drawImage(SPR.aspas, -AS / 2, -AS / 2, AS, AS); ctx.restore(); }
         }
-        circle(cx, hy, 3.5, "#3a2a1c");
         return;
       }
       case "quijote": { // Don Quijote a caballo, cargando contra el molino
@@ -636,141 +627,83 @@
         return;
       }
       case "olivo": {
-        ctx.fillStyle = "#6b4a30"; ctx.fillRect(x + 18, g - 30, 7, 30);
-        [[10, -40, 16], [28, -44, 18], [20, -56, 16]].forEach(function (c) { circle(x + c[0], g + c[1], c[2], "#7c9a3c"); });
-        circle(x + 14, g - 46, 6, "#91b04c"); return;
+        drawSpr("olivo", x + 20, g + 5, 76, false);
+        return;
       }
       case "vina": {
-        for (var v = 0; v < 6; v++) { var vx = x + v * 40; ctx.fillStyle = "#6b4a30"; ctx.fillRect(vx + 10, g - 22, 3, 22); circle(vx + 11, g - 26, 10, "#5f8a34"); circle(vx + 4, g - 20, 7, "#6f9c3e"); circle(vx + 18, g - 20, 7, "#6f9c3e"); circle(vx + 14, g - 14, 3, "#5b2a5c"); circle(vx + 17, g - 13, 3, "#5b2a5c"); }
+        for (var vv = 0; vv < 2; vv++) drawSpr("vina", x + 50 + vv * 104, g + 4, 58, false);
         return;
       }
       case "bodega": {
-        ctx.beginPath(); ctx.moveTo(x, g); ctx.lineTo(x, g - 60); ctx.quadraticCurveTo(x + 60, g - 110, x + 120, g - 60); ctx.lineTo(x + 120, g); ctx.closePath(); ctx.fillStyle = "#c9a27a"; ctx.fill(); outline();
-        ctx.beginPath(); ctx.moveTo(x + 36, g); ctx.lineTo(x + 36, g - 40); ctx.arc(x + 60, g - 40, 24, Math.PI, 0); ctx.lineTo(x + 84, g); ctx.closePath(); ctx.fillStyle = "#3b2a1c"; ctx.fill();
-        ctx.fillStyle = "#f4ead2"; ctx.font = "800 9px Poppins, sans-serif"; ctx.textAlign = "center"; ctx.fillText("BODEGA", x + 60, g - 72); ctx.textAlign = "left";
+        drawSpr("bodega", x + 60, g + 6, 76, false);
         return;
       }
-      case "chimenea": { // Castildetierra (Bardenas)
-        ctx.save(); ctx.translate(x, g); ctx.scale(s, s);
-        ctx.beginPath(); ctx.moveTo(-50, 0); ctx.lineTo(-20, -60); ctx.lineTo(-12, -110); ctx.lineTo(12, -110); ctx.lineTo(20, -60); ctx.lineTo(50, 0); ctx.closePath(); ctx.fillStyle = "#e0a47c"; ctx.fill(); outline();
-        ctx.beginPath(); ctx.ellipse(0, -114, 22, 8, 0, 0, 7); ctx.fillStyle = "#b9785a"; ctx.fill(); outline();
-        ctx.strokeStyle = "rgba(150,90,60,.5)"; ctx.lineWidth = 2; [-30, -50, -80].forEach(function (yy) { ctx.beginPath(); ctx.moveTo(-40 - yy * .3, yy); ctx.lineTo(40 + yy * .3, yy); ctx.stroke(); });
-        ctx.restore(); return;
+      case "chimenea": {
+        drawSpr("chimenea", x + 20, g + 6, 130 * s, false);
+        return;
       }
       case "corral": {
-        ctx.fillStyle = "#7a5a36"; for (var cxx = 0; cxx < 5; cxx++) ctx.fillRect(x + cxx * 16, g - 40, 5, 40);
-        ctx.fillRect(x - 2, g - 34, 84, 5); ctx.fillRect(x - 2, g - 18, 84, 5);
-        ctx.fillStyle = "#c9483f"; ctx.fillRect(x + 20, g - 58, 40, 14); ctx.fillStyle = "#fff"; ctx.font = "800 8px Poppins, sans-serif"; ctx.fillText("CORRAL", x + 23, g - 48);
+        drawSpr("corral", x + 40, g + 5, 66, false);
         return;
       }
-      case "ermita": { // San Juan de Gaztelugatxe / ermita en la costa
-        ctx.beginPath(); ctx.moveTo(x - 20, g); ctx.quadraticCurveTo(x + 40, g - 90, x + 100, g); ctx.closePath(); ctx.fillStyle = "#6f8b5a"; ctx.fill(); outline();
-        rr(x + 26, g - 82, 30, 22, 2); ctx.fillStyle = "#f4f1ea"; ctx.fill(); outline();
-        ctx.beginPath(); ctx.moveTo(x + 22, g - 82); ctx.lineTo(x + 41, g - 96); ctx.lineTo(x + 60, g - 82); ctx.closePath(); ctx.fillStyle = "#b34a3a"; ctx.fill(); outline();
+      case "ermita": {
+        drawSpr("ermita", x + 50, g + 18, 104, false);
         return;
       }
       case "caserio": {
-        rr(x, g - 64, 110, 64, 2); ctx.fillStyle = "#f4f1ea"; ctx.fill(); outline();
-        ctx.beginPath(); ctx.moveTo(x - 10, g - 62); ctx.lineTo(x + 55, g - 100); ctx.lineTo(x + 120, g - 62); ctx.closePath(); ctx.fillStyle = "#b34a3a"; ctx.fill(); outline();
-        ctx.fillStyle = "#6b4a30"; ctx.fillRect(x + 10, g - 50, 90, 4); ctx.fillRect(x + 44, g - 36, 22, 36);
-        ctx.fillStyle = "#4f7a3a"; ctx.fillRect(x + 14, g - 40, 14, 12); ctx.fillRect(x + 82, g - 40, 14, 12);
+        drawSpr("caserio", x + 50, g + 7, 84, false);
         return;
       }
       case "km0": {
-        rr(x, g - 4, 40, 6, 2); ctx.fillStyle = "#e0b23c"; ctx.fill(); outline();
-        rr(x + 50, g - 110, 70, 110, 2); ctx.fillStyle = "#e9d9c0"; ctx.fill(); outline(); // Casa de Correos
-        ctx.fillStyle = "#8a6a42"; for (var wi = 0; wi < 3; wi++) { ctx.fillRect(x + 58 + wi * 20, g - 80, 10, 16); ctx.fillRect(x + 58 + wi * 20, g - 46, 10, 16); }
-        rr(x + 75, g - 140, 20, 30, 2); ctx.fillStyle = "#e9d9c0"; ctx.fill(); outline(); circle(x + 85, g - 128, 6, "#fff"); ctx.beginPath(); ctx.arc(x + 85, g - 128, 6, 0, 7); outline();
-        ctx.fillStyle = "#1f2430"; ctx.font = "700 7px Poppins, sans-serif"; ctx.fillText("KM 0", x + 10, g - 7);
+        drawSpr("km0", x + 60, g + 6, 124, false);
         return;
       }
       case "farola": {
-        ctx.fillStyle = "#2b2b2b"; ctx.fillRect(x + 6, g - 70, 4, 70); ctx.fillRect(x + 2, g - 6, 12, 6);
-        rr(x, g - 84, 16, 16, 3); ctx.fillStyle = ZONES[d.z].id === "barcelona" ? "#ffe08a" : "#f4ead2"; ctx.fill(); outline();
-        if (ZONES[d.z].id === "barcelona") { ctx.fillStyle = "rgba(255,224,138,.18)"; ctx.beginPath(); ctx.arc(x + 8, g - 76, 30, 0, 7); ctx.fill(); }
+        drawSpr("farola", x + 8, g + 3, 84, false);
         return;
       }
       case "oso": { // el oso y el madroño sobre su pedestal; la copa es una plataforma (plat "copa")
         drawSpr("oso", x + 44, g - 2 * T + 2, 104, false);
         return;
       }
-      case "hemisferic": {
-        ctx.beginPath(); ctx.ellipse(x + 90, g - 2, 100, 46, 0, Math.PI, 0); ctx.fillStyle = "#f4f4f0"; ctx.fill(); outline();
-        ctx.beginPath(); ctx.ellipse(x + 90, g - 8, 44, 26, 0, Math.PI, 0); ctx.fillStyle = "#9bc3d9"; ctx.fill(); outline();
-        ctx.strokeStyle = "rgba(31,36,48,.35)"; ctx.lineWidth = 1.5; for (var r2 = 0; r2 < 6; r2++) { ctx.beginPath(); ctx.moveTo(x + 90, g - 8); ctx.lineTo(x + 50 + r2 * 16, g - 34); ctx.stroke(); }
-        ctx.fillStyle = "rgba(63,143,201,.5)"; ctx.fillRect(x - 10, g - 4, 200, 4);
-        return;
-      }
-      case "naranjo": { // con d.fruit es un manzano
-        ctx.fillStyle = "#6b4a30"; ctx.fillRect(x + 14, g - 28, 6, 28);
-        circle(x + 17, g - 44, 22, d.fruit ? "#4f8c3b" : "#3f7a33"); [[-10, -6], [8, -10], [12, 6], [-6, 8], [0, -16]].forEach(function (c) { circle(x + 17 + c[0], g - 44 + c[1], 3.5, d.fruit || "#f08a2a"); });
+      case "naranjo": {
+        drawSpr(d.fruit ? "manzano" : "naranjo", x + 17, g + 5, 76, false);
         return;
       }
       case "palmera": {
-        ctx.strokeStyle = "#8a6a42"; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(x + 14, g); ctx.quadraticCurveTo(x + 6, g - 50, x + 20, g - 96); ctx.stroke();
-        ctx.strokeStyle = "#6b4a30"; ctx.lineWidth = 1.5; for (var pk = 0; pk < 9; pk++) { var py = g - 8 - pk * 10; ctx.beginPath(); ctx.moveTo(x + 8 + pk * .4, py); ctx.lineTo(x + 17 + pk * .4, py - 2); ctx.stroke(); }
-        ctx.fillStyle = "#4f8c3b";
-        [[-1, -.2], [1, -.2], [-1, .6], [1, .6], [-.5, -.9], [.5, -.9]].forEach(function (f) { ctx.beginPath(); ctx.moveTo(x + 20, g - 96); ctx.quadraticCurveTo(x + 20 + f[0] * 24, g - 114 + f[1] * 16, x + 20 + f[0] * 40, g - 90 + f[1] * 26); ctx.quadraticCurveTo(x + 20 + f[0] * 20, g - 100 + f[1] * 10, x + 20, g - 93); ctx.fill(); });
-        circle(x + 18, g - 92, 3, "#7a4a26"); circle(x + 23, g - 91, 3, "#7a4a26");
+        drawSpr("palmera", x + 18, g + 5, 116, false);
         return;
       }
-      case "casita": { // casa blanca de Lanzarote, puerta y ventanas verdes
-        rr(x, g - 50, 70, 50, 2); ctx.fillStyle = "#f7f5ef"; ctx.fill(); outline();
-        ctx.fillStyle = "#f7f5ef"; ctx.fillRect(x + 44, g - 64, 18, 16); ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 2; ctx.strokeRect(x + 44, g - 64, 18, 16);
-        ctx.fillStyle = "#3f8a4f"; ctx.fillRect(x + 28, g - 30, 14, 30); ctx.fillRect(x + 8, g - 36, 12, 12); ctx.fillRect(x + 50, g - 36, 12, 12);
+      case "casita": {
+        drawSpr("casita", x + 35, g + 9, 58, false);
         return;
       }
       case "cipres": {
-        ctx.beginPath(); ctx.moveTo(x + 12, g - 110); ctx.quadraticCurveTo(x + 26, g - 60, x + 20, g - 6); ctx.lineTo(x + 4, g - 6); ctx.quadraticCurveTo(x - 2, g - 60, x + 12, g - 110); ctx.fillStyle = "#3f6a3a"; ctx.fill(); outline();
-        ctx.fillStyle = "#6b4a30"; ctx.fillRect(x + 10, g - 8, 4, 8);
+        drawSpr("cipres", x + 12, g + 5, 116, false);
         return;
       }
-      case "fuente": { // fuente de los Leones
-        ctx.fillStyle = "#e8dfcf"; rr(x, g - 18, 110, 18, 3); ctx.fill(); outline();
-        for (var lk = 0; lk < 4; lk++) { var lx = x + 12 + lk * 24; rr(lx, g - 34, 18, 16, 5); ctx.fillStyle = "#d8c7a4"; ctx.fill(); outline(); circle(lx + 4, g - 30, 1.5, "#1f2430"); }
-        ctx.fillStyle = "#d8c7a4"; ctx.fillRect(x + 50, g - 66, 10, 32);
-        ctx.beginPath(); ctx.ellipse(x + 55, g - 66, 30, 6, 0, 0, 7); ctx.fillStyle = "#e8dfcf"; ctx.fill(); outline();
-        ctx.strokeStyle = "rgba(63,143,201,.8)"; ctx.lineWidth = 2; var wv = Math.sin(performance.now() / 200) * 2;
-        ctx.beginPath(); ctx.moveTo(x + 55, g - 72); ctx.quadraticCurveTo(x + 40, g - 90 + wv, x + 28, g - 66); ctx.moveTo(x + 55, g - 72); ctx.quadraticCurveTo(x + 70, g - 90 - wv, x + 82, g - 66); ctx.stroke();
+      case "fuente": {
+        drawSpr("fuente", x + 55, g + 6, 72, false);
         return;
       }
-      case "horreo": { // hórreo asturiano
-        ctx.fillStyle = "#8a8f94"; [6, 34, 62, 90].forEach(function (px) { ctx.fillRect(x + px, g - 30, 8, 30); ctx.fillRect(x + px - 3, g - 34, 14, 4); });
-        rr(x - 4, g - 76, 112, 42, 2); ctx.fillStyle = "#8a5a32"; ctx.fill(); outline();
-        ctx.strokeStyle = "#5a3a1e"; ctx.lineWidth = 1.5; for (var hk = 1; hk < 8; hk++) { ctx.beginPath(); ctx.moveTo(x - 4 + hk * 14, g - 76); ctx.lineTo(x - 4 + hk * 14, g - 34); ctx.stroke(); }
-        ctx.beginPath(); ctx.moveTo(x - 16, g - 74); ctx.lineTo(x + 50, g - 108); ctx.lineTo(x + 116, g - 74); ctx.closePath(); ctx.fillStyle = "#b5533a"; ctx.fill(); outline();
-        ctx.fillStyle = "#e0b23c"; for (var mk = 0; mk < 5; mk++) circle(x + 10 + mk * 9, g - 40, 3, "#e0b23c"); // maíz colgado
+      case "horreo": {
+        drawSpr("horreo", x + 50, g + 5, 84, false);
         return;
       }
       case "faro": {
-        ctx.beginPath(); ctx.moveTo(x, g); ctx.lineTo(x + 8, g - 130); ctx.lineTo(x + 32, g - 130); ctx.lineTo(x + 40, g); ctx.closePath(); ctx.fillStyle = "#f4f1ea"; ctx.fill(); outline();
-        ctx.fillStyle = "#c9483f"; ctx.fillRect(x + 4, g - 50, 32, 14); ctx.fillRect(x + 7, g - 100, 26, 14);
-        rr(x + 6, g - 152, 28, 22, 3); ctx.fillStyle = "#ffe08a"; ctx.fill(); outline();
-        ctx.beginPath(); ctx.moveTo(x + 4, g - 152); ctx.lineTo(x + 20, g - 166); ctx.lineTo(x + 36, g - 152); ctx.closePath(); ctx.fillStyle = "#c9483f"; ctx.fill(); outline();
-        var beam = (Math.sin(performance.now() / 600) + 1) / 2;
-        ctx.fillStyle = "rgba(255,230,140," + (0.25 * beam) + ")"; ctx.beginPath(); ctx.moveTo(x + 20, g - 141); ctx.lineTo(x - 120, g - 170); ctx.lineTo(x - 120, g - 112); ctx.closePath(); ctx.fill();
+        drawSpr("faro", x + 20, g + 7, 160, false);
         return;
       }
       case "falla": { // ninot ilustrado
         drawSpr("falla", x + 45, g + 2, 150, false);
         return;
       }
-      case "casa": { // fachada modernista
-        rr(x, g - 120, 80, 120, 2); ctx.fillStyle = "#3f5f8a"; ctx.fill(); outline();
-        ctx.beginPath(); ctx.moveTo(x, g - 120); ctx.quadraticCurveTo(x + 40, g - 150, x + 80, g - 120); ctx.fillStyle = "#4f8c5b"; ctx.fill(); outline();
-        for (var fy = 0; fy < 4; fy++) for (var fx = 0; fx < 3; fx++) { rr(x + 10 + fx * 22, g - 108 + fy * 26, 14, 16, 6); ctx.fillStyle = (fx + fy) % 3 ? "#ffe08a" : "#1d2b5a"; ctx.fill(); }
+      case "casa": {
+        drawSpr("casa", x + 40, g + 6, 150, false);
         return;
       }
       case "sagrada": {
-        var bx = x, towers = [[0, 150], [22, 190], [44, 210], [66, 190], [88, 150], [110, 120]];
-        rr(bx - 10, g - 90, 140, 90, 2); ctx.fillStyle = "#c9a27a"; ctx.fill(); outline();
-        towers.forEach(function (tw) {
-          var tx = bx + tw[0], th = tw[1];
-          ctx.beginPath(); ctx.moveTo(tx, g - 80); ctx.lineTo(tx + 4, g - th); ctx.quadraticCurveTo(tx + 9, g - th - 18, tx + 14, g - th); ctx.lineTo(tx + 18, g - 80); ctx.closePath(); ctx.fillStyle = "#d8b48a"; ctx.fill(); outline();
-          circle(tx + 9, g - th - 14, 3, "#e0b23c");
-          ctx.fillStyle = "rgba(90,60,40,.45)"; for (var hh = 0; hh < 5; hh++) ctx.fillRect(tx + 6, g - 90 - hh * (th - 90) / 5, 6, 3);
-        });
-        ctx.fillStyle = "#3b2a1c"; ctx.beginPath(); ctx.moveTo(bx + 40, g); ctx.lineTo(bx + 40, g - 40); ctx.arc(bx + 60, g - 40, 20, Math.PI, 0); ctx.lineTo(bx + 80, g); ctx.fill();
+        drawSpr("sagrada", x + 60, g + 6, 205, false);
         return;
       }
       case "castell": { // torre humana: se levanta al llegar a la meta
@@ -802,13 +735,14 @@
         ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 2; ctx.strokeRect(s.x, s.y, s.w, s.h);
         return;
       }
-      case "paja": rr(s.x + 1, s.y + 2, s.w - 2, s.h - 2, 4); ctx.fillStyle = "#e3bd5c"; ctx.fill(); outline(); ctx.strokeStyle = "#b08a33"; ctx.lineWidth = 1.5; for (var i = 1; i < 4; i++) { ctx.beginPath(); ctx.moveTo(s.x + 4, s.y + i * 8); ctx.lineTo(s.x + s.w - 4, s.y + i * 8 + 1); ctx.stroke(); } ctx.fillStyle = "#8a6a42"; ctx.fillRect(s.x + 10, s.y + 2, 3, s.h - 2); return;
-      case "barril": rr(s.x + 1, s.y + 1, s.w - 2, s.h - 2, 8); ctx.fillStyle = "#8a5530"; ctx.fill(); outline(); ctx.fillStyle = "#3b2a1c"; ctx.fillRect(s.x + 1, s.y + 8, s.w - 2, 3); ctx.fillRect(s.x + 1, s.y + s.h - 11, s.w - 2, 3); ctx.fillStyle = "rgba(255,255,255,.15)"; ctx.fillRect(s.x + 6, s.y + 12, 3, s.h - 24); return;
-      case "valla": ctx.fillStyle = "#8a6a42"; ctx.fillRect(s.x + 2, s.y, 6, s.h); ctx.fillRect(s.x + s.w - 8, s.y, 6, s.h); ctx.fillRect(s.x - 2, s.y + 5, s.w + 4, 6); ctx.fillRect(s.x - 2, s.y + 19, s.w + 4, 6); ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 1.5; ctx.strokeRect(s.x - 2, s.y + 5, s.w + 4, 6); ctx.strokeRect(s.x - 2, s.y + 19, s.w + 4, 6); return;
-      case "harri": ctx.beginPath(); ctx.moveTo(s.x + 2, s.y + s.h); ctx.lineTo(s.x + 4, s.y + 6); ctx.quadraticCurveTo(s.x + s.w / 2, s.y - 4, s.x + s.w - 4, s.y + 6); ctx.lineTo(s.x + s.w - 2, s.y + s.h); ctx.closePath(); ctx.fillStyle = "#9aa0a6"; ctx.fill(); outline(); return;
-      case "muro": rr(s.x + 1, s.y + 1, s.w - 2, s.h - 2, 2); ctx.fillStyle = "#c9a26a"; ctx.fill(); outline(); ctx.fillStyle = "#b08850"; ctx.fillRect(s.x + 1, s.y + 15, s.w - 2, 2); ctx.fillRect(s.x + 15, s.y + 1, 2, 14); ctx.fillRect(s.x + 7, s.y + 17, 2, 14); ctx.fillRect(s.x + 23, s.y + 17, 2, 14); return;
+      case "paja": if (drawBox("bpaja", s.x, s.y, s.w, s.h)) return; rr(s.x + 1, s.y + 2, s.w - 2, s.h - 2, 4); ctx.fillStyle = "#e3bd5c"; ctx.fill(); outline(); ctx.strokeStyle = "#b08a33"; ctx.lineWidth = 1.5; for (var i = 1; i < 4; i++) { ctx.beginPath(); ctx.moveTo(s.x + 4, s.y + i * 8); ctx.lineTo(s.x + s.w - 4, s.y + i * 8 + 1); ctx.stroke(); } ctx.fillStyle = "#8a6a42"; ctx.fillRect(s.x + 10, s.y + 2, 3, s.h - 2); return;
+      case "barril": if (drawBox("bbarril", s.x + 1, s.y, s.w - 2, s.h)) return; rr(s.x + 1, s.y + 1, s.w - 2, s.h - 2, 8); ctx.fillStyle = "#8a5530"; ctx.fill(); outline(); ctx.fillStyle = "#3b2a1c"; ctx.fillRect(s.x + 1, s.y + 8, s.w - 2, 3); ctx.fillRect(s.x + 1, s.y + s.h - 11, s.w - 2, 3); ctx.fillStyle = "rgba(255,255,255,.15)"; ctx.fillRect(s.x + 6, s.y + 12, 3, s.h - 24); return;
+      case "valla": if (drawBox("valla", s.x - 3, s.y - 2, s.w + 6, s.h + 2)) return; ctx.fillStyle = "#8a6a42"; ctx.fillRect(s.x + 2, s.y, 6, s.h); ctx.fillRect(s.x + s.w - 8, s.y, 6, s.h); ctx.fillRect(s.x - 2, s.y + 5, s.w + 4, 6); ctx.fillRect(s.x - 2, s.y + 19, s.w + 4, 6); ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 1.5; ctx.strokeRect(s.x - 2, s.y + 5, s.w + 4, 6); ctx.strokeRect(s.x - 2, s.y + 19, s.w + 4, 6); return;
+      case "harri": if (drawBox("harri", s.x - 3, s.y - 3, s.w + 6, s.h + 3)) return; ctx.beginPath(); ctx.moveTo(s.x + 2, s.y + s.h); ctx.lineTo(s.x + 4, s.y + 6); ctx.quadraticCurveTo(s.x + s.w / 2, s.y - 4, s.x + s.w - 4, s.y + 6); ctx.lineTo(s.x + s.w - 2, s.y + s.h); ctx.closePath(); ctx.fillStyle = "#9aa0a6"; ctx.fill(); outline(); return;
+      case "muro": if (drawBox("muro", s.x, s.y, s.w, s.h)) return; rr(s.x + 1, s.y + 1, s.w - 2, s.h - 2, 2); ctx.fillStyle = "#c9a26a"; ctx.fill(); outline(); ctx.fillStyle = "#b08850"; ctx.fillRect(s.x + 1, s.y + 15, s.w - 2, 2); ctx.fillRect(s.x + 15, s.y + 1, 2, 14); ctx.fillRect(s.x + 7, s.y + 17, 2, 14); ctx.fillRect(s.x + 23, s.y + 17, 2, 14); return;
       case "pedestal": rr(s.x, s.y, s.w, s.h, 2); ctx.fillStyle = "#c7ccd2"; ctx.fill(); outline(); ctx.fillStyle = "#9aa0a6"; ctx.fillRect(s.x, s.y, s.w, 6); return;
       case "banco": {
+        if (drawBox("banco", s.x - 4, s.y - 6, s.w + 8, s.h + 6)) return;
         ctx.beginPath(); ctx.moveTo(s.x, s.y + s.h); ctx.lineTo(s.x, s.y + 8);
         for (var k = 0; k <= 6; k++) ctx.quadraticCurveTo(s.x + k * s.w / 6 - s.w / 12, s.y - 4 * (k % 2 ? 1 : -1), s.x + k * s.w / 6, s.y + 6);
         ctx.lineTo(s.x + s.w, s.y + s.h); ctx.closePath(); ctx.fillStyle = tiles.trencadis; ctx.fill(); outline();
@@ -819,11 +753,11 @@
   function drawPlat(p) {
     var x = p.x, y = p.y, w = p.w;
     switch (p.kind) {
-      case "madera": ctx.fillStyle = "#8a6a42"; ctx.fillRect(x, y, w, 10); ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 2; ctx.strokeRect(x, y, w, 10); ctx.fillStyle = "#6b4a30"; for (var i = 0; i < w; i += 16) ctx.fillRect(x + i, y, 2, 10); return;
-      case "piedra": rr(x - 2, y, w + 4, 14, 6); ctx.fillStyle = "#9aa0a6"; ctx.fill(); outline(); return;
+      case "madera": if (drawBox("madera", x - 2, y - 2, w + 4, 14)) return; ctx.fillStyle = "#8a6a42"; ctx.fillRect(x, y, w, 10); ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 2; ctx.strokeRect(x, y, w, 10); ctx.fillStyle = "#6b4a30"; for (var i = 0; i < w; i += 16) ctx.fillRect(x + i, y, 2, 10); return;
+      case "piedra": if (drawBox("piedra", x - 4, y - 3, w + 8, Math.max(18, w * 0.2))) return; rr(x - 2, y, w + 4, 14, 6); ctx.fillStyle = "#9aa0a6"; ctx.fill(); outline(); return;
       case "copa": return; // la copa del madroño ya se dibuja con el oso
-      case "toldo": for (var j = 0; j < w; j += 16) { ctx.fillStyle = (j / 16) % 2 ? "#f4f1ea" : "#c9483f"; ctx.fillRect(x + j, y, 16, 12); } ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 2; ctx.strokeRect(x, y, w, 12); return;
-      case "paella": ctx.beginPath(); ctx.ellipse(x + w / 2, y + 6, w / 2, 9, 0, 0, 7); ctx.fillStyle = "#4a4f56"; ctx.fill(); outline(); ctx.beginPath(); ctx.ellipse(x + w / 2, y + 4, w / 2 - 6, 5, 0, 0, 7); ctx.fillStyle = "#e8b84a"; ctx.fill(); circle(x + w * .3, y + 4, 2.5, "#c9483f"); circle(x + w * .6, y + 3, 2.5, "#4f8c5b"); circle(x + w * .75, y + 5, 2.5, "#c9483f"); return;
+      case "toldo": if (drawBox("toldo", x - 2, y - 2, w + 4, 16)) return; for (var j = 0; j < w; j += 16) { ctx.fillStyle = (j / 16) % 2 ? "#f4f1ea" : "#c9483f"; ctx.fillRect(x + j, y, 16, 12); } ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 2; ctx.strokeRect(x, y, w, 12); return;
+      case "paella": if (sprOk("paella")) { var pw = w * 1.12, ph = pw * SPR.paella.naturalHeight / SPR.paella.naturalWidth; ctx.drawImage(SPR.paella, x + w / 2 - pw / 2, y - ph * 0.28, pw, ph); return; } ctx.beginPath(); ctx.ellipse(x + w / 2, y + 6, w / 2, 9, 0, 0, 7); ctx.fillStyle = "#4a4f56"; ctx.fill(); outline(); ctx.beginPath(); ctx.ellipse(x + w / 2, y + 4, w / 2 - 6, 5, 0, 0, 7); ctx.fillStyle = "#e8b84a"; ctx.fill(); circle(x + w * .3, y + 4, 2.5, "#c9483f"); circle(x + w * .6, y + 3, 2.5, "#4f8c5b"); circle(x + w * .75, y + 5, 2.5, "#c9483f"); return;
       default: {
         var gk = p.kind; ctx.fillStyle = tiles[gk] || "#888"; ctx.fillRect(x, y, w, 14); ctx.fillStyle = TOP[gk] || "#aaa"; ctx.fillRect(x, y, w, 4); ctx.strokeStyle = "#1f2430"; ctx.lineWidth = 2; ctx.strokeRect(x, y, w, 14);
       }
@@ -837,12 +771,12 @@
     if (sq > .5) { ctx.fillStyle = "#8a6423"; ctx.font = "800 8px Poppins, sans-serif"; ctx.textAlign = "center"; ctx.fillText("C", 0, 3); ctx.textAlign = "left"; }
     ctx.restore();
   }
-  function drawStamp(s) {
-    var bob = Math.sin(performance.now() / 300) * 3;
+  function drawStamp(s) { // sello del pasaporte con el monumento del lugar
+    var bob = Math.sin(performance.now() / 300) * 3, k = "sello-" + ZONES[s.z].id;
     ctx.save(); ctx.translate(s.x + 11, s.y + 11 + bob); ctx.rotate(-0.12);
-    ctx.fillStyle = "rgba(224,178,60,.25)"; ctx.beginPath(); ctx.arc(0, 0, 18, 0, 7); ctx.fill();
-    rr(-12, -12, 24, 24, 3); ctx.fillStyle = "#f4ead2"; ctx.fill(); ctx.strokeStyle = "#c9483f"; ctx.lineWidth = 2; ctx.setLineDash([3, 2]); ctx.stroke(); ctx.setLineDash([]);
-    ctx.fillStyle = "#c9483f"; ctx.font = "800 7px Poppins, sans-serif"; ctx.textAlign = "center"; ctx.fillText(ZONES[s.z].name.split(" ").pop().slice(0, 6).toUpperCase(), 0, 2); ctx.font = "800 5px Poppins, sans-serif"; ctx.fillText("SELLO", 0, 9); ctx.textAlign = "left";
+    ctx.fillStyle = "rgba(255,220,120,.35)"; ctx.beginPath(); ctx.arc(0, 0, 21, 0, 7); ctx.fill();
+    if (sprOk(k)) ctx.drawImage(SPR[k], -16, -16, 32, 32);
+    else { circle(0, 0, 14, "#f4ead2"); ctx.strokeStyle = "#c9483f"; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(0, 0, 14, 0, 7); ctx.stroke(); }
     ctx.restore();
   }
 
@@ -879,9 +813,10 @@
     if (zn.id === "barcelona") { ctx.fillStyle = "#fff"; for (var i = 0; i < 40; i++) { var sx = (i * 97 - camX * .05) % VW; if (sx < 0) sx += VW; ctx.fillRect(sx, (i * 53) % 150, 1.5, 1.5); } circle(VW - 80, 50, 16, "#f4ead2"); circle(VW - 74, 46, 14, zn.sky[0]); }
     else circle(VW - 90, 60, 20, "rgba(255,248,220,.75)");
     if (zn.tinted) {
-      var ih = 230, iw = ih * zn.tinted.width / zn.tinted.height, off = -((camX * .25) % iw), y0 = GY - ih + 30;
+      // ocupa todo el alto del juego, de arriba hasta el suelo
+      var ch = zn.cropH || zn.tinted.height, ih = GY + 8, iw = ih * zn.tinted.width / ch, off = -((camX * .25) % iw);
       ctx.globalAlpha = alpha * (zn.id === "barcelona" ? .7 : .9);
-      for (var x = off; x < VW; x += iw) ctx.drawImage(zn.tinted, x, y0, iw, ih);
+      for (var x = off; x < VW; x += iw) ctx.drawImage(zn.tinted, 0, 0, zn.tinted.width, ch, x, 0, iw, ih);
     }
     // nubes
     if (zn.id !== "barcelona") { ctx.globalAlpha = alpha * .9; for (var c = 0; c < 4; c++) { var nx = ((c * 260 - camX * .12) % (VW + 200)); if (nx < -100) nx += VW + 200; cloud(nx, 30 + c * 17); } }
@@ -976,9 +911,14 @@
       if (s.boom) { circle(s.x, GY - 6, 14 * (1 - s.boom / .3) + 4, "rgba(255,207,74,.7)"); return; }
       ctx.strokeStyle = "#ffcf4a"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(s.x, s.y - 14); ctx.lineTo(s.x, s.y); ctx.stroke(); circle(s.x, s.y, 4, "#c9483f");
     });
-    if (toro.active || toro.gone > 0) drawToro(toro.x, toro.y, toro.w, toro.h, true);
+    if (toro.active || toro.gone > 0) {
+      drawToro(toro.x, toro.y, toro.w, toro.h, true);
+      if (toro.gone > 0) decos.forEach(function (d) { if (d.kind === "corral" && d.x > L && d.x < R) drawDeco(d); }); // el corral tapa al toro al entrar
+    }
     drawPlayer();
     particles.forEach(function (p) { ctx.globalAlpha = Math.max(0, Math.min(1, p.t * 2)); ctx.fillStyle = p.col; ctx.fillRect(p.x - 2, p.y - 2, 4, 4); });
+    ctx.globalAlpha = 1;
+    floats.forEach(function (f) { ctx.globalAlpha = Math.min(1, f.t * 2); txt(f.txt, f.x + 1, f.y + 1, f.txt.length > 3 ? 13 : 11, "rgba(0,0,0,.55)", "center"); txt(f.txt, f.x, f.y, f.txt.length > 3 ? 13 : 11, f.col, "center"); });
     ctx.globalAlpha = 1;
     ctx.restore();
     if (state !== "intro") drawHud();
