@@ -54,16 +54,25 @@ function readRun(token, juego) {
   return a.length === b.length && timingSafeEqual(a, b) ? ts : null;
 }
 
-// Nombre visible: sin caracteres de control, sin enlaces y sin hacerse pasar por la marca.
+// Nombre visible: sin caracteres de control, sin enlaces, sin insultos y sin la marca acompañada de otras palabras.
+const INSULTOS = ["puta", "puto", "mierda", "gilipollas", "cabron", "capullo", "idiota", "imbecil", "subnormal", "maricon", "zorra", "polla", "cono", "joder", "follar", "estafa", "timo", "basura", "asco", "nazi", "pene", "culo", "hdp", "fuck", "shit", "bitch"];
+const FUERTES = ["puta", "mierda", "gilipollas", "cabron", "maricon", "subnormal", "fuck"];
+const plano = (t) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+
 function cleanName(raw) {
+  // el nombre de la web se puede usar tal cual, pero no acompañado de otras palabras
+  const todo = plano(String(raw || ""));
+  if (todo.includes("chenoaventuras") && todo !== "chenoaventuras") return "Anónimo";
+  // palabras sueltas que sean insultos (así "Vasco" o "Penélope" no se bloquean), y los más fuertes aunque vayan pegados
+  const palabras = String(raw || "").split(/[^\p{L}\p{N}]+/u).map(plano).filter(Boolean);
+  if (palabras.some((w) => INSULTOS.includes(w)) || FUERTES.some((w) => todo.includes(w))) return "Anónimo";
   const n = String(raw || "")
     .normalize("NFC")
     .replace(/[\u0000-\u001f\u007f-\u009f​-‏‪-‮⁦-⁩]/g, "")
     .replace(/\s+/g, " ")
     .trim()
     .slice(0, 14);
-  const flat = n.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
-  if (!n || flat.includes("chenoaventuras") || /https?|www\.|\.com|\.es\b|@/i.test(n)) return "Anónimo";
+  if (!n || /https?|www\.|\.com|\.es\b|@/i.test(n)) return "Anónimo";
   return n;
 }
 
