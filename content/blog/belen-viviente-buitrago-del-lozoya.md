@@ -1,7 +1,7 @@
 ---
-title: 'Belén Viviente de Buitrago del Lozoya 2026: fechas, entradas y horarios'
-seoTitle: 'Belén Viviente Buitrago del Lozoya 2026: fechas y entradas'
-seoDescription: 'Belén Viviente de Buitrago del Lozoya 2026: los días 12, 13, 19 y 20 de diciembre, dentro de la muralla medieval. Entradas (unos 6 €), pases, cuánto dura el recorrido, cómo llegar desde Madrid y qué ver en el pueblo.'
+title: 'Belén Viviente de Buitrago del Lozoya: cómo ir el próximo año (y qué hacer ahora)'
+seoTitle: 'Belén Viviente de Buitrago del Lozoya: entradas y cómo ir'
+seoDescription: 'Belén Viviente de Buitrago del Lozoya: casi 40 escenas dentro de la muralla medieval. Entradas (unos 6 €), pases, cómo llegar desde Madrid y qué ver. La edición de 2026 ya se celebró (12, 13, 19 y 20 de diciembre).'
 eventoInfo:
   nombre: 'Belén Viviente de Buitrago del Lozoya 2026'
   inicio: '2026-12-12T18:30:00+01:00'
@@ -21,7 +21,7 @@ provincia: 'Madrid'
 lat: 40.9917
 lng: -3.6375
 coche: true
-excerpt: 'Más de 200 vecinos recrean casi 40 escenas dentro de la muralla medieval de Buitrago del Lozoya. Fechas de 2026, entradas, pases y consejos para no quedarte sin sitio.'
+excerpt: 'Más de 200 vecinos recrean casi 40 escenas dentro de la muralla medieval de Buitrago del Lozoya. La edición de 2026 ya se celebró; así funciona para ir el próximo año, y qué ver ahora en el pueblo.'
 cover: /assets/img/blog/belen-viviente-buitrago-del-lozoya/portada.webp
 tags:
   - Actividades
@@ -33,8 +33,8 @@ actividades:
 actividadesTitulo: 'Actividades en Buitrago y Madrid'
 faqTitulo: "Dudas sobre el Belén Viviente de Buitrago"
 faq:
-  - q: "¿Cuándo es el Belén Viviente de Buitrago del Lozoya 2026?"
-    a: "Los días 12, 13, 19 y 20 de diciembre de 2026. Es la XXXVI edición."
+  - q: "¿Cuándo es el Belén Viviente de Buitrago del Lozoya?"
+    a: "La edición de 2026 (la XXXVI) se celebró los días 12, 13, 19 y 20 de diciembre, así que ya ha pasado. La próxima será en Navidad de 2027; las fechas se publican en la web oficial."
   - q: "¿Cuánto cuesta la entrada?"
     a: "Según Time Out Madrid, la entrada general cuesta 6 €. Los menores de 3 años entran gratis acompañados de un adulto."
   - q: "¿Dónde se compran las entradas?"
@@ -53,16 +53,16 @@ relacionados:
 ---
 En Navidad, el pueblo amurallado de **Buitrago del Lozoya** se convierte en Belén. Más de **200 vecinos** recrean casi **40 escenas** por las calles de dentro de la **muralla medieval**, iluminadas con antorchas y hogueras. Es uno de los belenes vivientes más conocidos de España y, cada año, **las entradas se agotan**.
 
-Te cuento las fechas de 2026, cómo conseguir entrada y cómo organizar la visita 👇
+La edición de 2026 ya se celebró, pero te cuento cómo funciona para que no te quedes sin entrada el próximo año 👇
 
-<div class="article__callout">🎟️ <strong>Aviso a 29 de noviembre:</strong> según la web de turismo de la Comunidad de Madrid, las entradas de 2026 están <strong>agotadas</strong>. Si te has quedado sin ellas, mira los otros <a href="/blog/belenes-vivientes-madrid-2026.html">belenes vivientes de Madrid 2026</a>: casi todos son gratis y El Berrueco está a 20 minutos.</div>
+<div class="article__callout">📌 <strong>Actualizado el 24 de diciembre:</strong> el belén de 2026 se representó los días 12, 13, 19 y 20 de diciembre, con las entradas agotadas. <strong>Todavía puedes ver otros</strong>: Alalpardo (25 y 26 dic), El Berrueco (26 dic), Valdepiélagos (2 ene) o Serranillos del Valle (5 ene) en <a href="/blog/belenes-vivientes-madrid-2026.html">belenes vivientes de Madrid</a>. Y Buitrago merece la visita todo el año: <a href="/blog/buitrago-del-lozoya-que-ver.html">qué ver en Buitrago</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌟</b><span>Casi 40 escenas</span></div><div><b>🏰</b><span>Dentro de la muralla</span></div><div><b>👪</b><span>200 vecinos actores</span></div><div><b>🔥</b><span>Antorchas y hogueras</span></div><div><b>🎟️</b><span>Entradas que vuelan</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Belén Viviente de Buitrago 2026: lo básico</h2></div>
+<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Belén Viviente de Buitrago: lo básico (datos de 2026)</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📅 Fechas</h3><p><strong>12, 13, 19 y 20 de diciembre de 2026</strong>. Es la XXXVI edición.</p></div>
+<div class="guide__tip"><h3>📅 Fechas</h3><p>En 2026, <strong>12, 13, 19 y 20 de diciembre</strong> (XXXVI edición). Ya celebrado.</p></div>
 <div class="guide__tip"><h3>🕕 Pases</h3><p>Dos sesiones por noche, a las <strong>18:30 y a las 20:30</strong>, según la información publicada. Mira la hora en tu entrada.</p></div>
 <div class="guide__tip"><h3>🎟️ Entrada</h3><p>Unos <strong>6 €</strong>. Menores de 3 años, gratis. Se compra en la <strong>web oficial</strong> y se agota pronto.</p></div>
 <div class="guide__tip"><h3>⏱️ Duración</h3><p>Un recorrido de unos <strong>1,3 km</strong> por dentro de la muralla. Calcula alrededor de una hora.</p></div>

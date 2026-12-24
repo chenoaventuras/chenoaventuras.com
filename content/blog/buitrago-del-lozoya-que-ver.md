@@ -25,7 +25,7 @@ faq:
   - q: "¿Por qué hay un museo de Picasso en Buitrago?"
     a: "Porque Picasso era amigo de Eugenio Arias, el barbero del pueblo, y esa amistad dio forma a la colección que hoy se visita gratis."
   - q: "¿Cuándo es el Belén Viviente de Buitrago?"
-    a: "En Navidad. La edición de 2026 es los días 12, 13, 19 y 20 de diciembre. Tiene casi 40 escenas dentro del recinto amurallado y más de 200 vecinos participando. Se necesita entrada: consulta horarios y disponibilidad en belenvivientebuitrago.es."
+    a: "En Navidad. La edición de 2026 se celebró los días 12, 13, 19 y 20 de diciembre; la próxima será en la Navidad de 2027. Tiene casi 40 escenas dentro del recinto amurallado y más de 200 vecinos participando. Se necesita entrada: consulta fechas, horarios y disponibilidad en belenvivientebuitrago.es."
 actividades:
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
