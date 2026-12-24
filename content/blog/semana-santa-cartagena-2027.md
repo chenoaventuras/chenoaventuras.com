@@ -73,7 +73,7 @@ En <strong>2027</strong>, según el calendario turístico de la Región de Murci
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Mira el programa oficial</b> para elegir qué procesión ver cada día.</li><li><b>Reserva alojamiento pronto</b>: Cartagena se llena en Semana Santa.</li><li><b>Combina con la ciudad</b>: <a href="/blog/cartagena-que-ver.html">qué ver en Cartagena</a>, con el Teatro Romano y el puerto.</li><li><b>Calles estrechas</b>: llega con tiempo para coger sitio.</li></ul></div>
 
-<p>Mira también la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a> y, si quieres comparar, la de <a href="/blog/semana-santa-granada-2027.html">Granada</a> o la de <a href="/blog/semana-santa-malaga-2027.html">Málaga</a>.</p>
+<p>Mira también la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a> y, si quieres comparar, la de <a href="/blog/semana-santa-granada-2027.html">Granada</a> o la de <a href="/blog/semana-santa-malaga-2027.html">Málaga</a>. Cerca tienes también la de <a href="/blog/semana-santa-lorca-2027.html">Lorca</a>.</p>
 
 <!--actividades-->
 
