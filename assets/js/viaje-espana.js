@@ -73,7 +73,10 @@
       var gr = g.createLinearGradient(0, 0, 0, c.height);
       gr.addColorStop(0, z.sky[0]); gr.addColorStop(1, z.sky[1]);
       g.fillStyle = gr; g.fillRect(0, 0, c.width, c.height);
-      z.tinted = c;
+      // se pone la imagen y su reflejo una al lado de la otra para que al repetirse no se vea el corte
+      var mh = z.cropH || c.height, m = document.createElement("canvas"); m.width = c.width * 2; m.height = mh; var mg = m.getContext("2d");
+      mg.drawImage(c, 0, 0, c.width, mh, 0, 0, c.width, mh); mg.save(); mg.translate(c.width * 2, 0); mg.scale(-1, 1); mg.drawImage(c, 0, 0, c.width, mh, 0, 0, c.width, mh); mg.restore();
+      z.cropH = mh; z.tinted = m;
     };
     img.src = "assets/img/minijuego-fondos/" + z.bg + ".webp";
   });
@@ -800,11 +803,13 @@
   /* ---------- fondo ---------- */
   function drawBackground() {
     var cxw = camX + VW / 2, z = zoneAt(cxw), local = cxw - z * ZW, blend = 0, other = z;
-    var band = 260;
-    if (local > ZW - band && z < ZONES.length - 1) { other = z + 1; blend = (local - (ZW - band)) / band * .5; }
-    else if (local < band && z > 0) { other = z - 1; blend = (band - local) / band * .5; }
-    paintZoneBg(ZONES[z], 1);
-    if (blend > 0) paintZoneBg(ZONES[other], blend);
+    // fundido suave entre ciudades: en una franja alrededor del cambio, la ciudad siguiente aparece poco a poco
+    var band = 420, a = z, b = -1, t = 0;
+    if (local > ZW - band && z < ZONES.length - 1) { b = z + 1; t = (local - (ZW - band)) / (2 * band); }
+    else if (local < band && z > 0) { a = z - 1; b = z; t = (local + band) / (2 * band); }
+    t = t * t * (3 - 2 * t);
+    paintZoneBg(ZONES[a], 1);
+    if (b >= 0 && t > 0) paintZoneBg(ZONES[b], t);
   }
   function paintZoneBg(zn, alpha) {
     ctx.save(); ctx.globalAlpha = alpha;
