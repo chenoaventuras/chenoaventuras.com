@@ -1517,7 +1517,7 @@ writeFileSync(join(ROOT, "llms.txt"), renderLlms(posts));
   const game = readFileSync(join(ROOT, "404.html"), "utf8");
   const GT = "Minijuego: Viaje por España · Chenoaventuras";
   const GD = "Ayuda a Cheno a recorrer España en este minijuego de plataformas: consigue los 14 sellos de su pasaporte y entra en el TOP 5.";
-  const IMG = "https://www.chenoaventuras.com/assets/img/og-portada.jpg";
+  const IMG = "https://www.chenoaventuras.com/assets/img/og-minijuego.jpg";
   const head = `<title>${GT}</title>
   <meta name="description" content="${GD}" />
   <link rel="canonical" href="https://www.chenoaventuras.com/minijuego" />
