@@ -6,8 +6,8 @@
     { "path": "/api/scores", "schedule": "0 8 */3 * *" }
   ],
   "rewrites": [
-    { "source": "/minijuego", "destination": "/404.html" },
-    { "source": "/minijuego/", "destination": "/404.html" },
+    { "source": "/minijuego", "destination": "/minijuego.html" },
+    { "source": "/minijuego/", "destination": "/minijuego.html" },
     { "source": "/blog", "destination": "/blog.html" },
     { "source": "/blog/", "destination": "/blog.html" }
   ],

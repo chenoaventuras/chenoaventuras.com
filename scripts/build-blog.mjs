@@ -1510,5 +1510,35 @@ writeFileSync(join(ROOT, "guias.html"), await renderGuias(posts));
 writeFileSync(join(ROOT, "sitemap.xml"), renderSitemap(posts, destinos));
 writeFileSync(join(ROOT, "llms.txt"), renderLlms(posts));
 
+/* ---------- minijuego ----------
+   /minijuego usa la misma página que el 404, pero con su propio título, descripción e imagen
+   para que al compartir el enlace (WhatsApp, redes) no salga "Página no encontrada". */
+{
+  const game = readFileSync(join(ROOT, "404.html"), "utf8");
+  const GT = "Minijuego: Viaje por España · Chenoaventuras";
+  const GD = "Ayuda a Cheno a recorrer España en este minijuego de plataformas: consigue los 14 sellos de su pasaporte y entra en el TOP 5.";
+  const IMG = "https://www.chenoaventuras.com/assets/img/og-portada.jpg";
+  const head = `<title>${GT}</title>
+  <meta name="description" content="${GD}" />
+  <link rel="canonical" href="https://www.chenoaventuras.com/minijuego" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Chenoaventuras" />
+  <meta property="og:url" content="https://www.chenoaventuras.com/minijuego" />
+  <meta property="og:title" content="${GT}" />
+  <meta property="og:description" content="${GD}" />
+  <meta property="og:image" content="${IMG}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${GT}" />
+  <meta name="twitter:description" content="${GD}" />
+  <meta name="twitter:image" content="${IMG}" />`;
+  const out = game
+    .replace(/<title>[\s\S]*?<\/title>\s*<meta name="description"[^>]*>\s*<meta name="robots"[^>]*>/, head)
+    .replace("(404(?:\\.html)?|minijuego)", "(404(?:\\.html)?|minijuego(?:\\.html)?)");
+  if (out === game || !out.includes("og:image")) throw new Error("minijuego.html: no se pudo adaptar la cabecera de 404.html");
+  writeFileSync(join(ROOT, "minijuego.html"), out);
+}
+
 console.log(`Blog compilado: ${posts.length} artículo(s), ${destinos.length} destino(s).`);
 for (const p of posts) console.log(`  /blog/${p.slug}.html  ·  ${p.title}`);

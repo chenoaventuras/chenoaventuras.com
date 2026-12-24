@@ -64,10 +64,14 @@
       try {
         var d = g.getImageData(0, 0, c.width, c.height).data, W = c.width, H = c.height, ink = [];
         for (var yy = 0; yy < H; yy++) { var n = 0; for (var xx = 0; xx < W; xx += 4) { var o = (yy * W + xx) * 4; if (d[o] < 205) n++; } ink.push(n / (W / 4)); }
-        for (yy = Math.floor(H * 0.45); yy < H * 0.95; yy++) {
-          var empty = true; for (var k = yy; k < Math.min(H, yy + Math.floor(H * 0.06)); k++) if (ink[k] > 0.02) { empty = false; break; }
-          if (empty) { z.cropH = yy + 2; break; }
-        }
+        // primero busca donde el dibujo se vuelve casi vacío; si eso cae demasiado arriba, donde queda vacío del todo
+        [[0.2, 0.7], [0.02, 0.45]].some(function (r) {
+          for (var yy2 = Math.floor(H * 0.45); yy2 < H * 0.95; yy2++) {
+            var empty = true; for (var k = yy2; k < Math.min(H, yy2 + Math.floor(H * 0.06)); k++) if (ink[k] > r[0]) { empty = false; break; }
+            if (empty) { if (yy2 >= H * r[1]) { z.cropH = yy2 + 2; return true; } break; }
+          }
+          return false;
+        });
       } catch (e) {}
       g.globalCompositeOperation = "multiply";
       var gr = g.createLinearGradient(0, 0, 0, c.height);
@@ -75,7 +79,8 @@
       g.fillStyle = gr; g.fillRect(0, 0, c.width, c.height);
       // se pone la imagen y su reflejo una al lado de la otra para que al repetirse no se vea el corte
       var mh = z.cropH || c.height, m = document.createElement("canvas"); m.width = c.width * 2; m.height = mh; var mg = m.getContext("2d");
-      mg.drawImage(c, 0, 0, c.width, mh, 0, 0, c.width, mh); mg.save(); mg.translate(c.width * 2, 0); mg.scale(-1, 1); mg.drawImage(c, 0, 0, c.width, mh, 0, 0, c.width, mh); mg.restore();
+      var e = 8, sw = c.width - 2 * e; m.width = sw * 2;
+      mg.drawImage(c, e, 0, sw, mh, 0, 0, sw, mh); mg.save(); mg.translate(sw * 2, 0); mg.scale(-1, 1); mg.drawImage(c, e, 0, sw, mh, 0, 0, sw, mh); mg.restore();
       z.cropH = mh; z.tinted = m;
     };
     img.src = "assets/img/minijuego-fondos/" + z.bg + ".webp";
@@ -821,7 +826,7 @@
       // ocupa todo el alto del juego, de arriba hasta el suelo
       var ch = zn.cropH || zn.tinted.height, ih = GY + 8, iw = ih * zn.tinted.width / ch, off = -((camX * .25) % iw);
       ctx.globalAlpha = alpha * (zn.id === "barcelona" ? .7 : .9);
-      for (var x = off; x < VW; x += iw) ctx.drawImage(zn.tinted, 0, 0, zn.tinted.width, ch, x, 0, iw, ih);
+      for (var x = Math.floor(off); x < VW; x += Math.floor(iw)) ctx.drawImage(zn.tinted, 0, 0, zn.tinted.width, ch, x, 0, Math.floor(iw) + 1, ih);
     }
     // nubes
     if (zn.id !== "barcelona") { ctx.globalAlpha = alpha * .9; for (var c = 0; c < 4; c++) { var nx = ((c * 260 - camX * .12) % (VW + 200)); if (nx < -100) nx += VW + 200; cloud(nx, 30 + c * 17); } }
