@@ -12,6 +12,12 @@ cover: /assets/img/blog/monasterio-de-corias/portada.webp
 tags:
   - Spots
   - Asturias
+actividadesTitulo: "Actividades cerca"
+actividades:
+  - t: "Excursión a Covadonga y Cangas de Onís"
+    u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
+  - t: "Picos de Europa y cueva de queso de Cabrales"
+    u: "https://www.civitatis.com/es/cangas-onis/picos-europa-cueva-queso-cabrales/"
 faqTitulo: "Dudas sobre el Monasterio de Corias"
 faq:
   - q: "¿Se puede visitar el Monasterio de Corias?"

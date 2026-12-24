@@ -15,6 +15,12 @@ tags:
   - Castilla y León
 wide: true
 coche: true
+actividadesTitulo: "Actividades cerca"
+actividades:
+  - t: "Free tour por Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
+  - t: "Visita guiada por la Universidad de Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/visita-guiada-universidad-salamanca/"
 faqTitulo: "Dudas sobre Siega Verde"
 faq:
   - q: "¿Qué es Siega Verde?"

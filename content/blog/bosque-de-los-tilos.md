@@ -13,6 +13,14 @@ tags:
   - Spots
   - Canarias
 wide: true
+actividadesTitulo: "Actividades cerca"
+actividades:
+  - t: "Ruta de los volcanes de La Palma"
+    u: "https://www.civitatis.com/es/los-llanos-de-aridane/ruta-volcanes-la-palma/"
+  - t: "Excursión al Roque de los Muchachos y Caldera de Taburiente"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-roque-muchachos-caldera-taburiente/"
+  - t: "Excursión por el sur de La Palma"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-sur-la-palma/"
 faqTitulo: "Dudas sobre el Bosque de Los Tilos"
 faq:
   - q: "¿Dónde está el Bosque de Los Tilos?"
