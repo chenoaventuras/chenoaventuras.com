@@ -27,15 +27,16 @@ const MAX_AGE = 30 * 60 * 1000; // y la ficha caduca a los 30 min
 const SCORE_MAX = 30000;
 const PTS_PER_SEC = 19; // el juego da ~11 pts/s; margen x1.7 para rachas buenas
 
-/* Viaje por España: 7 sellos x1000, 112 monedas x10, 26 enemigos x100, toro 300
-   (hasta 3 veces si mueres y repites Navarra) = 11.620 como mucho jugando.
-   Al llegar a la meta con los 7 sellos: +3000 menos 10 por segundo, y +500 por vida (3). */
-const ES_JUEGO_MAX = 11620;
-const ES_SCORE_MAX = ES_JUEGO_MAX + 3000 + 1500;
+/* Viaje por España: 14 sellos x1000, 230 monedas x10, 62 enemigos x100, toro 300
+   (hasta 3 veces si mueres y repites Navarra) = 23.400 como mucho jugando.
+   Al llegar a la meta con los 14 sellos: +6000 menos 10 por segundo, y +500 por vida (3). */
+const ES_JUEGO_MAX = 23400;
+const ES_FINAL_MAX = 6000 + 1500;
+const ES_SCORE_MAX = ES_JUEGO_MAX + ES_FINAL_MAX;
 const ES_PTS_PER_SEC = 250; // el jugador más rápido saca unos 150 pts/s antes del extra final
 function espanaPosible(score, ageSec) {
-  // lo que se gana jugando necesita tiempo; el extra final (como mucho 4.500) va aparte
-  return score <= ES_SCORE_MAX && score <= ageSec * ES_PTS_PER_SEC + 4500 + 25;
+  // lo que se gana jugando necesita tiempo; el extra final (como mucho 7.500) va aparte
+  return score <= ES_SCORE_MAX && score <= ageSec * ES_PTS_PER_SEC + ES_FINAL_MAX + 25;
 }
 
 const tooMany = rateLimiter(5, 30);
