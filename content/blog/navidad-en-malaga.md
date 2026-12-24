@@ -1,6 +1,6 @@
 ---
 title: 'Luces de Navidad de Málaga 2026: encendido, horarios de calle Larios y videomapping'
-seoTitle: 'Luces de Navidad Málaga 2026: encendido el 27 y horarios Larios'
+seoTitle: 'Luces de Navidad Málaga 2026: horario de pases y videomapping'
 seoDescription: 'Luces de Navidad de Málaga 2026: encendido el viernes 27 de noviembre a las 18:30 en calle Larios con concierto gratis de El Kanka. Pases del espectáculo (18:30, 20:30 y 22:00), videomapping de la Catedral y horarios del alumbrado.'
 date: 2026-11-19T13:00:00.000Z
 lugar: 'Calle Larios, Málaga'

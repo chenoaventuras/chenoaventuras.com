@@ -54,7 +54,7 @@ relacionados:
 
 <div class="guide__head"><span class="eyebrow">Lo que queda</span><h2>El último encendido de 2026</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
-<li><span><strong><a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher</a></strong> · Plaza Mayor (hora por confirmar)</span><b>mié 16 dic</b></li>
+<li><span><strong><a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher</a></strong> · Plaza Mayor</span><b>mié 16 dic</b></li>
 </ul></div>
 
 <div class="guide__head"><span class="eyebrow">Ya encendidas</span><h2>Ciudades que ya tienen las luces encendidas</h2></div>

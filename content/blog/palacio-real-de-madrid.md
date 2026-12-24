@@ -1,6 +1,6 @@
 ---
 title: 'Palacio Real de Madrid: precio, horario, cuándo es gratis y qué ver'
-seoTitle: 'Palacio Real de Madrid: precio, horario y entrada gratis'
+seoTitle: 'Palacio Real de Madrid gratis: cuándo es, precio y horario'
 seoDescription: 'Palacio Real de Madrid: precio de la entrada (18 €), horario de invierno y verano, entrada gratis de lunes a jueves por la tarde, qué ver (Salón del Trono, Real Armería) y cómo llegar.'
 date: 2026-11-23T09:30:00.000Z
 lugar: 'Palacio Real de Madrid'

@@ -1,6 +1,6 @@
 ---
 title: 'Navidad en Albacete 2026: túnel de luz de la calle Ancha, 310 arcos y encendido en el Altozano'
-seoTitle: 'Navidad en Albacete 2026: túnel de luz, luces y programa'
+seoTitle: 'Luces de Navidad Albacete 2026: horario de pases del túnel de luz'
 seoDescription: 'Navidad en Albacete 2026: encendido el 27 de noviembre en el Altozano, túnel de luz de la calle Ancha con cinco pases diarios hasta el 7 de enero, 310 arcos luminosos y luces de la Feria.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
