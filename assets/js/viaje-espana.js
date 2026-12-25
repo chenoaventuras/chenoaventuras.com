@@ -1214,6 +1214,9 @@
   });
   ["pointerup", "pointercancel"].forEach(function (ev) { canvas.addEventListener(ev, function (e) { if (ptrs[e.pointerId]) { delete ptrs[e.pointerId]; syncPtrs(); } }); });
   canvas.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+  // mientras se juega, nada de seleccionar texto (en el móvil un dedo que se escapa del botón seleccionaba palabras)
+  document.addEventListener("selectstart", function (e) { if (state === "play" && !(e.target && e.target.closest && e.target.closest("input, textarea"))) e.preventDefault(); });
+  document.addEventListener("touchstart", function () { if (state === "play" && window.getSelection) { var sel = window.getSelection(); if (sel && sel.rangeCount) sel.removeAllRanges(); } }, { passive: true });
   function bindBtn(id, down, up) {
     var b = document.getElementById(id); if (!b) return;
     b.addEventListener("pointerdown", function (e) { e.preventDefault(); b.setPointerCapture && b.setPointerCapture(e.pointerId); down(); });

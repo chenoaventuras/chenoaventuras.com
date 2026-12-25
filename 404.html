@@ -132,6 +132,9 @@
   <style>
     .viaje { max-width: 980px; margin: 26px auto 0; }
     .viaje__frame { position: relative; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(20,30,50,.18); border: 3px solid #1f2430; background: #7cc6f5; }
+    /* que no se seleccione texto ni salga el menú de copiar al mantener pulsado jugando en el móvil */
+    .viaje { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+    .viaje input, .viaje textarea { user-select: text; -webkit-user-select: text; -webkit-touch-callout: default; }
     .viaje canvas { display: block; width: 100%; aspect-ratio: 16 / 9; touch-action: none; user-select: none; -webkit-user-select: none; }
     .viaje__mute { position: absolute; right: 10px; bottom: 10px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: rgba(255,255,255,.75); font-size: 16px; cursor: pointer; }
     .viaje__pause { right: 54px; font-size: 14px; }
@@ -266,7 +269,7 @@
 
   <script src="assets/js/main.js?v=mr3"></script>
   <script defer src="/_vercel/insights/script.js"></script>
-  <script src="assets/js/viaje-espana.js?v=17"></script>
+  <script src="assets/js/viaje-espana.js?v=18"></script>
 <script>
   /* Top 5 del Viaje por España: ranking online (/api/scores?juego=espana) con copia local de respaldo */
   (function () {
