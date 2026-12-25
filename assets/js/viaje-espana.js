@@ -145,7 +145,10 @@
     function coinRow(t, h, n) { for (var k = 0; k < n; k++) coins.push({ x: X(t) + k * 24 + 8, y: GY - h * T - 16, taken: false }); }
     function coinArc(t, h, n) { for (var k = 0; k < n; k++) { var a = k / (n - 1); coins.push({ x: X(t) + k * 24 + 8, y: GY - h * T - 16 - Math.sin(a * Math.PI) * 40, taken: false }); } }
     function enemy(kind, t, h, o) { var e = { kind: kind, x: X(t), y: GY - (h || 0) * T, vx: 0, vy: 0, alive: true, dead: 0, t: Math.random() * 6, z: zi }; for (var k in o || {}) e[k] = o[k]; enemies.push(e); }
-    function stamp(t, h) { stamps.push({ x: X(t) + 6, y: GY - h * T - 14, z: zi, taken: false }); }
+    /* Cada lugar tiene 3 sitios posibles para su sello (alto, encima de algo, en el suelo);
+       en cada partida se elige uno al azar. */
+    var cand = {};
+    function spots() { cand[zi] = []; for (var k = 0; k < arguments.length; k++) { var a = arguments[k]; cand[zi].push({ x: X(a[0]) + 6, y: GY - a[1] * T - 14, z: zi, taken: false }); } }
     function deco(kind, t, o) { var d = { kind: kind, x: X(t), z: zi }; for (var k in o || {}) d[k] = o[k]; decos.push(d); }
 
     /* Lanzarote: lava entre volcanes (empieza suave) */
@@ -154,14 +157,14 @@
     deco("cartel", 5); deco("palmera", 2); deco("casita", 22); deco("palmera", 33); deco("palmera", 48); deco("casita", 53);
     coinRow(7, 1, 4); coinArc(15, 1, 5);
     enemy("roca", 12); enemy("roca", 28); enemy("gaviota", 35, 3); enemy("roca", 47); enemy("roca", 56);
-    plat(26, 3, 4, "piedra"); coinRow(26, 4, 5); plat(30, 5, 2, "piedra"); stamp(30.5, 6); coinArc(37, 1, 5); coinRow(50, 1, 4);
+    plat(26, 3, 4, "piedra"); coinRow(26, 4, 5); plat(30, 5, 2, "piedra"); spots([30.5, 6], [27, 3.25], [52, 0.25]); coinArc(37, 1, 5); coinRow(50, 1, 4);
 
     /* Sevilla */
     zone("sevilla");
     ground(0, 25); ground(27, 60);
     deco("cartel", 5); deco("naranjo", 2); deco("palmera", 14); deco("naranjo", 30); deco("palmera", 44); deco("naranjo", 56);
     enemy("naranja", 12); enemy("naranja", 20); enemy("paloma", 31, 3); enemy("naranja", 41); enemy("paloma", 48, 2.5); enemy("naranja", 55);
-    plat(16, 3, 4, "toldo"); coinRow(16, 4, 5); plat(34, 3, 3, "toldo"); plat(38, 5, 3, "toldo"); stamp(39, 6);
+    plat(16, 3, 4, "toldo"); coinRow(16, 4, 5); plat(34, 3, 3, "toldo"); plat(38, 5, 3, "toldo"); spots([39, 6], [17, 3.25], [44, 0.25]);
     coinRow(7, 1, 4); coinArc(24, 1, 5); coinRow(46, 1, 4);
 
     /* Granada */
@@ -170,8 +173,8 @@
     deco("cartel", 5); deco("cipres", 2); deco("cipres", 12); deco("fuente", 27); deco("cipres", 40); deco("cipres", 55);
     stack(9, 1, "muro"); stack(15, 2, "muro"); stack(34, 1, "muro"); stack(35, 2, "muro");
     enemy("fruta", 13); enemy("fruta", 26); enemy("paloma", 31, 3); enemy("fruta", 39); enemy("fruta", 50);
-    plat(20.5, 2, 2, "piedra"); plat(47, 3, 3, "piedra"); plat(50.5, 5, 2, "piedra"); stamp(51, 6);
-    coinRow(4, 1, 4); coinArc(19, 1, 5); coinRow(35, 3, 2); coinArc(43, 1, 4);
+    plat(20.5, 2, 2, "piedra"); plat(47, 3, 3, "piedra"); plat(50.5, 5, 2, "piedra"); spots([51, 6], [35, 2.25], [25, 0.25]);
+    coinRow(4, 1, 4); coinArc(19, 2.5, 5); coinRow(35, 3, 2); coinArc(43, 1, 4);
 
     /* Toledo: cruzar el Tajo */
     zone("toledo");
@@ -179,8 +182,8 @@
     deco("cartel", 5); deco("olivo", 2); deco("cipres", 19); deco("olivo", 39); deco("cipres", 51);
     stack(12, 1, "muro"); stack(13, 2, "muro"); stack(14, 3, "muro"); coinRow(14, 4, 2); plat(17, 3, 3, "piedra");
     enemy("armadura", 23, 0, { min: X(18), max: X(29) }); enemy("paloma", 26, 3); enemy("oveja", 38, 0, { min: X(34), max: X(42) }); enemy("armadura", 53, 0, { min: X(49), max: X(58) });
-    plat(31, 2, 1, "piedra"); plat(43, 3, 3, "piedra"); plat(47, 5, 2, "piedra"); stamp(47.5, 6);
-    coinRow(6, 1, 4); coinArc(29, 1, 5); coinRow(54, 1, 3);
+    plat(31, 2, 1, "piedra"); plat(43, 3, 3, "piedra"); plat(47, 5, 2, "piedra"); spots([47.5, 6], [14, 3.25], [38, 0.25]);
+    coinRow(6, 1, 4); coinArc(29, 2.5, 5); coinRow(54, 1, 3);
 
     /* Salamanca: el Tormes y la rana */
     zone("salamanca");
@@ -188,22 +191,22 @@
     deco("cartel", 5); deco("farola", 2); deco("farola", 14); deco("farola", 30); deco("farola", 52);
     plat(19, 2, 1, "piedra"); plat(43, 2, 1, "piedra");
     enemy("rana", 11); enemy("rana", 27); enemy("paloma", 34, 3); enemy("rana", 38); enemy("rana", 53);
-    plat(28, 3, 4, "losa"); coinRow(28, 4, 5); plat(32, 5, 2, "losa"); stamp(32.5, 6);
-    coinRow(6, 1, 4); coinArc(17, 1, 5); coinArc(41, 1, 5); coinRow(50, 1, 3);
+    plat(28, 3, 4, "losa"); coinRow(28, 4, 5); plat(32, 5, 2, "losa"); spots([32.5, 6], [29, 3.25], [24, 0.25]);
+    coinRow(6, 1, 4); coinArc(17, 2.5, 5); coinArc(41, 2.5, 5); coinRow(50, 1, 3);
 
     /* Asturias */
     zone("asturias");
     ground(0, 14); gapWater(14, 17); ground(17, 36); gapWater(36, 39); ground(39, 60);
     deco("cartel", 5); deco("naranjo", 2, { fruit: "#c9483f" }); deco("horreo", 22); deco("naranjo", 43, { fruit: "#c9483f" }); deco("naranjo", 55, { fruit: "#8fbf3a" });
     enemy("vaca", 10, 0, { min: X(1), max: X(13) }); enemy("manzana", 27); enemy("vaca", 32, 0, { min: X(18), max: X(35) }); enemy("manzana", 45); enemy("manzana", 53);
-    plat(15, 2, 1, "piedra"); plat(37, 2, 1, "piedra"); plat(46, 3, 3, "madera"); plat(50, 5, 3, "madera"); stamp(51, 6);
+    plat(15, 2, 1, "piedra"); plat(37, 2, 1, "piedra"); plat(46, 3, 3, "madera"); plat(50, 5, 3, "madera"); spots([51, 6], [47, 3.25], [25, 0.25]);
     coinRow(5, 1, 4); coinArc(20, 1, 4); coinRow(28, 2, 3); coinRow(55, 1, 3);
 
     /* Cantabria */
     zone("cantabria");
     ground(0, 20); gapWater(20, 23); ground(23, 40); gapWater(40, 43); ground(43, 60);
     deco("cartel", 5); deco("naranjo", 14, { fruit: "#c9483f" }); deco("naranjo", 30, { fruit: "#c9483f" }); deco("faro", 52);
-    plat(8, 3, 3, "madera"); plat(12, 5, 2, "madera"); stamp(12.5, 6); coinRow(8, 4, 3);
+    plat(8, 3, 3, "madera"); plat(12, 5, 2, "madera"); spots([12.5, 6], [9, 3.25], [55, 0.25]); coinRow(8, 4, 3);
     plat(21, 2, 1, "piedra"); plat(41, 2, 1, "piedra");
     enemy("queso", 16); enemy("gaviota", 22, 3); enemy("queso", 28); enemy("vaca", 35, 0, { min: X(24), max: X(39) }); enemy("gaviota", 44, 2.5); enemy("queso", 50);
     coinArc(25, 1, 4); coinRow(45, 1, 5);
@@ -215,7 +218,7 @@
     coinRow(7, 1, 4); plat(15, 3, 4); coinRow(15, 4, 5);
     stack(18, 1, "paja"); stack(27, 2, "paja"); stack(28, 1, "paja");
     enemy("paja", 14); enemy("oveja", 33, 0, { min: X(30), max: X(38) }); enemy("paja", 47); enemy("oveja", 56, 0, { min: X(43), max: X(58) });
-    coinArc(21, 1, 4); plat(44, 3, 3); plat(48, 5, 3); stamp(49, 6); coinRow(40, 2, 3);
+    coinArc(21, 1, 4); plat(44, 3, 3); plat(48, 5, 3); spots([49, 6], [27, 2.25], [35, 0.25]); coinRow(40, 2, 3);
 
     /* La Rioja */
     zone("rioja");
@@ -225,7 +228,7 @@
     plat(14, 3, 3, "madera"); coinRow(14, 4, 3);
     stack(24, 2, "barril"); stack(44, 1, "barril"); stack(46, 2, "barril"); stack(48, 3, "barril");
     enemy("barril", 21); enemy("barril", 30); enemy("barril", 41); enemy("barril", 55);
-    plat(50, 5, 3, "madera"); stamp(51, 6); coinArc(34, 1, 4); coinRow(29, 2, 3);
+    plat(50, 5, 3, "madera"); spots([51, 6], [48, 3.25], [38, 0.25]); coinArc(34, 1, 4); coinRow(29, 2, 3);
 
     /* Navarra: el encierro */
     zone("navarra");
@@ -233,7 +236,7 @@
     deco("cartel", 5); deco("chimenea", 30); deco("chimenea", 46, { s: .8 }); deco("corral", 55);
     [12, 20, 27, 34, 40].forEach(function (t) { block(t, 1, 1, "valla"); });
     coinArc(11, 1, 4); coinArc(19, 1, 4); coinArc(26, 1, 4); coinArc(33, 1, 4); coinArc(39, 1, 4);
-    plat(45, 3, 3); plat(49, 4, 2); stamp(49.5, 5);
+    plat(45, 3, 3); plat(49, 4, 2); spots([49.5, 5], [45.5, 3.25], [30, 0.25]);
     triggers.toroStart = X(4); triggers.toroEnd = X(53); triggers.corral = X(55) + 40;
 
     /* País Vasco */
@@ -243,13 +246,13 @@
     plat(11, 2, 1, "piedra"); plat(23, 2, 1, "piedra"); plat(39, 2, 1, "piedra");
     block(16, 1, 1, "harri"); block(45, 1, 1, "harri");
     enemy("queso", 20); enemy("queso", 31); enemy("queso", 35); enemy("queso", 48); enemy("queso", 56);
-    coinRow(3, 1, 4); coinArc(13, 1, 4); plat(30, 3, 4); coinRow(30, 4, 5); plat(33, 5, 2); stamp(33.5, 6); coinArc(52, 1, 4);
+    coinRow(3, 1, 4); coinArc(13, 1, 4); plat(30, 3, 4); coinRow(30, 4, 4); plat(33, 5, 2); spots([33.5, 6], [45, 1.25], [31, 3.25]); coinArc(52, 1, 4);
 
     /* Madrid */
     zone("madrid");
     ground(0, 28); ground(30, 60);
     deco("cartel", 5); deco("km0", 6); deco("farola", 10); deco("farola", 40); deco("farola", 54);
-    block(19, 1, 2, "pedestal", 2); deco("oso", 19); plat(20.2, 4.7, 1.8, "copa"); stamp(20.6, 5.7);
+    block(19, 1, 2, "pedestal", 2); deco("oso", 19); plat(20.2, 4.7, 1.8, "copa"); spots([20.6, 5.7], [35, 3.25], [24, 0.25]);
     enemy("paloma", 12, 3); enemy("paloma", 26, 2.5); enemy("paloma", 38, 3.5); enemy("paloma", 50, 2.5);
     enemy("chulapo", 44, 0, { min: X(31), max: X(58) });
     coinRow(8, 1, 4); plat(34, 3, 4, "toldo"); coinRow(34, 4, 5); coinArc(26, 1, 5); coinRow(48, 2, 4);
@@ -260,7 +263,7 @@
     deco("cartel", 5); deco("naranjo", 15); deco("naranjo", 27); deco("falla", 46); deco("naranjo", 55);
     plat(18.3, 2, 2.4, "paella"); plat(24, 2, 3, "paella"); plat(30, 4, 3, "paella"); plat(36, 2, 3, "paella");
     enemy("naranja", 10); enemy("naranja", 28); enemy("naranja", 43); enemy("naranja", 52);
-    coinRow(4, 1, 4); coinRow(24, 3, 3); coinRow(30, 5, 3); stamp(31, 6); coinRow(36, 3, 3);
+    coinRow(4, 1, 4); coinRow(24, 3, 3); coinRow(30, 5, 3); spots([31, 6], [25, 2.25], [13, 0.25]); coinRow(36, 3, 3);
     triggers.mascleta = [X(40), X(52)];
 
     /* Barcelona */
@@ -268,12 +271,13 @@
     ground(0, 24); ground(26, 60);
     deco("cartel", 5); deco("casa", 5); deco("farola", 12); deco("casa", 20); deco("sagrada", 55); deco("castell", 48);
     block(8, 1, 3, "banco"); block(17, 1, 3, "banco");
-    plat(28, 3, 3); plat(33, 5, 3); stamp(34, 6); coinRow(28, 4, 3);
+    plat(28, 3, 3); plat(33, 5, 3); spots([34, 6], [18, 1.25], [38, 0.25]); coinRow(28, 4, 3);
     enemy("gaviota", 14, 3); enemy("gaviota", 31, 2.5); enemy("gaviota", 40, 3); enemy("patinete", 43, 0, { min: X(26), max: X(50) });
     coinRow(5, 1, 3); coinArc(23, 1, 5); coinRow(42, 1, 5);
 
     /* la meta, al final del último lugar del recorrido */
     zone(ZONES[NZ - 1].id); deco("meta", 52);
+    for (var c in cand) stamps.push(cand[c][Math.floor(Math.random() * cand[c].length)]);
   }
 
   /* ---------- estado ---------- */
