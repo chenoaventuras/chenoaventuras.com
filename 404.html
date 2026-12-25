@@ -266,7 +266,7 @@
 
   <script src="assets/js/main.js?v=mr3"></script>
   <script defer src="/_vercel/insights/script.js"></script>
-  <script src="assets/js/viaje-espana.js?v=16"></script>
+  <script src="assets/js/viaje-espana.js?v=17"></script>
 <script>
   /* Top 5 del Viaje por España: ranking online (/api/scores?juego=espana) con copia local de respaldo */
   (function () {
@@ -278,6 +278,7 @@
     function loadLocal() { try { var a = JSON.parse(localStorage.getItem(TOP_KEY)); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
     function saveLocal() { try { localStorage.setItem(TOP_KEY, JSON.stringify(top)); } catch (e) {} }
     function render() {
+      window.viajeTop1 = top.length ? { name: top[0].name, score: top[0].score } : null;
       if (!top.length) { wrap.hidden = true; return; }
       wrap.hidden = false; board.innerHTML = "";
       top.forEach(function (e, i) {

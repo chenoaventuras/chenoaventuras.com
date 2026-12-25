@@ -148,7 +148,13 @@
     /* Cada lugar tiene 3 sitios posibles para su sello (alto, encima de algo, en el suelo);
        en cada partida se elige uno al azar. */
     var cand = {};
-    function spots() { cand[zi] = []; for (var k = 0; k < arguments.length; k++) { var a = arguments[k]; cand[zi].push({ x: X(a[0]) + 6, y: GY - a[1] * T - 14, z: zi, taken: false }); } }
+    function spots() { cand[zi] = []; for (var k = 0; k < arguments.length; k++) { var a = arguments[k];
+        if (a.m) { var o = { m: a.m, kind: a.kind, z: zi, taken: false, x: a.t !== undefined ? X(a.t) : base, y: 60, ax: a.t !== undefined ? X(a.t) + 11 : 0, ph: Math.random() * 6 }; cand[zi].push(o); }
+        else cand[zi].push({ x: X(a[0]) + 6, y: GY - a[1] * T - 14, z: zi, taken: false }); } }
+    // sellos que se mueven: los lleva un enemigo (en el pico o atado con una cuerda), cuelgan sobre un hueco o van encima del toro
+    function lleva(kind) { return { m: "lleva", kind: kind }; }
+    function cuerda(kind) { return { m: "cuerda", kind: kind }; }
+    function colgado(t) { return { m: "colgado", t: t }; }
     function deco(kind, t, o) { var d = { kind: kind, x: X(t), z: zi }; for (var k in o || {}) d[k] = o[k]; decos.push(d); }
 
     /* Lanzarote: lava entre volcanes (empieza suave) */
@@ -157,14 +163,14 @@
     deco("cartel", 5); deco("palmera", 2); deco("casita", 22); deco("palmera", 33); deco("palmera", 48); deco("casita", 53);
     coinRow(7, 1, 4); coinArc(15, 1, 5);
     enemy("roca", 12); enemy("roca", 28); enemy("gaviota", 35, 3); enemy("roca", 47); enemy("roca", 56);
-    plat(26, 3, 4, "piedra"); coinRow(26, 4, 5); plat(30, 5, 2, "piedra"); spots([30.5, 6], [27, 3.25], [52, 0.25]); coinArc(37, 1, 5); coinRow(50, 1, 4);
+    plat(26, 3, 4, "piedra"); coinRow(26, 4, 5); plat(30, 5, 2, "piedra"); spots([30.5, 6], lleva("gaviota"), colgado(39.2)); coinArc(37, 1, 5); coinRow(50, 1, 4);
 
     /* Sevilla */
     zone("sevilla");
     ground(0, 25); ground(27, 60);
     deco("cartel", 5); deco("naranjo", 2); deco("palmera", 14); deco("naranjo", 30); deco("palmera", 44); deco("naranjo", 56);
     enemy("naranja", 12); enemy("naranja", 20); enemy("paloma", 31, 3); enemy("naranja", 41); enemy("paloma", 48, 2.5); enemy("naranja", 55);
-    plat(16, 3, 4, "toldo"); coinRow(16, 4, 5); plat(34, 3, 3, "toldo"); plat(38, 5, 3, "toldo"); spots([39, 6], [17, 3.25], [44, 0.25]);
+    plat(16, 3, 4, "toldo"); coinRow(16, 4, 5); plat(34, 3, 3, "toldo"); plat(38, 5, 3, "toldo"); spots([39, 6], lleva("paloma"), colgado(25.7));
     coinRow(7, 1, 4); coinArc(24, 1, 5); coinRow(46, 1, 4);
 
     /* Granada */
@@ -173,7 +179,7 @@
     deco("cartel", 5); deco("cipres", 2); deco("cipres", 12); deco("fuente", 27); deco("cipres", 40); deco("cipres", 55);
     stack(9, 1, "muro"); stack(15, 2, "muro"); stack(34, 1, "muro"); stack(35, 2, "muro");
     enemy("fruta", 13); enemy("fruta", 26); enemy("paloma", 31, 3); enemy("fruta", 39); enemy("fruta", 50);
-    plat(20.5, 2, 2, "piedra"); plat(47, 3, 3, "piedra"); plat(50.5, 5, 2, "piedra"); spots([51, 6], [35, 2.25], [25, 0.25]);
+    plat(20.5, 2, 2, "piedra"); plat(47, 3, 3, "piedra"); plat(50.5, 5, 2, "piedra"); spots([51, 6], [35, 2.25], lleva("paloma"));
     coinRow(4, 1, 4); coinArc(19, 2.5, 5); coinRow(35, 3, 2); coinArc(43, 1, 4);
 
     /* Toledo: cruzar el Tajo */
@@ -182,7 +188,7 @@
     deco("cartel", 5); deco("olivo", 2); deco("cipres", 19); deco("olivo", 39); deco("cipres", 51);
     stack(12, 1, "muro"); stack(13, 2, "muro"); stack(14, 3, "muro"); coinRow(14, 4, 2); plat(17, 3, 3, "piedra");
     enemy("armadura", 23, 0, { min: X(18), max: X(29) }); enemy("paloma", 26, 3); enemy("oveja", 38, 0, { min: X(34), max: X(42) }); enemy("armadura", 53, 0, { min: X(49), max: X(58) });
-    plat(31, 2, 1, "piedra"); plat(43, 3, 3, "piedra"); plat(47, 5, 2, "piedra"); spots([47.5, 6], [14, 3.25], [38, 0.25]);
+    plat(31, 2, 1, "piedra"); plat(43, 3, 3, "piedra"); plat(47, 5, 2, "piedra"); spots([14, 3.25], lleva("paloma"), colgado(31.2));
     coinRow(6, 1, 4); coinArc(29, 2.5, 5); coinRow(54, 1, 3);
 
     /* Salamanca: el Tormes y la rana */
@@ -191,7 +197,7 @@
     deco("cartel", 5); deco("farola", 2); deco("farola", 14); deco("farola", 30); deco("farola", 52);
     plat(19, 2, 1, "piedra"); plat(43, 2, 1, "piedra");
     enemy("rana", 11); enemy("rana", 27); enemy("paloma", 34, 3); enemy("rana", 38); enemy("rana", 53);
-    plat(28, 3, 4, "losa"); coinRow(28, 4, 5); plat(32, 5, 2, "losa"); spots([32.5, 6], [29, 3.25], [24, 0.25]);
+    plat(28, 3, 4, "losa"); coinRow(28, 4, 5); plat(32, 5, 2, "losa"); spots([32.5, 6], lleva("paloma"), colgado(19.2));
     coinRow(6, 1, 4); coinArc(17, 2.5, 5); coinArc(41, 2.5, 5); coinRow(50, 1, 3);
 
     /* Asturias */
@@ -199,14 +205,14 @@
     ground(0, 14); gapWater(14, 17); ground(17, 36); gapWater(36, 39); ground(39, 60);
     deco("cartel", 5); deco("naranjo", 2, { fruit: "#c9483f" }); deco("horreo", 22); deco("naranjo", 43, { fruit: "#c9483f" }); deco("naranjo", 55, { fruit: "#8fbf3a" });
     enemy("vaca", 10, 0, { min: X(1), max: X(13) }); enemy("manzana", 27); enemy("vaca", 32, 0, { min: X(18), max: X(35) }); enemy("manzana", 45); enemy("manzana", 53);
-    plat(15, 2, 1, "piedra"); plat(37, 2, 1, "piedra"); plat(46, 3, 3, "madera"); plat(50, 5, 3, "madera"); spots([51, 6], [47, 3.25], [25, 0.25]);
+    plat(15, 2, 1, "piedra"); plat(37, 2, 1, "piedra"); plat(46, 3, 3, "madera"); plat(50, 5, 3, "madera"); spots([51, 6], [37.1, 4.5], cuerda("vaca"));
     coinRow(5, 1, 4); coinArc(20, 1, 4); coinRow(28, 2, 3); coinRow(55, 1, 3);
 
     /* Cantabria */
     zone("cantabria");
     ground(0, 20); gapWater(20, 23); ground(23, 40); gapWater(40, 43); ground(43, 60);
     deco("cartel", 5); deco("naranjo", 14, { fruit: "#c9483f" }); deco("naranjo", 30, { fruit: "#c9483f" }); deco("faro", 52);
-    plat(8, 3, 3, "madera"); plat(12, 5, 2, "madera"); spots([12.5, 6], [9, 3.25], [55, 0.25]); coinRow(8, 4, 3);
+    plat(8, 3, 3, "madera"); plat(12, 5, 2, "madera"); spots([12.5, 6], lleva("gaviota"), colgado(41.2)); coinRow(8, 4, 3);
     plat(21, 2, 1, "piedra"); plat(41, 2, 1, "piedra");
     enemy("queso", 16); enemy("gaviota", 22, 3); enemy("queso", 28); enemy("vaca", 35, 0, { min: X(24), max: X(39) }); enemy("gaviota", 44, 2.5); enemy("queso", 50);
     coinArc(25, 1, 4); coinRow(45, 1, 5);
@@ -218,7 +224,7 @@
     coinRow(7, 1, 4); plat(15, 3, 4); coinRow(15, 4, 5);
     stack(18, 1, "paja"); stack(27, 2, "paja"); stack(28, 1, "paja");
     enemy("paja", 14); enemy("oveja", 33, 0, { min: X(30), max: X(38) }); enemy("paja", 47); enemy("oveja", 56, 0, { min: X(43), max: X(58) });
-    coinArc(21, 1, 4); plat(44, 3, 3); plat(48, 5, 3); spots([49, 6], [27, 2.25], [35, 0.25]); coinRow(40, 2, 3);
+    coinArc(21, 1, 4); plat(44, 3, 3); plat(48, 5, 3); spots([49, 6], [27, 2.25], colgado(22.7)); coinRow(40, 2, 3);
 
     /* La Rioja */
     zone("rioja");
@@ -228,7 +234,7 @@
     plat(14, 3, 3, "madera"); coinRow(14, 4, 3);
     stack(24, 2, "barril"); stack(44, 1, "barril"); stack(46, 2, "barril"); stack(48, 3, "barril");
     enemy("barril", 21); enemy("barril", 30); enemy("barril", 41); enemy("barril", 55);
-    plat(50, 5, 3, "madera"); spots([51, 6], [48, 3.25], [38, 0.25]); coinArc(34, 1, 4); coinRow(29, 2, 3);
+    plat(50, 5, 3, "madera"); spots([51, 6], [48, 3.25], colgado(34.7)); coinArc(34, 1, 4); coinRow(29, 2, 3);
 
     /* Navarra: el encierro */
     zone("navarra");
@@ -236,7 +242,7 @@
     deco("cartel", 5); deco("chimenea", 30); deco("chimenea", 46, { s: .8 }); deco("corral", 55);
     [12, 20, 27, 34, 40].forEach(function (t) { block(t, 1, 1, "valla"); });
     coinArc(11, 1, 4); coinArc(19, 1, 4); coinArc(26, 1, 4); coinArc(33, 1, 4); coinArc(39, 1, 4);
-    plat(45, 3, 3); plat(49, 4, 2); spots([49.5, 5], [45.5, 3.25], [30, 0.25]);
+    plat(45, 3, 3); plat(49, 4, 2); spots({ m: "toro" }, [49.5, 5], [20, 2.6]);
     triggers.toroStart = X(4); triggers.toroEnd = X(53); triggers.corral = X(55) + 40;
 
     /* País Vasco */
@@ -246,13 +252,13 @@
     plat(11, 2, 1, "piedra"); plat(23, 2, 1, "piedra"); plat(39, 2, 1, "piedra");
     block(16, 1, 1, "harri"); block(45, 1, 1, "harri");
     enemy("queso", 20); enemy("queso", 31); enemy("queso", 35); enemy("queso", 48); enemy("queso", 56);
-    coinRow(3, 1, 4); coinArc(13, 1, 4); plat(30, 3, 4); coinRow(30, 4, 4); plat(33, 5, 2); spots([33.5, 6], [45, 1.25], [31, 3.25]); coinArc(52, 1, 4);
+    coinRow(3, 1, 4); coinArc(13, 1, 4); plat(30, 3, 4); coinRow(30, 4, 4); plat(33, 5, 2); spots([33.5, 6], [23.1, 4.5], colgado(11.2)); coinArc(52, 1, 4);
 
     /* Madrid */
     zone("madrid");
     ground(0, 28); ground(30, 60);
     deco("cartel", 5); deco("km0", 6); deco("farola", 10); deco("farola", 40); deco("farola", 54);
-    block(19, 1, 2, "pedestal", 2); deco("oso", 19); plat(20.2, 4.7, 1.8, "copa"); spots([20.6, 5.7], [35, 3.25], [24, 0.25]);
+    block(19, 1, 2, "pedestal", 2); deco("oso", 19); plat(20.2, 4.7, 1.8, "copa"); spots([20.6, 5.7], lleva("paloma"), cuerda("chulapo"));
     enemy("paloma", 12, 3); enemy("paloma", 26, 2.5); enemy("paloma", 38, 3.5); enemy("paloma", 50, 2.5);
     enemy("chulapo", 44, 0, { min: X(31), max: X(58) });
     coinRow(8, 1, 4); plat(34, 3, 4, "toldo"); coinRow(34, 4, 5); coinArc(26, 1, 5); coinRow(48, 2, 4);
@@ -263,7 +269,7 @@
     deco("cartel", 5); deco("naranjo", 15); deco("naranjo", 27); deco("falla", 46); deco("naranjo", 55);
     plat(18.3, 2, 2.4, "paella"); plat(24, 2, 3, "paella"); plat(30, 4, 3, "paella"); plat(36, 2, 3, "paella");
     enemy("naranja", 10); enemy("naranja", 28); enemy("naranja", 43); enemy("naranja", 52);
-    coinRow(4, 1, 4); coinRow(24, 3, 3); coinRow(30, 5, 3); spots([31, 6], [25, 2.25], [13, 0.25]); coinRow(36, 3, 3);
+    coinRow(4, 1, 4); coinRow(24, 3, 3); coinRow(30, 5, 3); spots([31, 6], [25, 2.25], [19, 4.5]); coinRow(36, 3, 3);
     triggers.mascleta = [X(40), X(52)];
 
     /* Barcelona */
@@ -271,13 +277,31 @@
     ground(0, 24); ground(26, 60);
     deco("cartel", 5); deco("casa", 5); deco("farola", 12); deco("casa", 20); deco("sagrada", 55); deco("castell", 48);
     block(8, 1, 3, "banco"); block(17, 1, 3, "banco");
-    plat(28, 3, 3); plat(33, 5, 3); spots([34, 6], [18, 1.25], [38, 0.25]); coinRow(28, 4, 3);
+    plat(28, 3, 3); plat(33, 5, 3); spots([34, 6], cuerda("patinete"), lleva("gaviota")); coinRow(28, 4, 3);
     enemy("gaviota", 14, 3); enemy("gaviota", 31, 2.5); enemy("gaviota", 40, 3); enemy("patinete", 43, 0, { min: X(26), max: X(50) });
     coinRow(5, 1, 3); coinArc(23, 1, 5); coinRow(42, 1, 5);
 
     /* la meta, al final del último lugar del recorrido */
     zone(ZONES[NZ - 1].id); deco("meta", 52);
-    for (var c in cand) stamps.push(cand[c][Math.floor(Math.random() * cand[c].length)]);
+    zone(ZONES[0].id); decos = decos.filter(function (d) { return !(d.z === 0 && d.x < X(4)); }); deco("top1", 1); // cartel con el TOP 1 del ranking, al empezar
+    for (var c in cand) {
+      var pick = cand[c][Math.floor(Math.random() * cand[c].length)];
+      if (pick.kind) { // busca el enemigo de ese lugar que lo lleva
+        var who = enemies.filter(function (e) { return e.z === pick.z && e.kind === pick.kind; })[0];
+        if (!who) pick = cand[c][0];
+        else { pick.carrier = who; if (EN[who.kind].fly) { who.min = who.x - 5 * T; who.max = who.x + 3 * T; } }
+      }
+      if (pick.m === "toro") { pick.x = triggers.corral - 11; pick.y = GY - 92; }
+      stamps.push(pick);
+    }
+    /* Moneda grande (vale 5) en las plataformas que no tienen nada encima: así merece la pena subir */
+    plats.forEach(function (p) {
+      if (p.w < 2 * T) return;
+      var busy = coins.some(function (c) { return c.x + 8 > p.x - 6 && c.x + 8 < p.x + p.w + 6 && c.y < p.y && c.y > p.y - 100; }) ||
+        stamps.some(function (s) { return s.x + 11 > p.x - 12 && s.x + 11 < p.x + p.w + 12 && s.y < p.y && s.y > p.y - 120; }) ||
+        plats.some(function (q) { return q !== p && q.x < p.x + p.w && q.x + q.w > p.x && q.y < p.y && q.y > p.y - 60; });
+      if (!busy && Math.random() < 0.8) coins.push({ x: p.x + p.w / 2 - 8, y: p.y - 34, big: true, taken: false });
+    });
   }
 
   /* ---------- estado ---------- */
@@ -302,7 +326,7 @@
   function newGame() {
     shuffleZones();
     buildLevel();
-    score = 0; nCoins = 0; nStamps = 0; nEn = 0; nToro = 0; lives = 3; winBonus = { time: 0, lives: 0, full: false }; timeT = 0; checkpoint = 2 * T;
+    score = 0; nCoins = 0; nStamps = 0; nEn = 0; nToro = 0; lives = 3; winBonus = { time: 0, lives: 0, full: false }; timeT = 0; checkpoint = 3.4 * T; // empieza junto a la estatua del TOP 1
     sparks = []; sparkT = 0; particles = []; floats = []; msg = ""; msgT = 0; zoneShown = -1; winT = 0;
     spawnPlayer();
   }
@@ -472,7 +496,8 @@
     if (z !== zoneShown) { zoneShown = z; if (z * ZW + 2 * T > checkpoint) checkpoint = z * ZW + 2 * T; }
 
     /* monedas y sellos */
-    for (var i = 0; i < coins.length; i++) { var c = coins[i]; if (!c.taken && Math.abs(c.x + 8 - (P.x + P.w / 2)) < 18 && Math.abs(c.y + 8 - (P.y + P.h / 2)) < 34) { c.taken = true; nCoins++; score += 10; sfx.coin(); pop(c.x + 8, c.y, "+10", "#ffe08a"); } }
+    for (var i = 0; i < coins.length; i++) { var c = coins[i]; if (!c.taken && Math.abs(c.x + 8 - (P.x + P.w / 2)) < 18 && Math.abs(c.y + 8 - (P.y + P.h / 2)) < 34) { c.taken = true; if (c.big) { nCoins += 5; score += 50; sfx.coin(); setTimeout(sfx.coin, 90); pop(c.x + 8, c.y - 6, "+50", "#ffcf4a"); puff(c.x + 8, c.y + 8, "#f2cf63", 10); } else { nCoins++; score += 10; sfx.coin(); pop(c.x + 8, c.y, "+10", "#ffe08a"); } } }
+    moveStamps(dt);
     for (i = 0; i < stamps.length; i++) { var s = stamps[i]; if (!s.taken && overlap(P, { x: s.x, y: s.y, w: 22, h: 22 })) { s.taken = true; nStamps++; score += 1000; pop(s.x + 11, s.y - 4, "+1000", "#ffcf4a"); sfx.stamp(); say("¡Sello de " + ZONES[s.z].name + "! +1000", 2); puff(s.x + 11, s.y + 11, "#e0b23c", 14); } }
 
     /* enemigos */
@@ -485,6 +510,7 @@
       if (!e.init) { e.init = true; e.y = e.y - e.h; e.baseY = e.y; e.vx = -def.speed; }
       if (def.fly) {
         e.x += e.vx * dt; e.y = e.baseY + Math.sin(e.t * 2.4) * 18;
+        if (e.min !== undefined) { if (e.x < e.min) e.vx = Math.abs(e.vx); if (e.x > e.max) e.vx = -Math.abs(e.vx); }
       } else {
         if (def.hop && e.onGround && e.t > (e.nextHop || 1)) { e.vy = -470; e.nextHop = e.t + 1.1 + Math.random() * 0.6; }
         e.hitWall = false; moveBody(e, dt);
@@ -661,6 +687,38 @@
   }
   // dibuja la figura estirada a una caja (bloques y plataformas)
   function drawBox(k, x, y, w, h) { if (!sprOk(k)) return false; ctx.drawImage(SPR[k], x, y, w, h); return true; }
+  /* Cheno en dorado para la estatua del TOP 1: se pinta una vez a partir del muñeco */
+  var goldImg = null;
+  function goldCheno() {
+    if (goldImg) return goldImg;
+    var im = frames[0]; if (!im || !im.complete || !im.naturalWidth) return null;
+    var c = document.createElement("canvas"); c.width = im.naturalWidth; c.height = im.naturalHeight;
+    var x2 = c.getContext("2d"); x2.drawImage(im, 0, 0);
+    try {
+      var d = x2.getImageData(0, 0, c.width, c.height), p = d.data;
+      for (var i = 0; i < p.length; i += 4) {
+        if (!p[i + 3]) continue;
+        var L = (p[i] * .3 + p[i + 1] * .59 + p[i + 2] * .11) / 255;
+        L = Math.min(1, Math.max(0, (L - .12) * 1.5)); // más contraste, como metal pulido
+        var r, gg, b;
+        if (L < .5) { var t = L / .5; r = 70 + t * (200 - 70); gg = 42 + t * (150 - 42); b = 6 + t * (40 - 6); }
+        else { var u = (L - .5) / .5; r = 200 + u * 55; gg = 150 + u * (236 - 150); b = 40 + u * (170 - 40); }
+        p[i] = r; p[i + 1] = gg; p[i + 2] = b;
+      }
+      x2.putImageData(d, 0, 0);
+      // recorta el espacio vacío para que apoye los pies justo en la peana
+      var x0 = c.width, y0 = c.height, x1 = 0, y1 = 0;
+      for (var yy = 0; yy < c.height; yy++) for (var xx = 0; xx < c.width; xx++) if (p[(yy * c.width + xx) * 4 + 3] > 40) { if (xx < x0) x0 = xx; if (xx > x1) x1 = xx; if (yy < y0) y0 = yy; if (yy > y1) y1 = yy; }
+      if (x1 > x0 && y1 > y0) { var c2 = document.createElement("canvas"); c2.width = x1 - x0 + 1; c2.height = y1 - y0 + 1; c2.getContext("2d").drawImage(c, -x0, -y0); c = c2; }
+    } catch (e) { return null; }
+    goldImg = c; return c;
+  }
+  // brillo que recorre la estatua
+  function drawGlint(x0, y0, w, h, sx) {
+    var c = goldImg; if (!c) return;
+    ctx.save(); ctx.beginPath(); ctx.moveTo(sx - 6, y0); ctx.lineTo(sx + 4, y0); ctx.lineTo(sx - 6, y0 + h); ctx.lineTo(sx - 16, y0 + h); ctx.closePath(); ctx.clip();
+    ctx.globalCompositeOperation = "lighter"; ctx.globalAlpha = .35; ctx.drawImage(c, x0, y0, w, h); ctx.restore();
+  }
   function drawDeco(d) {
     var x = d.x, s = d.s || 1, g = GY;
     switch (d.kind) {
@@ -669,6 +727,46 @@
         rr(x - 14, g - 70, 74, 30, 4); ctx.fillStyle = "#f4ead2"; ctx.fill(); outline();
         ctx.fillStyle = "#274c78"; ctx.font = "800 10px Poppins, sans-serif"; ctx.textAlign = "center";
         ctx.fillText(ZONES[d.z].name.toUpperCase(), x + 23, g - 58); ctx.font = "600 7px Poppins, sans-serif"; ctx.fillText((d.z + 1) + " / " + NZ, x + 23, g - 47); ctx.textAlign = "left";
+        return;
+      }
+      case "top1": { // estatua tipo Óscar: Cheno en dorado sobre peana negra, con el TOP 1
+        var t1 = window.viajeTop1; if (!t1 || !t1.name) return;
+        var cx = x + 16, gold = goldCheno();
+        var l1 = "TOP 1", l2 = String(t1.name).toUpperCase(), l3 = t1.score + " PUNTOS";
+        ctx.font = "800 7px Poppins, sans-serif"; var w2 = ctx.measureText(l2).width;
+        ctx.font = "700 6px Poppins, sans-serif"; var w3 = ctx.measureText(l3).width;
+        var pw = Math.max(50, w2, w3) + 12, ph = 32, top = g - ph;
+        // sombra en el suelo
+        ctx.fillStyle = "rgba(0,0,0,.22)"; ctx.beginPath(); ctx.ellipse(cx, g - 1, pw / 2 + 8, 4, 0, 0, Math.PI * 2); ctx.fill();
+        // peana escalonada de mármol negro con filetes dorados
+        function slab(w, y0, h) {
+          var gr = ctx.createLinearGradient(cx - w / 2, 0, cx + w / 2, 0);
+          gr.addColorStop(0, "#15161b"); gr.addColorStop(.45, "#3a3d47"); gr.addColorStop(.55, "#2a2c34"); gr.addColorStop(1, "#0e0f13");
+          ctx.fillStyle = gr; ctx.fillRect(cx - w / 2, y0, w, h);
+          ctx.fillStyle = "rgba(255,255,255,.18)"; ctx.fillRect(cx - w / 2, y0, w, 1);
+        }
+        slab(pw + 10, g - 6, 6); slab(pw, top, ph - 6); slab(pw - 14, top - 6, 6);
+        var gb = ctx.createLinearGradient(0, 0, pw, 0); gb.addColorStop(0, "#8a6514"); gb.addColorStop(.5, "#f6d77a"); gb.addColorStop(1, "#8a6514");
+        ctx.save(); ctx.translate(cx - pw / 2, 0); ctx.fillStyle = gb; ctx.fillRect(0, top, pw, 1.5); ctx.fillRect(0, g - 7.5, pw, 1.5); ctx.restore();
+        // placa dorada con el texto (siempre dentro)
+        var qw = pw - 8, qx = cx - qw / 2, qy = top + 3, qh = ph - 12;
+        var gp = ctx.createLinearGradient(0, qy, 0, qy + qh); gp.addColorStop(0, "#fbe7a1"); gp.addColorStop(.5, "#e1b444"); gp.addColorStop(1, "#a97d1e");
+        rr(qx, qy, qw, qh, 2); ctx.fillStyle = gp; ctx.fill(); ctx.strokeStyle = "#5e440c"; ctx.lineWidth = 1; ctx.stroke();
+        ctx.textAlign = "center"; ctx.fillStyle = "#3a2806";
+        ctx.font = "800 5.5px Poppins, sans-serif"; ctx.fillText("★ " + l1 + " ★", cx, qy + 6.5);
+        ctx.font = "800 7px Poppins, sans-serif"; ctx.fillText(l2, cx, qy + 14);
+        ctx.font = "700 6px Poppins, sans-serif"; ctx.fillText(l3, cx, qy + 19.5);
+        // Cheno dorado encima, con brillo que pasa
+        var SH = 54, sb = top - 6;
+        if (gold) {
+          var sw = SH * gold.width / gold.height;
+          ctx.drawImage(gold, cx - sw / 2, sb - SH + 1, sw, SH);
+          var ph2 = (performance.now() / 2600) % 1, sx = cx - sw / 2 + ph2 * (sw + 30) - 15;
+          drawGlint(cx - sw / 2, sb - SH + 1, sw, SH, sx);
+        }
+        // reto encima
+        ctx.font = "800 7px Poppins, sans-serif"; ctx.lineWidth = 3; ctx.strokeStyle = "rgba(255,255,255,.9)"; ctx.strokeText("¿Podrás superarlo?", cx, sb - SH - 5);
+        ctx.fillStyle = "#274c78"; ctx.fillText("¿Podrás superarlo?", cx, sb - SH - 5); ctx.textAlign = "left";
         return;
       }
       case "molino": { // torre ilustrada + aspas que giran
@@ -825,12 +923,51 @@
 
   function drawCoin(c) {
     var sq = Math.abs(Math.cos(performance.now() / 260 + c.x * 0.01));
+    if (c.big) { // moneda grande con brillo: vale 5
+      var bob = Math.sin(performance.now() / 350 + c.x) * 2;
+      ctx.save(); ctx.translate(c.x + 8, c.y + 8 + bob);
+      ctx.fillStyle = "rgba(255,215,90,.28)"; ctx.beginPath(); ctx.arc(0, 0, 19, 0, 7); ctx.fill();
+      ctx.scale(Math.max(.2, sq), 1);
+      circle(0, 0, 13, "#d09a2a"); circle(0, 0, 10, "#f5d56a"); ctx.beginPath(); ctx.arc(0, 0, 13, 0, 7); ctx.strokeStyle = "#7a5418"; ctx.lineWidth = 2; ctx.stroke();
+      ctx.beginPath(); ctx.arc(0, 0, 8.5, 0, 7); ctx.strokeStyle = "rgba(122,84,24,.5)"; ctx.lineWidth = 1; ctx.stroke();
+      if (sq > .5) { ctx.fillStyle = "#7a5418"; ctx.font = "800 10px Poppins, sans-serif"; ctx.textAlign = "center"; ctx.fillText("×5", 0, 3.5); ctx.textAlign = "left"; }
+      ctx.restore(); return;
+    }
     ctx.save(); ctx.translate(c.x + 8, c.y + 8); ctx.scale(Math.max(.15, sq), 1);
     circle(0, 0, 8, "#e0b23c"); circle(0, 0, 5.5, "#f2cf63"); ctx.beginPath(); ctx.arc(0, 0, 8, 0, 7); ctx.strokeStyle = "#8a6423"; ctx.lineWidth = 1.5; ctx.stroke();
     if (sq > .5) { ctx.fillStyle = "#8a6423"; ctx.font = "800 8px Poppins, sans-serif"; ctx.textAlign = "center"; ctx.fillText("C", 0, 3); ctx.textAlign = "left"; }
     ctx.restore();
   }
+  /* posición de los sellos que se mueven */
+  function moveStamps(dt) {
+    var now = performance.now() / 1000;
+    stamps.forEach(function (s) {
+      if (s.taken || !s.m) return;
+      if (s.m === "colgado") { var ang = Math.sin(now * 1.7 + s.ph) * 0.55, L = GY - 112; s.x = s.ax + Math.sin(ang) * L - 11; s.y = Math.cos(ang) * L - 11; s.rx = s.ax; s.ry = 0; return; }
+      if (s.m === "toro") {
+        if (toro && toro.active) { s.x = toro.x + toro.w / 2 - 11; s.y = toro.y - 46; s.on = true; }
+        else if (toro && toro.gone > 0 && s.on) { s.x += (triggers.corral - 11 - s.x) * Math.min(1, dt * 3); s.y += (GY - 92 - s.y) * Math.min(1, dt * 3); }
+        return;
+      }
+      var e = s.carrier; if (!e) return;
+      if (!e.alive) { s.m = "suelto"; s.carrier = null; if (s.y > GY - 70) s.y = GY - 70; return; } // si cae el que lo lleva, el sello se queda flotando
+      var d = EN[e.kind], ew = e.w || d.w, eh = e.h || d.h, ey = e.init ? e.y : e.y - eh;
+      if (s.m === "lleva") { s.x = e.x + ew / 2 - 11; s.y = ey + eh + 2; s.rx = s.x + 11; s.ry = ey + eh - 2; }
+      else { // atado con una cuerda larga, va detrás y se balancea
+        var dir = (e.vx || -1) < 0 ? 1 : -1, sw = Math.sin(now * 3 + s.ph) * 6;
+        var tx = e.x + ew / 2 + dir * 58 - 11, ty = GY - 96 + sw;
+        s.x += (tx - s.x) * Math.min(1, dt * 4); s.y += (ty - s.y) * Math.min(1, dt * 4);
+        s.rx = e.x + ew / 2 + dir * 6; s.ry = ey + eh * 0.35;
+      }
+    });
+  }
   function drawStamp(s) { // sello del pasaporte con el monumento del lugar
+    if (s.rx !== undefined && (s.m === "colgado" || s.m === "cuerda" || s.m === "lleva")) {
+      ctx.strokeStyle = s.m === "lleva" ? "#5b4636" : "#8a6a44"; ctx.lineWidth = s.m === "lleva" ? 1.2 : 1.6;
+      ctx.beginPath(); ctx.moveTo(s.rx, s.ry);
+      if (s.m === "cuerda") ctx.quadraticCurveTo((s.rx + s.x + 11) / 2, Math.max(s.ry, s.y) + 18, s.x + 11, s.y + 2); else ctx.lineTo(s.x + 11, s.y + 2);
+      ctx.stroke();
+    }
     var bob = Math.sin(performance.now() / 300) * 3, k = "sello-" + ZONES[s.z].id;
     ctx.save(); ctx.translate(s.x + 11, s.y + 11 + bob); ctx.rotate(-0.12);
     ctx.fillStyle = "rgba(255,220,120,.35)"; ctx.beginPath(); ctx.arc(0, 0, 21, 0, 7); ctx.fill();
@@ -980,8 +1117,8 @@
     drawBackground();
     ctx.save(); ctx.translate(-Math.round(camX), 0);
     var L = camX - 260, R = camX + VW + 60;
-    decos.forEach(function (d) { if (d.kind !== "cartel" && d.x > L && d.x < R) drawDeco(d); });
-    decos.forEach(function (d) { if (d.kind === "cartel" && d.x > L && d.x < R) drawDeco(d); }); // carteles siempre delante
+    decos.forEach(function (d) { if (d.kind !== "cartel" && d.kind !== "top1" && d.x > L && d.x < R) drawDeco(d); });
+    decos.forEach(function (d) { if ((d.kind === "cartel" || d.kind === "top1") && d.x > L && d.x < R) drawDeco(d); }); // carteles siempre delante
     drawWater();
     plats.forEach(function (p) { if (p.x < R && p.x + p.w > L) drawPlat(p); });
     solids.forEach(function (s) { if (s.x < R && s.x + s.w > L) drawSolid(s); });
