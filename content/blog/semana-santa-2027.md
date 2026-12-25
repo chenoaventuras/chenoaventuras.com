@@ -80,6 +80,7 @@ En 2027 la Semana Santa cae pronto: del **21 al 28 de marzo**. Aquí tienes las 
 <p>En Aragón, mira la <a href="/blog/semana-santa-zaragoza-2027.html">Semana Santa de Zaragoza 2027</a>, la de los tambores.</p>
 <p>Si te gustan los desfiles diferentes, mira la <a href="/blog/semana-santa-lorca-2027.html">Semana Santa de Lorca 2027</a>.</p>
 <p>Si vas a Cartagena, mira la <a href="/blog/semana-santa-cartagena-2027.html">Semana Santa de Cartagena 2027</a>.</p>
+<p>Si prefieres Murcia, mira la <a href="/blog/semana-santa-murcia-2027.html">Semana Santa de Murcia 2027</a>, con los Salzillos y los caramelos.</p>
 <p>Si vas a León, mira la <a href="/blog/semana-santa-leon-2027.html">Semana Santa de León 2027</a>.</p>
 <p>Si vas a Granada, mira la <a href="/blog/semana-santa-granada-2027.html">Semana Santa de Granada 2027</a>.</p>
 
