@@ -145,7 +145,7 @@
     function coinRow(t, h, n) { for (var k = 0; k < n; k++) coins.push({ x: X(t) + k * 24 + 8, y: GY - h * T - 16, taken: false }); }
     function coinArc(t, h, n) { for (var k = 0; k < n; k++) { var a = k / (n - 1); coins.push({ x: X(t) + k * 24 + 8, y: GY - h * T - 16 - Math.sin(a * Math.PI) * 40, taken: false }); } }
     function enemy(kind, t, h, o) { var e = { kind: kind, x: X(t), y: GY - (h || 0) * T, vx: 0, vy: 0, alive: true, dead: 0, t: Math.random() * 6, z: zi }; for (var k in o || {}) e[k] = o[k]; enemies.push(e); }
-    function stamp(t, h) { stamps.push({ x: X(t) + 6, y: GY - h * T - 24, z: zi, taken: false }); }
+    function stamp(t, h) { stamps.push({ x: X(t) + 6, y: GY - h * T - 14, z: zi, taken: false }); }
     function deco(kind, t, o) { var d = { kind: kind, x: X(t), z: zi }; for (var k in o || {}) d[k] = o[k]; decos.push(d); }
 
     /* Lanzarote: lava entre volcanes (empieza suave) */
@@ -279,6 +279,13 @@
   /* ---------- estado ---------- */
   var player, camX, keys = { l: false, r: false, j: false }, jumpHeld = false, jumpBuf = 0;
   var state = "intro"; // intro | play | dead | over | win
+  var paused = false;
+  function setPause(v) {
+    if (state !== "play" && v) return;
+    paused = v; keys.l = keys.r = false; jumpHeld = false;
+    if (paused) musicStop(); else musicStart();
+    var b = document.getElementById("vj-pause"); if (b) { b.textContent = paused ? "▶" : "⏸"; b.setAttribute("aria-label", paused ? "Seguir jugando" : "Pausa"); }
+  }
   var floats = [], score, nCoins, nStamps, nEn = 0, nToro = 0, lives, timeT, checkpoint, toro, sparks, sparkT, msg, msgT, zoneShown, particles, winT, best = 0, deadT;
   try { best = parseInt(localStorage.getItem("cheno-viaje-best") || "0", 10) || 0; } catch (e) {}
 
@@ -315,6 +322,44 @@
       o.connect(g); g.connect(actx.destination); o.start(t0); o.stop(t0 + dur);
     } catch (e) {}
   }
+  /* Música de fondo: una melodía suave que cambia según la región (se genera aquí, sin archivos). */
+  var MUSIC = {
+    sur:   { bpm: 104, root: 220.0, scale: [0, 1, 4, 5, 7, 8, 10, 12], mel: [7, 6, 5, 4, 5, 4, 2, 1, 0, -1, 1, 2, 4, 2, 1, 0], wave: "triangle" },   // Andalucía: aire flamenco
+    norte: { bpm: 92,  root: 196.0, scale: [0, 2, 3, 5, 7, 9, 10, 12], mel: [0, 2, 4, 5, 4, 2, 3, 1, 0, 2, 4, 6, 7, 6, 4, 2], wave: "sine" },       // norte: gaita, verde
+    meseta:{ bpm: 112, root: 233.1, scale: [0, 2, 4, 5, 7, 9, 11, 12], mel: [0, 2, 4, 2, 5, 4, 2, 0, 4, 5, 7, 5, 4, 2, 1, 0], wave: "triangle" },   // Castilla: castañuela alegre
+    medi:  { bpm: 120, root: 261.6, scale: [0, 2, 4, 5, 7, 9, 11, 12], mel: [4, 5, 7, 9, 7, 5, 4, 2, 4, 2, 0, 2, 4, 5, 4, -1], wave: "triangle" },  // Mediterráneo: luminosa
+    vino:  { bpm: 100, root: 207.7, scale: [0, 2, 4, 5, 7, 9, 10, 12], mel: [0, 4, 7, 4, 5, 4, 2, 0, 2, 4, 5, 7, 5, 4, 2, -1], wave: "sine" },      // Rioja y Navarra: de fiesta tranquila
+    isla:  { bpm: 96,  root: 246.9, scale: [0, 2, 4, 7, 9, 12, 14, 16], mel: [0, 1, 2, 3, 2, 1, 2, 4, 3, 2, 1, 0, 1, 2, 1, -1], wave: "sine" }        // Canarias: pentatónica, calma
+  };
+  var MUSIC_OF = { sevilla: "sur", granada: "sur", asturias: "norte", cantabria: "norte", euskadi: "norte", mancha: "meseta", toledo: "meseta", madrid: "meseta", salamanca: "meseta", valencia: "medi", barcelona: "medi", rioja: "vino", navarra: "vino", lanzarote: "isla" };
+  var mus = { on: false, step: 0, next: 0, timer: null, gain: null };
+  function musicNote(freq, t, dur, vol, wave) {
+    var o = actx.createOscillator(), g = actx.createGain();
+    o.type = wave; o.frequency.setValueAtTime(freq, t);
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.03); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(mus.gain); o.start(t); o.stop(t + dur + 0.05);
+  }
+  function musicTick() {
+    if (!mus.on || !actx) return;
+    var z = ZONES[zoneAt(player ? player.x : 0)], m = MUSIC[MUSIC_OF[z.id]] || MUSIC.meseta, beat = 60 / m.bpm / 2;
+    while (mus.next < actx.currentTime + 0.25) {
+      var i = mus.step % 16, deg = m.mel[i];
+      if (deg >= 0) { var semi = m.scale[deg % m.scale.length] + 12 * Math.floor(deg / m.scale.length); musicNote(m.root * Math.pow(2, semi / 12), mus.next, beat * 1.6, 0.05, m.wave); }
+      if (i % 4 === 0) musicNote(m.root / 2 * Math.pow(2, (i === 8 ? m.scale[4] : 0) / 12), mus.next, beat * 3.2, 0.06, "sine"); // bajo
+      mus.step++; mus.next += beat;
+    }
+  }
+  function musicStart() {
+    if (muted || mus.on) return;
+    try {
+      if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === "suspended") actx.resume();
+      if (!mus.gain) { mus.gain = actx.createGain(); mus.gain.gain.value = 0.35; mus.gain.connect(actx.destination); }
+      mus.on = true; mus.next = actx.currentTime + 0.1; mus.timer = setInterval(musicTick, 100);
+    } catch (e) {}
+  }
+  function musicStop() { mus.on = false; if (mus.timer) { clearInterval(mus.timer); mus.timer = null; } }
+
   var sfx = {
     jump: function () { beep(380, .16, "square", .035, 720); },
     coin: function () { beep(988, .07, "square", .03); setTimeout(function () { beep(1319, .12, "square", .03); }, 60); },
@@ -372,6 +417,7 @@
 
   /* ---------- actualización ---------- */
   function update(dt) {
+    if (paused && state === "play") return;
     if (msgT > 0) msgT -= dt;
     floats.forEach(function (f) { f.t -= dt; f.y -= 38 * dt; }); floats = floats.filter(function (f) { return f.t > 0; });
     particles.forEach(function (p) { p.t -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 900 * dt; });
@@ -387,7 +433,7 @@
     }
     if (state === "over") { winT += dt; return; }
     if (state === "win") { winT += dt; player.vx = 60; player.frameT += dt; if (player.x < META_X + 70) player.x += 60 * dt; else player.vx = 0; return; }
-    if (state !== "play") return;
+    if (state !== "play" || paused) return;
 
     timeT += dt;
     var P = player;
@@ -509,10 +555,11 @@
   /* Fin de partida (meta o sin vidas): las vidas que queden valen 500 cada una;
      el extra de rapidez (TIME_BONUS menos 10 por segundo) solo con todos los sellos y en la meta. */
   function finish() {
+    musicStop();
     var full = state === "win" && nStamps === NZ;
     winBonus = { time: full ? Math.max(0, TIME_BONUS - Math.floor(timeT) * 10) : 0, lives: lives * 500, full: full };
     score += winBonus.time + winBonus.lives; saveBest();
-    if (typeof window.onViajeEnd === "function") { try { window.onViajeEnd(score); } catch (e) {} }
+    if (typeof window.onViajeEnd === "function") { try { window.onViajeEnd(score, { stamps: nStamps, total: NZ, win: state === "win" }); } catch (e) {} }
   }
   function breakdown() {
     var r = [
@@ -854,12 +901,28 @@
   function drawHud() {
     var z = ZONES[zoneAt(player.x)];
     var dark = z.id === "barcelona";
-    ctx.fillStyle = dark ? "rgba(0,0,0,.3)" : "rgba(255,255,255,.55)"; rr(8, 8, VW - 16, 34, 8); ctx.fill();
+    ctx.fillStyle = dark ? "rgba(0,0,0,.28)" : "rgba(255,255,255,.45)"; rr(8, 6, VW - 16, 33, 7); ctx.fill();
     var c1 = dark ? "#fff" : "#274c78", c2 = dark ? "#cfd6e6" : "#55564d";
     var cols = [["PUNTOS", String(score).padStart(6, "0")], ["MONEDAS", "×" + nCoins], ["SELLOS", nStamps + "/" + NZ], ["ZONA", z.name], ["TIEMPO", String(Math.floor(timeT))]];
     var step = (VW - 60) / cols.length;
-    cols.forEach(function (c, i) { txt(c[0], 18 + i * step, 21, 7, c2, "left", 700); txt(c[1], 18 + i * step, 35, 11, c1); });
-    for (var l = 0; l < 3; l++) heart(VW - 30 - l * 16, 24, l < lives);
+    cols.forEach(function (c, i) { txt(c[0], 18 + i * step, 15, 6, c2, "left", 700); txt(c[1], 18 + i * step, 26, 9.5, c1); });
+    for (var l = 0; l < 3; l++) heart(VW - 30 - l * 16, 18, l < lives);
+    drawProgress(dark);
+  }
+  /* Barra de progreso: un punto por lugar (en el orden de esta partida). Dorado si tiene su sello. */
+  function drawProgress(dark) {
+    var x0 = 18, x1 = VW - 30, y = 33, zi = zoneAt(player.x), got = {};
+    stamps.forEach(function (s) { if (s.taken) got[s.z] = true; });
+    var fx = x0 + (x1 - x0) * Math.max(0, Math.min(1, player.x / META_X));
+    ctx.fillStyle = dark ? "rgba(255,255,255,.25)" : "rgba(39,76,120,.22)"; ctx.fillRect(x0, y - 1, x1 - x0, 2);
+    ctx.fillStyle = "#274c78"; if (dark) ctx.fillStyle = "#cfd6e6"; ctx.fillRect(x0, y - 1, fx - x0, 2);
+    for (var i = 0; i < NZ; i++) {
+      var cx = x0 + (x1 - x0) * i / (NZ - 1), r = i === zi ? 3 : 2;
+      ctx.beginPath(); ctx.arc(cx, y, r, 0, 7);
+      ctx.fillStyle = got[i] ? "#e0b23c" : i <= zi ? (dark ? "#cfd6e6" : "#274c78") : (dark ? "rgba(255,255,255,.35)" : "rgba(39,76,120,.3)"); ctx.fill();
+      if (i === zi) { ctx.lineWidth = 1; ctx.strokeStyle = "#fff"; ctx.stroke(); }
+    }
+    txt("🏁", x1 + 4, y + 3, 7, "#000", "left", 400);
   }
   function heart(x, y, full) {
     ctx.save(); ctx.translate(x, y); ctx.beginPath(); ctx.moveTo(0, 4); ctx.bezierCurveTo(-8, -2, -5, -9, 0, -4); ctx.bezierCurveTo(5, -9, 8, -2, 0, 4); ctx.fillStyle = full ? "#c9483f" : "rgba(0,0,0,.2)"; ctx.fill(); ctx.restore();
@@ -872,6 +935,11 @@
       var a = Math.min(1, (lz - T) / 60, (9 * T - lz) / 60);
       ctx.save(); ctx.globalAlpha = a; shadowTxt(ZONES[zi].name.toUpperCase(), VW / 2, 82, 22, "#fff", "center"); shadowTxt(ZONES[zi].sub, VW / 2, 100, 10, "#fff", "center"); ctx.restore();
     }
+    if (paused && state === "play") {
+      var pp = panel(74);
+      txt("PAUSA", VW / 2, pp.y + 32, 20, "#ffe08a", "center");
+      txt(touch ? "Toca la pantalla para seguir" : "Pulsa P, ESPACIO o ▶ para seguir", VW / 2, pp.y + 54, 9, "#cfd6e6", "center", 600);
+    }
     if (msgT > 0 && state === "play") { ctx.save(); ctx.globalAlpha = Math.min(1, msgT * 2); shadowTxt(msg, VW / 2, 126, 12, "#ffe08a", "center"); ctx.restore(); }
     if (state === "intro") {
       var p = panel(178);
@@ -879,7 +947,7 @@
       txt("Recorre España y descubre todo lo que esconde.", VW / 2, p.y + 56, 9.5, "#fff", "center", 600);
       txt("Recoge monedas y busca el sello escondido de cada zona.", VW / 2, p.y + 72, 9.5, "#fff", "center", 600);
       txt("Salta encima de los enemigos. ¡Y cuidado con el toro!", VW / 2, p.y + 88, 9.5, "#fff", "center", 600);
-      txt(touch ? "Izquierda: andar ◀ ▶ · Derecha: saltar" : "← → para andar · ESPACIO o ↑ para saltar", VW / 2, p.y + 114, 9.5, "#cfd6e6", "center", 700);
+      txt(touch ? "Izquierda: andar ◀ ▶ · Derecha: saltar" : "← → para andar · ESPACIO o ↑ para saltar · P pausa", VW / 2, p.y + 114, 9.5, "#cfd6e6", "center", 700);
       var pulse = .75 + Math.sin(performance.now() / 250) * .25; ctx.save(); ctx.globalAlpha = pulse;
       txt(touch ? "TOCA PARA EMPEZAR" : "PULSA ESPACIO PARA EMPEZAR", VW / 2, p.y + 150, 12, "#ffe08a", "center"); ctx.restore();
       if (best) txt("Récord: " + best, VW / 2, p.y + 168, 8, "#cfd6e6", "center", 600);
@@ -956,8 +1024,9 @@
 
   /* ---------- controles ---------- */
   var touch = matchMedia("(pointer: coarse)").matches;
-  function press() {
-    if (state === "intro" || (state === "over" && winT > 1) || (state === "win" && winT > 2.6)) { newGame(); state = "play"; if (typeof window.onViajeStart === "function") { try { window.onViajeStart(); } catch (e) {} } return true; }
+ function press() {
+    if (paused) { setPause(false); return true; }
+    if (state === "intro" || (state === "over" && winT > 1) || (state === "win" && winT > 2.6)) { newGame(); state = "play"; paused = false; musicStart(); if (typeof window.onViajeStart === "function") { try { window.onViajeStart(); } catch (e) {} } return true; }
     return false;
   }
   function jumpDown() { if (press()) return; jumpHeld = true; jumpBuf = 0.12; }
@@ -969,6 +1038,7 @@
     if (k === "ArrowLeft" || k === "a" || k === "A") { keys.l = true; e.preventDefault(); }
     else if (k === "ArrowRight" || k === "d" || k === "D") { keys.r = true; e.preventDefault(); }
     else if (k === " " || k === "ArrowUp" || k === "w" || k === "W" || k === "z" || k === "Z") { if (!e.repeat) jumpDown(); e.preventDefault(); }
+    else if ((k === "p" || k === "P" || k === "Escape") && state === "play") { setPause(!paused); e.preventDefault(); }
   });
   window.addEventListener("keyup", function (e) {
     if (typing(e)) return;
@@ -977,7 +1047,8 @@
     else if (k === "ArrowRight" || k === "d" || k === "D") keys.r = false;
     else if (k === " " || k === "ArrowUp" || k === "w" || k === "W" || k === "z" || k === "Z") jumpUp();
   });
-  window.addEventListener("blur", function () { keys.l = keys.r = false; jumpHeld = false; });
+  window.addEventListener("blur", function () { keys.l = keys.r = false; jumpHeld = false; if (state === "play" && !paused) setPause(true); });
+  document.addEventListener("visibilitychange", function () { if (document.hidden && state === "play" && !paused) setPause(true); });
   /* Táctil: la propia pantalla del juego es el mando.
      Mitad izquierda = andar (izquierda ◀ / derecha ▶, se puede deslizar el dedo),
      mitad derecha = saltar (mantener para saltar más alto). Varios dedos a la vez. */
@@ -1012,7 +1083,9 @@
   bindBtn("vj-right", function () { press(); keys.r = true; }, function () { keys.r = false; });
   bindBtn("vj-jump", jumpDown, jumpUp);
   var muteBtn = document.getElementById("vj-mute");
-  if (muteBtn) muteBtn.addEventListener("click", function () { muted = !muted; muteBtn.textContent = muted ? "🔇" : "🔊"; muteBtn.setAttribute("aria-pressed", String(muted)); });
+  if (muteBtn) muteBtn.addEventListener("click", function () { muted = !muted; muteBtn.textContent = muted ? "🔇" : "🔊"; muteBtn.setAttribute("aria-pressed", String(muted)); if (muted) musicStop(); else if (state === "play" && !paused) musicStart(); });
+  var pauseBtn = document.getElementById("vj-pause");
+  if (pauseBtn) pauseBtn.addEventListener("click", function () { if (state === "play") setPause(!paused); });
 
   window.addEventListener("resize", resize);
   resize();

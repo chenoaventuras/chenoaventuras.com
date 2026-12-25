@@ -134,6 +134,10 @@
     .viaje__frame { position: relative; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(20,30,50,.18); border: 3px solid #1f2430; background: #7cc6f5; }
     .viaje canvas { display: block; width: 100%; aspect-ratio: 16 / 9; touch-action: none; user-select: none; -webkit-user-select: none; }
     .viaje__mute { position: absolute; right: 10px; bottom: 10px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: rgba(255,255,255,.75); font-size: 16px; cursor: pointer; }
+    .viaje__pause { right: 54px; font-size: 14px; }
+    .viaje-share { margin: 14px 2px 4px; text-align: center; }
+    .viaje-share p { font-weight: 600; font-size: .95rem; margin: 0 0 8px; }
+    .viaje-share .btn { background: #25a35a; border-color: #25a35a; color: #fff; }
     .viaje__pad { display: none; justify-content: space-between; gap: 12px; margin-top: 14px; user-select: none; -webkit-user-select: none; }
     .viaje__pad button { touch-action: none; border: 3px solid #1f2430; border-radius: 14px; background: #fff; color: #274c78; font: 800 22px/1 Poppins, sans-serif; height: 64px; }
     .viaje__pad .dirs { display: flex; gap: 12px; }
@@ -145,6 +149,7 @@
     @media (pointer: coarse) {
       .viaje__pad { display: flex; } .viaje__hint { display: none; }
       .viaje__mute { bottom: auto; top: 16%; width: 32px; height: 32px; }
+      .viaje__pause { right: 48px; }
       .viaje__pad button { height: 78px; font-size: 26px; border-radius: 18px; }
       .viaje__pad .dirs button { width: 84px; }
       .viaje__pad #vj-jump { max-width: 170px; font-size: 19px; border-radius: 40px; }
@@ -206,12 +211,17 @@
           <div class="viaje__frame">
             <canvas id="viaje-game" role="img" aria-label="Minijuego de plataformas: Cheno recorre España"></canvas>
             <button type="button" id="vj-mute" class="viaje__mute" aria-label="Silenciar" aria-pressed="false">🔊</button>
+            <button type="button" id="vj-pause" class="viaje__mute viaje__pause" aria-label="Pausa">⏸</button>
           </div>
           <div class="viaje__pad">
             <div class="dirs"><button type="button" id="vj-left" aria-label="Izquierda">◀</button><button type="button" id="vj-right" aria-label="Derecha">▶</button></div>
             <button type="button" id="vj-jump">SALTAR</button>
           </div>
           <p class="viaje__rotate">📱 También puedes tocar la pantalla del juego: mitad izquierda para andar, mitad derecha para saltar. Gira el móvil para verlo más grande.</p>
+          <div id="viaje-share" class="viaje-share" hidden>
+            <p id="viaje-share-txt"></p>
+            <button type="button" id="viaje-share-btn" class="btn">📲 Compartir mi resultado</button>
+          </div>
           <form id="score-form" class="score-form" hidden>
             <label for="score-name">¡Estás en el Top 5! Escribe tu nombre:</label>
             <div class="score-form__row">
@@ -224,7 +234,7 @@
             <h2 class="scoreboard__title">Top 5 · Viaje por España</h2>
             <ol id="score-board"></ol>
           </div>
-          <p class="viaje__hint">← → (o A / D) para andar · ESPACIO o ↑ para saltar. Mantén pulsado para saltar más alto.</p>
+          <p class="viaje__hint">← → (o A / D) para andar · ESPACIO o ↑ para saltar. Mantén pulsado para saltar más alto. P para pausar.</p>
         </div>
         <div class="g404__actions">
           <a class="btn" href="index.html">Volver al inicio</a>
@@ -256,7 +266,7 @@
 
   <script src="assets/js/main.js?v=mr3"></script>
   <script defer src="/_vercel/insights/script.js"></script>
-  <script src="assets/js/viaje-espana.js?v=14"></script>
+  <script src="assets/js/viaje-espana.js?v=15"></script>
 <script>
   /* Top 5 del Viaje por España: ranking online (/api/scores?juego=espana) con copia local de respaldo */
   (function () {
@@ -280,12 +290,26 @@
       return fetch(API, { headers: { Accept: "application/json" } }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
         .then(function (d) { if (Array.isArray(d)) { top = norm(d); saveLocal(); } render(); });
     }
+    /* Compartir el resultado: menú de compartir del móvil o, si no hay, WhatsApp */
+    var share = document.getElementById("viaje-share"), shareTxt = document.getElementById("viaje-share-txt"), shareBtn = document.getElementById("viaje-share-btn"), shareMsg = "";
+    var URL_JUEGO = "https://www.chenoaventuras.com/minijuego";
+    shareBtn.addEventListener("click", function () {
+      if (navigator.share) { navigator.share({ title: "Viaje por España · Chenoaventuras", text: shareMsg, url: URL_JUEGO }).catch(function () {}); return; }
+      window.open("https://wa.me/?text=" + encodeURIComponent(shareMsg + " " + URL_JUEGO), "_blank", "noopener");
+    });
+    function showShare(score, info) {
+      var st = info && typeof info.stamps === "number" ? info.stamps : null;
+      shareMsg = "He hecho " + score + " puntos" + (st !== null ? " y conseguido " + st + "/" + info.total + " sellos" : "") + " en el Viaje por España de Chenoaventuras. ¿Me superas? 🎮";
+      shareTxt.textContent = "Has hecho " + score + " puntos. ¡Reta a tus amigos!";
+      share.hidden = false;
+    }
     window.onViajeStart = function () {
-      runToken = ""; form.hidden = true;
+      runToken = ""; form.hidden = true; share.hidden = true;
       fetch(API + "&run=1", { headers: { Accept: "application/json" } }).then(function (r) { return r.ok ? r.json() : null; })
         .then(function (j) { if (j && j.run) runToken = j.run; }).catch(function () {});
     };
-    window.onViajeEnd = function (score) {
+    window.onViajeEnd = function (score, info) {
+      if (score > 0) showShare(score, info);
       if (score <= 0 || (top.length >= 5 && score <= top[top.length - 1].score)) return;
       pending = score; pendingRun = runToken; form.hidden = false; input.value = "";
       form.scrollIntoView({ block: "center", behavior: "smooth" });
