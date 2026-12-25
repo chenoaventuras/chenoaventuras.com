@@ -550,6 +550,8 @@
       if (toro.x < camX - 24) toro.x = camX - 24; // nunca se queda escondido detrás de la pantalla
       if (toro.x + toro.w / 2 > triggers.corral) toro.x = triggers.corral - toro.w / 2; // nunca pasa de largo el corral
       if (overlap(P, { x: toro.x + 8, y: toro.y + 4, w: toro.w - 10, h: toro.h - 4 })) hurt();
+      // si el toro te adelanta (por ejemplo, al dejarlo pasar para quitarle el sello), se va solo al corral y no se queda bloqueando
+      if (toro.active && toro.x > P.x + P.w + 24) { toro.active = false; toro.done = true; toro.gone = 4; toro.fade = 1; say("El toro se mete en el corral", 1.6); }
       if (P.x > triggers.toroEnd) { toro.active = false; toro.done = true; toro.gone = 4; toro.fade = 1; score += 300; nToro++; sfx.ole(); say("¡Olé! El toro entra al corral +300", 2.2); }
     }
     if (toro.gone > 0) { // corre hasta el corral y se mete dentro
