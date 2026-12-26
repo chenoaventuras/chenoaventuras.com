@@ -49,7 +49,7 @@ Aquí tienes las **fechas del Carnaval 2027** de los siete que más merecen el v
 <div class="guide__head"><span class="eyebrow">Calendario</span><h2>Carnaval 2027: fechas de un vistazo</h2></div>
 <ol class="guide__timeline">
 <li><b>22 ene</b><span>Arrancan los programas de Las Palmas y Tenerife</span></li>
-<li><b>30 ene</b><span>Empieza el Carnaval de Águilas (hasta el 13 de febrero)</span></li>
+<li><b>30 ene</b><span>Empieza el Carnaval de Águilas (hasta el 20 de febrero; los grandes desfiles, del 7 al 13)</span></li>
 <li><b>4 feb</b><span>Carnaval de calle de Cádiz (hasta el 14)</span></li>
 <li><b>5 feb</b><span>Final del concurso del Falla en Cádiz · empieza el Carnaval del Toro</span></li>
 <li><b>8 feb</b><span>Los Indianos en Santa Cruz de La Palma · Gala de la Reina en Las Palmas</span></li>
