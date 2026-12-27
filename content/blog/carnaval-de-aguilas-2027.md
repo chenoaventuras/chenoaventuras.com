@@ -31,7 +31,7 @@ actividades:
     u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
   - t: "Entrada al Museo-Refugio de la Guerra Civil"
     u: "https://www.civitatis.com/es/cartagena/entrada-museo-refugio-guerra-civil/"
-  - t: "Entrada a la Muralla Púnica, Museo y Foro y Teatro Romano"
+  - t: "Entrada a la Muralla, Museo, Foro y Teatro Romano"
     u: "https://www.civitatis.com/es/cartagena/entrada-muralla-museo-foro-teatro-romano/"
   - t: "Paseo en barco por la bahía de Cartagena"
     u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
