@@ -98,6 +98,8 @@ Aquí te dejo todo lo que he visitado y hecho allí: lo imprescindible de la ciu
 <p>Truco: la ciudad se disfruta mucho más entre semana, sin el lleno de los fines de semana 😉</p>
 </div>
 
+<p>Para ampliar: la <a href="/blog/guia-cuenca-provincia.html">guía de la provincia de Cuenca en PDF</a>.</p>
+
 <!--faq-->
 
 <p>Si vas en primavera, mira la <a href="/blog/semana-santa-cuenca-2027.html">Semana Santa de Cuenca 2027</a>.</p>

@@ -77,6 +77,8 @@ Te cuento cuánto cuesta, a qué hora ir y cómo llegar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve entre las 11 y las 13:30</b>: con buena luz y menos viento.</li><li><b>Compra online</b>: evitas colas y confirmas el precio.</li><li><b>Combínalo con el norte</b>: <strong>Haría</strong>, los Jameos del Agua y la Cueva de los Verdes están en la misma zona.</li><li><b>Si tienes varios días</b>: valora el bono del CACT: incluye varios centros de Manrique.</li><li><b>Cuidado con el viento</b>: puede cerrar la terraza alta.</li></ul></div>
 
+<p>Más vistas espectaculares en <a href="/blog/mejores-miradores-de-espana.html">los 10 mejores miradores de España</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/barco-telamon-lanzarote.html">Barco Telamon</a> y <a href="/blog/teguise-que-ver.html">Teguise (Lanzarote)</a>.</div>

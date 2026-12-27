@@ -87,6 +87,8 @@ En **2027** va del **domingo 21 al domingo 28 de marzo**. Te cuento cómo es y c
 
 <p>Para ver más ciudades, mira la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a>, <a href="/blog/semana-santa-valladolid-2027.html">Valladolid</a>, <a href="/blog/semana-santa-sevilla-2027.html">Sevilla</a> o <a href="/blog/semana-santa-malaga-2027.html">Málaga</a>.</p>
 
+<p>Para el resto de la provincia, la <a href="/blog/guia-cuenca-provincia.html">guía de Cuenca provincia</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->

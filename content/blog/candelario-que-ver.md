@@ -64,6 +64,8 @@ Te cuento qué ver, qué son las batipuertas y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> unos 75 km desde Salamanca, pasando por Béjar. Deja el coche a la entrada del pueblo. <strong>Consejo:</strong> sube por la calle principal y baja por las calles laterales para ver las regaderas.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Candelario, Salamanca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>📍 En la misma zona, las <a href="/blog/arenas-de-san-pedro-cuevas-del-aguila.html">Cuevas del Águila de Arenas de San Pedro</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Candelario en medio día</h2><ul><li><b>Mañana</b>: Calles de piedra, batipuertas y regaderas.</li><li><b>Mediodía</b>: Comida con chacinería de la zona.</li><li><b>Tarde</b>: Museo de la Casa Chacinera e iglesia de la Asunción.</li><li><b>Si tienes más tiempo</b>: Béjar y la sierra, o vuelta a Salamanca.</li></ul></div>

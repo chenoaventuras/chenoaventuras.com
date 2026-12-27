@@ -83,6 +83,8 @@ Sevilla se ve a pie, pero algunas visitas son mejores con guía. Esto es lo que 
 <li><strong>Itálica:</strong> casi no hay sombra, así que mejor a primera hora en verano.</li>
 </ul>
 
+<p>Más ciudades en <a href="/blog/que-reservar-en-espana.html">qué reservar en España</a>.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>
