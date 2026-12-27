@@ -88,6 +88,8 @@ En 2027 la Semana Santa cae pronto: del **21 al 28 de marzo**. Aquí tienes las 
 
 <p>Y si te tira Andalucía interior, la <a href="/blog/semana-santa-cordoba-2027.html">Semana Santa de Córdoba 2027</a> termina cada procesión en la Mezquita-Catedral.</p>
 
+<p>En Castilla, la <a href="/blog/semana-santa-avila-2027.html">Semana Santa de Ávila 2027</a> se vive entre murallas y con mucho silencio.</p>
+
 <p>Si vas a Cuenca, mira la <a href="/blog/semana-santa-cuenca-2027.html">Semana Santa de Cuenca 2027</a>.</p>
 
 <p>Si vas a Valladolid, mira la <a href="/blog/semana-santa-valladolid-2027.html">Semana Santa de Valladolid 2027</a>.</p>
