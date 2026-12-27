@@ -70,6 +70,8 @@ Te cuento los horarios, cuántas luces hay y qué ver 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-albacete/catedral.webp" alt="Catedral de San Juan Bautista de Albacete" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Catedral de San Juan Bautista</h3><p class="gcard__meta"><span class="gcard__price">Gratis el exterior</span><span class="gcard__age">Todo el año</span></p><p>El monumento más destacado del centro: una catedral renacentista que merece una parada en el paseo.</p></div></li>
 </ol>
 
+<p>📅 Si vuelves en septiembre, mira la <a href="/blog/feria-de-albacete-2027.html">Feria de Albacete 2027</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Albacete</h2><ul><li><b>Mañana</b>: Catedral y centro histórico.</li><li><b>17:30</b>: Paseo por el centro peatonal.</li><li><b>18:00-21:30</b>: Túnel de luz de la calle Ancha (pases a las 18, 19, 20, 21 y 21:30).</li><li><b>Para cenar</b>: Atascaburras o gazpacho manchego, típicos de la zona.</li></ul></div>
