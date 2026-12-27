@@ -33,6 +33,12 @@ actividades:
     u: "https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/"
   - t: "Visita guiada por Ciudad Rodrigo"
     u: "https://www.civitatis.com/es/ciudad-rodrigo/visita-guiada-ciudad-rodrigo/"
+  - t: "Tour privado por Ciudad Rodrigo"
+    u: "https://www.civitatis.com/es/ciudad-rodrigo/tour-privado-ciudad-rodrigo/"
+  - t: "Free tour por Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
+  - t: "Visita guiada por la Universidad de Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/visita-guiada-universidad-salamanca/"
 faqTitulo: "Dudas sobre el Carnaval del Toro"
 faq:
   - q: "¿Cuándo es el Carnaval del Toro 2027?"

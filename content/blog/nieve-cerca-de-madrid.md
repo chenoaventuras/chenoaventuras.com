@@ -19,6 +19,12 @@ actividades:
     u: "https://www.civitatis.com/es/navacerrada/paseo-raquetas-nieve-sierra-guadarrama/"
   - t: "Raquetas de nieve y construcción de un iglú"
     u: "https://www.civitatis.com/es/navacerrada/paseo-raquetas-nieve-construccion-iglu/"
+  - t: "Senderismo por la Sierra de Guadarrama"
+    u: "https://www.civitatis.com/es/navacerrada/senderismo-sierra-guadarrama/"
+  - t: "Observación de estrellas en la Sierra de Guadarrama"
+    u: "https://www.civitatis.com/es/colmenarejo/observacion-estrellas-sierra-guadarrama/"
+  - t: "Visita guiada por el monasterio de El Escorial"
+    u: "https://www.civitatis.com/es/el-escorial/tour-el-escorial-completo/"
 actividadesTitulo: 'Actividades en la nieve de Madrid'
 faqTitulo: "Dudas sobre la nieve cerca de Madrid"
 faq:

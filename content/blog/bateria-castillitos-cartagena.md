@@ -19,6 +19,12 @@ actividades:
     u: "https://www.civitatis.com/es/cartagena/entrada-museo-refugio-guerra-civil/"
   - t: "Free tour por Cartagena"
     u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
+  - t: "Entrada al castillo de la Concepción + Ascensor panorámico"
+    u: "https://www.civitatis.com/es/cartagena/entrada-castillo-concepcion-ascensor-panoramico/"
+  - t: "Entrada al Museo del Teatro Romano"
+    u: "https://www.civitatis.com/es/cartagena/entrada-museo-teatro-romano/"
+  - t: "Tour en bicicleta eléctrica por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/tour-bicicleta-electrica-cartagena/"
 faqTitulo: "Dudas sobre la Batería de Castillitos"
 faq:
   - q: "¿Cómo se llega a la Batería de Castillitos?"

@@ -19,6 +19,12 @@ actividades:
     u: "https://www.getyourguide.es/senegue-espana-l290115/raquetas-de-nieve-en-el-valle-de-tena-t1148839/"
   - t: "Visita guiada por la estación de tren de Canfranc"
     u: "https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/"
+  - t: "Free tour por Jaca"
+    u: "https://www.civitatis.com/es/jaca/free-tour-jaca/"
+  - t: "Tour por la Jaca medieval"
+    u: "https://www.civitatis.com/es/jaca/tour-jaca-medieval/"
+  - t: "Visita guiada por las ruinas del Hospital de Santa Cristina de Somport"
+    u: "https://www.civitatis.com/es/candanchu/visita-hospital-santa-cristina-somport/"
 actividadesTitulo: 'Raquetas con guía en el Pirineo'
 faqTitulo: "Dudas sobre las raquetas de nieve en el Pirineo"
 faq:

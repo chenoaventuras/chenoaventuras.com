@@ -33,6 +33,12 @@ actividades:
     u: "https://www.civitatis.com/es/granadilla/free-tour-granadilla/"
   - t: "Excursión a Granadilla en barco"
     u: "https://www.civitatis.com/es/guijo-de-granadilla/excursion-granadilla-barco/"
+  - t: "Visita guiada por Granadilla"
+    u: "https://www.civitatis.com/es/granadilla/visita-guiada-granadilla/"
+  - t: "Paseo en barco por el meandro del Melero"
+    u: "https://www.civitatis.com/es/guijo-de-granadilla/paseo-barco-meandro-melero/"
+  - t: "Excursión a Monfragüe"
+    u: "https://www.civitatis.com/es/plasencia/excursion-monfrague/"
 comer:
   - n: "Versátil"
     r: 4.9

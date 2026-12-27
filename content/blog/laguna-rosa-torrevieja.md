@@ -17,6 +17,12 @@ actividades:
     u: "https://www.civitatis.com/es/torrevieja/paseo-barco-bahia-torrevieja/"
   - t: "Paseo en barco al atardecer en Torrevieja"
     u: "https://www.civitatis.com/es/torrevieja/paseo-barco-atardecer/"
+  - t: "Parasailing en Torrevieja"
+    u: "https://www.civitatis.com/es/torrevieja/parasailing-torrevieja/"
+  - t: "Visita guiada por Guardamar del Segura"
+    u: "https://www.civitatis.com/es/guardamar-del-segura/visita-guiada-guardamar-segura/"
+  - t: "Paseo en barco al atardecer por el Mar Menor"
+    u: "https://www.civitatis.com/es/san-pedro-del-pinatar/paseo-barco-mar-menor-atardecer/"
 faqTitulo: "Dudas sobre la Laguna Rosa de Torrevieja"
 faq:
   - q: "¿Por qué la laguna de La Mata es verde y la de Torrevieja rosa?"

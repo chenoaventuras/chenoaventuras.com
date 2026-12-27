@@ -41,6 +41,12 @@ actividades:
     u: "https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/"
   - t: "Free tour por Jaca"
     u: "https://www.civitatis.com/es/jaca/free-tour-jaca/"
+  - t: "Visita guiada por las ruinas del Hospital de Santa Cristina de Somport"
+    u: "https://www.civitatis.com/es/candanchu/visita-hospital-santa-cristina-somport/"
+  - t: "Visita guiada por Jaca"
+    u: "https://www.civitatis.com/es/jaca/visita-guiada-jaca/"
+  - t: "Tour por la Jaca medieval"
+    u: "https://www.civitatis.com/es/jaca/tour-jaca-medieval/"
 comer:
   - n: "El Internacional"
     r: 4.4

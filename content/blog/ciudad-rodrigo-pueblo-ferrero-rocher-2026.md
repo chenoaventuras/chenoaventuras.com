@@ -39,6 +39,12 @@ actividades:
     u: "https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/"
   - t: "Visita guiada por Ciudad Rodrigo"
     u: "https://www.civitatis.com/es/ciudad-rodrigo/visita-guiada-ciudad-rodrigo/"
+  - t: "Tour privado por Ciudad Rodrigo"
+    u: "https://www.civitatis.com/es/ciudad-rodrigo/tour-privado-ciudad-rodrigo/"
+  - t: "Tour por Salamanca en Navidad"
+    u: "https://www.civitatis.com/es/salamanca/tour-salamanca-navidad/"
+  - t: "Free tour por Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
 comer:
   - n: "Restaurante El Rodeo"
     r: 4.7

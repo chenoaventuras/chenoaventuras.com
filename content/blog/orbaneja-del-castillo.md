@@ -20,6 +20,10 @@ actividades:
     u: "https://www.civitatis.com/es/burgos/visita-guiada-catedral-burgos/"
   - t: "Free tour por Burgos"
     u: "https://www.civitatis.com/es/burgos/free-tour-burgos/"
+  - t: "Tour de los misterios y leyendas de Burgos"
+    u: "https://www.civitatis.com/es/burgos/tour-misterios-leyendas/"
+  - t: "Tour privado por Burgos"
+    u: "https://www.civitatis.com/es/burgos/tour-privado-burgos/"
 actividadesTitulo: 'Actividades en Burgos'
 faq:
   - q: "¿De dónde sale la cascada de Orbaneja del Castillo?"

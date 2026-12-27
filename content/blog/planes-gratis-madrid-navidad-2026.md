@@ -31,6 +31,10 @@ actividades:
     u: "https://www.civitatis.com/es/madrid/tour-navidad-madrid/"
   - t: "Tour en el Navibús: las luces de Navidad de Madrid en autobús"
     u: "https://www.civitatis.com/es/madrid/tour-navibus-madrid/"
+  - t: "Free tour por Madrid"
+    u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
+  - t: "Visita guiada por el Palacio Real de Madrid"
+    u: "https://www.civitatis.com/es/madrid/visita-guiada-palacio-real/"
 faqTitulo: "Dudas sobre la Navidad en Madrid"
 faq:
   - q: "¿Qué planes gratis hay en Madrid en Navidad 2026?"

@@ -19,6 +19,12 @@ actividades:
     u: "https://www.civitatis.com/es/segovia/visita-guiada-palacio-real-granja/"
   - t: "Free tour por los jardines del Palacio Real de La Granja"
     u: "https://www.civitatis.com/es/segovia/free-tour-jardines-palacio-la-granja/"
+  - t: "Visita guiada por Segovia + Alcázar"
+    u: "https://www.civitatis.com/es/segovia/visita-guiada-segovia/"
+  - t: "Free tour por Segovia"
+    u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
+  - t: "Visita guiada por la Real Casa de Moneda de Segovia"
+    u: "https://www.civitatis.com/es/segovia/visita-real-casa-moneda-segovia/"
 faqTitulo: "Dudas sobre el Palacio de La Granja"
 updated: 2026-12-15
 faq:
