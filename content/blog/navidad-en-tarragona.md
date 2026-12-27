@@ -85,6 +85,8 @@ Te cuento fechas, qué ver y cómo combinarlo con la Tarraco romana 👇
 <li><span>Luces encendidas hasta</span><b>7 de enero</b></li>
 </ul></div>
 
+<p>📅 Y en septiembre, las <a href="/blog/fiestas-santa-tecla-tarragona-2027.html">Fiestas de Santa Tecla 2027</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Tarragona</h2><ul><li><b>Mañana</b>: Anfiteatro, circo y casco antiguo con calma.</li><li><b>17:30</b>: Ferias de la Rambla Nova.</li><li><b>18:30</b>: Plaza de la Font y paseo por las calles iluminadas.</li><li><b>Para cenar</b>: Parte Alta o el Serrallo. Más en mi guía de <a href="/blog/tarragona-que-ver.html">qué ver en Tarragona</a>.</li></ul></div>

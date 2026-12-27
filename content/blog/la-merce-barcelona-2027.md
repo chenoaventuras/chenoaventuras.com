@@ -70,6 +70,8 @@ Las <strong>fiestas de la Mercè</strong> son las fiestas mayores de <strong>Bar
 
 <p>Otro plan de Barcelona: <a href="/blog/sant-jordi-barcelona-2027.html">Sant Jordi 2027</a>. Otras fiestas del otoño y verano: <a href="/blog/fiestas-del-pilar-zaragoza-2027.html">Fiestas del Pilar en Zaragoza</a> y <a href="/blog/aste-nagusia-bilbao-2027.html">Aste Nagusia de Bilbao</a>.</p>
 
+<p>Esa misma semana, <a href="/blog/fiestas-santa-tecla-tarragona-2027.html">Santa Tecla en Tarragona</a> también celebra castells y Seguici.</p>
+
 <!--actividades-->
 
 <!--faq-->
