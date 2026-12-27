@@ -19,8 +19,6 @@ faq:
     a: "El emperador Carlos V, que se retiró aquí en 1557 y murió en 1558."
   - q: "¿Dónde está enterrado Carlos V?"
     a: "En el Monasterio de El Escorial: su cuerpo se trasladó desde Yuste en 1574."
-  - q: "¿Quién vivió en el Monasterio de Yuste?"
-    a: "El emperador Carlos V (Carlos I de España), que se retiró allí y murió en 1558."
   - q: "¿Dónde está Yuste?"
     a: "Junto a Cuacos de Yuste, en la comarca de La Vera (Cáceres)."
   - q: "¿Se puede visitar?"

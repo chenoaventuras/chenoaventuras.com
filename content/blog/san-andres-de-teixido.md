@@ -14,8 +14,6 @@ wide: true
 faq:
   - q: "¿Qué significa «vai de morto quen non foi de vivo»?"
     a: "Que quien no hizo la peregrinación en vida la hará después de muerto."
-  - q: "¿Qué significa «vai de morto quen non foi de vivo»?"
-    a: "Que quien no vaya a San Andrés de Teixido en vida, irá después de muerto, reencarnado en un animal pequeño como una lagartija o un sapo."
   - q: "¿Qué son los sanandresiños?"
     a: "Figuritas de miga de pan pintadas de colores que se venden en la aldea como amuleto de buena suerte."
   - q: "¿Qué es la herba de namorar?"

@@ -21,8 +21,6 @@ faq:
     a: "15 € adultos y gratis para menores de 18 años, según su web oficial."
   - q: "¿Qué excursiones se hacen desde Bilbao?"
     a: "Gaztelugatxe con Guernica y Bermeo, y San Sebastián con Hondarribia y Getaria."
-  - q: "¿Cuánto cuesta el Guggenheim?"
-    a: "15 € adultos; 7,50 € estudiantes de 18 a 25 años y mayores de 65; los menores de 18 entran gratis."
   - q: "¿Hay que reservar Gaztelugatxe?"
     a: "Es gratis, pero en Semana Santa, puentes, fines de semana de primavera y otoño y todos los días de verano hay que reservar en la web de la Diputación."
 ---

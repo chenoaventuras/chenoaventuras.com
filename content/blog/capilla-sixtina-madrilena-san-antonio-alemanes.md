@@ -19,8 +19,6 @@ faq:
     a: "Juan Carreño de Miranda y Francisco Rizi, con retoques posteriores de Luca Giordano."
   - q: "¿Dónde está la iglesia de San Antonio de los Alemanes?"
     a: "En el barrio de Malasaña, en pleno centro de Madrid, en la calle de la Puebla."
-  - q: "¿Por qué se llama San Antonio de los Alemanes?"
-    a: "Primero fue la iglesia de la comunidad portuguesa de Madrid y después pasó a la comunidad alemana, de ahí el nombre."
   - q: "¿Por qué la llaman la Capilla Sixtina madrileña?"
     a: "Porque su interior está pintado al fresco de arriba abajo, sin apenas huecos libres: paredes, cúpula y techos."
   - q: "¿Qué incluye la entrada de San Antonio de los Alemanes?"

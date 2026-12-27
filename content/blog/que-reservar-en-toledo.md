@@ -21,8 +21,6 @@ faq:
     a: "La entrada básica cuesta 12 € y la reducida 8 €, según su web oficial."
   - q: "¿Cuántas horas hacen falta en Toledo?"
     a: "Con un día ves lo principal; con una noche, además, sus rutas de leyendas."
-  - q: "¿Cuánto cuesta la Catedral de Toledo?"
-    a: "12 € la básica, 8 € la reducida y 6 € de 8 a 14 años; los menores de 8 entran gratis."
   - q: "¿Cuánto se tarda de Madrid a Toledo?"
     a: "Unos 30-35 minutos en tren Avant desde Atocha."
 ---

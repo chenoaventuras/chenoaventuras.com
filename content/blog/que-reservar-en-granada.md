@@ -21,8 +21,6 @@ faq:
     a: "La visita diurna general cuesta 22,27 € según la tabla oficial del Patronato; online se suma una comisión."
   - q: "¿Hasta cuándo se puede comprar la entrada de la Alhambra?"
     a: "Según el Patronato, hasta las 23:59 del día anterior a la visita."
-  - q: "¿Cuánto cuesta la Alhambra?"
-    a: "La entrada general cuesta 22,27 € según la tabla oficial del Patronato; online se suma una comisión."
   - q: "¿Cuánta antelación necesito para la Alhambra?"
     a: "Los Palacios Nazaríes tienen aforo limitado y franja de 30 minutos, así que lo mejor es reservar con tiempo, sobre todo en temporada alta."
 ---

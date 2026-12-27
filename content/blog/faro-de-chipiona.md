@@ -19,8 +19,6 @@ faq:
     a: "Hay visitas guiadas al interior desde 1998, pero no se llega a la linterna."
   - q: "¿Cuál es el faro más alto de España?"
     a: "El faro de Chipiona, en Cádiz, con 62 metros de altura."
-  - q: "¿Se puede subir al faro de Chipiona?"
-    a: "En algunas épocas hay visitas guiadas organizadas por el Ayuntamiento. Consulta en la oficina de turismo."
   - q: "¿Desde cuándo funciona?"
     a: "Se encendió por primera vez en 1867."
   - q: "¿Por qué se llama así Chipiona?"

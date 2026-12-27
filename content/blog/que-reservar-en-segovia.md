@@ -21,8 +21,6 @@ faq:
     a: "10 € con torre y 7 € sin ella, según su tarifario oficial."
   - q: "¿Cuánto tiempo hace falta en Segovia?"
     a: "Con un día ves lo principal; La Granja pide media jornada más."
-  - q: "¿Cuánto cuesta el Alcázar de Segovia?"
-    a: "10 € con palacio, museo y torre y 7 € sin la torre; los menores de 6 años no pagan."
   - q: "¿Se puede ver el Acueducto gratis?"
     a: "Sí, se ve y se rodea gratis a cualquier hora y por la noche está iluminado."
 ---

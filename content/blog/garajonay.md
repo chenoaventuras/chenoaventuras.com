@@ -34,8 +34,6 @@ faq:
     a: "Mucho más que en la costa. Está a más de 1.000 metros, con niebla y humedad frecuentes, así que lleva siempre una chaqueta y algo impermeable, incluso en verano."
   - q: "¿Cómo llegar a Garajonay?"
     a: "En coche desde San Sebastián de La Gomera (unos 30-40 minutos) o desde Valle Gran Rey. La carretera del centro de la isla atraviesa el parque y tiene varios aparcamientos."
-  - q: "¿Por qué Garajonay es Patrimonio de la Humanidad?"
-    a: "Porque conserva una de las mejores muestras de laurisilva del mundo, un tipo de bosque muy antiguo y escaso. Fue declarado Parque Nacional en 1981 y Patrimonio de la Humanidad en 1986."
   - q: "¿Se puede ir a Garajonay en excursión desde Tenerife?"
     a: "Sí, en ferry desde Los Cristianos a San Sebastián de La Gomera (alrededor de una hora) y alquilando coche, o con una excursión organizada de día completo."
 guia: /assets/guias/guia-la-gomera-chenoaventuras.pdf

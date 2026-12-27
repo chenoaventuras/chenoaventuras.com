@@ -27,8 +27,6 @@ faqTitulo: "Dudas sobre Pamplona"
 faq:
   - q: "¿Cuándo son los Sanfermines?"
     a: "Del 6 al 14 de julio."
-  - q: "¿Cuándo son los Sanfermines?"
-    a: "Del 6 al 14 de julio. Empiezan con el chupinazo desde el balcón del Ayuntamiento el 6 a mediodía y terminan con el «Pobre de mí» la medianoche del 14."
   - q: "¿A qué hora es el encierro de San Fermín?"
     a: "A las 8:00 de la mañana, del 7 al 14 de julio. Recorre unos 850 metros desde los corrales de Santo Domingo hasta la plaza de toros, y suele durar entre dos y cuatro minutos."
   - q: "¿Qué ver en Pamplona en un día?"

@@ -27,8 +27,6 @@ faq:
     a: "La Ruta de los Volcanes solo se hace en el autobús oficial. Para caminar hay rutas guiadas gratuitas del Parque Nacional con reserva."
   - q: "¿Cuánto dura la visita a Timanfaya?"
     a: "Entre una hora y media y dos horas, contando la ruta en autobús y las demostraciones."
-  - q: "¿Cuándo fue la erupción de Timanfaya?"
-    a: "La gran erupción duró de 1730 a 1736. Hubo otra más pequeña en 1824."
   - q: "¿Qué ver cerca de Timanfaya?"
     a: "El Golfo y su Charco Verde, Los Hervideros, las Salinas de Janubio y la zona vinícola de La Geria."
 actividades:

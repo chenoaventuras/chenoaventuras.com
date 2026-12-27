@@ -23,8 +23,6 @@ faq:
     a: "En Guadalix de la Sierra (Madrid), que en la película se llama Villar del Río."
   - q: "¿Quién dirigió Bienvenido, Mister Marshall?"
     a: "Luis García Berlanga, en 1952; se estrenó en 1953."
-  - q: "¿Dónde se rodó Bienvenido, Mister Marshall?"
-    a: "En Guadalix de la Sierra (Madrid), en 1952."
   - q: "¿Cómo se llama el pueblo en la película?"
     a: "Villar del Río."
   - q: "¿Quién dirigió la película?"
