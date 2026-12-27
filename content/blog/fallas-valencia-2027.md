@@ -28,6 +28,12 @@ faq:
     a: "Es el espectáculo de fuegos artificiales de la noche del 18 al 19 de marzo, antes de la cremà. Las guías la dan para esas fechas, pero confírmala en el programa oficial."
   - q: "¿Hay que reservar para las Fallas?"
     a: "Sí: el alojamiento en Valencia se agota con meses de antelación y los precios suben. Si vas a ir, reserva cuanto antes."
+  - q: "¿Qué es el ninot indultat?"
+    a: "Es la figura que se salva del fuego. Cada año el público elige dos en la Exposición del Ninot, uno de falla grande y otro de infantil, y pasan al Museo Fallero."
+  - q: "¿A qué hora es la mascletà?"
+    a: "A las 14:00, del 1 al 19 de marzo, en la plaza del Ayuntamiento. Es gratis; conviene llegar con mucho tiempo."
+  - q: "¿A qué hora se quema la falla del Ayuntamiento?"
+    a: "En 2026 fue a las 23:00 del 19 de marzo. Las infantiles empezaron a arder a las 20:00. El horario de 2027 se publicará con el programa oficial."
 actividadesTitulo: 'Planes en Valencia para combinar con las Fallas'
 actividades:
   - t: "Free tour por Valencia"
@@ -60,6 +66,18 @@ Las **Fallas de Valencia** son una de las fiestas más espectaculares de España
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/albufera-valencia/portada.webp" alt="La Albufera" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">La Albufera</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/oceanografic-valencia/edificio.webp" alt="L'Oceanogràfic" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">L'Oceanogràfic</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/mercado.webp" alt="Mercado Central" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Mercado Central</figcaption></figure></div>
 
+<div class="guide__head"><span class="eyebrow">La fiesta</span><h2>Qué son las Fallas</h2></div>
+<p>Las Fallas son <strong>monumentos efímeros</strong> de cartón, madera y corcho que cada comisión fallera planta en su barrio. Los hay grandes, de varios pisos, y <strong>infantiles</strong>, más pequeños. Están llenos de <strong>ninots</strong>, figuras que hacen sátira de la actualidad, y todo se quema la noche del 19 de marzo, día de San José. En 2016 la UNESCO declaró las Fallas <strong>Patrimonio Cultural Inmaterial de la Humanidad</strong>.</p>
+<p>Solo se salvan del fuego dos figuras al año: los <strong>ninots indultats</strong>, uno de falla grande y otro de infantil, que elige el público en la <strong>Exposición del Ninot</strong>. Pasan al <strong>Museo Fallero</strong>, donde se pueden ver los indultados de muchas décadas.</p>
+
+<div class="guide__head"><span class="eyebrow">El 19 de marzo</span><h2>La noche de la cremà: a qué hora se queman</h2></div>
+<p>El programa de 2027 aún no tiene horas. Como referencia, en <strong>2026</strong> el orden fue este:</p>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>20:00</strong>: empiezan a quemarse las fallas infantiles en toda la ciudad.</li><li><strong>20:30</strong>: arde la falla infantil ganadora de la Sección Especial.</li><li><strong>21:00</strong>: la falla infantil de la plaza del Ayuntamiento.</li><li>Después, las <strong>fallas grandes</strong> de cada barrio.</li><li><strong>23:00</strong>: cierra la noche la <strong>falla municipal</strong> de la plaza del Ayuntamiento.</li></ul>
+<p>Para ver una cremà sin tanto agobio, elige una falla grande de tu barrio en vez de la del Ayuntamiento: la de la plaza es la más multitudinaria. Los bomberos controlan cada cremà y hay que respetar las vallas.</p>
+
+<div class="guide__head"><span class="eyebrow">Cada día</span><h2>La mascletà de las 14:00</h2></div>
+<p>Del 1 al 19 de marzo, a las <strong>14:00</strong>, hay <strong>mascletà</strong> en la plaza del Ayuntamiento: unos minutos de petardos que se sienten en el pecho más que se ven. Es gratis, pero la plaza se llena mucho antes. Si vas con niños pequeños, lleva protección para los oídos.</p>
+
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo organizarte</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Alojamiento:</strong> reserva ya. En Fallas Valencia se llena y los precios suben.</li>
@@ -79,4 +97,4 @@ Las **Fallas de Valencia** son una de las fiestas más espectaculares de España
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas según las primeras informaciones publicadas en diciembre de 2026 y el calendario habitual de las Fallas. El programa oficial con horas lo publica el Ayuntamiento de València: confírmalo antes de viajar.</p>
+<p class="guide__note">Horarios de 2026 según el <a href="https://www.valencia.es/cas/actualidad/-/content/día-sant-josep" target="_blank" rel="noopener">Ayuntamiento de València</a> y <a href="https://www.visitvalencia.com/agenda-valencia/la-crema-de-las-fallas" target="_blank" rel="noopener">Visit València</a>. Fechas de 2027 según las primeras informaciones publicadas en diciembre de 2026 y el calendario habitual de las Fallas. El programa oficial con horas lo publica el Ayuntamiento de València: confírmalo antes de viajar.</p>

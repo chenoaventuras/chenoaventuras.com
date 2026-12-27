@@ -93,6 +93,8 @@ Te cuento qué ver y qué rutas hacer por el Valle del Ambroz 👇
 </ol>
 
 
+<p>🌸 Muy cerca, en el Valle del Jerte: <a href="/blog/cerezo-en-flor-valle-del-jerte-2027.html">el Cerezo en Flor 2027</a>.</p>
+
 <!--actividades-->
 
 <!--cerca-->

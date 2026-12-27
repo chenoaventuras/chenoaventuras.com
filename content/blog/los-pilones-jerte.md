@@ -80,6 +80,8 @@ Se llega con una ruta corta y fácil, y en verano es una de las mejores piscinas
 </ol>
 
 
+<p>🌸 En primavera el valle se llena de flores: <a href="/blog/cerezo-en-flor-valle-del-jerte-2027.html">cuándo ver el Cerezo en Flor del Valle del Jerte</a>. Y en enero, en Piornal, sale <a href="/blog/jarramplas-piornal-2027.html">el Jarramplas</a>.</p>
+
 <!--actividades-->
 
 <!--cuando-->
