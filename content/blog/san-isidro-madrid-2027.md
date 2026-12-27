@@ -91,6 +91,8 @@ En **2027**, según la información publicada, las fiestas van del **5 al 16 de 
 
 <p>Si te gustan las fiestas populares, mira también la <a href="/blog/feria-de-abril-sevilla-2027.html">Feria de Abril de Sevilla</a> y la <a href="/blog/feria-del-caballo-jerez-2027.html">Feria del Caballo de Jerez</a>.</p>
 
+<p>📅 Y en agosto, las <a href="/blog/fiestas-de-la-paloma-madrid-2027.html">Fiestas de la Paloma 2027</a>, la otra gran verbena castiza de Madrid.</p>
+
 <!--actividades-->
 
 <!--faq-->
