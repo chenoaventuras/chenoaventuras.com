@@ -90,6 +90,8 @@ Está a menos de una hora en ferry desde Tenerife, así que se puede ver incluso
 </ol>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-sebastian-de-la-gomera-que-ver.html">Qué ver en San Sebastián de La Gomera</a>, <a href="/blog/hermigua-agulo-la-gomera.html">Hermigua y Agulo</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a La Gomera</h2></div>

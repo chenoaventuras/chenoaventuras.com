@@ -64,6 +64,8 @@ Te cuento qué ver, su historia y cómo llegar 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/estella-lizarra-que-ver/rio-ega.webp" alt="Río Ega a su paso por Estella-Lizarra" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>San Miguel y la Basílica del Puy</h3><p>La iglesia de <strong>San Miguel</strong>, con su gran portada románica, y la Basílica del Puy, en un alto con vistas sobre la ciudad y el Ega.</p></div></li>
 </ol>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/fuente-del-vino-irache.html">Fuente del vino de Irache</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>Una ciudad nacida del Camino</h2></div>

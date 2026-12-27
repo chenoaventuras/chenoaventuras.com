@@ -70,6 +70,8 @@ Te cuento qué ver y cómo organizarte 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Viveiro en un día</h2><ul><li><b>Mañana</b>: Ponte da Misericordia, Porta de Carlos V y el casco histórico.</li><li><b>Mediodía</b>: marisco o pescado en el puerto.</li><li><b>Tarde</b>: playa y, al atardecer, sube a San Roque para ver la ría.</li><li><b>Al día siguiente</b>: sigue por la costa hasta <a href="/blog/ribadeo-que-ver.html">Ribadeo</a> y la <a href="/blog/playa-de-las-catedrales.html">playa de las Catedrales</a> con marea baja.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-andres-de-teixido.html">San Andrés de Teixido</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

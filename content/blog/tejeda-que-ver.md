@@ -66,6 +66,8 @@ Te cuento qué ver, cuándo ir y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Las Palmas de Gran Canaria, poco más de una hora por carreteras de montaña. <strong>Consejo:</strong> sal temprano y combínalo con la Cruz de Tejeda y el Roque Nublo. Fue el pueblo ganador de «Juntos Brillamos Más» de Ferrero Rocher en 2025: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">mira cómo va el concurso de 2026</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Tejeda, Gran Canaria" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/arucas.html">Qué ver en Arucas</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Tejeda en un día</h2><ul><li><b>Mañana</b>: Pueblo, iglesia y miradores.</li><li><b>Mediodía</b>: Comida en el pueblo: platos de la cumbre.</li><li><b>Tarde</b>: Cruz de Tejeda o Roque Nublo.</li><li><b>Febrero</b>: Almendros en flor y Fiesta del Almendro.</li></ul></div>

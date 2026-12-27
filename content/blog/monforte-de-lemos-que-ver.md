@@ -63,6 +63,8 @@ Te cuento qué ver, horarios y precios 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Monforte en un día</h2><ul><li><b>Mañana</b>: pinacoteca del Colegio (pase de las 11:30) y paseo por la Ponte Vella.</li><li><b>Mediodía</b>: Centro do Viño a las 12:30 y comida con vino de la Ribeira Sacra.</li><li><b>Tarde</b>: sube al monte de San Vicente para la torre y las vistas.</li><li><b>Al día siguiente</b>: los miradores y el catamarán del <a href="/blog/canon-del-sil.html">Cañón del Sil</a>.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castro-caldelas-que-ver.html">Castro Caldelas</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

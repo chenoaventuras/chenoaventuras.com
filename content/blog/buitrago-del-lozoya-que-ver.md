@@ -95,6 +95,8 @@ Pasear por el pueblo, el museo y buena parte de la muralla es gratuito. Si quier
 
 **🛡️ Feria Medieval.** El <strong>primer fin de semana de septiembre</strong>, desde 2001, la villa vuelve a la Edad Media: más de 100 puestos de artesanía, teatro, música y pasacalles dentro de la muralla. Es de las ferias medievales con más éxito de Madrid.
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/guadalix-mister-marshall.html">Guadalix de la Sierra</a>, <a href="/blog/belen-viviente-valdepielagos.html">Belén Viviente de Valdepiélagos 2026</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Es uno de mis pueblos favoritos de Madrid. Fíjate en el reflejo de la muralla en el río Lozoya: en un día sin viento parece un espejo y es la mejor foto del pueblo.</p></div>

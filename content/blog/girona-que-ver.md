@@ -83,6 +83,8 @@ Casas de colores colgadas sobre un río, un **barrio judío medieval**, una cate
 
 <p>🎭 <strong>A media hora:</strong> el <a href="/blog/teatro-museo-dali-figueres.html">Teatro-Museo Dalí de Figueres</a>, con horario y precios.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/tossa-de-mar-ava-gardner.html">Tossa de Mar</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

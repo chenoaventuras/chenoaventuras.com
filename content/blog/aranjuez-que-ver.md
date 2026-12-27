@@ -85,6 +85,8 @@ Y para llegar hay una forma de cuento: el **Tren de la Fresa**, un tren históri
 </ol>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/chinchon-castillo-de-noche.html">Chinchón de noche</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Aranjuez</h2></div>

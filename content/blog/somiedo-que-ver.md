@@ -74,6 +74,8 @@ Te cuento qué ver, qué rutas hacer y cómo comportarte en el parque 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Somiedo con cabeza</h2><ul><li><b>Primero</b>: Pasa por el centro de interpretación de Pola de Somiedo.</li><li><b>Rutas</b>: Elige según tu forma física y el tiempo.</li><li><b>Fauna</b>: No se garantiza ver al oso: respeta distancia y silencio.</li><li><b>Cuándo ir</b>: Primavera y otoño suelen ser épocas muy bonitas; confirma el tiempo.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teverga-que-ver.html">Qué ver en Teverga</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

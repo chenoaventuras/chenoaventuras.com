@@ -71,6 +71,8 @@ Te cuento qué ver, en qué orden y cómo combinar con la naturaleza de la sierr
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Alcaraz en un día</h2><ul><li><b>Mañana</b>: Plaza Mayor, Iglesia de la Trinidad y lonjas.</li><li><b>Mediodía</b>: Comida manchega: gazpacho, migas o platos de caza.</li><li><b>Tarde</b>: Castillo, Arco de la Zapatería y calles.</li><li><b>Si tienes más tiempo</b>: Nacimiento del río Mundo y naturaleza de la sierra.</li><li><b>Evita</b>: los días de mucho calor en verano al mediodía.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ayna-que-ver.html">Qué ver en Aýna</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

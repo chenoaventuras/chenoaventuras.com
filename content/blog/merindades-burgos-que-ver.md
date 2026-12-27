@@ -74,6 +74,8 @@ Estos ocho lugares están repartidos por buena parte del norte de la provincia d
 
 Y si sigues por la provincia, no te pierdas [Territorio Artlanza](/blog/territorio-artlanza-burgos.html), un pueblo castellano en miniatura hecho a mano, ni [el nido de cigüeña más famoso de España](/blog/nido-ciguena-mas-famoso-espana.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/parque-natural-valderejo.html">Parque Natural de Valderejo</a>.</p>
+
 <!--faq-->
 
 

@@ -79,6 +79,8 @@ Una escultura de **500 toneladas** frente al mar, un barrio de pescadores sobre 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Gijón en un día</h2><ul><li><b>Mañana</b>: Cimadevilla: Plaza Mayor, Torre del Reloj y calles del barrio.</li><li><b>Mediodía</b>: Comida en una sidrería: cachopo o fabada.</li><li><b>Tarde</b>: Paseo por el Muro y la playa de San Lorenzo.</li><li><b>Atardecer</b>: Elogio del Horizonte, en el cerro de Santa Catalina.</li><li><b>Si tienes más tiempo</b>: Laboral Ciudad de la Cultura.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/acuario-de-gijon.html">Acuario de Gijón</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

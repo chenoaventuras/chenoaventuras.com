@@ -86,6 +86,8 @@ Te cuento qué ver, cómo llegar y qué probar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Luarca en medio día</h2><ul><li><b>Mañana</b>: Puerto y puentes.</li><li><b>Mediodía</b>: Comida de pescado.</li><li><b>Tarde</b>: Subida a la ermita de la Blanca.</li><li><b>Combínalo</b>: con Cudillero.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cabo-busto.html">Cabo Busto</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

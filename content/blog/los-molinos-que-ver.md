@@ -62,6 +62,8 @@ Te cuento qué ver y qué hacer 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/los-molinos-que-ver/sierra.webp" alt="Campos con flores y monte bajo junto a Los Molinos en la Sierra de Guadarrama" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Los molinos y la sierra</h3><p>Por el río Guadarrama quedan restos de los molinos que dan nombre al pueblo, como el de la Cruz o el de los Tres Puentes, y paseos por los campos de la sierra.</p></div></li>
 </ol>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/fresnedillas-apolo-11.html">Fresnedillas de la Oliva</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>De los molinos al veraneo</h2></div>

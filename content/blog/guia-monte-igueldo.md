@@ -198,6 +198,8 @@ Aquí no se paga una pulsera: **cada atracción tiene su propio precio**, casi t
 </div>
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/isla-de-los-faisanes.html">Isla de los Faisanes</a>, <a href="/blog/pasaia-que-ver.html">qué ver en Pasaia</a> y <a href="/blog/hondarribia-que-ver.html">qué ver en Hondarribia</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/rio-misterioso-monte-igueldo.html">Río Misterioso del Monte Igueldo</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta">

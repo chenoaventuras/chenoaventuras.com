@@ -87,6 +87,8 @@ Te cuento qué ver, cómo organizarlo y qué probar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Villaviciosa en un día</h2><ul><li><b>Mañana</b>: Casco histórico y Santa María de la Oliva.</li><li><b>Mediodía</b>: Comida y sidra.</li><li><b>Tarde</b>: Rodiles y la ría.</li><li><b>Combínalo</b>: con Tazones o Valdediós.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/mejores-playas-de-asturias.html">Las mejores playas de Asturias</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

@@ -86,6 +86,8 @@ Te cuento qué ver, en qué orden hacerlo en un día (o en dos) y cómo ahorrar 
 
 <p>⛪ <strong>Imprescindible:</strong> la <a href="/blog/catedral-de-toledo.html">Catedral de Toledo</a>, con precio, horario y quién entra gratis.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/almonacid-de-toledo-castillo.html">Castillo de Almonacid de Toledo</a>, <a href="/blog/piedra-del-rey-moro-toledo.html">La Piedra del Rey Moro</a>, <a href="/blog/barrancas-de-burujon.html">Barrancas de Burujón</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/illan-de-vacas.html">Illán de Vacas</a>.</div>

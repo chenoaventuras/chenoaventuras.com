@@ -81,6 +81,8 @@ Te cuento qué ver, en qué orden y cómo aprovechar la visita 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Sagunto en una mañana</h2><ul><li><b>Mañana</b>: Castillo de Sagunto, plazas y murallas.</li><li><b>Mediodía</b>: Teatro Romano y judería.</li><li><b>Comida</b>: Arroz en el casco antiguo o en el Puerto de Sagunto.</li><li><b>Tarde</b>: Plaza Mayor y museo.</li><li><b>Si tienes más tiempo</b>: Playa del Puerto de Sagunto o vuelta a Valencia.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cuevas-de-san-jose-vall-duixo.html">Cuevas de San José</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

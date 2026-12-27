@@ -132,6 +132,8 @@ He ido zona por zona y aquí te dejo todo lo que he visto y lo que no te puedes 
 </ol>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-juan-de-la-pena.html">San Juan de la Peña</a>, <a href="/blog/castillo-de-loarre.html">Castillo de Loarre</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cuándo ir</span><h2>La mejor época para el Pirineo</h2></div>

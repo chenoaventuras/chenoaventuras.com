@@ -107,6 +107,8 @@ Es **Reserva de la Biosfera** y se recorre fácil en coche. Te dejo los 13 sitio
 </ol>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/playa-de-papagayo.html">Playa de Papagayo</a>, <a href="/blog/los-hervideros-el-golfo.html">Los Hervideros y el Charco de los Clicos</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Lanzarote</h2></div>

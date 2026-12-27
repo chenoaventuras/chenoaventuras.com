@@ -98,6 +98,8 @@ Es **Reserva de la Biosfera** y se recorre de norte a sur en unas dos horas de c
 </ol>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/betancuria-que-ver.html">Qué ver en Betancuria</a>, <a href="/blog/playa-de-cofete.html">Playa de Cofete</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Fuerteventura</h2></div>

@@ -82,6 +82,8 @@ Te cuento qué ver en una escapada 👇
 </ol>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/melilla-ruta-modernista.html">Ruta modernista de Melilla</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Melilla</h2></div>

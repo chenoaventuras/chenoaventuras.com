@@ -94,6 +94,8 @@ Es **Reserva de la Biosfera** y uno de los mejores sitios de Europa para bucear.
 </ol>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/la-restinga-el-hierro.html">La Restinga</a>, <a href="/blog/faro-de-orchilla-el-hierro.html">Faro de Orchilla</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a El Hierro</h2></div>

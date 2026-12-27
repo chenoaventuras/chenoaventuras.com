@@ -129,6 +129,8 @@ Te cuento qué ver, la historia del gran incendio que cambió la ciudad, sus pla
 <div class="guide__head"><span class="eyebrow">Ruta</span><h2>Santander y alrededores en 4 días</h2></div>
 <div class="guide__howto"><p><strong>Día 1:</strong> Santander: la Magdalena, el Sardinero, el Centro Botín, rabas en el Barrio Pesquero y atardecer en Cabo Mayor.</p><p><strong>Día 2:</strong> el <a href="/blog/parque-de-cabarceno.html">Parque de Cabárceno</a> todo el día y, de vuelta, <a href="/blog/lierganes-hombre-pez.html">Liérganes</a>.</p><p><strong>Día 3:</strong> las <a href="/blog/cuevas-de-puente-viesgo.html">cuevas de Puente Viesgo</a> por la mañana, <a href="/blog/santillana-del-mar-que-ver.html">Santillana del Mar</a> y <a href="/blog/cueva-de-altamira-neocueva.html">Altamira</a> por la tarde, y atardecer en la <a href="/blog/costa-quebrada-urros-de-liencres.html">Costa Quebrada</a>.</p><p><strong>Día 4:</strong> Santoña, con el <a href="/blog/faro-del-caballo-santona.html">Faro del Caballo</a> y sus anchoas.</p><p>Tienes todo esto en la guía gratis <strong>Santander y alrededores</strong> en PDF. Si vas a recorrer toda la región, descarga la <a href="/blog/guia-cantabria.html">Guía Cantabria completa</a>.</p></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cantabria-en-5-dias.html">Cantabria en 5 días</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Santander</h2></div>
