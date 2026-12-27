@@ -90,6 +90,8 @@ Te cuento las fechas, lo nuevo de 2026 y qué ver en la ciudad 👇
 <li><span>Cabalgata de Reyes</span><b>5 de enero</b></li>
 </ul></div>
 
+<p>📅 Y en primavera, la <a href="/blog/semana-santa-palencia-2027.html">Semana Santa de Palencia 2027</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Palencia</h2><ul><li><b>Mañana</b>: Catedral y cripta de San Antolín.</li><li><b>17:00</b>: Mercado Navideño de la Plaza Mayor.</li><li><b>Tarde</b>: Bosque Mágico (del 19 de diciembre) o Navipalencia con niños.</li><li><b>Para cenar</b>: Lechazo y cordero. Más en mi guía de <a href="/blog/palencia-que-ver.html">qué ver en Palencia</a>.</li></ul></div>
