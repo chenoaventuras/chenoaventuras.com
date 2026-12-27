@@ -3,7 +3,7 @@
   "private": true,
   "description": "Sitio estático de Chenoaventuras. El blog se compila de content/blog/*.md a HTML estático.",
   "scripts": {
-    "build": "node scripts/build-blog.mjs"
+    "build": "node scripts/build-blog.mjs && node scripts/build-en.mjs"
   },
   "dependencies": {
     "gray-matter": "4.0.3",
