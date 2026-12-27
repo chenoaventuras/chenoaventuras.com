@@ -92,6 +92,8 @@ En 2027 la Semana Santa cae pronto: del **21 al 28 de marzo**. Aquí tienes las 
 
 <p>Y la <a href="/blog/semana-santa-salamanca-2027.html">Semana Santa de Salamanca 2027</a> pasa por la Plaza Mayor.</p>
 
+<p>Y en Jaén, la <a href="/blog/semana-santa-ubeda-2027.html">Semana Santa de Úbeda 2027</a>, entre palacios renacentistas.</p>
+
 <p>Y en Galicia, la <a href="/blog/semana-santa-ferrol-2027.html">Semana Santa de Ferrol 2027</a>, Interés Turístico Internacional.</p>
 
 <p>Y en Astorga, la <a href="/blog/semana-santa-astorga-2027.html">Semana Santa de Astorga 2027</a>, con el Desenclavo en la Plaza Mayor.</p>
