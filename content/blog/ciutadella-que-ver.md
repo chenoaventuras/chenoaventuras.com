@@ -90,6 +90,8 @@ Además, es la mejor base para las calas del sur más famosas de Menorca y la ci
 <div class="guide__howto"><h3>🚌 Cómo llegar a Macarella en verano</h3><p>En temporada alta, el acceso en coche a <strong>Macarella</strong> está restringido y lo normal es ir en el <strong>autobús</strong> que sale de Ciutadella. Otra opción preciosa es caminar desde <strong>Cala Galdana</strong> por el <strong>Camí de Cavalls</strong> (unos 40 minutos). En <strong>Turqueta</strong> hay aparcamiento con aforo que se llena pronto: si ves el cartel de completo, no insistas. Fuera del verano, el acceso es mucho más fácil. Las normas cambian cada año: consúltalas en la web del Consell de Menorca o del ayuntamiento.</p></div>
 <p>Te cuento más calas y planes en <a href="/blog/menorca-calas.html">qué ver en Menorca</a>.</p>
 
+<p>Si vas a finales de junio, no te pierdas las <a href="/blog/sant-joan-ciutadella-2027.html">fiestas de Sant Joan de Ciutadella 2027</a>, con los caballos y el jaleo.</p>
+
 <div class="guide__head"><span class="eyebrow">Comer</span><h2>Qué comer en Ciutadella</h2></div>
 <p>La estrella es la <strong>caldereta de langosta</strong> (cara, pero es la de verdad), aunque también hay calderetas de pescado y marisco más asequibles. Prueba el <strong>oliaigua</strong>, una sopa humilde de aceite, agua, tomate y pan; el <strong>queso Mahón-Menorca</strong>; la <strong>sobrasada</strong> y la <strong>carn i xulla</strong>; y de dulce, <strong>ensaimadas</strong>, <strong>pastissets</strong> y <strong>formatjades</strong>. Y para beber, la ginebra de Menorca, herencia de los británicos.</p>
 
