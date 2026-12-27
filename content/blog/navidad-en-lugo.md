@@ -71,6 +71,8 @@ Te cuento qué hay, fechas y cómo combinarlo con la muralla 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/lugo-que-ver/ponte-romana.webp" alt="Puente romano de Lugo sobre el Miño" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Puente romano</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Paseo</span></p><p>El puente sobre el Miño es el mejor sitio para ver la muralla desde fuera y un buen final para el paseo.</p></div></li>
 </ol>
 
+<p>📅 Y en octubre, las <a href="/blog/fiestas-san-froilan-lugo-2027.html">Fiestas de San Froilán 2027</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Lugo</h2><ul><li><b>Mañana</b>: Muralla y catedral.</li><li><b>17:00</b>: Mercado de Nadal de la Praza Maior.</li><li><b>18:30</b>: Las luces se encienden: paseo por el casco histórico.</li><li><b>Para cenar</b>: Tapas y pulpo á feira. Más en mi guía de <a href="/blog/lugo-que-ver.html">qué ver en Lugo</a>.</li></ul></div>
