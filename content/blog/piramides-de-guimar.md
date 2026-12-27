@@ -41,6 +41,8 @@ actividades:
     u: "https://www.civitatis.com/es/guimar/entrada-piramides-guimar/"
   - t: "Excursión a Candelaria, La Orotava, Garachico y Masca"
     u: "https://www.civitatis.com/es/costa-adeje/tour-tenerife/"
+  - t: "Tour de los misterios y leyendas del Barranco de Badajoz"
+    u: "https://www.civitatis.com/es/guimar/tour-misterios-leyendas-barranco-badajoz/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

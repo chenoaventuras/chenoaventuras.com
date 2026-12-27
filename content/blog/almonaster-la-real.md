@@ -17,6 +17,10 @@ wide: true
 actividades:
   - t: "Excursión a la Sierra de Aracena desde Sevilla"
     u: "https://www.civitatis.com/es/sevilla/excursion-sierra-aracena/"
+  - t: "Visita guiada por Aracena y su castillo"
+    u: "https://www.civitatis.com/es/aracena/visita-guiada-aracena-castillo/"
+  - t: "Ruta del jamón ibérico por la Sierra de Aracena"
+    u: "https://www.civitatis.com/es/aracena/ruta-jamon-iberico/"
 actividadesTitulo: 'Actividades en la Sierra de Aracena'
 faqTitulo: "Dudas sobre Almonaster la Real"
 faq:

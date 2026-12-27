@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/gandia/entrada-palacio-ducal-borgia/"
   - t: "Visita guiada por Gandía"
     u: "https://www.civitatis.com/es/gandia/visita-guiada-gandia/"
+  - t: "Entrada al Museo Fallero de Gandía"
+    u: "https://www.civitatis.com/es/gandia/entrada-museo-fallero-gandia/"
 actividadesTitulo: 'Actividades en Gandía'
 faqTitulo: "Dudas sobre la playa de Daimús"
 faq:

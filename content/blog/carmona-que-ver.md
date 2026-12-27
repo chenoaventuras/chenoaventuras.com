@@ -33,6 +33,12 @@ faq:
 actividades:
   - t: "Excursión a Carmona desde Sevilla"
     u: "https://www.civitatis.com/es/sevilla/excursion-carmona/"
+  - t: "Free tour por Carmona"
+    u: "https://www.civitatis.com/es/carmona/free-tour-carmona/"
+  - t: "Visita guiada por el Conjunto Arqueológico de Carmona"
+    u: "https://www.civitatis.com/es/carmona/visita-guiada-conjunto-arqueologico-carmona/"
+  - t: "Espectáculo ecuestre en Carmona"
+    u: "https://www.civitatis.com/es/carmona/espectaculo-ecuestre-carmona/"
 guia: /assets/guias/guia-sevilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Sevilla en PDF'
 ---

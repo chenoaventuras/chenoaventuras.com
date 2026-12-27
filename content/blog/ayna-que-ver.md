@@ -17,6 +17,8 @@ wide: true
 actividades:
   - t: "Visita guiada por Albacete"
     u: "https://www.civitatis.com/es/albacete/visita-guiada-albacete/"
+  - t: "Free tour por Albacete"
+    u: "https://www.civitatis.com/es/albacete/free-tour-albacete/"
 actividadesTitulo: 'Actividades en Albacete'
 faqTitulo: "Dudas sobre Aýna"
 faq:

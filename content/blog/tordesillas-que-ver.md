@@ -16,6 +16,10 @@ wide: true
 actividades:
   - t: "Tour de Juana la Loca por Tordesillas"
     u: "https://www.civitatis.com/es/tordesillas/tour-juana-loca-tordesillas/"
+  - t: "Visita guiada por Tordesillas"
+    u: "https://www.civitatis.com/es/tordesillas/visita-guiada-tordesillas/"
+  - t: "Visita a la bodega Muelas"
+    u: "https://www.civitatis.com/es/tordesillas/visita-bodega-muelas/"
 actividadesTitulo: 'Actividades en Tordesillas'
 faqTitulo: "Dudas sobre Tordesillas"
 faq:

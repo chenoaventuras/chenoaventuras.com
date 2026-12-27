@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
   - t: "Llanes, Ribadesella y Tazones + Mirador del Fitu"
     u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
+  - t: "Excursión a los lagos de Covadonga y Cangas de Onís"
+    u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
+  - t: "Tour en paddle surf por la costa de Llanes"
+    u: "https://www.civitatis.com/es/llanes/tour-paddle-surf-llanes/"
 faqTitulo: "Dudas sobre Colombres"
 faq:
   - q: "¿Qué ver en Colombres?"

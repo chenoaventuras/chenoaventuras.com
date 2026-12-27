@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/malaga/free-tour-malaga/"
   - t: "Excursión a Nerja y Frigiliana desde Málaga"
     u: "https://www.civitatis.com/es/malaga/tour-frigiliana-cuevas-nerja/"
+  - t: "Entradas a la Villa Romana de Antiopa (Rincón de la Victoria)"
+    u: "https://www.civitatis.com/es/rincon-de-la-victoria/entrada-villa-antiopa/"
+  - t: "Excursión a Nerja, Frigiliana y El Acebuchal"
+    u: "https://www.civitatis.com/es/malaga/excursion-nerja-frigiliana-acebuchal/"
 actividadesTitulo: 'Entradas y planes cerca'
 faqTitulo: "Dudas sobre la Cueva del Tesoro"
 faq:
