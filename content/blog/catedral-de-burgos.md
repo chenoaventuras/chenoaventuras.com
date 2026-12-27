@@ -73,6 +73,8 @@ Te cuento cuánto cuesta, cuándo no pagar, el horario y qué no te puedes perde
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/catedral-de-burgos/vista-ciudad.webp" alt="Las agujas de la Catedral de Burgos sobre los tejados de la ciudad" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Las agujas por fuera</h3><p>Da la vuelta entera: la fachada de Santa María con sus dos torres, la puerta del Sarmental y la vista desde el <strong>mirador del Castillo</strong>, con las agujas sobre los tejados.</p></div></li>
 </ol>
 
+<p>📅 En marzo, la <a href="/blog/semana-santa-burgos-2027.html">Semana Santa de Burgos 2027</a> sale de la Catedral.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">De noche</span><h2>Stella, la visita nocturna</h2></div>

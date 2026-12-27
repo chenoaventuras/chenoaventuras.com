@@ -83,6 +83,8 @@ Te cuento el programa del encendido y todo lo que hay hasta Reyes 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Burgos</h2><ul><li><b>18:00</b>: paseo por el Espolón (hay corales hasta el 23).</li><li><b>19:00</b>: los ángeles del puente de Santa María.</li><li><b>19:30</b>: la Catedral iluminada y, desde el 19, sus flores gigantes.</li><li><b>Para cenar</b>: morcilla y tapas por la calle de la Sombrerería y San Lorenzo. De día, la <a href="/blog/catedral-de-burgos.html">Catedral de Burgos</a> por dentro.</li></ul></div>
 
 
+<p>📅 Y en primavera, la <a href="/blog/semana-santa-burgos-2027.html">Semana Santa de Burgos 2027</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->
