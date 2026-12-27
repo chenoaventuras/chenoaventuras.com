@@ -90,7 +90,7 @@ Te cuento qué ver, en qué orden hacerlo en un día (o en dos) y cómo ahorrar 
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/illan-de-vacas.html">Illán de Vacas</a>.</div>
 
-<p>Si vas a finales de mayo, mira el <a href="/blog/corpus-christi-toledo-2027.html">Corpus Christi de Toledo 2027</a>.</p>
+<p>Si vas en marzo, mira la <a href="/blog/semana-santa-toledo-2027.html">Semana Santa de Toledo 2027</a>. Y si vas a finales de mayo, el <a href="/blog/corpus-christi-toledo-2027.html">Corpus Christi de Toledo 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
