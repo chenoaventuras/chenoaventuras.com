@@ -97,6 +97,8 @@ Te cuento qué ver en Ávila, cómo subir a la muralla (y cuándo es gratis), el
 <div class="guide__head"><span class="eyebrow">Cerca</span><h2>Qué ver cerca de Ávila</h2></div>
 <p>A una hora tienes la <strong>sierra de Gredos</strong>, con el circo y la laguna Grande: te lo cuento en <a href="/blog/sierra-de-gredos.html">este post de Gredos</a>, y en verano no te pierdas el <a href="/blog/charco-verde-tobogan-rio-pelayo.html">tobogán natural del río Pelayo</a>. En el valle del Alberche, en El Tiemblo, tienes los <a href="/blog/toros-de-guisando.html">Toros de Guisando</a>, cuatro verracos de granito de época vetona que se ven gratis. Y si haces ruta por Castilla, combina Ávila con <a href="/blog/acueducto-de-segovia.html">Segovia</a>.</p>
 
+<p>📅 Si vas en marzo, no te pierdas la <a href="/blog/semana-santa-avila-2027.html">Semana Santa de Ávila 2027</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube por la mañana</b>: menos gente que en la franja gratis del martes.</li><li><b>Atardecer en los Cuatro Postes</b>: es la foto de Ávila.</li><li><b>Abrígate</b>: Ávila es fría incluso en primavera; en invierno, mucho.</li><li><b>No te vayas sin yemas</b>: cómpralas en una pastelería tradicional.</li><li><b>Duerme intramuros</b>: de noche la ciudad es otra.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
