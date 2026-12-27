@@ -59,6 +59,8 @@ Aquí tienes todos los sitios agrupados por zonas, y la **guía completa en PDF*
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Huesca en 4 días</h2><ul><li><b>Día 1</b>: Alquézar y sus pasarelas, y el Castillo de Loarre.</li><li><b>Día 2</b>: Ordesa: la ruta a la Cola de Caballo.</li><li><b>Día 3</b>: Aínsa y el valle de Tena: pasarelas de Panticosa.</li><li><b>Día 4</b>: Canfranc y San Juan de la Peña.</li></ul></div>
 
+<p>📅 En agosto, las <a href="/blog/fiestas-san-lorenzo-huesca-2027.html">Fiestas de San Lorenzo 2027</a>, Interés Turístico Nacional.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
