@@ -69,6 +69,8 @@ Aquí tienes las **fechas del Carnaval 2027** de los siete que más merecen el v
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnavales-espana-2027/aguilas.webp" alt="Carroza iluminada de noche en el Carnaval de Águilas" loading="lazy" decoding="async" /><span class="gcard__n">07</span></div><div class="gcard__body"><h3>Águilas (Murcia) · 30 ene-20 feb</h3><p>Interés Turístico Internacional y uno de los más vistosos del Mediterráneo: desfiles nocturnos con trajes de plumas y carrozas junto al mar. Fechas según el portal de turismo de la Región de Murcia. <em>Tu plan si quieres carnaval con playa al lado.</em> <a href="/blog/carnaval-de-aguilas-2027.html">Carnaval de Águilas 2027 →</a></p></div></li>
 </ol>
 
+<p>Cerca de Barcelona, el <a href="/blog/carnaval-de-sitges-2027.html">Carnaval de Sitges 2027</a> (4-10 de febrero) llena el paseo marítimo de comparsas con trajes de plumas.</p>
+
 <p>Si buscas algo más salvaje y tradicional, mira el <a href="/blog/entroido-ourense-2027.html"><strong>Entroido de Ourense</strong> (Laza, Xinzo y Verín)</a>: peliqueiros, cigarróns y la famosa farrapada.</p>
 
 <div class="guide__legend"><h3>🎭 ¿Cuál elegir?</h3><p><strong>Para reír:</strong> Cádiz. <strong>Para bailar toda la noche:</strong> Tenerife o Las Palmas. <strong>Para algo único:</strong> Los Indianos. <strong>Para una fiesta tradicional en un pueblo con historia:</strong> Ciudad Rodrigo. Y si puedes encadenar dos, en 2027 se puede: Cádiz o Las Palmas a principios de febrero y Tenerife a final de mes.</p></div>
