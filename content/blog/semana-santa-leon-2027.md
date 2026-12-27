@@ -87,6 +87,8 @@ En **2027**, la Semana Santa va del **19 al 28 de marzo** (de Viernes de Dolores
 
 <p>Mira también la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a> y, si quieres comparar, la de <a href="/blog/semana-santa-zamora-2027.html">Zamora</a> o la de <a href="/blog/semana-santa-valladolid-2027.html">Valladolid</a>.</p>
 
+<p>A unos 50 km, la <a href="/blog/semana-santa-astorga-2027.html">Semana Santa de Astorga 2027</a> tiene el Desenclavo en la Plaza Mayor.</p>
+
 <!--actividades-->
 
 <!--faq-->

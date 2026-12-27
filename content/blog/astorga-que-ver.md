@@ -85,6 +85,8 @@ Te cuento qué ver, qué comer (spoiler: el cocido se come al revés) y qué pue
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Fiestas de Astorga</h2></div>
 <div class="guide__legend"><h3>✝️ Semana Santa</h3><p>Declarada de <strong>Interés Turístico Nacional</strong>. Salen ocho cofradías con unos 40 pasos. No te pierdas el <strong>Viernes Santo</strong>, con la procesión del Encuentro y la tradicional carrera de San Juanín, y el Desenclavo en la Plaza Mayor.</p></div><div class="guide__legend"><h3>🏛️ Astures y Romanos</h3><p>A <strong>finales de julio</strong>, la ciudad recuerda su pasado más antiguo: campamento romano, poblado astur, mercado y hasta <strong>circo romano</strong>. Es de <strong>Interés Turístico Regional</strong> desde 2011.</p></div><div class="guide__legend"><h3>📅 Santa Marta</h3><p>Las fiestas patronales, a <strong>finales de agosto</strong>, con teatro de calle (certamen Ars Via) y conciertos.</p></div>
 
+<p>📅 En marzo, la <a href="/blog/semana-santa-astorga-2027.html">Semana Santa de Astorga 2027</a>, Interés Turístico Nacional.</p>
+
 <!--actividades-->
 
 <!--cerca-->
