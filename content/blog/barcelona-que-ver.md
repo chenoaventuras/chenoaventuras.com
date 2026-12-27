@@ -92,7 +92,7 @@ Una basílica de **Gaudí** que lleva en obras desde 1882, un casco gótico de c
 
 <p>Si vas en abril, mira <a href="/blog/sant-jordi-barcelona-2027.html">Sant Jordi 2027 en Barcelona</a>. Si vas en septiembre, mira <a href="/blog/la-merce-barcelona-2027.html">La Mercè 2027</a>, con correfoc y piromusical.</p>
 
-<p>📅 A 40 minutos en tren: el <a href="/blog/carnaval-de-sitges-2027.html">Carnaval de Sitges 2027</a>, en febrero.</p>
+<p>📅 A menos de una hora en tren: el <a href="/blog/carnaval-de-sitges-2027.html">Carnaval de Sitges 2027</a>, en febrero.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
