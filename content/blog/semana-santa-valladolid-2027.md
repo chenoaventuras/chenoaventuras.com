@@ -87,6 +87,8 @@ En **2027** va del **domingo 21 al domingo 28 de marzo**, con la gran **Procesi�
 
 <p>Para ver más ciudades, mira la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a>, <a href="/blog/donde-ir-semana-santa-2027.html">dónde ir en Semana Santa</a>, <a href="/blog/semana-santa-sevilla-2027.html">Sevilla</a> o <a href="/blog/semana-santa-malaga-2027.html">Málaga</a>, y <a href="/blog/puentes-y-festivos-2027.html">los puentes de 2027</a>.</p>
 
+<p>A unos 40 km, la <a href="/blog/semana-santa-medina-de-rioseco-2027.html">Semana Santa de Medina de Rioseco 2027</a> tiene pasos del siglo XVII y su Desfile de Gremios.</p>
+
 <!--actividades-->
 
 <!--faq-->

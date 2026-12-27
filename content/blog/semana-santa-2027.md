@@ -92,6 +92,8 @@ En 2027 la Semana Santa cae pronto: del **21 al 28 de marzo**. Aquí tienes las 
 
 <p>Y la <a href="/blog/semana-santa-salamanca-2027.html">Semana Santa de Salamanca 2027</a> pasa por la Plaza Mayor.</p>
 
+<p>Y en Medina de Rioseco, la <a href="/blog/semana-santa-medina-de-rioseco-2027.html">Semana Santa de Medina de Rioseco 2027</a>, Interés Turístico Internacional.</p>
+
 <p>Y en Palencia, la <a href="/blog/semana-santa-palencia-2027.html">Semana Santa de Palencia 2027</a> desfila con las nueve cofradías juntas.</p>
 
 <p>Y en Burgos, la <a href="/blog/semana-santa-burgos-2027.html">Semana Santa de Burgos 2027</a> sale de la Catedral.</p>
