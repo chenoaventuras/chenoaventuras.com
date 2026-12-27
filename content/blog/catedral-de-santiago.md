@@ -67,6 +67,8 @@ Te cuento el horario, qué se paga, el botafumeiro y los cambios por obras de es
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/catedral-de-santiago/praterias.webp" alt="Portada románica de Platerías de la Catedral de Santiago" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La puerta de Platerías</h3><p>La portada románica por la que se entra hoy a la catedral, en la plaza del mismo nombre.</p></div></li>
 </ol>
 
+<p>📅 2027 es Año Santo: mira la guía del <a href="/blog/ano-santo-xacobeo-2027.html">Año Santo Xacobeo 2027</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Misas</span><h2>La misa del peregrino y el botafumeiro</h2></div>
