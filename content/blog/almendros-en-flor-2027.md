@@ -13,16 +13,6 @@ cover: /assets/img/blog/tejeda-que-ver/portada.webp
 tags:
   - Spots
 wide: true
-actividadesTitulo: 'Para ver almendros con guía o combinar el viaje'
-actividades:
-  - t: "Excursión a Teror, el Roque Nublo y la caldera de Bandama"
-    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-teror-roque-nublo-bandama/"
-  - t: "Tour de Gran Canaria al completo"
-    u: "https://www.civitatis.com/es/tejeda/tour-gran-canaria/"
-  - t: "Free tour por Guadalest"
-    u: "https://www.civitatis.com/es/guadalest/free-tour-guadalest/"
-  - t: "Excursión a Guadalest, Altea y Fuentes del Algar"
-    u: "https://www.civitatis.com/es/benidorm/excursion-guadalest-altea/"
 faqTitulo: "Dudas sobre los almendros en flor"
 faq:
   - q: "¿Cuándo florecen los almendros en España?"
@@ -37,8 +27,6 @@ faq:
     a: "Pocas semanas, y cambia cada año según el frío y el viento. Si quieres verla en su mejor momento, vigila la previsión y las noticias locales los días previos."
   - q: "¿Dónde ver almendros en flor en Mallorca?"
     a: "En el interior de la isla, sobre todo en el llano central, entre finales de enero y febrero. La fecha depende de cada invierno."
-  - q: "¿Cuánto dura la floración del almendro?"
-    a: "Pocas semanas en cada zona. Por eso conviene mirar el estado de la floración unos días antes de ir."
 actividadesTitulo: 'Excursiones cerca de los almendros'
 actividades:
   - t: "Excursión por las cumbres de Gran Canaria"
@@ -47,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/guadalest/free-tour-guadalest/"
   - t: "Excursión a Guadalest, Altea y Fuentes del Algar desde Benidorm"
     u: "https://www.civitatis.com/es/benidorm/excursion-guadalest-altea/"
+  - t: "Excursión a Teror, el Roque Nublo y la caldera de Bandama"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-teror-roque-nublo-bandama/"
 ---
 Entre finales de enero y marzo, los campos se llenan de **flores blancas y rosadas**: es la **floración de los almendros**, un plan perfecto para una escapada de invierno. Te cuento dónde verlos en 2027 y cuándo ir 👇
 
