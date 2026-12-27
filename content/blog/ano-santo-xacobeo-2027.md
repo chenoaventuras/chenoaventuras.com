@@ -1,0 +1,92 @@
+---
+title: 'Año Santo Xacobeo 2027: qué es, cuándo empieza y cómo ganar el jubileo'
+seoTitle: 'Año Santo Xacobeo 2027: fechas, jubileo y Camino'
+seoDescription: 'Año Santo Compostelano 2027: apertura de la Puerta Santa, qué es el jubileo, cómo ganar la indulgencia, la Compostela y qué Caminos hacer. Guía con datos de la Catedral de Santiago.'
+date: 2026-12-28T23:00:00.000Z
+lugar: 'Santiago de Compostela'
+provincia: 'A Coruña'
+lat: 42.8805
+lng: -8.5446
+evento: true
+eventoInfo:
+  nombre: 'Año Santo Compostelano 2027'
+  inicio: '2027-01-01T00:00:00+01:00'
+  fin: '2027-12-31T23:59:00+01:00'
+  lugar: 'Catedral de Santiago de Compostela'
+  localidad: 'Santiago de Compostela'
+  cp: '15704'
+  region: 'Galicia'
+  organizador: 'Catedral de Santiago de Compostela'
+  web: 'https://catedraldesantiago.es/'
+  precioMin: 0
+excerpt: 'El Año Santo Compostelano 2027 llega porque el 25 de julio cae en domingo. Qué es el jubileo, cuándo se abre la Puerta Santa, cómo ganar la indulgencia y qué Caminos puedes hacer.'
+cover: /assets/img/blog/ano-santo-xacobeo-2027/portada.webp
+tags:
+  - Actividades
+  - Galicia
+wide: true
+actividadesTitulo: 'Para aprovechar el viaje a Santiago'
+actividades:
+  - t: "Free tour por Santiago de Compostela"
+    u: "https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-santiago-compostela/"
+  - t: "Visita guiada por la Catedral de Santiago"
+    u: "https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-museo-catedral-santiago/"
+  - t: "Audioguía de la catedral de Santiago"
+    u: "https://www.civitatis.com/es/santiago-de-compostela/audioguia-catedral-santiago/"
+  - t: "Excursión a Finisterre, Muxía y Costa da Morte"
+    u: "https://www.civitatis.com/es/santiago-de-compostela/excursion-finisterre-costa-morte/"
+faqTitulo: "Dudas sobre el Año Santo 2027"
+faq:
+  - q: "¿Por qué 2027 es Año Santo?"
+    a: "Porque el 25 de julio, día de Santiago, cae en domingo. Según la Catedral de Santiago, la periodicidad de los años santos es de 11, 6, 5 y 6 años."
+  - q: "¿Cuál es el lema del Año Santo 2027?"
+    a: "«Al ver la estrella se llenaron de inmensa alegría» (Mateo), presentado por la Archidiócesis el 24 de septiembre de 2026."
+  - q: "¿Cómo se gana el jubileo?"
+    a: "Según la Catedral: visitar la tumba del Apóstol y rezar, confesarse (hasta 15 días antes o después), comulgar y rezar por las intenciones del Papa, por ejemplo un Padrenuestro y un Credo. La indulgencia plenaria se puede obtener una vez al día y es aplicable a difuntos."
+  - q: "¿Hace falta caminar para ganar el jubileo?"
+    a: "No. La Catedral explica que el jubileo se puede ganar viajando por cualquier medio y que la Compostela y el jubileo son independientes."
+  - q: "¿Dónde se pide la Compostela?"
+    a: "En la Oficina del Peregrino, en la Rúa Carretas, 33, de Santiago, donde también se sella la credencial."
+  - q: "¿Qué Caminos hay?"
+    a: "La Catedral cita siete: Francés, Norte, Primitivo, Inglés, Portugués, Portugués de la Costa y Vía de la Plata."
+---
+Cuando el <strong>25 de julio</strong>, día de Santiago, cae en <strong>domingo</strong>, se celebra el <strong>Año Santo Compostelano</strong> (también llamado Xacobeo o Año Jubilar). En 2027 se cumple esa condición, así que Santiago de Compostela y los Caminos vivirán un año de gran afluencia de peregrinos. El año santo arranca con la apertura de la <strong>Puerta Santa</strong> de la Catedral, que según el calendario habitual se hace a finales de diciembre.
+
+Te cuento qué significa, cómo ganar el jubileo y cómo organizar el viaje 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Año Santo 2027</strong> es el año jubilar compostelano. Para ganar el jubileo, según la Catedral, hay que visitar la tumba del Apóstol, rezar, confesarse (hasta 15 días antes o después) y comulgar. <em>La Compostela es independiente del jubileo: se pide en la Oficina del Peregrino.</em></div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>🚪</b><span>Puerta Santa</span></div><div><b>⭐</b><span>Lema: la estrella</span></div><div><b>🥾</b><span>7 Caminos</span></div><div><b>📜</b><span>Compostela</span></div><div><b>⛪</b><span>Catedral de Santiago</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
+<ol class="guide__grid guide__grid--cuenca">
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ano-santo-xacobeo-2027/portada.webp" alt="Puerta Santa de la Catedral de Santiago de Compostela" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La Puerta Santa</h3><p>La ceremonia de apertura marca el inicio del Año Santo. La Catedral ha anunciado que el jobel sonará desde la plaza de la Quintana antes del rito, seguido de una misa solemne en el interior.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ano-santo-xacobeo-2027/portico.webp" alt="Pórtico de la Gloria de la Catedral de Santiago" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El Pórtico de la Gloria</h3><p>Una de las joyas del románico, a la entrada de la Catedral. Conviene reservar visita en un año de mucha afluencia.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ano-santo-xacobeo-2027/botafumeiro.webp" alt="El botafumeiro de la Catedral de Santiago" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El botafumeiro</h3><p>El incensario gigante es uno de los momentos más esperados. Mira en la web de la Catedral cuándo vuela.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ano-santo-xacobeo-2027/obradoiro.webp" alt="Plaza del Obradoiro en Santiago de Compostela" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La plaza del Obradoiro</h3><p>Es el final simbólico de todos los Caminos, junto a la fachada principal de la Catedral.</p></div></li>
+</ol>
+
+<div class="guide__head"><span class="eyebrow">El jubileo</span><h2>Cómo se gana, según la Catedral</h2></div>
+<ul>
+<li><b>Visitar la tumba del Apóstol</b> y rezar.</li>
+<li><b>Confesarse</b>, que puede hacerse hasta 15 días antes o después.</li>
+<li><b>Comulgar</b> y rezar por las intenciones del Papa, por ejemplo un Padrenuestro y un Credo.</li>
+<li>La indulgencia plenaria se puede obtener <b>una vez al día</b> y es aplicable a los difuntos.</li>
+<li>El jubileo se puede ganar <b>por cualquier medio de viaje</b>: no hace falta ir andando.</li>
+</ul>
+
+<div class="guide__head"><span class="eyebrow">Los Caminos</span><h2>Siete rutas a Santiago</h2></div>
+<p>La Catedral cita siete Caminos: el <strong>Francés</strong>, el <strong>Norte</strong>, el <strong>Primitivo</strong>, el <strong>Inglés</strong>, el <strong>Portugués</strong>, el <strong>Portugués de la Costa</strong> y la <strong>Vía de la Plata</strong>. La credencial se sella durante el recorrido y la <strong>Compostela</strong> se pide en la <strong>Oficina del Peregrino</strong> (Rúa Carretas, 33). Consulta en la Oficina del Peregrino los kilómetros mínimos exigidos.</p>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva alojamiento con meses de antelación</b>, sobre todo en julio y agosto (el 25 de julio es el día grande).</li><li><b>Reserva las visitas</b> a las cubiertas y al Pórtico de la Gloria.</li><li><b>Prepara la credencial</b> antes de empezar el Camino.</li><li><b>Combina con la ciudad</b>: <a href="/blog/santiago-de-compostela-que-ver.html">qué ver en Santiago</a> y la <a href="/blog/catedral-de-santiago.html">Catedral de Santiago</a>.</li></ul></div>
+
+<p>Si quieres seguir con otras citas de 2027, mira la guía de <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a> y la <a href="/blog/romeria-del-rocio-2027.html">Romería del Rocío 2027</a>.</p>
+
+<!--actividades-->
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Datos de la web oficial de la Catedral de Santiago (consultada el 27 de diciembre de 2026). Los detalles de la ceremonia de apertura pueden cambiar: confírmalos en la web de la Catedral. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:2026._Porta_Santa_exterior._Catedral_de_Santiago_de_Compostela._Galiza-2.jpg" target="_blank" rel="noopener">Luis Miguel Bugallo Sánchez</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Pantocrator_del_p%C3%B3rtico_de_la_Gloria_en_Santiago_de_Compostela.jpg" target="_blank" rel="noopener">pedronchi</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Santiago_Catedral_Botafumeiro.jpg" target="_blank" rel="noopener">Luis Miguel Bugallo Sánchez</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Praza_do_Obradorio.jpg" target="_blank" rel="noopener">slideshow bob</a> (CC BY-SA 2.0).</p>

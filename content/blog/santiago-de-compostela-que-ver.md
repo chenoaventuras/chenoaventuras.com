@@ -93,6 +93,7 @@ Te cuento qué ver en la catedral (y qué se paga), cuándo puedes ver volar el 
 
 <div class="guide__head"><span class="eyebrow">Año Santo</span><h2>El Año Santo 2027</h2></div>
 <p>Cuando el 25 de julio, día de Santiago, cae en domingo, se celebra <strong>Año Santo Compostelano</strong>. El próximo es <strong>2027</strong>: se abrirá la Puerta Santa la noche del 31 de diciembre de 2026 y se esperan cifras récord de peregrinos. Si piensas ir, reserva alojamiento con mucha antelación.</p>
+<p>Más detalles en la guía del <a href="/blog/ano-santo-xacobeo-2027.html">Año Santo Xacobeo 2027</a>: jubileo, Puerta Santa y Caminos.</p>
 
 <div class="guide__head"><span class="eyebrow">Comer</span><h2>Qué comer en Santiago</h2></div>
 <p>El <strong>pulpo á feira</strong>, la <strong>empanada</strong>, los <strong>pimientos de Padrón</strong> (unos pican y otros no), el <strong>queso de tetilla</strong>, el <strong>caldo gallego</strong> y el <strong>marisco</strong>. De postre, la <strong>tarta de Santiago</strong>, de almendra, con la cruz del apóstol dibujada en azúcar. Para beber, <strong>albariño</strong>, <strong>Ribeiro</strong> o un <strong>licor café</strong>.</p>
