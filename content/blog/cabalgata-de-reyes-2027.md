@@ -13,6 +13,16 @@ tags:
   - Actividades
 wide: true
 updated: 2026-12-10
+actividadesTitulo: 'Planes en estas fechas en las grandes ciudades'
+actividades:
+  - t: "Tour de Navidad por Madrid"
+    u: "https://www.civitatis.com/es/madrid/tour-navidad-madrid/"
+  - t: "Tour de Navidad por Barcelona"
+    u: "https://www.civitatis.com/es/barcelona/tour-navidad-barcelona/"
+  - t: "Autobús de Navidad en Barcelona"
+    u: "https://www.civitatis.com/es/barcelona/autobus-navidad-barcelona/"
+  - t: "Barco de Navidad en Valencia"
+    u: "https://www.civitatis.com/es/valencia/barco-navidad-valencia/"
 faqTitulo: "Dudas sobre la Cabalgata de Reyes"
 faq:
   - q: "¿Qué día es la Cabalgata de Reyes 2027?"
@@ -44,6 +54,8 @@ La **Cabalgata de los Reyes Magos** es el gran plan del **5 de enero de 2027** (
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/navidad-en-valencia/portada.webp" alt="Valencia" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Valencia</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/navidad-en-bilbao/portada.webp" alt="Bilbao" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Bilbao</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/navidad-en-zaragoza/portada.webp" alt="Zaragoza" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Zaragoza</figcaption></figure></div>
 
 <p>🍇 <strong>¿Dónde tomar las uvas?</strong> Horarios y accesos en <a href="/blog/nochevieja-2026-campanadas.html">Nochevieja 2026: dónde tomar las uvas en España</a>.</p>
+
+<!--actividades-->
 
 <!--faq-->
 
