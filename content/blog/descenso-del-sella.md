@@ -64,6 +64,8 @@ Te cuento cuándo es, qué recorrido hace y cómo hacerlo como actividad 👇
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>
 <p>La primera edición fue en <strong>1930</strong>, impulsada por la excursión de 1929 en la que participó Alfonso Argüelles. En la edición de 1994 tomaron la salida más de <strong>1.400 embarcaciones</strong>. La prueba se canceló en 2020 y 2021. El récord absoluto masculino es de <strong>1 h 1 min 14 s</strong> (2009). Hoy conviven la prueba oficial y los descensos para visitantes.</p>
 
+<p>Según Wikipedia, la primera edición competitiva fue en <strong>1932</strong>, con trece palistas. La <strong>Fiesta de las Piraguas</strong> (también de Interés Turístico Internacional) se celebra el viernes por la noche en Arriondas y el sábado por la noche en Ribadesella. Tras la prueba hay una comida asturiana de fabes y arroz con leche en los Campos de la Oba (Llovio), con entrega de trofeos. Además, un tren fluvial de Renfe une Arriondas y Ribadesella para seguir la prueba.</p>
+
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Cómo vivir el Descenso del Sella</h2><p>Como espectador o como piragüista.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/descenso-del-sella/portada.webp" alt="Meta del Descenso del Sella con público en las orillas" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La llegada</h3><p>Ribadesella recibe a los piragüistas con las orillas llenas.</p></div></li>
