@@ -78,6 +78,8 @@ Una **fortaleza sobre un monte** con vistas a todo el mar, un paseo con suelo on
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Alicante en un día</h2><ul><li><b>Mañana</b>: Explanada de España, Plaza del Ayuntamiento y Concatedral de San Nicolás.</li><li><b>Mediodía</b>: Comida en Santa Cruz y horchata en la Heladería Sirvent.</li><li><b>Tarde</b>: MARQ o baño en el Postiguet.</li><li><b>Atardecer</b>: Castillo de Santa Bárbara.</li><li><b>Noche</b>: Paseo por la Explanada.</li></ul></div>
 
+<p>📅 A unos 60 km, los <a href="/blog/moros-y-cristianos-alcoy-2027.html">Moros y Cristianos de Alcoy 2027</a> (abril) son de las fiestas más espectaculares de la provincia.</p>
+
 <!--faq-->
 
 <p>A finales de junio, Alicante vive las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan</a>, con mascletà y cremà.</p>

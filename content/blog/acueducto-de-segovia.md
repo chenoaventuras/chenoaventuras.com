@@ -88,6 +88,8 @@ Te cuento qué ver, las mejores vistas y algunos trucos para la visita 👇
 </ol>
 
 
+<p>A 60 km, <a href="/blog/sepulveda-que-ver.html">Sepúlveda</a> y las Hoces del Duratón completan la escapada.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Fiestas de San Juan y San Pedro</h2></div>

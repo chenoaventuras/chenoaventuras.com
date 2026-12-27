@@ -107,6 +107,8 @@ Cuatro días dan para ver **lo mejor de Asturias** sin ir con la lengua fuera: u
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Resumen de la ruta</h2><ul><li><b>Día 1</b>: Catedral y Cámara Santa, sidra en Gascona y Naranco.</li><li><b>Día 2</b>: Cangas de Onís, Covadonga y lagos (mira restricciones).</li><li><b>Día 3</b>: Ribadesella, La Cuevona, Llanes, bufones y Gulpiyuri.</li><li><b>Día 4</b>: Mirador del Fitu, Lastres, Villaviciosa y Tazones.</li><li><b>Consejo</b>: Reserva con antelación la cueva de Tito Bustillo y el alojamiento en verano.</li></ul></div>
 
+<p>Para el viaje: la <a href="/blog/guia-asturias.html">guía de Asturias en PDF</a> y <a href="/blog/que-comer-en-asturias.html">qué comer en Asturias</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

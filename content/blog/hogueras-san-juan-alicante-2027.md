@@ -91,6 +91,8 @@ En **2027** se celebrarían, como cada año, **a finales de junio**, con la crem
 
 <p>Si te gustan las fiestas del fuego, mira también las <a href="/blog/fallas-valencia-2027.html">Fallas de Valencia 2027</a> y la <a href="/blog/magdalena-castellon-2027.html">Magdalena de Castellón</a>.</p>
 
+<p>Otra gran fiesta de la provincia: los <a href="/blog/moros-y-cristianos-alcoy-2027.html">Moros y Cristianos de Alcoy 2027</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->

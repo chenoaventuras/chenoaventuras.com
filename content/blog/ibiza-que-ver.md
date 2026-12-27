@@ -89,6 +89,8 @@ Parte de la isla es **Patrimonio de la Humanidad** por su historia y por las pra
 </ol>
 
 
+<p>Para el viaje: la <a href="/blog/guia-ibiza-formentera.html">guía de Ibiza y Formentera en PDF</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Ibiza</h2></div>

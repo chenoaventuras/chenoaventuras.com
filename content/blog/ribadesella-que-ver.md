@@ -86,6 +86,8 @@ Te cuento qué ver, cómo visitar la cueva y cuándo ir 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/la-cuevona-cuevas-del-agua.html">La Cuevona</a>, <a href="/blog/playa-de-gulpiyuri.html">Playa de Gulpiyuri</a> y <a href="/blog/colombres-que-ver.html">qué ver en Colombres</a>.</p>
 
+<p>Más cerca de Asturias: <a href="/blog/que-comer-en-asturias.html">qué comer en Asturias</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

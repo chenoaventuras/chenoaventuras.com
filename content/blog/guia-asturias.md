@@ -120,4 +120,6 @@ Aquí tienes todos los sitios agrupados por zonas, y la **guía completa en PDF*
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Asturias en una semana</h2><ul><li><b>Días 1-2</b>: centro: Oviedo, Gijón y Villaviciosa.</li><li><b>Días 3-5</b>: oriente: Covadonga, Cares, Llanes.</li><li><b>Días 6-7</b>: occidente: Cudillero, Luarca y Somiedo.</li></ul></div>
 
+<p>Más sobre la región: <a href="/blog/que-comer-en-asturias.html">qué comer en Asturias</a>, <a href="/blog/asturias-en-4-dias.html">Asturias en 4 días</a> y el <a href="/blog/descenso-del-sella.html">Descenso del Sella</a>.</p>
+
 <!--faq-->
