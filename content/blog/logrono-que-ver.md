@@ -87,6 +87,7 @@ Te cuento qué ver, cómo ir de pinchos como un local, sus fiestas del vino y la
 
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>San Bernabé y San Mateo</h2></div>
 <div class="guide__howto"><p><strong>San Bernabé (11 de junio):</strong> la ciudad recuerda que en <strong>1521</strong> resistió el asedio de las tropas francesas. La Cofradía del Pez reparte <strong>pez, pan y vino</strong> (más de 25.000 raciones) junto a la muralla del Revellín, y el alcalde hace los tradicionales banderazos.</p><p><strong>San Mateo (en torno al 21 de septiembre):</strong> las fiestas de la vendimia. El acto central es el <strong>pisado de la uva</strong> en el Espolón: dos pisadores descalzos pisan las uvas en un lagar al ritmo de la banda hasta obtener el primer mosto, que se ofrece a la <strong>Virgen de Valvanera</strong>, patrona de La Rioja. En 2026 se celebran del 19 al 25 de septiembre.</p></div>
+<p>Más detalles en la guía de las <a href="/blog/fiestas-san-mateo-logrono-2027.html">Fiestas de San Mateo de Logroño 2027</a>.</p>
 
 <!--enr-->
 <div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>Un paso del Camino y de la tierra del vino</h2></div>
