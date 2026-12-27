@@ -92,6 +92,8 @@ En 2027 la Semana Santa cae pronto: del **21 al 28 de marzo**. Aquí tienes las 
 
 <p>Y la <a href="/blog/semana-santa-salamanca-2027.html">Semana Santa de Salamanca 2027</a> pasa por la Plaza Mayor.</p>
 
+<p>Y en Segovia, la <a href="/blog/semana-santa-segovia-2027.html">Semana Santa de Segovia 2027</a> tiene procesiones junto al Acueducto.</p>
+
 <p>Y en la costa gaditana, la <a href="/blog/semana-santa-cadiz-2027.html">Semana Santa de Cádiz 2027</a> lleva los pasos a hombro por el casco antiguo.</p>
 
 <p>Si vas a Cuenca, mira la <a href="/blog/semana-santa-cuenca-2027.html">Semana Santa de Cuenca 2027</a>.</p>
