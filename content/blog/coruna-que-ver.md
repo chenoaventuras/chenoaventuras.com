@@ -91,6 +91,8 @@ Un **faro romano** que sigue en funcionamiento, un paseo marítimo que rodea cas
 
 <p>🏰 A 25 minutos tienes <a href="/blog/betanzos-que-ver.html">Betanzos</a>, uno de los cascos históricos más bonitos de Galicia y participante en el concurso de Ferrero Rocher 2026.</p>
 
+<p>📅 A unos 20 km, la <a href="/blog/semana-santa-ferrol-2027.html">Semana Santa de Ferrol 2027</a>, Interés Turístico Internacional.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
