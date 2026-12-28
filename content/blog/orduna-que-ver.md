@@ -79,6 +79,8 @@ Te cuento qué ver y qué hacer alrededor 👇
 
 <!--faq-->
 
+<p>🗺️ Orduña es una isla de Bizkaia entre Álava y Burgos. Mira el <a href="/blog/enclaves-de-espana.html">mapa de los enclaves de España</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en noviembre de 2026 en Turismo Euskadi. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ordu%C3%B1a_-_La_Antigua_02.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ayunta_Ordu%C3%B1a_1.jpg" target="_blank" rel="noopener">Javier Mediavilla Ezquibela</a> (CC BY 2.5) · <a href="https://commons.wikimedia.org/wiki/File:La_Boca_en_Ordu%C3%B1a_-_panoramio.jpg" target="_blank" rel="noopener">wyup</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Tiled_house,_Ordu%C3%B1a_-_panoramio.jpg" target="_blank" rel="noopener">Tim Tregenza</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Ordu%C3%B1a_-_Txarlazo_07.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0).</p>

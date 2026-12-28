@@ -51,7 +51,7 @@ Es lo que se llama un *pene-enclave*. Te cuento cómo es y cómo visitarlo 👇
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Os de Civís</strong> (Lleida) solo tiene carretera <strong>desde Andorra</strong> (a 10 km de Sant Julià de Lòria), a casi 1.500 m de altitud y con pocas decenas de habitantes (las cifras varían según la fuente). Lleva el <strong>DNI</strong>: entras y sales de Andorra con su aduana.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🇫🇷</b><span>Pasar por Francia</span></div><div><b>🛂</b><span>Documentación</span></div><div><b>🏘️</b><span>Pueblo</span></div><div><b>❄️</b><span>Invierno</span></div><div><b>🏔️</b><span>Montaña</span></div></div>
+<div class="etiles"><div><b>🇦🇩</b><span>Pasar por Andorra</span></div><div><b>🛂</b><span>Documentación</span></div><div><b>🏘️</b><span>Pueblo</span></div><div><b>❄️</b><span>Invierno</span></div><div><b>🏔️</b><span>Montaña</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Os de Civís</h2></div>
 <div class="guide__tips">
@@ -83,6 +83,8 @@ Es lo que se llama un *pene-enclave*. Te cuento cómo es y cómo visitarlo 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva el DNI</b>: cruzas dos veces la frontera de Andorra.</li><li><b>Ojo con las compras</b>: al volver a España hay límites de tabaco, alcohol y otros productos.</li><li><b>Mejor de primavera a otoño</b>: en invierno la carretera puede tener nieve y hielo.</li><li><b>Combínalo con Andorra</b>: Sant Julià de Lòria y Andorra la Vella están al lado.</li></ul></div>
 
 <!--faq-->
+
+<p>🗺️ ¿Te gustan estas rarezas? Aquí tienes el <a href="/blog/enclaves-de-espana.html">mapa de los enclaves de España</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

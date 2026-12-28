@@ -76,6 +76,8 @@ Te cuento qué ver y cómo organizar la visita 👇
 
 <!--faq-->
 
+<p>🗺️ A 20 km está Petilla de Aragón, un pueblo de Navarra rodeado por Zaragoza, donde nació Ramón y Cajal. Es uno de los <a href="/blog/enclaves-de-espana.html">enclaves de España</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en noviembre de 2026 (Turismo de Aragón y Los Pueblos Más Bonitos de España). Los horarios de visita cambian según la temporada: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Sos_del_Rey_Cat%C3%B3lico_(Arag%C3%B3n).jpg" target="_blank" rel="noopener">Txemari</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Sos_del_Rey_Cat%C3%B3lico_-_Vista_general.jpg" target="_blank" rel="noopener">Ecelan</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Fachada_de_la_Iglesia_de_San_Esteban_(Sos_del_Rey_Cat%C3%B3lico).jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Interior_de_la_Iglesia_de_San_Esteban_(Sos_del_Rey_Cat%C3%B3lico).jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Sos_del_Rey_Cat%C3%B3lico_AM1.jpg" target="_blank" rel="noopener">Amikosik</a> (CC BY-SA 4.0).</p>
