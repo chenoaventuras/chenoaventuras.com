@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/fuencaliente-de-la-palma/visita-bodegas-teneguia/"
   - t: "Snorkel en Fuencaliente"
     u: "https://www.civitatis.com/es/fuencaliente-de-la-palma/snorkel-fuencaliente/"
+  - t: "Espeleología en la Cueva de las Palomas"
+    u: "https://www.civitatis.com/es/los-llanos-de-aridane/espeleologia-cueva-palomas/"
 faqTitulo: "Dudas sobre los volcanes San Antonio y Teneguía"
 faq:
   - q: "¿Cuándo entraron en erupción?"

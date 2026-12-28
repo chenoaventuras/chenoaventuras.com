@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-volcan-tajogaite/"
   - t: "Ruta de los volcanes de La Palma"
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/ruta-volcanes-la-palma/"
+  - t: "Espeleología en la Cueva de las Palomas"
+    u: "https://www.civitatis.com/es/los-llanos-de-aridane/espeleologia-cueva-palomas/"
 faqTitulo: "Dudas sobre la Ruta de los Volcanes"
 faq:
   - q: "¿Cuánto mide la Ruta de los Volcanes?"

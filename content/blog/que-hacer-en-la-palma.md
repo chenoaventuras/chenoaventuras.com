@@ -45,6 +45,8 @@ actividades:
     u: "https://www.civitatis.com/es/tazacorte/paseo-catamaran-palma/"
   - t: "Visita a las bodegas de Teneguía"
     u: "https://www.civitatis.com/es/fuencaliente-de-la-palma/visita-bodegas-teneguia/"
+  - t: "Espeleología en la Cueva de las Palomas"
+    u: "https://www.civitatis.com/es/los-llanos-de-aridane/espeleologia-cueva-palomas/"
 relacionados:
   - la-gomera-que-ver
   - el-hierro-que-ver

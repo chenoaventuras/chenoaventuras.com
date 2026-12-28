@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/tazacorte/paseo-yate-palma/"
   - t: "Tour en kayak por la Cueva Bonita desde el Porís de Candelaria"
     u: "https://www.civitatis.com/es/tijarafe/tour-kayak-cueva-bonita/"
+  - t: "Espeleología en la Cueva de las Palomas"
+    u: "https://www.civitatis.com/es/los-llanos-de-aridane/espeleologia-cueva-palomas/"
 faqTitulo: "Dudas sobre Tazacorte"
 faq:
   - q: "¿Qué es Tazacorte?"
