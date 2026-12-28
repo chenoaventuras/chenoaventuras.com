@@ -82,6 +82,8 @@ Una **fortaleza sobre un monte** con vistas a todo el mar, un paseo con suelo on
 
 <p>📅 En marzo, a unos 55 km, la <a href="/blog/semana-santa-orihuela-2027.html">Semana Santa de Orihuela 2027</a>, con los Armaos y la Diablesa.</p>
 
+<p>📅 Del 4 al 9 de septiembre, los <a href="/blog/moros-y-cristianos-villena-2027.html">Moros y Cristianos de Villena</a>, a una hora de Alicante.</p>
+
 <!--faq-->
 
 <p>A finales de junio, Alicante vive las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan</a>, con mascletà y cremà.</p>

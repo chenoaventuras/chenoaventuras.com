@@ -87,6 +87,8 @@ Te cuento cómo es la fiesta, las fechas previstas para **2027** y cómo organiz
 
 <p>Si te gustan las fiestas de la Comunidad Valenciana, mira las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de Alicante</a>, las <a href="/blog/fallas-valencia-2027.html">Fallas</a> y la <a href="/blog/magdalena-castellon-2027.html">Magdalena</a>.</p>
 
+<p>Y en septiembre, los <a href="/blog/moros-y-cristianos-villena-2027.html">Moros y Cristianos de Villena 2027</a>, donde desfila primero el bando moro.</p>
+
 <!--actividades-->
 
 <!--faq-->
