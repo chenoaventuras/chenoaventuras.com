@@ -14,7 +14,11 @@ wide: true
 faqTitulo: "Dudas sobre la Gruta de las Maravillas"
 faq:
   - q: "¿Cuánto dura la visita a la Gruta de las Maravillas?"
-    a: "La visita es guiada y dura unos 45 minutos."
+    a: "La visita es guiada y dura entre 45 y 50 minutos. Para ver también el castillo y los museos que incluye la entrada, reserva medio día."
+  - q: "¿Cuánto cuesta la Gruta de las Maravillas?"
+    a: "En la tienda oficial, las entradas empiezan en 15 €. La general ronda los 18 € entre semana y los 20 € en fines de semana y festivos. Incluye también el castillo, el Museo del Jamón y el Museo Geológico."
+  - q: "¿Qué horario tiene la Gruta el 5 de enero?"
+    a: "El 5 de enero de 2027, por la cabalgata, abre de 9:30 a 16:00, con la última visita a las 15:00. El 31 de diciembre y el 1 y 6 de enero está cerrada."
   - q: "¿Qué horario tiene la Gruta de las Maravillas?"
     a: "Las visitas son de 10:00 a 14:00 y de 15:30 a 18:00. Abre todo el año salvo el 24, 25 y 31 de diciembre y el 1 y 6 de enero."
   - q: "¿Hay que reservar?"
@@ -53,20 +57,20 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-huelva-chenoaventuras.pdf
 guiaTitulo: 'Guía Huelva en PDF'
-updated: 2026-12-15
+updated: 2026-12-28
 ---
 Imagina un pueblo de la sierra con su castillo en lo alto… y, justo debajo de sus calles, **una cueva con lagos subterráneos** y miles de estalactitas. Eso es la **Gruta de las Maravillas**, en Aracena (Huelva): una de las cuevas turísticas más visitadas de España y una de las primeras de Europa en abrirse al público, en 1914.
 
 Te cuento cómo es la visita, el horario y qué más hacer en Aracena 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Gruta de las Maravillas</strong> (Aracena, Huelva) se visita siempre guiada, en grupos, y dura unos 45 minutos. Abre de 10:00 a 14:00 y de 15:30 a 18:00 todo el año salvo el 24, 25 y 31 de diciembre y el 1 y 6 de enero. Compra la entrada en la web del Ayuntamiento o en taquilla, y llega 10 minutos antes: si llegas tarde, pierdes el turno.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Gruta de las Maravillas</strong> (Aracena, Huelva) se visita siempre guiada, en grupos, y dura unos 45 minutos. La entrada cuesta <strong>desde 15 €</strong> (la general, unos 18-20 €) e incluye el castillo y dos museos. Abre de 10:00 a 14:00 y de 15:30 a 18:00 todo el año salvo el 24, 25 y 31 de diciembre y el 1 y 6 de enero. Compra la entrada en la web del Ayuntamiento o en taquilla, y llega 10 minutos antes: si llegas tarde, pierdes el turno.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦇</b><span>Gruta</span></div><div><b>💧</b><span>Lagos subterráneos</span></div><div><b>🪨</b><span>Estalactitas</span></div><div><b>✨</b><span>Excéntricas</span></div><div><b>🎟️</b><span>Entradas</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Gruta de las Maravillas: horario y visita</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>🕒 Horario</h3><p>Visitas de <strong>10:00 a 14:00</strong> y de <strong>15:30 a 18:00</strong>. Abre todo el año salvo el <strong>24, 25 y 31 de diciembre y el 1 y 6 de enero</strong>.</p></div>
+<div class="guide__tip"><h3>🕒 Horario</h3><p>Visitas de <strong>10:00 a 14:00</strong> y de <strong>15:30 a 18:00</strong>. Abre todo el año salvo el <strong>24, 25 y 31 de diciembre y el 1 y 6 de enero</strong>. El <strong>5 de enero de 2027</strong>, de 9:30 a 16:00 (última visita, a las 15:00).</p></div>
 <div class="guide__tip"><h3>🎟️ Entradas</h3><p>Se compran en la web oficial del Ayuntamiento de Aracena o en taquilla. Hay un máximo de <strong>1.000 visitantes al día</strong>: en puentes y festivos, <strong>compra online</strong>.</p></div>
 <div class="guide__tip"><h3>⏱️ La visita</h3><p>Siempre <strong>guiada</strong>, en grupos, y dura unos <strong>45 minutos</strong>. Llega al menos 10 minutos antes: si llegas tarde, pierdes el turno.</p></div>
 </div>
@@ -92,7 +96,7 @@ Te cuento cómo es la visita, el horario y qué más hacer en Aracena 👇
 
 <p>👉 Y no te pierdas la mezquita de <a href="/blog/almonaster-la-real.html">Almonaster la Real</a>.</p>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Compra online en fechas señaladas</b>: hay cupo diario y en puentes se agota.</li><li><b>Lleva una chaqueta fina</b>: dentro siempre hay unos 16-19 grados y mucha humedad.</li><li><b>Haz el pack de Aracena</b>: la tarjeta «Aracena Turística» junta la gruta, el Museo del Jamón y el castillo.</li><li><b>Come jamón, claro</b>: estás en la tierra del ibérico de bellota: no te vayas sin probarlo.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Aprovecha la entrada</b>: incluye el castillo, el Museo del Jamón y el Museo Geológico. Ve primero a la gruta y deja el resto para después.</li><li><b>Compra online en fechas señaladas</b>: hay cupo diario y en puentes se agota.</li><li><b>Lleva una chaqueta fina</b>: dentro siempre hay unos 16-19 grados y mucha humedad.</li><li><b>Haz el pack de Aracena</b>: la tarjeta «Aracena Turística» junta la gruta, el Museo del Jamón y el castillo.</li><li><b>Come jamón, claro</b>: estás en la tierra del ibérico de bellota: no te vayas sin probarlo.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/rio-tinto.html">Río Tinto</a>, <a href="/blog/aracena-que-ver.html">qué ver en Aracena</a> y <a href="/blog/pena-de-arias-montano-alajar.html">Alájar</a>.</p>
 

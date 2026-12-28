@@ -2,7 +2,7 @@
 title: 'Bardenas Reales: el desierto de Navarra, Castildetierra y cómo visitarlo'
 seoTitle: 'Bardenas Reales: cómo visitarlas, rutas, horario y normas'
 seoDescription: 'Bardenas Reales: la entrada es gratis y sin reserva. Horario, rutas en coche, bici o a pie, Castildetierra, normas y cortes por el polígono militar.'
-updated: 2026-12-15
+updated: 2026-12-28
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Bardenas Reales'
 lat: 42.195
@@ -22,7 +22,9 @@ faq:
   - q: "¿Hay que pagar para entrar en las Bardenas Reales?"
     a: "No, la entrada es gratuita y no necesita reserva."
   - q: "¿Qué horario tienen las Bardenas Reales?"
-    a: "El parque está abierto todo el año desde las 8:00 hasta la puesta de sol. De noche no se puede circular por su interior."
+    a: "El parque está abierto todo el año desde las 8:00 hasta una hora antes del anochecer. De noche no se puede circular por su interior."
+  - q: "¿A qué hora cierran las Bardenas en invierno?"
+    a: "La norma es una hora antes del anochecer. A finales de diciembre el sol se pone sobre las 17:40, así que cuenta con salir hacia las 16:30. Ve por la mañana."
   - q: "¿Se pueden recorrer las Bardenas en coche?"
     a: "Sí, pero solo por los caminos autorizados y a un máximo de 40 km/h. La ruta más habitual es la pista perimetral de la Bardena Blanca."
   - q: "¿Qué es Castildetierra?"
@@ -32,7 +34,7 @@ faq:
   - q: "¿Cómo llegar a las Bardenas Reales?"
     a: "La entrada más habitual es desde Arguedas, donde está el Centro de Información. Está a unos 15 minutos de Tudela y a una hora y cuarto de Pamplona o Zaragoza."
   - q: "¿Hay que reservar para ir a las Bardenas Reales?"
-    a: "No: la entrada es gratis y no hace falta reserva. Abre desde las 8:00 hasta la puesta de sol."
+    a: "No: la entrada es gratis y no hace falta reserva. Abre desde las 8:00 hasta una hora antes del anochecer."
 actividades:
   - t: "Tour en todoterreno por las Bardenas Reales desde Arguedas"
     u: "https://www.civitatis.com/es/arguedas/tour-4x4-bardenas-reales/"
@@ -51,7 +53,7 @@ Llanuras de arcilla agrietada, cabezos que parecen mesas gigantes y una chimenea
 
 Se pueden recorrer en coche, en bici o a pie, pero tienen sus normas (y un polígono de tiro militar en medio). Te cuento todo lo que tienes que saber 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Bardenas Reales</strong> (Navarra) son <strong>gratis</strong>, sin reserva, y abren todo el año desde las 8:00 hasta la puesta de sol. En coche o en bici solo por los caminos autorizados y a un máximo de 40 km/h; no se puede acampar. En medio hay un polígono de tiro militar, así que algún día se corta parte de la pista.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Bardenas Reales</strong> (Navarra) son <strong>gratis</strong>, sin reserva, y abren todo el año desde las 8:00 hasta una hora antes del anochecer. En coche o en bici solo por los caminos autorizados y a un máximo de 40 km/h; no se puede acampar. En medio hay un polígono de tiro militar, así que algún día se corta parte de la pista.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏜️</b><span>Desierto</span></div><div><b>🗼</b><span>Castildetierra</span></div><div><b>🎬</b><span>Plató de cine</span></div><div><b>🚙</b><span>En coche o bici</span></div><div><b>🌅</b><span>Atardecer</span></div></div>
@@ -59,7 +61,7 @@ Se pueden recorrer en coche, en bici o a pie, pero tienen sus normas (y un polí
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Bardenas Reales: horario y normas</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. No hay entrada ni hace falta reservar.</p></div>
-<div class="guide__tip"><h3>🕒 Horario</h3><p>El parque abre todo el año <strong>desde las 8:00 hasta la puesta de sol</strong>. De noche no se puede circular.</p></div>
+<div class="guide__tip"><h3>🕒 Horario</h3><p>El parque abre todo el año <strong>desde las 8:00 hasta una hora antes del anochecer</strong>. De noche no se puede circular.</p></div>
 <div class="guide__tip"><h3>🚙 Normas</h3><p>Coches y bicis <strong>solo por los caminos autorizados</strong> y a un máximo de <strong>40 km/h</strong>. Nada de salirse de las pistas ni acampar.</p></div>
 </div>
 

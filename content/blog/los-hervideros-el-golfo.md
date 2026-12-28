@@ -20,8 +20,14 @@ actividades:
   - t: "Timanfaya, Jameos del Agua y Charco de los Clicos"
     u: "https://www.civitatis.com/es/arrecife/excursion-timanfaya-jameos-agua/"
 faqTitulo: "Dudas sobre Los Hervideros y El Golfo"
-updated: 2026-12-15
+updated: 2026-12-28
 faq:
+  - q: "¿Cómo llegar a Los Hervideros?"
+    a: "En coche, por la LZ-703, la carretera de la costa entre las Salinas de Janubio y El Golfo. Desde Playa Blanca son unos 25 minutos; desde Puerto del Carmen, 30, y desde Arrecife, 35-40. Hay aparcamiento gratis al lado."
+  - q: "¿Cómo llegar al Charco de los Clicos (Laguna Verde)?"
+    a: "Está en El Golfo, a unos 5 minutos en coche de Los Hervideros. Aparca a la entrada del pueblo y sube andando por el sendero hasta el mirador: son pocos minutos."
+  - q: "¿Se puede ir a Los Hervideros sin coche?"
+    a: "Lo más fácil es una excursión organizada: varias paran en esta costa y la combinan con Timanfaya y La Geria."
   - q: "¿Dónde están Los Hervideros?"
     a: "En la costa suroeste de Lanzarote, entre las Salinas de Janubio y El Golfo, junto a la carretera LZ-703."
   - q: "¿Se puede bajar a la Laguna Verde?"
@@ -41,7 +47,7 @@ Te cuento cómo llegar y qué se puede (y qué no) hacer 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Los Hervideros y El Golfo</strong> están en la costa suroeste de Lanzarote, por la LZ-703: desde las Salinas de Janubio son unos 5 minutos en coche. Se ven gratis. El mar entra con fuerza en los túneles: sigue los senderos y no te acerques a los bordes con oleaje. En la Laguna Verde está prohibido bajar y bañarse; solo se mira desde el mirador.</div>
 
-<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Los Hervideros están en el suroeste de Lanzarote, a unos 11 km de Yaiza y 35 km de Arrecife, por la carretera costera LZ-703. Tienen aparcamiento propio, y El Golfo y el Charco de los Clicos quedan unos kilómetros más al norte.</div>
+<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Los Hervideros están en el suroeste de Lanzarote, a unos 10 km de Yaiza y 35 km de Arrecife, por la carretera costera LZ-703. Tienen aparcamiento propio, y El Golfo y el Charco de los Clicos quedan unos kilómetros más al norte.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌊</b><span>Olas contra la lava</span></div><div><b>🕳️</b><span>Cuevas</span></div><div><b>🟢</b><span>Charco de los Clicos</span></div><div><b>🏖️</b><span>Playa de El Golfo</span></div><div><b>🌋</b><span>Costa de lava</span></div></div>
@@ -70,13 +76,7 @@ Te cuento cómo llegar y qué se puede (y qué no) hacer 👇
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
-<div class="guide__howto"><ul class="guide__prices">
-<li><span>Desde <strong>Yaiza</strong></span><b>unos 11 km</b></li>
-<li><span>Desde <strong>Playa Blanca</strong></span><b>unos 21 km</b></li>
-<li><span>Desde <strong>Puerto del Carmen</strong></span><b>unos 26 km</b></li>
-<li><span>Desde <strong>el aeropuerto de Lanzarote</strong></span><b>unos 30 km</b></li>
-<li><span>Desde <strong>Arrecife</strong></span><b>unos 35 km</b></li>
-</ul><p>Distancias aproximadas por carretera.</p><p>Se llega por la <strong>LZ-703</strong>, la carretera costera del suroeste. Los Hervideros tiene aparcamiento propio y senderos señalizados. El Charco de los Clicos queda unos kilómetros más al norte, junto al pueblo de <strong>El Golfo</strong>, con aparcamiento y un pequeño sendero hasta el mirador.</p><p>Muchas excursiones por el sur de la isla combinan estas paradas con Timanfaya, como la <a href="https://www.civitatis.com/es/arrecife/excursion-sur-lanzarote/?aid=110968" target="_blank" rel="noopener sponsored">excursión al Timanfaya, La Geria y el Charco de los Clicos</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Los+Hervideros+Lanzarote" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Yaiza</td><td>10 km</td><td>15 min</td></tr><tr><td>Playa Blanca</td><td>21 km</td><td>25 min</td></tr><tr><td>Puerto del Carmen</td><td>25 km</td><td>30 min</td></tr><tr><td>Aeropuerto de Lanzarote</td><td>30 km</td><td>35 min</td></tr><tr><td>Arrecife</td><td>35 km</td><td>35-40 min</td></tr><tr><td>Costa Teguise</td><td>42 km</td><td>45 min</td></tr></tbody></table></div><p>Distancias aproximadas por carretera.</p><p>Se llega por la <strong>LZ-703</strong>, la carretera costera del suroeste. Los Hervideros tiene aparcamiento propio y senderos señalizados. El Charco de los Clicos queda unos kilómetros más al norte, junto al pueblo de <strong>El Golfo</strong>, con aparcamiento y un pequeño sendero hasta el mirador.</p><p>Muchas excursiones por el sur de la isla combinan estas paradas con Timanfaya, como la <a href="https://www.civitatis.com/es/arrecife/excursion-sur-lanzarote/?aid=110968" target="_blank" rel="noopener sponsored">excursión al Timanfaya, La Geria y el Charco de los Clicos</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Los+Hervideros+Lanzarote" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>👉 El plan que mejor casa con esta costa es <a href="/blog/timanfaya.html">Timanfaya</a>.</p>
 

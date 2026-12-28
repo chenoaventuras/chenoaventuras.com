@@ -3,7 +3,7 @@ title: 'Qué ver en Mahón (Maó): el gran puerto natural de Menorca, su herenci
 seoTitle: 'Qué ver en Mahón (Menorca): puerto, ginebra y fortalezas'
 seoDescription: 'Qué ver en Mahón y alrededores (Menorca): el paseo en barco por el puerto, la Illa del Rei, La Mola, Santa María, la ginebra Xoriguer, Es Castell y calas.'
 date: 2026-10-12T13:00:00.000Z
-updated: 2026-12-15
+updated: 2026-12-28
 lugar: 'Mahón'
 provincia: Islas Baleares
 lat: 39.8885
@@ -26,7 +26,11 @@ faq:
   - q: "¿Por qué hay tanta herencia británica en Mahón?"
     a: "Menorca estuvo en manos británicas durante buena parte del siglo XVIII. Trasladaron la capital a Mahón por su puerto y dejaron ventanas de guillotina, la ginebra y palabras inglesas en el menorquín."
   - q: "¿Se puede visitar la destilería de ginebra de Mahón?"
-    a: "Sí, la destilería Xoriguer, junto al puerto, tiene tienda donde se puede ver el proceso y probar sus ginebras."
+    a: "Sí. Xoriguer, junto al puerto, hace visitas guiadas de alrededor de 1 hora de lunes a viernes, con los alambiques de cobre y una cata con aperitivos. En español suelen ser a las 12:30, 13:00 y 16:30, con un máximo de 10 personas: reserva en su web."
+  - q: "¿Qué horario tiene la fortaleza de La Mola?"
+    a: "De abril a septiembre abre de 10:00 a 20:00 (desde finales de septiembre cierra antes). En febrero, marzo y noviembre, de 10:00 a 14:00, con lunes cerrado. Del 9 de diciembre al 31 de enero está cerrada."
+  - q: "¿Merece la pena Mahón en invierno?"
+    a: "Sí, para pasear por el casco antiguo y el puerto sin gente, pero varias visitas cierran: La Mola no abre de mediados de diciembre a finales de enero, y la galería de la Illa del Rei y los conciertos de órgano son de primavera a otoño."
   - q: "¿Cómo llegar a la Illa del Rei?"
     a: "En barco desde el puerto de Mahón. En la isla hay un antiguo hospital naval británico y una galería de arte contemporáneo que abre de primavera a otoño."
   - q: "¿Es verdad que la mayonesa viene de Mahón?"
@@ -78,6 +82,10 @@ Te cuento qué ver, cómo recorrer el puerto, la herencia británica que se nota
 </ul>
 <p><img src="/assets/img/blog/mahon-menorca/puerto-noche.webp" alt="Puerto de Mahón iluminado de noche" loading="lazy" decoding="async" /></p>
 
+<div class="guide__head"><span class="eyebrow">Horarios</span><h2>Qué abre en Mahón según la época</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Sitio</th><th>Abierto</th><th>Precio</th></tr></thead><tbody><tr><td>Fortaleza de La Mola</td><td>Febrero, marzo y noviembre, 10-14 h (lunes no); abril a octubre, todos los días hasta la tarde. <strong>Cerrada del 9 de diciembre al 31 de enero</strong></td><td>Unos 8,25 €</td></tr><tr><td>Destilería Xoriguer</td><td>Visita guiada con cata de lunes a viernes, 1 hora, con reserva</td><td>En su web</td></tr><tr><td>Santa María: conciertos de órgano</td><td>De mayo a octubre, de lunes a sábado a las 11:00</td><td>Alrededor de 2 € la entrada</td></tr><tr><td>Illa del Rei</td><td>Galería y barco, de primavera a otoño</td><td>Barco: unos 10 € ida y vuelta</td></tr></tbody></table></div>
+<p>Si vas en <strong>invierno</strong>, céntrate en el casco antiguo, el puerto, los mercados, Es Castell y los poblados talayóticos. Las mejores fechas para verlo todo abierto son de <strong>mayo a octubre</strong>.</p>
+
 <div class="guide__head"><span class="eyebrow">Cerca</span><h2>Es Castell, talayots y calas</h2></div>
 <ul>
 <li><strong>Es Castell</strong> (a 3 km): el antiguo Georgetown británico, considerado el <strong>primer pueblo de España en ver amanecer</strong>. Ve al muelle de <strong>Cales Fonts</strong>, con sus restaurantes en antiguas cuevas de pescadores.</li>
@@ -102,4 +110,4 @@ Te cuento qué ver, cómo recorrer el puerto, la herencia británica que se nota
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta horarios y precios de Santa María, La Mola, los barcos del puerto y la galería de la Illa del Rei antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Puerto_de_Mah%C3%B3n.jpg" target="_blank" rel="noopener">Turismo Menorca from Menorca, España</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Port_Mahon_Minorca_at_night_I_-_panoramio.jpg" target="_blank" rel="noopener">Santiago Lap</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Illa_del_Rei_(Ma%C3%B3)_2.jpg" target="_blank" rel="noopener">Menorca2010</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Mah%C3%B3n,_en_Menorca_(Baleares,_Espa%C3%B1a).jpg" target="_blank" rel="noopener">Jorge Franganillo</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Mercado_de_Pescados_(Ma%C3%B3).jpg" target="_blank" rel="noopener">Nicolas Vigier</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Binibequer_Vell_(15844028283).jpg" target="_blank" rel="noopener">Markus Trienke</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Taula,_Talati_de_Dalt.jpg" target="_blank" rel="noopener">Paul Stephenson</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Ma%C3%B3_-_Mah%C3%B3n_(53903700423).jpg" target="_blank" rel="noopener">Jorge Franganillo</a> (CC BY 2.0).</p>
+<p class="guide__note">Información revisada en diciembre de 2026. Horarios según las webs de la <a href="https://www.fortalesalamola.com/es/horarios" target="_blank" rel="noopener">fortaleza de La Mola</a>, <a href="https://www.xoriguer.es/es/visitas" target="_blank" rel="noopener">Xoriguer</a> e <a href="https://www.illesbalears.travel/experiencia/es/menorca/conciertos-de-organo-en-la-iglesia-de-santa-maria-de-mao" target="_blank" rel="noopener">Illes Balears</a>. Consulta horarios y precios de Santa María, La Mola, los barcos del puerto y la galería de la Illa del Rei antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Puerto_de_Mah%C3%B3n.jpg" target="_blank" rel="noopener">Turismo Menorca from Menorca, España</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Port_Mahon_Minorca_at_night_I_-_panoramio.jpg" target="_blank" rel="noopener">Santiago Lap</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Illa_del_Rei_(Ma%C3%B3)_2.jpg" target="_blank" rel="noopener">Menorca2010</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Mah%C3%B3n,_en_Menorca_(Baleares,_Espa%C3%B1a).jpg" target="_blank" rel="noopener">Jorge Franganillo</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Mercado_de_Pescados_(Ma%C3%B3).jpg" target="_blank" rel="noopener">Nicolas Vigier</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Binibequer_Vell_(15844028283).jpg" target="_blank" rel="noopener">Markus Trienke</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Taula,_Talati_de_Dalt.jpg" target="_blank" rel="noopener">Paul Stephenson</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Ma%C3%B3_-_Mah%C3%B3n_(53903700423).jpg" target="_blank" rel="noopener">Jorge Franganillo</a> (CC BY 2.0).</p>
