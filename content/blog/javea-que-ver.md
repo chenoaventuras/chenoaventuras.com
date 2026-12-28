@@ -123,7 +123,7 @@ Casitas blancas con **puertas azules** a un paso del agua. Once molinos asomados
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para que salga redondo</h2><ul><li><b>Ve en mayo, junio o septiembre</b>: el agua está bien y encuentras sitio.</li><li><b>En agosto, a la cala antes de las 9:00</b>.</li><li><b>El museo cierra a mediodía</b>: abre de 10:00 a 13:30, y por la tarde solo de martes a viernes.</li><li><b>Si hay viento de levante</b>, cambia la cala por los miradores.</li></ul></div>
 
-Para seguir por la costa: [Dénia](/blog/denia-que-ver.html), [Cala Granadella](/blog/cala-granadella.html), [Benidorm](/blog/benidorm-que-ver.html) y [Altea](/blog/altea-que-ver-costa-blanca.html).
+Para seguir por la costa: [Dénia](/blog/denia-que-ver.html), [Cala Granadella](/blog/cala-granadella.html), [Calpe y el Peñón de Ifach](/blog/calpe-que-ver.html), [Benidorm](/blog/benidorm-que-ver.html) y [Altea](/blog/altea-que-ver-costa-blanca.html).
 
 <!--faq-->
 

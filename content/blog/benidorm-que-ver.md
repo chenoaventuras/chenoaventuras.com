@@ -113,7 +113,7 @@ Todo el mundo conoce sus rascacielos. Casi nadie sabe que también tiene **un fu
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para que salga redondo</h2><ul><li><b>Empieza con el <a href="https://www.civitatis.com/es/benidorm/free-tour-benidorm/?aid=110968" target="_blank" rel="noopener sponsored" style="color:inherit">free tour</a></b>: dos horas de historias que no salen en los carteles.</li><li><b>Alójate en Poniente</b> si quieres dormir, y en Levante si quieres fiesta.</li><li><b>Lleva gafas de bucear</b>: las calas de la Serra Gelada sorprenden.</li><li><b>Compra los parques por internet</b>: sale mejor que en la taquilla.</li></ul></div>
 
-Para seguir por la Costa Blanca: [los rascacielos de Benidorm](/blog/benidorm-rascacielos.html), [Altea](/blog/altea-que-ver-costa-blanca.html), [Jávea](/blog/javea-que-ver.html), [Dénia](/blog/denia-que-ver.html) y [Alicante](/blog/alicante-que-ver.html).
+Para seguir por la Costa Blanca: [los rascacielos de Benidorm](/blog/benidorm-rascacielos.html), [Altea](/blog/altea-que-ver-costa-blanca.html), [Calpe y el Peñón de Ifach](/blog/calpe-que-ver.html), [Jávea](/blog/javea-que-ver.html), [Dénia](/blog/denia-que-ver.html) y [Alicante](/blog/alicante-que-ver.html).
 
 <!--faq-->
 
