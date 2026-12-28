@@ -41,7 +41,7 @@ Barcelona se llena todo el año y lo de Gaudí se agota. Esto es lo que yo reser
 <li><strong>Casa Batlló:</strong> visita general desde unos 29 € y nocturna desde unos 39 €; dura unos 75 minutos y los niños de 0 a 12 años entran gratis</li>
 <li><strong>La Pedrera:</strong> entrada desde unos 29 €</li>
 <li><strong>Búnkers del Carmel:</strong> gratis; la zona vallada abre solo de día y hay unos 15 minutos andando cuesta arriba desde el barrio</li>
-<li><strong>Montserrat:</strong> a unos 60 km, con tren FGC R5 desde Plaça Espanya; entrar al recinto es gratis y se pagan los transportes y el museo</li>
+<li><strong>Montserrat:</strong> a unos 60 km, con tren FGC R5 desde Plaça Espanya; entrar al recinto es gratis, y a la basílica también si vives en la UE y reservas; se pagan los transportes y el museo</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Gaudí</span><h2>Entradas y visitas que se agotan</h2></div>
