@@ -92,6 +92,8 @@ Una **mezquita que es catedral**, un puente romano, una judería de calles estre
 
 <p>🏰 <strong>A media hora:</strong> el <a href="/blog/castillo-almodovar-del-rio.html">castillo de Almodóvar del Río</a>, el Altojardín de Juego de Tronos.</p>
 
+<p>🎪 <strong>A finales de mayo:</strong> la <a href="/blog/feria-de-cordoba-2027.html">Feria de Córdoba 2027</a>, del 22 al 29, con casetas de acceso libre.</p>
+
 <p>📅 <strong>En primavera:</strong> la <a href="/blog/semana-santa-cordoba-2027.html">Semana Santa de Córdoba 2027</a> (21-28 de marzo) y el <a href="/blog/festival-patios-cordoba-2027.html">Festival de los Patios</a>, en mayo.</p>
 
 <!--faq-->

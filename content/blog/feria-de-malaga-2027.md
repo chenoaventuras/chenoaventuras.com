@@ -108,7 +108,7 @@ En <strong>2027</strong>, la feria caería previsiblemente en torno al <strong>1
 
 <p>Otras fiestas de verano: <a href="/blog/fiestas-la-blanca-vitoria-2027.html">La Blanca de Vitoria</a> y <a href="/blog/aste-nagusia-bilbao-2027.html">la Aste Nagusia de Bilbao</a>.</p>
 
-<p>📅 Más fiestas de 2027: <a href="/blog/feria-del-caballo-jerez-2027.html">Feria del Caballo de Jerez</a> · <a href="/blog/feria-de-albacete-2027.html">Feria de Albacete</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+<p>📅 Más fiestas de 2027: <a href="/blog/feria-de-cordoba-2027.html">Feria de Córdoba</a> · <a href="/blog/feria-del-caballo-jerez-2027.html">Feria del Caballo de Jerez</a> · <a href="/blog/feria-de-albacete-2027.html">Feria de Albacete</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <!--faq-->
 
