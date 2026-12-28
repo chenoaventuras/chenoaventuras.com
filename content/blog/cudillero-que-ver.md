@@ -26,6 +26,8 @@ faq:
   - q: "¿A cuánto está Cudillero de Oviedo?"
     a: "A unos 45 minutos de Oviedo y a media hora de Avilés."
 actividades:
+  - t: "Free tour por Avilés"
+    u: "https://www.civitatis.com/es/aviles/free-tour-aviles/"
   - t: "Free tour por Cudillero"
     u: "https://www.civitatis.com/es/cudillero/free-tour-cudillero/"
   - t: "Excursión a Avilés, Cudillero y Luarca"

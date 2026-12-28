@@ -13,6 +13,8 @@ tags:
   - Canarias
 wide: true
 actividades:
+  - t: "Excursión por las cumbres de Gran Canaria"
+    u: "https://www.civitatis.com/es/aguimes/excursion-cumbres-gran-canaria/"
   - t: "Excursión a Maspalomas, Mogán y el barranco de Guayadeque"
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-maspalomas-mogan-barranco-guayadeque/"
   - t: "Entrada al Cocodrilo Park (Agüimes)"

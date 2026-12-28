@@ -14,6 +14,10 @@ tags:
   - Castilla y León
 wide: true
 actividades:
+  - t: "Entrada al balneario Castilla Termal Olmedo"
+    u: "https://www.civitatis.com/es/olmedo/entrada-castilla-termal-olmedo/"
+  - t: "Free tour por Medina del Campo"
+    u: "https://www.civitatis.com/es/medina-del-campo/free-tour-medina-campo/"
   - t: "Free tour por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
   - t: "Paseo en el barco La Leyenda del Pisuerga"

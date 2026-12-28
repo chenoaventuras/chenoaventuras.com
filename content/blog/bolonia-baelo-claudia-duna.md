@@ -13,6 +13,10 @@ tags:
   - Andalucía
 wide: true
 actividades:
+  - t: "Free tour por las ruinas de Baelo Claudia"
+    u: "https://www.civitatis.com/es/tarifa/free-tour-bolonia-baelo-claudia/"
+  - t: "Tour privado por Baelo Claudia"
+    u: "https://www.civitatis.com/es/tarifa/tour-privado-baelo-claudia/"
   - t: "Excursión a Vejer y Conil de la Frontera"
     u: "https://www.civitatis.com/es/cadiz/excursion-vejer-medina-sidonia/"
   - t: "Excursión a Tarifa, Vejer y Baelo Claudia"

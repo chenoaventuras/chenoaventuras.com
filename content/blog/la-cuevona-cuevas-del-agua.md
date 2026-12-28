@@ -35,6 +35,10 @@ updated: 2026-12-15
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 actividades:
+  - t: "Free tour por Llanes"
+    u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
+  - t: "Free tour por Lastres"
+    u: "https://www.civitatis.com/es/lastres/free-tour-lastres/"
   - t: "Tour privado por Ribadesella"
     u: "https://www.civitatis.com/es/ribadesella/tour-privado-ribadesella/"
   - t: "Excursión a los Lagos de Covadonga desde Cangas de Onís"

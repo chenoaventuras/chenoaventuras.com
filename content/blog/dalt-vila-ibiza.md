@@ -15,6 +15,10 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Dalt Vila'
 actividades:
+  - t: "Free tour por Ibiza Ciudad y Dalt Vila"
+    u: "https://www.civitatis.com/es/ibiza-ciudad/free-tour-ibiza/"
+  - t: "Barco a Formentera desde Ibiza"
+    u: "https://www.civitatis.com/es/ibiza-ciudad/barco-ibiza-formentera/"
   - t: "Paseo en barco por Es Vedrá desde San Antonio Abad"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-es-vedra/"
   - t: "Paseo en barco por las calas de Ibiza"

@@ -37,6 +37,8 @@ guia: /assets/guias/guia-zamora-chenoaventuras.pdf
 guiaTitulo: 'Guía Zamora en PDF'
 actividadesTitulo: 'Actividades cerca de Rihonor de Castilla'
 actividades:
+  - t: "Visita a Marron Oficina da Castanha (Braganza)"
+    u: "https://www.civitatis.com/es/braganza/visita-marron-oficina-castanha/"
   - t: "Visita guiada por Zamora"
     u: "https://www.civitatis.com/es/zamora/visita-guiada-zamora/"
   - t: "Free tour por Zamora"

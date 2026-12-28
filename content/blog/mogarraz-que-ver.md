@@ -15,6 +15,8 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Mogarraz'
 actividades:
+  - t: "Visita a la Bodega Medieval de San Martín del Castañar"
+    u: "https://www.civitatis.com/es/san-martin-del-castanar/visita-bodega-medieval/"
   - t: "Visita guiada por Miranda del Castañar"
     u: "https://www.civitatis.com/es/miranda-del-castanar/visita-guiada-miranda-castanar/"
   - t: "Visita guiada por San Martín del Castañar"
