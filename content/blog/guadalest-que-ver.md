@@ -148,7 +148,7 @@ El acceso al pueblo es gratuito (solo pagas si entras al castillo o a algún mus
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/cala-granadella.html">Cala Granadella</a>, <a href="/blog/playa-de-daimus.html">Playa de Daimús</a> y <a href="/blog/xativa-que-ver.html">qué ver en Xàtiva</a>.</p>
 
-<p>👉 Abajo, en la costa, están <a href="/blog/benidorm-rascacielos.html">Benidorm</a> y <a href="/blog/denia-que-ver.html">Dénia</a>.</p>
+<p>👉 Abajo, en la costa, están <a href="/blog/benidorm-que-ver.html">Benidorm</a> y <a href="/blog/denia-que-ver.html">Dénia</a>.</p>
 
 <!--faq-->
 

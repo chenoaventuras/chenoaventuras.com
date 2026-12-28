@@ -119,7 +119,7 @@ Con un día completo tienes de sobra para recorrer el casco antiguo, subir a los
 
 Y si te sobra media mañana, a media hora en coche tienes [Guadalest](/blog/guadalest-que-ver.html), uno de los pueblos más bonitos de España, colgado sobre su embalse.
 
-<p>👉 Justo al lado, el contraste total: <a href="/blog/benidorm-rascacielos.html">Benidorm y sus rascacielos</a>. Y hacia el norte, <a href="/blog/denia-que-ver.html">Dénia</a>, a la que llegas en el mismo TRAM.</p>
+<p>👉 Justo al lado, el contraste total: <a href="/blog/benidorm-que-ver.html">Benidorm y sus rascacielos</a>. Y hacia el norte, <a href="/blog/denia-que-ver.html">Dénia</a>, a la que llegas en el mismo TRAM.</p>
 
 <!--faq-->
 

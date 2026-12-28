@@ -19,7 +19,7 @@ faq:
   - q: "¿Cuántos habitantes tiene Benidorm?"
     a: "Unos 77.000, pero en verano supera los 400.000."
   - q: "¿Dónde está el mejor mirador?"
-    a: "El Balcón del Mediterráneo y la Cruz de la Serra Gelada."
+    a: "La Cruz de la Serra Gelada, sobre todo al atardecer. El Balcón del Mediterráneo está cerrado por obras desde noviembre de 2026."
   - q: "¿Cómo llegar a Benidorm?"
     a: "Está en la Costa Blanca, a unos 45 minutos del aeropuerto de Alicante. Desde Alicante también llega el TRAM."
   - q: "¿Cuánto mide el Intempo de Benidorm?"
@@ -60,7 +60,7 @@ La llaman la **«Nueva York del Mediterráneo»**, y no es exagerado: **Benidorm
 
 Te cuento por qué un pueblo de pescadores acabó así y dónde ver su skyline 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Costa Blanca</strong> (Alicante), a unos 45 minutos del aeropuerto de Alicante. <strong>Precio:</strong> Pasear y ver el skyline: <strong>gratis</strong>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Costa Blanca</strong> (Alicante), a unos 45 minutos del aeropuerto de Alicante. <strong>Precio:</strong> Pasear y ver el skyline: <strong>gratis</strong>. ¿Vas a ir? Aquí tienes <a href="/blog/benidorm-que-ver.html">qué ver en Benidorm</a>, con la isla, el fuerte romano y los parques.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏙️</b><span>Rascacielos</span></div><div><b>🌇</b><span>Skyline</span></div><div><b>🏝️</b><span>Isla</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>🛵</b><span>Vespa y bikini</span></div></div>
@@ -77,7 +77,7 @@ Te cuento por qué un pueblo de pescadores acabó así y dónde ver su skyline �
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Dónde ver el skyline de Benidorm</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/benidorm-rascacielos/balcon.webp" alt="Balcón del Mediterráneo en Benidorm" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Balcón del Mediterráneo</h3><p>El mirador blanco entre las dos playas, en el casco antiguo. Vistas a Levante y Poniente.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/benidorm-rascacielos/balcon.webp" alt="Balcón del Mediterráneo en Benidorm" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Balcón del Mediterráneo</h3><p>El mirador blanco entre las dos playas, en el casco antiguo. ⚠️ <strong>Cerrado por obras</strong> desde noviembre de 2026, sin fecha de reapertura.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/benidorm-rascacielos/portada.webp" alt="Skyline de Benidorm al atardecer" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El skyline al atardecer</h3><p>Desde lejos, al caer el sol, parece Manhattan.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/benidorm-rascacielos/playa.webp" alt="Mirador junto al mar en Benidorm" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Cruz de Benidorm</h3><p>Sube a la cruz de la Serra Gelada: la mejor vista de todo el skyline y las playas.</p></div></li>
 </ol>
