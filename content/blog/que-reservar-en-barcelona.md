@@ -89,6 +89,8 @@ Barcelona se llena todo el año y lo de Gaudí se agota. Esto es lo que yo reser
 
 <p>Más ciudades en <a href="/blog/que-reservar-en-espana.html">qué reservar en España</a>.</p>
 
+<p>🎟️ <strong>Entradas que casi nadie reserva y merecen la pena:</strong> el <a href="/blog/palau-de-la-musica-barcelona.html">Palau de la Música</a>, el <a href="/blog/hospital-sant-pau-barcelona.html">Hospital de Sant Pau</a>, el <a href="/blog/montjuic-barcelona.html">teleférico de Montjuïc</a>, el <a href="/blog/tibidabo-barcelona.html">Tibidabo</a> y la <a href="/blog/colonia-guell-barcelona.html">cripta de Gaudí en la Colònia Güell</a>.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>

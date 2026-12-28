@@ -78,7 +78,7 @@ En <strong>2027</strong>, los días 23 y 24 de junio caen en <strong>miércoles 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva con meses de antelación</b>: alojamiento y coche de alquiler se agotan en esas fechas.</li><li><b>Llega pronto a la plaza</b> si quieres buen sitio; la gente se apelotona.</li><li><b>Respeta a los caballos</b>: sigue siempre las indicaciones de la organización y mantén a los niños fuera de la primera línea.</li><li><b>Calzado cerrado</b> y poca cosa en los bolsillos.</li><li><b>Combina con las calas</b>: mira <a href="/blog/menorca-calas.html">las calas de Menorca</a> y <a href="/blog/ciutadella-que-ver.html">qué ver en Ciutadella</a>.</li></ul></div>
 
-<p>Si te gustan las fiestas de verano, mira también las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan de Alicante 2027</a>.</p>
+<p>Si te gustan las fiestas de verano, mira también las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan de Alicante 2027</a> y <a href="/blog/sant-joan-barcelona-2027.html">Sant Joan en Barcelona</a>.</p>
 
 <p>📅 Más fiestas de 2027: <a href="/blog/fiestas-santa-tecla-tarragona-2027.html">Santa Tecla</a> · <a href="/blog/la-merce-barcelona-2027.html">La Mercè</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 

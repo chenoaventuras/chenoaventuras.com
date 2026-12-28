@@ -67,7 +67,7 @@ En **2027** la noche grande es el **23 de junio**, miércoles. Te cuento qué ve
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llega pronto</b>: las playas se llenan al caer la noche.</li><li><b>Si quieres encender tu propia hoguera</b>, consulta antes las normas del Concello: no las doy aquí porque cambian cada año.</li><li><b>Alojamiento</b>: reserva con tiempo, esa noche la ciudad se llena.</li><li><b>Combina</b> la fiesta con <a href="/blog/coruna-que-ver.html">qué ver en A Coruña</a> y la <a href="/blog/torre-de-hercules.html">Torre de Hércules</a>.</li></ul></div>
 
-<p>Para ver otras fiestas de San Juan, mira las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de Alicante 2027</a>, y para planificar el año, el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+<p>Para ver otras fiestas de San Juan, mira las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de Alicante 2027</a> y <a href="/blog/sant-joan-barcelona-2027.html">la verbena de Barcelona</a>, y para planificar el año, el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <!--actividades-->
 

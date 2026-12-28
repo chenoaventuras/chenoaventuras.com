@@ -86,15 +86,26 @@ Una basílica de **Gaudí** que lleva en obras desde 1882, un casco gótico de c
 
 <p>🎄 <strong>¿Vas en diciembre?</strong> Mira las fechas de luces y mercados en <a href="/blog/navidad-en-barcelona.html">Navidad en Barcelona 2026</a>.</p>
 
-<p>🐉 <strong>Gaudí en el paseo de Gràcia:</strong> la <a href="/blog/casa-batllo.html">Casa Batlló</a>, con precios y visita nocturna.</p>
+<div class="guide__head"><span class="eyebrow">Sitio a sitio</span><h2>Todos los planes de Barcelona, uno a uno</h2></div>
+<ul>
+<li>🐉 <strong>Gaudí:</strong> <a href="/blog/sagrada-familia.html">Sagrada Família</a>, <a href="/blog/casa-batllo.html">Casa Batlló</a>, <a href="/blog/la-pedrera-casa-mila.html">La Pedrera</a>, <a href="/blog/park-guell.html">Park Güell</a>, <a href="/blog/casa-vicens-barcelona.html">Casa Vicens</a> y <a href="/blog/colonia-guell-barcelona.html">Colònia Güell</a>, a 20 minutos en tren.</li>
+<li>🌈 <strong>Más modernismo:</strong> <a href="/blog/palau-de-la-musica-barcelona.html">Palau de la Música</a> y <a href="/blog/hospital-sant-pau-barcelona.html">Hospital de Sant Pau</a>.</li>
+<li>🚶 <strong>Barrios y miradores:</strong> <a href="/blog/barrio-gotico-barcelona.html">Barrio Gótico</a>, <a href="/blog/montjuic-barcelona.html">Montjuïc</a>, <a href="/blog/bunkers-del-carmel.html">Búnkers del Carmel</a> y <a href="/blog/tibidabo-barcelona.html">Tibidabo</a>.</li>
+<li>⛰️ <strong>Escapadas:</strong> <a href="/blog/montserrat.html">Montserrat</a> y <a href="/blog/sant-roma-de-sau.html">Sant Romà de Sau</a>, la iglesia que asoma del pantano.</li>
+</ul>
 
-<p>🗿 <strong>Más Gaudí:</strong> <a href="/blog/la-pedrera-casa-mila.html">La Pedrera (Casa Milà)</a>, con precios y visita nocturna.</p>
+<div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Fiestas de Barcelona en 2027, mes a mes</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Cuándo</th><th>Fiesta</th></tr></thead><tbody>
+<tr><td>5-7 febrero</td><td><a href="/blog/llum-bcn-2027.html">Llum BCN</a> y, el 12, Santa Eulàlia</td></tr>
+<tr><td>4-10 febrero</td><td><a href="/blog/carnaval-de-sitges-2027.html">Carnaval de Sitges</a></td></tr>
+<tr><td>23 abril</td><td><a href="/blog/sant-jordi-barcelona-2027.html">Sant Jordi</a></td></tr>
+<tr><td>23 junio</td><td><a href="/blog/sant-joan-barcelona-2027.html">Verbena de Sant Joan</a></td></tr>
+<tr><td>15-21 agosto</td><td><a href="/blog/fiestas-de-gracia-2027.html">Fiestas de Gràcia</a></td></tr>
+<tr><td>Septiembre</td><td><a href="/blog/la-merce-barcelona-2027.html">La Mercè</a></td></tr>
+<tr><td>Diciembre</td><td><a href="/blog/navidad-en-barcelona.html">Navidad en Barcelona</a></td></tr>
+</tbody></table></div>
 
 <!--faq-->
-
-<p>Si vas en abril, mira <a href="/blog/sant-jordi-barcelona-2027.html">Sant Jordi 2027 en Barcelona</a>. Si vas en septiembre, mira <a href="/blog/la-merce-barcelona-2027.html">La Mercè 2027</a>, con correfoc y piromusical.</p>
-
-<p>📅 A menos de una hora en tren: el <a href="/blog/carnaval-de-sitges-2027.html">Carnaval de Sitges 2027</a>, en febrero.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
