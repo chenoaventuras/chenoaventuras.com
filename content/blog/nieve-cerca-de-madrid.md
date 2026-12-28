@@ -31,6 +31,8 @@ faqTitulo: "Dudas sobre la nieve cerca de Madrid"
 faq:
   - q: "¿Dónde hay nieve cerca de Madrid?"
     a: "En la Sierra de Guadarrama: el Puerto de Navacerrada, el Puerto de Cotos (junto a Peñalara) y la estación de Valdesquí, a algo más de una hora de Madrid."
+  - q: "¿Qué pueblos con nieve hay cerca de Madrid?"
+    a: "Los que más opciones tienen son los más altos: Somosierra (1.433 m), Cercedilla (1.214 m), Navacerrada (1.203 m), La Granja (1.193 m), Riaza (1.190 m), Rascafría y Puebla de la Sierra (1.163 m). La nieve suele durar poco en los pueblos, así que ve al día siguiente de una nevada."
   - q: "¿Abre La Pinilla en la temporada 2026-2027?"
     a: "No. La estación lleva cerrada desde marzo de 2026: la empresa que la gestionaba está en concurso de acreedores y el Ayuntamiento de Riaza intenta recuperarla en los tribunales."
   - q: "¿Está abierta Valdesquí?"
@@ -77,6 +79,21 @@ Cuando nieva en la sierra, medio Madrid quiere subir a verla. La buena noticia: 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/nieve-cerca-de-madrid/valdesqui2.webp" alt="Pistas de esquí nevadas de Valdesquí" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Valdesquí</h3><p>La estación de esquí más activa de Madrid, en el término de Rascafría. Si quieres esquiar o dar clases en la sierra, es la primera que debes mirar. El aparcamiento se llena muy pronto.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/nieve-cerca-de-madrid/pinilla.webp" alt="Pistas nevadas de la estación de La Pinilla, en Segovia" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La Pinilla: este invierno, no</h3><p>La estación de <strong>Segovia</strong>, cerca de Riaza, <strong>no abre en 2026-2027</strong> por los problemas de la empresa que la gestionaba. No cuentes con ella para esquiar.</p></div></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">Sin subir a los puertos</span><h2>Pueblos con nieve cerca de Madrid</h2></div>
+
+<p>¿Solo quieres pasear entre tejados blancos y comer caliente? Ve a un pueblo alto y <strong>te ahorras el atasco del puerto</strong>. Estos son los que tienen más papeletas:</p>
+
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Pueblo</th><th>Altitud</th><th>Desde Madrid</th></tr></thead><tbody><tr><td><strong>Somosierra</strong></td><td>1.433 m</td><td>95 km · 1 h 10 min</td></tr><tr><td><strong>Cercedilla</strong></td><td>1.214 m</td><td>57 km · 55 min</td></tr><tr><td><strong>Navacerrada (el pueblo)</strong></td><td>1.203 m</td><td>51 km · 50 min</td></tr><tr><td><strong><a href="/blog/palacio-real-la-granja.html">La Granja</a> (Segovia)</strong></td><td>1.193 m</td><td>97 km · 1 h 20 min</td></tr><tr><td><strong>Riaza (Segovia)</strong></td><td>1.190 m</td><td>119 km · 1 h 30 min</td></tr><tr><td><strong><a href="/blog/pueblos-negros-guadalajara.html">Majaelrayo</a> (Guadalajara)</strong></td><td>1.186 m</td><td>124 km · 2 h</td></tr><tr><td><strong>Rascafría</strong></td><td>1.163 m</td><td>98 km · 1 h 25 min</td></tr><tr><td><strong>Puebla de la Sierra</strong></td><td>1.163 m</td><td>113 km · 1 h 45 min</td></tr><tr><td><strong>Canencia</strong></td><td>1.150 m</td><td>85 km · 1 h 10 min</td></tr></tbody></table></div>
+
+<p>⚠️ <strong>Que estén altos no asegura nieve.</strong> En los pueblos suele durar poco: lo mejor es ir <strong>al día siguiente de una nevada</strong>, con la predicción de la AEMET mirada para ese municipio.</p>
+
+<ul>
+<li>🏘️ <strong>El más alto:</strong> Somosierra, justo al lado de la A-1. Sobre el papel, el que más opciones tiene.</li>
+<li>🚆 <strong>Sin coche:</strong> Cercedilla, que tiene tren de Cercanías desde Madrid.</li>
+<li>🏰 <strong>El más bonito con nieve:</strong> La Granja, con su palacio y las montañas detrás.</li>
+<li>🖤 <strong>El más de cuento:</strong> Majaelrayo, con sus casas de pizarra negra.</li>
+</ul>
 
 <div class="guide__head"><span class="eyebrow">Sin coche</span><h2>Cómo subir a la nieve en transporte público</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Autobús 691</strong>: sale del intercambiador de <strong>Moncloa</strong> hacia el Puerto de Navacerrada y Valdesquí. Los días de nieve se llena: ve en los primeros.</li><li><strong>Otros puertos</strong>: si solo quieres pisar nieve, los puertos de <strong>Navafría</strong> y <strong>Canencia</strong> suelen tener menos gente que Navacerrada.</li><li><strong>Tren de Cotos (C-9)</strong>: está <strong>cerrado por obras</strong> desde mayo de 2024 y a finales de diciembre no hemos encontrado fecha de reapertura. Mientras tanto hay un autobús sustitutivo entre Cercedilla y Cotos que puede suspenderse con nieve.</li></ul>

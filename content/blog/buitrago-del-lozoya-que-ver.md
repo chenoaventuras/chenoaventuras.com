@@ -107,6 +107,8 @@ Pasear por el pueblo, el museo y buena parte de la muralla es gratuito. Si quier
 <p>Buitrago es uno de los pueblos con más historia de la sierra norte. Los autores antiguos mencionan una fortaleza celtíbera en este meandro del Lozoya, y los visigodos y los musulmanes la reforzaron. Tras la conquista cristiana pasó a Castilla, y en el <strong>siglo XII</strong> se reformó su <strong>muralla</strong>, que se amplió y reformó de nuevo en el siglo XIV. Hoy es una de las murallas más largas y mejor conservadas de la Comunidad de Madrid y es <strong>Monumento Nacional desde 1931</strong>.</p>
 <p>En la Edad Media la villa perteneció a la poderosa familia <strong>Mendoza</strong>, que construyó el castillo (entre finales del siglo XIV y el XVI) y promovió la iglesia gótico-mudéjar de <strong>Santa María del Castillo</strong>, del siglo XIV-XV. El castillo se dañó gravemente en la Guerra de la Independencia. Dentro de las murallas hay también un museo con obras del pintor Pablo Picasso.</p>
 
+<p>❄️ Si buscas nieve, sube un poco más por la A-1 hasta Somosierra. Aquí tienes <a href="/blog/nieve-cerca-de-madrid.html">dónde ver nieve cerca de Madrid</a>.</p>
+
 <!--cerca-->
 ## Para completar la escapada
 

@@ -91,6 +91,8 @@ Te cuento qué pueblos ver, en qué orden, la ruta a la cascada de **Despeñalag
 <div class="guide__head"><span class="eyebrow">Comer</span><h2>Qué comer</h2></div>
 <p>Es tierra de <strong>cabrito y cordero asado</strong>, <strong>migas de pastor</strong>, setas en temporada y miel de la Alcarria. En varios de los pueblos hay restaurantes y casas rurales que dan de comer, pero son pocos y pequeños: <strong>reserva</strong>, sobre todo en otoño y los fines de semana.</p>
 
+<p>❄️ ¿Vas en invierno? Majaelrayo está a casi 1.200 metros: mira <a href="/blog/nieve-cerca-de-madrid.html">qué pueblos cercanos a Madrid tienen más opciones de nieve</a>.</p>
+
 <!--cerca-->
 <div class="guide__head"><span class="eyebrow">Qué ver cerca</span><h2>Para completar la escapada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/hayedo-de-montejo.html">Hayedo de Montejo</a>:</strong> un hayedo único en Madrid (a menos de una hora en coche).</li><li><strong><a href="/blog/puerto-de-la-puebla-sierra-del-rincon.html">Sierra del Rincón</a>:</strong> una ruta en coche por la sierra (a menos de una hora en coche).</li><li><strong><a href="/blog/pueblos-de-colores-segovia.html">Pueblos de colores (Riaza, Segovia)</a>:</strong> pueblos rojos y ocres (a unos 30 minutos en coche).</li><li><strong><a href="/blog/atienza-que-ver.html">Atienza</a>:</strong> castillo y plaza del Trigo (a menos de una hora en coche).</li></ul>
