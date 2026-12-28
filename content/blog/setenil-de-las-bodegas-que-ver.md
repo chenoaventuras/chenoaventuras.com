@@ -133,6 +133,8 @@ Te cuento qué ver, el origen de su curioso nombre y cómo llegar 👇
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Entrada desde Ronda y Arriate, junto al colegio Virgen del Carmen:</strong> la más fácil si llegas por la CA-9122.</li><li><strong>Junto al campo de fútbol:</strong> gratis y solo de día. Es una buena segunda opción si la entrada está llena.</li><li><strong>Calle Ancha:</strong> otro aparcamiento municipal gratuito.</li></ul>
 <p>Ten en cuenta que la vuelta es <strong>cuesta arriba</strong>. En días de mucha gente, algunos visitantes cuentan que les cobraron unos euros en la zona de la entrada: mira la señalización. <strong>En autocaravana</strong>, no entres en el casco: el Camping El Nogalejo está a 1,2 km.</p>
 
+<p>🌑 ¿Vienes en verano de 2027? El 2 de agosto hay <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total de Sol</a> y Ronda, a un paso, está dentro de la franja.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve entre semana</b>: los fines de semana y puentes se llena de visitantes.</li><li><b>Prueba los productos locales</b>: chacinas, quesos de la sierra y aceite: los bares bajo la roca son el sitio perfecto.</li><li><b>Combínalo con Ronda</b>: están a 25 minutos y juntos hacen un día redondo.</li><li><b>Aparca fuera</b>: entrar con el coche por las calles estrechas es una aventura que no merece la pena.</li></ul></div>
 
 <!--faq-->

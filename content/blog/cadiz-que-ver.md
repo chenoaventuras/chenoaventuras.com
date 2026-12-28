@@ -90,6 +90,8 @@ Te cuento qué ver, la cámara oscura de la Torre Tavira, cuándo ver el atardec
 
 <p>🐴 A media hora en tren o coche: <a href="/blog/jerez-de-la-frontera-que-ver.html">Jerez de la Frontera</a>, con sus bodegas, su Alcázar y los caballos que bailan.</p>
 
+<p>🌑 <strong>2 de agosto de 2027:</strong> Cádiz se quedará a oscuras 2 minutos y 55 segundos. Mira la <a href="/blog/eclipse-solar-2-agosto-2027.html">guía del eclipse total</a>, con la hora en cada pueblo.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Atardecer en la Caleta</b>: es un ritual gaditano.</li><li><b>Desayuno en el Mercado</b>: churros o tostada entre puestos de pescado.</li><li><b>Pescaíto en cartucho</b>: para comer paseando.</li><li><b>Sube a una torre</b>: Cádiz se entiende desde arriba.</li><li><b>Febrero, Carnaval</b>: reserva alojamiento con meses de antelación.</li></ul></div>
 
 <p>A media hora, <a href="/blog/feria-del-caballo-jerez-2027.html">Jerez celebra su Feria del Caballo</a> en primavera.</p>

@@ -69,6 +69,8 @@ En <strong>2027</strong>, la feria caería previsiblemente en torno al <strong>1
 <div class="guide__head"><span class="eyebrow">Cómo es</span><h2>Feria de día y feria de noche</h2></div>
 <p>De día, la fiesta está en el <strong>centro histórico</strong>: música, bailes, verdiales y el típico vino dulce de Málaga, el <strong>cartojal</strong>. De noche, la fiesta se traslada al <strong>recinto ferial de Cortijo de Torres</strong>, con casetas, conciertos y atracciones. La noche de apertura hay <strong>fuegos artificiales</strong>.</p>
 
+<p>🌑 Dos semanas antes de la feria, el 2 de agosto, Málaga vivirá un <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total de Sol</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Reserva alojamiento pronto</b>: agosto en Málaga se llena.</li><li><b>Consulta el programa oficial</b> cuando salga.</li><li><b>Para ir al recinto</b>, usa transporte público o taxi: el aparcamiento es complicado.</li><li><b>Combina con la ciudad</b>: <a href="/blog/malaga-que-ver.html">qué ver en Málaga</a>.</li></ul></div>
 
 <p>Otras fiestas de verano: <a href="/blog/fiestas-la-blanca-vitoria-2027.html">La Blanca de Vitoria</a> y <a href="/blog/aste-nagusia-bilbao-2027.html">la Aste Nagusia de Bilbao</a>.</p>

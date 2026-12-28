@@ -100,6 +100,8 @@ Te cuento su historia (que empieza mucho antes de lo que parece), qué ver en el
 
 <p>Si vas a pasar el día en la ciudad, te cuento el resto (Monte Hacho, el Desnarigado, el Parque Marítimo y la Mujer Muerta) en <a href="/blog/ceuta-que-ver.html">qué ver en Ceuta</a>. Desde la costa también se ve un rincón curioso: el <a href="/blog/penon-de-velez-de-la-gomera.html">Peñón de Vélez de la Gomera</a>. Y si te gusta el norte de África español, Melilla tiene otro gran tesoro: su <a href="/blog/melilla-ruta-modernista.html">ruta modernista</a>.</p>
 
+<p>🌑 Si vienes en verano de 2027, el 2 de agosto hay <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total de Sol</a> y Ceuta es donde más dura de España.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Apúntate a la Puerta Califal nada más llegar</b>: los grupos son pequeños y se llenan.</li><li><b>Mira el foso desde el Puente del Cristo</b>: es la foto clásica, y es gratis.</li><li><b>Kayak con mar en calma</b>: revisa el viento del Estrecho el día antes.</li><li><b>Vuelve de noche</b>: la iluminación del foso merece un segundo paseo.</li><li><b>Combina con el Monte Hacho</b>: de las murallas al Hacho tienes la historia defensiva de Ceuta completa.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

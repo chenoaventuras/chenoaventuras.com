@@ -81,6 +81,8 @@ Te cuento el horario de 2026, cuánto cuesta, cómo es la visita y cómo llegar 
 <div class="guide__tip"><h3>🧭 Con excursión</h3><p>Desde Málaga: <a href="https://www.civitatis.com/es/malaga/tour-frigiliana-cuevas-nerja/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Nerja y Frigiliana</a> o con <a href="https://www.civitatis.com/es/malaga/excursion-nerja-frigiliana-acebuchal/?aid=110968" target="_blank" rel="noopener sponsored">El Acebuchal</a>.</p></div>
 </div>
 
+<p>🌑 El 2 de agosto de 2027 Nerja verá el <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total de Sol</a> durante 1 minuto y 38 segundos.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Compra online</b> y elige hora: en verano y puentes hay colas.</li><li><b>Descarga la audioguía</b> antes de entrar.</li><li><b>Calzado cómodo</b>: hay escaleras y el suelo puede estar húmedo.</li><li><b>No te olvides del museo</b>: tienes 10 días para usarlo.</li><li><b>Combínala con</b> <a href="/blog/frigiliana-que-ver.html">Frigiliana</a>, a 15 minutos, y con <a href="/blog/malaga-que-ver.html">Málaga</a>.</li></ul></div>
 
 <!--faq-->

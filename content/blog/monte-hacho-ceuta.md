@@ -93,6 +93,8 @@ Te cuento qué ver, cómo recorrerlo y lo que conviene saber antes de ir 👇
 
 <p>Para el resto de la ciudad (kayak por el foso, Parque Marítimo y la Mujer Muerta), mira <a href="/blog/ceuta-que-ver.html">qué ver en Ceuta</a>, y para la historia de su gran frente defensivo, las <a href="/blog/murallas-reales-ceuta.html">Murallas Reales</a>. Si te gustan los rincones fronterizos, no te pierdas el <a href="/blog/penon-de-velez-de-la-gomera.html">Peñón de Vélez de la Gomera</a>.</p>
 
+<p>🌑 El monte Hacho será uno de los grandes balcones del <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total del 2 de agosto de 2027</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Día despejado</b>: es lo que marca la diferencia en las vistas.</li><li><b>Sube al mirador de San Antonio</b>: la mejor panorámica de Ceuta.</li><li><b>Mañana para el Desnarigado</b>: el museo suele abrir solo por la mañana.</li><li><b>Gafas de snorkel</b> para la cala del Desnarigado.</li><li><b>Agua y calma al volante</b>: carretera estrecha y sin servicios.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

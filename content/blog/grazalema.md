@@ -98,6 +98,8 @@ Te cuento por qué llueve tanto, el bosque «de la época del hielo» que escond
 
 <p>🍷 A algo menos de hora y media está <a href="/blog/jerez-de-la-frontera-que-ver.html">Jerez de la Frontera</a>: bodegas, caballos y flamenco para cerrar el viaje.</p>
 
+<p>🌑 Grazalema está justo en el borde del <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total del 2 de agosto de 2027</a>: mira la duración pueblo a pueblo.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva chubasquero</b>: aunque estés en Cádiz.</li><li><b>Pide el permiso</b>: para el Pinsapar y la Garganta Verde, que tienen cupo.</li><li><b>Pueblos blancos</b>: combina con Zahara de la Sierra y Setenil.</li></ul></div>
 
 <!--faq-->

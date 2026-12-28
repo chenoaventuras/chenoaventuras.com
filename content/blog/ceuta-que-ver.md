@@ -115,6 +115,8 @@ Te cuento qué ver y qué aventuras hacer 👇
 
 <p>Si quieres ver más a fondo lo imprescindible, tengo un post de la <a href="/blog/monte-hacho-ceuta.html">vuelta al Monte Hacho</a> y otro de las <a href="/blog/murallas-reales-ceuta.html">Murallas Reales y su foso</a>. Y si te quedas con ganas, también te cuento qué ver en <a href="/blog/melilla-que-ver.html">Melilla</a>.</p>
 
+<p>🌑 <strong>2 de agosto de 2027:</strong> Ceuta será el lugar de España donde más dure el <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total de Sol</a>: 4 minutos y 49 segundos.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Haz el kayak por el foso</b>: la experiencia más diferente de Ceuta.</li><li><b>Rodea el Monte Hacho</b>: miradores al Estrecho y, en días claros, Gibraltar enfrente.</li><li><b>Snorkel en sus calas</b>: las aguas del Estrecho son muy ricas en vida marina.</li><li><b>Prueba la mezcla de culturas</b>: un té con hierbabuena en una tetería después de comer pescado del Estrecho.</li><li><b>Atardecer en el Chorrillo o en Benzú</b>: con Marruecos y la Mujer Muerta al fondo.</li><li><b>Aprovecha que no hay IVA</b>: llena el depósito antes de coger el ferry de vuelta.</li></ul></div>
 
 <!--faq-->

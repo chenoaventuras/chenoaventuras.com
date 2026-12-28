@@ -92,6 +92,8 @@ Te cuento qué ver, cómo hacer la mejor foto del Puente Nuevo (desde abajo) y a
 
 <p>🗿 A hora y media en coche está <a href="/blog/antequera-que-ver.html">Antequera</a>: dólmenes prehistóricos, Alcazaba y el Torcal.</p>
 
+<p>🌑 El 2 de agosto de 2027 Ronda se quedará a oscuras 1 minuto y 19 segundos: <a href="/blog/eclipse-solar-2-agosto-2027.html">todo sobre el eclipse total</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Baja al fondo del Tajo</b>: la vista del puente desde abajo es la que buscan todos los fotógrafos.</li><li><b>Ve temprano o quédate a dormir</b>: a media mañana llegan las excursiones de la costa.</li><li><b>La Mina de la Casa del Rey Moro</b>: una escalera excavada en la roca que baja hasta el río: lleva calzado cómodo.</li><li><b>Combínala con Setenil</b>: el pueblo bajo la roca está a solo 20 minutos.</li></ul></div>
 
 <!--faq-->

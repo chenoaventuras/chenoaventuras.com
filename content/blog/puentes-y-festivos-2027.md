@@ -78,6 +78,8 @@ El calendario laboral de **2027** ya está publicado en el BOE. Estas son las fe
 
 <!--actividades-->
 
+<p>🌑 Apunta también el lunes 2 de agosto de 2027: <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total de Sol en el sur de España</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para aprovechar los puentes</h2><ul><li><b>Reserva pronto</b>: los puentes largos y la Semana Santa son los de más demanda del año.</li><li><b>Pacta los días con la empresa</b>: para ampliar un puente con vacaciones hay que acordarlo con tiempo.</li><li><b>Sal temprano</b>: viernes por la tarde o sábado a primera hora evita los atascos.</li><li><b>Mira el tiempo</b> antes de cerrar planes de montaña o nieve.</li></ul></div>
 
 <p>Para ideas de fiestas con fecha, mira <a href="/blog/carnavales-espana-2027.html">Carnavales 2027</a>, <a href="/blog/fallas-valencia-2027.html">Fallas de Valencia</a> y <a href="/blog/san-fermin-pamplona-2027.html">San Fermín</a>.</p>

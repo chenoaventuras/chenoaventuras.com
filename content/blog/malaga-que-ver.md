@@ -103,6 +103,8 @@ Te cuento qué ver, cuándo entrar gratis en la Alcazaba, cómo subir a las cubi
 
 <p>🗿 <strong>A unos 50 km:</strong> <a href="/blog/antequera-que-ver.html">Antequera</a>, con dólmenes de 6.000 años Patrimonio Mundial y una Alcazaba con vistas.</p>
 
+<p>🌑 <strong>2 de agosto de 2027:</strong> en Málaga se hará de noche a las 10:48. Aquí tienes la <a href="/blog/eclipse-solar-2-agosto-2027.html">guía del eclipse total</a>, con la hora en cada pueblo.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Domingo por la tarde</b>: Alcazaba y Gibralfaro gratis.</li><li><b>Sube a Gibralfaro</b> en autobús y baja andando.</li><li><b>Espetos al atardecer</b> en la Malagueta.</li><li><b>Pide un «sombra»</b> en una cafetería del centro.</li><li><b>Evita agosto a mediodía</b>: hace mucho calor y hay mucha gente.</li></ul></div>
 
 <p>🦇 <strong>Excursión desde Málaga:</strong> la <a href="/blog/cueva-de-nerja.html">Cueva de Nerja</a>.</p>

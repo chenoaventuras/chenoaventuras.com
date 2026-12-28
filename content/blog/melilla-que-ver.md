@@ -89,6 +89,8 @@ Te cuento qué ver en una escapada 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Melilla</h2></div>
 <div class="guide__howto"><p>Hay <strong>vuelos</strong> directos desde Málaga, Madrid y otras ciudades, y <strong>ferris</strong> desde Málaga, Almería y Motril (el trayecto en barco dura varias horas).</p><p>La ciudad se recorre a pie: Melilla la Vieja y el centro modernista están muy cerca.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Melilla+la+Vieja" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🌑 <strong>2 de agosto de 2027:</strong> Melilla verá el <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total de Sol</a> durante 4 minutos y 34 segundos.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Haz la ruta modernista con un plano</b>: la Oficina de Turismo tiene itinerarios marcados.</li><li><b>Baja a las Cuevas del Conventico</b>: la visita más aventurera de la ciudad.</li><li><b>Atardecer desde las murallas</b>: con el mar y el puerto a tus pies.</li><li><b>Prueba la gastronomía local</b>: con influencias de las distintas culturas de la ciudad.</li></ul></div>
 
 <!--faq-->
