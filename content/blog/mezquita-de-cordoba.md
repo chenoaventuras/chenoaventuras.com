@@ -3,6 +3,7 @@ title: 'Mezquita de Córdoba: entradas, visita gratis y curiosidades'
 seoTitle: 'Mezquita de Córdoba: entradas, horario y cómo entrar gratis'
 seoDescription: 'Mezquita-Catedral de Córdoba: precio de la entrada (15 €), horario, cómo visitarla gratis por la mañana, la torre, la visita nocturna y qué ver dentro.'
 date: 2026-10-10T08:00:00.000Z
+updated: 2026-12-28
 lugar: 'Mezquita-Catedral de Córdoba'
 lat: 37.8789
 lng: -4.7794
@@ -15,7 +16,7 @@ wide: true
 faqTitulo: "Dudas sobre la Mezquita de Córdoba"
 faq:
   - q: "¿Cuánto cuesta la entrada a la Mezquita de Córdoba?"
-    a: "La entrada general cuesta 15 €. Hay reducida de 12 € para mayores de 65 años, estudiantes y titulares del Carnet Joven, y los menores de 10 años entran gratis."
+    a: "La entrada general cuesta 15 €. Hay reducida de 12 € para mayores de 65 años, estudiantes de 15 a 26 y Carnet Joven, y de 8 € para niños de 10 a 14 años, personas con discapacidad (hasta el 64 %) y adultos de familia numerosa. Los menores de 10 años y quienes han nacido o viven en la diócesis de Córdoba entran gratis."
   - q: "¿Se puede visitar la Mezquita de Córdoba gratis?"
     a: "Sí: de lunes a sábado, de 8:30 a 9:30, la entrada es gratuita, salvo días de celebraciones extraordinarias y sin grupos."
   - q: "¿Cuánto tiempo se tarda en ver la Mezquita?"
@@ -25,7 +26,7 @@ faq:
   - q: "¿Por qué hay una catedral dentro de la mezquita?"
     a: "Tras la conquista cristiana de Córdoba en 1236 la mezquita se consagró como catedral, y en el siglo XVI se construyó en su centro una gran nave renacentista."
   - q: "¿Qué horario tiene la Mezquita de Córdoba?"
-    a: "La visita general suele ser de 10:00 a 19:00, pero cambia según el día y las celebraciones: confírmalo en la web oficial."
+    a: "Cambia según la época y las celebraciones. A finales de diciembre de 2026 abre de 10:00 a 18:00; con más horas de luz suele cerrar a las 19:00. El acceso se corta 30 minutos antes del cierre."
 actividades:
   - t: "Visita guiada por la Mezquita de Córdoba"
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-mezquita-cordoba/"
@@ -60,7 +61,7 @@ Entras y, de repente, estás en un **bosque de columnas** con arcos rojos y blan
 
 Te cuento cuánto cuesta, cómo entrar gratis y las curiosidades que no te puedes perder 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada general a la <strong>Mezquita-Catedral de Córdoba</strong> cuesta 15 € (12 € reducida, gratis para menores de 10 años). Se puede entrar <strong>gratis de lunes a sábado de 8:30 a 9:30</strong>, llegando con tiempo porque 10 minutos antes se cierra el acceso. La torre campanario cuesta 4 € más.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada general a la <strong>Mezquita-Catedral de Córdoba</strong> cuesta <strong>15 €</strong> (12 € reducida, 8 € de 10 a 14 años y gratis para menores de 10). En invierno abre de <strong>10:00 a 18:00</strong>. Se puede entrar <strong>gratis de lunes a sábado de 8:30 a 9:30</strong>, llegando con tiempo porque 10 minutos antes se cierra el acceso. La torre campanario cuesta 4 € más.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la Mezquita de Córdoba. <a class="btn" href="https://www.civitatis.com/es/cordoba/visita-guiada-mezquita-cordoba/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
@@ -70,10 +71,10 @@ Te cuento cuánto cuesta, cómo entrar gratis y las curiosidades que no te puede
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Mezquita de Córdoba: entradas y horario</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Entradas</h3><p>Se compran en la web oficial o en el centro de recepción del <strong>Patio de San Eulogio</strong>.</p>
-<ul class="guide__prices"><li><span>General</span><b>15 €</b></li><li><span>Reducida (mayores de 65, estudiantes, Carnet Joven)</span><b>12 €</b></li><li><span>Menores de 10 años</span><b>Gratis</b></li><li><span>Torre campanario</span><b>4 €</b></li><li><span>Visita nocturna «El Alma de Córdoba»</span><b>25 €</b></li></ul>
+<ul class="guide__prices"><li><span>General</span><b>15 €</b></li><li><span>Reducida (mayores de 65, estudiantes, Carnet Joven)</span><b>12 €</b></li><li><span>Niños de 10 a 14, discapacidad y adultos de familia numerosa</span><b>8 €</b></li><li><span>Niños de 10 a 14 de familia numerosa</span><b>6 €</b></li><li><span>Menores de 10 años y nacidos o residentes en la diócesis</span><b>Gratis</b></li><li><span>Torre campanario</span><b>4 €</b></li><li><span>Visita nocturna «El Alma de Córdoba»</span><b>25 €</b></li></ul>
 </div>
 <div class="guide__tip"><h3>🆓 Visita gratis</h3><p>De <strong>lunes a sábado, de 8:30 a 9:30</strong>, la entrada es gratuita (salvo celebraciones extraordinarias y sin grupos). Llega con tiempo: 10 minutos antes se cierra el acceso.</p></div>
-<div class="guide__tip"><h3>🕒 Horario</h3><p>La visita general suele ser de <strong>10:00 a 19:00</strong>, aunque cambia según el día y las celebraciones. Se deja de vender entrada media hora antes del cierre.</p></div>
+<div class="guide__tip"><h3>🕒 Horario</h3><p>A finales de diciembre, de <strong>10:00 a 18:00</strong>; con más horas de luz suele cerrar a las <strong>19:00</strong>. Cambia por celebraciones: mira tu fecha en la web oficial. El acceso se corta <strong>30 minutos antes</strong> del cierre.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>Una mezquita con una catedral dentro</h2></div>

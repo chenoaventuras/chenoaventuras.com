@@ -3,6 +3,7 @@ title: 'Museo Guggenheim Bilbao: precio, horario y qué ver por fuera y por dent
 seoTitle: 'Guggenheim Bilbao: precio de la entrada, horario y qué ver'
 seoDescription: 'Museo Guggenheim Bilbao: precio (15 €, gratis menores de 18), horario y lunes de apertura, audioguía incluida, Puppy, Mamá y La materia del tiempo de Serra, y cómo llegar en metro o tranvía.'
 date: 2026-11-23T18:30:00.000Z
+updated: 2026-12-28
 lugar: 'Museo Guggenheim Bilbao'
 lat: 43.2687
 lng: -2.9340
@@ -29,6 +30,8 @@ faq:
     a: "Según la web oficial, 15 € para adultos y 7,5 € para estudiantes de 18 a 25 años y mayores de 65. Los menores de 18 años entran gratis. La audioguía está incluida."
   - q: "¿Qué horario tiene el Guggenheim Bilbao?"
     a: "De martes a domingo, de 10:00 a 19:00. Cierra los lunes, salvo algunos (como el 7 y el 28 de diciembre y los lunes de verano). En Semana Santa y verano cierra a las 20:00. El 24 y 31 de diciembre, hasta las 17:00; cerrado el 25 de diciembre y el 1 de enero."
+  - q: "¿Hay entrada conjunta del Guggenheim y el Bellas Artes de Bilbao?"
+    a: "Sí. Cuesta 20 € para adultos y 10 € para estudiantes y jubilados, según la web del Guggenheim."
   - q: "¿Hay algún día gratis en el Guggenheim?"
     a: "No hay días gratis generales, pero los menores de 18 entran siempre gratis y el último día de cada exposición hay un 50 % de descuento de 16:00 a 19:00."
   - q: "¿Qué se puede ver gratis fuera del Guggenheim?"
@@ -55,7 +58,7 @@ Te cuento cuánto cuesta, el horario, qué ver gratis y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Guggenheim</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>15 €</strong> adultos; <strong>7,5 €</strong> estudiantes (18-25) y mayores de 65. <strong>Menores de 18, gratis</strong>.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>15 €</strong> adultos; <strong>7,5 €</strong> estudiantes (18-25) y mayores de 65. <strong>Menores de 18, gratis</strong>. La entrada conjunta con el <strong>Museo de Bellas Artes</strong> (Bilbao Museoa) cuesta <strong>20 €</strong>, 10 € la reducida.</p></div>
 <div class="guide__tip"><h3>🕙 Horario</h3><p>De <strong>martes a domingo, 10:00-19:00</strong>. Lunes cerrado, salvo el 7 y 28 de diciembre y en verano.</p></div>
 <div class="guide__tip"><h3>🎧 Audioguía</h3><p><strong>Incluida</strong>: se escucha en el móvil escaneando un código QR.</p></div>
 <div class="guide__tip"><h3>🎄 Navidad</h3><p>24 y 31 de diciembre, hasta las 17:00. Cerrado el 25 de diciembre y el 1 de enero.</p></div>

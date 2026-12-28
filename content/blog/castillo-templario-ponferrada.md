@@ -16,9 +16,13 @@ faq:
   - q: "¿Cuándo llegaron los templarios a Ponferrada?"
     a: "En 1211 el rey Alfonso IX donó la villa a la Orden del Temple, que en 1226 ya la había fortificado. Los templarios permanecieron hasta la disolución de la orden en 1312."
   - q: "¿Cuánto cuesta entrar al Castillo de Ponferrada?"
-    a: "La entrada general cuesta 6 € y la reducida 4 € (estudiantes, jóvenes, jubilados y peregrinos con credencial, entre otros). Los miércoles la entrada es gratuita. Confirma los precios en la web municipal."
+    a: "La entrada general cuesta 6 € y la reducida 4 € (estudiantes, jóvenes, jubilados y peregrinos con credencial, entre otros). Los miércoles es gratis para todos, y los menores de 14 años no pagan nunca."
   - q: "¿Qué día cierra el Castillo de Ponferrada?"
-    a: "Cierra todos los lunes. De martes a domingo abre de 10:00 a 14:00 y por la tarde con horario según la temporada: de 16:00 a 18:00 en invierno y de 16:30 a 20:30 de abril a septiembre."
+    a: "Cierra todos los lunes. De martes a domingo abre de 10:00 a 14:00 y por la tarde con horario según la temporada: de 16:00 a 18:00 de noviembre a febrero, de 16:00 a 19:00 en marzo y octubre, y de 16:30 a 20:30 de abril a septiembre. La taquilla cierra media hora antes."
+  - q: "¿Cuándo es gratis el Castillo de Ponferrada?"
+    a: "Todos los miércoles que abra y, además, el 23 de abril, el 12 de octubre y el 6 de diciembre. Los menores de 14 años entran siempre gratis."
+  - q: "¿Cuánto se tarda en ver el Castillo de Ponferrada?"
+    a: "Unos 90 minutos de media, según la web del castillo."
   - q: "¿Cuándo es la Noche Templaria de Ponferrada?"
     a: "A finales de junio o principios de julio, según el año, con desfiles, cenas históricas y mercado medieval. En 2026 se celebró del 27 al 30 de junio."
   - q: "¿A qué distancia están Las Médulas de Ponferrada?"
@@ -34,13 +38,13 @@ actividades:
     u: "https://www.civitatis.com/es/ponferrada/free-tour-ponferrada/"
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
-updated: 2026-12-15
+updated: 2026-12-28
 ---
 Murallas almenadas, torres, un puente levadizo y la cruz templaria por todas partes. El **Castillo de Ponferrada** parece sacado de una novela de caballeros… y en parte lo es, porque aquí la leyenda de los **templarios** está en cada piedra.
 
 Además, Ponferrada es la puerta de entrada a **Las Médulas**, otro de los paisajes más increíbles de España 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Castillo de los Templarios de Ponferrada</strong> (León) cuesta unos 6 € la entrada general y <strong>cierra los lunes</strong>. Se ve en 1-2 horas; con Las Médulas, un día completo. Fernando II de León cedió Ponferrada al Temple a finales del siglo XII para proteger a los peregrinos del Camino.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Castillo de los Templarios de Ponferrada</strong> (León) cuesta <strong>6 €</strong> (reducida 4 €) y es <strong>gratis los miércoles</strong>. Abre de martes a domingo de <strong>10:00 a 14:00</strong> y por la tarde desde las <strong>16:00</strong> (16:30 de abril a septiembre); <strong>cierra los lunes</strong>. Se ve en unos 90 minutos.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo templario</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>⛪</b><span>Basílica de la Encina</span></div><div><b>🌙</b><span>Noche Templaria</span></div><div><b>⛏️</b><span>Las Médulas</span></div></div>
@@ -49,11 +53,11 @@ Además, Ponferrada es la puerta de entrada a **Las Médulas**, otro de los pais
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Ponferrada</strong>, capital de El Bierzo (León), en pleno Camino de Santiago.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El castillo en <strong>1-2 horas</strong>. Con Las Médulas, <strong>un día completo</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Unos <strong>6 €</strong> la entrada general, con reducida para jóvenes y mayores. Cierra los lunes.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>6 €</strong> la entrada general y <strong>4 €</strong> la reducida. <strong>Miércoles, gratis.</strong> Cierra los lunes.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Los templarios y la Virgen de la Encina</h2></div>
-<p>A finales del siglo XII, el rey <strong>Fernando II de León</strong> cedió Ponferrada a la <strong>Orden del Temple</strong> para proteger a los peregrinos del Camino de Santiago. Los templarios ampliaron la fortaleza hasta que la orden se disolvió a principios del siglo XIV. Después siguieron las obras, y por eso el castillo mezcla partes de varias épocas.</p><div class="guide__legend"><h3>🌳 La Virgen de la Encina</h3><p>Cuenta la tradición que los templarios, al cortar madera para el castillo, encontraron una imagen de la Virgen escondida en el tronco de una <strong>encina</strong>. Es la <strong>Virgen de la Encina</strong>, patrona de El Bierzo, que tiene su basílica a pocos pasos del castillo.</p></div>
+<p>Los reyes de León confiaron Ponferrada a la <strong>Orden del Temple</strong> para proteger a los peregrinos del Camino de Santiago. Los templarios ampliaron la fortaleza hasta que la orden se disolvió a principios del siglo XIV. Después siguieron las obras, y por eso el castillo mezcla partes de varias épocas.</p><div class="guide__legend"><h3>🌳 La Virgen de la Encina</h3><p>Cuenta la tradición que los templarios, al cortar madera para el castillo, encontraron una imagen de la Virgen escondida en el tronco de una <strong>encina</strong>. Es la <strong>Virgen de la Encina</strong>, patrona de El Bierzo, que tiene su basílica a pocos pasos del castillo.</p></div>
 
 <!--enr-->
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Del Temple a la fortaleza de hoy: fechas clave</h2></div>
@@ -66,9 +70,10 @@ Además, Ponferrada es la puerta de entrada a **Las Médulas**, otro de los pais
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Horario y precio del Castillo de Ponferrada</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>🕒 Horario</h3><p>De martes a domingo, de <strong>10:00 a 14:00</strong> y por la tarde según la temporada: de 16:00 a 18:00 (noviembre a febrero) y de 16:30 a 20:30 (abril a septiembre). <strong>Cierra los lunes.</strong></p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>6 €</strong>, reducida <strong>4 €</strong>. Los <strong>miércoles es gratis</strong>. Precios consultados en octubre de 2026.</p></div>
+<div class="guide__tip"><h3>🕒 Horario</h3><p>De <strong>martes a domingo</strong>, mañana y tarde, según la tabla de abajo. <strong>Cierra los lunes</strong>, y la taquilla, media hora antes. En fechas como Semana Santa puede cambiar.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>6 €</strong>, reducida <strong>4 €</strong> (estudiantes, jubilados, desempleados y peregrinos con credencial). <strong>Gratis</strong> los miércoles, el 23 de abril, el 12 de octubre y el 6 de diciembre, y siempre para menores de 14 años. Web oficial, 28 de diciembre de 2026.</p></div>
 </div>
+<div style="overflow-x:auto;margin:1rem 0 1.6rem"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Meses</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Mañana</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Tarde</th></tr></thead><tbody><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Noviembre a febrero</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">10:00-14:00</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">16:00-18:00</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Marzo y octubre</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">10:00-14:00</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">16:00-19:00</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Abril a septiembre</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">10:00-14:00</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">16:30-20:30</td></tr></tbody></table></div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Ponferrada</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
