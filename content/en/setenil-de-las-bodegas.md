@@ -5,6 +5,7 @@ seoDescription: 'Setenil de las Bodegas (Cádiz), the white village with houses 
 excerpt: 'What to see in Setenil de las Bodegas (Cádiz), the village with houses tucked under huge rocks: Cuevas del Sol and de la Sombra, the castle tower, viewpoints and how to get there from Ronda, Málaga or Seville.'
 es: setenil-de-las-bodegas-que-ver
 date: 2026-12-27T09:00:00.000Z
+updated: 2026-12-28
 lugar: 'Setenil de las Bodegas'
 lat: 36.8636
 lng: -5.1814
@@ -24,7 +25,11 @@ faq:
   - q: "Is Setenil de las Bodegas in Cádiz or Málaga?"
     a: "It is in the province of Cádiz, right on the border with Málaga and very close to Ronda."
   - q: "How far is Setenil from Ronda?"
-    a: "About 19 km, around 25 minutes by car."
+    a: "About 19 km: around 25 minutes by car or 45 minutes by bus."
+  - q: "Is there a bus from Ronda to Setenil?"
+    a: "Yes, line 66 (Grupo Paco Pepe): five buses a day Monday to Friday and three on Saturdays. It takes 45 minutes and costs €2.32 (May 2026 fare). There is no service on Sundays or public holidays."
+  - q: "Can I get to Setenil by train?"
+    a: "There is a station, but it is about 5 km from the village and very few trains stop there. It is easier to take a train to Ronda and continue by bus or car."
   - q: "How long do I need?"
     a: "2–3 hours to walk around the village calmly. If you want to have lunch there and climb the tower, allow half a day."
   - q: "Why are the houses under the rock?"
@@ -38,7 +43,7 @@ There are pretty white villages… and then there is **Setenil de las Bodegas**.
 
 Here is what to see, where its curious name comes from and how to get there 👇
 
-<div class="article__callout"><strong>Quick answer:</strong> <strong>Setenil de las Bodegas</strong> is in the <strong>province of Cádiz</strong>, on the border with Málaga and about <strong>25 minutes from Ronda</strong> by car. In <strong>2–3 hours</strong> you can walk around the village, famous for its <strong>houses built under the rock</strong>.</div>
+<div class="article__callout"><strong>Quick answer:</strong> <strong>Setenil de las Bodegas</strong> is in the <strong>province of Cádiz</strong>, on the border with Málaga and about <strong>25 minutes from Ronda</strong> by car. There is also a <strong>bus from Ronda</strong> (45 minutes, €2.32, no service on Sundays). In <strong>2–3 hours</strong> you can walk around the village, famous for its <strong>houses built under the rock</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">At a glance</span><h2>What you will find</h2></div>
 <div class="etiles"><div><b>🏠</b><span>Houses under rock</span></div><div><b>🕳️</b><span>Cuevas de la Sombra</span></div><div><b>🗼</b><span>Castle tower</span></div><div><b>🌄</b><span>Viewpoints</span></div></div>
@@ -74,7 +79,15 @@ Here is what to see, where its curious name comes from and how to get there 👇
 <li><span>From <strong>Seville</strong></span><b>115 km · 1 h 45 min</b></li>
 <li><span>From <strong>Cádiz</strong></span><b>135 km · 2 h</b></li>
 <li><span>From <strong>Granada</strong></span><b>170 km · 2 h 20 min</b></li>
-</ul><p>The streets are narrow and parking inside the village is hard. Leave the car in the <strong>car parks at the entrance</strong> and walk in.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Setenil+de+las+Bodegas" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Directions on Google Maps</a></div></div>
+</ul><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Setenil+de+las+Bodegas" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Directions on Google Maps</a></div></div>
+
+<h3>🚌 By bus from Ronda</h3>
+<p><strong>Line 66</strong> (Grupo Paco Pepe) links Ronda and Setenil in <strong>45 minutes</strong>. A single ticket costs <strong>€2.32</strong> (May 2026 fare). <strong>No buses on Sundays or public holidays.</strong></p>
+<div style="overflow-x:auto;margin:1rem 0 1.6rem"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Ronda → Setenil</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Setenil → Ronda</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Days</th></tr></thead><tbody><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">8:45 → 9:30</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">7:15 → 8:00</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Mon–Sat</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">—</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">9:30 → 10:15</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Mon–Sat</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">11:30 → 12:15</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">12:15 → 13:00</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Mon–Fri only</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">13:10 → 13:55</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">13:55 → 14:40</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Mon–Sat</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">16:30 → 17:15</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">—</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Mon–Sat</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">18:00 → 18:45</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">18:45 → 19:30</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Mon–Fri only</td></tr></tbody></table></div>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Morning trip, Monday to Saturday:</strong> leave Ronda at 8:45 and come back at 13:55, with more than four hours in the village.</li><li><strong>Afternoon trip, Monday to Friday:</strong> leave at 11:30, have lunch under the rock and come back at 18:45.</li></ul>
+<p>Check your date on the <a href="https://lineas.grupopacopepe.com/" target="_blank" rel="noopener">bus company website</a> before you go (timetable checked on 28 December 2026).</p>
+<h3>🅿️ Where to park</h3>
+<p>Do not try to drive to Cuevas del Sol or Cuevas de la Sombra. Park at the <strong>entrance from Ronda, next to the Virgen del Carmen school</strong>, or by the <strong>football pitch</strong> (free, daytime only). Both are about a 10-minute walk, uphill on the way back.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Cheno's tips</span><h2>To make the most of it</h2><ul><li><b>Go on a weekday</b>: weekends and bank holidays get very busy.</li><li><b>Try local products</b>: cured meats, mountain cheeses and olive oil, in the bars under the rock.</li><li><b>Combine it with Ronda</b>: 25 minutes away, together they make a perfect day.</li><li><b>Park outside</b>: driving into the narrow streets is not worth it.</li></ul></div>
 
