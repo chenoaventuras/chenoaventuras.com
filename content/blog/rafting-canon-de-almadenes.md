@@ -32,6 +32,12 @@ faq:
 actividades:
   - t: "Rafting en el Cañón de Almadenes + Cueva del Puerto"
     u: "https://www.getyourguide.es/calasparra-l178427/calasparra-tour-de-rafting-en-el-canon-de-almadenes-y-cueva-del-puerto-t425787/"
+  - t: "Rafting en el cañón de Almadenes"
+    u: "https://www.civitatis.com/es/calasparra/rafting-canon-almadenes/"
+  - t: "Visita guiada por Caravaca de la Cruz"
+    u: "https://www.civitatis.com/es/caravaca-de-la-cruz/visita-guiada-caravaca-cruz/"
+  - t: "Visita guiada por Cehegín"
+    u: "https://www.civitatis.com/es/cehegin/visita-guiada-cehegin/"
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
 guiaTitulo: 'Guía Región de Murcia en PDF'
 ---

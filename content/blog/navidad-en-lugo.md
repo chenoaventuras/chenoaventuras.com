@@ -29,6 +29,10 @@ actividadesTitulo: 'Planes en Lugo para estas Navidades'
 actividades:
   - t: "Free tour por Lugo"
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
+  - t: "Visita guiada por Lugo"
+    u: "https://www.civitatis.com/es/lugo/visita-guiada-lugo/"
+  - t: "Excursión a la playa de las Catedrales desde Lugo"
+    u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
 faqTitulo: "Dudas sobre la Navidad en Lugo"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Lugo en 2026?"

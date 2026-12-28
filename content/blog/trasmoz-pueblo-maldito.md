@@ -30,9 +30,16 @@ faq:
     a: "Por un conflicto por el agua con el Monasterio de Veruela: la que llegaba al pueblo cruzaba tierras del monasterio. El abad, con permiso del papa Julio II, pronunció una maldición solemne contra el señor de Trasmoz, sus descendientes y todo el pueblo."
   - q: "¿Cómo llegar a Trasmoz desde Zaragoza?"
     a: "En coche, en una hora. Está en las faldas del Moncayo, a unos 20 km de Tarazona."
+actividadesTitulo: 'Actividades cerca del Moncayo'
 actividades:
   - t: "Trasmoz: el pueblo excomulgado, con brujas y comida"
     u: "https://www.getyourguide.es/zaragoza-l1630/zaragoza-unico-pueblo-excomulgado-y-maldito-con-brujas-en-espana-y-comida-t815164/"
+  - t: "Free tour por Tudela"
+    u: "https://www.civitatis.com/es/tudela/free-tour-tudela/"
+  - t: "Tour en 4x4 por las Bardenas Reales"
+    u: "https://www.civitatis.com/es/arguedas/tour-4x4-bardenas-reales/"
+  - t: "Tour en buggy por las Bardenas Reales"
+    u: "https://www.civitatis.com/es/tudela/tour-buggy-bardenas-reales/"
 comer:
   - n: "El Hayedo de Sofía"
     r: 4.5

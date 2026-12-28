@@ -25,9 +25,14 @@ faq:
     a: "Está en la calle de Alcalá, en el barrio de Ventas, y tiene metro propio: Ventas, líneas 2 y 5."
   - q: "¿Cuánta gente cabe en Las Ventas?"
     a: "Casi 24.000 personas: es la plaza de toros más grande de España."
+actividadesTitulo: 'Actividades en Madrid'
 actividades:
   - t: "Tour de Las Ventas"
     u: "https://www.civitatis.com/es/madrid/tour-las-ventas/"
+  - t: "Tour de misterios y leyendas de Madrid"
+    u: "https://www.civitatis.com/es/madrid/tour-misterios-leyendas-madrid/"
+  - t: "Free tour por Chueca y Malasaña"
+    u: "https://www.civitatis.com/es/madrid/free-tour-chueca-malasana/"
 guia: /assets/guias/guia-madrid-curioso-chenoaventuras.pdf
 guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:

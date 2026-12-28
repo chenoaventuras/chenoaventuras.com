@@ -21,9 +21,14 @@ faq:
     a: "Sí, hay una casita-museo en el mismo edificio, con entrada barata."
   - q: "¿Hay una placa?"
     a: "Sí, el Ayuntamiento de Madrid colocó una placa en la fachada."
+actividadesTitulo: 'Actividades en Madrid'
 actividades:
   - t: "Tour por Madrid para familias"
     u: "https://www.civitatis.com/es/madrid/tour-madrid-familias/"
+  - t: "Entrada al Palacio Real con audioguía"
+    u: "https://www.civitatis.com/es/madrid/entradas-palacio-real-audioguia/"
+  - t: "Free tour por Madrid"
+    u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
 guia: /assets/guias/guia-madrid-curioso-chenoaventuras.pdf
 guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:

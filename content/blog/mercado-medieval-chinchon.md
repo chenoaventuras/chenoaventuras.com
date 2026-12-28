@@ -27,9 +27,14 @@ faq:
     a: "Desde 2004, cada mes de febrero."
   - q: "¿Dónde aparcar en el Mercado Medieval de Chinchón?"
     a: "En las zonas de aparcamiento que se habilitan en las afueras del pueblo, y subir andando a la Plaza Mayor."
+actividadesTitulo: 'Actividades en Chinchón y Aranjuez'
 actividades:
   - t: "Free tour por Chinchón"
     u: "https://www.civitatis.com/es/chinchon/free-tour-chinchon/"
+  - t: "Visita a la Bodega del Nero"
+    u: "https://www.civitatis.com/es/chinchon/visita-bodega-nero/"
+  - t: "Visita guiada por el Palacio Real de Aranjuez"
+    u: "https://www.civitatis.com/es/aranjuez/visita-guiada-palacio-aranjuez/"
 comer:
   - n: "Tenacitas seafood"
     r: 4.7

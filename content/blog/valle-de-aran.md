@@ -25,9 +25,12 @@ faq:
     a: "Porque sus aguas van al río Garona, que desemboca en el Atlántico, a diferencia del resto de ríos de Cataluña, que van al Mediterráneo."
   - q: "¿Cómo llegar al Valle de Arán desde Barcelona?"
     a: "En coche, en unas 4 horas, entrando por el túnel de Vielha."
+actividadesTitulo: 'Actividades en el Valle de Arán'
 actividades:
   - t: "Tour en 4x4 por el Valle de Arán: fauna, flora y paisajes"
     u: "https://www.getyourguide.es/vielha-l218675/4x4-sightseeing-tour-in-valle-d-aran-wildlife-flora-and-alpine-landscapes-t838426/"
+  - t: "Clase de esquí o snowboard en Baqueira Beret"
+    u: "https://www.civitatis.com/es/baqueira/clase-esqui-snowboard-baqueira-beret/"
 comer:
   - n: "Era Coquela"
     r: 4.7

@@ -24,9 +24,14 @@ faq:
     a: "Las Fuentes del Marqués, Moratalla, el Cañón de Almadenes y la Cueva del Puerto en Calasparra."
   - q: "¿Cómo llegar a Caravaca de la Cruz?"
     a: "En coche: está en el noroeste de la Región de Murcia, a una hora de Murcia capital."
+actividadesTitulo: 'Actividades en Caravaca y cerca'
 actividades:
   - t: "Visita guiada por Caravaca de la Cruz"
     u: "https://www.civitatis.com/es/caravaca-de-la-cruz/visita-guiada-caravaca-cruz/"
+  - t: "Visita guiada por Cehegín"
+    u: "https://www.civitatis.com/es/cehegin/visita-guiada-cehegin/"
+  - t: "Rafting en el cañón de Almadenes"
+    u: "https://www.civitatis.com/es/calasparra/rafting-canon-almadenes/"
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
 guiaTitulo: 'Guía Región de Murcia en PDF'
 comer:

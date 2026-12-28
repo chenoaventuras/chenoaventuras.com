@@ -30,6 +30,8 @@ faq:
 actividades:
   - t: "Excursión a Essaouira desde Marrakech"
     u: "https://www.civitatis.com/es/marrakech/excursion-essaouira/"
+  - t: "Free tour por Marrakech"
+    u: "https://www.civitatis.com/es/marrakech/free-tour-marrakech/"
 guia: /assets/guias/guia-marrakech-chenoaventuras.pdf
 guiaTitulo: 'Guía Marrakech y alrededores en PDF'
 comer:

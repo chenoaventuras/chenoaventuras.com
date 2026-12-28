@@ -26,9 +26,14 @@ faq:
     a: "En Belmonte, al sur de la provincia de Cuenca, a unos 90 minutos de Cuenca capital y a unas dos horas de Madrid."
   - q: "¿Cuánto dura la visita al Castillo de Belmonte?"
     a: "Una hora y media, por libre y con audioguía. Ojo: cierra los lunes."
+actividadesTitulo: 'Actividades en Belmonte y cerca'
 actividades:
   - t: "Entrada al castillo de Belmonte"
     u: "https://www.civitatis.com/es/belmonte/entrada-castillo-belmonte/"
+  - t: "Visita a la bodega Finca Antigua"
+    u: "https://www.civitatis.com/es/los-hinojosos/visita-bodega-finca-antigua/"
+  - t: "Visita a la bodega Mont Reaga"
+    u: "https://www.civitatis.com/es/monreal-del-llano/visita-bodega-mont-reaga/"
 comer:
   - n: "Casa Carlos"
     r: 4.9

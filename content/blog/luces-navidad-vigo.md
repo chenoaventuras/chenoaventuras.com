@@ -22,6 +22,10 @@ actividades:
     u: "https://www.civitatis.com/es/pontevedra/tour-pontevedra-luces-navidad-vigo/"
   - t: "Free tour por Vigo"
     u: "https://www.civitatis.com/es/vigo/free-tour-vigo/"
+  - t: "Barco de la Navidad en Vigo"
+    u: "https://www.civitatis.com/es/vigo/barco-navidad-vigo/"
+  - t: "Barco solidario de la Navidad en Vigo"
+    u: "https://www.civitatis.com/es/vigo/barco-solidario-navidad-vigo/"
 actividadesTitulo: 'Tours para ver las luces de Vigo'
 faqTitulo: "Dudas sobre la Navidad de Vigo"
 faq:

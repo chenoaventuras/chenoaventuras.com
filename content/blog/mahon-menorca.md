@@ -14,9 +14,16 @@ tags:
   - Spots
   - Islas Baleares
 wide: true
+actividadesTitulo: 'Actividades en Mahón y Menorca'
 actividades:
   - t: "Free tour por Mahón"
     u: "https://www.civitatis.com/es/mahon/free-tour-mahon/"
+  - t: "Tour en todoterreno por la Menorca desconocida"
+    u: "https://www.civitatis.com/es/fornells/jeep-safari-menorca/"
+  - t: "Paseo en barco por las calas del norte de Menorca"
+    u: "https://www.civitatis.com/es/fornells/paseo-barco-costa-norte-menorca/"
+  - t: "Free tour por Ciudadela"
+    u: "https://www.civitatis.com/es/ciudadela/free-tour-ciudadela/"
 faqTitulo: "Dudas sobre Mahón"
 faq:
   - q: "¿Qué ver en Mahón en un día?"

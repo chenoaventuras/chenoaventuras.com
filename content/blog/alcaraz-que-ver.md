@@ -16,6 +16,8 @@ wide: true
 actividades:
   - t: "Visita guiada por Albacete"
     u: "https://www.civitatis.com/es/albacete/visita-guiada-albacete/"
+  - t: "Tour en 4x4 por el nacimiento del río Mundo"
+    u: "https://www.civitatis.com/es/riopar/tour-4x4-nacimiento-rio-mundo/"
 actividadesTitulo: 'Actividades en Albacete'
 faqTitulo: "Dudas sobre Alcaraz"
 faq:

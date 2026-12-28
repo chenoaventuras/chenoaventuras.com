@@ -16,6 +16,10 @@ wide: true
 actividades:
   - t: "Senderismo por la Caldera de Taburiente"
     u: "https://www.civitatis.com/es/los-llanos-de-aridane/senderismo-caldera-taburiente/"
+  - t: "Visita al tubo volcánico Cueva de las Palomas"
+    u: "https://www.civitatis.com/es/los-llanos-de-aridane/espeleologia-cueva-palomas/"
+  - t: "Tour en 4x4 por La Palma"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/tour-4x4-la-palma/"
 faqTitulo: "Dudas sobre la Cascada de Colores"
 faq:
   - q: "¿Qué es la Cascada de Colores?"

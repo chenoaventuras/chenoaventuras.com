@@ -30,6 +30,8 @@ wide: true
 actividades:
   - t: "Tour navideño por Madrid: Plaza Mayor, Cortylandia y luces"
     u: "https://www.civitatis.com/es/madrid/tour-navidad-madrid/"
+  - t: "Visita guiada por Buitrago del Lozoya"
+    u: "https://www.civitatis.com/es/buitrago-lozoya/visita-guiada-buitrago-lozoya/"
 actividadesTitulo: 'Actividades en Buitrago y Madrid'
 faqTitulo: "Dudas sobre el Belén Viviente de Buitrago"
 faq:

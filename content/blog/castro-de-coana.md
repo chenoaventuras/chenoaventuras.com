@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Excursión a Avilés, Cudillero y Luarca"
     u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
+  - t: "Excursión a Avilés, Cudillero y Luarca desde Gijón"
+    u: "https://www.civitatis.com/es/gijon/excursion-aviles-cudillero-luarca/"
 faqTitulo: "Dudas sobre el Castro de Coaña"
 faq:
   - q: "¿Quién descubrió el Castro de Coaña?"

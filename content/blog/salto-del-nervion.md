@@ -27,9 +27,14 @@ faq:
     a: "En coche hasta el aparcamiento de Monte Santiago (Burgos), junto al puerto de Orduña. Desde allí son 30-40 minutos andando por una pista fácil."
   - q: "¿Se puede llegar en coche al Salto del Nervión?"
     a: "Hasta el mirador no: dejas el coche en Monte Santiago y caminas 30-40 minutos."
+actividadesTitulo: 'Actividades cerca del Salto del Nervión'
 actividades:
   - t: "Free tour por Bilbao"
     u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/"
+  - t: "Free tour por Vitoria"
+    u: "https://www.civitatis.com/es/vitoria/free-tour-vitoria/"
+  - t: "Visita guiada por la Torre de Murga"
+    u: "https://www.civitatis.com/es/murga/visita-guiada-torre-murga/"
 comer:
   - n: "Restaurante Hikei Orduña"
     r: 4.5

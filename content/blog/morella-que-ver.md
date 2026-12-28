@@ -12,9 +12,14 @@ tags:
   - Pueblos
   - Comunidad Valenciana
 wide: true
+actividadesTitulo: 'Actividades en Morella y Peñíscola'
 actividades:
   - t: "Visita guiada por Morella"
     u: "https://www.civitatis.com/es/morella/visita-guiada-morella/"
+  - t: "Excursión a Morella desde Peñíscola"
+    u: "https://www.civitatis.com/es/peniscola/excursion-morella/"
+  - t: "Visita guiada por Peñíscola y su castillo"
+    u: "https://www.civitatis.com/es/peniscola/visita-guiada-peniscola/"
 faqTitulo: "Dudas sobre Morella"
 faq:
   - q: "¿Qué ver en Morella en un día?"

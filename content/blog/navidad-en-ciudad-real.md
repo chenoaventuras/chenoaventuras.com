@@ -29,6 +29,12 @@ actividadesTitulo: 'Planes en Ciudad Real para estas Navidades'
 actividades:
   - t: "Free tour por Ciudad Real"
     u: "https://www.civitatis.com/es/ciudad-real/free-tour-ciudad-real/"
+  - t: "Tour de misterios y leyendas de Ciudad Real"
+    u: "https://www.civitatis.com/es/ciudad-real/tour-misterios-leyendas-ciudad-real/"
+  - t: "Tour del Quijote por Ciudad Real"
+    u: "https://www.civitatis.com/es/ciudad-real/tour-quijote-ciudad-real/"
+  - t: "Visita guiada por Almagro"
+    u: "https://www.civitatis.com/es/almagro/visita-guiada-almagro/"
 faqTitulo: "Dudas sobre la Navidad en Ciudad Real"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Ciudad Real en 2026?"

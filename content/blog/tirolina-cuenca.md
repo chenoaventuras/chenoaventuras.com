@@ -29,9 +29,16 @@ faq:
     a: "Sí, si cumplen el peso mínimo (unos 35-40 kg) y la altura mínima de 1,20 m. Confírmalo al reservar."
   - q: "¿Se pueden tirar dos personas a la vez?"
     a: "Sí, es una tirolina doble con dos cables en paralelo."
+actividadesTitulo: 'Actividades en Cuenca'
 actividades:
   - t: "Tour de Cuenca al completo con entradas"
     u: "https://www.civitatis.com/es/cuenca/visita-guiada-cuenca-completa/"
+  - t: "Tour nocturno por Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/tour-nocturno-cuenca/"
+  - t: "Excursión a la Ciudad Encantada y el río Cuervo"
+    u: "https://www.civitatis.com/es/cuenca/tour-ciudad-encantada-rio-cuervo/"
+  - t: "Free tour por Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/free-tour-cuenca/"
 comer:
   - n: "Restaurante Casa Manzar"
     r: 4.8

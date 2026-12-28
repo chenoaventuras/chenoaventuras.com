@@ -11,9 +11,16 @@ tags:
   - Actividades
   - Asturias
 wide: true
+actividadesTitulo: 'Actividades en los Picos de Europa'
 actividades:
   - t: "Excursión a los Picos de Europa + Cueva del Queso de Cabrales"
     u: "https://www.civitatis.com/es/cangas-onis/picos-europa-cueva-queso-cabrales/"
+  - t: "Excursión a los lagos de Covadonga desde Cangas de Onís"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
+  - t: "Entrada al teleférico de Fuente Dé"
+    u: "https://www.civitatis.com/es/fuente-de/entrada-teleferico-fuente-de/"
+  - t: "Entrada al balneario de La Hermida"
+    u: "https://www.civitatis.com/es/la-hermida/entrada-balneario-la-hermida/"
 faqTitulo: "Dudas sobre la Ruta del Cares"
 faq:
   - q: "¿Cuántos kilómetros tiene la Ruta del Cares?"

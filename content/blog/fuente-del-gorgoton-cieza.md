@@ -31,6 +31,8 @@ faq:
 actividades:
   - t: "Rafting en el Cañón de Almadenes (Cieza-Calasparra)"
     u: "https://www.getyourguide.es/murcia-l3484/murcia-almadenes-canyon-rafting-with-monigotes-cave-visit-t385327/"
+  - t: "Rafting en el cañón de Almadenes"
+    u: "https://www.civitatis.com/es/calasparra/rafting-canon-almadenes/"
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
 guiaTitulo: 'Guía Región de Murcia en PDF'
 comer:

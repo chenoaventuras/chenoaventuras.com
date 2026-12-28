@@ -33,9 +33,16 @@ faq:
     a: "En el Valle de Tena (Huesca), a unos 8 km por carretera del pueblo de Panticosa."
   - q: "¿Se puede visitar el Balneario de Panticosa sin entrar al spa?"
     a: "Sí, pasear por el entorno, el lago y las cascadas es gratis. Solo pagas si entras a las termas."
+actividadesTitulo: 'Actividades en el Pirineo aragonés'
 actividades:
   - t: "Vuelo en parapente biplaza en el Pirineo"
     u: "https://www.getyourguide.es/panticosa-l188186/vuelo-en-parapente-biplaza-en-el-pirineo-t1398071/"
+  - t: "Vía ferrata del Sorrosal"
+    u: "https://www.civitatis.com/es/torla-ordesa/via-ferrata-sorrosal/"
+  - t: "Visita guiada por la estación de Canfranc"
+    u: "https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/"
+  - t: "Raquetas de nieve en Ordesa"
+    u: "https://www.civitatis.com/es/torla-ordesa/raquetas-nieve-ordesa-monte-perdido/"
 comer:
   - n: "Restaurante Casa Patro"
     r: 4.7

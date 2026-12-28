@@ -16,7 +16,11 @@ wide: true
 actividades:
   - t: "Visita guiada por Tui y su catedral"
     u: "https://www.civitatis.com/es/tui/visita-guiada-tui-catedral/"
-actividadesTitulo: 'Visita guiada en Tui'
+  - t: "Visita guiada por Tui y Valença do Minho"
+    u: "https://www.civitatis.com/es/tui/visita-guiada-tui-valenca-minho/"
+  - t: "Tour por los miradores del Monte Aloia"
+    u: "https://www.civitatis.com/es/tui/senderismo-miradores-monte-aloia/"
+actividadesTitulo: 'Actividades en Tui'
 faqTitulo: "Dudas sobre Tui"
 faq:
   - q: "¿Qué ver en Tui en un día?"
