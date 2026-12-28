@@ -94,6 +94,7 @@ Aquí tienes la **hora y la duración exactas en 105 municipios**, los mejores s
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ronda-que-ver/puente.webp" alt="Puente Nuevo de Ronda" loading="lazy" decoding="async" /><span class="gcard__n">07</span></div><div class="gcard__body"><h3>Ronda: 1 min 19 s</h3><p>El Tajo a oscuras puede ser de las fotos del año. En la sierra, <a href="/blog/grazalema.html">Grazalema</a> se queda en 42 segundos. Mira <a href="/blog/ronda-que-ver.html">qué ver en Ronda</a>.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-de-nerja/torca.webp" alt="Entorno de la Cueva de Nerja" loading="lazy" decoding="async" /><span class="gcard__n">08</span></div><div class="gcard__body"><h3>Nerja y la costa de Granada</h3><p><strong>Almuñécar</strong> 1 min 49 s, <strong>Motril</strong> 1 min 42 s y <strong>Nerja</strong> 1 min 38 s, donde está <a href="/blog/cueva-de-nerja.html">la Cueva de Nerja</a>. <a href="/blog/frigiliana-que-ver.html">Frigiliana</a>, solo 44 segundos.</p></div></li>
 </ol>
+<p>Si eliges <strong>Tarifa</strong>, prepara el viaje con <a href="/blog/tarifa-que-ver.html">qué ver en Tarifa</a>: playas, castillo y cómo llegar.</p>
 <p>¿Y <strong>Melilla</strong>? 4 minutos y 34 segundos, casi como Tarifa y seguramente con menos gente. Aquí tienes <a href="/blog/melilla-que-ver.html">qué ver en Melilla</a>.</p>
 
 <!--actividades-->

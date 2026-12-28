@@ -3,7 +3,7 @@ title: 'Punta de Tarifa: el punto más al sur de la Europa continental'
 seoTitle: 'Punta de Tarifa: el extremo sur de Europa entre dos mares'
 seoDescription: 'Punta de Tarifa (Punta Marroquí): dónde está, cómo llegar andando desde el puerto en unos 10 minutos, si se puede entrar en la Isla de las Palomas y por qué es el punto más al sur de la Europa continental.'
 date: 2026-10-10T09:00:00.000Z
-updated: 2026-12-15
+updated: 2026-12-28
 lugar: 'Punta de Tarifa'
 lat: 36.0042
 lng: -5.6103
@@ -18,7 +18,9 @@ faq:
   - q: "¿Cuál es el punto más al sur de Europa?"
     a: "De la Europa continental, la Punta de Tarifa (Cádiz)."
   - q: "¿Se puede entrar en la Isla de las Palomas?"
-    a: "Es zona militar; solo se accede al interior con visitas organizadas. El camino hasta la entrada es libre."
+    a: "Por libre, no: el paso termina en la puerta. En diciembre de 2026 la web de turismo avisa de que las visitas al centro de interpretación están canceladas por problemas técnicos. El camino hasta la entrada sí es libre."
+  - q: "¿Dónde está la Punta de Tarifa?"
+    a: "En la provincia de Cádiz, en el extremo sur de la Isla de las Palomas, unida al pueblo de Tarifa por un camino. Está a 105 km de Cádiz y a 21 de Algeciras."
   - q: "¿A qué distancia está África?"
     a: "A unos 14 km en el punto más estrecho del Estrecho de Gibraltar."
   - q: "¿Dónde se juntan el Atlántico y el Mediterráneo?"
@@ -36,12 +38,12 @@ actividades:
     u: "https://www.civitatis.com/es/tarifa/excursion-tanger/"
   - t: "Free tour por las ruinas de Baelo Claudia"
     u: "https://www.civitatis.com/es/tarifa/free-tour-bolonia-baelo-claudia/"
-  - t: "Excursión a Vejer y Medina Sidonia"
-    u: "https://www.civitatis.com/es/cadiz/excursion-vejer-medina-sidonia/"
-  - t: "Paseo en catamarán por la bahía de Cádiz"
-    u: "https://www.civitatis.com/es/cadiz/paseo-catamaran-bahia-cadiz/"
-  - t: "Free tour por Cádiz"
-    u: "https://www.civitatis.com/es/cadiz/free-tour-cadiz/"
+  - t: "Free tour por Tarifa, con final en la isla"
+    u: "https://www.civitatis.com/es/tarifa/free-tour-tarifa/"
+  - t: "Paseo en velero a la isla de las Palomas"
+    u: "https://www.civitatis.com/es/tarifa/paseo-barco-isla-palomas/"
+  - t: "Ferry de ida y vuelta de Tarifa a Tánger"
+    u: "https://www.civitatis.com/es/tarifa/ferry-tanger/"
 comer:
   - n: "Restaurante Los Argentinos"
     r: 4.9
@@ -67,9 +69,9 @@ guiaTitulo: 'Guía Cádiz en PDF'
 ---
 A un lado, el **Atlántico**. Al otro, el **Mediterráneo**. Y enfrente, a solo **14 km**, **África**. La **Punta de Tarifa** es el **punto más al sur de la Europa continental**.
 
-Te cuento cómo llegar al cartel de los dos mares y qué más hacer en Tarifa 👇
+Te cuento cómo llegar al cartel de los dos mares. Y si vas a pasar el día, aquí tienes <a href="/blog/tarifa-que-ver.html">qué ver en Tarifa</a> 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Punta de Tarifa</strong> (Isla de las Palomas) es el punto más al sur de la Europa continental, a 36° de latitud norte. El camino hasta el cartel de los dos mares (Atlántico y Mediterráneo) es <strong>gratis</strong>; la isla es zona militar, así que el interior solo se visita con visitas organizadas. En días claros se ve Marruecos.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Punta de Tarifa</strong> (Isla de las Palomas) es el punto más al sur de la Europa continental, a 36° de latitud norte. El camino hasta el cartel de los dos mares (Atlántico y Mediterráneo) es <strong>gratis</strong>; al interior de la isla no se puede pasar por libre, y en diciembre de 2026 las visitas organizadas están canceladas. En días claros se ve Marruecos.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧭</b><span>Punto más al sur</span></div><div><b>🌍</b><span>África enfrente</span></div><div><b>🌬️</b><span>Capital del viento</span></div><div><b>🏖️</b><span>Playa de los Lances</span></div><div><b>🌊</b><span>Dos mares</span></div></div>
@@ -77,7 +79,7 @@ Te cuento cómo llegar al cartel de los dos mares y qué más hacer en Tarifa �
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Punta de Tarifa</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Isla de las Palomas</strong>, unida a Tarifa (Cádiz) por un camino junto al puerto.</p></div>
-<div class="guide__tip"><h3>🪖 Ojo</h3><p>La isla es <strong>zona militar</strong>: el camino hasta la entrada es libre, pero el interior solo con visitas organizadas.</p></div>
+<div class="guide__tip"><h3>🪖 Ojo</h3><p>El camino hasta la puerta es libre; <strong>al interior no se pasa por tu cuenta</strong>. En diciembre de 2026 las visitas al centro de interpretación están <a href="https://turismodetarifa.com/que-visitar/isla-tarifa/" target="_blank" rel="noopener">canceladas</a>: pregunta en el 678 904 046.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>Llegar a la entrada y ver los carteles de los dos mares: <strong>gratis</strong>.</p></div>
 </div>
 
@@ -85,7 +87,13 @@ Te cuento cómo llegar al cartel de los dos mares y qué más hacer en Tarifa �
 <p>La punta está a <strong>36° de latitud norte</strong>. Ningún punto de la Europa continental está más al sur. Aquí está también la línea que separa los dos mares: en el camino hay un cartel que pone <strong>Océano Atlántico</strong> en un lado y <strong>Mar Mediterráneo</strong> en el otro.</p><div class="guide__legend"><h3>🌍 África enfrente</h3><p>En días claros, las montañas de Marruecos se ven tan cerca que parece que se puedan tocar. Desde el puerto de Tarifa salen ferris a <strong>Tánger</strong> en menos de una hora.</p></div><div class="guide__legend"><h3>💨 La capital del viento</h3><p>Tarifa es uno de los sitios con más viento de Europa (Levante y Poniente). Por eso es la capital del <strong>kitesurf</strong> y el windsurf.</p></div>
 
 <div class="guide__head"><span class="eyebrow">La isla</span><h2>La Isla de las Palomas y el faro</h2></div>
-<p>La Punta de Tarifa no es un cabo suelto: es el <strong>extremo suroeste de la Isla de las Palomas</strong> (también llamada isla de Tarifa), que está justo frente al casco urbano. Es un promontorio con el <strong>faro de Punta de Tarifa</strong> sobre la cota más alta de la isla. Según varias fuentes, la isla quedó unida a tierra por una calzada a comienzos del siglo XIX (1808) y estuvo ocupada por una instalación militar hasta principios de este siglo; hoy parte sigue siendo zona restringida, por eso solo se llega libremente hasta la entrada.</p>
+<p>La Punta de Tarifa no es un cabo suelto: es el <strong>extremo sur de la Isla de las Palomas</strong> (también llamada isla de Tarifa), justo frente al pueblo. La isla es <strong>más grande que todo el casco histórico</strong>, y en la punta está el faro.</p>
+<div class="guide__tips guide__tips--2">
+<div class="guide__tip"><h3>🗼 Un faro dentro de una torre</h3><p>El <strong>faro</strong>, del siglo XIX, aprovecha una torre de vigilancia de <strong>1588</strong>. Según Turismo de Tarifa, fue el primero del Estrecho.</p></div>
+<div class="guide__tip"><h3>⚱️ Tumbas fenicias</h3><p>En la parte del puerto hay <strong>tumbas excavadas en la roca</strong>, de entre los siglos VI y IV antes de Cristo. Se piensa que también pudo haber un templo.</p></div>
+<div class="guide__tip"><h3>🐚 Roca hecha de conchas</h3><p>La <strong>piedra ostionera</strong> son playas antiguas convertidas en roca. De aquí salió la del castillo de Guzmán el Bueno, y todavía se ve la cantera.</p></div>
+<div class="guide__tip"><h3>🌊 Una isla hasta 1808</h3><p>Ese año se construyó el camino que la une al pueblo y que desde entonces <strong>separa los dos mares</strong>. La arena acumulada formó <strong>Playa Chica</strong>.</p></div>
+</div>
 <p>A este punto también se le llama <strong>Punta Marroquí</strong>. Es, además, la divisoria geográfica entre el Atlántico y el Mediterráneo en el <strong>Estrecho de Gibraltar</strong>, y por eso Tarifa recibe tanto viento y tantos aficionados al kitesurf y al windsurf.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en la Punta de Tarifa</h2></div>

@@ -77,6 +77,8 @@ Te cuento cómo llegar, qué ver y cómo organizar el día 👇
 
 <p>🌑 Toda esta costa verá el <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total del 2 de agosto de 2027</a>, con más de cuatro minutos de oscuridad.</p>
 
+<p>¿Te quedas a dormir cerca? Mira <a href="/blog/tarifa-que-ver.html">qué ver en Tarifa</a>, a media hora.</p>
+
 <p>De camino a Bolonia, para en <a href="/blog/vejer-de-la-frontera-que-ver.html">Vejer de la Frontera</a>: queda a unos 45 minutos y se ve en medio día.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve a primera hora</b>: menos gente y mejor luz en el yacimiento.</li><li><b>Combina cultura y playa</b>: yacimiento por la mañana y playa por la tarde.</li><li><b>Respeta la duna</b>: hay zonas protegidas: sigue las indicaciones.</li><li><b>Lleva protección solar y agua</b>: casi no hay sombra.</li><li><b>Cuidado con el viento</b>: en Tarifa el levante y el poniente son fuertes.</li></ul></div>
