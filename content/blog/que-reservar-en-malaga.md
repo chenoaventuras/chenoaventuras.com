@@ -75,7 +75,7 @@ Málaga se ve a pie, pero las mejores excursiones salen desde aquí. Esto es lo 
 <li><strong>El Torcal:</strong> abrígate, porque arriba hace más fresco que en la costa.</li>
 </ul>
 
-<p>🌊 ¿Te quedas en la Costa del Sol? Mira <a href="/blog/marbella-que-ver.html">qué ver en Marbella</a>, con sus planes por tierra y por mar.</p>
+<p>🌊 ¿Te quedas en la Costa del Sol? Mira <a href="/blog/marbella-que-ver.html">qué ver en Marbella</a>, con sus planes por tierra y por mar, y <a href="/blog/torremolinos-que-ver.html">qué ver en Torremolinos</a>, con excursiones que salen desde allí.</p>
 
 <!--faq-->
 

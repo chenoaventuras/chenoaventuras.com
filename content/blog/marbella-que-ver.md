@@ -99,7 +99,7 @@ Yates, coches caros y famosos de los ochenta. Esa es la Marbella que todos tenem
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Empieza con el <a href="https://www.civitatis.com/es/marbella/free-tour-marbella/?aid=110968" target="_blank" rel="noopener sponsored" style="color:inherit">free tour</a></b>: sale del parque de la Alameda y dura hora y media.</li><li><b>Mira la carta antes de sentarte</b> en la plaza de los Naranjos. A dos calles, los precios bajan.</li><li><b>Ve a las dunas entre semana</b>: el parking de Cabopino se llena pronto.</li><li><b>Guarda Puerto Banús para el final del día</b>: gana mucho con las luces.</li></ul></div>
 
-Para seguir por la provincia: [Málaga capital](/blog/malaga-que-ver.html), [Ronda](/blog/ronda-que-ver.html), el [Caminito del Rey](/blog/caminito-del-rey.html), [Júzcar, el pueblo azul](/blog/juzcar-pueblo-pitufo.html), y [Frigiliana](/blog/frigiliana-que-ver.html).
+Para seguir por la provincia: [Málaga capital](/blog/malaga-que-ver.html), [Torremolinos](/blog/torremolinos-que-ver.html), [Ronda](/blog/ronda-que-ver.html), el [Caminito del Rey](/blog/caminito-del-rey.html), [Júzcar, el pueblo azul](/blog/juzcar-pueblo-pitufo.html), y [Frigiliana](/blog/frigiliana-que-ver.html).
 
 <!--faq-->
 

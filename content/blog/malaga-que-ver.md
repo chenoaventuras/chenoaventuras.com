@@ -109,7 +109,7 @@ Te cuento qué ver, cuándo entrar gratis en la Alcazaba, cómo subir a las cubi
 
 <p>🦇 <strong>Excursión desde Málaga:</strong> la <a href="/blog/cueva-de-nerja.html">Cueva de Nerja</a>.</p>
 
-<p>🛥️ <strong>A 50 minutos:</strong> <a href="/blog/marbella-que-ver.html">Marbella</a>, con casco antiguo blanco, dunas y Puerto Banús.</p>
+<p>🛥️ <strong>A 50 minutos:</strong> <a href="/blog/marbella-que-ver.html">Marbella</a>, con casco antiguo blanco, dunas y Puerto Banús. Mucho más cerca, a 20 minutos, está <a href="/blog/torremolinos-que-ver.html">Torremolinos</a>.</p>
 
 <p>🪨 <strong>Excursión desde Málaga:</strong> el <a href="/blog/torcal-de-antequera.html">Torcal de Antequera</a>, con rutas y lanzadera.</p>
 
