@@ -74,6 +74,8 @@ Palma se ve a pie, pero lo mejor de la isla queda fuera. Esto es lo que yo reser
 <li><strong>Temporada alta:</strong> en verano reserva con más antelación.</li>
 </ul>
 
+<p>🔥 El martes 19 de enero de 2027 es la <a href="/blog/sant-sebastia-palma-2027.html">Revetla de Sant Sebastià en Palma</a>: conciertos gratis en cinco plazas, hogueras y torrada en la calle.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>

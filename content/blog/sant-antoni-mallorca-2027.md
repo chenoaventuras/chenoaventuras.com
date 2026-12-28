@@ -83,6 +83,8 @@ En **2027**, el santo cae en **domingo 17 de enero**, así que la gran noche, la
 
 <p>📅 Más planes para este mes: <a href="/blog/fiestas-enero-2027.html">todas las fiestas de enero de 2027</a>, día a día.</p>
 
+<p>🔥 El martes 19 de enero de 2027 es la <a href="/blog/sant-sebastia-palma-2027.html">Revetla de Sant Sebastià en Palma</a>: conciertos gratis en cinco plazas, hogueras y torrada en la calle.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Abrígate</b>: en enero las noches en Mallorca son frescas.</li><li><b>Llega pronto</b> al piromusical de sa Pobla para coger sitio.</li><li><b>Lleva una linterna pequeña</b>: algunas calles están poco iluminadas.</li><li><b>Aprovecha el día</b>: mira <a href="/blog/mallorca-que-ver.html">qué ver en Mallorca</a> y <a href="/blog/palma-de-mallorca-que-ver.html">qué ver en Palma</a>.</li></ul></div>
 
 <p>Si buscas más planes de invierno, mira los <a href="/blog/carnavales-espana-2027.html">carnavales de España en 2027</a>.</p>

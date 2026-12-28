@@ -93,6 +93,8 @@ Te cuento qué ver, el famoso «ocho de luz» de la catedral, el castillo de Bel
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Mi plan favorito en Palma: recorrer el paseo marítimo en bici y acabar con algo fresco frente a la catedral. Es la mejor forma de ver la ciudad sin prisas.</p></div>
 
+<p>🔥 El martes 19 de enero de 2027 es la <a href="/blog/sant-sebastia-palma-2027.html">Revetla de Sant Sebastià en Palma</a>: conciertos gratis en cinco plazas, hogueras y torrada en la calle.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Foto en el Parc de la Mar</b>: la catedral reflejada al atardecer.</li><li><b>Bellver el domingo</b>: gratis y con las mejores vistas.</li><li><b>Mira el calendario</b>: si vas un 2 de febrero o 11 de noviembre, no te pierdas el «ocho».</li><li><b>Asómate a los portones</b>: los patios del casco antiguo son un tesoro escondido.</li><li><b>Ensaimada para llevar</b>: en su caja octogonal.</li><li><b>En Navidad</b>: mercados, belenes y Cabalgata en <a href="/blog/navidad-en-palma.html">la Navidad en Palma</a>.</li></ul></div>
 
 <p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>

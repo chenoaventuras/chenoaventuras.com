@@ -97,6 +97,8 @@ Te cuento las fechas y horarios oficiales y qué no perderte 👇
 <div class="guide__head"><span class="eyebrow">Fechas clave</span><h2>Nochevieja y Reyes en Palma</h2></div>
 <div class="guide__howto"><p><strong>31 de diciembre — Nochevieja en Cort:</strong> desde las 23:30, música con DJ; a las 00:00, campanadas; y fiesta de 00:05 a 02:00 en la plaza de Cort. Esa mañana, a las 12:00, se representa en Cort <strong>La Colcada</strong>.</p><p><strong>3 de enero:</strong> llegada oficial de los <strong>Pajes Reales</strong> a la plaza de Cort, a las 11:30.</p><p><strong>5 de enero — Cabalgata de Reyes:</strong> a las 18:00, con llegada de los Reyes al <strong>Moll Vell</strong> y recorrido por Antoni Maura, el Born, la Rambla, las avenidas, el paseo de Mallorca y Jaume III, hasta la plaza de la Reina. A las 21:00 saludan desde el balcón de Cort.</p></div>
 
+<p>🔥 El martes 19 de enero de 2027 es la <a href="/blog/sant-sebastia-palma-2027.html">Revetla de Sant Sebastià en Palma</a>: conciertos gratis en cinco plazas, hogueras y torrada en la calle.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve al atardecer</b>: ves la catedral con luz y luego las calles iluminadas.</li><li><b>Haz la ruta de belenes</b>: Cort, la Misericòrdia y el Consell están a un paseo.</li><li><b>Para la Cabalgata</b>, coge sitio pronto en el Born.</li><li><b>Aprovecha el día</b> para <a href="/blog/palma-de-mallorca-que-ver.html">ver Palma</a>: la catedral, la Almudaina o Bellver.</li></ul></div>
 
 
