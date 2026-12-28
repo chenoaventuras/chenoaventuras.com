@@ -13,6 +13,8 @@ tags:
   - Asturias
 wide: true
 actividades:
+  - t: "Visita guiada por el Jardín de la Fonte Baxa (Luarca)"
+    u: "https://www.civitatis.com/es/luarca/visita-guiada-jardin-fonte-baxa/"
   - t: "Excursión a Avilés, Cudillero y Luarca"
     u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
   - t: "Excursión a Avilés, Cudillero y Luarca"

@@ -14,6 +14,8 @@ tags:
   - Asturias
 wide: true
 actividades:
+  - t: "Entrada al Acuario de Gijón"
+    u: "https://www.civitatis.com/es/gijon/entrada-acuario-gijon/"
   - t: "Free tour por Gijón"
     u: "https://www.civitatis.com/es/gijon/free-tour-gijon/"
   - t: "Tour de quesos y sidra por Gijón"

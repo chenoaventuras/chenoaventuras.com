@@ -15,6 +15,8 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Hermigua y Agulo (La Gomera)'
 actividades:
+  - t: "Entrada al Parque Etnográfico de La Gomera (Hermigua)"
+    u: "https://www.civitatis.com/es/hermigua/tour-parque-etnografico-gomera/"
   - t: "Tour por el interior de La Gomera y Garajonay"
     u: "https://www.civitatis.com/es/san-sebastian-de-la-gomera/tour-interior-gomera/"
   - t: "Excursión a Masca y Los Gigantes con avistamiento de ballenas y delfines"

@@ -14,6 +14,10 @@ tags:
   - Galicia
 wide: true
 actividades:
+  - t: "Free tour por Allariz"
+    u: "https://www.civitatis.com/es/allariz/free-tour-allariz/"
+  - t: "Tour privado por Allariz"
+    u: "https://www.civitatis.com/es/allariz/tour-privado-allariz/"
   - t: "Free tour por Ourense termal"
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
   - t: "Excursión a la Ribeira Sacra"

@@ -13,6 +13,10 @@ tags:
   - Castilla-La Mancha
 wide: true
 actividades:
+  - t: "Visita guiada por El Toboso + Casa de Dulcinea"
+    u: "https://www.civitatis.com/es/el-toboso/visita-guiada-toboso-casa-dulcinea/"
+  - t: "Entrada al castillo de Belmonte"
+    u: "https://www.civitatis.com/es/belmonte/entrada-castillo-belmonte/"
   - t: "Visita guiada por Consuegra"
     u: "https://www.civitatis.com/es/consuegra/visita-guiada-consuegra/"
 actividadesTitulo: 'Planes cerca: Consuegra'

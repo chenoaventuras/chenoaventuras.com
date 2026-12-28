@@ -12,6 +12,10 @@ tags:
   - Cantabria
 igPermalink: 'https://www.instagram.com/reel/DWE2X_CCJX5/'
 actividades:
+  - t: "Visita guiada por Reinosa"
+    u: "https://www.civitatis.com/es/reinosa/visita-guiada-reinosa/"
+  - t: "Paseo con raquetas de nieve por Alto Campoo"
+    u: "https://www.civitatis.com/es/branavieja/paseo-raquetas-nieve-alto-campoo/"
   - t: "Excursión a Potes, Santo Toribio y Fuente Dé desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
   - t: "Excursión a Cabárceno desde Santander"
