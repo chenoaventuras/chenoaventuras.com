@@ -85,7 +85,7 @@ Te cuento qué ver, sus curiosidades, como la gárgola del fotógrafo, y qué es
 
 <p>📅 En marzo, la <a href="/blog/semana-santa-palencia-2027.html">Semana Santa de Palencia 2027</a>, Interés Turístico Internacional.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-ampudia.html">Castillo de Ampudia</a>, <a href="/blog/carrion-de-los-condes-que-ver.html">Qué ver en Carrión de los Condes</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-ampudia.html">Castillo de Ampudia</a>, <a href="/blog/carrion-de-los-condes-que-ver.html">Qué ver en Carrión de los Condes</a>, <a href="/blog/san-pedro-cultural-becerril.html">San Pedro Cultural, la iglesia de las estrellas</a>, <a href="/blog/las-tuerces-palencia.html">Las Tuerces</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

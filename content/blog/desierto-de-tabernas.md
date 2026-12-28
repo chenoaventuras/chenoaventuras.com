@@ -101,6 +101,8 @@ Te cuento qué tiene de especial, qué ver y cómo exprimir una escapada al «sa
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Agua, gorra y crema</b>: no hay sombra y apenas hay servicios fuera de los pueblos.</li><li><b>Ve con guía si te adentras</b>: las ramblas se parecen mucho entre sí y es fácil desorientarse.</li><li><b>Cuidado con las tormentas</b>: las ramblas pueden llevar agua de golpe si llueve fuerte en la sierra.</li><li><b>Combínalo con la costa</b>: a una hora tienes las calas del Cabo de Gata.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cuevas-de-sorbas.html">Cuevas de Sorbas</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

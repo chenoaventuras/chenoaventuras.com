@@ -168,6 +168,12 @@
   "barranco-del-infierno-tenerife": [
     "Barranco del Infierno"
   ],
+  "barranco-del-rio-dulce": [
+    "Barranco del Río Dulce",
+    "Barranco del río Dulce",
+    "Hoz de Pelegrina",
+    "Pelegrina"
+  ],
   "barrio-gotico-barcelona": [
     "Barrio Gótico de Barcelona",
     "Barri Gòtic"
@@ -301,6 +307,10 @@
   "calatanazor-que-ver": [
     "Calatañazor"
   ],
+  "calatrava-la-nueva": [
+    "Calatrava la Nueva",
+    "castillo de Calatrava la Nueva"
+  ],
   "caldera-de-taburiente": [
     "Caldera de Taburiente"
   ],
@@ -412,6 +422,10 @@
     "Castillo de Loarre",
     "castillo de Loarre",
     "Loarre"
+  ],
+  "castillo-de-velez-blanco": [
+    "castillo de Vélez-Blanco",
+    "Vélez-Blanco"
   ],
   "castillo-templario-ponferrada": [
     "castillo templario de Ponferrada",
@@ -562,6 +576,11 @@
     "cuevas de San José",
     "Vall d'Uixó"
   ],
+  "cuevas-de-sorbas": [
+    "cuevas de Sorbas",
+    "Cuevas de Sorbas",
+    "Sorbas"
+  ],
   "cuevas-de-zugarramurdi": [
     "Zugarramurdi"
   ],
@@ -663,6 +682,10 @@
   "fervenza-do-ezaro": [
     "Fervenza do Ézaro",
     "Ézaro"
+  ],
+  "festival-medieval-de-hita-2027": [
+    "Festival Medieval de Hita",
+    "Hita"
   ],
   "fiestas-de-gracia-2027": [
     "Fiestas de Gràcia",
@@ -946,6 +969,9 @@
     "Vegueta",
     "Las Canteras",
     "Las Palmas de Gran Canaria"
+  ],
+  "las-tuerces-palencia": [
+    "Las Tuerces"
   ],
   "lastres-que-ver": [
     "Lastres"
@@ -1336,6 +1362,10 @@
     "Palacio Real de La Granja",
     "Palacio de La Granja"
   ],
+  "palacio-viso-del-marques": [
+    "Viso del Marqués",
+    "palacio del Marqués de Santa Cruz"
+  ],
   "palau-de-la-musica-barcelona": [
     "Palau de la Música Catalana",
     "Palau de la Música"
@@ -1677,6 +1707,10 @@
     "monasterio de Yuso",
     "Glosas Emilianenses"
   ],
+  "san-pedro-cultural-becerril": [
+    "San Pedro Cultural",
+    "Becerril de Campos"
+  ],
   "san-sebastian-de-la-gomera-que-ver": [
     "San Sebastián de La Gomera"
   ],
@@ -1776,6 +1810,9 @@
   "siguenza-que-ver": [
     "Sigüenza"
   ],
+  "silbo-gomero": [
+    "silbo gomero"
+  ],
   "sitges-que-ver": [
     "Sitges"
   ],
@@ -1849,6 +1886,9 @@
   ],
   "templo-de-debod": [
     "Templo de Debod"
+  ],
+  "temps-de-flors-girona-2027": [
+    "Temps de Flors"
   ],
   "tenerife-que-ver": [
     "Tenerife"
@@ -2011,6 +2051,10 @@
   ],
   "donde-ir-semana-santa-2027": [
     "dónde ir en Semana Santa"
+  ],
+  "fageda-den-jorda": [
+    "Fageda d'en Jordà",
+    "Fageda d’en Jordà"
   ],
   "fallas-valencia-2027": [
     "Fallas de Valencia 2027",
