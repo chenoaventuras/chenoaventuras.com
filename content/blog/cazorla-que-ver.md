@@ -1,14 +1,14 @@
 ---
 title: 'Qué ver en Cazorla (Jaén): el pueblo blanco bajo el castillo de la Yedra'
-seoTitle: 'Qué ver en Cazorla, el pueblo andaluz finalista de Ferrero Rocher 2026'
-seoDescription: 'Qué ver en el pueblo de Cazorla (Jaén), finalista del pueblo Ferrero Rocher 2026: el castillo de la Yedra y su museo, las ruinas de Santa María, la plaza de Santa María, sus palacios, el río Cerezuelo y visitas guiadas.'
+seoTitle: 'Qué ver en Cazorla (Jaén): castillo, ruinas y casco antiguo'
+seoDescription: 'Qué ver en el pueblo de Cazorla (Jaén): el castillo de la Yedra y su museo, las ruinas de Santa María, la plaza de Santa María, sus palacios, el río Cerezuelo y visitas guiadas.'
 date: 2026-11-23T11:00:00.000Z
-updated: 2026-12-15
+updated: 2026-12-28
 lugar: 'Cazorla'
 lat: 37.9115
 lng: -3.0032
 provincia: 'Jaén'
-excerpt: 'Qué ver en el pueblo de Cazorla, finalista del pueblo de la Navidad de Ferrero Rocher 2026: el castillo de la Yedra con el Museo de Artes y Costumbres Populares, las ruinas de Santa María sobre el río Cerezuelo, la plaza de Santa María, sus palacios, vistas de noche y visitas guiadas.'
+excerpt: 'Qué ver en el pueblo de Cazorla: el castillo de la Yedra con el Museo de Artes y Costumbres Populares, las ruinas de Santa María sobre el río Cerezuelo, la plaza de Santa María, sus palacios, vistas de noche y visitas guiadas.'
 cover: /assets/img/blog/cazorla-que-ver/portada.webp
 tags:
   - Pueblos
@@ -34,14 +34,14 @@ faq:
     a: "953 101 402. Consulta allí el horario antes de ir, porque cambia según la temporada."
   - q: "¿A cuánto está Cazorla de Jaén?"
     a: "A una hora en coche, aproximadamente."
-  - q: "¿Cazorla es finalista del pueblo de Ferrero Rocher 2026?"
-    a: "Sí, representa a Andalucía y es uno de los 2 finalistas de «Juntos Brillamos Más», junto a Ciudad Rodrigo. El ganador se anuncia el 14 de diciembre."
+  - q: "¿Cazorla ganó el concurso de Ferrero Rocher 2026?"
+    a: "No, pero llegó a la final de «Juntos Brillamos Más» representando a Andalucía. Ganó Ciudad Rodrigo."
   - q: "¿Hay algún evento en Cazorla en otoño?"
     a: "El Festival Internacional de Teatro de Cazorla, que en 2026 se celebra del 15 de octubre al 15 de diciembre."
 guia: /assets/guias/guia-jaen-chenoaventuras.pdf
 guiaTitulo: 'Guía Jaén en PDF'
 ---
-Casas blancas apiñadas en la ladera, un castillo con su torre vigilando desde arriba y la sierra justo detrás. **Cazorla** es la puerta de entrada a la [Sierra de Cazorla](/blog/sierra-de-cazorla.html), el mayor espacio protegido de España, pero el pueblo en sí merece una visita sin prisas: su **casco antiguo es Bien de Interés Cultural** y este año es **finalista del [pueblo de la Navidad de Ferrero Rocher](/blog/pueblo-navidad-ferrero-rocher-2026.html)**.
+Casas blancas apiñadas en la ladera, un castillo con su torre vigilando desde arriba y la sierra justo detrás. **Cazorla** es la puerta de entrada a la [Sierra de Cazorla](/blog/sierra-de-cazorla.html), el mayor espacio protegido de España, pero el pueblo en sí merece una visita sin prisas: su **casco antiguo es Bien de Interés Cultural** y en 2026 llegó a la **final del [pueblo de la Navidad de Ferrero Rocher](/blog/pueblo-navidad-ferrero-rocher-2026.html)**.
 
 Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía de la [Sierra de Cazorla](/blog/sierra-de-cazorla.html)).
 
