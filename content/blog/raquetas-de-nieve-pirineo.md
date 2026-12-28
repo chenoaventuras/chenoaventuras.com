@@ -3,6 +3,7 @@ title: 'Raquetas de nieve en el Pirineo aragonés: 7 rutas fáciles y con guía'
 seoTitle: 'Raquetas de nieve en el Pirineo aragonés: 7 rutas y excursiones'
 seoDescription: 'Rutas con raquetas de nieve en el Pirineo de Huesca: Balneario de Panticosa, Ibón de Piedrafita, Llanos del Hospital, Gabardito, Formigal, Pineta y Canfranc. Distancias, nivel y excursiones con guía.'
 date: 2026-11-09T12:00:00.000Z
+updated: 2026-12-28
 lugar: 'Raquetas de nieve en el Pirineo aragonés'
 lat: 42.66
 lng: -0.33
@@ -15,6 +16,8 @@ tags:
   - Aragón
 wide: true
 actividades:
+  - t: "Paseo con raquetas de nieve por Ordesa y Monte Perdido"
+    u: "https://www.civitatis.com/es/torla-ordesa/raquetas-nieve-ordesa-monte-perdido/"
   - t: "Raquetas de nieve en el Valle de Tena con guía (3 h, recogida incluida)"
     u: "https://www.getyourguide.es/senegue-espana-l290115/raquetas-de-nieve-en-el-valle-de-tena-t1148839/"
   - t: "Visita guiada por la estación de tren de Canfranc"
@@ -37,7 +40,7 @@ faq:
   - q: "¿Dónde alquilar raquetas de nieve en el Pirineo?"
     a: "En las tiendas de deporte de Biescas, Panticosa, Formigal o Benasque, y en refugios como Gabardito o Pineta. Las salidas guiadas suelen incluir raquetas y bastones."
   - q: "¿Cuánto cuesta una excursión con raquetas en el Valle de Tena?"
-    a: "La salida de 3 horas de GetYourGuide incluye guía de media montaña y recogida. La de Civitatis desde Biescas cuesta desde unos 60 €, dura unas 5 horas e incluye raquetas, bastones y fotos (mayores de 12 años)."
+    a: "La salida de 3 horas de GetYourGuide incluye guía de media montaña y recogida. La de Civitatis por Ordesa y Monte Perdido cuesta desde unos 60 €, dura entre 2 y 3 horas y sale de Torla."
 guia: /assets/guias/guia-huesca-chenoaventuras.pdf
 guiaTitulo: 'Guía Huesca en PDF'
 ---
@@ -69,7 +72,7 @@ Te dejo **siete rutas del Pirineo de Huesca**, de la más sencilla a las de nive
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/raquetas-de-nieve-pirineo/portada.webp" alt="Grupo caminando con raquetas por una ladera nevada entre abetos" loading="lazy" decoding="async" /><span class="gcard__n">07</span></div><div class="gcard__body"><h3>Valle de Pineta</h3><p class="gcard__meta"><span class="gcard__price">Fácil</span><span class="gcard__age">Varias rutas</span></p><p>A los pies de la cara norte del <strong>Monte Perdido</strong>, cerca de Bielsa. Varias rutas por el fondo del valle, con poco desnivel y aptas para familias. En el refugio de Pineta alquilan raquetas y organizan salidas guiadas.</p></div></li>
 </ol>
 
-<div class="guide__howto"><h3>🧭 Con guía</h3><p>Si es tu primera vez, lo más cómodo es ir con guía. La <a href="https://www.getyourguide.es/senegue-espana-l290115/raquetas-de-nieve-en-el-valle-de-tena-t1148839/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">salida con raquetas por el Valle de Tena de GetYourGuide</a> dura unas 3 horas, en grupos de máximo 8, con guía de media montaña y recogida incluida; eligen la ruta (Portalet, Sallent o Biescas) según la nieve. El paseo con raquetas desde Biescas de Civitatis es más largo, unas 5 horas, desde unos 60 €, con raquetas, bastones y fotos (mayores de 12 años). Hoy todavía no tiene fechas: se abren cuando empieza la temporada. Para completar el día, la <a href="https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por la estación de Canfranc</a>.</p></div>
+<div class="guide__howto"><h3>🧭 Con guía</h3><p>Si es tu primera vez, lo más cómodo es ir con guía. La <a href="https://www.getyourguide.es/senegue-espana-l290115/raquetas-de-nieve-en-el-valle-de-tena-t1148839/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">salida con raquetas por el Valle de Tena de GetYourGuide</a> dura unas 3 horas, en grupos de máximo 8, con guía de media montaña y recogida incluida; eligen la ruta (Portalet, Sallent o Biescas) según la nieve. En el Parque Nacional, el <a href="https://www.civitatis.com/es/torla-ordesa/raquetas-nieve-ordesa-monte-perdido/?aid=110968" target="_blank" rel="noopener sponsored">paseo con raquetas por Ordesa y Monte Perdido</a> dura entre 2 y 3 horas, sale de Torla y cuesta desde unos 60 €; ya tiene fechas para toda la temporada. Para completar el día, la <a href="https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por la estación de Canfranc</a>.</p></div>
 
 <!--actividades-->
 

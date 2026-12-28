@@ -31,6 +31,8 @@ actividades:
     u: "https://www.civitatis.com/es/huesca/free-tour-huesca/"
   - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido"
     u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
+  - t: "Paseo con raquetas de nieve por Ordesa y Monte Perdido"
+    u: "https://www.civitatis.com/es/torla-ordesa/raquetas-nieve-ordesa-monte-perdido/"
 faqTitulo: "Dudas sobre la Navidad en Huesca"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Huesca en 2026?"

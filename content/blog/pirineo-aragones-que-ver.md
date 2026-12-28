@@ -41,6 +41,8 @@ actividades:
     u: "https://www.getyourguide.es/ainsa-l2806/rafting-familiar-en-el-pirineo-t951740/"
   - t: "Vuelo en parapente biplaza en el Pirineo"
     u: "https://www.getyourguide.es/panticosa-l188186/vuelo-en-parapente-biplaza-en-el-pirineo-t1398071/"
+  - t: "Paseo con raquetas de nieve por Ordesa y Monte Perdido"
+    u: "https://www.civitatis.com/es/torla-ordesa/raquetas-nieve-ordesa-monte-perdido/"
 comer:
   - n: "L'Acherito"
     r: 4.7

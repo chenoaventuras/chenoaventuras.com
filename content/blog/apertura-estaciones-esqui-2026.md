@@ -15,6 +15,8 @@ wide: true
 updated: 2026-12-28
 actividadesTitulo: 'Clases y planes en la nieve'
 actividades:
+  - t: "Paseo con raquetas de nieve por Ordesa y Monte Perdido"
+    u: "https://www.civitatis.com/es/torla-ordesa/raquetas-nieve-ordesa-monte-perdido/"
   - t: "Clase de esquí o snowboard en Baqueira Beret"
     u: "https://www.civitatis.com/es/baqueira/clase-esqui-snowboard-baqueira-beret/"
   - t: "Paseo con raquetas de nieve por la Sierra de Guadarrama"
@@ -81,7 +83,7 @@ Te digo cuáles están abiertas, con cuántos kilómetros, y cuáles no 👇
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Hasta Reyes</span><h2>Dónde esquiar estas Navidades</h2></div>
-<div class="guide__howto"><p><strong>Si quieres kilómetros:</strong> Formigal-Panticosa, Baqueira Beret, Astún-Candanchú o Grandvalira.</p><p><strong>Si empiezas de cero:</strong> no necesitas una estación enorme. Una <a href="https://www.civitatis.com/es/baqueira/clase-esqui-snowboard-baqueira-beret/?aid=110968" target="_blank" rel="noopener sponsored">clase de esquí o snow en Baqueira</a> te ahorra muchas caídas.</p><p><strong>Desde Valencia:</strong> Javalambre y Valdelinares, en Teruel, con pocos kilómetros pero buenas para debutar.</p><p><strong>Desde Andalucía:</strong> Sierra Nevada. Compra el forfait antes de subir y sal temprano: los aparcamientos rozan el lleno.</p><p><strong>Si no esquías:</strong> mira mis planes de <a href="/blog/nieve-cerca-de-madrid.html">nieve cerca de Madrid</a> y de <a href="/blog/raquetas-de-nieve-pirineo.html">raquetas de nieve en el Pirineo</a>.</p></div>
+<div class="guide__howto"><p><strong>Si quieres kilómetros:</strong> Formigal-Panticosa, Baqueira Beret, Astún-Candanchú o Grandvalira.</p><p><strong>Si empiezas de cero:</strong> no necesitas una estación enorme. Una <a href="https://www.civitatis.com/es/baqueira/clase-esqui-snowboard-baqueira-beret/?aid=110968" target="_blank" rel="noopener sponsored">clase de esquí o snow en Baqueira</a> te ahorra muchas caídas.</p><p><strong>Desde Valencia:</strong> Javalambre y Valdelinares, en Teruel, con pocos kilómetros pero buenas para debutar.</p><p><strong>Desde Andalucía:</strong> Sierra Nevada. Compra el forfait antes de subir y sal temprano: los aparcamientos rozan el lleno.</p><p><strong>Si no esquías:</strong> en Andorra hay <a href="https://www.civitatis.com/es/escaldes-engordany/paseo-raquetas-nieve-grandvalira/?aid=110968" target="_blank" rel="noopener sponsored">paseos con raquetas por Grandvalira</a> (2 horas, desde unos 39 €, material incluido). También tengo planes de <a href="/blog/nieve-cerca-de-madrid.html">nieve cerca de Madrid</a> y de <a href="/blog/raquetas-de-nieve-pirineo.html">raquetas de nieve en el Pirineo</a>.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Antes de ir a la nieve</h2><ul><li><b>Mira el parte de nieve</b> el mismo día: los kilómetros cambian con cada nevada y con el viento.</li><li><b>Lleva cadenas</b> o neumáticos de invierno: en muchos puertos son obligatorios con nieve.</li><li><b>Compra el forfait online</b>: suele salir más barato y te ahorras la cola.</li><li><b>Ve entre semana</b> si puedes: hasta Reyes habrá mucha gente, y después de la vuelta al cole se está mucho mejor.</li></ul></div>
 

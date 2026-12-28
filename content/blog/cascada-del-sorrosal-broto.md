@@ -38,6 +38,8 @@ actividades:
     u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
   - t: "Rafting familiar en el Pirineo (Aínsa)"
     u: "https://www.getyourguide.es/ainsa-l2806/rafting-familiar-en-el-pirineo-t951740/"
+  - t: "Paseo con raquetas de nieve por Ordesa y Monte Perdido"
+    u: "https://www.civitatis.com/es/torla-ordesa/raquetas-nieve-ordesa-monte-perdido/"
 comer:
   - n: "Pizzería la Tea de Broto"
     r: 4.7

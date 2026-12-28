@@ -46,13 +46,13 @@ faq:
   - q: "¿Cuánto tiempo hace falta para ver la Navidad de Cáceres?"
     a: "Con una tarde tienes tiempo para el corredor navideño, el paseo por la Ciudad Monumental y la cena. Si quieres ver la ciudad con calma, mejor un fin de semana."
   - q: "¿Cuándo es la Cabalgata de Reyes de Cáceres?"
-    a: "El Ayuntamiento aún no ha publicado la programación completa que acompañará a las luces. Cuando se confirme la fecha y el recorrido, los pondré aquí."
+    a: "El martes 5 de enero de 2027 a las 18:00, con 17 carrozas. Sale del parque de bomberos del SEPEI y pasa por Dulcinea, Pierre de Coubertin, Isabel de Moctezuma, Sánchez Manzano (tramo sin música), Antonio Hurtado, avenida de España, San Antón, San Pedro, San Juan y Gran Vía. Llega a la Plaza Mayor entre las 20:30 y las 21:00."
 relacionados:
   - navidad-en-merida
   - navidad-en-badajoz
   - navidad-en-salamanca
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Cáceres** ha encendido su Navidad con **más de un millón de luces LED**, un videomapping en la **Plaza Mayor** y una **pista de hielo de 600 m²** como gran atracción. La ciudad medieval, Patrimonio de la Humanidad, es un escenario especialmente bonito de noche.
 
@@ -60,7 +60,7 @@ Te cuento qué hay, qué ver en la Ciudad Monumental y cómo organizarlo 👇
 
 <div class="article__callout">💡 <strong>La atracción de 2026:</strong> una <strong>pista de hielo natural de 600 m²</strong> en el corredor navideño del paseo de Cánovas a la Plaza Mayor, prevista del <strong>4 de diciembre al 7 de enero</strong> (según los pliegos del Ayuntamiento), con mercado, atracciones y poblado navideño.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 18:00, desde el parque de bomberos</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 18:00, desde el parque de bomberos</strong> hasta la Plaza Mayor (llegada entre las 20:30 y las 21:00). La calle Sánchez Manzano es el tramo sin música.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>💡</b><span>+1 millón de LED</span></div><div><b>⛸️</b><span>Pista de hielo 600 m²</span></div><div><b>🛍️</b><span>Mercado de Navidad</span></div><div><b>🎠</b><span>Atracciones y poblado</span></div><div><b>🏰</b><span>Ciudad Monumental</span></div></div>

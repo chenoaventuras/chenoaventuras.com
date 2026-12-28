@@ -31,6 +31,8 @@ faq:
 actividades:
   - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido desde Huesca"
     u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
+  - t: "Paseo con raquetas de nieve por Ordesa y Monte Perdido"
+    u: "https://www.civitatis.com/es/torla-ordesa/raquetas-nieve-ordesa-monte-perdido/"
 comer:
   - n: "Callizo"
     r: 4.8
