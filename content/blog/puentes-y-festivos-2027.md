@@ -70,6 +70,8 @@ El calendario laboral de **2027** ya está publicado en el BOE. Estas son las fe
 
 <p>Fiestas para planificar con tiempo: <a href="/blog/moros-y-cristianos-alcoy-2027.html">Moros y Cristianos de Alcoy</a>, <a href="/blog/ano-santo-xacobeo-2027.html">Año Santo Xacobeo</a> y <a href="/blog/semana-santa-2027.html">Semana Santa</a>.</p>
 
+<p>📅 El 23 de junio, noche de San Juan: <a href="/blog/san-juan-a-coruna-2027.html">A Coruña</a> y <a href="/blog/hogueras-san-juan-alicante-2027.html">Alicante</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para aprovechar los puentes</h2><ul><li><b>Reserva pronto</b>: los puentes largos y la Semana Santa son los de más demanda del año.</li><li><b>Pacta los días con la empresa</b>: para ampliar un puente con vacaciones hay que acordarlo con tiempo.</li><li><b>Sal temprano</b>: viernes por la tarde o sábado a primera hora evita los atascos.</li><li><b>Mira el tiempo</b> antes de cerrar planes de montaña o nieve.</li></ul></div>

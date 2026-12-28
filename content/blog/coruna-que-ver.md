@@ -93,6 +93,8 @@ Un **faro romano** que sigue en funcionamiento, un paseo marítimo que rodea cas
 
 <p>📅 A unos 20 km, la <a href="/blog/semana-santa-ferrol-2027.html">Semana Santa de Ferrol 2027</a>, Interés Turístico Internacional.</p>
 
+<p>📅 El 23 de junio, la noche de San Juan llena de hogueras Riazor y Orzán: <a href="/blog/san-juan-a-coruna-2027.html">San Juan en A Coruña 2027</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

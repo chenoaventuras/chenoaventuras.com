@@ -93,6 +93,8 @@ En **2027** se celebrarían, como cada año, **a finales de junio**, con la crem
 
 <p>Otra gran fiesta de la provincia: los <a href="/blog/moros-y-cristianos-alcoy-2027.html">Moros y Cristianos de Alcoy 2027</a>.</p>
 
+<p>Y en Galicia, la <a href="/blog/san-juan-a-coruna-2027.html">noche de San Juan en A Coruña</a>, con hogueras en Riazor y Orzán.</p>
+
 <!--actividades-->
 
 <!--faq-->
