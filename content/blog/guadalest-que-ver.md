@@ -17,7 +17,11 @@ faq:
   - q: "¿Cuándo fue declarado conjunto histórico Guadalest?"
     a: "En 1974."
   - q: "¿Cómo llegar a Guadalest?"
-    a: "En coche es lo más cómodo: desde Benidorm son unos 25 km por la CV-70 (media hora) y desde Altea, un tiempo similar por la CV-755. Hay autobús desde Benidorm, pero solo un trayecto al día en cada sentido."
+    a: "En coche es lo más cómodo: desde Benidorm son unos 25 km por la CV-70 (media hora) y desde Altea, un tiempo similar por la CV-755. En autobús, la línea 16 sale de la Cala de Finestrat a las 9:45, pasa por Benidorm y vuelve de Guadalest a las 13:30, de lunes a viernes no festivos y a diario en verano."
+  - q: "¿Qué autobús va de Benidorm a Guadalest?"
+    a: "La línea 16 de Llorente Bus, con un viaje al día en cada sentido. Los fines de semana de invierno no circula, según la oficina de turismo de Benidorm."
+  - q: "¿Cómo ir de Alicante a Guadalest?"
+    a: "En coche es una hora (62 km) por la AP-7 y la CV-70. Sin coche, lo más sencillo es una excursión organizada desde Alicante, que suele incluir las Fuentes del Algar."
   - q: "¿Cuánto cuesta entrar en Guadalest?"
     a: "El pueblo es gratis. Solo pagas si entras al castillo (unos 4 €, con la Casa Orduña incluida) o a algún museo."
   - q: "¿Se puede bañar en el embalse de Guadalest?"
@@ -25,9 +29,11 @@ faq:
   - q: "¿Cuál es la mejor hora para visitar Guadalest?"
     a: "Antes de las 10:00 o después de las 16:00: recibe más de dos millones de visitas al año y a esas horas hay mucha menos gente."
   - q: "¿Qué horario tiene el castillo de Guadalest?"
-    a: "De 10:00 a 20:00 en verano (junio-septiembre) y de 10:00 a 18:00 el resto del año. La entrada, unos 4 €, incluye la Casa Orduña."
+    a: "Según el Ayuntamiento, de 10:15 a 18:00 en temporada baja y hasta las 19:00 en temporada alta y media; jueves y domingos cierra de 14:00 a 15:00. Se entra por la Casa Orduña, con la misma entrada (unos 4 €)."
   - q: "¿Qué museos hay en Guadalest?"
     a: "Muchos y muy curiosos: el de microminiaturas, el microgigante, el etnológico, el de vehículos históricos, el de saleros y pimenteros, el de belenes y casas de muñecas y uno de instrumentos de tortura medievales."
+  - q: "¿Es Guadalest accesible en silla de ruedas?"
+    a: "Solo en parte. El Ayuntamiento señala como accesibles los museos de saleros, microgigante, casitas de muñecas y vehículos históricos, la presa del embalse y los locales de la zona del aparcamiento y El Arrabal. El castillo y la parte alta tienen escalones."
   - q: "¿Qué ver en Guadalest?"
     a: "El castillo de San José y su túnel en la roca, el embalse turquesa, el casco antiguo y sus museos curiosos, como el de microminiaturas."
 actividadesTitulo: 'Excursiones y visitas a Guadalest'
@@ -61,13 +67,13 @@ comer:
     t: "Bar restaurante"
     d: "Avenida de Alicante, 5"
 comerFecha: "diciembre de 2026"
-updated: 2026-12-15
+updated: 2026-12-28
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
 ---
 Hay pueblos bonitos, y luego está Guadalest, que parece dibujado a propósito para que se te caiga el móvil al suelo de tanto hacer fotos. Encajado entre las sierras de Aitana y Xortá, con un peñón rocoso partido en dos y un embalse de un azul turquesa casi de mentira a sus pies, entiendo perfectamente por qué es de los pueblos con más visitas de toda España a pesar de tener poco más de 200 vecinos.
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Guadalest</strong> está a unos 25 km de Benidorm (media hora en coche). El pueblo es gratis; el castillo cuesta unos 4 € (con la Casa Orduña) y abre de 10:00 a 18:00 de octubre a mayo y hasta las 20:00 de junio a septiembre. Con dos horas ves lo esencial. Mejor antes de las 10:00 o después de las 16:00. En el embalse no se puede bañar.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Guadalest</strong> está a unos 25 km de Benidorm (media hora en coche). El pueblo es gratis; el castillo cuesta unos 4 € (con la Casa Orduña) y abre desde las 10:15 hasta las 18:00 en temporada baja o las 19:00 en alta y media. En autobús, la <strong>línea 16</strong> hace un viaje al día desde Benidorm. Con dos horas ves lo esencial. Mejor antes de las 10:00 o después de las 16:00. En el embalse no se puede bañar.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del siglo XI</span></div><div><b>💧</b><span>Embalse turquesa</span></div><div><b>🏘️</b><span>Casco antiguo</span></div><div><b>📸</b><span>Miradores</span></div><div><b>🚗</b><span>Cómo llegar</span></div></div>
@@ -78,7 +84,7 @@ Puedes ver el vídeo completo en [este reel de Instagram](https://www.instagram.
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el interior de la <strong>Marina Baixa</strong> (Alicante), entre las sierras de Aitana y Xortà, a unos <strong>25 km de Benidorm</strong>.</p></div>
 <div class="guide__tip"><h3>💶 Precio</h3><p>El pueblo es <strong>gratis</strong>. El castillo cuesta unos <strong>4 €</strong> (con la Casa Orduña) y cada museo tiene su entrada.</p></div>
-<div class="guide__tip"><h3>🕙 Horario del castillo</h3><p>De <strong>10:00 a 18:00</strong> de octubre a mayo y hasta las <strong>20:00</strong> de junio a septiembre.</p></div>
+<div class="guide__tip"><h3>🕙 Horario del castillo</h3><p>De <strong>10:15 a 18:00</strong> en temporada baja y hasta las <strong>19:00</strong> en alta y media. Jueves y domingos cierra de 14:00 a 15:00.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Dos horas para lo esencial; <strong>medio día</strong> si entras al castillo, a un par de museos y comes con vistas al embalse.</p></div>
 </div>
 
@@ -92,13 +98,16 @@ Puedes ver el vídeo completo en [este reel de Instagram](https://www.instagram.
 
 <div class="guide__head"><span class="eyebrow">Museos</span><h2>Los museos más curiosos de Guadalest</h2><p>En un pueblo de 200 vecinos hay más museos que en muchas ciudades.</p></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🔍 Microminiaturas</h3><p>Obras tan diminutas que solo se aprecian con lupa.</p></div>
-<div class="guide__tip"><h3>🏠 Casa Orduña</h3><p>Casa señorial del siglo XVIII, incluida en la entrada del castillo.</p></div>
-<div class="guide__tip"><h3>🧂 Saleros y pimenteros</h3><p>Una colección enorme de saleros de todo el mundo.</p></div>
+<div class="guide__tip"><h3>🔍 Microminiaturas</h3><p>Los <strong>Fusilamientos de Goya en un grano de arroz</strong> o la Estatua de la Libertad en el ojo de una aguja, obra de Manuel Ussá.</p></div>
+<div class="guide__tip"><h3>🏠 Casa Orduña</h3><p>Casa señorial construida <strong>tras el terremoto de 1644</strong>, con su cocina, biblioteca y salones. Incluida en la entrada del castillo.</p></div>
+<div class="guide__tip"><h3>🧂 Saleros y pimenteros</h3><p>Más de <strong>20.000 piezas</strong>. El Ayuntamiento cuenta que solo hay otro igual, en Tennessee (Estados Unidos).</p></div>
 <div class="guide__tip"><h3>🧺 Etnológico</h3><p>Cómo se vivía en el valle: aperos, cocina y oficios tradicionales.</p></div>
-<div class="guide__tip"><h3>🚗 Vehículos históricos</h3><p>Coches y motos antiguos.</p></div>
+<div class="guide__tip"><h3>🚗 Vehículos históricos</h3><p>Unas <strong>140 motos</strong> y varios microcoches de los años 20 a los 70. Está a 7 km, en la entrada del valle.</p></div>
 <div class="guide__tip"><h3>⛓️ Instrumentos de tortura</h3><p>Réplicas de instrumentos medievales; no es para niños pequeños.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario del castillo y de los museos</h2><p>Según las fichas del Ayuntamiento (consultadas en diciembre de 2026). Si no se indica otra cosa, abren todos los días.</p></div><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Visita</th><th>Invierno</th><th>Verano</th></tr></thead><tbody><tr><td><b>Castillo de San José y Casa Orduña</b><br><small>Jueves y domingo cierra de 14:00 a 15:00</small></td><td>10:15-18:00</td><td>10:15-19:00</td></tr><tr><td><b>Microminiaturas</b></td><td>10:00-18:00</td><td>10:00-20:00</td></tr><tr><td><b>Microgigante</b></td><td>10:00-18:00</td><td>10:00-20:00</td></tr><tr><td><b>Instrumentos de tortura</b></td><td>10:00-18:00</td><td>10:00-20:00</td></tr><tr><td><b>Belén y casitas de muñecas</b><br><small>En invierno cierra los lunes</small></td><td>10:00-18:00</td><td>10:00-20:00</td></tr><tr><td><b>Saleros y pimenteros</b></td><td>11:00-18:00</td><td>11:00-20:00</td></tr><tr><td><b>Etnológico</b><br><small>En invierno cierra el sábado por la tarde</small></td><td>10:30-14:00 y 15:00-17:00</td><td>10:30-14:00 y 15:00-18:30</td></tr><tr><td><b>Vehículos históricos</b><br><small>Cierra los sábados; está a 7 km del pueblo</small></td><td>10:30-19:30</td><td>10:30-19:30</td></tr></tbody></table></div>
+<p>Al castillo <strong>solo se entra por la Casa Orduña</strong>, con la misma entrada (unos 4 €). Su «temporada alta y media» llega hasta las 19:00. El 24, 25 y 31 de diciembre y los días 1 y 6 de enero, llama antes: 965 885 298 (oficina de turismo).</p>
 
 <!--actividades-->
 
@@ -110,23 +119,28 @@ Puedes ver el vídeo completo en [este reel de Instagram](https://www.instagram.
 <p>Guadalest era ya una fortaleza musulmana en el <strong>siglo XI</strong>, y los restos que se ven hoy son sobre todo del XII. Su <strong>castillo de San José</strong> y la torre de la <strong>Alcozaiba</strong> se levantaron sobre una roca casi inaccesible, que daba al pueblo una defensa natural. Los cristianos lo conquistaron a mediados del <strong>siglo XIII</strong> (con el rey Jaime I, hacia 1245) y en <strong>1293</strong> Jaime II lo cedió como feudo a Bernat de Sarrià.</p>
 <p>El castillo fue perdiendo piedra con los siglos: lo dañó un <strong>terremoto en 1644</strong>, la <strong>voladura de 1708</strong> durante la guerra de Sucesión lo dejó en ruinas y otro seísmo, en <strong>1748</strong>, acabó de arruinar el casco antiguo. En 1974 se declaró el pueblo <strong>conjunto histórico-artístico</strong>. Con la llegada del turismo y la construcción del embalse, que da color turquesa al valle, Guadalest se convirtió en uno de los pueblos más visitados de la Costa Blanca interior, con museos curiosos y tiendas.</p>
 
-## Cómo llegar a Guadalest
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Guadalest</h2><p>En coche, en autobús o en excursión.</p></div><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>En coche</th><th>Carretera</th></tr></thead><tbody><tr><td><b>Benidorm</b></td><td>20-25 km</td><td>unos 30 min</td><td>CV-70, por La Nucía y Polop</td></tr><tr><td><b>Altea</b></td><td>21 km</td><td>unos 30 min</td><td>CV-755, por Callosa d’en Sarrià</td></tr><tr><td><b>Fuentes del Algar</b></td><td>18 km</td><td>unos 25 min</td><td>CV-755, por Callosa</td></tr><tr><td><b>Alcoy</b></td><td>37 km</td><td>unos 45 min</td><td>CV-70, carretera de montaña</td></tr><tr><td><b>Alicante</b></td><td>62 km</td><td>1 h</td><td>AP-7 y CV-70</td></tr><tr><td><b>Valencia</b></td><td>134 km</td><td>1 h 50 min</td><td>AP-7</td></tr></tbody></table></div>
+<p>Al llegar, deja el coche en los <strong>aparcamientos de pago</strong> de la entrada: dentro del casco antiguo no se puede circular. Los fines de semana y festivos se llenan pronto.</p>
 
-En coche es la forma más cómoda: desde Benidorm son unos 25 km por la CV-70 (media hora), y desde Altea se llega por la CV-755 en un tiempo similar. También hay una línea de autobús desde Benidorm, aunque con muy poca frecuencia (un único trayecto al día en cada sentido), así que si no tienes coche, lo más práctico suele ser una <a href="https://www.civitatis.com/es/benidorm/excursion-guadalest-altea/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Guadalest, Altea y Fuentes del Algar</a> desde Benidorm.
+### 🚌 En autobús desde Benidorm: la línea 16
 
-Al llegar, deja el coche en los <strong>aparcamientos de pago</strong> de la entrada del pueblo: dentro del casco no se puede circular.
+<p>La <strong>línea 16</strong> (Llorente Bus, del grupo Avanza) une Benidorm con Guadalest pasando por La Nucía y Polop. Solo hay <strong>un viaje al día en cada sentido</strong>:</p>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Trayecto</th><th>Sale</th><th>Desde</th></tr></thead><tbody><tr><td><b>Ida</b></td><td><b>9:45</b></td><td>Cala de Finestrat; después recorre Benidorm (Jaime I, avenida Mediterráneo, Rincón de Loix, estación del tren)</td></tr><tr><td><b>Vuelta</b></td><td><b>13:30</b></td><td>Aparcamiento de Guadalest</td></tr></tbody></table></div>
+<p>El plano de la oficina de turismo de Benidorm de 2026 indica que circula <strong>de lunes a viernes no festivos</strong>, y <strong>a diario en verano</strong>. Las paradas de Benidorm se hacen más tarde de las 9:45, así que mira la tuya y confirma el día en la <a href="https://alicante.avanzagrupo.com/es/lineas-y-horarios/todas-las-lineas/016-cala-finestrat-bali-perez-devesa-jaime-i-a-puchades-bnd-centro-mediterraneo-rincon-loix-s-ochoa-la-nucia-polop-guadalest" target="_blank" rel="noopener">página de la línea 16</a> o en el 965 854 322. Desde Callosa d’en Sarrià también pasa la línea 55, la que va a Confrides.</p>
+
+<p>¿Sin coche y en fin de semana? Lo más práctico es una <a href="https://www.civitatis.com/es/benidorm/excursion-guadalest-altea/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Guadalest, Altea y Fuentes del Algar</a> desde Benidorm, o <a href="https://www.civitatis.com/es/alicante/excursion-guadalest-fuentes-algar/?aid=110968" target="_blank" rel="noopener sponsored">la que sale de Alicante</a>.</p>
 
 📍 [Abrir Guadalest en Google Maps](https://www.google.com/maps/search/?api=1&query=Guadalest+Alicante) para llevar la ruta lista desde el móvil.
 
 ## ¿Cuándo ir y cuánto tiempo hace falta?
 
-Guadalest recibe más de dos millones de visitas al año, así que el horario pesa más que la época: si puedes, entra antes de las 10:00 o después de las 16:00 y te va a cundir muchísimo más, con menos gente por las calles y mejor luz para las fotos. En cuanto a temporada, primavera y otoño son las más agradecidas por la temperatura; en verano, evita mediodía a toda costa, porque el peñón está muy expuesto al sol. El castillo abre de 10:00 a 20:00 en verano (junio-septiembre) y de 10:00 a 18:00 el resto del año.
+Guadalest recibe más de dos millones de visitas al año, así que el horario pesa más que la época: si puedes, entra antes de las 10:00 o después de las 16:00 y te va a cundir muchísimo más, con menos gente por las calles y mejor luz para las fotos. En cuanto a temporada, primavera y otoño son las más agradecidas por la temperatura; en verano, evita mediodía a toda costa, porque el peñón está muy expuesto al sol.
 
 Con un par de horas ves lo esencial, pero yo le dedicaría medio día: entre el castillo, un par de museos y comer con vistas al embalse, se pasa el rato solo.
 
 ## Dificultad y accesibilidad
 
-Es un plan fácil y apto para casi cualquier edad, pero ojo: hay calles con bastante desnivel, escalones y el propio túnel de roca, así que lleva calzado cómodo. No es un sitio accesible para personas con movilidad reducida.
+Es un plan fácil y apto para casi cualquier edad, pero ojo: hay calles con bastante desnivel, escalones y el propio túnel de roca, así que lleva calzado cómodo. El castillo y la parte alta no son accesibles, pero el Ayuntamiento tiene una <a href="https://www.guadalest.es/rutas-y-recursos-accesibles/" target="_blank" rel="noopener">lista de lugares accesibles</a>: los museos de saleros, microgigante, casitas de muñecas y vehículos históricos, la <strong>presa del embalse</strong> (con aparcamiento y buenas vistas) y los bares y tiendas de la zona del aparcamiento y El Arrabal.
 
 ## Para tu próxima escapada
 
@@ -137,5 +151,7 @@ El acceso al pueblo es gratuito (solo pagas si entras al castillo o a algún mus
 <p>👉 Abajo, en la costa, está <a href="/blog/benidorm-rascacielos.html">Benidorm</a>.</p>
 
 <!--faq-->
+
+<p class="guide__note">Horarios de <a href="https://www.guadalest.es/turismo/museos/" target="_blank" rel="noopener">museos</a> y cómo llegar, del Ayuntamiento de El Castell de Guadalest; autobús, de <a href="https://alicante.avanzagrupo.com/es/lineas-y-horarios/todas-las-lineas/016-cala-finestrat-bali-perez-devesa-jaime-i-a-puchades-bnd-centro-mediterraneo-rincon-loix-s-ochoa-la-nucia-polop-guadalest" target="_blank" rel="noopener">Avanza-Llorente Bus</a> y de la oficina de turismo de Benidorm. Consultado en diciembre de 2026: confírmalos antes de ir, sobre todo en festivos.</p>
 
 Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para más rincones así, y no olvides recoger tus residuos y respetar el entorno cuando vayas.
