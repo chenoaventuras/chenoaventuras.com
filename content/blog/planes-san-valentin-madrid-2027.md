@@ -66,6 +66,8 @@ El **14 de febrero de 2027 cae en domingo**, así que muchas parejas lo celebrar
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para que salga bien</h2><ul><li><b>Reserva con tiempo</b>: restaurantes y azoteas se llenan en San Valentín. Si puedes, elige el sábado o un día entre semana.</li><li><b>Lleva abrigo</b>: en febrero hace frío al atardecer y en los miradores.</li><li><b>Ten un plan B</b>: si llueve, un museo o una visita guiada de interior te salvan la tarde.</li><li><b>No lo dejes para el último día</b>: las entradas con horario (Prado, Palacio Real) se agotan antes.</li></ul></div>
 
+<p>🎭 La semana anterior, del 6 al 10 de febrero, es el <a href="/blog/carnaval-de-madrid-2027.html">Carnaval de Madrid</a>.</p>
+
 <p>Para más ideas en la ciudad, mira <a href="/blog/que-reservar-en-madrid.html">qué reservar en Madrid</a>, el <a href="/blog/palacio-real-de-madrid.html">Palacio Real</a> o los <a href="/blog/miradores-de-madrid.html">miradores</a>. Si prefieres salir de Madrid, tienes la <a href="/blog/nieve-cerca-de-madrid.html">nieve cerca de Madrid</a>.</p>
 
 <!--actividades-->

@@ -107,7 +107,7 @@ Un **palacio real**, un **templo egipcio** de más de dos mil años, la mayor co
 
 <p>En mayo, Madrid celebra las <a href="/blog/san-isidro-madrid-2027.html">fiestas de San Isidro</a>, con verbenas y romería a la Pradera.</p>
 
-<p>📅 Fiestas en Madrid: <a href="/blog/san-isidro-madrid-2027.html">San Isidro</a> (mayo) y la <a href="/blog/fiestas-de-la-paloma-madrid-2027.html">Paloma</a> (agosto).</p>
+<p>📅 Fiestas en Madrid: <a href="/blog/carnaval-de-madrid-2027.html">Carnaval</a> (febrero), <a href="/blog/san-isidro-madrid-2027.html">San Isidro</a> (mayo) y la <a href="/blog/fiestas-de-la-paloma-madrid-2027.html">Paloma</a> (agosto).</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
