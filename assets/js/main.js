@@ -1250,14 +1250,14 @@
 
 /* ---------- Portada: buscador de escapadas ----------
    La ilustración de Cheno en su escritorio: al elegir zona, la cámara entra en la pantalla
-   y el mapa (assets/data/mapa-espana.svg) se acerca a la zona; fuera de España, un avión
-   vuela desde Madrid. «Ver planes» lleva al blog filtrado con un zoom a la pantalla.
+   y el mapa (assets/data/mapa-espana.svg) se acerca a la zona; fuera de España, a un
+   punto con su nombre. «Ver planes» lleva al blog filtrado con un zoom a la pantalla.
    Datos: assets/data/zonas.json (lo genera scripts/build-blog.mjs). */
 (async function () {
   const TODO = { Canarias: "Todas las islas", "Islas Baleares": "Todas las islas", "Aragón": "Todo Aragón", "País Vasco": "Todo el País Vasco" };
   const box = document.querySelector("[data-esc]");
   if (!box || !window.fetch) return;
-  const [z, svg] = await Promise.all([fetch("/assets/data/zonas.json", { cache: "no-cache" }).then(r => r.json()), fetch("/assets/data/mapa-espana.svg?v=3").then(r => r.text())]);
+  const [z, svg] = await Promise.all([fetch("/assets/data/zonas.json", { cache: "no-cache" }).then(r => r.json()), fetch("/assets/data/mapa-espana.svg?v=4").then(r => r.text())]);
   box.querySelector("[data-map]").innerHTML = svg;
   const map = box.querySelector("svg.esmap"), cam = box.querySelector("[data-cam]"), screen = box.querySelector("[data-screen]"), stage = box.querySelector(".esc__stage");
   const zs = box.querySelector("[data-zona]"), ps = box.querySelector("[data-prov]");
@@ -1323,48 +1323,15 @@
   const PX = map.dataset.px.split(",").map(Number), PY = map.dataset.py.split(",").map(Number);
   const proj = (la, ln) => { const f = [1, ln, la, ln * ln, la * la, ln * la]; return [f.reduce((a, v, i) => a + v * PX[i], 0), f.reduce((a, v, i) => a + v * PY[i], 0)]; };
   const NS = "http://www.w3.org/2000/svg";
-  let vuelo = null;
-  function volar(zona) {
-    map.querySelectorAll(".ruta,.avion,.destino").forEach((n) => n.remove());
-    cancelAnimationFrame(vuelo);
+  // Destino de fuera de España (p. ej. Marruecos): un punto con su nombre. Devuelve su posición en el mapa.
+  function marcar(zona) {
+    map.querySelectorAll(".destino").forEach((n) => n.remove());
     if (!zona || !zona.ext) return null;
-    const [x0, y0] = proj(40.42, -3.7); // Madrid
-    let [x1, y1] = proj(zona.ext.lat, zona.ext.lng);
-    const lejos = zona.ext.lat < 20 || zona.ext.lat > 50 || zona.ext.lng < -25 || zona.ext.lng > 20;
-    if (lejos) { // muy lejos: el avión sale por el borde en esa dirección
-      const ang = Math.atan2(-(zona.ext.lat - 40.42), zona.ext.lng + 3.7);
-      x1 = x0 + Math.cos(ang) * 900; y1 = y0 + Math.sin(ang) * 900;
-    }
-    const mx = (x0 + x1) / 2, my = (y0 + y1) / 2, len = Math.hypot(x1 - x0, y1 - y0);
-    const cx = mx + (y1 - y0) * 0.25, cy = my - (x1 - x0) * 0.25 - len * 0.1;
-    const ruta = document.createElementNS(NS, "path");
-    ruta.setAttribute("class", "ruta");
-    map.appendChild(ruta);
-    // Punto y tramo de la curva hasta t (de Casteljau), para que la estela vaya apareciendo tras el avión.
-    const B = (t) => [(1 - t) * (1 - t) * x0 + 2 * (1 - t) * t * cx + t * t * x1, (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * cy + t * t * y1];
-    const tramo = (t) => { const qx = x0 + (cx - x0) * t, qy = y0 + (cy - y0) * t, [ex, ey] = B(t); return `M${x0} ${y0} Q${qx} ${qy} ${ex} ${ey}`; };
-    const avion = document.createElementNS(NS, "path");
-    avion.setAttribute("class", "avion");
-    avion.setAttribute("d", "M14 0 L4 -2 L-2 -10 L-5 -10 L-1 -2 L-8 -1.5 L-11 -5 L-13 -5 L-11 0 L-13 5 L-11 5 L-8 1.5 L-1 2 L-5 10 L-2 10 L4 2 Z");
-    map.appendChild(avion);
-    const k = Math.max(len, 300) / 150;
-    let dest = null;
-    if (!lejos) {
-      dest = document.createElementNS(NS, "g"); dest.setAttribute("class", "destino"); dest.style.opacity = 0;
-      dest.innerHTML = `<circle cx="${x1}" cy="${y1}" r="9"/><text x="${x1 + 14}" y="${y1 + 8}">${zona.l || zona.v}</text>`;
-      map.appendChild(dest);
-    }
-    const t0 = performance.now() + 900, D = 1800;
-    (function frame(now) {
-      const t = Math.max(0, Math.min(1, (now - t0) / D)), e = ease(t);
-      ruta.setAttribute("d", tramo(e));
-      const [px, py] = B(e), [qx, qy] = B(Math.min(1, e + .01));
-      const a = Math.atan2(qy - py, qx - px) * 180 / Math.PI;
-      avion.setAttribute("transform", `translate(${px} ${py}) rotate(${a}) scale(${k})`);
-      if (t >= 1 && dest) dest.style.transition = "opacity .5s", dest.style.opacity = 1;
-      if (t < 1) vuelo = requestAnimationFrame(frame);
-    })(performance.now());
-    return lejos ? [x0, y0, x0, y0] : [Math.min(x0, x1), Math.min(y0, y1), Math.max(x0, x1), Math.max(y0, y1)];
+    const [x, y] = proj(zona.ext.lat, zona.ext.lng);
+    const dest = document.createElementNS(NS, "g"); dest.setAttribute("class", "destino");
+    dest.innerHTML = `<circle cx="${x}" cy="${y}" r="9"/><text x="${x + 14}" y="${y + 8}">${zona.l || zona.v}</text>`;
+    map.appendChild(dest);
+    return [x, y];
   }
   function paint() {
     const c = zs.value, p = ps.value;
@@ -1386,11 +1353,9 @@
     box.classList.toggle("zoom", !!c);
     camera(!!c);
     map.classList.toggle("ext", !!(zona && zona.ext));
-    const caja = volar(zona);
-    if (caja) { // destino de fuera: encuadre que incluye Madrid y el destino
-      const [a, b, cc, d] = caja, ex = Math.max(cc - a, 200) * .3, ey = Math.max(d - b, 160) * .3;
-      zoomBox(a - ex, b - ey, cc + ex, d + ey);
-    } else zoomMap(sel);
+    const punto = marcar(zona);
+    if (punto) zoomBox(punto[0] - 200, punto[1] - 150, punto[0] + 200, punto[1] + 150);
+    else zoomMap(sel);
   }
   // Cada vez que eliges algo, Cheno teclea.
   const mano = box.querySelector("[data-mano]");

@@ -37,6 +37,27 @@ const DEST_DIR = join(ROOT, "destinos");
 const OG_DEFAULT = SITE + "/assets/img/og-portada.jpg";
 const TAG_TYPES = ["Curiosidades", "Actividades", "Pueblos", "Spots", "Descuentos"]; // el resto de tags de un post son comunidades autónomas
 
+// Ciudades (u otras etiquetas) que en un post significan su comunidad: si no, saldrían
+// como una «comunidad» más en los filtros y el mapa de la portada no sabría situarlas.
+// etiqueta → [comunidad, provincia]
+const TAG_ALIAS = {
+  Barcelona: ["Cataluña", "Barcelona"],
+  Bilbao: ["País Vasco", "Bizkaia"],
+  "Córdoba": ["Andalucía", "Córdoba"],
+  Granada: ["Andalucía", "Granada"],
+  Madrid: ["Comunidad de Madrid", "Madrid"],
+  "Málaga": ["Andalucía", "Málaga"],
+  Mallorca: ["Islas Baleares", ""],
+  Murcia: ["Región de Murcia", "Murcia"],
+  Naturaleza: ["Aragón", "Huesca"], // solo la lleva el post de estaciones de esquí (punto en Formigal)
+  Ourense: ["Galicia", "Ourense"],
+  "Santiago de Compostela": ["Galicia", "A Coruña"],
+  Segovia: ["Castilla y León", "Segovia"],
+  Sevilla: ["Andalucía", "Sevilla"],
+  Toledo: ["Castilla-La Mancha", "Toledo"],
+  Valencia: ["Comunidad Valenciana", "Valencia"],
+};
+
 // color de cada etiqueta del blog: un tono distinto por tag, sin repetir nunca
 // entre las etiquetas que de verdad están en uso (se reparten por el círculo de
 // color con el ángulo dorado, así aunque se añadan más etiquetas en el futuro
@@ -224,15 +245,17 @@ function readPosts() {
     );
     // imágenes del cuerpo: carga diferida
     html = html.replace(/<img /g, '<img loading="lazy" decoding="async" ');
-    const tags = Array.isArray(data.tags)
+    const rawTags = Array.isArray(data.tags)
       ? data.tags.map((t) => String(t).trim()).filter(Boolean)
       : [];
+    const tags = [...new Set(rawTags.map((t) => (TAG_ALIAS[t] ? TAG_ALIAS[t][0] : t)))];
+    const provAlias = rawTags.map((t) => TAG_ALIAS[t]?.[1]).find(Boolean) || "";
     posts.push({
       slug, title, date, updated,
       lat: num(data.lat), lng: num(data.lng),
       lugar: data.lugar ? String(data.lugar).trim() : "",
       destino: data.destino ? String(data.destino).trim() : "",
-      provincia: data.provincia ? String(data.provincia).trim() : "",
+      provincia: data.provincia ? String(data.provincia).trim() : PROVINCIAS[slug] || provAlias,
       seoTitle: data.seoTitle ? String(data.seoTitle).trim() : "",
       // meta description para Google (~155 caracteres); si no hay, se usa el extracto
       seoDescription: data.seoDescription ? String(data.seoDescription).trim() : "",
@@ -998,6 +1021,9 @@ ${filterBar}${posts.length ? `        <div class="bloglist" id="bloglist">\n${ca
           return ok;
         }
         var params = new URLSearchParams(location.search);
+        // enlaces antiguos con una ciudad como comunidad (?comunidad=Madrid)
+        var alias = ${JSON.stringify(Object.fromEntries(Object.entries(TAG_ALIAS).map(([k, v]) => [k, v[0]])))};
+        ["comunidad", "tag"].forEach(function (k) { if (alias[params.get(k)]) params.set(k, alias[params.get(k)]); });
         pick(reg, params.get("comunidad"));
         pick(typ, params.get("tipo"));
         // enlaces antiguos con ?tag=: puede ser una comunidad o un tipo
@@ -1464,6 +1490,10 @@ for (const p of posts) {
   if (p.lat === null || p.tags.includes("Descuentos") || p.tags.some((t) => !TAG_TYPES.includes(t))) continue;
   const r = regionOf(p);
   if (r === "Marruecos") p.tags.push(r);
+}
+// Aviso si aparece una zona que no es una comunidad (ni Marruecos): hay que añadirla a TAG_ALIAS.
+for (const p of posts) for (const t of p.tags) {
+  if (!TAG_TYPES.includes(t) && !ESPANA.has(t) && t !== "Marruecos") console.warn(`⚠ ${p.slug}: la etiqueta «${t}» no es una comunidad (ver TAG_ALIAS)`);
 }
 const destinos = readDestinos(posts);
 const destinoOf = (p) => destinos.find((d) => d.slug === p.destino) || null;

@@ -2052,10 +2052,7 @@ main::after {
   .esc__stage { min-height: 330px; }
   .dibujos { top: -52px; }
 }
-/* Avión hacia destinos de fuera de España */
-.esmap .ruta { fill: none; stroke: var(--gold-dark); stroke-width: .8; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; stroke-linecap: round; }
-.esmap .avion { fill: var(--teal-deep); stroke: none; }
-.esmap.has-sel path.ruta, .esmap.has-sel path.avion { opacity: 1; }
+/* Destinos de fuera de España: punto con su nombre */
 .esmap .destino circle { fill: var(--gold); stroke: #fff; stroke-width: .6; vector-effect: non-scaling-stroke; }
 .esmap .destino text { font: 700 26px var(--font-head); fill: var(--ink); paint-order: stroke; stroke: #fbfaf7; stroke-width: 6px; }
 /* Transición al pulsar «Ver planes» */
