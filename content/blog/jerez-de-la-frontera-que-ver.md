@@ -24,6 +24,8 @@ actividades:
     u: "https://www.civitatis.com/es/jerez/espectaculo-flamenco-puro-arte/"
   - t: "Visita a las Bodegas Álvaro Domecq con cata"
     u: "https://www.civitatis.com/es/jerez/visita-bodegas-alvaro-domecq/"
+  - t: "Bodegas Osborne en El Puerto de Santa María"
+    u: "https://www.civitatis.com/es/el-puerto-de-santa-maria/visita-bodegas-osborne/"
 actividadesTitulo: 'Bodegas, flamenco y visitas en Jerez'
 faqTitulo: "Dudas sobre Jerez"
 faq:
@@ -104,6 +106,8 @@ El truco está en los horarios: el Alcázar cierra a primera hora de la tarde y 
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Jerez</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Sevilla, 92 km por la AP-4, que ya no tiene peaje (algo más de 1 hora); desde Cádiz, 32 km.</p><p><strong>En tren:</strong> hay trenes desde Sevilla, Madrid y Cádiz. La estación está a unos 15 minutos andando del centro.</p><p><strong>En avión:</strong> el aeropuerto de Jerez está a unos 10 km y tiene parada de tren.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Alc%C3%A1zar%20de%20Jerez%20de%20la%20Frontera" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
+<p>🐂 A 20 minutos en coche está <a href="/blog/el-puerto-de-santa-maria-que-ver.html">El Puerto de Santa María</a>: castillo, playa y la bodega del toro de Osborne.</p>
 
 <p>🌑 <strong>2 de agosto de 2027:</strong> Jerez es uno de los sitios más cómodos para ver el <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total de Sol</a>.</p>
 

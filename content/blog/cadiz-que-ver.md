@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/cadiz/tour-tapas-cadiz/"
   - t: "Excursión por los pueblos blancos de Cádiz"
     u: "https://www.civitatis.com/es/cadiz/excursion-pueblos-blancos/"
+  - t: "Bodegas Osborne en El Puerto, con cata"
+    u: "https://www.civitatis.com/es/el-puerto-de-santa-maria/visita-bodegas-osborne/"
 faqTitulo: "Dudas sobre Cádiz"
 faq:
   - q: "¿Qué ver en Cádiz en un día?"
@@ -89,6 +91,8 @@ Te cuento qué ver, la cámara oscura de la Torre Tavira, cuándo ver el atardec
 <p>Si sigues por la costa, a poco más de una hora tienes <a href="/blog/tarifa-que-ver.html">Tarifa</a>, al norte, <a href="/blog/faro-de-chipiona.html">Chipiona</a> y su faro, y hacia el interior, los pueblos blancos como <a href="/blog/setenil-de-las-bodegas-que-ver.html">Setenil de las Bodegas</a> o <a href="/blog/grazalema.html">Grazalema</a>.</p>
 
 <p>🐴 A media hora en tren o coche: <a href="/blog/jerez-de-la-frontera-que-ver.html">Jerez de la Frontera</a>, con sus bodegas, su Alcázar y los caballos que bailan.</p>
+
+<p>⛴️ Una excursión fácil: en <strong>30 minutos de catamarán</strong> llegas a <a href="/blog/el-puerto-de-santa-maria-que-ver.html">El Puerto de Santa María</a>, con su castillo, sus bodegas y sus playas. En la guía tienes el horario del barco.</p>
 
 <p>🌑 <strong>2 de agosto de 2027:</strong> Cádiz se quedará a oscuras 2 minutos y 55 segundos. Mira la <a href="/blog/eclipse-solar-2-agosto-2027.html">guía del eclipse total</a>, con la hora en cada pueblo.</p>
 
