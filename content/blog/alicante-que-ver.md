@@ -80,6 +80,8 @@ Una **fortaleza sobre un monte** con vistas a todo el mar, un paseo con suelo on
 
 <p>📅 A unos 60 km, los <a href="/blog/moros-y-cristianos-alcoy-2027.html">Moros y Cristianos de Alcoy 2027</a> (abril) son de las fiestas más espectaculares de la provincia.</p>
 
+<p>📅 En marzo, a unos 55 km, la <a href="/blog/semana-santa-orihuela-2027.html">Semana Santa de Orihuela 2027</a>, con los Armaos y la Diablesa.</p>
+
 <!--faq-->
 
 <p>A finales de junio, Alicante vive las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan</a>, con mascletà y cremà.</p>
