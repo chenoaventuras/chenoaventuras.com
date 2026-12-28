@@ -1,7 +1,7 @@
 ---
 title: 'Palacio Real de Madrid: precio, horario, cuándo es gratis y qué ver'
 seoTitle: 'Palacio Real de Madrid gratis: cuándo es, precio y horario'
-seoDescription: 'Palacio Real de Madrid: precio de la entrada (18 €), horario de invierno y verano, entrada gratis de lunes a jueves por la tarde, qué ver (Salón del Trono, Real Armería) y cómo llegar.'
+seoDescription: 'Palacio Real de Madrid: precio de la entrada (21 € en 2027), horario de invierno y verano, entrada gratis de lunes a jueves por la tarde, qué ver (Salón del Trono, Real Armería) y cómo llegar.'
 date: 2026-11-23T09:30:00.000Z
 lugar: 'Palacio Real de Madrid'
 lat: 40.4179
@@ -24,12 +24,14 @@ actividades:
   - t: "Palacio Real + Catedral de la Almudena"
     u: "https://www.civitatis.com/es/madrid/palacio-real-catedral-almudena/"
 faqTitulo: "Dudas sobre el Palacio Real de Madrid"
-updated: 2026-12-09
+updated: 2026-12-28
 faq:
   - q: "¿Qué días cierra el Palacio Real en Navidad?"
-    a: "Patrimonio Nacional anuncia cierre por acto oficial el 9 y el 10 de diciembre de 2026. El Belén del Príncipe, dentro del recorrido, abre del 4 de diciembre al 10 de enero; cierra el 25 de diciembre, el 1 y el 7 de enero, y el 24 y el 31 de diciembre abre solo de 10:00 a 15:00 (último acceso a las 14:00). Puede haber más cierres por actos oficiales."
+    a: "El Belén del Príncipe, dentro del recorrido, abre del 4 de diciembre al 10 de enero; cierra el 25 de diciembre, el 1 y el 7 de enero, y el 24 y el 31 de diciembre abre solo de 10:00 a 15:00 (último acceso a las 14:00). Puede haber más cierres por actos oficiales."
   - q: "¿Cuánto cuesta entrar al Palacio Real de Madrid?"
-    a: "Según Patrimonio Nacional, la tarifa básica es de 18 € y la reducida, de 9 €. La combinada con la Galería de las Colecciones Reales cuesta 24 € (12 € reducida). Guía, 8 € más; audioguía, 5 €."
+    a: "Desde el 1 de enero de 2027, 21 € la tarifa básica y 10 € la reducida. Hasta el 31 de diciembre de 2026, 18 € y 9 €. En 2027, la combinada con la Galería de las Colecciones Reales cuesta 27 € (14 € reducida) y la combinada con la Cocina Real, 24 € (12 €)."
+  - q: "¿Cuándo sube el precio del Palacio Real?"
+    a: "El 1 de enero de 2027: la entrada básica pasa de 18 a 21 €. Patrimonio Nacional avisa de que las entradas compradas antes mantienen el precio del momento de la compra, aunque la visita sea después."
   - q: "¿Cuándo es gratis el Palacio Real?"
     a: "De octubre a marzo, de lunes a jueves de 16:00 a 18:00 (último acceso 17:00); de abril a septiembre, de lunes a jueves de 17:00 a 19:00. La Real Cocina no se visita en el horario gratuito."
   - q: "¿Qué horario tiene el Palacio Real de Madrid?"
@@ -49,14 +51,16 @@ Más de **135.000 metros cuadrados**, salones de seda y oro, una armería con ar
 
 Te cuento cuánto cuesta, cuándo es gratis, el horario y qué no te puedes perder 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>18 €</strong> (reducida 9 €) y es <strong>gratis de lunes a jueves de 16:00 a 18:00</strong> de octubre a marzo (último acceso a las 17:00; la Real Cocina no entra). Horario de invierno: de lunes a sábado de 10:00 a 18:00 y domingos de 10:00 a 16:00. ⚠️ <strong>Cerrado el 9 y el 10 de diciembre de 2026</strong> por acto oficial. 🎄 Hasta el 10 de enero se puede ver el <strong>Belén del Príncipe</strong> (más en <a href="/blog/belenes-de-madrid-2026.html">belenes de Madrid 2026</a>).</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>21 €</strong> desde el 1 de enero de 2027 (reducida 10 €) y <strong>18 €</strong> hasta entonces, y es <strong>gratis de lunes a jueves de 16:00 a 18:00</strong> de octubre a marzo (último acceso a las 17:00; la Real Cocina no entra). Horario de invierno: de lunes a sábado de 10:00 a 18:00 y domingos de 10:00 a 16:00. 🎄 Hasta el 10 de enero se puede ver el <strong>Belén del Príncipe</strong> (más en <a href="/blog/belenes-de-madrid-2026.html">belenes de Madrid 2026</a>).</div>
+
+<div class="article__callout">⚠️ <strong>Sube el 1 de enero de 2027:</strong> la entrada pasa de 18 € a <strong>21 €</strong> (reducida, 10 €). Si la compras antes en la web oficial de Patrimonio Nacional, <strong>mantienes el precio de 2026</strong> aunque vayas más tarde. Mira <a href="/blog/precios-patrimonio-nacional-2027.html">todos los precios de 2027</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Salón del Trono</span></div><div><b>⚔️</b><span>Real Armería</span></div><div><b>🏛️</b><span>Escalera Principal</span></div><div><b>🌳</b><span>Jardines gratis</span></div><div><b>🆓</b><span>Gratis algunas tardes</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Palacio Real</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>18 €</strong> la básica y <strong>9 €</strong> la reducida. Con la Galería de las Colecciones Reales, <strong>24 €</strong>.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>General 2027</span><b>21 €</b></li><li><span>Reducida 2027</span><b>10 €</b></li><li><span>Palacio + Galería (2027)</span><b>27 €</b></li><li><span>Palacio + Cocina Real (2027)</span><b>24 €</b></li><li><span>Solo Real Armería (2027)</span><b>6 €</b></li><li><span>General hasta el 31 dic 2026</span><b>18 €</b></li></ul></div>
 <div class="guide__tip"><h3>🕙 Horario</h3><p>Lunes a sábado, <strong>10:00-18:00</strong> (octubre-marzo) o <strong>10:00-19:00</strong> (abril-septiembre). Domingos, 10:00-16:00.</p></div>
 <div class="guide__tip"><h3>🆓 Gratis</h3><p>De <strong>lunes a jueves</strong>, de 16:00 a 18:00 en invierno y de 17:00 a 19:00 en verano. Sin Real Cocina.</p></div>
 <div class="guide__tip"><h3>⚠️ Compra antes</h3><p>El aforo es limitado y la taquilla vende poco: mejor entrada online. Puede cerrar por <strong>actos oficiales</strong>.</p></div>

@@ -3,7 +3,7 @@ title: 'Qué reservar en Segovia: Alcázar, catedral, La Granja y tours'
 seoTitle: 'Qué reservar en Segovia: Alcázar, La Granja y tours'
 seoDescription: 'Qué reservar en Segovia antes de ir: visita guiada con Catedral y Alcázar, Palacio Real de La Granja, free tours y rutas de misterio.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2026-12-11
+updated: 2026-12-28
 lugar: 'Segovia'
 lat: 40.9529
 lng: -4.1323
@@ -36,7 +36,7 @@ Segovia se ve en un día desde Madrid. Esto es lo que yo reservaría. Mira tambi
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Alcázar:</strong> 10 € con Palacio, Museo y Torre y 7 € sin la torre (reducidas 8 y 5 €); menores de 6, gratis. De noviembre a marzo abre de 10:00 a 18:00 y de abril a octubre de 10:00 a 19:30, todos los días</li>
 <li><strong>Acueducto:</strong> gratis verlo y rodearlo a cualquier hora, y está iluminado de noche</li>
-<li><strong>Palacio de La Granja:</strong> 9 € (reducida 4 €); de octubre a marzo abre de martes a domingo de 10:00 a 18:00 y los lunes cierra. Gratis miércoles y domingos de 15:00 a 18:00; los jardines son gratis, y las fuentes solo funcionan en primavera y verano</li>
+<li><strong>Palacio de La Granja:</strong> 12 € desde el 1 de enero de 2027 (reducida 6 €; hasta entonces, 9 €); de octubre a marzo abre de martes a domingo de 10:00 a 18:00 y los lunes cierra. Gratis miércoles y domingos de 15:00 a 18:00; los jardines son gratis, y las fuentes solo funcionan en primavera y verano</li>
 <li><strong>Desde Madrid:</strong> Segovia queda a menos de media hora en AVE</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
@@ -69,6 +69,8 @@ Segovia se ve en un día desde Madrid. Esto es lo que yo reservaría. Mira tambi
 <li><strong>Ropa de abrigo:</strong> Segovia está alta y en invierno hace frío.</li>
 <li><strong>Desde Madrid:</strong> se llega en tren de alta velocidad o en coche en menos de una hora.</li>
 </ul>
+
+<p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>
 
 <!--faq-->
 

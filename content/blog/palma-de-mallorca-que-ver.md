@@ -2,6 +2,7 @@
 title: 'Qué ver en Palma de Mallorca: la catedral junto al mar, el «ocho de luz», Bellver y los patios'
 seoTitle: 'Qué ver en Palma de Mallorca: catedral, Bellver y casco'
 date: 2026-10-12T13:00:00.000Z
+updated: 2026-12-28
 lugar: 'Palma de Mallorca'
 provincia: Islas Baleares
 lat: 39.5675
@@ -25,7 +26,7 @@ faq:
   - q: "¿Cuánto cuesta el castillo de Bellver?"
     a: "La entrada es barata, de unos pocos euros, y los domingos suele ser gratuita. Los niños entran gratis."
   - q: "¿Se puede visitar el Palacio de la Almudaina?"
-    a: "Sí, es residencia oficial de los reyes en Palma y está gestionado por Patrimonio Nacional. Tras una reforma reabrió en verano de 2026; la entrada ronda los 8 € y cierra los lunes."
+    a: "Sí, es residencia oficial de los reyes en Palma y está gestionado por Patrimonio Nacional. Tras una reforma reabrió en verano de 2026; la entrada cuesta 10 € desde el 1 de enero de 2027 (reducida 5 €; 8 € hasta entonces) y cierra los lunes. Es gratis los miércoles y domingos desde las 15:00, según las condiciones de Patrimonio Nacional."
   - q: "¿Qué ver en Palma en un día?"
     a: "La catedral y el Parc de la Mar, la Almudaina, los baños árabes y el casco antiguo con sus patios, el paseo del Born, la Lonja y, al atardecer, el castillo de Bellver."
   - q: "¿Qué comer en Palma?"
@@ -44,7 +45,7 @@ Una catedral gótica que se levanta sobre las murallas, a pie del mar, con uno d
 
 Te cuento qué ver, el famoso «ocho de luz» de la catedral, el castillo de Bellver, los patios del casco antiguo, qué comer y cómo moverte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la bahía de Palma, en el suroeste de <strong>Mallorca</strong>, a 20 minutos del aeropuerto. <strong>Tiempo:</strong> <strong>Un día</strong> para lo esencial. <strong>Dos</strong> con museos, Santa Catalina y playa. <strong>Precio:</strong> Catedral unos <strong>10-11 €</strong>, Almudaina unos <strong>8 €</strong>, Bellver unos pocos euros (domingos gratis).</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la bahía de Palma, en el suroeste de <strong>Mallorca</strong>, a 20 minutos del aeropuerto. <strong>Tiempo:</strong> <strong>Un día</strong> para lo esencial. <strong>Dos</strong> con museos, Santa Catalina y playa. <strong>Precio:</strong> Catedral unos <strong>10-11 €</strong>, Almudaina <strong>10 €</strong> en 2027, Bellver unos pocos euros (domingos gratis).</div>
 
 <p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-palma-de-mallorca.html">qué reservar en Palma de Mallorca</a> antes de ir.</p>
 
@@ -55,7 +56,7 @@ Te cuento qué ver, el famoso «ocho de luz» de la catedral, el castillo de Bel
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la bahía de Palma, en el suroeste de <strong>Mallorca</strong>, a 20 minutos del aeropuerto.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo esencial. <strong>Dos</strong> con museos, Santa Catalina y playa.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Catedral unos <strong>10-11 €</strong>, Almudaina unos <strong>8 €</strong>, Bellver unos pocos euros (domingos gratis).</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Catedral unos <strong>10-11 €</strong>, Almudaina <strong>10 €</strong> en 2027, Bellver unos pocos euros (domingos gratis).</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La joya</span><h2>La catedral de Palma (La Seu)</h2></div>
@@ -93,6 +94,8 @@ Te cuento qué ver, el famoso «ocho de luz» de la catedral, el castillo de Bel
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Mi plan favorito en Palma: recorrer el paseo marítimo en bici y acabar con algo fresco frente a la catedral. Es la mejor forma de ver la ciudad sin prisas.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Foto en el Parc de la Mar</b>: la catedral reflejada al atardecer.</li><li><b>Bellver el domingo</b>: gratis y con las mejores vistas.</li><li><b>Mira el calendario</b>: si vas un 2 de febrero o 11 de noviembre, no te pierdas el «ocho».</li><li><b>Asómate a los portones</b>: los patios del casco antiguo son un tesoro escondido.</li><li><b>Ensaimada para llevar</b>: en su caja octogonal.</li><li><b>En Navidad</b>: mercados, belenes y Cabalgata en <a href="/blog/navidad-en-palma.html">la Navidad en Palma</a>.</li></ul></div>
+
+<p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

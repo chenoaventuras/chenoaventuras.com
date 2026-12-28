@@ -3,6 +3,7 @@ title: 'Qué ver en Tordesillas: el pueblo donde se repartió el mundo'
 seoTitle: 'Qué ver en Tordesillas: Santa Clara, Casas del Tratado y el Duero'
 seoDescription: 'Qué ver en Tordesillas (Valladolid): el Real Monasterio de Santa Clara (precio y horario), las Casas del Tratado donde se firmó el reparto del Nuevo Mundo en 1494, la plaza mayor, el puente sobre el Duero y la historia de Juana I.'
 date: 2026-11-18T14:00:00.000Z
+updated: 2026-12-28
 lugar: 'Tordesillas'
 provincia: 'Valladolid'
 lat: 41.5007
@@ -26,7 +27,7 @@ faq:
   - q: "¿Qué se firmó en Tordesillas?"
     a: "El Tratado de Tordesillas, el 7 de junio de 1494. Los Reyes Católicos y el rey Juan II de Portugal se repartieron las tierras por descubrir con una línea imaginaria trazada en el Atlántico. Se firmó en las llamadas Casas del Tratado."
   - q: "¿Cuánto cuesta entrar al Real Monasterio de Santa Clara?"
-    a: "La entrada general cuesta 9 € y la visita libre de fines de semana y festivos, 6 €. Hay entrada gratis algunas tardes de miércoles y jueves para ciudadanos de la UE e iberoamericanos, y para algunos colectivos. Cierra los lunes. Confirma antes en el 983 770 071."
+    a: "Desde el 1 de enero de 2027, 12 € la general y 6 € la reducida (9 € hasta el 31 de diciembre de 2026). La visita libre de fines de semana y festivos cuesta 6 €. Hay entrada gratis algunas tardes de miércoles y jueves para ciudadanos de la UE e iberoamericanos, y para algunos colectivos. Cierra los lunes. Confirma antes en el 983 770 071."
   - q: "¿Por qué Juana la Loca vivió en Tordesillas?"
     a: "La reina Juana I de Castilla fue recluida en Tordesillas en 1509 y vivió allí hasta su muerte en 1555, casi 46 años. Vivía en un palacio junto al río que ya no existe."
   - q: "¿Cuánto tiempo hace falta para ver Tordesillas?"
@@ -49,7 +50,7 @@ Te cuento qué ver 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la provincia de <strong>Valladolid</strong>, a 30 minutos de la capital y junto a la A-6.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> es suficiente. Combínalo con Medina del Campo o con Toro.</p></div>
-<div class="guide__tip"><h3>🎟️ Santa Clara</h3><ul class="guide__prices"><li><span>Entrada general</span><b>9 €</b></li><li><span>Visita libre (fines de semana)</span><b>6 €</b></li><li><span>Lunes</span><b>Cerrado</b></li></ul></div>
+<div class="guide__tip"><h3>🎟️ Santa Clara</h3><ul class="guide__prices"><li><span>Entrada general 2027</span><b>12 €</b></li><li><span>Visita libre (fines de semana)</span><b>6 €</b></li><li><span>Lunes</span><b>Cerrado</b></li></ul></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Tordesillas</h2></div>
@@ -76,6 +77,8 @@ Te cuento qué ver 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva Santa Clara</b>: la visita es guiada y los grupos son pequeños.</li><li><b>No vayas en lunes</b>: el monasterio cierra.</li><li><b>Cruza el puente</b> para la foto del pueblo.</li><li><b>Prueba el lechazo</b> en algún asador de la zona.</li></ul></div>
 
 <!--actividades-->
+
+<p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>
 
 <!--faq-->
 

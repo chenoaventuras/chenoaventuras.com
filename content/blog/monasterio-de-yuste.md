@@ -3,7 +3,7 @@ title: 'Monasterio de Yuste: donde el emperador Carlos V pasó sus últimos día
 seoTitle: 'Monasterio de Yuste: horario, precio y qué ver (Carlos V)'
 seoDescription: 'Monasterio de Yuste: dónde murió Carlos V (1558) y por qué está enterrado en El Escorial. Su historia, qué ver dentro y cómo llegar a La Vera.'
 date: 2026-10-10T09:00:00.000Z
-updated: 2026-12-15
+updated: 2026-12-28
 lugar: 'Monasterio de Yuste'
 lat: 40.1142
 lng: -5.7389
@@ -22,7 +22,13 @@ faq:
   - q: "¿Dónde está Yuste?"
     a: "Junto a Cuacos de Yuste, en la comarca de La Vera (Cáceres)."
   - q: "¿Se puede visitar?"
-    a: "Sí, lo gestiona Patrimonio Nacional, con entrada de pago."
+    a: "Sí, lo gestiona Patrimonio Nacional, con entrada de pago. Por trabajos de mejora, el dormitorio de Carlos V está cerrado al público (diciembre de 2026)."
+  - q: "¿Cuánto cuesta la entrada al Monasterio de Yuste?"
+    a: "Desde el 1 de enero de 2027, 9 € la básica y 5 € la reducida. Hasta el 31 de diciembre de 2026, 8 € y 5 €. La guía son 8 € más y la audioguía, 5 €."
+  - q: "¿Qué horario tiene el Monasterio de Yuste?"
+    a: "De martes a domingo, de 10:00 a 18:00 de octubre a marzo y de 10:00 a 19:00 de abril a septiembre. El último acceso es una hora antes y los lunes cierra."
+  - q: "¿Cuándo es gratis el Monasterio de Yuste?"
+    a: "Los miércoles y domingos por la tarde: de 15:00 a 18:00 de octubre a marzo y de 15:00 a 19:00 de abril a septiembre, según las condiciones de Patrimonio Nacional."
   - q: "¿Qué es el cementerio alemán de Cuacos?"
     a: "Un cementerio militar con soldados y aviadores alemanes de las dos guerras mundiales."
   - q: "¿Cuánto dura la visita al Monasterio de Yuste?"
@@ -55,7 +61,7 @@ Gobernó medio mundo: España, Alemania, los Países Bajos, Italia y América. Y
 
 Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> en el <strong>Monasterio de Yuste</strong> (Cuacos de Yuste, La Vera, Cáceres) se retiró <strong>Carlos V</strong> en 1557 y <strong>murió en 1558</strong>. Hoy <strong>está enterrado en El Escorial</strong>, adonde se trasladó su cuerpo en 1574. Lo gestiona <strong>Patrimonio Nacional</strong> (entrada de pago) y la visita dura <strong>una hora</strong>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> en el <strong>Monasterio de Yuste</strong> (Cuacos de Yuste, La Vera, Cáceres) se retiró <strong>Carlos V</strong> en 1557 y <strong>murió en 1558</strong>. Hoy <strong>está enterrado en El Escorial</strong>, adonde se trasladó su cuerpo en 1574. Lo gestiona <strong>Patrimonio Nacional</strong> (entrada de <strong>9 €</strong> desde enero de 2027), abre de <strong>martes a domingo desde las 10:00</strong> y la visita dura <strong>una hora</strong>.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour privado por el monasterio de Yuste. <a class="btn" href="https://www.civitatis.com/es/cuacos-de-yuste/tour-privado-monasterio-yuste/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
@@ -66,7 +72,9 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Junto a <strong>Cuacos de Yuste</strong>, en la comarca de La Vera, a 45 minutos de Plasencia.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita dura alrededor de <strong>una hora</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Es de <strong>Patrimonio Nacional</strong>: entrada de pago, con tarde gratuita para residentes en la UE. Según guías de 2026, la entrada general cuesta <strong>8 €</strong> y la reducida <strong>5 €</strong> (en 2025 eran 7 y 4 €), y de octubre a marzo abre de <strong>martes a domingo de 10:00 a 18:00</strong>. No he podido confirmarlo en la web oficial: llama al <strong>927 01 40 90</strong> antes de ir, sobre todo en Navidad.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>General 2027</span><b>9 €</b></li><li><span>Reducida 2027</span><b>5 €</b></li><li><span>General hasta el 31 dic 2026</span><b>8 €</b></li><li><span>Miércoles y domingos desde las 15:00</span><b>Gratis*</b></li></ul><p>*Consulta quién puede entrar gratis en la web de Patrimonio Nacional.</p></div>
+<div class="guide__tip"><h3>🕙 Horario</h3><p>De <strong>martes a domingo</strong>: 10:00-18:00 de octubre a marzo y 10:00-19:00 de abril a septiembre. Último acceso, una hora antes. <strong>Cierra los lunes</strong>.</p></div>
+<div class="guide__tip"><h3>🚧 Ojo</h3><p>El <strong>dormitorio de Carlos V</strong> está cerrado por trabajos de mejora, según Patrimonio Nacional (diciembre de 2026).</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un emperador en un monasterio</h2></div>
@@ -75,7 +83,7 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Yuste</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monasterio-de-yuste/jardin.webp" alt="Jardín y estanque del Monasterio de Yuste" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El estanque y los jardines</h3><p>El emperador pescaba en el estanque junto a su casa.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monasterio-de-yuste/m12.webp" alt="Entrada al Monasterio de Yuste entre árboles" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La casa del emperador</h3><p>Su dormitorio, el comedor y la silla con la que le trasladaban por la gota.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monasterio-de-yuste/m12.webp" alt="Entrada al Monasterio de Yuste entre árboles" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La casa del emperador</h3><p>Su dormitorio (ahora cerrado por obras), el comedor y la silla con la que le trasladaban por la gota.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monasterio-de-yuste/cuacos.webp" alt="Plaza Mayor de Cuacos de Yuste" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Cuacos de Yuste</h3><p>Un pueblo con soportales y casas de entramado de madera.</p></div></li>
 </ol>
 
@@ -94,6 +102,8 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ruta del Emperador</b>: sendero que sigue el camino que hizo Carlos V desde Tornavacas hasta Jarandilla.</li><li><b>Gargantas de La Vera</b>: pozas naturales para bañarse en verano.</li><li><b>Pimentón</b>: La Vera es la tierra del pimentón: llévate una lata.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/hervas-que-ver.html">qué ver en Hervás</a>, <a href="/blog/los-pilones-jerte.html">Los Pilones</a> y <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla</a>.</p>
+
+<p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>
 
 <!--faq-->
 

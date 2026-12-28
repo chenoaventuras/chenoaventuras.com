@@ -94,6 +94,8 @@ Y para llegar hay una forma de cuento: el **Tren de la Fresa**, un tren históri
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Recorre los jardines en bici</b>: son enormes y casi todos llanos.</li><li><b>Haz un paseo en barco por el Tajo</b>: en temporada salen barcos desde el embarcadero.</li><li><b>Prueba las fresas con nata</b>: en primavera son las protagonistas.</li><li><b>Aprovecha la tarde gratis</b>: miércoles y domingos por la tarde, el palacio es gratis para ciudadanos de la UE.</li></ul></div>
 
+<p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

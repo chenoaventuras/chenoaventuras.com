@@ -96,6 +96,8 @@ Un **palacio real**, un **templo egipcio** de más de dos mil años, la mayor co
 
 <p>🎸 Curiosidad: <a href="/blog/beatles-las-ventas.html">el día que los Beatles tocaron en Las Ventas</a>.</p>
 
+<p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->
