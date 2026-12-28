@@ -2,7 +2,7 @@
 title: 'Semana Santa de Úbeda 2027: fechas, procesiones y qué ver'
 seoTitle: 'Semana Santa de Úbeda 2027: fechas y procesiones'
 seoDescription: 'Semana Santa de Úbeda 2027: del 21 al 28 de marzo. 19 cofradías, Interés Turístico, procesiones de la Virgen de Gracia, la Santa Cena y la Procesión General entre palacios renacentistas.'
-date: 2026-12-29T16:00:00.000Z
+date: 2026-12-27T16:00:00.000Z
 lugar: 'Úbeda'
 provincia: 'Jaén'
 lat: 38.0089

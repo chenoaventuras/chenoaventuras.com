@@ -2,7 +2,7 @@
 title: 'San Juan en A Coruña 2027: hogueras en Riazor y Orzán la noche del 23 de junio'
 seoTitle: 'San Juan en A Coruña 2027: hogueras en Riazor y Orzán'
 seoDescription: 'San Juan en A Coruña 2027: la noche del 23 de junio, cientos de hogueras en Riazor y Orzán, fuegos artificiales y fiesta de Interés Turístico Internacional. Guía y consejos.'
-date: 2026-12-30T09:00:00.000Z
+date: 2026-12-28T09:00:00.000Z
 lugar: 'A Coruña'
 provincia: 'A Coruña'
 lat: 43.3713

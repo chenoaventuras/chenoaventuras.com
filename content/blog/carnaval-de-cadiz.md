@@ -32,6 +32,12 @@ faq:
     a: "El carnaval de la calle se celebra del jueves 4 al domingo 14 de febrero de 2027. Antes, del 8 de enero al 5 de febrero, se celebra el concurso oficial de agrupaciones (COAC) en el Gran Teatro Falla."
   - q: "¿Cuándo es la final del COAC 2027?"
     a: "La Gran Final del Concurso Oficial de Agrupaciones Carnavalescas es el viernes 5 de febrero de 2027 en el Gran Teatro Falla. Las semifinales son del 1 al 3 de febrero y la final de romanceros, el 4."
+  - q: "¿Cuándo es la cabalgata del Carnaval de Cádiz 2027?"
+    a: "La Gran Cabalgata Magna es el domingo 7 de febrero de 2027, el primer domingo de carnaval, según el Ayuntamiento de Cádiz."
+  - q: "¿El Lunes de Coros es festivo en Cádiz?"
+    a: "Sí. En 2027 es el lunes 8 de febrero y es festivo local en Cádiz."
+  - q: "¿Qué es el Carnaval Chiquito o de los Jartibles?"
+    a: "Es la despedida del carnaval, una semana después del final oficial. En 2027 es el domingo 21 de febrero."
   - q: "¿Qué días son los mejores para ir al Carnaval de Cádiz?"
     a: "El primer fin de semana, justo después de la final del Falla, es el más animado y el que más gente reúne. Si prefieres escuchar a las agrupaciones con calma, ve entre semana: hay menos gente y siguen cantando por los barrios."
   - q: "¿Hace falta entrada para ver el Carnaval de Cádiz?"
@@ -45,18 +51,23 @@ En febrero, **Cádiz** entera se disfraza. Durante diez días, cientos de agrupa
 
 Te cuento las fechas de 2027, cómo funciona el famoso concurso del Falla y cómo vivirlo en la calle sin gastar un euro 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Carnaval de Cádiz 2027</strong> en la calle es del <strong>4 al 14 de febrero</strong>; la Gran Final del concurso del Gran Teatro Falla es el viernes 5 de febrero. Los preliminares son del 8 al 21 de enero, y en la calle se escuchan gratis cientos de agrupaciones.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Carnaval de Cádiz 2027</strong> en la calle es del <strong>4 al 14 de febrero</strong>; la Gran Final del concurso del Gran Teatro Falla es el viernes 5 de febrero. En la calle, las citas grandes son el <strong>pregón</strong> (sábado 6), la <strong>Gran Cabalgata</strong> (domingo 7) y el <strong>Lunes de Coros</strong> (8, festivo local). Los preliminares son del 8 al 21 de enero, y en la calle se escuchan gratis cientos de agrupaciones.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Disfraces</span></div><div><b>🎶</b><span>Chirigotas y comparsas</span></div><div><b>🏛️</b><span>Concurso del Falla</span></div><div><b>🆓</b><span>Calle gratis</span></div><div><b>📅</b><span>4-14 feb 2027</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario del Carnaval de Cádiz 2027</h2><p>Las fechas del concurso las ha publicado el Ayuntamiento de Cádiz.</p></div>
+<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario del Carnaval de Cádiz 2027</h2><p>Fechas previstas por el Ayuntamiento de Cádiz para el concurso y para la calle.</p></div>
 <ol class="guide__timeline">
 <li><b>8-21 ene</b><span>Preliminares del concurso en el Falla</span></li>
 <li><b>24-29 ene</b><span>Cuartos de final</span></li>
 <li><b>1-3 feb</b><span>Semifinales</span></li>
-<li><b>5 feb</b><span>Gran Final del COAC</span></li>
-<li><b>4-14 feb</b><span>Carnaval en la calle</span></li>
+<li><b>Jue 4 feb</b><span>Empieza el carnaval en la calle</span></li>
+<li><b>Vie 5 feb</b><span><strong>Gran Final del COAC</strong></span></li>
+<li><b>Sáb 6 feb</b><span>Pregón en la plaza de San Antonio</span></li>
+<li><b>Dom 7 feb</b><span><strong>Gran Cabalgata Magna</strong></span></li>
+<li><b>Lun 8 feb</b><span><strong>Lunes de Coros</strong> (festivo local en Cádiz)</span></li>
+<li><b>Dom 14 feb</b><span>Quema de la Bruja Piti y fin oficial del carnaval</span></li>
+<li><b>Dom 21 feb</b><span>Carnaval Chiquito o «de los Jartibles»</span></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Para entenderlo</span><h2>Qué vas a ver en el Carnaval</h2><p>En el concurso compiten cuatro tipos de agrupaciones: chirigotas, comparsas, coros y cuartetos (tres o cuatro personas que hacen parodias con humor teatral).</p></div>
@@ -88,4 +99,4 @@ Te cuento las fechas de 2027, cómo funciona el famoso concurso del Falla y cóm
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas del COAC 2027 publicadas por el Ayuntamiento de Cádiz (junio de 2026) y recogidas por la prensa andaluza; información consultada en noviembre de 2026. El programa de la calle puede cambiar: confírmalo en la web del Ayuntamiento antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Carrusel_de_Coros_en_Plaza_del_Mentidero_(38510887230).jpg" target="_blank" rel="noopener">Emilio J. Rodríguez Posada</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_C%C3%A1diz_2018_(40274618972).jpg" target="_blank" rel="noopener">Emilio J. Rodríguez Posada</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_C%C3%A1diz.jpg" target="_blank" rel="noopener">Balbo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_C%C3%A1diz_chirigota.jpg" target="_blank" rel="noopener">Balbo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_C%C3%A1diz_2018_(40319936511).jpg" target="_blank" rel="noopener">Emilio J. Rodríguez Posada</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Teatro_falla_2019An002.jpg" target="_blank" rel="noopener">Anual</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Fechas del COAC 2027 publicadas por el Ayuntamiento de Cádiz (junio de 2026) y recogidas por la prensa andaluza; fechas de la calle según la ficha del evento en la web del Ayuntamiento (consultada el 28 de diciembre de 2026). El programa de la calle puede cambiar: confírmalo en la web del Ayuntamiento antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Carrusel_de_Coros_en_Plaza_del_Mentidero_(38510887230).jpg" target="_blank" rel="noopener">Emilio J. Rodríguez Posada</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_C%C3%A1diz_2018_(40274618972).jpg" target="_blank" rel="noopener">Emilio J. Rodríguez Posada</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_C%C3%A1diz.jpg" target="_blank" rel="noopener">Balbo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_C%C3%A1diz_chirigota.jpg" target="_blank" rel="noopener">Balbo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_C%C3%A1diz_2018_(40319936511).jpg" target="_blank" rel="noopener">Emilio J. Rodríguez Posada</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Teatro_falla_2019An002.jpg" target="_blank" rel="noopener">Anual</a> (CC BY-SA 4.0).</p>

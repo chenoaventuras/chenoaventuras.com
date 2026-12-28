@@ -1,13 +1,24 @@
 ---
 title: 'Bodas de Isabel de Segura 2027 en Teruel: fechas, actos y mercado medieval'
 seoTitle: 'Bodas de Isabel de Segura 2027 (Teruel): fechas y actos'
-seoDescription: 'Bodas de Isabel de Segura 2027 en Teruel: la recreación de los Amantes en febrero, con boda, mercado medieval y toro nupcial. Qué ver, fechas por confirmar y consejos.'
-date: 2026-12-30T08:00:00.000Z
+seoDescription: 'Las Bodas de Isabel de Segura 2027 son del 18 al 21 de febrero en Teruel: la boda es el viernes 19. Qué pasa cada día, mercado medieval, cómo llegar y consejos.'
+date: 2026-12-28T08:00:00.000Z
 lugar: 'Teruel'
 provincia: 'Teruel'
 lat: 40.3441
 lng: -1.1069
-excerpt: 'Las Bodas de Isabel de Segura 2027 en Teruel recrean la leyenda de los Amantes a mediados de febrero: boda, mercado medieval y toro nupcial. Qué ver y fechas por confirmar.'
+evento: true
+eventoInfo:
+  nombre: 'Bodas de Isabel de Segura 2027'
+  inicio: '2027-02-18T10:00:00+01:00'
+  fin: '2027-02-21T23:59:00+01:00'
+  lugar: 'Centro histórico de Teruel'
+  localidad: 'Teruel'
+  cp: '44001'
+  region: 'Aragón'
+  organizador: 'Fundación Bodas de Isabel'
+  web: 'https://www.bodasdeisabel.com/'
+excerpt: 'Las Bodas de Isabel de Segura 2027 en Teruel recrean la leyenda de los Amantes del 18 al 21 de febrero: boda, mercado medieval y toro nupcial. Qué ver cada día.'
 cover: /assets/img/blog/bodas-isabel-segura-teruel-2027/portada.webp
 tags:
   - Actividades
@@ -24,11 +35,17 @@ actividades:
 faqTitulo: "Dudas sobre las Bodas de Isabel de Segura"
 faq:
   - q: "¿Cuándo son las Bodas de Isabel de Segura 2027?"
-    a: "A mediados de febrero, de jueves a domingo. Wikipedia las sitúa el fin de semana del tercer viernes de febrero, pero en su ficha cita el fin de semana del 14 de febrero, así que la fecha exacta de 2027 hay que confirmarla con la organización."
+    a: "Del jueves 18 al domingo 21 de febrero de 2027, según la web oficial de las Bodas. Es la 31.ª edición."
+  - q: "¿Qué día es la boda de Isabel?"
+    a: "El viernes, que en 2027 es el 19 de febrero, por la mañana. La hora se confirma en el programa oficial, que aún no está publicado."
+  - q: "¿Cómo se llega a Teruel para las Bodas?"
+    a: "Teruel está a unos 145 km de Valencia, 170 de Zaragoza y 300 de Madrid. Hay autobuses de varias compañías; la web de las Bodas las reúne en su página de cómo llegar."
+  - q: "¿Se puede ir vestido de época?"
+    a: "Sí, y es lo más bonito: mucha gente de Teruel y visitantes van vestidos como en el siglo XIII."
   - q: "¿Qué se celebra?"
     a: "Una recreación teatralizada, con actores aficionados, de la leyenda de los Amantes de Teruel, con más de 60 actos en la calle."
   - q: "¿Es de Interés Turístico?"
-    a: "Sí. Según Wikipedia es Fiesta de Interés Turístico Nacional desde 2016 y antes fue de Aragón (2007)."
+    a: "Sí. Fue declarada Fiesta de Interés Turístico Nacional en 2016, y la web oficial la presenta ya como de Interés Turístico Internacional."
   - q: "¿Desde cuándo se celebra?"
     a: "Desde 1997, según Wikipedia."
   - q: "¿Qué es el toro nupcial?"
@@ -36,19 +53,19 @@ faq:
 ---
 Cada febrero, **Teruel** se viste de Edad Media para recordar la leyenda de **Isabel de Segura y Diego de Marcilla**, los Amantes. Son las **Bodas de Isabel de Segura**: cientos de actores aficionados y miles de personas con trajes de época llenan la ciudad durante cuatro días, de jueves a domingo.
 
-Según Wikipedia, se celebran desde **1997** y son **Fiesta de Interés Turístico Nacional** desde 2016. Te cuento qué ver 👇
+En **2027** son del **jueves 18 al domingo 21 de febrero** y cumplen **31 ediciones**. Se celebran desde **1997** y son Fiesta de Interés Turístico. Te cuento qué ver 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Bodas de Isabel de Segura 2027</strong> son a <strong>mediados de febrero</strong>, de jueves a domingo. Hay <strong>más de 60 actos</strong> en la calle, un <strong>mercado medieval</strong> y un <strong>toro nupcial</strong>. <em>La fecha exacta de 2027 aún hay que confirmarla con la organización.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Bodas de Isabel de Segura 2027</strong> son del <strong>18 al 21 de febrero</strong>, de jueves a domingo. La <strong>boda</strong> es el <strong>viernes 19</strong> por la mañana. Hay <strong>más de 60 actos</strong> en la calle, un <strong>mercado medieval</strong> y un <strong>toro nupcial</strong>. <em>Fechas de la web oficial; el programa con horarios aún no está publicado.</em></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💍</b><span>La boda de Isabel</span></div><div><b>🏰</b><span>Mercado medieval</span></div><div><b>🐂</b><span>Toro nupcial</span></div><div><b>🎭</b><span>Más de 60 actos</span></div><div><b>🆓</b><span>Calle abierta</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">La historia que se representa</span><h2>Los actos, día a día</h2></div>
 <ol class="guide__timeline">
-<li><b>Jueves</b><span>Por la tarde, el anuncio de la falsa muerte de Diego</span></li>
-<li><b>Viernes</b><span>Por la mañana, la boda de Isabel con Pedro de Azagra</span></li>
-<li><b>Sábado</b><span>Por la tarde, el regreso de Diego y su muerte</span></li>
-<li><b>Domingo</b><span>La muerte de Isabel en los funerales, el cortejo fúnebre y el beso final</span></li>
+<li><b>Jueves 18</b><span>Por la tarde, el anuncio de la falsa muerte de Diego</span></li>
+<li><b>Viernes 19</b><span>Por la mañana, la boda de Isabel con Pedro de Azagra</span></li>
+<li><b>Sábado 20</b><span>Por la tarde, el regreso de Diego y su muerte</span></li>
+<li><b>Domingo 21</b><span>La muerte de Isabel en los funerales, el cortejo fúnebre y el beso final</span></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
@@ -59,7 +76,7 @@ Según Wikipedia, se celebran desde **1997** y son **Fiesta de Interés Turísti
 <li class="gcard reveal"><div class="gcard__body"><h3>El toro nupcial</h3><p>Un toro coronado de flores, con la capa de Isabel, que conduce la Asociación Amigos de la Soga y la Baga.</p></div></li>
 </ol>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva alojamiento pronto</b>: en esos días Teruel se llena.</li><li><b>Abrígate</b>: en febrero hace frío en Teruel.</li><li><b>Confirma fecha y programa</b> con la organización antes de organizar el viaje.</li><li><b>Completa la visita</b> con <a href="/blog/amantes-de-teruel.html">el mausoleo de los Amantes</a> y <a href="/blog/teruel-que-ver.html">qué ver en Teruel</a>.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva alojamiento pronto</b>: en esos días Teruel se llena.</li><li><b>Abrígate</b>: en febrero hace frío en Teruel.</li><li><b>Mira el programa oficial</b> cuando salga: algunos actos, como el torneo de la plaza de toros en 2026, son con entrada.</li><li><b>Completa la visita</b> con <a href="/blog/amantes-de-teruel.html">el mausoleo de los Amantes</a> y <a href="/blog/teruel-que-ver.html">qué ver en Teruel</a>.</li></ul></div>
 
 <p>Si buscas más fiestas del año, mira el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos 2027</a>.</p>
 
@@ -71,4 +88,4 @@ Según Wikipedia, se celebran desde **1997** y son **Fiesta de Interés Turísti
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de Wikipedia (consultada el 28 de diciembre de 2026). La propia página da dos criterios de fecha distintos, por eso no fijo el día exacto de 2027. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:BODAS_DE_ISABEL_DE_SEGURA_EN_TERUEL_1748.jpg" target="_blank" rel="noopener">Turol Jones</a> (2 fotos, CC BY-SA 4.0).</p>
+<p class="guide__note">Fechas, edición y distancias según la web oficial de las Bodas de Isabel (bodasdeisabel.com) y Turismo de Teruel; historia y actos, según Wikipedia (consultadas el 28 de diciembre de 2026). Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:BODAS_DE_ISABEL_DE_SEGURA_EN_TERUEL_1748.jpg" target="_blank" rel="noopener">Turol Jones</a> (2 fotos, CC BY-SA 4.0).</p>

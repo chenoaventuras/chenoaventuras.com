@@ -43,6 +43,10 @@ faq:
     a: "Según la programación publicada, el miércoles 17 de febrero de 2027 en el Recinto Ferial de Santa Cruz. Las entradas salen a la venta semanas antes y se agotan rápido."
   - q: "¿Cuándo es el Coso Apoteósico 2027?"
     a: "El martes 23 de febrero de 2027, que es festivo local en Santa Cruz de Tenerife. Es el gran desfile de carrozas, murgas, comparsas y reinas por la avenida Francisco La Roche y la avenida Marítima, y se ve gratis desde la calle."
+  - q: "¿Cuándo es la final de murgas de Tenerife 2027?"
+    a: "La gran final de murgas adultas es el sábado 6 de febrero de 2027, después de las fases del 1 al 4 de febrero. El concurso de comparsas es el sábado 13."
+  - q: "¿Cuándo es la cabalgata del Carnaval de Tenerife 2027?"
+    a: "La cabalgata anunciadora es el viernes 19 de febrero de 2027 y abre el carnaval de calle. Ese día se presentan también las carrozas y los coches engalanados y empieza la primera noche de baile."
   - q: "¿Qué días son los mejores para ir?"
     a: "El fin de semana del 19 al 21 de febrero, con la cabalgata anunciadora y el primer carnaval de día, y el martes 23 por el Coso. Si solo puedes un día, elige un sábado o domingo de carnaval de día: hay ambiente desde la mañana y es más familiar."
   - q: "¿Dónde dormir en el Carnaval de Tenerife?"
@@ -57,15 +61,29 @@ En **2027** la alegoría es **«Roma Eterna: el Imperio del Carnaval»**, y hay 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Gala de la Reina</span></div><div><b>🎺</b><span>Murgas y comparsas</span></div><div><b>🏛️</b><span>«Roma Eterna»</span></div><div><b>☀️</b><span>Carnaval de día</span></div><div><b>🆓</b><span>Calle gratis</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario del Carnaval de Tenerife 2027</h2><p>Las fechas principales, según la programación publicada. Los concursos de murgas, comparsas y rondallas se celebran antes, en el Recinto Ferial.</p></div>
+<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario del Carnaval de Tenerife 2027</h2><p>El programa día a día que presentó el Ayuntamiento en junio de 2026. Los concursos y las galas van primero; la calle empieza el 19 de febrero. Las horas se publican en carnavaldetenerife.com.</p></div>
 <ol class="guide__timeline">
-<li><b>22 ene</b><span>Arranca el programa del Carnaval 2027</span></li>
-<li><b>17 feb</b><span>Gala de Elección de la Reina (Recinto Ferial)</span></li>
-<li><b>19 feb</b><span>Cabalgata anunciadora: empieza el carnaval de calle</span></li>
-<li><b>21 feb</b><span>Carnaval de día (domingo)</span></li>
-<li><b>23 feb</b><span>Coso Apoteósico (martes, festivo local)</span></li>
-<li><b>27 feb</b><span>Carnaval de día (sábado)</span></li>
-<li><b>28 feb</b><span>Último día de carnaval de calle</span></li>
+<li><b>Vie 22 ene</b><span>Gala inaugural: arranca el programa</span></li>
+<li><b>23-24 ene</b><span>Agrupaciones musicales (sábado) y coreográficas (domingo)</span></li>
+<li><b>29-30 ene</b><span>Murgas infantiles</span></li>
+<li><b>Dom 31 ene</b><span>Concurso de rondallas</span></li>
+<li><b>1-4 feb</b><span>Fases del concurso de murgas adultas</span></li>
+<li><b>Sáb 6 feb</b><span><strong>Gran final de murgas</strong></span></li>
+<li><b>Dom 7 feb</b><span>Gala de la Reina Infantil</span></li>
+<li><b>Mié 10 feb</b><span>Gala de la Reina de los Mayores</span></li>
+<li><b>Vie 12 feb</b><span>Canción de la Risa</span></li>
+<li><b>Sáb 13 feb</b><span>Concurso de comparsas</span></li>
+<li><b>Dom 14 feb</b><span>Concurso de disfraces</span></li>
+<li><b>Mié 17 feb</b><span><strong>Gala de Elección de la Reina</strong> (Recinto Ferial)</span></li>
+<li><b>Vie 19 feb</b><span><strong>Cabalgata anunciadora</strong> y primera noche de baile en la calle</span></li>
+<li><b>Sáb 20 feb</b><span>Certamen Ritmo y Armonía y noche de baile</span></li>
+<li><b>Dom 21 feb</b><span><strong>Carnaval de día</strong></span></li>
+<li><b>Lun 22 feb</b><span>Gala Dragnaval y noche de baile</span></li>
+<li><b>Mar 23 feb</b><span><strong>Coso Apoteósico</strong> (festivo local)</span></li>
+<li><b>Jue 25 feb</b><span>Carnaval inclusivo y festival de rondallas</span></li>
+<li><b>Vie 26 feb</b><span>Coso infantil y baile del viernes de piñata</span></li>
+<li><b>Sáb 27 feb</b><span><strong>Carnaval de día</strong> y noche de baile</span></li>
+<li><b>Dom 28 feb</b><span>Carnaval sénior, coches antiguos y fuegos artificiales de cierre</span></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
@@ -91,4 +109,4 @@ En **2027** la alegoría es **«Roma Eterna: el Imperio del Carnaval»**, y hay 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas y temática según el Ayuntamiento de Santa Cruz de Tenerife y la programación publicada a 7 de diciembre de 2026 (puede cambiar; consulta carnavaldetenerife.com). Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Desfile_del_S%C3%A1bado_de_Carnaval,_en_Santa_Cruz_de_Tenerife.JPG" target="_blank" rel="noopener">Carlos Teixidor Cadenas</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_Santa_Cruz_de_Tenerife,_Carnival_Queen_2012.jpg" target="_blank" rel="noopener">Tamara Kulikova</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_Santa_Cruz_de_Tenerife,_assembling_participants.jpg" target="_blank" rel="noopener">Tamara Kulikova</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Santa_Cruz_de_Tenerife_17Feb2023.jpg" target="_blank" rel="noopener">Joergsam</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Casa_del_Carnaval,_Santa_Cruz_de_Tenerife_02.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Fechas y temática según el programa presentado por el Ayuntamiento de Santa Cruz de Tenerife, recogido por La Noción el 25 de junio de 2026 (puede cambiar; consulta carnavaldetenerife.com). Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Desfile_del_S%C3%A1bado_de_Carnaval,_en_Santa_Cruz_de_Tenerife.JPG" target="_blank" rel="noopener">Carlos Teixidor Cadenas</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_Santa_Cruz_de_Tenerife,_Carnival_Queen_2012.jpg" target="_blank" rel="noopener">Tamara Kulikova</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_de_Santa_Cruz_de_Tenerife,_assembling_participants.jpg" target="_blank" rel="noopener">Tamara Kulikova</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Santa_Cruz_de_Tenerife_17Feb2023.jpg" target="_blank" rel="noopener">Joergsam</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Casa_del_Carnaval,_Santa_Cruz_de_Tenerife_02.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0).</p>

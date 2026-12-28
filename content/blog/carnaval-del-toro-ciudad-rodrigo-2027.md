@@ -86,6 +86,8 @@ En **2027** se celebra del **5 al 9 de febrero**. Te cuento qué es, qué vas a 
 
 <p>¿Buscas otros carnavales? Mira la guía de <a href="/blog/carnavales-espana-2027.html">los mejores carnavales de España en 2027</a>, con Cádiz, Tenerife y Las Palmas.</p>
 
+<p>¿Te apetece más de uno? Mira los otros <a href="/blog/carnavales-castilla-y-leon-2027.html">carnavales de Castilla y León</a>: La Bañeza, Toro, Cebreros o Navalosa.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

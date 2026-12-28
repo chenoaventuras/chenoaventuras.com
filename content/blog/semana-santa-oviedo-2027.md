@@ -2,7 +2,7 @@
 title: 'Semana Santa de Oviedo 2027: fechas, cofradías y la tradición del bollo'
 seoTitle: 'Semana Santa de Oviedo 2027: fechas y procesiones'
 seoDescription: 'Semana Santa de Oviedo 2027: del 21 al 28 de marzo. Siete cofradías, la Madrugá de los Estudiantes, el Silencio, el Santo Entierro y la tradición del bollo. Guía y consejos.'
-date: 2026-12-29T17:00:00.000Z
+date: 2026-12-27T17:00:00.000Z
 lugar: 'Oviedo'
 provincia: 'Asturias'
 lat: 43.3614

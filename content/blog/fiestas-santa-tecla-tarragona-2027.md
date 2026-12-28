@@ -2,7 +2,7 @@
 title: 'Fiestas de Santa Tecla 2027 en Tarragona: fechas, castells y Seguici'
 seoTitle: 'Fiestas de Santa Tecla Tarragona 2027: fechas y programa'
 seoDescription: 'Fiestas de Santa Tecla 2027 en Tarragona: en torno al 23 de septiembre. Castells, Seguici Popular con Àliga, Lleó y gigantes, fuegos y Correfoc. Qué ver y consejos para ir.'
-date: 2026-12-29T15:00:00.000Z
+date: 2026-12-27T15:00:00.000Z
 lugar: 'Tarragona'
 provincia: 'Tarragona'
 lat: 41.1146

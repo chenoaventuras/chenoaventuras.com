@@ -86,6 +86,8 @@ Te cuento qué ver y por qué su carnaval es de los más especiales de España �
 <div class="guide__howto"><h3>🎟️ Visitar la catedral</h3><p><strong>Entrada:</strong> 8 € (catedral y museo, con audioguía gratis); 7 € para mayores de 65 y pensionistas y 6 € para jóvenes y estudiantes de 12 a 18 años. <strong>Gratis de lunes a jueves de 11:00 a 11:30</strong> (excepto festivos).</p><p><strong>Horario:</strong> de lunes a sábado, de 11 a 14 h y de 17 a 20 h; domingos, de 11 a 14 h y de 17 a 19 h. La venta de entradas cierra media hora antes.</p><p><strong>Visitas guiadas</strong> (mínimo 5 personas): subida a la torre 5,50 €, catedral 10 € y catedral con torre 12 €. Se reservan en el 923 48 14 24.</p></div>
 
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-castilla-y-leon-2027.html">carnavales de Castilla y León</a> en 2027.</p>
+
 <!--actividades-->
 
 <!--cerca-->

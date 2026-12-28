@@ -2,7 +2,7 @@
 title: 'Fiestas de San Froilán 2027 en Lugo: fechas, Domingo das Mozas y qué ver'
 seoTitle: 'Fiestas de San Froilán Lugo 2027: fechas y programa'
 seoDescription: 'Fiestas de San Froilán 2027 en Lugo: del 4 al 12 de octubre. Domingo das Mozas, feria medieval, desfiles de cabezudos, San Froilanciño y fuegos artificiales. Qué ver y consejos.'
-date: 2026-12-29T09:00:00.000Z
+date: 2026-12-27T09:00:00.000Z
 lugar: 'Lugo'
 provincia: 'Lugo'
 lat: 43.0097

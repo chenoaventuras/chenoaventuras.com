@@ -2,7 +2,7 @@
 title: 'La Vaquilla del Ángel de Teruel 2027: el pañuelico al Torico y las fiestas de julio'
 seoTitle: 'Vaquilla del Ángel 2027 en Teruel: fechas y programa'
 seoDescription: 'La Vaquilla del Ángel de Teruel 2027: el fin de semana cercano al 10 de julio, con el pañuelico al Torico, las peñas, el campanico y los toros ensogados. Guía y consejos.'
-date: 2026-12-30T11:00:00.000Z
+date: 2026-12-28T11:00:00.000Z
 lugar: 'Teruel'
 provincia: 'Teruel'
 lat: 40.3441

@@ -2,7 +2,7 @@
 title: 'Semana Santa de Palencia 2027: fechas, procesiones y tradiciones'
 seoTitle: 'Semana Santa de Palencia 2027: fechas y procesiones'
 seoDescription: 'Semana Santa de Palencia 2027: del 21 al 28 de marzo. Nueve cofradías, Interés Turístico Internacional, Función del Descendimiento, Santo Entierro y tradiciones como el tararú. Guía.'
-date: 2026-12-29T11:00:00.000Z
+date: 2026-12-27T11:00:00.000Z
 lugar: 'Palencia'
 provincia: 'Palencia'
 lat: 42.0096

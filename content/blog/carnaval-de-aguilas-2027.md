@@ -61,20 +61,27 @@ En **2027** va del **30 de enero al 20 de febrero**, con tres grandes desfiles. 
 
 <div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario del Carnaval de Águilas 2027</h2><p>Según el programa presentado, que tiene carácter provisional.</p></div>
 <ol class="guide__timeline">
-<li><b>4 feb</b><span>Suelta de la Mussona (jueves)</span></li>
-<li><b>5-6 feb</b><span>Batallas y pregones de Don Carnal y Doña Cuaresma</span></li>
-<li><b>7 feb</b><span>Primer gran desfile (domingo)</span></li>
-<li><b>9 feb</b><span>Segundo gran desfile (martes)</span></li>
-<li><b>12 feb</b><span>Desfile de peñas foráneas</span></li>
-<li><b>13 feb</b><span>Tercer gran desfile, Quema de Don Carnal y fuegos artificiales</span></li>
-<li><b>20 feb</b><span>Final del certamen de chirigotas, con un grupo invitado del Carnaval de Cádiz</span></li>
+<li><b>Sáb 30 ene</b><span>Cambio de Poderes, en el Auditorio Infanta Doña Elena</span></li>
+<li><b>Dom 31 ene</b><span>Final internacional de maquillaje corporal</span></li>
+<li><b>Mar 2 feb</b><span>Premios literarios y Cata de la Cuerva</span></li>
+<li><b>Mié 3 feb</b><span>Gala de Trajes de Papel</span></li>
+<li><b>Jue 4 feb</b><span><strong>Suelta de la Mussona</strong>, del castillo a la plaza de España</span></li>
+<li><b>5-6 feb</b><span>Pregón, actos infantiles y batallas de Don Carnal y Doña Cuaresma</span></li>
+<li><b>Dom 7 feb</b><span><strong>Primer gran desfile</strong></span></li>
+<li><b>Lun 8 feb</b><span>Noche de Carnaval Aguileño</span></li>
+<li><b>Mar 9 feb</b><span><strong>Segundo gran desfile</strong></span></li>
+<li><b>Vie 12 feb</b><span>Desfile de peñas foráneas</span></li>
+<li><b>Sáb 13 feb</b><span><strong>Tercer gran desfile</strong>, Quema de Don Carnal y fuegos artificiales</span></li>
+<li><b>16-17 feb</b><span>Semifinales de chirigotas (según el número de inscritas)</span></li>
+<li><b>Vie 19 feb</b><span>Gala Drag Queen</span></li>
+<li><b>Sáb 20 feb</b><span>Final de chirigotas, con una chirigota invitada de Cádiz</span></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/portada.webp" alt="Grupo con trajes dorados y plumas en el desfile del Carnaval de Águilas" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Los grandes desfiles</h3><p>Son tres: los <strong>domingo 7</strong>, <strong>martes 9</strong> y <strong>sábado 13 de febrero</strong>. Peñas con trajes de plumas y lentejuelas y carrozas recorren el centro de Águilas. El del sábado acaba con la Quema de Don Carnal y fuegos artificiales.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/carroza.webp" alt="Carroza iluminada del Carnaval de Águilas de noche" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Las carrozas</h3><p>Se preparan durante meses y desfilan iluminadas de noche, entre mucho público.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/plumas.webp" alt="Comparsa con plumas verdes en el desfile del Carnaval de Águilas" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Peñas y comparsas</h3><p>Cada peña diseña sus trajes y su coreografía. El <strong>jueves 12</strong> hay además un desfile de peñas foráneas.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/plumas.webp" alt="Comparsa con plumas verdes en el desfile del Carnaval de Águilas" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Peñas y comparsas</h3><p>Cada peña diseña sus trajes y su coreografía. El <strong>viernes 12</strong> hay además un desfile de peñas foráneas.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/calle.webp" alt="Grupo disfrazado de época por las calles de Águilas durante el carnaval" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El carnaval de calle</h3><p>Además de los desfiles, el centro se llena de gente disfrazada hasta tarde. Aquí participa casi todo el mundo, no solo se mira.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-aguilas-2027/egipcias.webp" alt="Grupo de mujeres con disfraces a juego en una calle de Águilas" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Disfraces de grupo</h3><p>Es muy típico ir con un disfraz a juego entre amigos, y los hay muy elaborados.</p></div></li>
 </ol>
@@ -95,4 +102,4 @@ En **2027** va del **30 de enero al 20 de febrero**, con tres grandes desfiles. 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas según el programa presentado por el Ayuntamiento y recogido por la prensa (consultadas el 18 de diciembre de 2026); es provisional y puede cambiar. Historia y personajes según la web del Carnaval de Águilas. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Desfile-%C3%A1guilas-2019.jpg" target="_blank" rel="noopener">ConchiArroyo</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_%C3%81guilas_03.jpg" target="_blank" rel="noopener">Marsan</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Murcia_Spain_Carnival.jpg" target="_blank" rel="noopener">Mistersasou</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Carnaval_Monday_Street_Party_2017_61_(33351478292).jpg" target="_blank" rel="noopener">Carnaval.com Studios from The Inner Mission San Francisco, Earth</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Carnaval_Monday_Street_Party_2017_35_(33379463391).jpg" target="_blank" rel="noopener">Carnaval.com Studios from The Inner Mission San Francisco, Earth</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Carnaval_Monday_Street_Party_2017_46_(33124382820).jpg" target="_blank" rel="noopener">Carnaval.com Studios from The Inner Mission San Francisco, Earth</a> (CC BY 2.0).</p>
+<p class="guide__note">Fechas según el avance de programa publicado por el Ayuntamiento de Águilas el 2 de septiembre de 2026 (consultado el 28 de diciembre); es provisional y puede cambiar. Historia y personajes según la web del Carnaval de Águilas. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Desfile-%C3%A1guilas-2019.jpg" target="_blank" rel="noopener">ConchiArroyo</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_%C3%81guilas_03.jpg" target="_blank" rel="noopener">Marsan</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Murcia_Spain_Carnival.jpg" target="_blank" rel="noopener">Mistersasou</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Carnaval_Monday_Street_Party_2017_61_(33351478292).jpg" target="_blank" rel="noopener">Carnaval.com Studios from The Inner Mission San Francisco, Earth</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Carnaval_Monday_Street_Party_2017_35_(33379463391).jpg" target="_blank" rel="noopener">Carnaval.com Studios from The Inner Mission San Francisco, Earth</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Aguilas_Carnaval_Monday_Street_Party_2017_46_(33124382820).jpg" target="_blank" rel="noopener">Carnaval.com Studios from The Inner Mission San Francisco, Earth</a> (CC BY 2.0).</p>
