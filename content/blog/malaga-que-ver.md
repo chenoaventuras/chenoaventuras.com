@@ -111,6 +111,8 @@ Te cuento qué ver, cuándo entrar gratis en la Alcazaba, cómo subir a las cubi
 
 <p>🪨 <strong>Excursión desde Málaga:</strong> el <a href="/blog/torcal-de-antequera.html">Torcal de Antequera</a>, con rutas y lanzadera.</p>
 
+<p>🎭 Si vas entre el 30 de enero y el 7 de febrero, coincides con el <a href="/blog/carnaval-de-malaga-2027.html">Carnaval de Málaga</a>.</p>
+
 <p>Si vas en agosto, mira la <a href="/blog/feria-de-malaga-2027.html">Feria de Málaga 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
