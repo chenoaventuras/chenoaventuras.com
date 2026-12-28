@@ -80,6 +80,8 @@ En <strong>2027</strong>, los días 23 y 24 de junio caen en <strong>miércoles 
 
 <p>Si te gustan las fiestas de verano, mira también las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan de Alicante 2027</a>.</p>
 
+<p>📅 Más fiestas de 2027: <a href="/blog/fiestas-santa-tecla-tarragona-2027.html">Santa Tecla</a> · <a href="/blog/la-merce-barcelona-2027.html">La Mercè</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->

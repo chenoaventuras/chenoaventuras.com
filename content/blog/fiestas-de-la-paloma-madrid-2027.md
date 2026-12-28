@@ -72,6 +72,8 @@ En <strong>2027</strong> el 15 de agosto cae en <strong>domingo</strong>. Te cue
 
 <p>Si te gustan las fiestas castizas, mira también las <a href="/blog/san-isidro-madrid-2027.html">Fiestas de San Isidro</a>.</p>
 
+<p>📅 Más fiestas de 2027: <a href="/blog/san-isidro-madrid-2027.html">San Isidro</a> · <a href="/blog/fiestas-del-pilar-zaragoza-2027.html">Fiestas del Pilar</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->

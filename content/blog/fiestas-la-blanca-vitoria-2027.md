@@ -72,6 +72,8 @@ En <strong>2027</strong>, según la agenda de Turismo Euskadi, van del <strong>4
 
 <p>Otras fiestas de verano: <a href="/blog/aste-nagusia-bilbao-2027.html">Aste Nagusia de Bilbao 2027</a> y <a href="/blog/la-tomatina-bunol-2027.html">La Tomatina 2027</a>.</p>
 
+<p>📅 Más fiestas de 2027: <a href="/blog/semana-grande-san-sebastian-2027.html">Semana Grande de San Sebastián</a> · <a href="/blog/aste-nagusia-bilbao-2027.html">Aste Nagusia de Bilbao</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->

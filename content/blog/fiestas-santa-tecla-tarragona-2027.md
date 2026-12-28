@@ -83,6 +83,8 @@ En <strong>2027</strong> el 23 de septiembre cae en <strong>jueves</strong>. Te 
 
 <p>Si te gustan las fiestas catalanas, mira también <a href="/blog/la-merce-barcelona-2027.html">La Mercè de Barcelona 2027</a>.</p>
 
+<p>📅 Más fiestas de 2027: <a href="/blog/la-merce-barcelona-2027.html">La Mercè</a> · <a href="/blog/sant-joan-ciutadella-2027.html">Sant Joan de Ciutadella</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->

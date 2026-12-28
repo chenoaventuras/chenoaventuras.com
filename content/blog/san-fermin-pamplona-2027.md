@@ -89,6 +89,8 @@ En **2027** caerían del **6 al 14 de julio**. Esto es lo que necesitas saber pa
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo con cabeza</h2><ul><li><b>Madruga</b>: los sitios para ver el encierro se ocupan muy temprano.</li><li><b>Correr es peligroso</b>: hay normas, como ser mayor de edad y no ir bebido. Infórmate bien en la web oficial.</li><li><b>Viste de blanco</b> y lleva el pañuelo rojo: es la tradición y se pasa mejor el día.</li><li><b>Cuida tus cosas</b>: con tanta gente, lleva lo justo y ropa y calzado cómodos.</li><li><b>Descubre más</b>: mira <a href="/blog/pamplona-que-ver.html">qué ver en Pamplona</a> y <a href="/blog/que-reservar-en-pamplona.html">qué reservar en Pamplona</a>.</li></ul></div>
 
+<p>📅 Más fiestas de 2027: <a href="/blog/fiestas-san-lorenzo-huesca-2027.html">San Lorenzo (Huesca)</a> · <a href="/blog/semana-grande-san-sebastian-2027.html">Semana Grande de San Sebastián</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->

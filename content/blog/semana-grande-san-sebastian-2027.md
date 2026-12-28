@@ -81,6 +81,8 @@ Te cuento cómo fue la de **2026**, qué esperar en **2027** y cómo planearla �
 
 <p>Si te gustan las fiestas de San Sebastián, mira la <a href="/blog/tamborrada-san-sebastian-2027.html">Tamborrada de 2027</a>, o súmate a la <a href="/blog/aste-nagusia-bilbao-2027.html">Aste Nagusia de Bilbao</a>, que se celebra poco después.</p>
 
+<p>📅 Más fiestas de 2027: <a href="/blog/aste-nagusia-bilbao-2027.html">Aste Nagusia de Bilbao</a> · <a href="/blog/fiestas-la-blanca-vitoria-2027.html">Fiestas de La Blanca (Vitoria)</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->

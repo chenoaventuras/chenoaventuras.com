@@ -81,6 +81,8 @@ En <strong>2027</strong> el 21 de septiembre cae en <strong>martes</strong>, as�
 
 <p>Si te gustan las fiestas del vino, mira también la <a href="/blog/batalla-del-vino-haro-2027.html">Batalla del Vino de Haro 2027</a>.</p>
 
+<p>📅 Más fiestas de 2027: <a href="/blog/batalla-del-vino-haro-2027.html">Batalla del Vino de Haro</a> · <a href="/blog/fiestas-del-pilar-zaragoza-2027.html">Fiestas del Pilar</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->

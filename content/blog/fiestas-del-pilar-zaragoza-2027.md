@@ -79,6 +79,8 @@ En <strong>2027</strong>, el 12 de octubre cae en <strong>martes</strong>. Te cu
 
 <p>Si te gustan las fiestas, mira también la <a href="/blog/san-fermin-pamplona-2027.html">fiesta de San Fermín 2027</a> y la <a href="/blog/la-tomatina-bunol-2027.html">Tomatina de Buñol</a>.</p>
 
+<p>📅 Más fiestas de 2027: <a href="/blog/fiestas-san-lorenzo-huesca-2027.html">San Lorenzo (Huesca)</a> · <a href="/blog/fiestas-san-mateo-logrono-2027.html">Fiestas de San Mateo (Logroño)</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->

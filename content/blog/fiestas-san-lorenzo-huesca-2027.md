@@ -76,6 +76,8 @@ En <strong>2027</strong> arrancan el <strong>lunes 9</strong> y acaban el <stron
 
 <p>Para otras fiestas de verano, mira también la <a href="/blog/semana-grande-san-sebastian-2027.html">Semana Grande de San Sebastián 2027</a> y las <a href="/blog/fiestas-del-pilar-zaragoza-2027.html">Fiestas del Pilar</a>.</p>
 
+<p>📅 Más fiestas de 2027: <a href="/blog/fiestas-del-pilar-zaragoza-2027.html">Fiestas del Pilar</a> · <a href="/blog/san-fermin-pamplona-2027.html">San Fermín</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->
