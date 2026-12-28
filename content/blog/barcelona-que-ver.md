@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Barcelona en 3 días: Gaudí, Barrio Gótico, Barceloneta y Montjuïc'
 seoTitle: 'Qué ver en Barcelona en 3 días: Gaudí, Gótico y playa'
-seoDescription: 'Qué ver en Barcelona en 3 días: la Sagrada Família, el Park Güell, la Casa Batlló y La Pedrera, el Barrio Gótico. Cómo llegar y consejos.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Barcelona'
 lat: 41.3874

@@ -1,7 +1,6 @@
 ---
 title: 'Lagunas de Ruidera: baño, kayak y rutas en el oasis de La Mancha'
 seoTitle: 'Lagunas de Ruidera: dónde bañarse, rutas y qué ver'
-seoDescription: 'Lagunas de Ruidera (Ciudad Real-Albacete): 15 lagunas encadenadas en cascada, dónde está permitido bañarse, kayak y barcas. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Lagunas de Ruidera'
 lat: 38.95

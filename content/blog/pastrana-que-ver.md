@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Pastrana: el palacio de la Princesa de Éboli, los tapices góticos y la villa ducal de la Alcarria'
 seoTitle: 'Qué ver en Pastrana: Palacio Ducal y tapices'
-seoDescription: 'Qué ver en Pastrana (Guadalajara): el Palacio Ducal donde estuvo encerrada la Princesa de Éboli y su famosa reja. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Pastrana'
 provincia: Guadalajara

@@ -1,7 +1,6 @@
 ---
 title: 'Medina Azahara: la ciudad perdida de los califas de Córdoba'
 seoTitle: 'Medina Azahara: entradas, autobús lanzadera y qué ver'
-seoDescription: 'Medina Azahara (Córdoba): la ciudad palacio que levantó Abderramán III y que fue destruida 70 años después. Entradas. Cómo llegar y consejos.'
 date: 2026-10-10T10:20:00.000Z
 updated: 2026-12-15
 lugar: 'Medina Azahara'

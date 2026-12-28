@@ -1,7 +1,6 @@
 ---
 title: 'Castillo de Colomares: el castillo «loco» dedicado a Colón'
 seoTitle: 'Castillo de Colomares: entradas, horario y cómo llegar'
-seoDescription: 'El Castillo de Colomares (Benalmádena): un castillo dedicado a Cristóbal Colón construido a mano por un médico y dos albañiles. Cómo llegar y consejos.'
 date: 2026-10-10T11:10:00.000Z
 updated: 2026-12-15
 lugar: 'Castillo de Colomares'

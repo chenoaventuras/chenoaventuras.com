@@ -1,7 +1,6 @@
 ---
 title: 'Los 10 mejores miradores de España'
 seoTitle: 'Los 10 mejores miradores de España: vistas que quitan el hipo'
-seoDescription: 'Los 10 mejores miradores de España: del Mirador del Río en Lanzarote a los acantilados de Herbeira, la Alhambra desde San Nicolás. Cómo llegar y consejos.'
 date: 2026-10-11T12:00:00.000Z
 lugar: 'Miradores de España'
 excerpt: 'Los 10 mejores miradores de España: del Mirador del Río en Lanzarote a los acantilados de Herbeira, la Alhambra desde San Nicolás, Ordiales, Formentor y más. Cómo llegar y cuáles son gratis.'

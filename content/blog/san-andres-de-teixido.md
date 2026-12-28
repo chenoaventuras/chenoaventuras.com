@@ -1,7 +1,6 @@
 ---
 title: 'San Andrés de Teixido: vai de morto quen non foi de vivo'
 seoTitle: 'San Andrés de Teixido: leyenda, rituales y acantilados'
-seoDescription: 'San Andrés de Teixido (Cedeira, A Coruña): la leyenda de «vai de morto quen non foi de vivo», sus rituales. Cómo llegar y consejos.'
 date: 2026-10-11T09:00:00.000Z
 lugar: 'San Andrés de Teixido'
 lat: 43.7128

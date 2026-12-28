@@ -1,7 +1,6 @@
 ---
 title: 'Catedral de Sevilla: la catedral gótica más grande del mundo'
 seoTitle: 'Catedral de Sevilla: curiosidades, Giralda y tumba de Colón'
-seoDescription: 'La Catedral de Sevilla es la catedral gótica más grande del mundo. Curiosidades: la Giralda con rampas en vez de escaleras. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Catedral de Sevilla'
 lat: 37.3857

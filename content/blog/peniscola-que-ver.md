@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Peñíscola: el castillo del Papa Luna, Juego de Tronos y la Serra d''Irta'
 seoTitle: 'Qué ver en Peñíscola: castillo, casco antiguo y el Bufador'
-seoDescription: 'Qué ver en Peñíscola (Castellón): el castillo del Papa Luna, el casco antiguo amurallado que fue Meereen en Juego de Tronos. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Peñíscola'
 lat: 40.3594

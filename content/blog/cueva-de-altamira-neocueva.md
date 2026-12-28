@@ -1,7 +1,6 @@
 ---
 title: 'Cueva de Altamira: cómo visitar la Neocueva y el museo'
 seoTitle: 'Altamira: Neocueva, precios, días gratis y cómo visitarla'
-seoDescription: 'Cómo visitar Altamira: la Neocueva, réplica exacta de la cueva original, el museo, precios, días gratis. Cómo llegar y consejos.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Altamira'
 provincia: Cantabria

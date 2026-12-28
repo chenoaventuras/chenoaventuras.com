@@ -1,7 +1,6 @@
 ---
 title: 'Nacimiento del río Mundo: la cascada que brota de una pared en Riópar y el misterioso «reventón»'
 seoTitle: 'Nacimiento del río Mundo (Riópar): ruta, reventón y consejos'
-seoDescription: 'Nacimiento del río Mundo (Riópar, Albacete): cómo es la ruta a los Chorros, la cascada que sale de una cueva de más de 40 km. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Nacimiento del río Mundo'
 provincia: Albacete

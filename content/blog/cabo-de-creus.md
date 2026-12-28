@@ -1,7 +1,6 @@
 ---
 title: 'Cabo de Creus: el punto más al este de la península'
 seoTitle: 'Cap de Creus: el punto más oriental de España y sus paisajes de Dalí'
-seoDescription: 'El Cabo de Creus (Girona) es el punto más oriental de la península ibérica. Rocas con formas imposibles que inspiraron a Dalí. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Cabo de Creus'
 lat: 42.3192

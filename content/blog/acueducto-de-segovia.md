@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Segovia: el Acueducto, el Alcázar y sus curiosidades'
 seoTitle: 'Qué ver en Segovia: Acueducto, Alcázar y curiosidades'
-seoDescription: 'Qué ver en Segovia: el Acueducto romano (cómo se sostiene sin argamasa y su leyenda del diablo), el Alcázar, la catedral. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Segovia'
 lat: 40.9481

@@ -1,7 +1,6 @@
 ---
 title: 'Tablas de Daimiel: pasarelas sobre el agua, aves y la historia de un humedal que ardió por dentro'
 seoTitle: 'Tablas de Daimiel: rutas, pasarelas y cuándo ir'
-seoDescription: 'Parque Nacional de las Tablas de Daimiel: los itinerarios de la Isla del Pan, Laguna Permanente y Prado Ancho, qué aves ver. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Tablas de Daimiel'
 provincia: Ciudad Real

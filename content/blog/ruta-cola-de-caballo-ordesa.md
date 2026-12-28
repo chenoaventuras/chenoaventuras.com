@@ -1,7 +1,6 @@
 ---
 title: 'Ruta a la Cola de Caballo (Ordesa): distancia, desnivel y cómo llegar'
 seoTitle: 'Ruta a la Cola de Caballo en Ordesa: guía completa'
-seoDescription: 'La ruta a la Cola de Caballo en Ordesa: 17,5 km por el valle del Arazas, sus cascadas, las Gradas de Soaso. Cómo llegar y consejos.'
 date: 2026-10-08T18:00:00.000Z
 destino: pirineo-aragones
 lugar: 'Ordesa'

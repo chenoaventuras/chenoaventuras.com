@@ -1,7 +1,6 @@
 ---
 title: 'Desfiladero de La Hermida: el cañón más largo de España'
 seoTitle: 'Desfiladero de La Hermida: mirador, balneario y qué ver'
-seoDescription: 'El Desfiladero de La Hermida, el más largo de España: 21 km de cañón junto al río Deva. Mirador de Santa Catalina. Cómo llegar y consejos.'
 updated: 2026-12-15
 date: 2026-10-17T10:00:00.000Z
 lugar: 'La Hermida'

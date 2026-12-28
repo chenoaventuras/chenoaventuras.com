@@ -1,7 +1,6 @@
 ---
 title: 'La Albufera de Valencia: paseo en barca, atardecer, El Palmar y la cuna del arroz'
 seoTitle: 'Albufera de Valencia: barca, atardecer y El Palmar'
-seoDescription: 'Guía de la Albufera de Valencia: el paseo en barca tradicional, los mejores sitios para ver el atardecer. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'La Albufera'
 provincia: Valencia

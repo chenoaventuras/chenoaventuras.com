@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Lerma: la villa ducal con una plaza más grande que la de Salamanca'
 seoTitle: 'Qué ver en Lerma (Burgos): Palacio Ducal, plaza mayor y curiosidades'
-seoDescription: 'Qué ver en Lerma (Burgos): el Palacio Ducal convertido en Parador, una de las plazas mayores más grandes de España, la Colegiata. Cómo llegar y consejos.'
 date: 2026-10-11T12:00:00.000Z
 lugar: 'Lerma'
 lat: 42.0264

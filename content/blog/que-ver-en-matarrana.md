@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Matarraña: pueblos de piedra, pozas y el Parrizal de Beceite'
 seoTitle: 'Qué ver en Matarraña (Teruel): pueblos, pozas y Parrizal en 2-4 días'
-seoDescription: 'Qué ver y qué hacer en Matarraña (Teruel): Valderrobres, Calaceite, Beceite, el Parrizal con reserva, las pozas de La Pesquera. Cómo llegar y consejos.'
 date: 2026-10-10T12:00:00.000Z
 lugar: 'Valderrobres, Matarraña'
 lat: 40.8727

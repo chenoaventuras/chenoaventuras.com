@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Aranjuez: el Palacio Real, sus jardines y el Tren de la Fresa'
 seoTitle: 'Qué ver en Aranjuez: Palacio Real, jardines y Tren de la Fresa'
-seoDescription: 'Qué ver en Aranjuez (Madrid): el Palacio Real (precio y cuándo es gratis), los jardines del Parterre, de la Isla y del Príncipe. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Aranjuez'
 lat: 40.036

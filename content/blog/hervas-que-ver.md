@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Hervás: el barrio judío más bonito de Extremadura'
 seoTitle: 'Qué ver en Hervás: barrio judío, río Ambroz y rutas'
-seoDescription: 'Qué ver en Hervás (Cáceres): su barrio judío de casas de adobe y castaño, la calle más estrecha, el puente sobre el río Ambroz. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Hervás'
 lat: 40.2717

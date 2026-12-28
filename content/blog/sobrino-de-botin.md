@@ -1,7 +1,6 @@
 ---
 title: 'Sobrino de Botín: el restaurante más antiguo del mundo está en Madrid'
 seoTitle: 'Sobrino de Botín: el restaurante más antiguo del mundo (Guinness)'
-seoDescription: 'Sobrino de Botín, junto a la Plaza Mayor de Madrid, figura en el Guinness como el restaurante más antiguo del mundo. Su historia. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Sobrino de Botín, Madrid'
 lat: 40.4142

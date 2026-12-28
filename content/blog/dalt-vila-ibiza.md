@@ -1,7 +1,6 @@
 ---
 title: 'Dalt Vila: la ciudad amurallada de Ibiza, Patrimonio de la Humanidad, paso a paso'
 seoTitle: 'Dalt Vila (Ibiza): ruta por las murallas y qué ver'
-seoDescription: 'Dalt Vila, la ciudad vieja de Ibiza: ruta por las murallas y baluartes del siglo XVI, el Portal de ses Taules, la catedral. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Dalt Vila'
 provincia: Islas Baleares

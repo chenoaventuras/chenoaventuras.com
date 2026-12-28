@@ -1,6 +1,6 @@
 ---
 title: 'Portomarín: el pueblo que se mudó piedra a piedra'
-seoTitle: 'Portomarín: el pueblo trasladado por un embalse en el Camino'
+seoTitle: 'Portomarín: el pueblo trasladado por un embalse en el Camino de Santiago'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Portomarín'
 lat: 42.8072

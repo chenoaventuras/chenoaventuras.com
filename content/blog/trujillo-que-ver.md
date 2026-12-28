@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Trujillo: la cuna de conquistadores de Extremadura'
 seoTitle: 'Qué ver en Trujillo: Plaza Mayor, castillo y palacios'
-seoDescription: 'Qué ver en Trujillo (Cáceres): la Plaza Mayor con la estatua de Pizarro, el castillo árabe, el Palacio de la Conquista. Cómo llegar y consejos.'
 date: 2026-10-11T09:10:00.000Z
 lugar: 'Trujillo'
 lat: 39.4597

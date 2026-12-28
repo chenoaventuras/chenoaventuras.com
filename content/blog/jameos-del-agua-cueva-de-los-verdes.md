@@ -1,7 +1,6 @@
 ---
 title: 'Jameos del Agua y Cueva de los Verdes: el Lanzarote volcánico'
 seoTitle: 'Jameos del Agua y Cueva de los Verdes: entradas y visita'
-seoDescription: 'Jameos del Agua y Cueva de los Verdes (Lanzarote): un tubo volcánico con un lago de cangrejos ciegos y la obra de César Manrique. Cómo llegar y consejos.'
 date: 2026-10-10T09:50:00.000Z
 lugar: 'Jameos del Agua'
 lat: 29.1571

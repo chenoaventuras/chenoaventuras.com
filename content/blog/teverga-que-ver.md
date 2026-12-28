@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Teverga: la Colegiata de San Pedro, el Parque de la Prehistoria y la Cueva Huerta'
 seoTitle: 'Qué ver en Teverga: colegiata, Prehistoria y Cueva Huerta'
-seoDescription: 'Qué ver en Teverga: la Colegiata de San Pedro (siglo XI), el Parque de la Prehistoria con réplicas de Altamira y Lascaux. Cómo llegar y consejos.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Teverga'
 lat: 43.15

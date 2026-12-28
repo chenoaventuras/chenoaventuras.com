@@ -1,7 +1,6 @@
 ---
 title: 'Timanfaya: las Montañas del Fuego donde la tierra quema'
-seoTitle: 'Timanfaya: entradas, Ruta de los Volcanes y El Golfo'
-seoDescription: 'Parque Nacional de Timanfaya (Lanzarote): la Ruta de los Volcanes, el Islote de Hilario y sus géiseres. Cómo llegar y consejos.'
+seoTitle: 'Parque Nacional de Timanfaya: entradas, Ruta de los Volcanes y El Golfo'
 date: 2026-10-11T10:40:00.000Z
 lugar: 'Timanfaya'
 lat: 29.0055

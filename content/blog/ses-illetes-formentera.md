@@ -1,7 +1,6 @@
 ---
 title: 'Ses Illetes: cómo es la playa más famosa de Formentera y cómo llegar sin agobios'
 seoTitle: 'Ses Illetes (Formentera): cómo llegar, acceso y consejos'
-seoDescription: 'Ses Illetes, la playa más famosa de Formentera: por qué el agua es tan turquesa, cómo llegar en bici. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Ses Illetes'
 provincia: Islas Baleares

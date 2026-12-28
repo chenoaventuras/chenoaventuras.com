@@ -1,7 +1,6 @@
 ---
 title: 'Pasarelas de Alquézar: la ruta sobre el río Vero'
 seoTitle: 'Pasarelas de Alquézar: precio, horario y qué ver'
-seoDescription: 'Pasarelas de Alquézar (Huesca): la ruta circular sobre el cañón del río Vero, precio, horarios y qué ver en Alquézar. Cómo llegar y consejos.'
 date: 2026-10-20T08:00:00.000Z
 lugar: 'Alquézar'
 lat: 42.1716

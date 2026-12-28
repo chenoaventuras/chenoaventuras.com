@@ -1,7 +1,6 @@
 ---
 title: 'Parque Natural de Valderejo: buitres, el desfiladero del Purón y pueblos abandonados en el rincón más salvaje de Álava'
 seoTitle: 'Parque Natural de Valderejo: rutas y qué ver'
-seoDescription: 'Guía del Parque Natural de Valderejo, en el extremo occidental de Álava: la mayor colonia de buitre leonado de Euskadi. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Valderejo'
 provincia: Álava

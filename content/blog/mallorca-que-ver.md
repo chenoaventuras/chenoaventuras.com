@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Mallorca: calas, la Serra de Tramuntana y Palma'
 seoTitle: 'Qué ver en Mallorca: 11 lugares imprescindibles y ruta'
-seoDescription: 'Qué ver en Mallorca: la catedral de Palma y el Castillo de Bellver, Valldemossa, Deià, Sóller, Sa Calobra, el Cap de Formentor. Cómo llegar y consejos.'
 date: 2026-10-11T19:40:00.000Z
 lugar: 'Mallorca'
 lat: 39.6953

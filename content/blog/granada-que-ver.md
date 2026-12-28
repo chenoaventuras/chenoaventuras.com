@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Granada: la Alhambra, el Albaicín, el Sacromonte y sus mejores miradores'
 seoTitle: 'Qué ver en Granada: Alhambra, Albaicín y miradores'
-seoDescription: 'Qué ver en Granada: cómo conseguir entradas para la Alhambra, el Albaicín y el mirador de San Nicolás, las cuevas del Sacromonte. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Granada'
 provincia: Granada

@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Astorga: el Palacio de Gaudí, chocolate y la Maragatería'
 seoTitle: 'Qué ver en Astorga: Palacio de Gaudí, catedral y chocolate'
-seoDescription: 'Qué ver en Astorga (León): el Palacio Episcopal de Gaudí, la catedral, las murallas romanas, el Museo del Chocolate. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Astorga'
 lat: 42.457

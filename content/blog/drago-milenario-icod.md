@@ -1,7 +1,6 @@
 ---
 title: 'Drago Milenario de Icod: el árbol más famoso de Canarias'
 seoTitle: 'Drago Milenario de Icod de los Vinos: precio, edad y curiosidades'
-seoDescription: 'El Drago Milenario de Icod de los Vinos (Tenerife) es el drago más grande y longevo que se conoce. Su edad real. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Drago Milenario, Icod de los Vinos'
 lat: 28.3666

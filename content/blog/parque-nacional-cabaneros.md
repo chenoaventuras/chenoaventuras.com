@@ -1,7 +1,6 @@
 ---
 title: 'Parque Nacional de Cabañeros: ciervos en la raña, la berrea, el Boquerón del Estena y rutas por el bosque mediterráneo'
 seoTitle: 'Parque Nacional de Cabañeros: rutas, berrea y qué ver'
-seoDescription: 'Guía del Parque Nacional de Cabañeros, entre Ciudad Real y Toledo: la raña llena de ciervos, la berrea de otoño. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Parque Nacional de Cabañeros'
 provincia: Ciudad Real

@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Santander: el Palacio de la Magdalena, el Sardinero, el Centro Botín y el faro de Cabo Mayor'
 seoTitle: 'Qué ver en Santander: Magdalena, Sardinero y Botín'
-seoDescription: 'Qué ver en Santander: el Palacio y la península de la Magdalena, las playas del Sardinero, el Centro Botín, el Paseo de Pereda. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Santander'
 provincia: Cantabria

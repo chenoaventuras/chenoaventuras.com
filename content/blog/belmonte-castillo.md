@@ -1,7 +1,6 @@
 ---
 title: 'Castillo de Belmonte: el castillo de película de La Mancha'
 seoTitle: 'Castillo de Belmonte (Cuenca): visita, historia y curiosidades'
-seoDescription: 'Castillo de Belmonte (Cuenca): uno de los castillos mejor conservados de España, su planta de estrella, los artesonados mudéjares. Cómo llegar y consejos.'
 destino: cuenca
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Castillo de Belmonte'

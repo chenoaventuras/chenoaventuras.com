@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en San Sebastián: la Concha, la Parte Vieja y sus pintxos, el Peine del Viento y los montes'
 seoTitle: 'Qué ver en San Sebastián: Concha, pintxos y miradores'
-seoDescription: 'Qué ver en San Sebastián (Donostia): la playa de la Concha, la Parte Vieja y sus pintxos, el Peine del Viento. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'San Sebastián'
 provincia: Gipuzkoa

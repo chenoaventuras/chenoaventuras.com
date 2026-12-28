@@ -1,7 +1,6 @@
 ---
 title: 'Laguna Negra de Urbión: la laguna sin fondo de Machado'
 seoTitle: 'Laguna Negra (Soria): cómo llegar, Senda del Bosque y leyenda'
-seoDescription: 'Laguna Negra de Urbión (Soria): la Senda del Bosque desde el Paso de la Serrá, precio del aparcamiento y autobús en 2026. Cómo llegar y consejos.'
 date: 2026-10-11T08:00:00.000Z
 updated: 2026-10-21T08:00:00.000Z
 lugar: 'Laguna Negra'

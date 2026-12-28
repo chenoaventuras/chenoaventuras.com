@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Caravaca de la Cruz: la Vera Cruz y los Caballos del Vino'
 seoTitle: 'Qué ver en Caravaca de la Cruz: Vera Cruz, castillo y fiestas'
-seoDescription: 'Qué ver en Caravaca de la Cruz (Murcia): la Basílica de la Vera Cruz dentro del castillo, el Año Jubilar. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Caravaca de la Cruz'
 lat: 38.106

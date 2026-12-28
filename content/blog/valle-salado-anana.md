@@ -1,7 +1,6 @@
 ---
 title: 'Valle Salado de Añana: unas salinas de interior con miles de años y un spa de agua hipersalina'
 seoTitle: 'Valle Salado de Añana: visita, precios y spa salino'
-seoDescription: 'Valle Salado de Añana (Álava): salinas de interior con miles de años, visita guiada desde 10 €, spa salino para meter los pies. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Valle Salado de Añana'
 provincia: Álava

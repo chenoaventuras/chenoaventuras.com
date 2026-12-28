@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Sóller: el tren de madera, el puerto y la Serra de Tramuntana'
 seoTitle: 'Qué ver en Sóller: tren de Sóller, tranvía, puerto y rutas'
-seoDescription: 'Qué ver en Sóller (Mallorca): el histórico tren de madera desde Palma, el tranvía al Port de Sóller, la iglesia modernista. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Sóller'
 lat: 39.7667

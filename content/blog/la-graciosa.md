@@ -1,7 +1,6 @@
 ---
 title: 'La Graciosa: la isla sin carreteras asfaltadas de Canarias'
 seoTitle: 'La Graciosa: cómo llegar, Playa de las Conchas y qué ver'
-seoDescription: 'La Graciosa (Lanzarote): cómo llegar en ferry desde Órzola, la Playa de las Conchas, Montaña Amarilla. Cómo llegar y consejos.'
 date: 2026-10-11T10:30:00.000Z
 lugar: 'La Graciosa'
 lat: 29.2465

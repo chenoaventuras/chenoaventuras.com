@@ -1,7 +1,6 @@
 ---
 title: 'Cañón del Sil: catamarán, miradores y viñedos imposibles en la Ribeira Sacra'
 seoTitle: 'Cañón del Sil: catamarán, miradores y qué ver en la Ribeira Sacra'
-seoDescription: 'Cañón del Sil y Ribeira Sacra (Ourense-Lugo): el paseo en catamarán por el río, los miradores como los Balcones de Madrid. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 updated: 2026-12-15
 lugar: 'Cañón del Sil'

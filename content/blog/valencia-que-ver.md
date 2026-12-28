@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Valencia: Ciudad de las Artes, el casco antiguo, la Albufera y la paella de verdad'
 seoTitle: 'Qué ver en Valencia: imprescindibles, Albufera y paella'
-seoDescription: 'Qué ver en Valencia: la Ciudad de las Artes y las Ciencias, la Lonja, el Miguelete, el Mercado Central, el Jardín del Turia. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Valencia'
 provincia: Valencia

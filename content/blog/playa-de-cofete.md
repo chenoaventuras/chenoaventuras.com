@@ -1,7 +1,6 @@
 ---
 title: 'Playa de Cofete: cómo llegar a la playa más salvaje de Fuerteventura y el misterio de Villa Winter'
 seoTitle: 'Playa de Cofete: cómo llegar, pista y Villa Winter'
-seoDescription: 'Playa de Cofete (Fuerteventura): casi 14 km de arena virgen bajo las montañas de Jandía, cómo llegar por la pista o en guagua. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Playa de Cofete'
 provincia: Las Palmas

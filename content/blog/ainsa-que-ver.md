@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Aínsa: el pueblo medieval más bonito del Pirineo'
 seoTitle: 'Aínsa (Huesca): qué ver en el pueblo medieval y dónde aparcar'
-seoDescription: 'Qué ver en Aínsa: su Plaza Mayor porticada, el castillo y el Ecomuseo, la iglesia románica de Santa María. Cómo llegar y consejos.'
 date: 2026-10-08T18:40:00.000Z
 destino: pirineo-aragones
 lugar: 'Aínsa'

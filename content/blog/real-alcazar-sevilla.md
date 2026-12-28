@@ -1,7 +1,6 @@
 ---
 title: 'Real Alcázar de Sevilla: qué ver, cómo entrar gratis y los rincones de Juego de Tronos'
 seoTitle: 'Real Alcázar de Sevilla: entradas, qué ver y trucos'
-seoDescription: 'Real Alcázar de Sevilla: el Patio de las Doncellas, el Salón de Embajadores, los Baños de María de Padilla. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Real Alcázar de Sevilla'
 provincia: Sevilla

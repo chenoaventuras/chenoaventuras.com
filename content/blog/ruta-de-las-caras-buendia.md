@@ -1,7 +1,6 @@
 ---
 title: 'Ruta de las Caras: los rostros tallados en la roca de Cuenca'
 seoTitle: 'Ruta de las Caras (Buendía, Cuenca): qué ver y cómo llegar'
-seoDescription: 'La Ruta de las Caras de Buendía (Cuenca): rostros gigantes tallados en la roca en mitad de un pinar junto al embalse. Cómo llegar. Cómo llegar y consejos.'
 date: 2026-10-11T09:00:00.000Z
 lugar: 'Ruta de las Caras'
 lat: 40.3818

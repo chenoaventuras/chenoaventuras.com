@@ -1,7 +1,6 @@
 ---
 title: 'Faro del Caballo: la ruta de los 763 escalones en Santoña'
 seoTitle: 'Faro del Caballo (Santoña): ruta, escalones, barco y consejos'
-seoDescription: 'Cómo llegar al Faro del Caballo de Santoña: la ruta por el monte Buciero, los 763 escalones que construyeron los presos. Cómo llegar y consejos.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Santoña'
 provincia: Cantabria

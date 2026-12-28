@@ -1,7 +1,6 @@
 ---
 title: 'Faro de Favàritx y s''Albufera des Grau: el paisaje lunar y el corazón salvaje del norte de Menorca'
 seoTitle: 'Faro de Favàritx y s''Albufera des Grau (Menorca)'
-seoDescription: 'Guía del faro de Favàritx, con su paisaje lunar de pizarra negra, y del Parque Natural de s''Albufera des Grau. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Favàritx (Menorca)'
 provincia: Islas Baleares

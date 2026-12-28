@@ -1,7 +1,6 @@
 ---
 title: 'Cañón del Río Lobos: la ermita templaria del centro del mundo'
 seoTitle: 'Cañón del Río Lobos: ermita de San Bartolomé y rutas'
-seoDescription: 'Cañón del Río Lobos (Soria): la ermita templaria de San Bartolomé y su leyenda del centro del mundo, la Cueva Grande. Cómo llegar y consejos.'
 date: 2026-10-11T08:00:00.000Z
 lugar: 'Cañón del Río Lobos'
 lat: 41.7741

@@ -1,7 +1,6 @@
 ---
 title: 'Torre de Hércules: el faro romano más antiguo del mundo que sigue encendido'
 seoTitle: 'Torre de Hércules (A Coruña): historia, leyenda y cómo visitarla'
-seoDescription: 'La Torre de Hércules de A Coruña es el único faro romano del mundo que sigue funcionando. Te cuento su historia. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Torre de Hércules'
 lat: 43.3858

@@ -1,7 +1,6 @@
 ---
 title: 'Valle Gran Rey: el valle de las palmeras de La Gomera, sus playas negras y los mejores atardeceres'
 seoTitle: 'Valle Gran Rey (La Gomera): qué ver, playas y miradores'
-seoDescription: 'Qué ver en Valle Gran Rey (La Gomera): el mirador de César Manrique, los bancales y palmeras, La Calera, Vueltas. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Valle Gran Rey'
 provincia: Santa Cruz de Tenerife

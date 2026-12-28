@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Ronda: el Puente Nuevo, el Tajo y sus rincones'
 seoTitle: 'Qué ver en Ronda: Puente Nuevo, el Tajo y curiosidades'
-seoDescription: 'Qué ver en Ronda (Málaga): el Puente Nuevo sobre el Tajo, cómo verlo desde abajo, la Mina de la Casa del Rey Moro. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Ronda'
 lat: 36.7408

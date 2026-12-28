@@ -1,7 +1,6 @@
 ---
 title: 'Qué ver en Oviedo: el prerrománico del Naranco, la Cámara Santa, la calle Gascona y la sidra'
 seoTitle: 'Qué ver en Oviedo: Naranco, catedral y sidrerías'
-seoDescription: 'Qué ver en Oviedo: Santa María del Naranco y San Miguel de Lillo, la catedral y la Cámara Santa, el Fontán. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Oviedo'
 provincia: Asturias
