@@ -78,6 +78,8 @@ En **2027**, Pentecostés cae el **domingo 16 de mayo**, así que la romería se
 <div class="guide__head"><span class="eyebrow">Tradición</span><h2>Cómo es la romería</h2></div>
 <p>Más de un centenar de <strong>hermandades</strong> de toda Andalucía y de otras partes de España llegan a El Rocío durante los días previos a Pentecostés, cada una con su <strong>simpecado</strong>. Algunas hacen un camino de varios días, y algunas cruzan Doñana o el río Guadalquivir, como las que salen de Sanlúcar de Barrameda. Es una celebración religiosa y popular a la vez, con muchas tradiciones propias.</p>
 
+<p>⛵ <strong>Un momento para no perderse:</strong> la hermandad de <a href="/blog/sanlucar-que-ver.html">Sanlúcar de Barrameda</a> cruza el Guadalquivir en barcaza con sus carretas. En 2027 embarca en Bajo de Guía el <strong>miércoles 12 de mayo</strong> y vuelve el miércoles 19.</p>
+
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y qué esperar</h2></div>
 <div class="guide__howto"><p><strong>La aldea se llena por completo:</strong> alojamiento y plazas se agotan con mucha antelación en esas fechas y puede haber restricciones de tráfico. Mira las indicaciones oficiales de Almonte y de la Junta antes de ir.</p><p><strong>Si prefieres verlo con calma:</strong> también puedes visitar El Rocío y Doñana otro día del año, sin multitudes. Aquí tienes la guía de <a href="/blog/el-rocio-donana.html">El Rocío y Doñana</a>.</p></div>
 

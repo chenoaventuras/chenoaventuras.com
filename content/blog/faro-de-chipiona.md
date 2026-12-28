@@ -24,7 +24,7 @@ faq:
   - q: "¿Por qué se llama así Chipiona?"
     a: "Por la torre faro romana de Quinto Servilio Cepión, la Turris Caepionis."
   - q: "¿Dónde está el faro de Chipiona?"
-    a: "En la Punta del Perro, en Chipiona (Cádiz), a unos 30 minutos de Jerez y de Sanlúcar."
+    a: "En la Punta del Perro, en Chipiona (Cádiz), a unos 30 minutos de Jerez y 15 de Sanlúcar."
 actividades:
   - t: "Visita guiada por Sanlúcar de Barrameda"
     u: "https://www.civitatis.com/es/sanlucar-de-barrameda/visita-guiada-sanlucar/"
@@ -55,14 +55,14 @@ En la punta de Chipiona, donde el Guadalquivir se junta con el Atlántico, hay u
 
 Te cuento por qué está aquí, su curiosa conexión con los romanos y qué hacer en Chipiona 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Punta del Perro</strong>, en Chipiona (Cádiz), a unos 30 minutos de Jerez y de Sanlúcar. <strong>Precio:</strong> Verlo desde fuera es <strong>gratis</strong>. Las visitas guiadas tienen un precio reducido.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Punta del Perro</strong>, en Chipiona (Cádiz), a unos 30 minutos de Jerez y 15 de Sanlúcar. <strong>Precio:</strong> Verlo desde fuera es <strong>gratis</strong>. Las visitas guiadas tienen un precio reducido.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>62 metros</span></div><div><b>🏛️</b><span>Torre romana</span></div><div><b>🏖️</b><span>Playa de Regla</span></div><div><b>🪜</b><span>Subida</span></div><div><b>🌊</b><span>Costa de Cádiz</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del faro</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Punta del Perro</strong>, en Chipiona (Cádiz), a unos 30 minutos de Jerez y de Sanlúcar.</p></div>
+<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Punta del Perro</strong>, en Chipiona (Cádiz), a unos 30 minutos de Jerez y 15 de Sanlúcar.</p></div>
 <div class="guide__tip"><h3>🧗 ¿Se puede subir?</h3><p>El Ayuntamiento organiza <strong>visitas guiadas</strong> en algunas épocas. Pregunta en la oficina de turismo: suben cientos de escalones.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>Verlo desde fuera es <strong>gratis</strong>. Las visitas guiadas tienen un precio reducido.</p></div>
 </div>
@@ -86,7 +86,7 @@ Te cuento por qué está aquí, su curiosa conexión con los romanos y qué hace
 <p>La relación con la torre romana atribuida a <strong>Quinto Servilio Cepión</strong> (140 a. C.) es una tradición histórica: no se han conservado restos de aquella construcción. Desde <strong>1998</strong> se organizan visitas turísticas al interior, pero no se puede subir a la linterna porque sigue en funcionamiento.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al faro de Chipiona</h2></div>
-<div class="guide__howto"><p>Desde <strong>Jerez de la Frontera</strong> son unos 35 km por la A-480. Desde <strong>Sanlúcar de Barrameda</strong>, unos 10 km.</p><p>El faro está al final del paseo marítimo, se llega andando desde el centro del pueblo.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Faro%20de%20Chipiona" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p>Desde <strong>Jerez de la Frontera</strong> son unos 35 km por la A-480. Desde <strong><a href="/blog/sanlucar-que-ver.html">Sanlúcar de Barrameda</a></strong>, unos 10 km.</p><p>El faro está al final del paseo marítimo, se llega andando desde el centro del pueblo.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Faro%20de%20Chipiona" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Atardecer</b>: el sol se pone sobre el mar justo al lado del faro.</li><li><b>Mira la marea</b>: con marea baja aparecen los corrales de pesca, muy antiguos.</li><li><b>Sanlúcar al lado</b>: prueba los langostinos y la manzanilla en Bajo de Guía.</li></ul></div>
 
