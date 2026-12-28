@@ -47,8 +47,8 @@ Son **Fiesta de Interés Turístico Regional de Aragón** (2016) y se celebran e
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Los actos, día a día</h2></div>
 <ol class="guide__timeline">
-<li><b>Viernes</b><span>El alcalde proclama el inicio desde el balcón del Ayuntamiento (campanico) y se pone el pañuelico al Torico</span></li>
-<li><b>Sábado</b><span>Peñas, conciertos y ambiente en las calles del centro</span></li>
+<li><b>Inicio de las fiestas</b><span>El alcalde proclama el comienzo desde el balcón del Ayuntamiento (campanico) y se pone el pañuelico al Torico. Wikipedia no detalla el día</span></li>
+<li><b>Viernes a domingo</b><span>Peñas, conciertos y ambiente en las calles del centro</span></li>
 <li><b>Domingo</b><span>Concentración y merienda en la plaza de toros</span></li>
 <li><b>Lunes</b><span>A las 5 de la mañana, salida de los toros ensogados hasta la plaza del Torico; becerros para niños a las 11</span></li>
 </ol>
