@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Balmaseda: la villa más antigua de Bizkaia, el Puente Viejo y la putxera'
 seoTitle: 'Balmaseda: qué ver en la villa más antigua de Bizkaia'
-seoDescription: 'Balmaseda, la villa más antigua de Bizkaia (1199), está a 30-40 minutos de Bilbao en Cercanías. Qué ver: el Puente Viejo, el casco histórico, San Severino y la putxera.'
+seoDescription: 'Balmaseda, la villa más antigua de Bizkaia (1199), está a 30-40 minutos de Bilbao en coche y a 1 hora en tren o autobús. Qué ver: el Puente Viejo, el casco histórico, San Severino y la putxera.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Balmaseda'
 lat: 43.1944
@@ -36,18 +36,18 @@ faq:
   - q: "¿Qué es la putxera?"
     a: "Un cocido de alubias típico de Balmaseda. En las fiestas de San Severino hay un concurso internacional de putxeras."
   - q: "¿Cómo se llega desde Bilbao?"
-    a: "En tren de Cercanías o en coche, en unos 30-40 minutos."
+    a: "En coche, en unos 30-40 minutos. En tren (línea C-4 desde Bilbao-Concordia) o en el Bizkaibus A0651, que sale cada 20 minutos en laborables, se tarda alrededor de 1 hora."
   - q: "¿Qué es la Pasión Viviente?"
     a: "La representación de la Pasión de Cristo con vecinos de Balmaseda en Semana Santa. La edición de 2026 fue la 52ª."
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
-updated: 2026-12-15
+updated: 2026-12-28
 ---
 La **villa más antigua de Bizkaia**, con puente medieval con torreón, un casco histórico de calles de piedra y balcones de madera, y la **putxera**, su famoso cocido de alubias. **Balmaseda** está en las Encartaciones, a media hora de Bilbao, y es una escapada perfecta de medio día.
 
 Te cuento qué ver, qué comer y cuándo ir 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Balmaseda</strong> es la <strong>villa más antigua de Bizkaia</strong> (fundada en 1199) y está a unos <strong>30-40 minutos de Bilbao</strong> en Cercanías o en coche. Lo imprescindible: el <strong>Puente Viejo</strong> con su torreón, el casco histórico, la iglesia de San Severino, los palacios de Urrutia y Horcasitas y la <strong>putxera</strong>, su cocido de alubias.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Balmaseda</strong> es la <strong>villa más antigua de Bizkaia</strong> (fundada en 1199) y está a unos <strong>30-40 minutos de Bilbao en coche</strong>, o alrededor de 1 hora en tren o autobús. Lo imprescindible: el <strong>Puente Viejo</strong> con su torreón, el casco histórico, la iglesia de San Severino, los palacios de Urrutia y Horcasitas y la <strong>putxera</strong>, su cocido de alubias.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Plan cercano para reservar:</strong> Free tour por Bilbao. <a class="btn" href="https://www.civitatis.com/es/bilbao/free-tour-bilbao/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
@@ -57,7 +57,7 @@ Te cuento qué ver, qué comer y cuándo ir 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Balmaseda: lo esencial</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🏰 La más antigua</h3><p>Según Turismo Euskadi, la villa se fundó en <strong>1199</strong> y es la fundación urbana documentada más antigua de Bizkaia. Todavía conserva el trazado del siglo XIII.</p></div>
-<div class="guide__tip"><h3>🚆 Cómo llegar</h3><p>Hay <strong>tren de Cercanías desde Bilbao</strong> y también se puede ir en coche. El casco histórico se recorre andando.</p></div>
+<div class="guide__tip"><h3>🚆 Cómo llegar</h3><p>Hay <strong>tren de Cercanías y autobús desde Bilbao</strong> (alrededor de 1 hora) y en coche son 30-40 minutos. El casco histórico se recorre andando.</p></div>
 <div class="guide__tip"><h3>📅 Cuándo ir</h3><p>En <strong>Semana Santa</strong>, con la Pasión Viviente (la edición de 2026 fue la 52ª), y en las fiestas de <strong>San Severino</strong>, con el concurso de putxeras.</p></div>
 </div>
 
@@ -77,7 +77,7 @@ Te cuento qué ver, qué comer y cuándo ir 👇
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Iglesia de San Severino:</strong> gótica, del siglo XV, en la plaza del mismo nombre.</li><li><strong>Palacios de Urrutia y Horcasitas</strong> y el <strong>convento de Santa Clara</strong>.</li><li><strong>Boinas La Encartada:</strong> una fábrica del siglo XIX convertida en museo, con su aspecto y su maquinaria originales.</li><li><strong>Monte Kolitza:</strong> una de las rutas más populares, hasta una cumbre de 879 m.</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
-<div class="guide__howto"><ul class="guide__prices"><li><span>Desde Bilbao</span><b>35 km</b></li><li><span>Desde Castro Urdiales</span><b>36 km</b></li><li><span>Desde Vitoria-Gasteiz</span><b>71 km</b></li><li><span>Desde Santander</span><b>97 km</b></li></ul><p>Distancias en coche hasta el casco histórico.</p><p><strong>En tren:</strong> Cercanías desde Bilbao hasta Balmaseda. Es la opción más cómoda, sobre todo en Semana Santa, cuando se refuerza el servicio.</p><p><strong>En coche:</strong> desde Bilbao son unos 30-40 minutos hacia las Encartaciones. Aparca fuera del casco y camina.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Balmaseda" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde Bilbao</span><b>35 km</b></li><li><span>Desde Castro Urdiales</span><b>36 km</b></li><li><span>Desde Vitoria-Gasteiz</span><b>71 km</b></li><li><span>Desde Santander</span><b>97 km</b></li></ul><p>Distancias en coche hasta el casco histórico.</p><p><strong>En autobús:</strong> el <strong>Bizkaibus A0651</strong> une Bilbao Intermodal con Balmaseda y pasa por Sodupe, Güeñes y Zalla. Tarda algo menos de 1 hora.</p><div style="overflow-x:auto;margin:1rem 0 1.6rem"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Días</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Desde Bilbao</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Desde Balmaseda</th></tr></thead><tbody><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Laborables (cada 20 min)</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">6:55-22:35</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">6:35-21:35</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Sábados (cada 30 min)</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">7:35-22:35</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">6:35-21:35</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Festivos (cada hora)</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">8:35-22:35</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">7:35-21:35</td></tr></tbody></table></div><p>Los sábados a primera hora pasa cada hora. Primera y última salida según el horario de Bizkaibus de noviembre de 2025, el último que he encontrado.</p><p><strong>En tren:</strong> línea <strong>C-4</strong> desde la estación de Bilbao-Concordia hasta Balmaseda, alrededor de 1 hora. Mira los horarios en Renfe. En Semana Santa se refuerza el servicio.</p><p><strong>En coche:</strong> desde Bilbao son unos 30-40 minutos hacia las Encartaciones. Aparca fuera del casco y camina.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Balmaseda" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__note"><strong>Oficina de turismo (Enkartur):</strong> está en el casco histórico, en la calle Martín Mendia, 2. Según su ficha, abre de lunes a miércoles de 9:00 a 15:00 y de 16:00 a 18:00; no encontré el horario de jueves a domingo, así que confírmalo antes de ir. Allí te informan de las visitas guiadas, entre ellas la del castillo.</div>
 
