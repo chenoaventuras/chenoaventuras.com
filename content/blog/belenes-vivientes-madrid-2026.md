@@ -84,6 +84,8 @@ Aquí tienes primero los que aún puedes ver, con horario, y después los que ya
 <div class="guide__tip"><h3>👑 Para Reyes: Serranillos del Valle</h3><p>El <strong>5 de enero</strong> desde las 17:00, en un recorrido por varias calles hasta la plaza de España del pueblo.</p></div>
 </div>
 
+<p>🏛️ Novedad: el <a href="/blog/palacio-del-capricho-madrid.html">Palacio del Capricho</a> abrió por primera vez el 4 de diciembre de 2026. Es gratis y, hasta principios de abril de 2027, tiene dos cuadros de Goya.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutar un belén viviente</h2><ul><li><b>Llega pronto</b>: en los gratuitos se forma cola y el aparcamiento se llena.</li><li><b>Abrígate mucho</b>: son al aire libre y de noche, y en la sierra baja de cero.</li><li><b>Lleva efectivo</b>: suele haber puestos de dulces, castañas o vino caliente.</li><li><b>Haz dos en un día</b>: el 26 de diciembre puedes ver El Berrueco desde las 18:00 y Alalpardo desde las 19:00.</li><li><b>Y si buscas más Navidad</b>: mira mis planes de <a href="/blog/navidad-en-madrid.html">Navidad en Madrid</a> y las <a href="/blog/magicas-navidades-torrejon.html">Mágicas Navidades de Torrejón</a>.</li></ul></div>
 
 

@@ -87,6 +87,8 @@ Te los dejo ordenados, con fechas y horarios 👇
 
 <!--actividades-->
 
+<p>🏛️ Novedad: el <a href="/blog/palacio-del-capricho-madrid.html">Palacio del Capricho</a> abrió por primera vez el 4 de diciembre de 2026. Es gratis y, hasta principios de abril de 2027, tiene dos cuadros de Goya.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un día de Navidad gratis en Madrid</h2><ul><li><b>10:00</b>: Belén de la Puerta del Sol y villancicos de las corales.</li><li><b>12:00</b>: Cortylandia en Preciados (pases a las 12, 13 y 14).</li><li><b>Tarde</b>: Mercado de la Plaza Mayor y belenes: Cibeles antes de las 19:00.</li><li><b>Noche</b>: Gran Vía y calle Mayor con las luces. Todo en mi guía de <a href="/blog/navidad-en-madrid.html">Navidad en Madrid</a>.</li></ul></div>
 
 

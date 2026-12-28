@@ -78,6 +78,8 @@ Te cuento cuánto cuesta, cuándo no pagar, por qué puerta entrar y qué obras 
 <div class="guide__tip"><h3>🚪 Puerta de los Jerónimos</h3><p>Colección y <strong>exposiciones temporales</strong>; acceso preferente con movilidad reducida.</p></div>
 </div>
 
+<p>🏛️ Novedad: el <a href="/blog/palacio-del-capricho-madrid.html">Palacio del Capricho</a> abrió por primera vez el 4 de diciembre de 2026. Es gratis y, hasta principios de abril de 2027, tiene dos cuadros de Goya.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Si vas gratis</b>, ponte en la cola un rato antes: en temporada alta se llena.</li><li><b>Haz una lista</b> de 8 o 10 obras: el museo es enorme y es mejor ver pocas bien.</li><li><b>Audioguía o guía</b>: cambia mucho entender lo que estás viendo.</li><li><b>Combínalo con</b> el <a href="/blog/palacio-real-de-madrid.html">Palacio Real</a> y <a href="/blog/madrid-que-ver.html">qué ver en Madrid</a>.</li></ul></div>
 
 <!--faq-->

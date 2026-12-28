@@ -1,7 +1,9 @@
 ---
 title: 'Medina del Campo: el Castillo de la Mota, el palacio donde murió Isabel la Católica y la ciudad de las ferias'
-seoTitle: 'Medina del Campo: Castillo de la Mota y qué ver'
+seoTitle: 'Castillo de la Mota: horario, visitas y qué ver en Medina'
+seoDescription: 'Castillo de la Mota (Medina del Campo): horario de invierno y verano, visitas guiadas a la torre del homenaje, historia de sus presos y qué ver en el pueblo.'
 date: 2026-10-12T13:00:00.000Z
+updated: 2026-12-28
 lugar: 'Medina del Campo'
 provincia: Valladolid
 lat: 41.3100
@@ -25,7 +27,9 @@ actividadesTitulo: 'Actividades en Medina del Campo'
 faqTitulo: "Dudas sobre Medina del Campo"
 faq:
   - q: "¿Se puede visitar el Castillo de la Mota?"
-    a: "Sí. El patio de armas y los exteriores se pueden ver, y hay visitas guiadas que suben a la torre del homenaje y recorren las galerías. Consulta horarios y reservas en el centro de visitantes."
+    a: "Sí. El patio de armas y los exteriores se pueden ver, y hay visitas guiadas que suben a la torre del homenaje y recorren las galerías. Las visitas empiezan a las 11:00 y conviene reservar en su web."
+  - q: "¿Qué horario tiene el Castillo de la Mota?"
+    a: "De octubre a marzo, de lunes a sábado de 11:00 a 14:00 y de 16:00 a 18:00; domingos y festivos, solo de 11:00 a 14:00. De abril a septiembre, las tardes se alargan hasta las 19:00. Cierra el 25 de diciembre y el 1 y 6 de enero."
   - q: "¿Murió Isabel la Católica en el Castillo de la Mota?"
     a: "No, es una confusión frecuente. Isabel la Católica testó y murió en 1504 en el Palacio Real de Medina del Campo, en la Plaza Mayor, hoy Palacio Real Testamentario y museo."
   - q: "¿Qué tiene que ver César Borgia con la Mota?"
@@ -47,7 +51,7 @@ Un castillo de ladrillo rojizo con un foso enorme y una torre del homenaje de un
 
 Te cuento qué ver, la historia del castillo y sus presos, la de las ferias y cómo organizar la visita 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos <strong>50 km de Valladolid</strong> y 155 de Madrid. <strong>Tiempo:</strong> <strong>Medio día</strong> para el castillo, la plaza y el palacio.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos <strong>50 km de Valladolid</strong> y 155 de Madrid. <strong>Tiempo:</strong> <strong>Medio día</strong> para el castillo, la plaza y el palacio. <strong>Castillo de la Mota:</strong> abre de lunes a sábado de 11:00 a 14:00 y de 16:00 a 18:00 (19:00 en verano); domingos, solo por la mañana.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo de la Mota</span></div><div><b>🗼</b><span>Torre del homenaje</span></div><div><b>🧱</b><span>Murallas de ladrillo</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏛️</b><span>Palacio Dueñas</span></div></div>
@@ -73,6 +77,11 @@ Te cuento qué ver, la historia del castillo y sus presos, la de las ferias y c�
 </ol>
 <p>En la plaza está también la <strong>colegiata de San Antolín</strong>, con un buen retablo y una torre que se ve desde toda la villa. Por el centro hay casas de mercaderes, como la Casa Blanca, de estilo renacentista, y el Museo de las Ferias, que explica cómo funcionaba aquel gran mercado.</p>
 
+<div class="guide__head"><span class="eyebrow">Horario</span><h2>Horario y visitas del Castillo de la Mota</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Temporada</th><th>Lunes a sábado</th><th>Domingos y festivos</th></tr></thead><tbody><tr><td>1 de octubre a 31 de marzo</td><td>11:00 – 14:00 y 16:00 – 18:00</td><td>11:00 – 14:00</td></tr><tr><td>1 de abril a 30 de septiembre</td><td>11:00 – 14:00 y 16:00 – 19:00</td><td>11:00 – 14:00</td></tr></tbody></table></div>
+<p>Cierra el <strong>25 de diciembre y el 1 y 6 de enero</strong>, y el 24 y 31 de diciembre abre solo por la mañana. Las <strong>visitas guiadas</strong> salen del centro de visitantes, que <strong>los lunes de invierno no abre</strong>: ese día no cuentes con ellas.</p>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Castillo con guía:</strong> yacimiento de la Edad del Hierro y galerías subterráneas de la barrera defensiva.</li><li><strong>Torre del homenaje:</strong> visita aparte, de unos 50 minutos, con un máximo de 15 personas. No es apta para movilidad reducida ni si tienes vértigo. Hay días en que cierra por trabajos en el interior: compra la entrada online para asegurarte.</li><li><strong>Entrada conjunta «Caminos de una Reina»:</strong> 8 € por el Palacio Real Testamentario, la torre de la colegiata de San Antolín y el castillo con guía. La torre del homenaje se añade por 2 €.</li></ul>
+
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>Los presos de la Mota</h2></div>
 <p>El castillo tuvo inquilinos ilustres a la fuerza. El más famoso fue <strong>César Borgia</strong>, hijo del papa Alejandro VI, traído preso a España por Fernando el Católico. Tras un primer encierro en el castillo de <a href="/blog/chinchilla-de-montearagon.html">Chinchilla</a>, fue trasladado a la Mota, de donde se fugó en <strong>1506</strong>: según la tradición, se descolgó con una cuerda desde una torre y, aunque se hirió en la caída, consiguió huir a caballo hasta Navarra, donde murió poco después. También estuvo encerrado aquí Hernando Pizarro, hermano del conquistador de Perú.</p>
 
@@ -93,4 +102,4 @@ Te cuento qué ver, la historia del castillo y sus presos, la de las ferias y c�
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta horarios de visitas del castillo y del Palacio Real Testamentario antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:De_la_Mota_castle,_Valladolid,_Spain.jpg" target="_blank" rel="noopener">Joselodos</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_la_Mota_2021.jpg" target="_blank" rel="noopener">Fernando</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Puerta_del_Castillo_de_la_Mota,_Medina_del_Campo.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_del_Homenaje_al_anochecer_-_Castillo_de_la_Mota.jpg" target="_blank" rel="noopener">Jberrosl</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Medina_del_Campo_-_Plaza_Mayor_de_la_Hispanidad_07.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Estatua_colocada_en_el_patio_del_Palacio_testamentario_de_Medina_del_Campo.JPG" target="_blank" rel="noopener">Lancastermerrin88</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Horarios y precios consultados el 28 de diciembre de 2026 en castillodelamota.es. Pueden cambiar: compruébalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:De_la_Mota_castle,_Valladolid,_Spain.jpg" target="_blank" rel="noopener">Joselodos</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_la_Mota_2021.jpg" target="_blank" rel="noopener">Fernando</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Puerta_del_Castillo_de_la_Mota,_Medina_del_Campo.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_del_Homenaje_al_anochecer_-_Castillo_de_la_Mota.jpg" target="_blank" rel="noopener">Jberrosl</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Medina_del_Campo_-_Plaza_Mayor_de_la_Hispanidad_07.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Estatua_colocada_en_el_patio_del_Palacio_testamentario_de_Medina_del_Campo.JPG" target="_blank" rel="noopener">Lancastermerrin88</a> (CC BY-SA 4.0).</p>

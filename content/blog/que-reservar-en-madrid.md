@@ -91,6 +91,8 @@ Madrid tiene mucho que ver y no todo hace falta reservarlo. Esto es lo que yo co
 
 <p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>
 
+<p>🏛️ Novedad: el <a href="/blog/palacio-del-capricho-madrid.html">Palacio del Capricho</a> abrió por primera vez el 4 de diciembre de 2026. Es gratis y, hasta principios de abril de 2027, tiene dos cuadros de Goya.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>
