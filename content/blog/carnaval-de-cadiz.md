@@ -91,6 +91,8 @@ Te cuento las fechas de 2027, cómo funciona el famoso concurso del Falla y cóm
 
 <p>Aprovecha para ver la ciudad con calma: tienes todo en mi guía de <a href="/blog/cadiz-que-ver.html">qué ver en Cádiz</a>. Y si vas en coche, acércate a la playa de <a href="/blog/bolonia-baelo-claudia-duna.html">Bolonia</a> o a los pueblos blancos como <a href="/blog/setenil-de-las-bodegas-que-ver.html">Setenil de las Bodegas</a>.</p>
 
+<p>🍷 Si el alojamiento en Cádiz está imposible, mira <a href="/blog/jerez-de-la-frontera-que-ver.html">Jerez de la Frontera</a>: está a 32 km, tiene tren y mucho que ver.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva alojamiento ya</b>: para el primer fin de semana se agota con meses de antelación.</li><li><b>Escucha la letra</b>: la gracia está en las coplas, así que acércate a las agrupaciones.</li><li><b>Lleva efectivo</b>: los bares se llenan y siempre hay algún puesto que solo acepta billetes.</li><li><b>Prueba los erizos y las tortillitas de camarones</b>: son típicos de estas fechas.</li><li><b>Cuidado con el botellón</b>: el Ayuntamiento endurece las normas cada año, así que consulta qué está permitido.</li></ul></div>
 
 <p>¿Dudas entre carnavales? Mira las <a href="/blog/carnavales-espana-2027.html">fechas del Carnaval 2027 en toda España</a> o la guía del <a href="/blog/carnaval-de-tenerife-2027.html">Carnaval de Tenerife 2027</a>, que este año llega a finales de febrero.</p>

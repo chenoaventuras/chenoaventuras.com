@@ -27,14 +27,16 @@ tags:
 wide: true
 actividadesTitulo: 'Planes cerca de Jerez'
 actividades:
+  - t: "Visita a las bodegas Tío Pepe"
+    u: "https://www.civitatis.com/es/jerez/visita-bodegas-tio-pepe/"
+  - t: "Free tour por Jerez"
+    u: "https://www.civitatis.com/es/jerez/free-tour-jerez/"
+  - t: "Espectáculo flamenco en Jerez"
+    u: "https://www.civitatis.com/es/jerez/espectaculo-flamenco-puro-arte/"
   - t: "Visita guiada por Sanlúcar de Barrameda"
     u: "https://www.civitatis.com/es/sanlucar-de-barrameda/visita-guiada-sanlucar/"
   - t: "Free tour por Cádiz"
     u: "https://www.civitatis.com/es/cadiz/free-tour-cadiz/"
-  - t: "Tour de tapas por Cádiz"
-    u: "https://www.civitatis.com/es/cadiz/tour-tapas-cadiz/"
-  - t: "Excursión a Vejer y Medina Sidonia"
-    u: "https://www.civitatis.com/es/cadiz/excursion-vejer-medina-sidonia/"
 faqTitulo: "Dudas sobre la Feria del Caballo de Jerez"
 faq:
   - q: "¿Cuándo es la Feria del Caballo de Jerez 2027?"
@@ -84,6 +86,8 @@ En **2027** la Mesa del Turismo de Jerez acordó celebrarla del **24 de abril al
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y dónde dormir</h2></div>
 <div class="guide__howto"><p><strong>En tren:</strong> Jerez tiene estación de tren con conexiones con Sevilla, Cádiz y Madrid. Desde el centro hay que ir al parque González Hontoria; consulta si hay autobuses o servicio especial esos días.</p><p><strong>En coche:</strong> en los días de feria aparcar en la zona es complicado: deja el coche lejos y camina o usa transporte público.</p><p><strong>Alojamiento:</strong> reserva con mucha antelación; se llena. Cádiz, El Puerto de Santa María o Sanlúcar son alternativas cercanas.</p></div>
+
+<p>🐴 ¿Vas a la feria? Aprovecha la mañana: <a href="/blog/jerez-de-la-frontera-que-ver.html">qué ver en Jerez de la Frontera</a>, con horarios del Alcázar, las bodegas y el espectáculo de caballos.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: el Real es grande y se anda mucho.</li><li><b>Ve de día y de noche</b>: el ambiente cambia por completo.</li><li><b>Prueba el vino de Jerez</b>: fino, manzanilla o amontillado.</li><li><b>Combínalo con la costa</b>: mira <a href="/blog/cadiz-que-ver.html">qué ver en Cádiz</a>.</li></ul></div>
 

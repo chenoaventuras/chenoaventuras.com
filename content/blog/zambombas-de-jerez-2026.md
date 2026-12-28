@@ -27,10 +27,14 @@ eventoInfo:
   precioMin: 0
 actividadesTitulo: "Planes cerca de Jerez"
 actividades:
+  - t: "Free tour por Jerez"
+    u: "https://www.civitatis.com/es/jerez/free-tour-jerez/"
+  - t: "Visita a las bodegas Tío Pepe"
+    u: "https://www.civitatis.com/es/jerez/visita-bodegas-tio-pepe/"
+  - t: "Espectáculo flamenco en Jerez"
+    u: "https://www.civitatis.com/es/jerez/espectaculo-flamenco-puro-arte/"
   - t: "Free tour por Cádiz"
     u: "https://www.civitatis.com/es/cadiz/free-tour-cadiz/"
-  - t: "Excursión a Vejer y Medina Sidonia"
-    u: "https://www.civitatis.com/es/cadiz/excursion-vejer-medina-sidonia/"
   - t: "Paseo en catamarán por la bahía de Cádiz"
     u: "https://www.civitatis.com/es/cadiz/paseo-catamaran-bahia-cadiz/"
 updated: 2026-12-24
@@ -94,6 +98,8 @@ Te dejo los días fuertes, dónde ir y lo que hay que saber 👇
 <div class="guide__tip"><h3>📏 Normas de 2026</h3><p>Las zambombas en la calle solo las pueden hacer entidades sin ánimo de lucro, con permiso y <strong>sin altavoces</strong>. En bares, villancicos a capela o con instrumentos tradicionales, sin escenario.</p></div>
 <div class="guide__tip"><h3>🍷 Qué tomar</h3><p>Anís, una copa de fino o de oloroso y <strong>pestiños</strong>, mantecados o tortas de Navidad. Muchas hermandades venden comida para financiarse.</p></div>
 </div>
+
+<p>🍷 Llega con tiempo y conoce la ciudad: <a href="/blog/jerez-de-la-frontera-que-ver.html">qué ver en Jerez de la Frontera</a>, con bodegas, Alcázar y tabancos.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutar las zambombas</h2><ul><li><b>Llega a las 14:00</b>: las de hermandades se llenan pronto y el mejor ambiente es a primera hora de la tarde.</li><li><b>Ve sin coche</b>: el centro se corta y aparcar es imposible esos días.</li><li><b>Aprende un par de villancicos</b>: «Los peces en el río» o «Pastores venid» suenan en todas.</li><li><b>Combínalo</b> con la <a href="/blog/navidad-en-cadiz.html">Navidad de Cádiz</a> o la de <a href="/blog/navidad-en-sevilla.html">Sevilla</a>.</li></ul></div>
 
