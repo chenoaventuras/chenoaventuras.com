@@ -124,7 +124,7 @@ Te cuento cómo lo consiguió, sus curiosidades y cómo visitarla sin quedarte s
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Entradas con tiempo</b>: en verano se agotan días antes.</li><li><b>Foto desde el estanque</b>: en la plaza de Gaudí, al otro lado, la Sagrada Familia se refleja en el agua.</li><li><b>Ve por la tarde</b>: la luz de las vidrieras es naranja y roja.</li></ul></div>
 
-<p>🐉 <strong>Más Gaudí:</strong> la <a href="/blog/casa-batllo.html">Casa Batlló</a>, en el paseo de Gràcia.</p>
+<p>🐉 <strong>Más Gaudí:</strong> la <a href="/blog/casa-batllo.html">Casa Batlló</a>, en el paseo de Gràcia. Y para verla <strong>desde arriba y gratis</strong>, sube a los <a href="/blog/bunkers-del-carmel.html">Búnkers del Carmel</a>: las torres asoman justo en medio de la ciudad.</p>
 
 <!--faq-->
 
