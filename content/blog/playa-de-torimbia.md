@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Free tour por Llanes"
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
+  - t: "Excursión a Covadonga y Cangas de Onís"
+    u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
 faqTitulo: "Dudas sobre Torimbia"
 faq:
   - q: "¿Es Torimbia una playa nudista?"

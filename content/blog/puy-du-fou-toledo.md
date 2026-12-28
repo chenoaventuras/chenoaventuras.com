@@ -42,6 +42,8 @@ faq:
 actividades:
   - t: "Entrada a Puy du Fou España + El Sueño de Toledo"
     u: "https://www.civitatis.com/es/toledo/entrada-puy-fou-sueno-toledo/"
+  - t: "Free tour por Toledo"
+    u: "https://www.civitatis.com/es/toledo/free-tour-toledo/"
 comer:
   - n: "Restaurante Matilde"
     r: 4.7

@@ -17,6 +17,8 @@ actividadesTitulo: 'Actividades cerca de Charco Azul (El Hierro)'
 actividades:
   - t: "Avistamiento de cetáceos en La Restinga"
     u: "https://www.civitatis.com/es/la-restinga/avistamiento-cetaceos-restinga/"
+  - t: "Paseo en barco con snorkel desde La Restinga"
+    u: "https://www.civitatis.com/es/la-restinga/paseo-barco-snorkel/"
 faqTitulo: "Dudas sobre las piscinas naturales de El Hierro"
 faq:
   - q: "¿Cuál es la mejor piscina natural de El Hierro?"

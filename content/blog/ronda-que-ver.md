@@ -28,6 +28,8 @@ faq:
 actividades:
   - t: "Free tour por Ronda"
     u: "https://www.civitatis.com/es/ronda/free-tour-ronda/"
+  - t: "Visita guiada por Ronda"
+    u: "https://www.civitatis.com/es/ronda/visita-guiada-ronda/"
 comer:
   - n: "Restaurante Las Tablas"
     r: 4.9

@@ -36,6 +36,8 @@ faq:
 actividades:
   - t: "Free tour de los misterios y leyendas de Ceuta"
     u: "https://www.civitatis.com/es/ceuta/free-tour-misterios-leyendas-ceuta/"
+  - t: "Free tour por Ceuta"
+    u: "https://www.civitatis.com/es/ceuta/free-tour-ceuta/"
 comer:
   - n: "Mesón Restaurante Alberto Ceuta"
     r: 4.7

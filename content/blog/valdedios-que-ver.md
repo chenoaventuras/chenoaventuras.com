@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Excursión a Llanes, Ribadesella y Tazones + Mirador del Fito"
     u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
+  - t: "Free tour por Oviedo"
+    u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
 faqTitulo: "Dudas sobre Valdediós"
 faq:
   - q: "¿Cuándo se construyó El Conventín de Valdediós?"

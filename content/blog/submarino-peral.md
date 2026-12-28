@@ -28,6 +28,8 @@ faq:
 actividades:
   - t: "Free tour por Cartagena"
     u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
+  - t: "Paseo en barco por la bahía de Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/paseo-barco-bahia-cartagena/"
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
 guiaTitulo: 'Guía Región de Murcia en PDF'
 comer:

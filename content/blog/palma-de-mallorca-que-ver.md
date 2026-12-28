@@ -35,6 +35,8 @@ faq:
 actividades:
   - t: "Entrada a la catedral de Palma y Museo de Arte Sacro"
     u: "https://www.civitatis.com/es/palma-mallorca/entradas-catedral-palma-museo-arte-sacro/"
+  - t: "Free tour por Palma"
+    u: "https://www.civitatis.com/es/palma-mallorca/free-tour-palma-mallorca/"
 guia: /assets/guias/guia-mallorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Mallorca en PDF'
 ---

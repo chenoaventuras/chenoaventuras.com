@@ -15,6 +15,8 @@ actividadesTitulo: 'Actividades cerca de Hórreo de Carnota'
 actividades:
   - t: "Free tour por Santiago de Compostela"
     u: "https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-santiago-compostela/"
+  - t: "Excursión a Finisterre, Muxía y Costa da Morte"
+    u: "https://www.civitatis.com/es/santiago-de-compostela/excursion-finisterre-costa-morte/"
 faqTitulo: "Dudas sobre el hórreo de Carnota"
 faq:
   - q: "¿Cuánto mide el hórreo de Carnota?"

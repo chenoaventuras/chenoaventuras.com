@@ -17,6 +17,8 @@ actividadesTitulo: 'Actividades cerca de Ses Illetes'
 actividades:
   - t: "Paseo en barco por las calas de Formentera desde La Savina"
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
+  - t: "Paseo en lancha con snorkel"
+    u: "https://www.civitatis.com/es/formentera/paseo-lancha-snorkel/"
 faqTitulo: "Dudas sobre Ses Illetes"
 faq:
   - q: "¿Hay que pagar para entrar en Ses Illetes?"

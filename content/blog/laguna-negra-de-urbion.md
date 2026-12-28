@@ -40,6 +40,8 @@ faq:
 actividades:
   - t: "Free tour por Soria"
     u: "https://www.civitatis.com/es/soria/free-tour-soria/"
+  - t: "Tour de Soria al completo con entradas"
+    u: "https://www.civitatis.com/es/soria/tour-soria-completo/"
 comer:
   - n: "Mesón Don Pancho"
     r: 4.4

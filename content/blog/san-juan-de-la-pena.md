@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Visita guiada por Jaca"
     u: "https://www.civitatis.com/es/jaca/visita-guiada-jaca/"
+  - t: "Free tour por Jaca"
+    u: "https://www.civitatis.com/es/jaca/free-tour-jaca/"
 actividadesTitulo: 'Planes cerca: Jaca'
 faq:
   - q: "¿Está abierto San Juan de la Peña?"

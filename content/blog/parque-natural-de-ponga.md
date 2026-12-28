@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Descenso del Sella en canoa"
     u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
+  - t: "Excursión a los Lagos de Covadonga desde Cangas de Onís"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
 actividadesTitulo: 'Planes cerca de Ponga'
 faqTitulo: "Dudas sobre Ponga"
 faq:

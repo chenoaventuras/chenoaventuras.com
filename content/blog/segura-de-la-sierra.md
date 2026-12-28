@@ -17,6 +17,8 @@ wide: true
 actividades:
   - t: "Tour por las Sierras de Cazorla, Segura y Las Villas"
     u: "https://www.civitatis.com/es/cazorla/tour-sierras-cazorla/"
+  - t: "Visita guiada por Cazorla + cata de aceite"
+    u: "https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/"
 actividadesTitulo: 'Actividades en la Sierra de Cazorla'
 faqTitulo: "Dudas sobre Segura de la Sierra"
 faq:

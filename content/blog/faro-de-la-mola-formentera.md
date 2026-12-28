@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Barco por las calas de Formentera"
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
+  - t: "Paseo en lancha con snorkel"
+    u: "https://www.civitatis.com/es/formentera/paseo-lancha-snorkel/"
 faqTitulo: "Dudas sobre el Faro de la Mola"
 faq:
   - q: "¿Cómo se llega al Faro de la Mola?"
