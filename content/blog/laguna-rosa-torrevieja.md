@@ -13,6 +13,8 @@ tags:
   - Comunidad Valenciana
 wide: true
 actividades:
+  - t: "Excursión a Tabarca, Santa Pola y la Laguna Rosa"
+    u: "https://www.civitatis.com/es/alicante/excursion-tabarca-santa-pola-laguna-rosa/"
   - t: "Paseo en barco por la bahía de Torrevieja"
     u: "https://www.civitatis.com/es/torrevieja/paseo-barco-bahia-torrevieja/"
   - t: "Paseo en barco al atardecer en Torrevieja"
@@ -37,8 +39,14 @@ faq:
     a: "Con sol fuerte y en verano, cuando hay más evaporación y más sal."
   - q: "¿Cuánto cuesta ver la Laguna Rosa?"
     a: "Nada: se ve gratis desde los caminos del Parque Natural."
+  - q: "¿Es peligrosa la Laguna Rosa?"
+    a: "Verla desde el camino, no. Lo peligroso es meterse: bajo el agua trabaja maquinaria de extracción de sal, y el agua, saladísima, irrita la piel, los ojos y las heridas. Por eso, y por ser espacio protegido, el baño está prohibido."
+  - q: "¿Cuánto cuesta el tren de las Salinas de Torrevieja?"
+    a: "En 2026, unos 9,50 € los adultos, 8,50 € los niños de 2 a 12 años y 9 € los mayores de 65. Sale del Paseo de la Libertad, dura alrededor de 1 hora y 15 minutos y necesita al menos seis personas. Los horarios cambian cada mes y a veces deja de circular: confírmalo antes de ir."
+  - q: "¿La Laguna Rosa está rosa en invierno?"
+    a: "Se ve menos rosa. El color es más fuerte entre finales de primavera y el verano, con calor y mucho sol. En invierno, ve en un día despejado."
   - q: "¿Dónde ver la Laguna Rosa de Torrevieja?"
-    a: "Desde los caminos del Parque Natural. El punto más conocido está en la zona de las salinas, con un pequeño aparcamiento de tierra."
+    a: "Desde los caminos del Parque Natural. El acceso más usado está junto a la calle de las Lavanderas, donde Google Maps marca «Lago Rosa de Torrevieja», con un pequeño aparcamiento de tierra."
 comer:
   - n: "Restaurante - Bar Barco de sal"
     r: 4.8
@@ -51,7 +59,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
-updated: 2026-12-15
+updated: 2026-12-28
 ---
 Agua de color **rosa chicle**, montañas de sal blanca y flamencos al fondo. La **Laguna Rosa de Torrevieja** es uno de esos sitios que parecen editados... y no lo están.
 
@@ -68,6 +76,9 @@ Lo primero que todo el mundo pregunta es si se puede bañar. Te lo cuento 👇
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>30-45 minutos</strong> tienes para verla y hacer fotos.</p></div>
 <div class="guide__tip"><h3>🚫 Baño</h3><p><strong>Prohibido</strong>. Hay multas de 60 a 600 euros.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Tres formas</span><h2>Cómo ver la Laguna Rosa: a pie, en tren o en excursión</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Forma de verla</th><th>Precio</th><th>Para quién</th></tr></thead><tbody><tr><td>A pie por los caminos del parque</td><td>Gratis</td><td>La mayoría: 30-45 min y fotos</td></tr><tr><td>Tren turístico por las salinas</td><td>Unos 9,50 € (8,50 € niños)</td><td>Familias y quien quiera ver las montañas de sal</td></tr><tr><td><a href="https://www.civitatis.com/es/alicante/excursion-tabarca-santa-pola-laguna-rosa/?aid=110968" target="_blank" rel="noopener sponsored">Excursión con Tabarca</a></td><td>Desde 58 €</td><td>Sin coche, de marzo en adelante</td></tr></tbody></table></div>
 
 <div class="guide__head"><span class="eyebrow">La curiosidad</span><h2>¿Por qué el agua es rosa?</h2></div>
 <p>El color lo ponen unos seres diminutos: el alga <strong>Dunaliella salina</strong> y unas bacterias que viven en agua con muchísima sal. Para protegerse del sol fabrican pigmentos rojizos, y cuanta más sal y más sol, <strong>más rosa</strong> se ve la laguna.</p><p>Aquí se saca sal desde hace siglos: las <strong>salinas de Torrevieja</strong> están entre las más grandes de Europa, y las montañas blancas que verás son sal lista para salir.</p><div class="guide__legend"><h3>🚫 ¿Se puede bañar en la Laguna Rosa?</h3><p><strong>No.</strong> El Parque Natural lo prohíbe por dos motivos: proteger el ecosistema y la <strong>seguridad</strong>, porque bajo el agua trabajan máquinas de extracción de sal. Además, la sal y el barro dañan la piel y los ojos. Se multa con 60 a 600 euros.</p></div>
@@ -90,7 +101,7 @@ Lo primero que todo el mundo pregunta es si se puede bañar. Te lo cuento 👇
 <div class="guide__howto"><h3>La Laguna de La Mata</h3><p>Al norte está la otra laguna del Parque Natural, la de <strong>La Mata</strong>, de color verde. Tiene centro de visitantes, sendas y observatorios de aves: flamencos, cigüeñuelas y garzas.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Laguna Rosa</h2></div>
-<div class="guide__howto"><p>La laguna está junto a <strong>Torrevieja</strong>, a unos 50 km de Alicante por la AP-7 o la N-332. Hay varios puntos para verla desde los caminos del parque; el más conocido está en la zona de las salinas, con un pequeño aparcamiento de tierra.</p><p><strong>Para llegar en coche</strong>, pon en el navegador «Laguna Rosa» o «Salinas de Torrevieja», o la zona de la urbanización El Hondo. El mirador tiene aparcamiento.</p><p><strong>Tren turístico:</strong> hay un trenecito que rodea la laguna con explicaciones. Mira horarios y precios en la web de visitas de las Salinas de Torrevieja.</p><p>Sigue siempre los caminos señalizados y no entres en las zonas de explotación salinera. <strong>Bañarse está prohibido</strong>: lo prohíbe el plan del Parque Natural.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Laguna%20Rosa%20Torrevieja" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p>La laguna está junto a <strong>Torrevieja</strong>, a unos 50 km de Alicante por la AP-7 o la N-332. Hay varios puntos para verla desde los caminos del parque; el más conocido está junto a la <strong>calle de las Lavanderas</strong>, con un pequeño aparcamiento de tierra.</p><p><strong>Para llegar en coche</strong>, pon en el navegador «Lago Rosa de Torrevieja» (calle de las Lavanderas, 10). Si pones solo «Salinas de Torrevieja», te puede llevar a la entrada de la fábrica de sal.</p><p><strong>Tren turístico:</strong> sale del <strong>Paseo de la Libertad</strong>, junto al puerto, y entra en las salinas con una parada en las montañas de sal. Dura alrededor de 1 h 15 min y solo sale con seis personas o más. Los lunes suele descansar, los horarios cambian cada mes y hay temporadas en que no circula: confírmalo antes de ir.</p><p>Sigue siempre los caminos señalizados y no entres en las zonas de explotación salinera. <strong>Bañarse está prohibido</strong>: lo prohíbe el plan del Parque Natural.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Laguna%20Rosa%20Torrevieja" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p><strong>Desde el puerto:</strong> en Torrevieja salen barcos con visión submarina a la isla de Tabarca, un buen plan para completar el día.</p>
 
@@ -102,4 +113,4 @@ Lo primero que todo el mundo pregunta es si se puede bañar. Te lo cuento 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Respeta las normas del Parque Natural de las Lagunas de La Mata y Torrevieja. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AConcentraci%C3%B3n_de_sal_en_la_orilla%2C_Torrevieja.jpg" target="_blank" rel="noopener">Moisés Pastor</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3ATorrevieja%2C_Lagune_Rose.jpg" target="_blank" rel="noopener">Medjellel</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASalinas_de_Torrevieja_-_Torrevieja%2C_Spain_2024-02-04.jpg" target="_blank" rel="noopener">Ryan Hodnett</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASalt_Bubbles_-_Torrevieja%2C_Spain_2024-02-04_%2801%29.jpg" target="_blank" rel="noopener">Ryan Hodnett</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información revisada en diciembre de 2026. Precios del tren según <a href="https://anacosta.nl/es/blog/visitar-salinas-torrevieja.html" target="_blank" rel="noopener">AnaCosta</a> (julio de 2026). Respeta las normas del Parque Natural de las Lagunas de La Mata y Torrevieja. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AConcentraci%C3%B3n_de_sal_en_la_orilla%2C_Torrevieja.jpg" target="_blank" rel="noopener">Moisés Pastor</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3ATorrevieja%2C_Lagune_Rose.jpg" target="_blank" rel="noopener">Medjellel</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASalinas_de_Torrevieja_-_Torrevieja%2C_Spain_2024-02-04.jpg" target="_blank" rel="noopener">Ryan Hodnett</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASalt_Bubbles_-_Torrevieja%2C_Spain_2024-02-04_%2801%29.jpg" target="_blank" rel="noopener">Ryan Hodnett</a> (CC BY-SA 4.0).</p>
