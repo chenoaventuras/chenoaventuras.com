@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Free tour por Oviedo"
     u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
+  - t: "Excursión al Parque Natural de Somiedo en grupo reducido"
+    u: "https://www.civitatis.com/es/oviedo/excursion-parque-natural-somiedo/"
 faqTitulo: "Dudas sobre Cangas del Narcea"
 faq:
   - q: "¿Por qué llaman al Monasterio de Corias el Escorial asturiano?"

@@ -16,6 +16,8 @@ actividadesTitulo: "Reserva actividades cerca de Monforte"
 actividades:
   - t: "Free tour por Lugo"
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
+  - t: "Excursión a la Ribeira Sacra"
+    u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
 faqTitulo: "Dudas sobre Monforte de Lemos"
 faq:
   - q: "¿Qué ver en Monforte de Lemos?"

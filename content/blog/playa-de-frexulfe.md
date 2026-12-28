@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Excursión a la playa de Las Catedrales, Tapia y Ribadeo"
     u: "https://www.civitatis.com/es/oviedo/excursion-playa-catedrales-tapia-ribadeo/"
+  - t: "Excursión a Avilés, Cudillero y Luarca"
+    u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
 faqTitulo: "Dudas sobre Frexulfe"
 faq:
   - q: "¿Dónde está Frexulfe?"
