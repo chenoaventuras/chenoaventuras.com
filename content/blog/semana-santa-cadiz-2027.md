@@ -83,6 +83,8 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <p>🍷 Si te quedas varios días, mira <a href="/blog/jerez-de-la-frontera-que-ver.html">qué ver en Jerez de la Frontera</a>: Alcázar, catedral y bodegas.</p>
 
+<p>El Domingo de Resurrección, a 50 minutos, <a href="/blog/vejer-de-la-frontera-que-ver.html">Vejer de la Frontera</a> celebra su Toro Embolao.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Escoge tu punto</b>: la plaza de San Juan de Dios y la Catedral concentran mucha gente.</li><li><b>Llega pronto</b> a las salidas del Jueves y Viernes Santo.</li><li><b>Alojamiento</b>: Cádiz es pequeña y se llena en Semana Santa; reserva con tiempo.</li><li><b>Combina con la ciudad</b>: <a href="/blog/cadiz-que-ver.html">qué ver en Cádiz</a> y el <a href="/blog/carnaval-de-cadiz.html">Carnaval de Cádiz</a>.</li></ul></div>
 
 <p>Para comparar con otras ciudades, mira la guía general de <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a> y <a href="/blog/donde-ir-semana-santa-2027.html">dónde ir en Semana Santa</a>.</p>

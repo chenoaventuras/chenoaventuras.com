@@ -103,6 +103,8 @@ Te cuento cómo llegar al cartel de los dos mares y qué más hacer en Tarifa �
 
 <p>🌑 <strong>2 de agosto de 2027:</strong> Tarifa será el mejor punto de la Península para el <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total de Sol</a>, con 4 minutos y 38 segundos de noche.</p>
 
+<p>Si subes hacia Cádiz por la N-340, para en <a href="/blog/vejer-de-la-frontera-que-ver.html">Vejer de la Frontera</a>, a 40 minutos.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el viento</b>: con Levante fuerte, el camino es una aventura. Agárrate el sombrero.</li><li><b>Avistamiento de cetáceos</b>: desde Tarifa salen barcos para ver delfines y orcas en el Estrecho.</li><li><b>Bolonia</b> (<a href="/blog/bolonia-baelo-claudia-duna.html">la duna y las ruinas romanas</a>): las dunas y las ruinas romanas de Baelo Claudia, a 20 minutos.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/ceuta-que-ver.html">qué ver en Ceuta</a>, <a href="/blog/murallas-reales-ceuta.html">Murallas Reales de Ceuta</a> y <a href="/blog/monte-hacho-ceuta.html">Monte Hacho</a>.</p>
