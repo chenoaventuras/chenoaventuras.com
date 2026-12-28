@@ -73,6 +73,8 @@ Eso sí: se visita **pocos meses al año** y con **muy pocas plazas**. Te cuento
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para no quedarte sin ver la cueva</h2><ul><li><b>Compra con tiempo</b>: con 150 plazas al día, en verano y puentes vuelan.</li><li><b>Llega 30 minutos antes</b> a la recepción del Centro o pierdes la entrada.</li><li><b>Abrígate y lleva buen calzado</b>: dentro hay 13 ºC y el suelo resbala.</li><li><b>Combínalo</b> con la <a href="/blog/cueva-del-pindal.html">Cueva del Pindal</a>, también Patrimonio Mundial, y un paseo por <a href="/blog/ribadesella-que-ver.html">Ribadesella</a>.</li></ul></div>
 
+<p>¿Vas con niños? A 25 minutos está el <a href="/blog/museo-del-jurasico-de-asturias.html">Museo del Jurásico de Asturias</a>. Con la entrada del Centro de Arte Rupestre pagas allí la <strong>tarifa reducida</strong>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

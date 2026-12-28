@@ -86,6 +86,8 @@ Te cuento qué ver 👇
 
 <!--actividades-->
 
+<p>🦕 ¿Más dinosaurios? En Asturias hay otro museo y <strong>pisadas de verdad</strong> junto al mar: <a href="/blog/museo-del-jurasico-de-asturias.html">Museo del Jurásico y playa de La Griega</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
