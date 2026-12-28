@@ -1,6 +1,6 @@
 ---
 title: 'Templo de Debod: un templo egipcio de verdad en Madrid'
-seoTitle: 'Templo de Debod: entrada gratis, horario 2026 y cómo reservar'
+seoTitle: 'Templo de Debod: entrada gratis, horario y cómo reservar'
 seoDescription: 'Templo de Debod (Madrid): entrada gratuita, horario del interior en 2026, cómo reservar y la mejor hora para ver el atardecer.'
 date: 2026-10-10T10:10:00.000Z
 lugar: 'Templo de Debod'

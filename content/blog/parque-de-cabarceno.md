@@ -1,6 +1,6 @@
 ---
 title: 'Parque de la Naturaleza de Cabárceno: entradas, precios, comida y qué ver'
-seoTitle: 'Cabárceno: precios 2026, horarios, comida y cómo ir'
+seoTitle: 'Cabárceno: precios, horarios, comida y cómo ir'
 seoDescription: 'Guía del Parque de Cabárceno (Cantabria): precios de las entradas por temporada, horarios, si se puede llevar comida. Cómo llegar y consejos.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Cabárceno'
