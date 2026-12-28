@@ -54,7 +54,7 @@ relacionados:
   - navidad-en-fuenlabrada
   - navidad-en-alcorcon
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Leganés** celebra la Navidad con el programa municipal **«Leganés tiene estrella»**, que arranca el **11 de diciembre** en la **Plaza Mayor** y se reparte también por los barrios de San Nicasio, La Fortuna y El Carrascal. Hay **Papá Noel**, **zambombá**, **preuvas**, **Tardevieja** y una **Gran Cabalgata de Reyes** el 5 de enero.
 
@@ -73,6 +73,11 @@ Te dejo lo más importante del programa oficial 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-leganes/ayuntamiento.webp" alt="Casa Consistorial de Leganés" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Casa Consistorial</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Saludo de los Reyes</span></p><p>Desde su balcón saludan los Reyes Magos el 5 de enero a las 21:00, con videomapping. (Foto de otra época del año).</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-leganes/parque.webp" alt="Parque Central de Leganés" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Parque Central</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Paseo</span></p><p>Zona verde de la ciudad; la prensa local anuncia iluminación navideña y espectáculo de luces. (Foto de otra época del año).</p></div></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Leganés 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td>16:00</td><td>Aterrizan los Reyes</td><td>Plaza del Milenio</td></tr><tr><td><b>17:30</b></td><td><b>Gran Cabalgata</b></td><td>Fuente Grecia, hasta la Plaza Mayor</td></tr><tr><td>21:00</td><td>Saludo y videomapping</td><td>Casa Consistorial</td></tr><tr><td>Por la tarde</td><td>Cabalgata de La Fortuna</td><td>Sale de la calle Elvás</td></tr></tbody></table></div>
+<p>💡 Este año sale <strong>una hora antes</strong> que el pasado. Delante va una novedad, la <strong>Carrera del Roscón</strong>. La hora y el lugar del aterrizaje dependen de la seguridad: confírmalos el mismo día.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Programa</span><h2>Fechas clave de la Navidad en Leganés</h2></div>
 <div class="guide__howto"><ul class="guide__prices">

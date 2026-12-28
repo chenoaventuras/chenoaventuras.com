@@ -44,7 +44,7 @@ faq:
   - q: "¿Hay pista de hielo en Huelva?"
     a: "Sí, en Isla Chica. Además hay seis nevadas artificiales en distintos barrios, el mercadillo navideño de la plaza de las Monjas y atracciones infantiles."
   - q: "¿Cuándo es la Cabalgata de Reyes de Huelva?"
-    a: "El 5 de enero, la Gran Cabalgata, precedida de las visitas de los pajes reales desde el 28 de diciembre."
+    a: "El 5 de enero a las 14:30. Sale de La Orden, recorre unos nueve kilómetros por toda la ciudad y llega a la plaza de la Constitución hacia las 20:30."
   - q: "¿Qué belenes hay en Huelva?"
     a: "El Belén del Ayuntamiento abre el 4 de diciembre y el Espacio Santa Fe estrena el 11 de diciembre un Belén Cofrade con más de veinte imágenes cedidas por las hermandades."
 relacionados:
@@ -52,7 +52,7 @@ relacionados:
   - zambombas-de-jerez-2026
   - navidad-en-cadiz
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Huelva** enciende este año **3,6 millones de luces LED** para celebrar sus **150 años de ciudad**. Las luces llegaron el **27 de noviembre**, con el **Techo Mágico** de la Gran Vía y la plaza de las Monjas y el nuevo **Belén de Autómatas** en la plaza de la Merced.
 
@@ -73,14 +73,20 @@ Te cuento qué hay, los horarios de cada cosa y cómo combinarlo con la ruta col
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/lugares-colombinos-huelva/casa-jrj.webp" alt="Casa Museo Juan Ramón Jiménez en Moguer" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Casa de Juan Ramón en Moguer</h3><p class="gcard__meta"><span class="gcard__price">Visita de pago</span><span class="gcard__age">Excursión</span></p><p>El pueblo del poeta, a media hora, es un plan tranquilo para combinar con la Navidad onubense.</p></div></li>
 </ol>
 
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Huelva 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td><b>14:30</b></td><td><b>Sale la cabalgata</b></td><td>La Orden</td></tr><tr><td>20:30, aprox.</td><td>Llegada</td><td>Plaza de la Constitución</td></tr></tbody></table></div>
+<p><strong>Recorrido</strong>, de unos nueve kilómetros: La Orden, Legión Española, Niágara, carretera de Gibraleón, Cristóbal Colón, paseo de la Independencia, San José, Puerto, Doctor Rubio, Gravina, Plus Ultra, Méndez Núñez, Quintero Báez, Pablo Rada, San Sebastián, avenida de Andalucía, Galaroza, Federico Molina, Alameda Sundheim, Gran Vía y plaza de la Constitución.</p>
+<p>💡 El <a href="https://navidad.huelva.es/es/cabalgata-de-reyes-magos" target="_blank" rel="noopener">Ayuntamiento</a> cita como salida el santuario de la Cinta y empieza el recorrido en el centro social de La Orden. Si vas al principio, míralo antes.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Programa</span><h2>Fechas clave de la Navidad en Huelva</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span>Belén del Ayuntamiento</span><b>Abre el 4 de diciembre</b></li>
 <li><span>Belén Cofrade en el Espacio Santa Fe</span><b>Desde el 11 de diciembre</b></li>
-<li><span>Danza aérea «Aria» (Zenit Aerial Ballet)</span><b>27 de diciembre · 18:30 · plaza de San Pedro</b></li>
+<li><span>Danza aérea «Aria» (Zenit Aerial Ballet)</span><b>27 dic · 18:30</b></li>
 <li><span>Preuvas con «Al Son de Lola» en Isla Chica</span><b>30 de diciembre</b></li>
 <li><span>Visitas de los pajes reales</span><b>Desde el 28 de diciembre</b></li>
-<li><span>Gran Cabalgata de Reyes</span><b>5 de enero</b></li>
+<li><span>Gran Cabalgata de Reyes</span><b>5 de enero, 14:30</b></li>
 </ul></div>
 
 <!--actividades-->

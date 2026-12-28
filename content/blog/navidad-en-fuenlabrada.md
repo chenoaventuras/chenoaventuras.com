@@ -54,7 +54,7 @@ relacionados:
   - getavoli-getafe-2026
   - navidad-en-alcorcon
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Fuenlabrada** celebra la Navidad con cerca de **cien actividades**, la mayoría gratuitas: el **Paseo de la Navidad** con el nuevo Espacio Fantasía, un **mercado de inspiración centroeuropea**, una **pista de patinaje gratuita**, el primer **videomapping en la iglesia de San Esteban** y una **Cabalgata de Reyes** con más de 50 carrozas.
 
@@ -72,6 +72,11 @@ Te lo cuento por fechas 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-fuenlabrada/portada.webp" alt="Plaza de la Constitución de Fuenlabrada" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Plaza de la Constitución</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Hasta el 5 ene</span></p><p>Aquí está el mercado navideño, el escenario de los conciertos y el final de la Cabalgata. (Foto de otra época del año).</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-fuenlabrada/plaza.webp" alt="Fuente de la plaza de la Constitución de Fuenlabrada" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Centro de Fuenlabrada</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Paseo</span></p><p>El centro es el punto de partida del Paseo de la Navidad. (Foto de otra época del año).</p></div></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Fuenlabrada 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td>17:00</td><td>Cabalgata de barrio</td><td>Parque Miraflores</td></tr><tr><td><b>18:00</b></td><td><b>Gran Cabalgata</b></td><td>Calle Móstoles con calle Galicia</td></tr><tr><td>20:30</td><td>Citas de barrio</td><td>Loranca y Nuevo Versalles</td></tr></tbody></table></div>
+<p><strong>Recorrido</strong>: calle Móstoles, avenida de las Naciones, Francia, Grecia, Hungría y plaza de la Constitución, donde los Reyes dan el Pregón de la Ilusión. La hora y el recorrido de la principal son del Ayuntamiento, y las citas de barrio, de El Distrito.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Programa</span><h2>Fechas clave de la Navidad en Fuenlabrada</h2></div>
 <div class="guide__howto"><ul class="guide__prices">

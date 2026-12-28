@@ -632,6 +632,8 @@ function faqBox(p) {
 // destino, máximo LINK_MAX por post, nunca dentro de títulos ni de otros enlaces.
 const LINK_MAX = 8;
 const LINK_SKIP = new Set(["a", "h1", "h2", "h3", "h4", "h5", "h6", "script", "style", "figcaption", "button", "summary"]);
+// «calle Vitoria» o «Puerta de Alicante» son calles, no la ciudad: no se enlazan
+const CALLE = "(?<!\\b(?:[Cc]alles?|[Aa]venidas?|[Aa]vda\\.|[Aa]v\\.|[Pp]laza|[Pp]aseo|[Pp]uerta|[Cc]arretera|[Rr]onda|[Rr]úa|[Cc]arrer|[Cc]amino) (?:de |del |de la )?)";
 function loadLinkMap(posts) {
   const f = join(ROOT, "content", "enlaces.json");
   if (!existsSync(f)) return [];
@@ -639,7 +641,7 @@ function loadLinkMap(posts) {
   const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return Object.entries(JSON.parse(readFileSync(f, "utf8")))
     .filter(([slug]) => published.has(slug))
-    .flatMap(([slug, phrases]) => phrases.map((ph) => ({ slug, re: new RegExp(`(?<![\\p{L}\\p{N}])${reEsc(ph)}(?![\\p{L}\\p{N}])`, "u"), len: ph.length })));
+    .flatMap(([slug, phrases]) => phrases.map((ph) => ({ slug, re: new RegExp(`(?<![\\p{L}\\p{N}])${CALLE}${reEsc(ph)}(?![\\p{L}\\p{N}])`, "u"), len: ph.length })));
 }
 function autoLink(html, self, map) {
   // los destinos que el post ya enlaza a mano no se repiten

@@ -50,13 +50,13 @@ faq:
   - q: "¿Cómo es la Nochevieja en Elche?"
     a: "El 31 de diciembre hay celebración de Nochevieja y campanadas, según el programa del Ayuntamiento."
   - q: "¿Cuándo es la Cabalgata de Reyes de Elche?"
-    a: "El 5 de enero, y antes, del 3 al 5 de enero, está el Campamento Real en la Torre de Vaillo. El Ayuntamiento no ha publicado en la nota de presentación la hora ni el recorrido de la cabalgata del casco urbano: consúltalos en navidadenelche.es."
+    a: "El 5 de enero a las 17:30. Sale de la avenida de Novelda y pasa por Jorge Juan, Reina Victoria, la plaça de Baix, la Corredora, el puente de Ortices, Puerta de Alicante y Maestro Albéniz hasta la Diagonal del Palau. Del 3 al 5 de enero está el Campamento Real en la Torre de Vaillo."
 relacionados:
   - navidad-en-alicante
   - navidad-en-murcia
   - navidad-en-cartagena
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Elche** celebra «La Navidad de siempre» con **más de 160 actividades** hasta el 6 de enero, **más de dos millones de luces LED**, el espectáculo de las **Coronas de los Reyes Magos** en el Paseo de Jaca, un **mercado navideño**, belenes y **8 cabalgatas de Reyes** entre casco urbano y pedanías. Y, de paso, Basílica de Santa María y Palmeral.
 
@@ -76,6 +76,11 @@ Te dejo lo más importante con las fechas oficiales 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-elche/basilica.webp" alt="Basílica de Santa María de Elche" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Plaza de la Basílica</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Paseo</span></p><p>Una de las plazas del casco histórico donde empieza el paseo navideño. (Foto de otra época del año).</p></div></li>
 </ol>
 
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Elche 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td><b>17:30</b></td><td><b>Cabalgata de Elche</b></td><td>Sale de la avenida de Novelda</td></tr><tr><td>17:00</td><td>La Marina</td><td>CEIP La Marina</td></tr><tr><td>17:30</td><td>Algoda, Matola y Puçol</td><td>María Auxiliadora</td></tr><tr><td>18:00</td><td>Valverde</td><td>Centro social</td></tr><tr><td>18:00</td><td>El Altet</td><td>Parroquia de San Francisco</td></tr><tr><td>18:00</td><td>Asprillas y Las Bayas</td><td>En las dos pedanías</td></tr><tr><td>18:00</td><td>Perleta y Maitino</td><td>Calle Trencaos</td></tr><tr><td>18:30</td><td>La Hoya</td><td>La Hoya</td></tr></tbody></table></div>
+<p><strong>Recorrido de la principal</strong>: avenida de Novelda, Jorge Juan, Reina Victoria, plaça de Baix, Corredora, puente de Ortices, Puerta de Alicante, Maestro Albéniz y Diagonal del Palau. Son los datos del programa oficial de navidadenelche.es.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Programa</span><h2>Fechas clave de la Navidad en Elche</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span>Encendido del alumbrado (Plaza de Baix)</span><b>28 nov · 19:00</b></li>
@@ -87,7 +92,7 @@ Te dejo lo más importante con las fechas oficiales 👇
 <li><span>Fiestas de la Venida de la Virgen</span><b>26-30 dic</b></li>
 <li><span>Nochevieja y campanadas</span><b>31 dic</b></li>
 <li><span>Campamento Real (Torre de Vaillo)</span><b>3-5 ene</b></li>
-<li><span>Cabalgata de los Reyes Magos</span><b>5 ene</b></li>
+<li><span>Cabalgata de los Reyes Magos</span><b>5 ene · 17:30</b></li>
 </ul></div>
 
 <!--actividades-->

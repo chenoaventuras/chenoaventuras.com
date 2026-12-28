@@ -48,7 +48,7 @@ faq:
   - q: "¿A qué hora es el videomapping de la plaza Mayor?"
     a: "Nuevos pases el 11, 12 y 13 de diciembre a las 18:30, 19:00, 19:30 y 20:00; el 18 y el 19, a las 20:00, 20:30, 21:00 y 21:30; y el domingo 20, de 18:30 a 20:00."
   - q: "¿Cuándo llegan los Reyes Magos a Castellón?"
-    a: "El 5 de enero, con una cabalgata inclusiva. Consulta el recorrido y las horas en el Ayuntamiento cuando se publiquen."
+    a: "El 5 de enero. Llegan al puerto a las 16:00, y la cabalgata del centro sale a las 18:30 por Sanahuja, Gobernador, Asensi y la plaza de la Paz hasta la plaza Mayor. A las 16:30 hay cabalgatas en los barrios."
   - q: "¿Qué belenes hay en Castellón?"
     a: "El Belén Costumbrista y la exposición «Legolén», en el Menador desde el 26 de noviembre; el Belén Viviente de la parroquia San José Obrero, que cumple 30 años, los días 22 y 23 de diciembre (entradas gratuitas desde el 9 de diciembre); y el Betlem de la Pigà el 19 de diciembre a las 19:00."
 relacionados:
@@ -56,7 +56,7 @@ relacionados:
   - navidad-en-teruel
   - pueblo-navidad-ferrero-rocher-2026
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Castellón** enciende este año **1,7 millones de luces LED**, tiene una **Feria Medieval** en el puente de diciembre, **tres mercados navideños** y **videomapping** en la plaza Mayor. La programación, con **más de 330 planes**, llega hasta el **5 de enero**.
 
@@ -76,6 +76,11 @@ Te dejo fechas, horarios y qué ver 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-castellon/concatedral.webp" alt="Concatedral de Santa María de Castellón" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Concatedral de Santa María</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Paseo</span></p><p>Una buena parada del paseo por el centro entre los mercados y la plaza Mayor.</p></div></li>
 </ol>
 
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Castellón 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td>16:00</td><td>Llegan los Reyes</td><td>Puerto de Castellón</td></tr><tr><td>16:30</td><td>Cabalgatas de barrio</td><td>Varios barrios</td></tr><tr><td><b>18:30</b></td><td><b>Cabalgata del centro</b></td><td>Sale de la calle Sanahuja</td></tr></tbody></table></div>
+<p><strong>Recorrido</strong>: Sanahuja, Gobernador, Asensi, plaza de la Paz y plaza Mayor, donde acaba con campanas y fuegos. El <strong>primer tramo va sin sonido</strong>, pensado para niños con autismo. Datos del programa publicado por La Guía Go el 18 de diciembre.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Programa</span><h2>Fechas clave de la Navidad en Castellón</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span>Feria Medieval (centro)</span><b>4-8 de diciembre</b></li>
@@ -85,7 +90,7 @@ Te dejo fechas, horarios y qué ver 👇
 <li><span>Cartero Real (plaza Mayor)</span><b>19 de diciembre · 12:00</b></li>
 <li><span>Mercado Huerto Sogueros</span><b>18 dic-4 ene</b></li>
 <li><span>Arbòria. Nadal de Contes (parque Ribalta)</span><b>2, 3 y 4 de enero · 19:00</b></li>
-<li><span>Cabalgata de Reyes</span><b>5 de enero</b></li>
+<li><span>Cabalgata de Reyes</span><b>5 de enero, 18:30</b></li>
 </ul></div>
 
 <!--actividades-->

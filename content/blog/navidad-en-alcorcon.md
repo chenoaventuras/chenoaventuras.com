@@ -54,7 +54,7 @@ relacionados:
   - navidad-en-fuenlabrada
   - getavoli-getafe-2026
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Alcorcón** estrena la Navidad el **3 de diciembre** con el encendido en la plaza de los Reyes de España. Este año destacan el **videomapping sobre los Castillos de San José de Valderas**, la **Navidad en el Buero** (gratis), los mercadillos, el **Belén Viviente** y una **Cabalgata de Reyes** con una novedad: los taxistas acompañan a la comitiva.
 
@@ -73,6 +73,12 @@ Aquí tienes el programa por fechas 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-alcorcon/mava.webp" alt="Museo de Arte en Vidrio de Alcorcón (MAVA) junto a los Castillos de Valderas" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>MAVA</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Explanada</span></p><p>El videomapping se ve desde la explanada junto al Museo de Arte en Vidrio. Consulta horarios y precios del museo en su web. (Foto de otra época del año).</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-alcorcon/castillo.webp" alt="Castillo de San José de Valderas" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Castillo de San José</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Paseo</span></p><p>Otro de los castillos del conjunto, uno de los símbolos de la ciudad. (Foto de otra época del año).</p></div></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Alcorcón 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Cuándo</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td>4 de enero, 11:30 a 14:00 y 16:30 a 20:30</td><td>Cabalgata estática y chocolatada</td><td>Centro Unificado de Seguridad, calle Alfredo Nobel</td></tr><tr><td><b>5 de enero, 17:00</b></td><td><b>Gran Cabalgata</b></td><td>Hasta la plaza de España</td></tr></tbody></table></div>
+<p><strong>Recorrido</strong>: avenidas de la Libertad, Leganés, Alcalde José Aranda, del Oeste y de las Retamas, y las calles Alfredo Nobel y Mayor hasta la plaza de España. Los taxistas de la ciudad acompañan a la comitiva por primera vez.</p>
+<p>💡 Con niños pequeños, el día 4 ven las carrozas <strong>quietas y de cerca</strong>, sin empujones.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Programa</span><h2>Fechas clave de la Navidad en Alcorcón</h2></div>
 <div class="guide__howto"><ul class="guide__prices">

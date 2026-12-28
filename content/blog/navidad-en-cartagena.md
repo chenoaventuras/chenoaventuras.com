@@ -50,13 +50,13 @@ faq:
   - q: "¿Cómo son las Preúvas y la Nochevieja en Cartagena?"
     a: "El 30 de diciembre hay Preúvas infantiles de 11:00 a 14:00 en la plaza del Rey, y las Preúvas de Pepita a las 21:30 con música, uvas y cotillón. El 31 de diciembre se celebra la San Silvestre (pruebas infantiles a las 10:00 y absoluta a las 11:30)."
   - q: "¿A qué hora es la Cabalgata de Reyes de Cartagena?"
-    a: "El 5 de enero a las 18:00 por el centro histórico, hasta la plaza del Ayuntamiento, con saludo desde el balcón y fuegos artificiales. Los Reyes llegan antes por mar, a las 12:30, y recogen las cartas en la plaza del Ayuntamiento."
+    a: "El 5 de enero a las 18:00. Sale del paseo de Alfonso XII y pasa por la calle Real, Tolosa Latour, Puertas de Madrid, la calle del Carmen, Puertas de Murcia y la calle Mayor, hasta la plaza del Ayuntamiento. Los Reyes llegan antes por mar, a las 12:30."
 relacionados:
   - navidad-en-murcia
   - navidad-en-elche
   - navidad-en-alicante
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Cartagena** celebra «Cartagena Mágica en Navidad» con un **encendido con 300 drones**, un **jardín de luz y seda** (Lucidum Aqua), **cinco mercadillos**, tres belenes y una **Cabalgata de Reyes** a la que los Reyes llegan por mar. Y con Teatro Romano, murallas y puerto como fondo.
 
@@ -75,6 +75,11 @@ Te dejo fechas, horarios y lugares 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cartagena-que-ver/consistorial.webp" alt="Palacio Consistorial de Cartagena" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Palacio Consistorial</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Belén desde el 4 dic</span></p><p>En el Palacio Consistorial se inauguró el belén el 4 de diciembre a las 18:30. (Foto de otra época del año).</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cartagena-que-ver/teatro.webp" alt="Teatro Romano de Cartagena" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Teatro Romano</h3><p class="gcard__meta"><span class="gcard__price">Todo el año</span><span class="gcard__age">Consulta horarios</span></p><p>El gran clásico de Cartagena. Más en mi guía de <a href="/blog/cartagena-que-ver.html">qué ver en Cartagena</a>. (Foto de otra época del año).</p></div></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Cartagena 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td>12:30</td><td>Llegan los Reyes en barco</td><td>Puerto y plaza del Ayuntamiento</td></tr><tr><td><b>18:00</b></td><td><b>Gran Cabalgata</b></td><td>Sale del paseo de Alfonso XII</td></tr></tbody></table></div>
+<p><strong>Recorrido</strong>: paseo de Alfonso XII, calle Real, Tolosa Latour, plaza de las Antiguas Puertas de Madrid, calle del Carmen, Puertas de Murcia, plaza de San Sebastián, calle Mayor y plaza del Ayuntamiento. El <strong>autobús urbano es gratis</strong> todo el día 5.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Programa</span><h2>Fechas clave de la Navidad en Cartagena</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
