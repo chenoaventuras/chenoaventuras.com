@@ -83,6 +83,8 @@ Visitar a los **Amantes de Teruel** es la excusa perfecta para descubrir una ciu
 </ol>
 
 
+<p>📅 Cada febrero, las <a href="/blog/bodas-isabel-segura-teruel-2027.html">Bodas de Isabel de Segura</a> recrean la leyenda en las calles de Teruel.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Teruel</h2></div>
