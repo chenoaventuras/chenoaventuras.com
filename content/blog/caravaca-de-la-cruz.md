@@ -64,7 +64,7 @@ Te cuento qué ver y cuándo ir 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Caravaca</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>noroeste de la Región de Murcia</strong>, a una hora de la capital.</p></div>
-<div class="guide__tip"><h3>🐎 Las fiestas</h3><p>Del <strong>1 al 5 de mayo</strong>, con la carrera de los <strong>Caballos del Vino</strong> el día 2. Si puedes, ven esos días.</p></div>
+<div class="guide__tip"><h3>🐎 Las fiestas</h3><p>Del <strong>1 al 5 de mayo</strong>, con la carrera de los <strong>Caballos del Vino</strong> el día 2. En 2027 cae en domingo: <a href="/blog/caballos-del-vino-2027.html">horarios y dónde verlos</a>.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un día para el castillo, la basílica, el casco y las Fuentes del Marqués.</p></div>
 </div>
 
