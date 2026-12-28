@@ -92,6 +92,8 @@ Una **ría enorme** con las Islas Cíes en el horizonte, un casco viejo de piedr
 
 <p><strong>En Navidad:</strong> Vigo se llena con unos 12 millones de luces y un árbol gigante en Porta do Sol. Fechas, horarios y qué ver en mi post de las <a href="/blog/luces-navidad-vigo.html">luces de Navidad de Vigo 2026</a>.</p>
 
+<p>⛪ A media hora en coche tienes <a href="/blog/tui-que-ver.html">Tui</a>, su catedral fortaleza y el puente para cruzar a Portugal andando.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Vigo en un día</h2><ul><li><b>Mañana</b>: Casco Vello, plaza de la Constitución y Concatedral.</li><li><b>Mediodía</b>: Ostras y comida en el Berbés.</li><li><b>Tarde</b>: Monte do Castro y fortaleza.</li><li><b>Atardecer</b>: Puerta del Sol y paseo por el puerto.</li><li><b>Si tienes más días</b>: Islas Cíes, Baiona y Cabo Silleiro.</li></ul></div>
 
 <!--faq-->

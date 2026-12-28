@@ -100,6 +100,8 @@ Te cuento qué ver y cómo llegar 👇
 <p>Tras la reconquista cristiana, el territorio de Valderrobres pasó a depender del <strong>arzobispado de Zaragoza</strong>, y el castillo fue residencia de los arzobispos. Alfonso II donó Valderrobres al obispo de Zaragoza en <strong>1175</strong>. En el siglo XIV se levantaron el castillo y la iglesia, y desde <strong>1390</strong> el arzobispo García Fernández de Heredia transformó la fortaleza en un palacio, que quedó a medias cuando lo asesinaron en <strong>1411</strong>. La restauración completa terminó en 2021.</p>
 <p>El <strong>puente de piedra</strong> sobre el Matarraña tiene cuatro arcos y se empezó hacia 1390, con tajamares para aguantar las crecidas, y la <strong>iglesia de Santa María la Mayor</strong> es una muestra de gótico levantino. El castillo y la iglesia están unidos por un paso elevado, y el conjunto está considerado de lo mejor del gótico de la provincia de Teruel.</p>
 <p><strong>Cómo organizar el día:</strong> aparca fuera del casco, cruza el puente, sube hasta el castillo y la iglesia y deja la tarde para pasear por las callejuelas y comer en alguna terraza junto al río.</p>
+<p>🏰 De camino, a unos 36 km, para en <a href="/blog/alcaniz-que-ver.html">Alcañiz</a>: castillo de los Calatravos, Lonja gótica y pasadizos bajo la plaza.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Valderrobres en medio día</h2><ul><li><b>Mañana</b>: Puente y casco histórico.</li><li><b>Mediodía</b>: Comida con aceite y productos del Matarraña.</li><li><b>Tarde</b>: Castillo e iglesia, con vistas.</li></ul></div>
 
 <!--faq-->

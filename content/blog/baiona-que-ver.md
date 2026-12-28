@@ -70,6 +70,8 @@ Te cuento qué ver, el paseo de Monte Boi y cómo organizarlo 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Vigo, unos 25 km por la autovía y la carretera de la costa. Aparca cerca del puerto.</p><p><strong>Consejo:</strong> en verano, llega temprano para aparcar.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Baiona" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>⛪ A unos 27 km, en la frontera con Portugal, está <a href="/blog/tui-que-ver.html">Tui</a>, con una catedral que parece un castillo y un puente que se cruza andando.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Baiona en medio día</h2><ul><li><b>Mañana</b>: Casco antiguo, Iglesia de Santa María y puerto.</li><li><b>Mediodía</b>: Comida de pescado y marisco en el puerto.</li><li><b>Tarde</b>: Paseo de Monte Boi y fortaleza.</li><li><b>Atardecer</b>: Cabo Silleiro o la Virgen de la Roca.</li><li><b>Si tienes más días</b>: Cíes y Monasterio de Oia.</li></ul></div>
 
 <!--faq-->

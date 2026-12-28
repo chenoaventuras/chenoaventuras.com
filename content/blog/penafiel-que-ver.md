@@ -105,6 +105,8 @@ Si te gustan los castillos, el vino o el buen lechazo, Peñafiel es una escapada
 <li><strong>Lerma</strong>, la villa ducal de Burgos: <a href="/blog/lerma-que-ver.html">qué ver en Lerma</a>.</li>
 </ul>
 
+<p>🍷 A unos 42 km puedes bajar a las <a href="/blog/aranda-de-duero-que-ver.html">bodegas subterráneas de Aranda de Duero</a>: más de siete kilómetros de galerías medievales bajo la ciudad.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Saca la entrada con cata</b>: por tres euros más, terminas la visita probando vinos.</li><li><b>Haz la foto desde abajo</b>: desde la carretera de entrada al pueblo ves el castillo-barco entero.</li><li><b>No vayas un lunes</b>: castillo y museo cierran.</li><li><b>Reserva bodega y asador</b>: los fines de semana se llenan.</li><li><b>Ve en otoño</b>: la vendimia y los viñedos rojizos hacen el paisaje mucho más bonito.</li></ul></div>
 
 <p>📍 <strong>Cerca:</strong> a unos 57 km está Palencia. Te cuento todo lo que ver en mi <a href="/blog/palencia-que-ver.html">guía de Palencia</a>.</p>

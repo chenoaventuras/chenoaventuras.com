@@ -82,6 +82,8 @@ Te cuento qué ver, la historia de la ciudad, sus leyendas y cómo combinarla co
 
 <p>En la provincia te esperan <a href="/blog/ubeda-baeza-que-ver.html">Úbeda y Baeza</a>, la <a href="/blog/sierra-de-cazorla.html">Sierra de Cazorla</a> la <a href="/blog/ruta-rio-borosa.html">ruta del río Borosa</a> y <a href="/blog/segura-de-la-sierra.html">Segura de la Sierra</a>, con el castillo más alto de la provincia.</p>
 
+<p>🏰 A unos 40 minutos en coche tienes <a href="/blog/banos-de-la-encina-que-ver.html">Baños de la Encina</a>, uno de los pueblos más bonitos de España, con un castillo de quince torres.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Atardecer en la cruz</b> del castillo.</li><li><b>Ve un viernes</b> si quieres ver el Santo Rostro.</li><li><b>No te pierdas los baños árabes</b>.</li><li><b>Tapea</b> por el centro: la tapa va con la bebida.</li><li><b>Compra aceite</b> en una almazara o tienda especializada.</li></ul></div>
 
 <p>📅 A unos 55 km, la <a href="/blog/semana-santa-ubeda-2027.html">Semana Santa de Úbeda 2027</a>.</p>
