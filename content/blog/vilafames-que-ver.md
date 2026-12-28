@@ -15,6 +15,8 @@ wide: true
 actividades:
   - t: "Free tour por Vilafamés"
     u: "https://www.civitatis.com/es/villafames/free-tour-villafames/"
+  - t: "Excursión a Vilafamés desde Castellón"
+    u: "https://www.civitatis.com/es/castellon-de-la-plana/excursion-villafames/"
   - t: "Excursión a Peñíscola desde Benicàssim"
     u: "https://www.civitatis.com/es/benicassim/excursion-peniscola/"
   - t: "Excursión a Morella desde Benicàssim"

@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/deltebre/tour-delta-ebro/"
   - t: "Avistamiento de flamencos en el Delta del Ebro al atardecer"
     u: "https://www.civitatis.com/es/poblenou-del-delta/avistamiento-flamencos-delta-ebro-atardecer/"
+  - t: "Excursión al Delta del Ebro desde Castellón, con catamarán"
+    u: "https://www.civitatis.com/es/castellon-de-la-plana/excursion-delta-ebro-paseo-catamaran/"
   - t: "Free tour por Tarragona"
     u: "https://www.civitatis.com/es/tarragona/free-tour-tarragona/"
   - t: "Visita guiada por la Tarragona romana"
