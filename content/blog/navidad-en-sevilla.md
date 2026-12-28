@@ -42,7 +42,7 @@ faq:
   - q: "¿A qué hora se encienden las luces de Navidad en Sevilla?"
     a: "Todos los días de 18:30 a 01:00. En Nochevieja se quedan encendidas hasta las 08:00 del 1 de enero."
   - q: "¿A qué hora es el mapping de la plaza de San Francisco?"
-    a: "Hay seis pases diarios de unos 15 minutos entre las 18:30 y las 22:15, del 27 de noviembre al 5 de enero. En 2026 cuenta la historia de la Casa Consistorial. Es gratis."
+    a: "Los seis pases empiezan a las 18:30, 19:15, 20:00, 20:40, 21:30 y 22:15, todos los días. Cada uno dura unos 15 minutos y es gratis. El Ayuntamiento anunció el mapping hasta el 5 de enero, pero su plan de movilidad lo recoge hasta el 3: si vas el 4 o el 5, confírmalo antes."
   - q: "¿Dónde está el belén gigante de Sevilla?"
     a: "En la Avenida de Roma, a los pies del Palacio de San Telmo: 15 figuras luminosas de entre 4 y 9 metros de altura, siete de ellas nuevas en 2026."
   - q: "¿Cuándo es la Feria del Belén de Sevilla 2026?"
@@ -60,13 +60,15 @@ relacionados:
   - navidad-en-huelva
   - navidad-en-cadiz
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 Más de **9 millones de luces LED** en 316 calles, un espectáculo de luz sobre el Ayuntamiento y un belén de figuras de hasta **9 metros** junto al Palacio de San Telmo. **Sevilla** enciende la Navidad el **27 de noviembre**.
 
 Te cuento las fechas oficiales de 2026, los horarios y qué no perderte 👇
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 16:00</strong>.</div>
+
+<div class="article__callout">🎆 <strong>Horario del mapping de Sevilla (plaza de San Francisco):</strong> pases a las <strong>18:30, 19:15, 20:00, 20:40, 21:30 y 22:15</strong>, todos los días. Duran unos 15 minutos y son gratis. Anunciado hasta el 5 de enero, aunque el plan de movilidad municipal lo recoge hasta el 3: si vas el 4 o el 5, confírmalo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Luces desde el 27 nov</span></div><div><b>🎆</b><span>Mapping en San Francisco</span></div><div><b>⭐</b><span>Belén gigante</span></div><div><b>🎄</b><span>Feria del Belén</span></div><div><b>⛸️</b><span>Pista de hielo</span></div></div>

@@ -27,13 +27,17 @@ faq:
   - q: "¿El Condado de Treviño es de Álava o de Burgos?"
     a: "Es de Burgos (Castilla y León), aunque está totalmente rodeado por Álava (País Vasco)."
   - q: "¿Por qué Treviño pertenece a Burgos?"
-    a: "Por razones históricas: perteneció a Castilla desde la Edad Media y se respetó al crear las provincias en 1833."
+    a: "Porque pasó a Castilla hacia el año 1200 y dependía directamente del rey, no de los fueros de Álava. Cuando se crearon las provincias en 1833 se respetó esa historia."
   - q: "¿Por qué se llama Condado de Treviño?"
     a: "Porque en 1453 el rey Juan II de Castilla dio a Diego Gómez Manrique el título de conde de Treviño. Según las fuentes consultadas, las villas de Treviño y La Puebla de Arganzón son de origen medieval y pertenecen a Castilla desde alrededor del año 1200."
   - q: "¿Dónde está el Condado de Treviño en el mapa?"
     a: "En el sur de Álava, justo debajo de Vitoria-Gasteiz. En el mapa se ve como una isla de Burgos rodeada por territorio alavés."
   - q: "¿Qué municipios forman el enclave de Treviño?"
     a: "El Condado de Treviño y La Puebla de Arganzón."
+  - q: "¿Cuántos pueblos tiene el Condado de Treviño?"
+    a: "Unos 50 pueblos y aldeas, casi todos muy pequeños, con unos 1.500 habitantes en total. La capital es Treviño. La Puebla de Arganzón es un municipio aparte dentro del mismo enclave."
+  - q: "¿Va a pasar Treviño a Álava?"
+    a: "De momento no. El 21 de diciembre de 2026 el Consejo de Ministros no autorizó la consulta que habían pedido los dos ayuntamientos. Cambiar de provincia exige una ley orgánica y el procedimiento del Estatuto de Castilla y León."
   - q: "¿A qué distancia está Treviño de Vitoria?"
     a: "A unos 15 km, unos 20 minutos en coche."
   - q: "¿Cómo llegar al Condado de Treviño?"
@@ -54,7 +58,7 @@ comer:
     o: 710
     t: "Bar restaurante"
     d: "C. Mayor, 30"
-updated: 2026-12-15
+updated: 2026-12-28
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
@@ -64,6 +68,8 @@ Si miras un **mapa** de Álava verás un agujero en medio: no es Álava, es **Bu
 Te cuento por qué pasa esto y qué ver allí 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el Condado de Treviño pertenece a la <strong>provincia de Burgos</strong> (Castilla y León), aunque está <strong>totalmente rodeado por Álava</strong> (País Vasco). Son dos municipios (Condado de Treviño y La Puebla de Arganzón) y está a unos <strong>15 km de Vitoria-Gasteiz</strong>; desde la ciudad de Burgos hay más de 100 km.</div>
+
+<figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/condado-de-trevino/mapa.webp" alt="Mapa de Álava con el Condado de Treviño y La Puebla de Arganzón, dos municipios de Burgos, rodeados por la provincia" width="1200" height="960" decoding="async" style="width:100%;height:auto;border-radius:14px" /><figcaption style="font-size:.85rem;margin-top:.4rem">En amarillo y naranja, los dos municipios de Burgos dentro de Álava. Mapa propio con límites de © colaboradores de OpenStreetMap.</figcaption></figure>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Plan cercano para reservar:</strong> Free tour por Vitoria. <a class="btn" href="https://www.civitatis.com/es/vitoria/free-tour-vitoria/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
@@ -78,14 +84,19 @@ Te cuento por qué pasa esto y qué ver allí 👇
 </div>
 
 <div class="guide__head"><span class="eyebrow">La curiosidad</span><h2>¿Por qué Treviño es de Burgos?</h2></div>
-<p>En la Edad Media Treviño pasó a manos de los reyes de <strong>Castilla</strong>, y después fue un condado de la familia Manrique. Cuando en 1833 se dibujaron las provincias actuales, se respetó su pertenencia histórica a <strong>Burgos</strong>, aunque geográficamente estaba dentro de Álava.</p><p>Las fechas, según las fuentes que he consultado:</p>
+<p><strong>En corto:</strong> Treviño es de Burgos porque hacia <strong>1200</strong> pasó a Castilla y dependía directamente del rey, no de los fueros de Álava. En <strong>1833</strong>, al dibujar las provincias actuales, pesó esa historia más que el mapa y se quedó en Burgos.</p><p>Las fechas, según las fuentes que he consultado:</p>
 <ul>
 <li><strong>Siglo XII-XIII:</strong> Treviño y La Puebla de Arganzón nacen como villas medievales. Hay discrepancia sobre la fecha exacta (algunas fuentes hablan de mediados del siglo XII y otras sitúan el dominio castellano de Alfonso VIII hacia <strong>1200</strong>).</li>
 <li><strong>1254:</strong> Alfonso X concede el <strong>Fuero de Treviño</strong>.</li>
 <li><strong>1453:</strong> el rey Juan II de Castilla da a <strong>Diego Gómez Manrique</strong> el título de <strong>conde de Treviño</strong>, de ahí el nombre de «Condado».</li>
 <li><strong>1833:</strong> en la división provincial de Javier de Burgos primó el criterio histórico sobre el geográfico, y Treviño quedó dentro de la provincia de Burgos.</li>
 </ul>
-<p>Desde entonces, los vecinos han pedido en varias ocasiones pasar a Álava, porque hacen casi toda su vida en <strong>Vitoria</strong>: trabajo, compras, médicos. Pero el cambio de provincia nunca se ha aprobado, y el enclave sigue ahí.</p><div class="guide__legend"><h3>🏚️ El pueblo maldito de Ochate</h3><p>Dentro del Condado está <strong>Ochate</strong>, un pueblo abandonado famoso por sus leyendas de ovnis y maldiciones. Te lo cuento en <a href="/blog/ochate-pueblo-maldito.html">este post</a>.</p></div>
+<p>Desde entonces se ha pedido varias veces el paso a Álava, porque mucha gente hace su vida en <strong>Vitoria</strong>. Nunca se ha aprobado, y el enclave sigue ahí.</p>
+<h3>Qué ha pasado en diciembre de 2026</h3>
+<p>Treviño ha vuelto a las noticias. En <strong>octubre de 2026</strong>, los dos ayuntamientos pidieron permiso para hacer una <strong>consulta a los vecinos</strong> sobre su integración en Álava. El <strong>21 de diciembre</strong>, el Consejo de Ministros <strong>no la autorizó</strong>: dice que los límites entre provincias y comunidades no son competencia de un ayuntamiento y que el Estatuto de Castilla y León ya tiene un procedimiento para los enclaves. La Mesa por la Integración ha anunciado que llevará a los plenos esa otra vía. Así que, a día de hoy, <strong>Treviño sigue siendo de Burgos</strong>.</p>
+<h2>Cuántos pueblos tiene el Condado de Treviño</h2>
+<p>El municipio reúne <strong>unos 50 pueblos y aldeas</strong>, casi todos muy pequeños, y unos <strong>1.500 habitantes</strong>. La capital es <strong>Treviño</strong>. Otros pueblos son Añastro, Albaina, Laño, Pariza, Sáseta, Cucho, Doroño, Argote, Pangua, Busto de Treviño y San Vicentejo. <strong>La Puebla de Arganzón</strong> es un municipio aparte. Todo el enclave mide unos <strong>29 km de este a oeste</strong> y 11 de norte a sur.</p>
+<div class="guide__legend"><h3>🏚️ El pueblo maldito de Ochate</h3><p>Dentro del Condado está <strong>Ochate</strong>, un pueblo abandonado famoso por sus leyendas de ovnis y maldiciones. Te lo cuento en <a href="/blog/ochate-pueblo-maldito.html">este post</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Mapa</span><h2>Dónde está el Condado de Treviño en el mapa</h2></div>
 <p>En el mapa de Álava, el enclave se ve como una <strong>isla en el sur de la provincia</strong>, a unos 15 km al sur de <strong>Vitoria-Gasteiz</strong>. Lo forman dos municipios de Burgos: el <strong>Condado de Treviño</strong>, el más grande, y <strong>La Puebla de Arganzón</strong>, al oeste, junto a la autovía A-1. Fuera del enclave, todo lo que lo rodea es Álava.</p>
@@ -122,4 +133,4 @@ Te cuento por qué pasa esto y qué ver allí 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026.  Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Otxate_-_Campanario_02.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AErmita_de_San_Vicentejo.JPG" target="_blank" rel="noopener">Eltitomac</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_Pueblo_01.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_Pueblo_02.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_-_Palacio_de_los_Condes_de_Trevi%C3%B1o_%28Ayuntamiento_del_Condado_de_Trevi%C3%B1o%29_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_-_Cerro_de_Trevi%C3%B1o_01.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACampo_de_colza_en_Trevi%C3%B1o_3.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026 y actualizada el 28 de diciembre con la decisión del Consejo de Ministros.  Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Otxate_-_Campanario_02.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AErmita_de_San_Vicentejo.JPG" target="_blank" rel="noopener">Eltitomac</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_Pueblo_01.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_Pueblo_02.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_-_Palacio_de_los_Condes_de_Trevi%C3%B1o_%28Ayuntamiento_del_Condado_de_Trevi%C3%B1o%29_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrevi%C3%B1o_-_Cerro_de_Trevi%C3%B1o_01.jpg" target="_blank" rel="noopener">Basotxerri</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACampo_de_colza_en_Trevi%C3%B1o_3.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0).</p>
