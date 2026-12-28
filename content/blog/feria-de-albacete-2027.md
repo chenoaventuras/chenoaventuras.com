@@ -75,6 +75,8 @@ Se celebra cada año <strong>del 7 al 17 de septiembre</strong>; en 2027 el 7 ca
 
 <p>Si te gustan las ferias, mira la <a href="/blog/feria-de-malaga-2027.html">Feria de Málaga 2027</a> y las <a href="/blog/fiestas-san-mateo-logrono-2027.html">Fiestas de San Mateo de Logroño 2027</a>.</p>
 
+<p>📅 En marzo, a unos 70 km, la <a href="/blog/semana-santa-hellin-2027.html">Semana Santa de Hellín 2027</a>, con sus tamboradas.</p>
+
 <!--actividades-->
 
 <!--faq-->

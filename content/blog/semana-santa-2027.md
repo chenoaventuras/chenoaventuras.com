@@ -92,6 +92,8 @@ En 2027 la Semana Santa cae pronto: del **21 al 28 de marzo**. Aquí tienes las 
 
 <p>Y la <a href="/blog/semana-santa-salamanca-2027.html">Semana Santa de Salamanca 2027</a> pasa por la Plaza Mayor.</p>
 
+<p>Y en Albacete, la <a href="/blog/semana-santa-hellin-2027.html">Semana Santa de Hellín 2027</a>, la Ciudad del Tambor.</p>
+
 <p>Y en Alicante, la <a href="/blog/semana-santa-orihuela-2027.html">Semana Santa de Orihuela 2027</a>, con los Armaos y la Diablesa.</p>
 
 <p>Y en Asturias, la <a href="/blog/semana-santa-oviedo-2027.html">Semana Santa de Oviedo 2027</a>, con la tradición del bollo.</p>
