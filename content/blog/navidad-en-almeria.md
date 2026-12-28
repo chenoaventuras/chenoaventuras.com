@@ -62,7 +62,7 @@ Te dejo lo más importante, con horarios, y qué ver en el centro de Almería �
 
 <div class="article__callout">💡 <strong>Novedades de 2026:</strong> el <strong>universo de estrellas fugaces del Paseo de Almería</strong> (pases a las 18:00, 19:00, 20:00 y 21:00), el <strong>Christmas Food Market</strong> del Parque Nicolás Salmerón y <strong>AlmeriPark</strong> en el Puerto (4 de diciembre-6 de enero).</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 19:00, desde la avenida de Pablo Iglesias</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>⭐</b><span>Estrellas en el Paseo</span></div><div><b>🛍️</b><span>Mercado de 70 casetas</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🎡</b><span>AlmeriPark en el Puerto</span></div><div><b>🍅</b><span>12 Tomates de la Suerte</span></div></div>

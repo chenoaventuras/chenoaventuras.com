@@ -66,7 +66,7 @@ Te cuento qué hay, dónde está cada cosa y cómo combinarlo con lo mejor de la
 
 <div class="article__callout">💡 <strong>La gran novedad de 2026:</strong> la <strong>Praza do Nadal de María Pita</strong>, un espacio temático con <strong>árbol gigante, Casa de Papá Noel, Palco da Música, tren polar, carrusel y zona gastronómica</strong>. El programa completo está en <a href="https://www.coruna.gal/nadal" target="_blank" rel="noopener">coruna.gal/nadal</a>.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>que este año sale de Xuxán</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>Praza do Nadal</span></div><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>🚂</b><span>Tren polar y carrusel</span></div><div><b>🎅</b><span>Casa de Papá Noel</span></div><div><b>🧺</b><span>Feira Artesá</span></div><div><b>🎪</b><span>OVO, Cirque du Soleil</span></div></div>

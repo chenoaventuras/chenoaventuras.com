@@ -65,7 +65,7 @@ Te cuento qué hay, cuánto cuesta cada cosa y los descuentos 👇
 
 <div class="article__callout">🎄 <strong>Del 3 de diciembre al 10 de enero</strong> en el Recinto Ferial de Getafe. Entrar y ver el belén es gratis; las atracciones cuestan entre 3 y 12 €. Abre todos los días: entre semana desde las 16:45 (viernes desde las 16:00) y en vacaciones desde las 10:45, hasta las 21:30-23:00. Reserva la pista y la Casa de Papá Noel en <a href="https://www.getavoli.com/" target="_blank" rel="noopener">getavoli.com</a>.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 18:00, desde la avenida Juan de Borbón</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧸</b><span>Belén Playmobil 12 m</span></div><div><b>⛸️</b><span>Hielo natural</span></div><div><b>🎅</b><span>Casa de Papá Noel</span></div><div><b>🎮</b><span>Carpa Arcade</span></div><div><b>🆓</b><span>Entrada gratis</span></div><div><b>🍫</b><span>Casa del chocolate</span></div></div>
