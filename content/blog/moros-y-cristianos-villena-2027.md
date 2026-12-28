@@ -46,7 +46,7 @@ faq:
   - q: "¿Qué son las Embajadas?"
     a: "Representaciones en el castillo de la Atalaya: una embajada del bando moro al cristiano el día 6 y otra del cristiano al moro el día 8."
 ---
-**Villena**, en el interior de Alicante, celebra cada septiembre unos de los **Moros y Cristianos** más participativos, según Wikipedia. Son seis días de desfiles, música y pólvora, y la ciudad entera se vuelve a vestir de comparsas.
+**Villena**, en el interior de Alicante, celebra cada septiembre unos Moros y Cristianos que Wikipedia describe como los más participativos del mundo. Son seis días de desfiles, música y pólvora, y la ciudad entera se vuelve a vestir de comparsas.
 
 En **2027** la fiesta va del **4 al 9 de septiembre**. Te cuento qué ver 👇
 
