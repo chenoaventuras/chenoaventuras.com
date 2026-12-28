@@ -1,7 +1,7 @@
 ---
 title: 'Monasterio de El Escorial: precio, horario, cuándo es gratis y qué ver'
 seoTitle: 'Monasterio de El Escorial: tarifas, horario y cuándo es gratis'
-seoDescription: 'Real Monasterio de El Escorial: precio (15 € en 2027), horario de invierno, entrada gratis miércoles y domingos por la tarde, qué ver (Biblioteca, Panteones, Basílica) y cómo llegar desde Madrid.'
+seoDescription: 'Monasterio de El Escorial: entrada 15 € en 2027 (reducida 8 €), horario de martes a domingo, gratis miércoles y domingos por la tarde, quién no paga nunca y cómo llegar.'
 date: 2026-11-22T23:30:00.000Z
 lugar: 'Monasterio de El Escorial'
 lat: 40.5890
@@ -32,10 +32,16 @@ faq:
     a: "Desde el 1 de enero de 2027, 15 € la tarifa básica y 8 € la reducida, con los Museos de Arquitectura y Pintura incluidos. Hasta el 31 de diciembre de 2026 cuesta 14 € y 7 €. La guía son 8 € más y la audioguía, 5 €."
   - q: "¿Cuándo es gratis el Monasterio de El Escorial?"
     a: "De octubre a marzo, los miércoles y domingos de 15:00 a 18:00, según Patrimonio Nacional, para ciudadanos de la UE, de países iberoamericanos y residentes que enseñen un documento válido; estas entradas solo se sacan en taquilla. Además, hasta el 31 de diciembre de 2026 la visita solo a los Museos de Pintura y Arquitectura es gratuita (entrada en taquilla); en 2027 costará 8 € (4 € la reducida)."
+  - q: "¿Quién entra gratis siempre en El Escorial?"
+    a: "Los menores de 5 años, las familias numerosas, las personas en paro, los docentes en activo y las personas con una discapacidad del 33 % o más. Hay que enseñar el documento en taquilla. No vale para las Casitas del Príncipe y del Infante."
+  - q: "¿Quién paga entrada reducida en El Escorial?"
+    a: "De 5 a 16 años, mayores de 65, estudiantes hasta los 25 años y titulares de carné joven. En 2027 cuesta 8 €."
+  - q: "¿Cuánto se tarda en ver El Escorial?"
+    a: "Entre dos y tres horas. En las tardes gratis el último acceso de invierno es a las 16:45, así que entra a las 15:00 si quieres verlo entero."
   - q: "¿Cuándo sube el precio de El Escorial?"
     a: "El 1 de enero de 2027. Patrimonio Nacional avisa de que las entradas compradas antes mantienen el precio del momento de la compra, aunque la visita sea después."
   - q: "¿Qué horario tiene El Escorial?"
-    a: "De octubre a marzo, de martes a domingo de 10:00 a 18:00; las taquillas y el acceso cierran a las 16:45. Cierra todos los lunes del año y, en Navidad, los días 24, 25 y 31 de diciembre y el 1 y el 6 de enero."
+    a: "De octubre a marzo, de martes a domingo de 10:00 a 18:00, con último acceso a las 16:45. De abril a septiembre suele abrir hasta las 19:00. Cierra todos los lunes del año y, en Navidad, los días 24, 25 y 31 de diciembre y el 1 y el 6 de enero."
   - q: "¿Qué se ve en El Escorial?"
     a: "La Biblioteca, los Panteones, el claustro principal y el Patio de los Evangelistas, la Basílica, las Salas Capitulares, el Palacio de los Austrias, el Palacio de los Borbones, la Sala de Batallas y los Museos de Pintura y Arquitectura."
   - q: "¿Cómo ir a El Escorial desde Madrid?"
@@ -66,6 +72,17 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Cuenta con <strong>2-3 horas</strong> para verlo con calma: es enorme.</p></div>
 </div>
 
+<div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario del Monasterio de El Escorial</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Qué</th><th>Octubre a marzo</th><th>Abril a septiembre</th></tr></thead><tbody><tr><td><b>Monasterio</b><br><small>Cierra los lunes</small></td><td>10:00-18:00<br><small>Último acceso, 16:45</small></td><td>10:00-19:00<br><small>Último acceso, 17:45</small></td></tr><tr><td><b>Tardes gratis</b><br><small>Miércoles y domingos</small></td><td>15:00-18:00</td><td>15:00-19:00</td></tr><tr><td><b>Casita del Príncipe</b><br><small>Solo con guía</small></td><td>Sábados y festivos, 10:00-15:00</td><td>Viernes, sábados y festivos, 12:00-19:00</td></tr><tr><td><b>Casita del Infante</b><br><small>Solo con guía</small></td><td>Domingos y festivos, 10:00-15:00</td><td>Jueves, domingos y festivos, 12:00-19:00</td></tr></tbody></table></div>
+<p>El horario de verano del monasterio es el que ha tenido otros años: confírmalo <a href="https://www.patrimonionacional.es/visita/real-monasterio-de-san-lorenzo-de-el-escorial" target="_blank" rel="noopener">en la web oficial</a> a partir de abril. Las tardes gratis son para ciudadanos de la UE e Iberoamérica y residentes.</p>
+
+<div class="guide__head"><span class="eyebrow">Quién paga menos</span><h2>Entrada reducida y gratis: ¿te toca?</h2></div>
+<div class="guide__tips guide__tips--2"><div class="guide__tip"><h3>🎫 Pagan reducida</h3><p>De <strong>5 a 16 años</strong>, mayores de <strong>65</strong>, estudiantes hasta los <strong>25</strong> y quienes tengan <strong>carné joven</strong>.</p></div><div class="guide__tip"><h3>🆓 Entran gratis todo el año</h3><p>Menores de <strong>5 años</strong>, <strong>familias numerosas</strong>, personas en <strong>paro</strong>, docentes en activo y personas con <strong>discapacidad del 33 %</strong> o más (y su acompañante, si lo necesitan).</p></div></div>
+<p>En todos los casos hay que enseñar el <strong>documento oficial en taquilla</strong>. Además, la entrada es gratis para todo el mundo el <strong>12 de octubre</strong> y el <strong>18 de mayo</strong>, si no cae en día de cierre. Las dos Casitas no entran en la gratuidad. Condiciones oficiales: <a href="https://www.patrimonionacional.es/tarifa-reducida" target="_blank" rel="noopener">reducida</a> y <a href="https://www.patrimonionacional.es/tarifa-gratuita" target="_blank" rel="noopener">gratuita</a>.</p>
+
+<div class="guide__head"><span class="eyebrow">Elige bien</span><h2>¿Qué entrada me conviene?</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Si quieres…</th><th>Tu opción</th></tr></thead><tbody><tr><td><b>Ir a tu aire</b></td><td>Entrada básica: 15 €. Entras por el <strong>Patio de Reyes</strong>, en la fachada oeste</td></tr><tr><td><b>Que te lo expliquen al oído</b></td><td>Básica más audioguía: 20 €</td></tr><tr><td><b>Enterarte de verdad</b></td><td><a href="https://www.civitatis.com/es/el-escorial/tour-el-escorial-completo/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada de 2 horas</a> con la entrada incluida. Se cancela gratis hasta 48 horas antes</td></tr><tr><td><b>Ir con niños</b></td><td><a href="https://www.civitatis.com/es/el-escorial/free-tour-teatralizado-ana-austria/?aid=110968" target="_blank" rel="noopener sponsored">Free tour teatralizado</a>: la reina Ana de Austria te enseña los jardines y el exterior</td></tr><tr><td><b>Gastar lo mínimo</b></td><td>Miércoles o domingo por la tarde, gratis. Llega antes de las 15:00: solo se saca en taquilla</td></tr><tr><td><b>Conocer también el pueblo</b></td><td><a href="https://www.civitatis.com/es/el-escorial/visita-guiada-san-lorenzo-escorial/?aid=110968" target="_blank" rel="noopener sponsored">Paseo guiado por San Lorenzo</a>, de hora y media</td></tr></tbody></table></div>
+
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en el Monasterio de El Escorial</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monasterio-de-el-escorial/biblioteca.webp" alt="Salón principal de la Biblioteca de El Escorial con su bóveda pintada" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La Biblioteca</h3><p>Para muchos, lo mejor de la visita: una sala larguísima con estanterías de madera y la <strong>bóveda pintada</strong> con las artes liberales.</p></div></li>
@@ -83,8 +100,8 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a El Escorial desde Madrid</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🚌 En autobús</h3><p>Líneas <strong>661 y 664</strong> desde el intercambiador de <strong>Moncloa</strong>.</p></div>
-<div class="guide__tip"><h3>🚆 En tren</h3><p><strong>Cercanías C-8</strong> hasta El Escorial. O, como plan especial, la excursión en el tren de Felipe II.</p></div>
+<div class="guide__tip"><h3>🚌 En autobús</h3><p>Líneas <strong>661 y 664</strong> desde el intercambiador de <strong>Moncloa</strong>, unos 55 minutos. Es lo más cómodo: te deja en el pueblo, a 10 minutos a pie.</p></div>
+<div class="guide__tip"><h3>🚆 En tren</h3><p><strong>Cercanías C-8</strong> hasta El Escorial. La estación está abajo, en el otro pueblo: quedan unos 15-20 minutos andando, en subida. O, como plan especial, la excursión en el tren de Felipe II.</p></div>
 <div class="guide__tip"><h3>🚗 En coche</h3><p>A-6 hasta la <strong>salida 29</strong> y la M-505; o por la AP-6 hasta la salida 47 y la M-600.</p></div>
 <div class="guide__tip"><h3>🎟️ Entradas</h3><p>Hay que llevarla comprada: online o en la taquilla (frente a la fachada norte).</p></div>
 </div>
