@@ -110,6 +110,8 @@ Las Fraguas está junto a la **A-67**, la autovía Santander-Palencia. Desde **S
 - **Reinosa**, con su curiosa [máquina de leche](/blog/maquina-leche-reinosa-cantabria.html) y el nacimiento del Ebro, a media hora por la A-67.
 - **[Santillana del Mar](/blog/santillana-del-mar-que-ver.html)** y **[Comillas](/blog/comillas-que-ver.html)**, en la costa, a menos de una hora.
 
+<p>🔔 A pocos kilómetros, el primer domingo de enero sale <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>, con sus zarramacos y su oso.</p>
+
 <!--faq-->
 
 ¿Conocías el Partenón cántabro? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más rincones sorprendentes de España, y échale un vistazo al resto del blog.

@@ -98,6 +98,8 @@ Aquí tienes las **fechas del Carnaval 2027** de los siete que más merecen el v
 
 <div class="guide__legend"><h3>🎭 ¿Cuál elegir?</h3><p><strong>Para reír:</strong> Cádiz. <strong>Para bailar toda la noche:</strong> Tenerife o Las Palmas. <strong>Para algo único:</strong> Los Indianos. <strong>Para una fiesta tradicional en un pueblo con historia:</strong> Ciudad Rodrigo. Y si puedes encadenar dos, en 2027 se puede: Cádiz o Las Palmas a principios de febrero y Tenerife a final de mes.</p></div>
 
+<p>🔔 Y en Cantabria, el 3 de enero, <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>, una mascarada de invierno con zarramacos y un oso.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Antes de reservar</h2><ul><li><b>Reserva el alojamiento ya</b>: en Cádiz y Santa Cruz los hoteles vuelan meses antes.</li><li><b>Mira la web oficial</b> de cada carnaval en enero: es cuando salen los programas con horarios.</li><li><b>Lleva disfraz</b>, aunque sea sencillo: en todos estos carnavales el que va sin disfraz es el raro.</li><li><b>Duerme fuera si hace falta</b>: San Fernando o El Puerto para Cádiz, La Laguna para Tenerife.</li></ul></div>
 
 <p>🎭 Más fiestas de invierno: <a href="/blog/jarramplas-piornal-2027.html">el Jarramplas de Piornal</a> (19 y 20 de enero) y <a href="/blog/calcotada-valls-2027.html">la Calçotada de Valls</a> (31 de enero).</p>

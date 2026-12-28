@@ -99,6 +99,8 @@ Cantabria tiene **mar y montaña a menos de una hora**: la elegante Santander, l
 <div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Madrid, Santander está a unas 4 horas por autovía (aprox.); desde Bilbao, a poco más de una hora.</p><p><strong>En avión o tren:</strong> hay aeropuerto en Santander y tren desde Madrid; para recorrer Cantabria necesitas coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Santander" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🔔 ¿Vienes a principios de enero? Guarda la mañana del 3 para <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cantabria en 5 días</h2><ul><li><b>Día 1</b>: Santander, Palacio de la Magdalena y Costa Quebrada al atardecer.</li><li><b>Día 2</b>: Parque de Cabárceno y Liérganes.</li><li><b>Día 3</b>: Santillana del Mar, Altamira y Comillas.</li><li><b>Día 4</b>: San Vicente de la Barquera, El Soplao y el bosque de secuoyas.</li><li><b>Día 5</b>: La Hermida, Potes, Santo Toribio y Fuente Dé.</li></ul></div>
 
 <!--faq-->

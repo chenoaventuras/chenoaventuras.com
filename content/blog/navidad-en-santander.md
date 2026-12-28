@@ -70,6 +70,8 @@ Te cuento lo que ya está confirmado y lo que falta, que el Ayuntamiento aún no
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-santander/porticada.webp" alt="Árbol de Navidad en la plaza Porticada de Santander iluminada de noche" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Pista de hielo en la Porticada</h3><p class="gcard__meta"><span class="gcard__price">Hasta 9 €</span><span class="gcard__age">Hasta 6 ene · 10:00–22:00</span></p><p>La plaza Porticada tiene una pista de al menos 700 m², con patines incluidos, abierta todos los días. Muy cerca, el <strong>mercado navideño</strong> bordea los Jardines de Pereda (10:30–14:30 y 17:00–21:30).</p></div></li>
 </ol>
 
+<p>🔔 Plan para el domingo 3 de enero: <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>, a menos de una hora de Santander.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Santander</h2><ul><li><b>Mañana</b>: paseo por la península de la Magdalena y el Sardinero. Más ideas en <a href="/blog/santander-que-ver.html">qué ver en Santander</a>.</li><li><b>Mediodía</b>: mercado navideño de los Jardines de Pereda (abre hasta las 14:30).</li><li><b>Tarde</b>: pista de hielo en la Porticada y el espectáculo «Santander es Navidad» en la fachada del Ayuntamiento (normalmente a las 18:30).</li><li><b>Y si tienes un día más</b>: escapada a Santillana del Mar o a Potes, o sigue hacia <a href="/blog/navidad-en-asturias-2026.html">la Navidad de Asturias</a>.</li></ul></div>
 
 

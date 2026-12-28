@@ -89,6 +89,8 @@ Es también el sitio al que todo el mundo va a comer **cocido montañés**. Te c
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Bárcena Mayor</h2></div>
 <div class="guide__howto"><p>En <strong>coche</strong>: desde la A-67, sal en Los Corrales de Buelna o Cabezón de la Sal y sigue hacia Los Tojos. La última parte es una carretera de montaña que <strong>termina en el pueblo</strong>.</p><p>El aparcamiento está junto a la carretera CA-817, a la entrada. El casco es peatonal.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=B%C3%A1rcena%20Mayor%2C%20Cantabria" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🔔 El primer domingo de enero, en otro valle cercano, sale <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ven temprano</b>: en verano y fines de semana el aparcamiento se llena a media mañana.</li><li><b>Come cocido montañés</b>: alubia blanca, berza y compango; aquí lo sirven en cazuela de barro.</li><li><b>Baja al río</b>: las pozas del Argoza son perfectas para refrescarse en verano.</li><li><b>Combínalo</b>: con Cabezón de la Sal y el bosque de secuoyas, a unos 30 minutos.</li></ul></div>
 
 <!--faq-->

@@ -92,6 +92,8 @@ Casonas con escudos, balcones de madera llenos de flores, una colegiata románic
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Santillana del Mar</h2></div>
 <div class="guide__howto"><p>Desde <strong>Santander</strong>, por la A-67 hacia Torrelavega y la salida hacia Santillana del Mar. Hay <strong>aparcamientos de pago</strong> en la entrada del pueblo: el casco histórico es peatonal.</p><p>El <strong>Museo de Altamira</strong> está a unos 2 km, con aparcamiento gratuito. Cierra los lunes y en temporada alta conviene reservar.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Santillana%20del%20Mar%2C%20Cantabria" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🔔 Si vienes a principios de enero, no te pierdas <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve temprano o a última hora</b>: a media mañana llegan las excursiones y las calles se llenan.</li><li><b>Combínalo con Comillas</b>: está a 20 minutos y juntos hacen un día redondo.</li><li><b>Aprovecha la entrada gratis a Altamira</b>: los sábados por la tarde y los domingos no se paga.</li><li><b>Lleva calzado cómodo</b>: el empedrado es precioso pero irregular.</li></ul></div>
 
 <!--faq-->

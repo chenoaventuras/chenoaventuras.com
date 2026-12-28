@@ -140,6 +140,8 @@ Te cuento qué ver, la historia del gran incendio que cambió la ciudad, sus pla
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Mi recomendación: súbete a una de las lanchas que recorren la bahía. Ves Santander desde el agua, con el Palacio de la Magdalena, y es una forma muy distinta de conocer la ciudad.</p></div>
 
+<p>🔔 El 3 de enero, a menos de una hora, sale <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>, la mascarada más famosa de Cantabria.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Paseo marítimo completo</b>: del centro a la Magdalena y el Sardinero.</li><li><b>Rabas en el barrio pesquero</b> con una caña.</li><li><b>Atardecer en Cabo Mayor</b>.</li><li><b>Sube al Centro Botín</b>: las vistas de la bahía desde sus pasarelas son gratis.</li><li><b>Chaqueta siempre</b>: el tiempo del Cantábrico cambia rápido.</li></ul></div>
 
 <!--faq-->

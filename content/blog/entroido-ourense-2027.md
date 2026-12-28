@@ -86,6 +86,8 @@ En **2027** el Martes de Carnaval es el **9 de febrero**. Te cuento qué hay en 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y dónde dormir</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> es la mejor opción. Laza y Verín quedan a algo más de una hora de la ciudad de Ourense; Xinzo de Limia, algo menos. Los días fuertes hay cortes y poco aparcamiento: aparca a las afueras y camina.</p><p><strong>Alojamiento:</strong> reserva con mucha antelación. En los pueblos hay poca oferta; lo normal es dormir en Ourense o en Verín y desplazarse.</p></div>
 
+<p>🔔 Otra fiesta de máscaras del norte: <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>, el 3 de enero en Cantabria.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ropa vieja y gafas</b> si vas a la farrapada: acabarás manchado.</li><li><b>Mira el programa</b> de cada Concello unos días antes: los horarios cambian.</li><li><b>Haz base en Ourense</b> y aprovecha para ver <a href="/blog/ourense-que-ver.html">qué ver en Ourense</a> y las <a href="/blog/pozas-de-outariz-ourense.html">Pozas de Outariz</a>, con agua termal.</li><li><b>Añade un pueblo bonito</b>: <a href="/blog/ribadavia-que-ver.html">Ribadavia</a> o <a href="/blog/allariz-que-ver.html">Allariz</a>.</li></ul></div>
 
 <p>Para comparar, mira los <a href="/blog/carnavales-espana-2027.html">mejores carnavales de España en 2027</a> o el <a href="/blog/carnaval-de-cadiz.html">Carnaval de Cádiz</a>.</p>
