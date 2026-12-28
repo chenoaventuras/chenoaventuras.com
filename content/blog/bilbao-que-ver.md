@@ -99,6 +99,8 @@ Te cuento qué ver, cuánto cuesta el Guggenheim, dónde comer pintxos, cómo su
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>No te vayas sin rodear el Guggenheim por fuera: la araña Mamá, las esferas de Anish Kapoor y el edificio junto a la ría ya merecen la visita, aunque no entres.</p></div>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Bilbao es del 4 al 9 de febrero. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Rodea el Guggenheim</b> por fuera, sobre todo desde el puente de La Salve.</li><li><b>Atardecer en Artxanda</b>: la ciudad se ilumina a tus pies.</li><li><b>Pintxos de pie</b>: uno por bar y a por el siguiente.</li><li><b>Lleva paraguas</b>: el «sirimiri» es parte del encanto.</li><li><b>Usa el metro</b>: es rápido, limpio y precioso.</li></ul></div>
 
 <p>🏛️ <strong>Todo sobre el museo:</strong> precio, horario y qué ver gratis por fuera en <a href="/blog/museo-guggenheim-bilbao.html">Museo Guggenheim Bilbao</a>.</p>

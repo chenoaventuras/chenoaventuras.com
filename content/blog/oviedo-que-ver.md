@@ -94,6 +94,8 @@ Te cuento qué ver, el prerrománico del Naranco (Patrimonio de la Humanidad), l
 
 <p>Desde Oviedo, a una hora tienes <a href="/blog/covadonga-que-ver.html">Covadonga</a> y sus lagos, la <a href="/blog/ruta-del-cares.html">Ruta del Cares</a> y el pueblo marinero de <a href="/blog/cudillero-que-ver.html">Cudillero</a>.</p>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Antroxu de Oviedo está previsto del 9 al 13 de febrero, con el desfile el sábado 13. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube al Naranco al atardecer</b>: vistas de toda la ciudad.</li><li><b>Lunes por la mañana</b>: el Naranco es gratis (sin guía).</li><li><b>Sidra en Gascona</b>: déjate escanciar y bebe el culín de un trago.</li><li><b>Busca las estatuas</b> mientras paseas.</li><li><b>Paraguas</b>: en Asturias llueve, y por eso es tan verde.</li></ul></div>
 
 <!--te-puede-interesar-->

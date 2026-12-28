@@ -80,6 +80,8 @@ Un **puente romano** con cinco arcos, una catedral con un pórtico que recuerda 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En tren:</strong> hay AVE desde Madrid y trenes regionales desde Vigo, Santiago y Lugo. La estación queda a unos 15 minutos andando del centro.</p><p><strong>En coche:</strong> el casco histórico es peatonal en gran parte: aparca en un parking y recorre el centro andando.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Ourense" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🎭 ¿Vienes en Carnaval? El <a href="/blog/entroido-ourense-2027.html">Entroido de Xinzo, Verín y Laza</a> ya tiene fechas para 2027: en Xinzo dura del 16 de enero al 14 de febrero.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Ourense en un día</h2><ul><li><b>Mañana</b>: Puente Romano, catedral y casco antiguo.</li><li><b>Mediodía</b>: As Burgas y comida en Os Viños.</li><li><b>Tarde</b>: Praza Maior, Praza do Trigo y paseo por el río.</li><li><b>Atardecer</b>: Baño en unas termas del Miño.</li><li><b>Si tienes más días</b>: Pozas de Outariz y Cañón del Sil.</li></ul></div>
 
 <p>📍 <strong>Cerca:</strong> A unos 46 km tienes <a href="/blog/monforte-de-lemos-que-ver.html">Monforte de Lemos</a>, con su «Escorial gallego» y dos cuadros de El Greco.</p>

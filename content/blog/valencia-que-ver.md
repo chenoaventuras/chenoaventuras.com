@@ -117,6 +117,8 @@ Te cuento qué ver en Valencia, cómo organizarte, dónde comer una **paella de 
 
 <p>Si haces ruta por la Comunidad Valenciana, no te pierdas <a href="/blog/xativa-que-ver.html">Xàtiva y su castillo</a>, a una hora en tren, o <a href="/blog/peniscola-que-ver.html">Peñíscola</a> y <a href="/blog/altea-que-ver-costa-blanca.html">Altea</a> en la costa.</p>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Russafa está previsto para el sábado 13 de febrero. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Alquila una bici</b>: el Turia de punta a punta, desde el centro hasta la Ciudad de las Artes, es el mejor paseo de Valencia.</li><li><b>Ve a la Ciudad de las Artes dos veces</b>: de día para entrar y de noche para verla iluminada y reflejada en el agua.</li><li><b>Reserva la paella</b>: en los sitios buenos de El Palmar, los fines de semana se llenan.</li><li><b>Evita agosto si no vas a la playa</b>: hace mucho calor y bastante humedad. Primavera y otoño son perfectos.</li></ul></div>
 
 <p>🐳 <strong>En la Ciudad de las Artes:</strong> el <a href="/blog/oceanografic-valencia.html">Oceanogràfic</a>, con precios y horario.</p>

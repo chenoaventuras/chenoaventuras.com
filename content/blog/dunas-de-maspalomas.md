@@ -96,6 +96,8 @@ Se recorren andando, gratis, y al atardecer son espectaculares. Te cuento cómo 
 
 <p>👉 Una playa más tranquila en la misma costa: <a href="/blog/patalavaca.html">Patalavaca</a>.</p>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Maspalomas es del 2 al 14 de marzo, con la Gran Cabalgata el sábado 13. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve al amanecer o al atardecer</b>: menos calor y la mejor luz para fotos.</li><li><b>Respeta los senderos</b>: es una reserva natural y se multa salirse.</li><li><b>Cruza por la orilla</b>: de Playa del Inglés al Faro: un paseo precioso.</li><li><b>Combínalo con el Roque Nublo</b>: en el centro de la isla, a una hora en coche.</li></ul></div>
 
 <!--faq-->

@@ -95,6 +95,8 @@ Te cuento cómo es la visita, los tres itinerarios, qué aves ver, cuándo ir pa
 
 <p>👉 Y para los molinos de Don Quijote: <a href="/blog/molinos-campo-de-criptana.html">Campo de Criptana</a>.</p>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, cerca, en Herencia, el carnaval es del 30 de enero al 10 de febrero, con el Ofertorio el martes 9. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Prismáticos</b>: imprescindibles para disfrutar de las aves.</li><li><b>Ve temprano o al atardecer</b>: más aves y mejor luz.</li><li><b>Silencio en los observatorios</b>: las aves se espantan con facilidad.</li><li><b>Repelente en verano</b>: los mosquitos no perdonan.</li><li><b>Pregunta por el agua</b>: el parque cambia mucho según el año.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

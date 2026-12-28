@@ -86,6 +86,8 @@ Te cuento por qué se llama así, qué queda de la torre romana y cómo subir ha
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Torre de Hércules</h2></div>
 <div class="guide__howto"><p>Desde el centro de A Coruña puedes ir <strong>andando por el paseo marítimo</strong> (unos 30-40 minutos) o en los autobuses urbanos que paran junto al parque.</p><p>En coche hay aparcamiento en los alrededores del parque, que se llena en verano y fines de semana.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Torre%20de%20H%C3%A9rcules%2C%20A%20Coru%C3%B1a" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Entroido de A Coruña está previsto del 30 de enero al 13 de febrero. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve al atardecer</b>: el sol se pone detrás de la torre y de los Menhires.</li><li><b>Lleva chaqueta</b>: arriba sopla mucho el viento, incluso en verano.</li><li><b>Mira bien los muros por dentro</b>: las piedras de la parte romana se distinguen de las del siglo XVIII.</li></ul></div>
 
 <!--faq-->

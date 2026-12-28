@@ -91,6 +91,8 @@ Te cuento qué ver, su historia, dónde tapear y cómo combinarla con Cabo de Ga
 
 <p>Desde Almería, en menos de una hora llegas a las playas de <a href="/blog/cabo-de-gata-que-ver.html">Cabo de Gata</a> y al <a href="/blog/desierto-de-tabernas.html">desierto de Tabernas</a>, y más al norte tienes el pueblo blanco de <a href="/blog/mojacar-que-ver.html">Mojácar</a> y la <a href="/blog/geoda-de-pulpi.html">Geoda de Pulpí</a>.</p>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Almería va del 30 de enero al 21 de febrero, con la cabalgata el sábado 20. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Alcazaba temprano</b>: en verano el sol pega fuerte y hay poca sombra.</li><li><b>Reserva los refugios</b>: los grupos son pequeños y se llenan.</li><li><b>Tapea de bar en bar</b>: con cada caña, una tapa distinta.</li><li><b>Atardecer en el Cable Inglés</b>.</li><li><b>Usa Almería de base</b> para Cabo de Gata y Tabernas.</li></ul></div>
 
 <!--te-puede-interesar-->

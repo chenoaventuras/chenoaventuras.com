@@ -142,6 +142,8 @@ Te cuento qué ver, la historia del gran incendio que cambió la ciudad, sus pla
 
 <p>🔔 El 3 de enero, a menos de una hora, sale <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>, la mascarada más famosa de Cantabria.</p>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Santander es del 5 al 7 de febrero. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Paseo marítimo completo</b>: del centro a la Magdalena y el Sardinero.</li><li><b>Rabas en el barrio pesquero</b> con una caña.</li><li><b>Atardecer en Cabo Mayor</b>.</li><li><b>Sube al Centro Botín</b>: las vistas de la bahía desde sus pasarelas son gratis.</li><li><b>Chaqueta siempre</b>: el tiempo del Cantábrico cambia rápido.</li></ul></div>
 
 <!--faq-->

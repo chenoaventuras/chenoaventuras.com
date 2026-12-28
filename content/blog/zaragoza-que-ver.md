@@ -114,6 +114,8 @@ Te cuento qué ver, cuánto cuesta (y cuándo es gratis), dónde ir de tapas y c
 <li><strong>Fuendetodos</strong>, el pueblo natal de Goya, y <a href="/blog/trasmoz-pueblo-maldito.html">Trasmoz</a>, el pueblo maldito.</li>
 </ul>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Zaragoza está previsto del 4 al 7 de febrero. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube a la torre del Pilar</b>: la mejor vista del Ebro.</li><li><b>Foto desde el Puente de Piedra</b> al atardecer o de noche.</li><li><b>Aprovecha los días gratis</b> de la Aljafería.</li><li><b>Tapea en el Tubo</b> y pide ternasco.</li><li><b>Cuidado con el cierzo</b>: el viento de Zaragoza puede ser muy frío.</li></ul></div>
 
 <p>🎄 <strong>¿Vas en diciembre?</strong> Mira el horario del belén del Pilar y las fechas de luces y mercados en <a href="/blog/navidad-en-zaragoza.html">Navidad en Zaragoza 2026</a>.</p>

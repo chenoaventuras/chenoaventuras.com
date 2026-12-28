@@ -77,6 +77,8 @@ Una escultura de **500 toneladas** frente al mar, un barrio de pescadores sobre 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En tren:</strong> la estación queda a unos 15 minutos andando de Cimadevilla y de la playa de San Lorenzo.</p><p><strong>En coche:</strong> aparca en un parking cerca de la playa o del puerto y recorre la ciudad andando.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Gijón" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Antroxu de Gijón es del 5 al 9 de febrero, con el desfile el lunes 8 a las 19:00. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Gijón en un día</h2><ul><li><b>Mañana</b>: Cimadevilla: Plaza Mayor, Torre del Reloj y calles del barrio.</li><li><b>Mediodía</b>: Comida en una sidrería: cachopo o fabada.</li><li><b>Tarde</b>: Paseo por el Muro y la playa de San Lorenzo.</li><li><b>Atardecer</b>: Elogio del Horizonte, en el cerro de Santa Catalina.</li><li><b>Si tienes más tiempo</b>: Laboral Ciudad de la Cultura.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/acuario-de-gijon.html">Acuario de Gijón</a>.</p>

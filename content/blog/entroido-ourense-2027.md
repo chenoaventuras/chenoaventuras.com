@@ -1,8 +1,9 @@
 ---
 title: 'Entroido en Ourense 2027: Laza, Xinzo y Verín (fechas y qué ver)'
-seoTitle: 'Entroido de Ourense 2027: Laza, Xinzo y Verín, fechas y qué ver'
-seoDescription: 'Entroido 2027 en Ourense: Laza (peliqueiros y farrapada), Xinzo de Limia (el más largo de Europa) y Verín (cigarróns). Fechas aproximadas, qué ver y cómo llegar.'
+seoTitle: 'Entroido 2027 en Xinzo, Verín y Laza: programa y fechas'
+seoDescription: 'Entroido 2027 en Ourense: programa de Xinzo de Limia (16 enero-14 febrero, Gran Desfile el 9 a las 16:30), fechas de Verín y sus cigarróns, y la farrapada de Laza.'
 date: 2026-12-19T12:00:00.000Z
+updated: 2026-12-28
 lugar: 'Entroido de Ourense'
 provincia: 'Ourense'
 lat: 42.0586
@@ -10,8 +11,8 @@ lng: -7.4725
 evento: true
 eventoInfo:
   nombre: 'Entroido de Laza, Xinzo de Limia y Verín 2027'
-  inicio: '2027-01-31T10:00:00+00:00'
-  fin: '2027-02-10T23:59:00+00:00'
+  inicio: '2027-01-16T22:00:00+01:00'
+  fin: '2027-02-14T21:00:00+01:00'
   lugar: 'Laza, Xinzo de Limia y Verín'
   localidad: 'Laza'
   cp: '32620'
@@ -19,7 +20,7 @@ eventoInfo:
   organizador: 'Concello de Laza'
   web: 'https://www.turismo.gal/recurso/-/detalle/fi-or-000003/entroido-de-laza'
   precioMin: 0
-excerpt: 'El Entroido de Ourense 2027 gira en torno a Laza, Xinzo de Limia y Verín. El fin de semana grande sería el 7, 8 y 9 de febrero (programas sin publicar). Qué ver y cómo llegar.'
+excerpt: 'El Entroido de Ourense 2027: programa completo de Xinzo de Limia, fechas de Verín y días grandes de Laza, con qué ver en cada pueblo y cómo llegar.'
 cover: /assets/img/blog/entroido-ourense-2027/portada.webp
 tags:
   - Actividades
@@ -36,7 +37,11 @@ actividades:
 faqTitulo: "Dudas sobre el Entroido de Ourense"
 faq:
   - q: "¿Cuándo es el Entroido en Ourense en 2027?"
-    a: "El martes de Carnaval de 2027 es el 9 de febrero y el Miércoles de Ceniza el 10. Los programas de Laza, Xinzo y Verín aún no estaban publicados cuando escribimos esto, así que las fechas exactas de cada acto son orientativas; el fin de semana grande suele ser el anterior al Miércoles de Ceniza."
+    a: "Xinzo de Limia, del 16 de enero al 14 de febrero. Verín, el 28 y el 31 de enero y del 4 al 9 de febrero. En Laza, los días grandes son el 7, 8 y 9 de febrero; su programa aún no estaba publicado. El Martes de Carnaval es el 9 de febrero."
+  - q: "¿A qué hora es el Gran Desfile de Xinzo en 2027?"
+    a: "El martes 9 de febrero a las 16:30, de la rúa Rosalía de Castro al parque do Pombal, según el programa publicado."
+  - q: "¿Cuándo salen los cigarróns de Verín?"
+    a: "Por primera vez el domingo 31 de enero, el Domingo de Corredoiro. Los días con más ambiente son el domingo 7, con el gran desfile de la mañana, y el martes 9 de febrero."
   - q: "¿Qué es la farrapada de Laza?"
     a: "Una batalla popular del Entroido de Laza, que suele celebrarse el lunes (Luns Borralleiro). La gente se lanza tierra y, según la tradición, hormigas, entre risas. Conviene llevar ropa vieja y gafas."
   - q: "¿Quiénes son los peliqueiros?"
@@ -54,19 +59,22 @@ El **Entroido** gallego no se parece a ningún otro carnaval de España, y en la
 
 En **2027** el Martes de Carnaval es el **9 de febrero**. Te cuento qué hay en cada pueblo y cómo organizarte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Martes de Carnaval 2027</strong> cae el <strong>9 de febrero</strong> y el <strong>Miércoles de Ceniza</strong>, el <strong>10</strong>. Lo fuerte del Entroido ourensano suele ser el <strong>fin de semana anterior</strong> (<strong>domingo 7, lunes 8 y martes 9</strong>). Los programas de 2027 aún no están publicados: confirma horarios en el Concello de cada pueblo.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Entroido 2027</strong> dura en <strong>Xinzo</strong> del <strong>16 de enero al 14 de febrero</strong> (Gran Desfile, martes 9 a las 16:30) y en <strong>Verín</strong> es el <strong>28 y 31 de enero y del 4 al 9 de febrero</strong>. En <strong>Laza</strong>, lo grande es el <strong>7, 8 y 9 de febrero</strong>, con la farrapada el lunes. <em>El programa de Laza aún no está publicado.</em></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Peliqueiros de Laza</span></div><div><b>🐜</b><span>La farrapada</span></div><div><b>🔔</b><span>Cigarróns de Verín</span></div><div><b>🎈</b><span>Pantallas de Xinzo</span></div><div><b>🆓</b><span>Calle gratis</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario orientativo del Entroido</h2><p>Sin programa oficial publicado: es el esquema habitual, calculado con el Martes de Carnaval del 9 de febrero.</p></div>
-<ol class="guide__timeline">
-<li><b>Domingo 31 ene</b><span>Domingo de Corredoiro en Verín y Xinzo: saludo de los cigarróns y las pantallas a la salida de misa (el domingo anterior al Domingo de Entroido)</span></li>
-<li><b>Domingo 7 feb</b><span>Domingo de Entroido: en Laza salen los peliqueiros</span></li>
-<li><b>Lunes 8 feb</b><span>Laza: Luns Borralleiro, con la farrapada</span></li>
-<li><b>Martes 9 feb</b><span>Martes de Entroido: desfiles y entierro del Entroido; gran desfile en Verín y en Xinzo</span></li>
-<li><b>Miércoles 10 feb</b><span>Miércoles de Ceniza: fin del carnaval</span></li>
-</ol>
+<div class="guide__head"><span class="eyebrow">Programa</span><h2>Entroido de Xinzo de Limia 2027: programa</h2><p>Un mes de fiesta, del 16 de enero al 14 de febrero. El programa ya está publicado; aquí van los actos principales.</p></div>
+
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Cuándo</th><th>Qué pasa</th></tr></thead><tbody><tr><td>Sáb 16 ene</td><td><strong>Petardazo</strong>, con el petardo de bienvenida a las 00:00</td></tr><tr><td>Dom 17 ene · 17:00</td><td><strong>Domingo Fareleiro</strong>: se reparten farelos (salvado) y empieza la batalla</td></tr><tr><td>Sáb 23 ene · al anochecer</td><td><strong>Colgamento do Meco</strong> en la Praza Maior</td></tr><tr><td>Dom 24 ene · 16:30</td><td><strong>Domingo Oleiro</strong>: las ollas de barro vuelan de mano en mano (la infantil, a las 12:30)</td></tr><tr><td>Dom 31 ene · 12:00</td><td><strong>Corredoiro</strong>: primera salida de las pantallas</td></tr><tr><td>Vie 5 feb · 22:00</td><td>Festa GLAM en la Praza Maior (de día, desfile de los colegios)</td></tr><tr><td>Dom 7 feb</td><td><strong>Domingo de Entroido</strong>: charangas todo el día y orquesta a las 19:00</td></tr><tr><td>Lun 8 feb · 18:00</td><td>Fiesta infantil y, a medianoche, concierto de Lamatumbá</td></tr><tr><td>Mar 9 feb · 16:30</td><td><strong>Gran Desfile</strong></td></tr><tr><td>Mié 10 feb · 20:00</td><td>Entierro de la Sardina; la quema, a las 22:30</td></tr><tr><td>Dom 14 feb · 17:00</td><td><strong>Piñata</strong> y fin de fiesta</td></tr></tbody></table></div>
+
+<div class="guide__head"><span class="eyebrow">Programa</span><h2>Entroido de Verín 2027: fechas</h2><p>Nueve jornadas con fecha confirmada. Casi todas las horas están por publicar.</p></div>
+
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Cuándo</th><th>Qué pasa</th></tr></thead><tbody><tr><td>Jue 28 ene</td><td><strong>Xoves de Compadres</strong>, con la quema del Maragato</td></tr><tr><td>Dom 31 ene</td><td><strong>Corredoiro</strong>: salen los cigarróns y se lee el pregón</td></tr><tr><td>Jue 4 feb</td><td><strong>Xoves de Comadres</strong></td></tr><tr><td>Vie 5 feb</td><td>Venres de Compadreo: vino y cerdo asado en la calle</td></tr><tr><td>Sáb 6 feb</td><td>Charangas y cigarróns por el centro</td></tr><tr><td>Dom 7 feb · mañana</td><td><strong>Gran desfile</strong>: el día con más público</td></tr><tr><td>Lun 8 feb · 17:00</td><td>Entroido infantil</td></tr><tr><td>Mar 9 feb</td><td><strong>Último desfile</strong></td></tr></tbody></table></div>
+
+<div class="guide__head"><span class="eyebrow">Programa</span><h2>Entroido de Laza 2027: los días grandes</h2><p>El programa no está publicado. Es el esquema de siempre, con el Martes de Carnaval el 9 de febrero.</p></div>
+
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Cuándo</th><th>Qué pasa</th></tr></thead><tbody><tr><td>Dom 7 feb</td><td>Domingo de Entroido: salen los <strong>peliqueiros</strong></td></tr><tr><td>Lun 8 feb</td><td>Luns Borralleiro, con la <strong>farrapada</strong></td></tr><tr><td>Mar 9 feb</td><td>Martes de Entroido: último día</td></tr></tbody></table></div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -98,4 +106,4 @@ En **2027** el Martes de Carnaval es el **9 de febrero**. Te cuento qué hay en 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas orientativas: aún no se habían publicado los programas oficiales de 2027 (consultado el 19 de diciembre de 2026). Datos de las fichas de Turismo de Galicia y de las webs de las fiestas; las declaraciones de interés turístico están recogidas de esas fuentes. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Peliqueiros.jpg" target="_blank" rel="noopener">edelgonza2</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Laza_Carnival_%22Las_Hormigas%22_Festival.jpg" target="_blank" rel="noopener">James Davis</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Laza_Carnival_Plaza.jpg" target="_blank" rel="noopener">James Davis</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Laza_Carnival_Os_Peliqueiros_Costume_1.jpg" target="_blank" rel="noopener">James Davis</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Cigarr%C3%B3ns,_Ver%C3%ADn._Entroido.jpg" target="_blank" rel="noopener">Óscar  (xindilo/fotosderianxo)</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Pantalla_del_carnaval_de_Xinzo_de_Limia.jpg" target="_blank" rel="noopener">JUANINCHY</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Antroido_(3311434193).jpg" target="_blank" rel="noopener">amaianos from Galicia</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Laza_Carnival_%22Las_Hormigas%22_Giant_Ant.jpg" target="_blank" rel="noopener">James Davis</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Programa de Xinzo según <a href="https://www.laguiago.com/galicia/ourense/entroido-xinzo-de-limia-2027-programa-completo/" target="_blank" rel="noopener">La Guía Go!</a> y fechas de Verín según <a href="https://programacioncarnaval.com/verin" target="_blank" rel="noopener">programacioncarnaval.com</a>, que cita al Concello (consultados el 28 de diciembre de 2026). El programa de Laza no estaba publicado. Datos de las fichas de Turismo de Galicia y de las webs de las fiestas; las declaraciones de interés turístico están recogidas de esas fuentes. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Peliqueiros.jpg" target="_blank" rel="noopener">edelgonza2</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Laza_Carnival_%22Las_Hormigas%22_Festival.jpg" target="_blank" rel="noopener">James Davis</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Laza_Carnival_Plaza.jpg" target="_blank" rel="noopener">James Davis</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Laza_Carnival_Os_Peliqueiros_Costume_1.jpg" target="_blank" rel="noopener">James Davis</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Cigarr%C3%B3ns,_Ver%C3%ADn._Entroido.jpg" target="_blank" rel="noopener">Óscar  (xindilo/fotosderianxo)</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Pantalla_del_carnaval_de_Xinzo_de_Limia.jpg" target="_blank" rel="noopener">JUANINCHY</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Antroido_(3311434193).jpg" target="_blank" rel="noopener">amaianos from Galicia</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Laza_Carnival_%22Las_Hormigas%22_Giant_Ant.jpg" target="_blank" rel="noopener">James Davis</a> (CC BY-SA 4.0).</p>

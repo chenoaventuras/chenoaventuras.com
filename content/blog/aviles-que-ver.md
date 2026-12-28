@@ -86,6 +86,8 @@ Te cuento qué ver, sus fiestas y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> por la A-8, a unos 25 km de Gijón y 27 de Oviedo.</p><p><strong>En tren:</strong> hay Cercanías desde Oviedo y Gijón; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Avilés" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Antroxu de Avilés tiene su Descenso de Galiana el sábado 6 de febrero y el gran desfile el martes 9. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Avilés en un día</h2><ul><li><b>Mañana</b>: Casco histórico, calles Galiana y Rivero.</li><li><b>Mediodía</b>: Comida asturiana en el casco.</li><li><b>Tarde</b>: Centro Niemeyer y paseo por la ría.</li><li><b>Combínalo</b>: con Gijón o Cabo Peñas.</li></ul></div>
 
 <!--faq-->

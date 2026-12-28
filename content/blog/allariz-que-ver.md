@@ -85,6 +85,8 @@ Te cuento qué ver, en qué orden y cómo combinarlo con Ourense 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Ourense, unos 20 minutos por la autovía. Aparca en el Campo da Barreira.</p><p><strong>Consejo:</strong> los horarios de los museos cambian, así que confírmalos antes de ir.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Allariz, Ourense" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🎭 ¿Vienes en Carnaval? El <a href="/blog/entroido-ourense-2027.html">Entroido de Xinzo, Verín y Laza</a> ya tiene fechas para 2027: en Xinzo dura del 16 de enero al 14 de febrero.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Allariz en medio día</h2><ul><li><b>Mañana</b>: Casco histórico, iglesias y convento.</li><li><b>Mediodía</b>: Comida gallega en la villa.</li><li><b>Tarde</b>: Parque Etnográfico del Arnoia y paseo por el río.</li><li><b>Si te gustan las compras</b>: tiendas outlet.</li><li><b>Si tienes más días</b>: Ourense, Outariz y Cañón del Sil.</li></ul></div>
 
 <!--faq-->

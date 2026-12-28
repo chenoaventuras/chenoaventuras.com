@@ -130,6 +130,8 @@ El complejo está en la avenida de Colón, en el paseo marítimo de **Puerto de 
 
 <p>👉 Un poco más al oeste está el <a href="/blog/drago-milenario-icod.html">Drago Milenario de Icod</a>.</p>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Puerto de la Cruz va del 20 de enero al 14 de febrero, con el divertido Ponte Tacón el viernes 12. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <!--faq-->
 
 ¿Conocías el Lago Martiánez? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más rincones de Canarias, y échale un vistazo al resto del blog para tu próxima escapada.

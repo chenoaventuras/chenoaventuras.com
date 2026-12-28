@@ -106,6 +106,8 @@ Te cuento qué ver, sus curiosidades y una ruta de costa salvaje a pocos minutos
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Peñíscola</h2></div>
 <div class="guide__howto"><p>Desde la <strong>AP-7</strong> se llega en pocos minutos (salida Peñíscola-Benicarló). La estación de tren más cercana es <strong>Benicarló-Peñíscola</strong>, conectada con el pueblo por autobús.</p><p>En verano el tráfico es intenso: aparca en los parkings de la entrada y entra a pie al casco antiguo.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Castillo+de+Peñíscola" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, al lado, el Carnaval de Vinaròs va del 23 de enero al 8 de febrero, con los grandes desfiles el 6 y el 7. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Sube al castillo a primera hora</b>: antes del calor y de los grupos.</li><li><b>Busca el Bufador un día de mar movida</b>: con el mar en calma apenas se nota.</li><li><b>Haz un tramo de la Serra d'Irta</b>: a pie o en bici por la pista que bordea la costa.</li><li><b>Ve fuera de agosto</b>: en primavera y otoño se disfruta muchísimo más.</li></ul></div>
 
 <!--faq-->

@@ -90,6 +90,8 @@ Un **teatro romano** que apareció bajo las casas, una **muralla púnica** que h
 
 <!--actividades-->
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Cartagena es del 29 de enero al 9 de febrero, con el Gran Pasacalles el sábado 6. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cartagena en un día</h2><ul><li><b>Mañana</b>: Teatro Romano y Muralla Púnica con la entrada combinada.</li><li><b>Mediodía</b>: Museo del Foro Romano Molinete y comida en el centro.</li><li><b>Tarde</b>: Parque de la Cornisa y Castillo de la Concepción.</li><li><b>Atardecer</b>: Paseo por el puerto.</li><li><b>Si tienes más tiempo</b>: ARQVA y la Batería de Castillitos.</li></ul></div>
 
 <!--faq-->

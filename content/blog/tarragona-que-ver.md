@@ -123,6 +123,8 @@ Te cuento qué ver, la entrada conjunta para los monumentos romanos, la tradici�
 
 <p>Si haces ruta por la provincia, a 40 minutos tienes la villa medieval de <a href="/blog/montblanc-que-ver.html">Montblanc</a>, y al sur, <a href="/blog/miravet.html">Miravet</a> y su castillo templario junto al Ebro. Y si te interesa la Hispania romana, compara con <a href="/blog/merida-que-ver.html">Mérida</a>.</p>
 
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Tarragona es del 29 de enero al 9 de febrero, con las rúas el 6 y el 7. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Saca la entrada conjunta</b>: sale mucho más barata.</li><li><b>Toca ferro</b> en el Balcó del Mediterrani.</li><li><b>Atardecer en el anfiteatro</b> desde el mirador de arriba.</li><li><b>Cena en el Serrallo</b>: pescado del día.</li><li><b>Ve al Pont del Diable</b> en coche: está a 10 minutos.</li></ul></div>
 
 <p>🔥 En invierno, a media hora de Tarragona: <a href="/blog/calcotada-valls-2027.html">la Gran Festa de la Calçotada de Valls</a> (31 de enero de 2027).</p>
