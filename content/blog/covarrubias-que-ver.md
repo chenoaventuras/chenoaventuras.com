@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Covarrubias: la cuna de Castilla en el valle del Arlanza'
 seoTitle: 'Qué ver en Covarrubias (Burgos): torreón, colegiata y Kristina'
+seoDescription: 'Qué ver en Covarrubias (Burgos): el Torreón de Fernán González, la colegiata con la tumba de la princesa Kristina de Noruega. Cómo llegar y consejos.'
 date: 2026-10-11T10:00:00.000Z
 lugar: 'Covarrubias'
 destino: burgos

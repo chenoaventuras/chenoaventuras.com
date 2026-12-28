@@ -1,6 +1,7 @@
 ---
 title: 'Aigüestortes y el Estany de Sant Maurici: el parque de los 200 lagos, Els Encantats y cómo llegar en taxi 4x4'
 seoTitle: 'Aigüestortes: rutas, taxis 4x4 y Estany de Sant Maurici'
+seoDescription: 'Parque Nacional de Aigüestortes i Estany de Sant Maurici (Lleida): cómo entrar en taxi 4x4 desde Espot o Boí, las mejores rutas. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Estany de Sant Maurici'
 provincia: Lleida

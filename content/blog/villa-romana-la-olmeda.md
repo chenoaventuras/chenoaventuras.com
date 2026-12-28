@@ -1,6 +1,7 @@
 ---
 title: 'Villa Romana La Olmeda: los mosaicos romanos que aparecieron al arar un campo en Palencia'
 seoTitle: 'Villa Romana La Olmeda: mosaicos, visita y qué ver cerca'
+seoDescription: 'Villa Romana La Olmeda (Palencia): cómo se descubrió, el mosaico de Aquiles, las termas, horarios, cuándo es gratis. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Villa Romana La Olmeda'
 provincia: Palencia

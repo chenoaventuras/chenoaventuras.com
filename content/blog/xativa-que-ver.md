@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Xàtiva: el castillo, los Borja y el rey colgado boca abajo'
 seoTitle: 'Qué ver en Xàtiva (Játiva): castillo, precio y Felipe V'
+seoDescription: 'Qué ver en Xàtiva (Valencia): el castillo sobre la sierra (precio y reserva online), el retrato de Felipe V boca abajo. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Xàtiva'
 lat: 38.985

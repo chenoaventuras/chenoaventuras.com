@@ -1,6 +1,7 @@
 ---
 title: 'La Restinga: buceo en el Mar de las Calmas, el volcán Tagoro y el pueblo más al sur de España'
 seoTitle: 'La Restinga (El Hierro): buceo, Mar de las Calmas y qué ver'
+seoDescription: 'La Restinga, en El Hierro: el pueblo más al sur de España, la reserva marina del Mar de las Calmas, el buceo y el snorkel. Cómo llegar y consejos.'
 date: 2026-10-12T15:50:00.000Z
 lugar: 'La Restinga'
 provincia: Santa Cruz de Tenerife

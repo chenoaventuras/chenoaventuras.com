@@ -1,6 +1,7 @@
 ---
 title: 'Es Vedrà: el islote mágico de Ibiza, sus leyendas, los miradores y Cala d''Hort'
 seoTitle: 'Es Vedrà (Ibiza): miradores, leyendas y cómo ir'
+seoDescription: 'Es Vedrà (Ibiza): el islote de 382 metros, sus leyendas de magnetismo y luces, el mirador y la Torre des Savinar, Cala d''Hort. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Es Vedrà'
 provincia: Islas Baleares

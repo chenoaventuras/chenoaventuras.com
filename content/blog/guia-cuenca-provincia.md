@@ -1,6 +1,7 @@
 ---
 title: 'Guía de la provincia de Cuenca en PDF: 12 lugares y ruta'
 seoTitle: 'Guía de la provincia de Cuenca gratis en PDF'
+seoDescription: 'Mi guía de la provincia de Cuenca gratis en PDF: la ciudad, la Serranía con la Ciudad Encantada y el río Cuervo, aventuras. Cómo llegar y consejos.'
 date: 2026-10-18T10:15:00.000Z
 lugar: 'Cuenca'
 excerpt: 'Mi guía de la provincia de Cuenca gratis en PDF: la ciudad, la Serranía con la Ciudad Encantada y el río Cuervo, aventuras, el castillo de Belmonte y la Ruta de las Caras.'

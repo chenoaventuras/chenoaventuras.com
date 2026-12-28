@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Frigiliana, el pueblo blanco de la batalla morisca'
 seoTitle: 'Qué ver en Frigiliana (Málaga): barrio morisco y azulejos'
+seoDescription: 'Qué ver en Frigiliana (Málaga): el barrio morisco, los azulejos que cuentan la batalla del Peñón de 1569. Cómo llegar y consejos.'
 date: 2026-10-11T08:00:00.000Z
 lugar: 'Frigiliana'
 lat: 36.7908

@@ -1,6 +1,7 @@
 ---
 title: 'Costa Quebrada: los Urros de Liencres y la playa de la Arnía'
 seoTitle: 'Costa Quebrada: Urros de Liencres, la Arnía y Portío'
+seoDescription: 'Guía de la Costa Quebrada, geoparque mundial de la UNESCO en Cantabria: los Urros de Liencres, la playa de la Arnía, Portío. Cómo llegar y consejos.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'la Costa Quebrada'
 provincia: Cantabria

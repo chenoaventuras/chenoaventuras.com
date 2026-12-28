@@ -1,6 +1,7 @@
 ---
 title: 'Lugares Colombinos de Huelva: el Muelle de las Carabelas, La Rábida, Palos y Moguer, tras los pasos de Colón'
 seoTitle: 'Lugares Colombinos: Muelle de las Carabelas y La Rábida'
+seoDescription: 'Ruta por los Lugares Colombinos de Huelva: las réplicas de las tres carabelas en el Muelle de las Carabelas. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Palos de la Frontera'
 provincia: Huelva

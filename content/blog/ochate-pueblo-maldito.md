@@ -1,6 +1,7 @@
 ---
 title: 'Ochate: el pueblo maldito del Condado de Treviño'
 seoTitle: 'Ochate, el pueblo maldito: leyenda y cómo llegar'
+seoDescription: 'Ochate, el pueblo abandonado del Condado de Treviño: epidemias, luces en el cielo y la fama de pueblo maldito. Cómo llegar y consejos.'
 date: 2026-10-15T08:00:00.000Z
 lugar: 'Ochate'
 lat: 42.7495

@@ -1,6 +1,7 @@
 ---
 title: 'Benidorm: la ciudad con más rascacielos por habitante del mundo'
 seoTitle: 'Benidorm, la Nueva York del Mediterráneo: rascacielos y curiosidades'
+seoDescription: 'Benidorm es la ciudad con más rascacielos por habitante del mundo y la segunda con más por kilómetro cuadrado, tras Nueva York. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Benidorm'
 lat: 38.5342

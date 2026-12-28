@@ -1,6 +1,7 @@
 ---
 title: 'Granadilla: el pueblo amurallado que vaciaron para un pantano (que nunca lo inundó)'
 seoTitle: 'Granadilla (Cáceres): el pueblo abandonado amurallado y cómo visitarlo'
+seoDescription: 'Granadilla (Cáceres) es un pueblo amurallado que fue expropiado en los años 60 por el embalse de Gabriel y Galán. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Granadilla'
 lat: 40.2682

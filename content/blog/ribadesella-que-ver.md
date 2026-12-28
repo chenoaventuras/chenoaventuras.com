@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Ribadesella: la cueva de Tito Bustillo, la playa de Santa Marina y el Descenso del Sella'
 seoTitle: 'Qué ver en Ribadesella: Tito Bustillo, playa y paseo'
+seoDescription: 'Qué ver en Ribadesella: la cueva de Tito Bustillo (Patrimonio de la Humanidad), la playa de Santa Marina. Cómo llegar y consejos.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Ribadesella'
 lat: 43.4639

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Almería: la Alcazaba, la catedral-fortaleza, los refugios de la Guerra Civil y el Cable Inglés'
 seoTitle: 'Qué ver en Almería: Alcazaba, refugios y catedral'
+seoDescription: 'Qué ver en Almería capital: la Alcazaba, una de las mayores fortalezas andalusíes, la catedral que parece un castillo. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Almería'
 provincia: Almería

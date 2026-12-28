@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Ciutadella de Menorca: la antigua capital, su puerto, Sant Joan y las calas del sur'
 seoTitle: 'Qué ver en Ciutadella de Menorca: casco, puerto y calas'
+seoDescription: 'Qué ver en Ciutadella de Menorca: el puerto y su rissaga, la catedral, Ses Voltes, el Born, el castillo de Sant Nicolau. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Ciutadella de Menorca'
 provincia: Islas Baleares

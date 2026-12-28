@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Sigüenza: el Doncel, el castillo-parador y el Barranco del río Dulce'
 seoTitle: 'Qué ver en Sigüenza: catedral, Doncel, castillo y río Dulce'
+seoDescription: 'Qué ver en Sigüenza (Guadalajara): la catedral-fortaleza con el sepulcro del Doncel, el castillo convertido en parador. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Sigüenza'
 lat: 41.0687

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Medinaceli: el único arco romano de tres vanos de España'
 seoTitle: 'Qué ver en Medinaceli: arco romano, Plaza Mayor y curiosidades'
+seoDescription: 'Qué ver en Medinaceli (Soria): el arco romano de tres vanos, el único que se conserva en España (y el de las señales de tráfico). Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Medinaceli'
 lat: 41.172

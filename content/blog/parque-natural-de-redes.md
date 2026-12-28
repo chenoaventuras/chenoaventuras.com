@@ -1,6 +1,7 @@
 ---
 title: 'Parque Natural de Redes: la Ruta del Alba, Campo de Caso y los embalses del Nalón'
 seoTitle: 'Parque Natural de Redes: Ruta del Alba, rutas y qué ver'
+seoDescription: 'Parque Natural de Redes (Caso y Sobrescobio): Reserva de la Biosfera, Ruta del Alba, pueblos como Campo de Caso. Cómo llegar y consejos.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Parque Natural de Redes'
 lat: 43.1747

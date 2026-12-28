@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en el Valle de Arán: cascadas, pueblos de piedra y montaña'
 seoTitle: 'Qué ver en el Valle de Arán: Saut deth Pish, Artiga de Lin y más'
+seoDescription: 'Qué ver en el Valle de Arán (Lleida): la cascada del Saut deth Pish, los Uelhs deth Joèu en la Artiga de Lin, Vielha, Salardú. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Valle de Arán'
 lat: 42.702

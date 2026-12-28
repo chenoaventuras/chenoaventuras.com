@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Castro Urdiales: la iglesia gótica sobre el mar'
 seoTitle: 'Qué ver en Castro Urdiales: Santa María, castillo-faro y puerto'
+seoDescription: 'Qué ver en Castro Urdiales: la iglesia gótica de Santa María de la Asunción, el castillo-faro de Santa Ana, el puente medieval. Cómo llegar y consejos.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Castro Urdiales'
 provincia: Cantabria

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Ávila: la muralla medieval más completa del mundo, Santa Teresa y los Cuatro Postes'
 seoTitle: 'Qué ver en Ávila: muralla, catedral y Cuatro Postes'
+seoDescription: 'Qué ver en Ávila: subir a la muralla (8 €, gratis los martes de 14 a 16 h), la catedral-fortaleza, San Vicente. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Ávila'
 provincia: Ávila

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Zaragoza: el Pilar y su torre, la Aljafería, La Seo, el Tubo y la Zaragoza romana'
 seoTitle: 'Qué ver en Zaragoza: Pilar, Aljafería y La Seo'
+seoDescription: 'Qué ver en Zaragoza: la basílica del Pilar y su mirador, los frescos de Goya, la Aljafería, La Seo y su muro mudéjar. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Zaragoza'
 provincia: Zaragoza

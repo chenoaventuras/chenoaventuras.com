@@ -1,6 +1,7 @@
 ---
 title: 'Cueva de las Brujas de Zugarramurdi: leyenda y visita'
 seoTitle: 'Cueva de las Brujas de Zugarramurdi: qué ver y precios'
+seoDescription: 'La Cueva de las Brujas de Zugarramurdi (Navarra): la historia real de los akelarres y el auto de fe de 1610. Cómo llegar y consejos.'
 date: 2026-10-11T09:00:00.000Z
 lugar: 'Zugarramurdi'
 lat: 43.2696

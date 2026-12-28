@@ -1,6 +1,7 @@
 ---
 title: 'El naufragio del Sirio: el «Titanic español» de Cabo de Palos'
 seoTitle: 'Naufragio del Sirio (1906): la tragedia de Cabo de Palos'
+seoDescription: 'En 1906 el transatlántico Sirio se estrelló frente a Cabo de Palos con cientos de emigrantes. La historia del «Titanic español». Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Bajo de Fuera, Cabo de Palos'
 lat: 37.656

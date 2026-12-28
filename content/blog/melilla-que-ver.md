@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Melilla: una fortaleza sobre el mar y una ciudad modernista'
 seoTitle: 'Qué ver en Melilla: Melilla la Vieja, cuevas y ruta modernista'
+seoDescription: 'Qué ver en Melilla: la ciudadela de Melilla la Vieja sobre los acantilados, las Cuevas del Conventico. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Melilla'
 lat: 35.292

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Bilbao: el Guggenheim, el Casco Viejo, pintxos en la Plaza Nueva y las vistas de Artxanda'
 seoTitle: 'Qué ver en Bilbao: Guggenheim, Casco Viejo y pintxos'
+seoDescription: 'Qué ver en Bilbao: el Museo Guggenheim y el Puppy, el paseo de la ría, el Casco Viejo y sus Siete Calles. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Bilbao'
 provincia: Bizkaia

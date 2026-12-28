@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Pontevedra: la ciudad sin coches, sus plazas de piedra, la Peregrina y el loro Ravachol'
 seoTitle: 'Qué ver en Pontevedra: casco histórico y plazas'
+seoDescription: 'Qué ver en Pontevedra: la Peregrina, las plazas de la Leña, Ferrería y Verdura, las ruinas de Santo Domingo, Santa María la Mayor. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Pontevedra'
 provincia: Pontevedra

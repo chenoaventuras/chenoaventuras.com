@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Mérida: la Roma de España con su teatro de 2.000 años'
 seoTitle: 'Qué ver en Mérida: teatro romano, puente y Templo de Diana'
+seoDescription: 'Qué ver en Mérida: el teatro y el anfiteatro romanos, el Templo de Diana, el puente romano sobre el Guadiana. Cómo llegar y consejos.'
 date: 2026-10-11T09:20:00.000Z
 lugar: 'Mérida'
 lat: 38.9161

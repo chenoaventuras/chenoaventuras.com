@@ -1,6 +1,7 @@
 ---
 title: 'Zumaia: la playa de Juego de Tronos y el flysch'
 seoTitle: 'Zumaia: Itzurun, Juego de Tronos y la ruta del flysch'
+seoDescription: 'La playa de Itzurun en Zumaia fue Rocadragón en Juego de Tronos. Sus acantilados de flysch guardan millones de años de historia. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Playa de Itzurun, Zumaia'
 lat: 43.2989

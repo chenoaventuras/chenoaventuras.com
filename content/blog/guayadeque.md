@@ -1,6 +1,7 @@
 ---
 title: 'Barranco de Guayadeque: cuevas aborígenes, restaurantes en la roca y senderismo'
 seoTitle: 'Barranco de Guayadeque (Gran Canaria): qué ver, cuevas y cómo llegar'
+seoDescription: 'Barranco de Guayadeque (Gran Canaria): 11 km de cuevas aborígenes entre Agüimes e Ingenio, restaurantes excavados en la roca. Cómo llegar y consejos.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Barranco de Guayadeque'
 lat: 27.9254

@@ -1,6 +1,7 @@
 ---
 title: 'Ruta del río Borosa: pasarelas, túneles y cascadas en Cazorla'
 seoTitle: 'Ruta del río Borosa (Cazorla): distancia, pasarelas y túneles'
+seoDescription: 'Ruta del río Borosa en la Sierra de Cazorla (Jaén): la Cerrada de Elías con sus pasarelas, el Salto de los Órganos. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Río Borosa'
 lat: 37.986

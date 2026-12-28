@@ -1,6 +1,7 @@
 ---
 title: 'Liérganes y la leyenda del Hombre Pez'
 seoTitle: 'Liérganes: la leyenda del Hombre Pez y qué ver'
+seoDescription: 'Liérganes, el pueblo del Hombre Pez: la historia de Francisco de la Vega, que desapareció en 1674 y apareció en Cádiz. Cómo llegar y consejos.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Liérganes'
 provincia: Cantabria

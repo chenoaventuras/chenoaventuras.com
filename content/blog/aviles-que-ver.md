@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Avilés: el casco histórico, la calle Galiana, el Centro Niemeyer y el Bollo de Pascua'
 seoTitle: 'Qué ver en Avilés: casco histórico, Niemeyer y calle Galiana'
+seoDescription: 'Qué ver en Avilés: el casco histórico declarado conjunto histórico-artístico, la calle Galiana, el Centro Niemeyer. Cómo llegar y consejos.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Avilés'
 lat: 43.5547

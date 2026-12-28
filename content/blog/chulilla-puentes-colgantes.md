@@ -1,6 +1,7 @@
 ---
 title: 'Chulilla: la ruta de los puentes colgantes, el cañón del Turia y el Charco Azul'
 seoTitle: 'Chulilla: ruta de los puentes colgantes y Charco Azul'
+seoDescription: 'Ruta de los puentes colgantes de Chulilla (Valencia): cómo es la ruta de los Pantaneros por el cañón del Turia, los dos puentes. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Chulilla'
 provincia: Valencia

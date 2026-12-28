@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en La Gomera: el bosque de Garajonay, Los Órganos y el silbo'
 seoTitle: 'Qué ver en La Gomera: Garajonay, Roque de Agando y Valle Gran Rey'
+seoDescription: 'Qué ver en La Gomera: el Parque Nacional de Garajonay, el Roque de Agando, Los Órganos, Valle Gran Rey. Cómo llegar y consejos.'
 date: 2026-10-11T10:20:00.000Z
 lugar: 'La Gomera'
 lat: 28.1033

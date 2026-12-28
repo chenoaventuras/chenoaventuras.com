@@ -1,6 +1,7 @@
 ---
 title: 'Cuevas de Puente Viesgo: El Castillo, Las Monedas y las manos de hace 40.000 años'
 seoTitle: 'Cueva de El Castillo y Las Monedas (Puente Viesgo): visita'
+seoDescription: 'Las cuevas del Monte Castillo en Puente Viesgo: El Castillo, con algunas de las pinturas más antiguas del mundo, Las Monedas. Cómo llegar y consejos.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Puente Viesgo'
 provincia: Cantabria

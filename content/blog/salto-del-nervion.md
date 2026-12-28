@@ -1,6 +1,7 @@
 ---
 title: 'Salto del Nervión: la cascada más alta de la península'
 seoTitle: 'Salto del Nervión: cuándo ver la cascada más alta de España'
+seoDescription: 'El Salto del Nervión, entre Álava y Burgos, cae 222 metros: es la cascada más alta de la península. Cuándo lleva agua. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Salto del Nervión'
 lat: 42.9397

@@ -1,6 +1,7 @@
 ---
 title: 'Sa Calobra y el Torrent de Pareis: cómo llegar por la carretera más famosa de Mallorca'
 seoTitle: 'Sa Calobra (Mallorca): cómo llegar, aparcamiento y Torrent de Pareis'
+seoDescription: 'Sa Calobra (Mallorca): la cala entre acantilados en la desembocadura del Torrent de Pareis. Cómo llegar por la MA-2141. Cómo llegar y consejos.'
 date: 2026-10-20T10:00:00.000Z
 updated: 2026-12-15
 lugar: 'Sa Calobra'

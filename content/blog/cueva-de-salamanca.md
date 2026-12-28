@@ -1,6 +1,7 @@
 ---
 title: 'La Cueva de Salamanca: donde el diablo daba clases'
 seoTitle: 'Cueva de Salamanca: leyenda del diablo y Salamanca mágica'
+seoDescription: 'La Cueva de Salamanca, donde según la leyenda el diablo enseñaba magia, y una ruta por la Salamanca misteriosa: la rana. Cómo llegar y consejos.'
 date: 2026-10-15T08:00:00.000Z
 lugar: 'Cueva de Salamanca'
 lat: 40.9598

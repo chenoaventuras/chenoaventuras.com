@@ -1,6 +1,7 @@
 ---
 title: 'Isla de Lobos y las Dunas de Corralejo: el norte salvaje de Fuerteventura'
 seoTitle: 'Isla de Lobos: permiso, ferry y Dunas de Corralejo'
+seoDescription: 'Isla de Lobos y Dunas de Corralejo (Fuerteventura): cómo pedir el permiso y coger el ferry, la Playa de la Concha. Cómo llegar y consejos.'
 date: 2026-10-11T10:50:00.000Z
 lugar: 'Isla de Lobos'
 lat: 28.746

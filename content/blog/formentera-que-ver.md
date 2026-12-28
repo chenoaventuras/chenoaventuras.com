@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Formentera: el Caribe del Mediterráneo'
 seoTitle: 'Qué ver en Formentera: Ses Illetes, Far de la Mola y Cap de Barbaria'
+seoDescription: 'Qué ver en Formentera: Ses Illetes y Llevant, la isla de Espalmador, el Far de la Mola, el Cap de Barbaria, Es Pujols. Cómo llegar y consejos.'
 date: 2026-10-11T11:20:00.000Z
 lugar: 'Formentera'
 lat: 38.7047

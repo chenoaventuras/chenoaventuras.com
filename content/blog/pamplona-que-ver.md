@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Pamplona: el recorrido del encierro, las murallas, la Ciudadela y los pintxos del Casco Viejo'
 seoTitle: 'Qué ver en Pamplona: encierro, murallas y pintxos'
+seoDescription: 'Qué ver en Pamplona fuera y dentro de San Fermín: el recorrido del encierro por la Estafeta, el Ayuntamiento. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Pamplona'
 provincia: Navarra

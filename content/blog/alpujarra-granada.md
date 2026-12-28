@@ -1,6 +1,7 @@
 ---
 title: 'La Alpujarra de Granada: Pampaneira, Bubión, Capileira, Trevélez y una ruta por el Barranco de Poqueira'
 seoTitle: 'Alpujarra de Granada: pueblos, ruta y qué ver'
+seoDescription: 'Ruta por la Alpujarra granadina: los pueblos blancos de Pampaneira, Bubión y Capileira, el jamón de Trevélez. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Capileira'
 provincia: Granada

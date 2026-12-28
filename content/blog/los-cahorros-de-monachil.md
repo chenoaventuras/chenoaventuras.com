@@ -1,6 +1,7 @@
 ---
 title: 'Los Cahorros de Monachil: la ruta de los puentes colgantes'
 seoTitle: 'Los Cahorros de Monachil: ruta, puentes colgantes y cómo llegar'
+seoDescription: 'Ruta de Los Cahorros de Monachil (Granada): puentes colgantes, pasos entre paredes de roca, distancia, dificultad. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Los Cahorros de Monachil'
 lat: 37.13

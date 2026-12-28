@@ -1,6 +1,7 @@
 ---
 title: 'El Naranjito: la historia del barco de las naranjas hundido en Cabo de Palos'
 seoTitle: 'Pecio Naranjito (Cabo de Palos): historia, profundidad y cómo bucearlo'
+seoDescription: 'El Naranjito (Isla Gomera) se hundió en 1946 frente a Cabo de Palos cargado de naranjas. Su historia completa, sus tres nombres. Cómo llegar y consejos.'
 date: 2026-10-11T09:00:00.000Z
 lugar: 'Pecio Naranjito, Cabo de Palos'
 lat: 37.63

@@ -1,6 +1,7 @@
 ---
 title: 'Laguna Grande de Gredos: la ruta al corazón de la Sierra de Gredos'
 seoTitle: 'Laguna Grande de Gredos: ruta desde la Plataforma'
+seoDescription: 'Ruta a la Laguna Grande de Gredos desde la Plataforma (Ávila): distancia, desnivel y tiempo, el aparcamiento de pago. Cómo llegar y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Laguna Grande de Gredos'
 lat: 40.258

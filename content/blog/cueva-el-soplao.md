@@ -1,6 +1,7 @@
 ---
 title: 'Cueva El Soplao: la cueva de las helictitas y su visita de aventura'
 seoTitle: 'Cueva El Soplao: precios, visita turística y de aventura'
+seoDescription: 'Todo sobre la Cueva El Soplao (Cantabria): sus helictitas imposibles, el tren minero, precios, horarios. Cómo llegar y consejos.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'El Soplao'
 provincia: Cantabria

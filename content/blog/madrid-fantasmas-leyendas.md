@@ -1,6 +1,7 @@
 ---
 title: 'Fantasmas de Madrid: el Palacio de Linares y otras leyendas'
 seoTitle: 'Fantasmas de Madrid: Palacio de Linares y Siete Chimeneas'
+seoDescription: 'Ruta por el Madrid de los fantasmas: la niña del Palacio de Linares, la dama de la Casa de las Siete Chimeneas. Cómo llegar y consejos.'
 date: 2026-10-15T08:00:00.000Z
 lugar: 'Madrid'
 lat: 40.4195

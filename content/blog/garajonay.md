@@ -1,6 +1,7 @@
 ---
 title: 'Parque Nacional de Garajonay: el bosque de niebla de La Gomera, rutas y la leyenda de Gara y Jonay'
 seoTitle: 'Garajonay: rutas, miradores y cómo visitar el parque'
+seoDescription: 'Parque Nacional de Garajonay (La Gomera): la laurisilva, la subida al Alto de Garajonay, la ruta de El Cedro, el Roque de Agando. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Parque Nacional de Garajonay'
 provincia: Santa Cruz de Tenerife

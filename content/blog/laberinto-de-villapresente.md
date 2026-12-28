@@ -1,6 +1,7 @@
 ---
 title: 'Laberinto de Villapresente: el laberinto de setos más grande de España'
 seoTitle: 'Laberinto de Villapresente (Cantabria): precio, horario y trucos'
+seoDescription: 'El Laberinto de Villapresente (Cantabria) tiene más de 5 km de pasillos entre cipreses: el laberinto vegetal más grande de España. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Laberinto de Villapresente'
 lat: 43.377

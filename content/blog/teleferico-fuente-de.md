@@ -1,6 +1,7 @@
 ---
 title: 'Teleférico de Fuente Dé: 753 metros de subida en menos de 4 minutos'
 seoTitle: 'Teleférico de Fuente Dé: precio, horario y rutas desde arriba'
+seoDescription: 'El teleférico de Fuente Dé, en Picos de Europa, sube 753 metros en un solo tramo: el más largo de Europa de un tramo. Precio. Cómo llegar y consejos.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Teleférico de Fuente Dé'
 lat: 43.1442

@@ -1,6 +1,7 @@
 ---
 title: 'Cuevas del Águila y Arenas de San Pedro: la cueva que descubrieron cinco niños y el castillo de la Triste Condesa'
 seoTitle: 'Cuevas del Águila y Arenas de San Pedro: qué ver'
+seoDescription: 'Guía de las Cuevas del Águila, en Ramacastañas, descubiertas por cinco chavales en 1963, y de Arenas de San Pedro. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Arenas de San Pedro'
 provincia: Ávila

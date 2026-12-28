@@ -1,6 +1,7 @@
 ---
 title: 'San Juan de la Peña: el monasterio bajo la roca y el Grial'
 seoTitle: 'San Juan de la Peña: monasterio, leyenda del Grial y visita'
+seoDescription: 'San Juan de la Peña (Huesca): el monasterio construido bajo una roca, la leyenda del Santo Grial y del ciervo de Voto. Cómo llegar y consejos.'
 date: 2026-10-11T08:00:00.000Z
 lugar: 'San Juan de la Peña'
 lat: 42.5078

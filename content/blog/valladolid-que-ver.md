@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Valladolid: la plaza mayor que copiaron todas, San Gregorio, Colón, Cervantes y tapas de concurso'
 seoTitle: 'Qué ver en Valladolid: imprescindibles y tapas'
+seoDescription: 'Qué ver en Valladolid: la Plaza Mayor, el Museo Nacional de Escultura en San Gregorio, San Pablo, la catedral de Herrera. Cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Valladolid'
 provincia: Valladolid

@@ -4,6 +4,7 @@ date: 2025-12-06T15:40:26.000Z
 destino: marruecos
 lugar: 'Cascadas de Ouzoud'
 seoTitle: 'Cascadas de Ouzoud: las cataratas de Marruecos'
+seoDescription: 'Qué ver en las Cascadas de Ouzoud, en Marruecos: las cataratas más altas del país, sus pozas naturales. Cómo llegar y consejos.'
 lat: 32.0154
 lng: -6.7193
 excerpt: 'Qué ver en las Cascadas de Ouzoud, en Marruecos: las cataratas más altas del país, sus pozas naturales, los monos de Berbería y cómo llegar desde Marrakech.'
