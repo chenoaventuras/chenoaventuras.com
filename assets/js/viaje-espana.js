@@ -549,11 +549,18 @@
       if (toro.y > GY + 40) { toro.x = camX - 20; toro.y = GY - toro.h; toro.vy = 0; } // si cae a un hueco, vuelve a salir
       if (toro.x < camX - 24) toro.x = camX - 24; // nunca se queda escondido detrás de la pantalla
       if (toro.x + toro.w / 2 > triggers.corral) toro.x = triggers.corral - toro.w / 2; // nunca pasa de largo el corral
-      if (overlap(P, { x: toro.x + 8, y: toro.y + 4, w: toro.w - 10, h: toro.h - 4 })) hurt();
+      // si le caes encima, el toro cae como los demás enemigos (y suelta el sello); si te pilla de frente, te quita una vida
+      if (P.vy > 60 && P.y + P.h - toro.y < 24 && overlap(P, { x: toro.x, y: toro.y, w: toro.w, h: toro.h })) {
+        toro.active = false; toro.done = true; toro.fall = 1.5; toro.vy = -80;
+        P.vy = jumpHeld ? -560 : -400; score += 300; nToro++; pop(toro.x + toro.w / 2, toro.y - 6, "+300", "#fff"); sfx.stomp(); sfx.ole(); puff(toro.x + toro.w / 2, toro.y, "#d8b27a", 14);
+        say("¡Olé! Has tumbado al toro", 1.8);
+        stamps.forEach(function (s) { if (s.m === "toro" && !s.taken) { s.m = "suelto"; s.y = Math.max(s.y, GY - 92); } }); // el sello se queda flotando a mano
+      } else if (overlap(P, { x: toro.x + 8, y: toro.y + 4, w: toro.w - 10, h: toro.h - 4 })) hurt();
       // si el toro te adelanta (por ejemplo, al dejarlo pasar para quitarle el sello), se va solo al corral y no se queda bloqueando
       if (toro.active && toro.x > P.x + P.w + 24) { toro.active = false; toro.done = true; toro.gone = 4; toro.fade = 1; say("El toro se mete en el corral", 1.6); }
-      if (P.x > triggers.toroEnd) { toro.active = false; toro.done = true; toro.gone = 4; toro.fade = 1; score += 300; nToro++; sfx.ole(); say("¡Olé! El toro entra al corral +300", 2.2); }
+      if (toro.active && P.x > triggers.toroEnd) { toro.active = false; toro.done = true; toro.gone = 4; toro.fade = 1; score += 300; nToro++; sfx.ole(); say("¡Olé! El toro entra al corral +300", 2.2); }
     }
+    if (toro.fall > 0) { toro.fall -= dt; toro.x += 60 * dt; toro.y += toro.vy * dt; toro.vy += 900 * dt; }
     if (toro.gone > 0) { // corre hasta el corral y se mete dentro
       toro.gone -= dt;
       if (toro.x + toro.w / 2 < triggers.corral) { toro.x += 180 * dt; toro.y = GY - toro.h; }
@@ -599,7 +606,7 @@
       ["Monedas", nCoins + " × 10", "+" + nCoins * 10],
       ["Enemigos pisados", nEn + " × 100", "+" + nEn * 100]
     ];
-    if (nToro) r.push(["Escapar del toro", nToro + " × 300", "+" + nToro * 300]);
+    if (nToro) r.push(["Superar al toro", nToro + " × 300", "+" + nToro * 300]);
     r.push(["Vidas que te quedan", lives + " × 500", "+" + winBonus.lives]);
     if (winBonus.full) {
       r.push(["Extra de rapidez", "", "+" + TIME_BONUS]);
@@ -667,6 +674,7 @@
   function drawToro(tx, ty, w, h, run) { // el toro corre hacia la derecha (la imagen mira a la izquierda)
     var bob = run ? Math.abs(Math.sin(performance.now() / 70)) * 3 : 0;
     ctx.save(); if (toro.fade !== undefined) ctx.globalAlpha = Math.max(0, toro.fade);
+    if (toro.fall > 0) { ctx.globalAlpha = Math.min(1, toro.fall / 0.8); ctx.translate(0, 2 * ty + h); ctx.scale(1, -1); bob = 0; } // patas arriba al caer
     drawSpr("toro", tx + w / 2 + 4, ty + h + 3 - bob, h * 1.35, true);
     ctx.restore();
   }
@@ -1132,7 +1140,7 @@
       if (s.boom) { circle(s.x, GY - 6, 14 * (1 - s.boom / .3) + 4, "rgba(255,207,74,.7)"); return; }
       ctx.strokeStyle = "#ffcf4a"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(s.x, s.y - 14); ctx.lineTo(s.x, s.y); ctx.stroke(); circle(s.x, s.y, 4, "#c9483f");
     });
-    if (toro.active || toro.gone > 0) {
+    if (toro.active || toro.gone > 0 || toro.fall > 0) {
       drawToro(toro.x, toro.y, toro.w, toro.h, true);
       if (toro.gone > 0) decos.forEach(function (d) { if (d.kind === "corral" && d.x > L && d.x < R) drawDeco(d); }); // el corral tapa al toro al entrar
     }
