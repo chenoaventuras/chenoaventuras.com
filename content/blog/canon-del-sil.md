@@ -37,6 +37,10 @@ faq:
   - q: "¿Cuándo operan los catamaranes del Sil?"
     a: "Según una fuente, el de Ponte do Sil funciona desde mediados de marzo hasta octubre. En invierno, desde A Abeleda hay salidas de viernes a domingo y festivos a las 11:00. Confirma siempre con cada operador."
 actividades:
+  - t: "Paseo en catamarán por los cañones del Sil"
+    u: "https://www.civitatis.com/es/doade/paseo-catamaran-canones-sil/"
+  - t: "Visita a la bodega Regina Viarum"
+    u: "https://www.civitatis.com/es/doade/visita-bodega-regina-viarum/"
   - t: "Paseo en barco por los cañones del Sil (Castro Caldelas)"
     u: "https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/"
   - t: "Free tour por el Ourense termal"

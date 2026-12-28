@@ -14,13 +14,17 @@ tags:
   - Castilla y León
 wide: true
 actividades:
+  - t: "Visita a la bodega Bruneo en Fermoselle"
+    u: "https://www.civitatis.com/es/fermoselle/visita-bodega-bruneo/"
+  - t: "Visita a las bodegas subterráneas de Fermoselle"
+    u: "https://www.civitatis.com/es/fermoselle/visita-bodegas-subterraneas-fermoselle/"
   - t: "Visita guiada por Zamora"
     u: "https://www.civitatis.com/es/zamora/visita-guiada-zamora/"
   - t: "Free tour por Zamora"
     u: "https://www.civitatis.com/es/zamora/free-tour-zamora/"
   - t: "Tour por la Zamora medieval"
     u: "https://www.civitatis.com/es/zamora/tour-zamora-medieval/"
-actividadesTitulo: 'Actividades en Zamora'
+actividadesTitulo: 'Actividades en Fermoselle y Zamora'
 faqTitulo: "Dudas sobre Fermoselle"
 faq:
   - q: "¿Cuántas bodegas hay en Fermoselle?"

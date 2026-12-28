@@ -13,11 +13,15 @@ tags:
   - Castilla y León
 wide: true
 actividades:
+  - t: "Visita guiada por Urueña"
+    u: "https://www.civitatis.com/es/uruena/visita-guiada-uruena/"
+  - t: "Entrada a la Fundación Joaquín Díaz"
+    u: "https://www.civitatis.com/es/uruena/entrada-fundacion-joaquin-diaz/"
   - t: "Free tour por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
   - t: "Visita guiada por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
-actividadesTitulo: 'Actividades en Valladolid'
+actividadesTitulo: 'Actividades en Urueña y Valladolid'
 faq:
   - q: "¿Por qué Urueña es la Villa del Libro?"
     a: "Porque en 2007 se convirtió en la primera Villa del Libro de España, con librerías, talleres y un centro dedicado a la lectura."

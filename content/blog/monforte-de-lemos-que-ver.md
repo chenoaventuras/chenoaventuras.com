@@ -12,8 +12,14 @@ cover: /assets/img/blog/monforte-de-lemos-que-ver/portada.webp
 tags:
   - Pueblos
   - Galicia
-actividadesTitulo: "Reserva actividades cerca de Monforte"
+actividadesTitulo: 'Actividades en Monforte y la Ribeira Sacra'
 actividades:
+  - t: "Visita guiada por Monforte de Lemos"
+    u: "https://www.civitatis.com/es/monforte-de-lemos/visita-guiada-monforte-lemos/"
+  - t: "Tour por los cañones del Sil desde Monforte"
+    u: "https://www.civitatis.com/es/monforte-de-lemos/tour-canones-sil/"
+  - t: "Visita a la bodega Regina Viarum"
+    u: "https://www.civitatis.com/es/doade/visita-bodega-regina-viarum/"
   - t: "Free tour por Lugo"
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
   - t: "Excursión a la Ribeira Sacra"

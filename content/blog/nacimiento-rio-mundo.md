@@ -14,6 +14,8 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Nacimiento del río Mundo'
 actividades:
+  - t: "Tour en 4x4 por el nacimiento del río Mundo"
+    u: "https://www.civitatis.com/es/riopar/tour-4x4-nacimiento-rio-mundo/"
   - t: "Tour por las Sierras de Cazorla, Segura y Las Villas"
     u: "https://www.civitatis.com/es/cazorla/tour-sierras-cazorla/"
   - t: "Visita guiada por Albacete"

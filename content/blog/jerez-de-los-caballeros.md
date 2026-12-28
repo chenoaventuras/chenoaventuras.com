@@ -12,8 +12,10 @@ tags:
   - Pueblos
   - Extremadura
 wide: true
-actividadesTitulo: 'Actividades cerca de Jerez de los Caballeros'
+actividadesTitulo: 'Actividades en Jerez de los Caballeros y cerca'
 actividades:
+  - t: "Visita guiada por Jerez de los Caballeros"
+    u: "https://www.civitatis.com/es/jerez-de-los-caballeros/visita-guiada-jerez-de-los-caballeros/"
   - t: "Visita guiada por Olivenza"
     u: "https://www.civitatis.com/es/olivenza/visita-guiada-olivenza/"
   - t: "Excursión a la Sierra de Aracena desde Sevilla"

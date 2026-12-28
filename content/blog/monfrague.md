@@ -25,6 +25,10 @@ faq:
   - q: "¿Qué ver cerca de Monfragüe?"
     a: "Plasencia, a 25 km; Trujillo, a unos 50; y el Valle del Jerte, a menos de una hora."
 actividades:
+  - t: "Avistamiento de aves en Monfragüe"
+    u: "https://www.civitatis.com/es/villarreal-de-san-carlos/avistamiento-aves-monfrague/"
+  - t: "Excursión a Monfragüe desde Plasencia"
+    u: "https://www.civitatis.com/es/plasencia/excursion-monfrague/"
   - t: "Crucero por el Tajo en Monfragüe"
     u: "https://www.civitatis.com/es/serradilla/paseo-barco-monfrague/"
   - t: "Tour histórico por Monfragüe"

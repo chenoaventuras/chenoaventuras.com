@@ -12,8 +12,10 @@ tags:
   - Pueblos
   - Extremadura
 wide: true
-actividadesTitulo: 'Actividades cerca de Zafra'
+actividadesTitulo: 'Actividades en Zafra y cerca'
 actividades:
+  - t: "Visita guiada por Zafra"
+    u: "https://www.civitatis.com/es/zafra/visita-guiada-zafra/"
   - t: "Free tour por Mérida"
     u: "https://www.civitatis.com/es/merida/visita-guiada-merida/"
   - t: "Visita guiada por el anfiteatro y teatro romano de Mérida"

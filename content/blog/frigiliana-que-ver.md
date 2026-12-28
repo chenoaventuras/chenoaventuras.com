@@ -43,8 +43,10 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
-actividadesTitulo: 'Actividades cerca de Frigiliana'
+actividadesTitulo: 'Actividades en Frigiliana y cerca'
 actividades:
+  - t: "Visita guiada por Frigiliana"
+    u: "https://www.civitatis.com/es/frigiliana/visita-guiada-frigiliana/"
   - t: "Free tour por Málaga"
     u: "https://www.civitatis.com/es/malaga/free-tour-malaga/"
   - t: "Excursión a Nerja y Frigiliana desde Málaga"

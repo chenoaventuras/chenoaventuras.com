@@ -15,9 +15,11 @@ tags:
   - Castilla-La Mancha
 wide: true
 actividades:
+  - t: "Tour por Villanueva de los Infantes al completo"
+    u: "https://www.civitatis.com/es/villanueva-de-los-infantes/visita-guiada-villanueva-infantes/"
   - t: "Tour del Quijote por Ciudad Real"
     u: "https://www.civitatis.com/es/ciudad-real/tour-quijote-ciudad-real/"
-actividadesTitulo: 'Actividades en Ciudad Real'
+actividadesTitulo: 'Actividades en Villanueva de los Infantes y cerca'
 faqTitulo: "Dudas sobre Villanueva de los Infantes"
 faq:
   - q: "¿Qué relación tiene Quevedo con Villanueva de los Infantes?"

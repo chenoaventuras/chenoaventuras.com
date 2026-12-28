@@ -12,9 +12,11 @@ tags:
   - Castilla-La Mancha
 wide: true
 actividades:
+  - t: "Visita guiada por las Lagunas de Ruidera"
+    u: "https://www.civitatis.com/es/ruidera/visita-guiada-lagunas-ruidera/"
   - t: "Tour del Quijote por Ciudad Real"
     u: "https://www.civitatis.com/es/ciudad-real/tour-quijote-ciudad-real/"
-actividadesTitulo: 'Actividades en Ciudad Real'
+actividadesTitulo: 'Actividades en las Lagunas de Ruidera'
 faqTitulo: "Dudas sobre las Lagunas de Ruidera"
 faq:
   - q: "¿Cuándo es parque natural Ruidera?"

@@ -13,11 +13,15 @@ tags:
   - Castilla y León
 wide: true
 actividades:
+  - t: "Free tour por Medina del Campo"
+    u: "https://www.civitatis.com/es/medina-del-campo/free-tour-medina-campo/"
+  - t: "Visita guiada por el Museo del Juguete"
+    u: "https://www.civitatis.com/es/medina-del-campo/visita-guiada-museo-juguete/"
   - t: "Free tour por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
   - t: "Visita guiada por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
-actividadesTitulo: 'Actividades en Valladolid'
+actividadesTitulo: 'Actividades en Medina del Campo'
 faqTitulo: "Dudas sobre Medina del Campo"
 faq:
   - q: "¿Se puede visitar el Castillo de la Mota?"

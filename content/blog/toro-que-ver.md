@@ -14,13 +14,19 @@ tags:
   - Castilla y León
 wide: true
 actividades:
+  - t: "Visita guiada por Toro y una bodega tradicional"
+    u: "https://www.civitatis.com/es/toro/visita-guiada-toro-bodega-historica/"
+  - t: "Visita guiada por Toro"
+    u: "https://www.civitatis.com/es/toro/visita-guiada-toro/"
+  - t: "Visita a las bodegas Fariña"
+    u: "https://www.civitatis.com/es/toro/visita-bodegas-farina/"
   - t: "Visita guiada por Zamora"
     u: "https://www.civitatis.com/es/zamora/visita-guiada-zamora/"
   - t: "Free tour por Zamora"
     u: "https://www.civitatis.com/es/zamora/free-tour-zamora/"
   - t: "Visita a la quesería La Antigua"
     u: "https://www.civitatis.com/es/zamora/visita-queseria-antigua/"
-actividadesTitulo: 'Actividades en Zamora'
+actividadesTitulo: 'Actividades en Toro y Zamora'
 faqTitulo: "Dudas sobre Toro"
 faq:
   - q: "¿Qué ver en Toro en un día?"
