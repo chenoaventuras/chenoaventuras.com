@@ -85,6 +85,8 @@ En <strong>2027</strong> el Miércoles de Ceniza es el <strong>10 de febrero</st
 
 <!--actividades-->
 
+<p>🏖️ <strong>¿Llegas con tiempo?</strong> Mira <a href="/blog/sitges-que-ver.html">qué ver en Sitges en un día</a>: museos, playas y casco antiguo.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

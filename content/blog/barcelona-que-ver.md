@@ -91,13 +91,13 @@ Una basílica de **Gaudí** que lleva en obras desde 1882, un casco gótico de c
 <li>🐉 <strong>Gaudí:</strong> <a href="/blog/sagrada-familia.html">Sagrada Família</a>, <a href="/blog/casa-batllo.html">Casa Batlló</a>, <a href="/blog/la-pedrera-casa-mila.html">La Pedrera</a>, <a href="/blog/park-guell.html">Park Güell</a>, <a href="/blog/casa-vicens-barcelona.html">Casa Vicens</a> y <a href="/blog/colonia-guell-barcelona.html">Colònia Güell</a>, a 20 minutos en tren.</li>
 <li>🌈 <strong>Más modernismo:</strong> <a href="/blog/palau-de-la-musica-barcelona.html">Palau de la Música</a> y <a href="/blog/hospital-sant-pau-barcelona.html">Hospital de Sant Pau</a>.</li>
 <li>🚶 <strong>Barrios y miradores:</strong> <a href="/blog/barrio-gotico-barcelona.html">Barrio Gótico</a>, <a href="/blog/montjuic-barcelona.html">Montjuïc</a>, <a href="/blog/bunkers-del-carmel.html">Búnkers del Carmel</a> y <a href="/blog/tibidabo-barcelona.html">Tibidabo</a>.</li>
-<li>⛰️ <strong>Escapadas:</strong> <a href="/blog/montserrat.html">Montserrat</a> y <a href="/blog/sant-roma-de-sau.html">Sant Romà de Sau</a>, la iglesia que asoma del pantano.</li>
+<li>⛰️ <strong>Escapadas:</strong> <a href="/blog/montserrat.html">Montserrat</a>, <a href="/blog/sitges-que-ver.html">Sitges</a>, <a href="/blog/cardona-montana-de-sal.html">Cardona y su montaña de sal</a>, <a href="/blog/rupit-que-ver.html">Rupit</a>, con su puente colgante, y <a href="/blog/sant-roma-de-sau.html">Sant Romà de Sau</a>, la iglesia que asoma del pantano.</li>
 </ul>
 
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Fiestas de Barcelona en 2027, mes a mes</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Cuándo</th><th>Fiesta</th></tr></thead><tbody>
-<tr><td>5-7 febrero</td><td><a href="/blog/llum-bcn-2027.html">Llum BCN</a> y, el 12, Santa Eulàlia</td></tr>
 <tr><td>4-10 febrero</td><td><a href="/blog/carnaval-de-sitges-2027.html">Carnaval de Sitges</a></td></tr>
+<tr><td>5-7 febrero</td><td><a href="/blog/llum-bcn-2027.html">Llum BCN</a> y, el 12, Santa Eulàlia</td></tr>
 <tr><td>23 abril</td><td><a href="/blog/sant-jordi-barcelona-2027.html">Sant Jordi</a></td></tr>
 <tr><td>23 junio</td><td><a href="/blog/sant-joan-barcelona-2027.html">Verbena de Sant Joan</a></td></tr>
 <tr><td>15-21 agosto</td><td><a href="/blog/fiestas-de-gracia-2027.html">Fiestas de Gràcia</a></td></tr>

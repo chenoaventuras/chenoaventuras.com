@@ -100,6 +100,8 @@ Te cuento su historia y desde dónde verla 👇
 <p>Ojo con las fechas del embalse: unas fuentes dicen que el pueblo quedó bajo el agua en 1962 y otras en 1965. Y si vas, ten en cuenta que la iglesia solo asoma cuando el pantano baja mucho, por la sequía; mira el nivel actual en la Agència Catalana de l'Aigua antes de desplazarte.</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el nivel antes</b>: las webs de embalses de Cataluña lo dan al día.</li><li><b>Tavertet</b>: un pueblo de piedra al borde del acantilado, a 30 minutos.</li><li><b>Rupit</b>: otro de los pueblos más bonitos de Osona, muy cerca.</li></ul></div>
 
+<p>🌉 <strong>¿Sigues de ruta?</strong> A 16 km está <a href="/blog/rupit-que-ver.html">Rupit</a>, el pueblo del puente colgante, con una cascada de más de 100 metros a un paseo.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
