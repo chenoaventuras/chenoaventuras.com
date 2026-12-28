@@ -13,7 +13,7 @@ cover: /assets/img/blog/navidad-en-madrid/portada.webp
 coverPosition: center 55%
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividades:
   - t: "Tour navideño por Madrid: Plaza Mayor, Cortylandia y luces"

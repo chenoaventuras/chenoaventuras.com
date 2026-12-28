@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Segovia antes de ir: visita guiada con Catedra
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-28
 lugar: 'Segovia'
+provincia: 'Segovia'
 lat: 40.9529
 lng: -4.1323
 excerpt: 'Qué conviene reservar en Segovia antes de ir: Alcázar, catedral, Palacio de La Granja y tours de leyendas.'
 cover: /assets/img/blog/alcazar-de-segovia/portada.webp
 tags:
   - Actividades
-  - Segovia
+  - Castilla y León
 wide: true
 faqTitulo: "Dudas sobre reservar en Segovia"
 faq:

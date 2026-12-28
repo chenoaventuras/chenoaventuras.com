@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Toledo antes de ir: Catedral Primada, tour de 
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Toledo'
+provincia: 'Toledo'
 lat: 39.8628
 lng: -4.0273
 excerpt: 'Qué conviene reservar en Toledo antes de ir: catedral, tour de las tres culturas, rutas nocturnas, subterráneos y Puy du Fou.'
 cover: /assets/img/blog/toledo/portada.webp
 tags:
   - Actividades
-  - Toledo
+  - Castilla-La Mancha
 wide: true
 faqTitulo: "Dudas sobre reservar en Toledo"
 faq:

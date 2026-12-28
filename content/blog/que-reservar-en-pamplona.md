@@ -5,6 +5,7 @@ seoDescription: 'Qué reservar en Pamplona antes de ir: free tour, tour de los S
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Pamplona'
+provincia: 'Navarra'
 lat: 42.8169
 lng: -1.6432
 excerpt: 'Qué conviene reservar en Pamplona antes de ir: free tour, Sanfermines, Selva de Irati, Baztán, Olite y excursión a Laguardia con cata.'

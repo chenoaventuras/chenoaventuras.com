@@ -8,7 +8,7 @@ lng: -0.518
 excerpt: 'Qué ver en Xàtiva (Valencia): el castillo sobre la sierra (precio y reserva online), el retrato de Felipe V boca abajo, la ciudad de los papas Borja, la Seu y sus fuentes.'
 cover: /assets/img/blog/xativa-que-ver/portada.webp
 tags:
-  - Spots
+  - Pueblos
   - Comunidad Valenciana
 wide: true
 faq:

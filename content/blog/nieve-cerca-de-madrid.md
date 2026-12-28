@@ -13,7 +13,7 @@ excerpt: 'Los sitios con nieve más cerca de Madrid: Navacerrada, Cotos y Valdes
 cover: /assets/img/blog/nieve-cerca-de-madrid/valdesqui.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividades:
   - t: "Paseo con raquetas de nieve por la Sierra de Guadarrama"

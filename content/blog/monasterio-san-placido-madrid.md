@@ -11,7 +11,7 @@ excerpt: 'La iglesia del Monasterio de San Plácido, en Malasaña, guarda una An
 cover: /assets/img/blog/monasterio-san-placido-madrid/portada.webp
 tags:
   - Spots
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividades:
   - t: "Free tour por Chueca y Malasaña (incluye San Antonio de los Alemanes)"

@@ -23,7 +23,7 @@ excerpt: 'Navidad en Fuenlabrada 2026: Paseo de la Navidad, Espacio Fantasía, m
 cover: /assets/img/blog/navidad-en-fuenlabrada/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Fuenlabrada para estas Navidades'
 actividades:

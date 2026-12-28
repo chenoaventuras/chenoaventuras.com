@@ -23,7 +23,7 @@ excerpt: 'Navidad en Cartagena 2026: encendido con 300 drones, mercadillos, bele
 cover: /assets/img/blog/cartagena-que-ver/puerto.webp
 tags:
   - Actividades
-  - Murcia
+  - Región de Murcia
 wide: true
 actividadesTitulo: 'Planes en Cartagena para estas Navidades'
 actividades:

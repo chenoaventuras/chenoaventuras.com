@@ -12,7 +12,7 @@ excerpt: 'Los belenes vivientes de la Comunidad de Madrid que aún puedes ver en
 cover: /assets/img/blog/belen-viviente-buitrago-del-lozoya/escena.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes de Navidad en Madrid'
 actividades:

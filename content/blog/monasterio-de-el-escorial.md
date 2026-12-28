@@ -11,7 +11,7 @@ excerpt: 'El Real Monasterio de San Lorenzo de El Escorial, Patrimonio Mundial: 
 cover: /assets/img/blog/monasterio-de-el-escorial/portada.webp
 tags:
   - Spots
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Entradas y visitas a El Escorial'
 actividades:

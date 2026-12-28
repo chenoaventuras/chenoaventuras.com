@@ -12,7 +12,7 @@ excerpt: 'Mi guía completa del Pirineo Aragonés: 30 pueblos, rutas, cascadas e
 cover: /assets/img/blog/pirineo/cazadores-monte-perdido.webp
 coverPosition: center 50%
 tags:
-  - Actividades
+  - Spots
   - Aragón
 igPermalink: 'https://www.instagram.com/p/DbtQJiPDJwy/'
 guia: /assets/guias/guia-pirineo-aragones-chenoaventuras.pdf

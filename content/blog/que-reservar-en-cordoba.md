@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Córdoba antes de ir: entradas y visita guiada
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Córdoba'
+provincia: 'Córdoba'
 lat: 37.8882
 lng: -4.7794
 excerpt: 'Qué conviene reservar en Córdoba antes de ir: Mezquita-Catedral, Medina Azahara (también nocturna) y free tour.'
 cover: /assets/img/blog/cordoba-que-ver/portada.webp
 tags:
   - Actividades
-  - Córdoba
+  - Andalucía
 wide: true
 faqTitulo: "Dudas sobre reservar en Córdoba"
 faq:

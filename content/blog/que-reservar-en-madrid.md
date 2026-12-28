@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Madrid antes de viajar: Palacio Real, Museo de
 date: 2026-12-11T12:00:00.000Z
 updated: 2026-12-28
 lugar: 'Madrid'
+provincia: 'Madrid'
 lat: 40.4168
 lng: -3.7038
 excerpt: 'Qué entradas y tours de Madrid conviene reservar antes de ir: Palacio Real, Prado, free tours y excursiones a Toledo, Segovia y El Escorial.'
 cover: /assets/img/blog/madrid-que-ver/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 faqTitulo: "Dudas sobre reservar en Madrid"
 faq:

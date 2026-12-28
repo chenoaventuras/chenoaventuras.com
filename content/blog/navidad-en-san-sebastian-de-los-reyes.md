@@ -23,7 +23,7 @@ excerpt: 'Navidad en San Sebastián de los Reyes 2026: Mercado de Navidad del 11
 cover: /assets/img/blog/navidad-en-san-sebastian-de-los-reyes/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en San Sebastián de los Reyes para estas Navidades'
 actividades:

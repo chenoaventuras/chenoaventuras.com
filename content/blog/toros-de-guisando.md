@@ -12,7 +12,7 @@ coche: true
 excerpt: 'Cuatro animales de granito tallados hace más de dos mil años, en fila en un prado de Ávila. Aquí se firmó en 1468 el pacto que convirtió a Isabel en heredera de Castilla. A una hora de Madrid. Con horarios, precio y días gratis.'
 cover: /assets/img/blog/toros-de-guisando/portada.webp
 tags:
-  - Curiosidades
+  - Spots
   - Castilla y León
 wide: true
 actividades:

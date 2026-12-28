@@ -1078,6 +1078,14 @@ const ISLAS = {
   ],
 };
 const ISLAS_ORDEN = { Canarias: ["Lanzarote", "La Graciosa", "Fuerteventura", "Gran Canaria", "Tenerife", "La Gomera", "La Palma", "El Hierro"], "Islas Baleares": ["Mallorca", "Menorca", "Ibiza", "Formentera"] };
+const CIUDADES = [
+  ["Barcelona", "Cataluña", "Barcelona"], ["Bilbao", "País Vasco", "Bizkaia"], ["Cádiz", "Andalucía", "Cádiz"],
+  ["Córdoba", "Andalucía", "Córdoba"], ["Granada", "Andalucía", "Granada"], ["Madrid", "Comunidad de Madrid", "Madrid"],
+  ["Málaga", "Andalucía", "Málaga"], ["Mallorca", "Islas Baleares", "Mallorca"], ["Salamanca", "Castilla y León", "Salamanca"],
+  ["San Sebastián", "País Vasco", "Gipuzkoa"], ["Santiago de Compostela", "Galicia", "A Coruña"], ["Segovia", "Castilla y León", "Segovia"],
+  ["Sevilla", "Andalucía", "Sevilla"], ["Tenerife", "Canarias", "Tenerife"], ["Toledo", "Castilla-La Mancha", "Toledo"],
+  ["Valencia", "Comunidad Valenciana", "Valencia"], ["Zaragoza", "Aragón", "Zaragoza"],
+];
 const REGION_LABEL = { Canarias: "Islas Canarias" };
 // Comunidades y ciudades autónomas de España (lo demás es un destino de fuera).
 const ESPANA = new Set(["Andalucía", "Aragón", "Asturias", "Canarias", "Cantabria", "Castilla y León", "Castilla-La Mancha", "Cataluña", "Ceuta", "Comunidad de Madrid", "Comunidad Valenciana", "Extremadura", "Galicia", "Islas Baleares", "La Rioja", "Melilla", "Navarra", "País Vasco", "Región de Murcia"]);
@@ -1491,9 +1499,14 @@ for (const p of posts) {
   const r = regionOf(p);
   if (r === "Marruecos") p.tags.push(r);
 }
-// Aviso si aparece una zona que no es una comunidad (ni Marruecos): hay que añadirla a TAG_ALIAS.
-for (const p of posts) for (const t of p.tags) {
-  if (!TAG_TYPES.includes(t) && !ESPANA.has(t) && t !== "Marruecos") console.warn(`⚠ ${p.slug}: la etiqueta «${t}» no es una comunidad (ver TAG_ALIAS)`);
+// Toda etiqueta que no sea un tipo tiene que ser una comunidad (o Marruecos). Si alguien pone una
+// ciudad («Barcelona», «Madrid»), el buscador de la portada la saca como zona suelta con un solo plan.
+for (const p of posts) {
+  const raras = p.tags.filter((t) => !TAG_TYPES.includes(t) && !ESPANA.has(t) && t !== "Marruecos");
+  if (raras.length) {
+    console.warn(`[blog] AVISO ${p.slug}: etiqueta de zona no válida (${raras.join(", ")}). Usa la comunidad y pon la ciudad en «provincia».`);
+    p.tags = p.tags.filter((t) => !raras.includes(t));
+  }
 }
 const destinos = readDestinos(posts);
 const destinoOf = (p) => destinos.find((d) => d.slug === p.destino) || null;
@@ -1539,8 +1552,11 @@ mkdirSync(join(ROOT, "assets", "data"), { recursive: true });
       return { v: t, l: REGION_LABEL[t] || t, n: ps.length, provs: ext ? [] : provs, ext };
     })
     .sort((a, b) => a.l.localeCompare(b.l, "es"));
+  // Accesos directos del buscador: eliges la ciudad y se rellenan solas la comunidad y la provincia o isla.
+  const ciudades = CIUDADES.filter(([, c, p]) => zonas.some((z) => z.v === c && z.provs.some((x) => x.v === p)))
+    .map(([l, c, p]) => ({ l, c, p })).sort((a, b) => a.l.localeCompare(b.l, "es"));
   const tipos = TAG_TYPES.filter((t) => t !== "Descuentos").map((t) => ({ v: t, n: count(t) })).filter((x) => x.n);
-  writeFileSync(join(ROOT, "assets", "data", "zonas.json"), JSON.stringify({ zonas, tipos, total: visibles.length }));
+  writeFileSync(join(ROOT, "assets", "data", "zonas.json"), JSON.stringify({ zonas, ciudades, tipos, total: visibles.length }));
   // Cobertura por provincia/isla (la usa scripts/zona-del-dia.mjs para los posts diarios automáticos).
   const cobertura = {};
   for (const p of visibles) {

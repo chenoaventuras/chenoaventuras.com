@@ -11,7 +11,7 @@ excerpt: 'El Palacio del Capricho de Madrid abrió por primera vez el 4 de dicie
 cover: /assets/img/blog/palacio-del-capricho-madrid/portada.webp
 tags:
   - Spots
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Visitas guiadas en Madrid'
 actividades:

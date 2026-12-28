@@ -9,7 +9,7 @@ provincia: 'Asturias'
 excerpt: 'MUMI, Museo de la Minería y de la Industria de Asturias en El Entrego: la réplica de una mina, la visita guiada por mineros, cómo reservar y cómo llegar.'
 cover: /assets/img/blog/mumi-museo-de-la-mineria/portada.webp
 tags:
-  - Actividades
+  - Spots
   - Asturias
 wide: true
 actividades:

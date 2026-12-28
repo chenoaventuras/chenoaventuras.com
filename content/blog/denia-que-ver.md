@@ -10,7 +10,7 @@ lng: 0.1057
 excerpt: 'Qué ver en Dénia: un castillo frente al mar, un barrio de pescadores de colores, calas para bucear y una cueva tallada a mano en el acantilado. Con horarios, reserva y paseos en barco.'
 cover: /assets/img/blog/denia-que-ver/portada.webp
 tags:
-  - Spots
+  - Pueblos
   - Comunidad Valenciana
 wide: true
 actividadesTitulo: 'Planes en Dénia, por tierra y por mar'

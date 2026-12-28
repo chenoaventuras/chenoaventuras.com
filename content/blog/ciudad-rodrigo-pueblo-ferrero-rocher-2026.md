@@ -11,7 +11,7 @@ lng: -6.533
 excerpt: 'Ciudad Rodrigo (Salamanca) ha ganado el pueblo de Navidad de Ferrero Rocher 2026. Las luces se encendieron el 16 de diciembre en la Plaza Mayor. Cómo llegar, qué ver y un plan para visitarla.'
 cover: /assets/img/blog/ciudad-rodrigo-que-ver/portada.webp
 tags:
-  - Spots
+  - Pueblos
   - Castilla y León
 evento: true
 wide: true

@@ -12,7 +12,7 @@ excerpt: 'Cortylandia 2026 se estrenó el 20 de noviembre en El Corte Inglés de
 cover: /assets/img/blog/cortylandia-2026/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 eventoInfo:
   nombre: 'Cortylandia 2026: Estación Invernal'

@@ -6,6 +6,7 @@ date: 2026-12-09T18:00:00.000Z
 updated: 2026-12-09
 destino: pirineo-aragones
 lugar: 'Fiscal'
+provincia: 'Huesca'
 lat: 42.4955
 lng: -0.1198
 excerpt: 'La Tirolina Ordesa Pirineos, en Fiscal (Huesca), se anuncia como la más rápida del mundo: más de 2 km y hasta 160 km/h. Precio, peso, vuelo en pareja, bono regalo y cómo reservar.'

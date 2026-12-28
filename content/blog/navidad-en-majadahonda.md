@@ -23,7 +23,7 @@ excerpt: 'Navidad en Majadahonda 2026: pista de hielo nueva en los Jardinillos, 
 cover: /assets/img/blog/navidad-en-majadahonda/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Majadahonda para estas Navidades'
 actividades:

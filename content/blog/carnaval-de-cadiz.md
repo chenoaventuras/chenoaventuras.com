@@ -12,7 +12,7 @@ evento: true
 excerpt: 'El Carnaval de Cádiz 2027 se celebra del 4 al 14 de febrero. Te cuento las fechas del concurso del Falla, qué son las chirigotas, comparsas y coros y dónde escucharlos gratis por la calle.'
 cover: /assets/img/blog/carnaval-de-cadiz/portada.webp
 tags:
-  - Spots
+  - Actividades
   - Andalucía
 wide: true
 actividades:

@@ -11,7 +11,7 @@ excerpt: 'Todo para visitar el Museo del Prado: precio de la entrada y reducidas
 cover: /assets/img/blog/museo-del-prado/portada.webp
 tags:
   - Spots
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Entradas y visitas guiadas al Prado'
 actividades:

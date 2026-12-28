@@ -23,7 +23,7 @@ excerpt: 'Navidad en Aranjuez 2026: encendido de luces, árbol de 14 metros, pis
 cover: /assets/img/blog/aranjuez-que-ver/palacio.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Aranjuez para estas Navidades'
 actividades:

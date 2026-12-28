@@ -22,7 +22,7 @@ eventoInfo:
 excerpt: 'Jarramplas 2027 en Piornal (Cáceres), el 19 y 20 de enero: quién es el diablo de las cintas de colores, por qué le tiran nabos, cómo verlo sin riesgos y qué más ver en el Valle del Jerte.'
 cover: /assets/img/blog/jarramplas-piornal-2027/portada.webp
 tags:
-  - Curiosidades
+  - Actividades
   - Extremadura
 wide: true
 actividadesTitulo: 'Para aprovechar tu viaje al Jerte'

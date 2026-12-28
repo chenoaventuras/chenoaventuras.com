@@ -21,7 +21,7 @@ eventoInfo:
 excerpt: 'Carnaval Internacional de Maspalomas 2027, del 2 al 14 de marzo: «Un mundo de juguetes», la gran cabalgata, la gala drag, el Día del Turista y dónde verlo en el sur de Gran Canaria.'
 cover: /assets/img/blog/carnaval-de-maspalomas-2027/portada.webp
 tags:
-  - Curiosidades
+  - Actividades
   - Canarias
 wide: true
 actividadesTitulo: 'Excursiones desde Maspalomas'

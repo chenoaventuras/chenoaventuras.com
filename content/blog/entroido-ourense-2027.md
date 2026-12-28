@@ -24,7 +24,7 @@ excerpt: 'El Entroido de Ourense 2027: programa completo de Xinzo de Limia, fech
 cover: /assets/img/blog/entroido-ourense-2027/portada.webp
 tags:
   - Actividades
-  - Ourense
+  - Galicia
 wide: true
 actividadesTitulo: 'Planes cerca de Ourense'
 actividades:

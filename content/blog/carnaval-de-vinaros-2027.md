@@ -21,7 +21,7 @@ eventoInfo:
 excerpt: 'Carnaval de Vinaròs 2027, del 23 de enero al 8 de febrero: 45 años de fiesta, más de treinta comparsas, los días de los grandes desfiles, las entradas y qué ver cerca.'
 cover: /assets/img/blog/carnaval-de-vinaros-2027/portada.webp
 tags:
-  - Curiosidades
+  - Actividades
   - Comunidad Valenciana
 wide: true
 actividadesTitulo: 'Para completar la escapada'

@@ -23,7 +23,7 @@ excerpt: 'Carnaval de Madrid 2027, del 6 al 10 de febrero: el desfile que acaba 
 cover: /assets/img/blog/carnaval-de-madrid-2027/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Aprovecha el viaje: qué hacer en Madrid'
 actividades:

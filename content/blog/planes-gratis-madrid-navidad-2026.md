@@ -23,7 +23,7 @@ excerpt: 'Los planes gratis de la Navidad de Madrid 2026: las luces, Cortylandia
 cover: /assets/img/blog/navidad-en-madrid/gran-via.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Madrid para estas Navidades'
 actividades:

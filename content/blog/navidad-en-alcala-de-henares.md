@@ -23,7 +23,7 @@ excerpt: 'Navidad en Alcalá de Henares 2026: el mercado navideño de la plaza d
 cover: /assets/img/blog/navidad-en-alcala-de-henares/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Alcalá de Henares para estas Navidades'
 actividades:

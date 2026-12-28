@@ -23,7 +23,7 @@ excerpt: 'Navidad en Alcorcón 2026: luces desde el 3 de diciembre, belén munic
 cover: /assets/img/blog/navidad-en-alcorcon/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Alcorcón para estas Navidades'
 actividades:

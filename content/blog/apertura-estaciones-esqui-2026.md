@@ -10,7 +10,6 @@ excerpt: 'Qué estaciones de esquí están abiertas en la Navidad de 2026-2027, 
 cover: /assets/img/blog/apertura-estaciones-esqui-2026/portada.webp
 tags:
   - Actividades
-  - Naturaleza
 wide: true
 updated: 2026-12-28
 actividadesTitulo: 'Clases y planes en la nieve'

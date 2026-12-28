@@ -24,7 +24,7 @@ excerpt: 'Navidad en Alcobendas 2026: Navibendas con pista de hielo hasta el 10 
 cover: /assets/img/blog/navidad-en-alcobendas/portada-navibendas.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Alcobendas para estas Navidades'
 actividades:

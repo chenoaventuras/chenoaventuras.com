@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Santiago de Compostela antes de ir: visita gui
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Santiago de Compostela'
+provincia: 'A Coruña'
 lat: 42.8805
 lng: -8.5457
 excerpt: 'Qué conviene reservar en Santiago de Compostela: catedral, free tour y excursiones a Finisterre, Muxía y la Costa da Morte.'
 cover: /assets/img/blog/santiago-de-compostela-que-ver/portada.webp
 tags:
   - Actividades
-  - Santiago de Compostela
+  - Galicia
 wide: true
 faqTitulo: "Dudas sobre reservar en Santiago de Compostela"
 faq:

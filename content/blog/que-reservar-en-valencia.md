@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Valencia antes de ir: Ciudad de las Artes y la
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Valencia'
+provincia: 'Valencia'
 lat: 39.4699
 lng: -0.3763
 excerpt: 'Qué conviene reservar en Valencia antes de ir: Oceanogràfic, Ciudad de las Artes y las Ciencias, Bioparc, Albufera y excursiones.'
 cover: /assets/img/blog/valencia-que-ver/portada.webp
 tags:
   - Actividades
-  - Valencia
+  - Comunidad Valenciana
 wide: true
 faqTitulo: "Dudas sobre reservar en Valencia"
 faq:

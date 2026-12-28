@@ -11,7 +11,7 @@ excerpt: 'Los Molinos: un pueblo de la Sierra de Guadarrama con iglesia renacent
 cover: /assets/img/blog/los-molinos-que-ver/portada.webp
 tags:
   - Pueblos
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Los Molinos y la Sierra de Guadarrama'
 actividades:

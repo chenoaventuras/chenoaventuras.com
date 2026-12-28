@@ -11,7 +11,7 @@ evento: true
 excerpt: 'Málaga enciende la Navidad el 27 de noviembre de 2026 en calle Larios, con concierto gratis de El Kanka. Horarios del espectáculo de luz y sonido, el videomapping de la Catedral y consejos para verlo sin agobios.'
 cover: /assets/img/blog/navidad-en-malaga/portada.webp
 tags:
-  - Spots
+  - Actividades
   - Andalucía
 wide: true
 actividades:

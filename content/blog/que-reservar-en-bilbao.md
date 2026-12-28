@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Bilbao antes de ir: Museo Guggenheim, free tou
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Bilbao'
+provincia: 'Bizkaia'
 lat: 43.263
 lng: -2.935
 excerpt: 'Qué conviene reservar en Bilbao antes de ir: Guggenheim, paseo en barco, San Juan de Gaztelugatxe y San Sebastián.'
 cover: /assets/img/blog/bilbao-que-ver/portada.webp
 tags:
   - Actividades
-  - Bilbao
+  - País Vasco
 wide: true
 faqTitulo: "Dudas sobre reservar en Bilbao"
 faq:

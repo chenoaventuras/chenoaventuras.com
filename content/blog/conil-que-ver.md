@@ -10,7 +10,7 @@ lng: -6.0885
 excerpt: 'Siete calas entre acantilados rojos donde esconderse del levante, un pueblo blanco pegado a la playa y barcos que salen a ver pescar atunes gigantes. Esto es Conil.'
 cover: /assets/img/blog/conil-que-ver/portada.webp
 tags:
-  - Spots
+  - Pueblos
   - Andalucía
 wide: true
 actividadesTitulo: 'Planes y excursiones en Conil'

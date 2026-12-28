@@ -12,7 +12,7 @@ excerpt: 'Parque Europa de Torrejón de Ardoz: un parque gratis con réplicas de
 cover: /assets/img/blog/parque-europa-torrejon/portada.webp
 tags:
   - Spots
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 coche: true
 actividadesTitulo: 'Actividades cerca de Parque Europa'

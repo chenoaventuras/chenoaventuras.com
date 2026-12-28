@@ -12,7 +12,7 @@ excerpt: 'Getávoli 2026, el parque temático de Navidad de Getafe: abre el 3 de
 cover: /assets/img/blog/getavoli-getafe-2026/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 eventoInfo:
   nombre: 'Getávoli 2026, parque temático de la Navidad de Getafe'

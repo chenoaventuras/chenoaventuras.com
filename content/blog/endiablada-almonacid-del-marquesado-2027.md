@@ -22,7 +22,7 @@ eventoInfo:
 excerpt: 'La Endiablada 2027, del 1 al 4 de febrero en Almonacid del Marquesado (Cuenca): programa hora a hora, qué día elegir, la leyenda de los diablos y cómo llegar.'
 cover: /assets/img/blog/endiablada-almonacid-del-marquesado-2027/portada.webp
 tags:
-  - Curiosidades
+  - Actividades
   - Castilla-La Mancha
 wide: true
 actividadesTitulo: 'Para aprovechar el viaje a Cuenca'

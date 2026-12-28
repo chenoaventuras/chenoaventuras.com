@@ -10,7 +10,7 @@ lng: -6.72
 excerpt: 'Lago de Sanabria y Puebla de Sanabria (Zamora): el mayor lago glaciar de la península, sus playas, la leyenda de Valverde de Lucerna, rutas por el parque natural y qué ver en el pueblo.'
 cover: /assets/img/blog/puebla-de-sanabria/portada.webp
 tags:
-  - Spots
+  - Pueblos
   - Castilla y León
 wide: true
 actividades:

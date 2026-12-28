@@ -11,7 +11,6 @@ excerpt: 'Calendario de fiestas de enero de 2027 en España: mascaradas, hoguera
 cover: /assets/img/blog/tamborrada-san-sebastian-2027/portada.webp
 tags:
   - Actividades
-  - Curiosidades
 wide: true
 actividadesTitulo: 'Planes para esos días'
 actividades:

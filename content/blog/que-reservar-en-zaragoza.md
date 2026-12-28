@@ -5,6 +5,7 @@ seoDescription: 'Qué reservar en Zaragoza antes de ir: visita guiada por la Bas
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Zaragoza'
+provincia: 'Zaragoza'
 lat: 41.6563
 lng: -0.8765
 excerpt: 'Qué conviene reservar en Zaragoza antes de ir: Basílica del Pilar, free tour, tapas y excursión a Ordesa y Monte Perdido.'

@@ -12,7 +12,7 @@ excerpt: 'Cehegín: el casco antiguo Conjunto Histórico-Artístico con más de 
 cover: /assets/img/blog/cehegin-que-ver/portada.webp
 tags:
   - Pueblos
-  - Murcia
+  - Región de Murcia
 wide: true
 actividadesTitulo: 'Visitas en Cehegín y el Noroeste'
 actividades:

@@ -9,7 +9,7 @@ lng: -3.9653
 excerpt: 'Las cuevas del Monte Castillo en Puente Viesgo: El Castillo, con algunas de las pinturas más antiguas del mundo, Las Monedas, cómo reservar, precios, horarios y qué ver en el pueblo.'
 cover: /assets/img/blog/cuevas-de-puente-viesgo/portada.webp
 tags:
-  - Curiosidades
+  - Spots
   - Cantabria
 wide: true
 faq:

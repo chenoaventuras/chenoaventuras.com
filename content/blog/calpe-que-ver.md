@@ -10,8 +10,7 @@ lng: 0.0445
 excerpt: 'Al Peñón de Ifach solo suben 300 personas al día y hay que reservar gratis. Te cuento cómo hacerlo, qué hay tras el túnel y qué más ver en Calpe.'
 cover: /assets/img/blog/calpe-que-ver/portada.webp
 tags:
-  - Rutas
-  - Spots
+  - Pueblos
   - Comunidad Valenciana
 wide: true
 actividadesTitulo: 'Barcos y tours en Calpe y alrededores'

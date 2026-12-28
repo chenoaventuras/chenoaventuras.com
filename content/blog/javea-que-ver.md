@@ -10,7 +10,7 @@ lng: 0.1630
 excerpt: 'Qué ver en Jávea: un casco antiguo de piedra dorada, once molinos sobre el mar, 15 miradores y algunas de las calas más bonitas de Alicante. Con aparcamiento, horarios y barcos.'
 cover: /assets/img/blog/javea-que-ver/portada.webp
 tags:
-  - Spots
+  - Pueblos
   - Comunidad Valenciana
 wide: true
 actividadesTitulo: 'Kayak, barcos y tours en Jávea'

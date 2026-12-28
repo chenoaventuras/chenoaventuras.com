@@ -11,7 +11,7 @@ excerpt: 'Patrimonio Nacional sube precios el 1 de enero de 2027: Palacio Real d
 cover: /assets/img/blog/palacio-real-de-madrid/plaza-armeria.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Entradas y visitas guiadas'
 actividades:

@@ -12,7 +12,7 @@ coche: true
 excerpt: 'Un castillo del siglo XV que parece de cuento, con una colección de arte y antigüedades dentro, y un pueblo de soportales de madera en plena Tierra de Campos, a media hora de Valladolid y Palencia.'
 cover: /assets/img/blog/castillo-de-ampudia/portada.webp
 tags:
-  - Pueblos
+  - Spots
   - Castilla y León
 wide: true
 actividades:

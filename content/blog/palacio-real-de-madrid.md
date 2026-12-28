@@ -11,7 +11,7 @@ excerpt: 'El Palacio Real de Madrid: precio de las entradas, horario por tempora
 cover: /assets/img/blog/palacio-real-de-madrid/portada.webp
 tags:
   - Spots
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Entradas y visitas al Palacio Real'
 actividades:

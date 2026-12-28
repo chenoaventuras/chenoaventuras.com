@@ -5,6 +5,7 @@ seoDescription: 'Qué reservar en Oviedo antes de ir: visita guiada por la ciuda
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Oviedo'
+provincia: 'Asturias'
 lat: 43.3614
 lng: -5.8494
 excerpt: 'Qué conviene reservar en Oviedo antes de ir: catedral, free tour y excursiones a Covadonga, la costa y Las Catedrales.'

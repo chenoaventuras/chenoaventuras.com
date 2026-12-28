@@ -8,7 +8,7 @@ lng: 0.3318
 excerpt: 'Dag Shang Kagyu, el templo budista de Panillo (Huesca): estupa, ruedas de oración y un monasterio tibetano en el Pirineo. Cómo visitarlo y otros templos budistas de España.'
 cover: /assets/img/blog/templo-budista-panillo/portada.webp
 tags:
-  - Curiosidades
+  - Spots
   - Aragón
 wide: true
 actividadesTitulo: 'Actividades cerca de Dag Shang Kagyu (Panillo)'

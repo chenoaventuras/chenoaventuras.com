@@ -13,7 +13,7 @@ excerpt: 'Navidad en Murcia 2026: luces encendidas desde el 21 de noviembre, el 
 cover: /assets/img/blog/navidad-en-murcia/portada.webp
 tags:
   - Actividades
-  - Murcia
+  - Región de Murcia
 wide: true
 actividadesTitulo: "Planes cerca de Murcia para estas Navidades"
 actividades:

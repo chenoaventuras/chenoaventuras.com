@@ -23,7 +23,7 @@ excerpt: 'Navidad en Leganés 2026: programa «Leganés tiene estrella» del 11 
 cover: /assets/img/blog/navidad-en-leganes/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Leganés para estas Navidades'
 actividades:

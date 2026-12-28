@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Barcelona antes de ir: Sagrada Família, Park 
 date: 2026-12-11T12:00:00.000Z
 updated: 2026-12-11
 lugar: 'Barcelona'
+provincia: 'Barcelona'
 lat: 41.3851
 lng: 2.1734
 excerpt: 'Qué entradas y tours de Barcelona conviene reservar antes de ir: Sagrada Família, Park Güell, Casa Batlló, La Pedrera y excursiones.'
 cover: /assets/img/blog/barcelona-que-ver/portada.webp
 tags:
   - Actividades
-  - Barcelona
+  - Cataluña
 wide: true
 faqTitulo: "Dudas sobre reservar en Barcelona"
 faq:

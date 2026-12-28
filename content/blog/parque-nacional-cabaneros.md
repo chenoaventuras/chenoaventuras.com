@@ -9,7 +9,7 @@ lng: -4.4870
 excerpt: 'Guía del Parque Nacional de Cabañeros, entre Ciudad Real y Toledo: la raña llena de ciervos, la berrea de otoño, las rutas del Boquerón del Estena, la Plaza de los Moros, la Gargantilla y el Chorro de los Navalucillos, los centros de visitantes y la historia del campo de tiro que nunca fue.'
 cover: /assets/img/blog/parque-nacional-cabaneros/portada.webp
 tags:
-  - Actividades
+  - Spots
   - Castilla-La Mancha
 wide: true
 actividadesTitulo: 'Actividades cerca de Parque Nacional de Cabañeros'

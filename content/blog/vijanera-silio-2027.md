@@ -22,7 +22,7 @@ eventoInfo:
 excerpt: 'La Vijanera 2027 en Silió (Cantabria), el domingo 3 de enero: programa hora a hora, cuándo llegar para poder aparcar, qué significa cada personaje y qué ver cerca.'
 cover: /assets/img/blog/vijanera-silio-2027/portada.webp
 tags:
-  - Curiosidades
+  - Actividades
   - Cantabria
 wide: true
 actividadesTitulo: 'Para aprovechar el viaje a Cantabria'

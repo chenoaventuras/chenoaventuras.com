@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Málaga antes de ir: Alcazaba y Teatro Romano,
 date: 2026-12-11T12:00:00.000Z
 updated: 2026-12-11
 lugar: 'Málaga'
+provincia: 'Málaga'
 lat: 36.7213
 lng: -4.4214
 excerpt: 'Qué visitas y excursiones de Málaga conviene reservar antes de ir: Alcazaba, Caminito del Rey, Nerja, Frigiliana y Antequera.'
 cover: /assets/img/blog/malaga-que-ver/portada.webp
 tags:
   - Actividades
-  - Málaga
+  - Andalucía
 wide: true
 faqTitulo: "Dudas sobre reservar en Málaga"
 faq:

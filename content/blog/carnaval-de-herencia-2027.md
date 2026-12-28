@@ -21,7 +21,7 @@ eventoInfo:
 excerpt: 'Carnaval de Herencia 2027, del 30 de enero al 10 de febrero: el Ofertorio del martes 9, el «puñao», Perlé y su pijama de rayas, el programa día a día y qué ver cerca.'
 cover: /assets/img/blog/carnaval-de-herencia-2027/portada.webp
 tags:
-  - Curiosidades
+  - Actividades
   - Castilla-La Mancha
 wide: true
 actividadesTitulo: 'Para completar la escapada por La Mancha'

@@ -8,7 +8,7 @@ lng: -1.5426
 excerpt: 'La Cueva de las Brujas de Zugarramurdi (Navarra): la historia real de los akelarres y el auto de fe de 1610, qué ver en la cueva y el Museo de las Brujas, precios y cómo llegar.'
 cover: /assets/img/blog/cuevas-de-zugarramurdi/portada.webp
 tags:
-  - Pueblos
+  - Spots
   - Navarra
 wide: true
 faq:

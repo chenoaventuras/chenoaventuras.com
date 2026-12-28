@@ -1263,7 +1263,9 @@
   const zs = box.querySelector("[data-zona]"), ps = box.querySelector("[data-prov]");
   const ts = box.querySelector("[data-tipo]");
   const count = box.querySelector("[data-count]"), go = box.querySelector("[data-go]"), tag = box.querySelector("[data-tag]");
-  zs.innerHTML = '<option value="">Cualquier zona</option>' + z.zonas.map((x) => `<option value="${x.v}">${x.l || x.v}</option>`).join("");
+  const opZonas = z.zonas.map((x) => `<option value="${x.v}">${x.l || x.v}</option>`).join("");
+  const ciudades = z.ciudades || [];
+  zs.innerHTML = '<option value="">Cualquier zona</option>' + (ciudades.length ? `<optgroup label="Ciudades y destinos">${ciudades.map((x, i) => `<option value="ciudad:${i}">${x.l}</option>`).join("")}</optgroup><optgroup label="Comunidades">${opZonas}</optgroup>` : opZonas);
   if (ts) ts.innerHTML = '<option value="">De todo</option>' + (z.tipos || []).map((x) => `<option value="${x.v}">${x.v}</option>`).join("");
   function fillProv() {
     const zona = z.zonas.find((x) => x.v === zs.value);
@@ -1360,7 +1362,14 @@
   // Cada vez que eliges algo, Cheno teclea.
   const mano = box.querySelector("[data-mano]");
   const teclear = () => { if (!mano) return; mano.classList.remove("tecleo"); void mano.offsetWidth; mano.classList.add("tecleo"); };
-  zs.addEventListener("change", () => { teclear(); fillProv(); paint(); });
+  zs.addEventListener("change", () => {
+    teclear();
+    const ciudad = /^ciudad:(\d+)$/.exec(zs.value) && ciudades[+zs.value.slice(7)];
+    if (ciudad) zs.value = ciudad.c;
+    fillProv();
+    if (ciudad) ps.value = ciudad.p;
+    paint();
+  });
   ps.addEventListener("change", () => { teclear(); paint(); });
   if (ts) ts.addEventListener("change", () => { teclear(); paint(); });
   map.addEventListener("click", (e) => {

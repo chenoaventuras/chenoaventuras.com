@@ -9,7 +9,7 @@ lng: -3.2286
 excerpt: 'Guía del Parque Natural de Valderejo, en el extremo occidental de Álava: la mayor colonia de buitre leonado de Euskadi, la ruta del desfiladero del río Purón, el pueblo abandonado de Ribera y sus pinturas murales, Lalastra y la Casa del Parque, y cómo llegar.'
 cover: /assets/img/blog/parque-natural-valderejo/portada.webp
 tags:
-  - Actividades
+  - Spots
   - País Vasco
 wide: true
 actividadesTitulo: 'Actividades cerca de Valderejo'

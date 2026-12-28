@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Granada antes de ir: Alhambra y Palacios Nazar
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Granada'
+provincia: 'Granada'
 lat: 37.1773
 lng: -3.5986
 excerpt: 'Qué conviene reservar en Granada antes de ir: Alhambra, Albaicín y Sacromonte, Cahorros de Monachil y excursión a Sierra Nevada.'
 cover: /assets/img/blog/granada-que-ver/portada.webp
 tags:
   - Actividades
-  - Granada
+  - Andalucía
 wide: true
 faqTitulo: "Dudas sobre reservar en Granada"
 faq:

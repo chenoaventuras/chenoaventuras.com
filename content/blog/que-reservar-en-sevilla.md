@@ -5,13 +5,14 @@ seoDescription: 'Qué reservar en Sevilla antes de ir: visitas guiadas al Real A
 date: 2026-12-11T12:00:00.000Z
 updated: 2026-12-11
 lugar: 'Sevilla'
+provincia: 'Sevilla'
 lat: 37.3891
 lng: -5.9845
 excerpt: 'Qué visitas y tours de Sevilla conviene reservar antes de ir: Real Alcázar, catedral, Plaza de España, paseo en barco y excursiones a Itálica, Carmona y Aracena.'
 cover: /assets/img/blog/sevilla-que-ver/portada.webp
 tags:
   - Actividades
-  - Sevilla
+  - Andalucía
 wide: true
 faqTitulo: "Dudas sobre reservar en Sevilla"
 faq:

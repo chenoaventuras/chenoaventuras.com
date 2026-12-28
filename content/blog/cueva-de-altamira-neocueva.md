@@ -9,7 +9,7 @@ lng: -4.1217
 excerpt: 'Cómo visitar Altamira: la Neocueva, réplica exacta de la cueva original, el museo, precios, días gratis, si se puede entrar en la cueva auténtica y qué ver en Santillana del Mar.'
 cover: /assets/img/blog/cueva-de-altamira-neocueva/portada.webp
 tags:
-  - Curiosidades
+  - Spots
   - Cantabria
 wide: true
 faq:

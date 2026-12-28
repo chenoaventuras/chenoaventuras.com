@@ -23,7 +23,7 @@ excerpt: 'El Carnaval de Águilas 2027 va del 30 de enero al 20 de febrero: Suel
 cover: /assets/img/blog/carnaval-de-aguilas-2027/portada.webp
 tags:
   - Actividades
-  - Murcia
+  - Región de Murcia
 wide: true
 actividadesTitulo: 'Planes cerca de Águilas'
 actividades:

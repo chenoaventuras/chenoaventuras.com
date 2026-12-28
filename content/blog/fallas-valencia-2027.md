@@ -5,6 +5,7 @@ seoDescription: 'Fallas de Valencia 2027: semana grande del 15 al 19 de marzo. C
 date: 2026-12-11T22:00:00.000Z
 updated: 2026-12-11
 lugar: 'Valencia'
+provincia: 'Valencia'
 lat: 39.4699
 lng: -0.3763
 evento: true
@@ -12,7 +13,7 @@ excerpt: 'Fallas de Valencia 2027: semana grande del 15 al 19 de marzo, con la C
 cover: /assets/img/blog/valencia-que-ver/portada.webp
 tags:
   - Actividades
-  - Valencia
+  - Comunidad Valenciana
 wide: true
 faqTitulo: "Dudas sobre las Fallas 2027"
 faq:

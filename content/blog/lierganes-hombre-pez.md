@@ -9,7 +9,7 @@ lng: -3.7426
 excerpt: 'Liérganes, el pueblo del Hombre Pez: la historia de Francisco de la Vega, que desapareció en 1674 y apareció en Cádiz, el Puente Mayor, las Tetas de Liérganes y qué ver en su casco histórico.'
 cover: /assets/img/blog/lierganes-hombre-pez/portada.webp
 tags:
-  - Curiosidades
+  - Pueblos
   - Cantabria
 wide: true
 faq:

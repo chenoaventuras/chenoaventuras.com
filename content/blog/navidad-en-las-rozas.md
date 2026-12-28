@@ -23,7 +23,7 @@ excerpt: 'Navidad en Las Rozas 2026, «Navidad con Alma»: dos pistas de hielo, 
 cover: /assets/img/blog/navidad-en-las-rozas/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Las Rozas de Madrid para estas Navidades'
 actividades:

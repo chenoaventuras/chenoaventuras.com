@@ -11,7 +11,7 @@ excerpt: 'Qué conviene reservar en Palma de Mallorca antes de ir: catedral, bar
 cover: /assets/img/blog/palma-de-mallorca-que-ver/portada.webp
 tags:
   - Actividades
-  - Mallorca
+  - Islas Baleares
 wide: true
 faqTitulo: "Dudas sobre reservar en Palma de Mallorca"
 faq:

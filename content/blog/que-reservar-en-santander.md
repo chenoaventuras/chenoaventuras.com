@@ -5,6 +5,7 @@ seoDescription: 'Qué reservar en Santander antes de ir: Palacio de la Magdalena
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Santander'
+provincia: 'Cantabria'
 lat: 43.4623
 lng: -3.8099
 excerpt: 'Qué conviene reservar en Santander antes de ir: Palacio de la Magdalena, barco por la bahía y excursiones a Cabárceno, Altamira, El Soplao y Picos de Europa.'

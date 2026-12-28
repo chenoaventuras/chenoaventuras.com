@@ -23,7 +23,7 @@ excerpt: 'Los belenes de Madrid 2026: el de la Real Casa de Correos (Sol), el de
 cover: /assets/img/blog/navidad-en-madrid/arbol-sol.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 actividadesTitulo: 'Planes en Madrid para estas Navidades'
 actividades:

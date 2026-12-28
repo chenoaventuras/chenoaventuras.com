@@ -10,7 +10,7 @@ provincia: 'Álava'
 excerpt: 'Qué ver en Elciego: el Hotel Marqués de Riscal de Frank Gehry, la bodega, la visita guiada y cómo combinarlo con Laguardia. Consejos y cómo llegar.'
 cover: /assets/img/blog/elciego-que-ver/portada.webp
 tags:
-  - Spots
+  - Pueblos
   - País Vasco
 wide: true
 actividades:

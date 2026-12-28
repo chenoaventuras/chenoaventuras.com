@@ -26,7 +26,7 @@ excerpt: 'Navidad en Torrejón de Ardoz 2026: del 14 de noviembre al 10 de enero
 cover: /assets/img/blog/magicas-navidades-torrejon/portada.webp
 tags:
   - Actividades
-  - Madrid
+  - Comunidad de Madrid
 wide: true
 cocheMensaje: "<strong>Lo más cómodo para ir es el tren</strong> (Cercanías C-2 y C-7, con la estación a unos 100 metros del recinto). Si prefieres ir en coche y no tienes uno disponible, compara precios de alquiler en DiscoverCars: ves todas las compañías juntas, con el precio final y cancelación gratis."
 coche: true
