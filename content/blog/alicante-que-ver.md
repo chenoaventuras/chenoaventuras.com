@@ -86,6 +86,8 @@ Una **fortaleza sobre un monte** con vistas a todo el mar, un paseo con suelo on
 
 <p>📅 Del 4 al 9 de septiembre, los <a href="/blog/moros-y-cristianos-villena-2027.html">Moros y Cristianos de Villena</a>, en el interior de la provincia de Alicante.</p>
 
+<p>🌊 En la otra punta de la costa: <a href="/blog/denia-que-ver.html">qué ver en Dénia</a>, con la Cova Tallada y los paseos en barco.</p>
+
 <!--faq-->
 
 <p>A finales de junio, Alicante vive las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan</a>, con mascletà y cremà.</p>

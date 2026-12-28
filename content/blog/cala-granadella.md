@@ -78,7 +78,7 @@ Te cuento cómo llegar (ojo con las restricciones de verano) y cómo aprovecharl
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llega pronto</b>: el aparcamiento se llena a primera hora en verano y, cuando no hay plazas, la barrera no deja pasar.</li><li><b>Lleva calzado de agua</b>: los cantos rodados pinchan.</li><li><b>Sin sombra</b>: no hay mucha: lleva sombrilla, agua y protector.</li><li><b>Alternativas cercanas</b>: si está llena, prueba <strong>Cala Portitxol</strong> o <strong>Cala Blanca</strong>, también en Xàbia.</li><li><b>Cuida el entorno</b>: no dejes basura ni toques los fondos marinos.</li></ul></div>
 
-<p>Si estás por la zona, no te pierdas también: <a href="/blog/guadalest-que-ver.html">qué ver en Guadalest</a>, <a href="/blog/playa-de-daimus.html">Playa de Daimús</a> y <a href="/blog/benidorm-rascacielos.html">Benidorm</a>.</p>
+<p>Al otro lado del cabo está <a href="/blog/denia-que-ver.html">Dénia</a>, con su castillo, las calas de Les Rotes y la Cova Tallada. No te pierdas tampoco <a href="/blog/guadalest-que-ver.html">qué ver en Guadalest</a>, <a href="/blog/playa-de-daimus.html">Playa de Daimús</a> y <a href="/blog/benidorm-rascacielos.html">Benidorm</a>.</p>
 
 <!--faq-->
 
