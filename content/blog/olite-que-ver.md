@@ -14,13 +14,17 @@ tags:
   - Navarra
 wide: true
 actividades:
+  - t: "Visita guiada por Olite y su castillo (entrada incluida)"
+    u: "https://www.civitatis.com/es/olite/visita-guiada-olite-castillo/"
+  - t: "Visita a las bodegas Marco Real, en Olite"
+    u: "https://www.civitatis.com/es/olite/visita-bodegas-marco-real/"
   - t: "Free tour por Pamplona"
     u: "https://www.civitatis.com/es/pamplona/free-tour-pamplona/"
   - t: "Excursión a Olite y Ujué desde Pamplona"
     u: "https://www.civitatis.com/es/pamplona/olite-leyre-castillo-javier-ujue/"
   - t: "Visita guiada por Pamplona"
     u: "https://www.civitatis.com/es/pamplona/visita-guiada-pamplona/"
-actividadesTitulo: 'Actividades en Pamplona'
+actividadesTitulo: 'Actividades en Olite y Pamplona'
 faqTitulo: "Dudas sobre Olite"
 faq:
   - q: "¿Quién construyó el Palacio Real de Olite?"
@@ -30,7 +34,11 @@ faq:
   - q: "¿Cuánto tiempo hace falta para visitar Olite?"
     a: "Con medio día ves el palacio y el casco histórico; con un día entero, también bodegas y museos."
   - q: "¿Cómo se llega a Olite desde Pamplona?"
-    a: "En coche, unos 35 minutos por la AP-15; en autobús, unos 45 minutos."
+    a: "En coche, unos 35 minutos por la AP-15. En autobús, unos 50 minutos con la línea 321, que sale de la estación de autobuses de Pamplona todos los días. También hay trenes regionales."
+  - q: "¿Qué autobús va de Pamplona a Olite?"
+    a: "La línea 321 (Olite-Pamplona por autopista). Entre semana sale de Pamplona a las 8:20, 12:20, 13:10, 14:45, 18:10 y 19:10; los domingos y festivos, a las 13:10, 15:00 y 19:40, y a las 10:45 con la línea 322. Son horarios oficiales consultados en diciembre de 2026."
+  - q: "¿Se puede ir a Olite en el día desde Pamplona sin coche?"
+    a: "Sí. Por ejemplo, un sábado sales a las 10:00, llegas a las 10:47 y tienes vuelta a las 13:25, 18:28 o 20:10. El domingo hay menos autobuses: ida a las 10:45 y vuelta a las 13:28 o a las 18:25."
   - q: "¿Cómo llegar a Olite en coche?"
     a: "Por la autopista AP-15, que une Pamplona y Tudela: desde Pamplona son unos 45 km (35 minutos) y desde Zaragoza unos 135 km (1 h 20 min). Desde Madrid hay unos 360 km, unas 3 h 30 min. Lo mejor es aparcar en las afueras y entrar andando al casco antiguo."
   - q: "¿Qué horario tiene el Palacio Real?"
@@ -39,7 +47,7 @@ faq:
     a: "No: hoy es el Parador de Olite y solo se conservan sus murallas y torres."
 guia: /assets/guias/guia-navarra-chenoaventuras.pdf
 guiaTitulo: 'Guía Navarra en PDF'
-updated: 2026-12-15
+updated: 2026-12-28
 ---
 Un **castillo-palacio de cuento**, calles empedradas medievales y buen vino. **Olite**, en la Ribera de **Navarra**, fue residencia de reyes en la Edad Media y hoy es uno de los pueblos más visitados de la comunidad, a unos 35 minutos de Pamplona.
 
@@ -47,18 +55,18 @@ Te cuento qué ver y cómo organizar la visita 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Olite</strong> está a unos 45 km de Pamplona (35 min por la AP-15) y se visita bien en una mañana o una tarde. Lo principal es el <strong>Palacio Real</strong> (entrada individual de adulto: 4,40 €, según su web oficial; confirma precio y horario), las murallas y las calles medievales. Aparca en las afueras y entra a pie.</div>
 
-<div class="article__callout article__callout--booking">🎟️ <strong>Plan cercano para reservar:</strong> Free tour por Pamplona. <a class="btn" href="https://www.civitatis.com/es/pamplona/free-tour-pamplona/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> visita guiada por Olite con la entrada al castillo incluida, desde 12 €. <a class="btn" href="https://www.civitatis.com/es/olite/visita-guiada-olite-castillo/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
-<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Olite está a unos 45 km de Pamplona (35 min por la AP-15, salida de Olite), 135 km de Zaragoza y 100 km de Logroño. También hay tren regional y autobús desde Pamplona. Aparca en las afueras y entra a pie.</div>
+<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Olite está a unos 45 km de Pamplona (35 min por la AP-15, salida de Olite), 135 km de Zaragoza y 100 km de Logroño. En <strong>autobús</strong> desde Pamplona se tarda unos 50 minutos (línea 321, todos los días). También para el tren regional. Aparca en las afueras y entra a pie.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Palacio Real</span></div><div><b>🏰</b><span>Palacio Viejo</span></div><div><b>🗼</b><span>Torres</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🍷</b><span>Vinos</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Olite: lo esencial</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>🏰 Palacio Real</h3><p>Según las guías, es el <strong>monumento más visitado de Navarra</strong>. Se puede subir a las torres, recorrer las salas y caminar por las murallas. Compra las entradas con antelación en fin de semana y festivos.</p></div>
-<div class="guide__tip"><h3>🕙 Horarios</h3><p>Según la web oficial del palacio: de diciembre a enero, de 9:30 a 17:30; en febrero, marzo, octubre y noviembre, de 10:00 a 18:00; de abril a junio y septiembre, de 10:00 a 19:00 (viernes y sábado hasta las 20:00); en julio y agosto, de 9:00 a 20:00. La entrada individual para adultos cuesta <strong>4,40 €</strong>. Confirma horarios y precios en la web oficial.</p></div>
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>En coche, unos <strong>35 minutos desde Pamplona</strong> por la AP-15; en autobús, unos 45 minutos.</p></div>
+<div class="guide__tip"><h3>🏰 Palacio Real</h3><p>Según las guías, es el <strong>monumento más visitado de Navarra</strong>. Se puede subir a las torres, recorrer las salas y caminar por las murallas. Compra las entradas con antelación en fin de semana y festivos. La <strong>visita guiada</strong> oficial dura 1 hora y cuesta 7,50 €.</p></div>
+<div class="guide__tip"><h3>🕙 Horarios</h3><p>Según la web oficial del palacio: de diciembre a enero, de 9:30 a 17:30; en febrero, marzo, octubre y noviembre, de 10:00 a 18:00; de abril a junio y septiembre, de 10:00 a 19:00 (viernes y sábado hasta las 20:00); en julio y agosto, de 9:00 a 20:00. La entrada individual para adultos cuesta <strong>4,40 €</strong>. El último acceso es 30 minutos antes del cierre, y cierra el 1 y el 6 de enero y el 25 de diciembre.</p></div>
+<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>En coche, unos <strong>35 minutos desde Pamplona</strong> por la AP-15; en autobús, unos <strong>50 minutos</strong> (tienes los horarios más abajo).</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un palacio para reyes</h2></div>
@@ -81,7 +89,13 @@ Te cuento qué ver y cómo organizar la visita 👇
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Iglesia de Santa María la Real:</strong> gótica y junto al Palacio, con una fachada de piedra con mucho detalle escultórico.</li><li><strong>Iglesia de San Pedro:</strong> con una torre estilizada en forma de aguja y un claustro románico.</li><li><strong>Torre del Chapitel:</strong> con restos romanos y medievales.</li><li><strong>Galerías medievales:</strong> hoy museo y sala de exposiciones, en la plaza.</li><li><strong>Museo del Vino de Navarra:</strong> para entender la tradición vinícola de la zona.</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Olite</h2><p>Está en el centro de Navarra, junto a la autopista AP-15, entre Pamplona y Tudela.</p></div>
-<div class="guide__howto"><ul class="guide__prices"><li><span>Desde Pamplona (unos 45 km)</span><b>35 min</b></li><li><span>Desde Logroño (unos 100 km)</span><b>1 h 10 min</b></li><li><span>Desde Zaragoza (unos 135 km)</span><b>1 h 20 min</b></li><li><span>Desde Bilbao (unos 200 km)</span><b>2 h</b></li><li><span>Desde Madrid (unos 360 km)</span><b>3 h 30 min</b></li></ul><p><strong>En coche:</strong> desde Pamplona o Zaragoza, por la <strong>AP-15</strong> (salida de Olite); desde Logroño, por la A-12 hasta Estella y luego por la NA-132 hacia Tafalla. Aparca en las afueras y entra a pie.</p><p><strong>En tren:</strong> hay trenes regionales de Renfe entre Pamplona y Olite, de unos 35 minutos. Hay pocos al día: mira los horarios en Renfe.</p><p><strong>En autobús:</strong> salen desde la estación de autobuses de Pamplona, unos 45-50 minutos. Revisa horarios antes de salir.</p><p><strong>Dónde aparcar:</strong> el centro es pequeño y medieval. Deja el coche en los aparcamientos de las afueras y entra andando: todo está a pocos minutos.</p><p><strong>Desde Pamplona:</strong> si duermes en la capital, aprovecha para hacer el <a href="https://www.civitatis.com/es/pamplona/free-tour-pamplona/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Pamplona</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Olite+Navarra" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde Pamplona (unos 45 km)</span><b>35 min</b></li><li><span>Desde Logroño (unos 100 km)</span><b>1 h 10 min</b></li><li><span>Desde Zaragoza (unos 135 km)</span><b>1 h 20 min</b></li><li><span>Desde Bilbao (unos 200 km)</span><b>2 h</b></li><li><span>Desde Madrid (unos 360 km)</span><b>3 h 30 min</b></li></ul><p><strong>En coche:</strong> desde Pamplona o Zaragoza, por la <strong>AP-15</strong> (salida de Olite); desde Logroño, por la A-12 hasta Estella y luego por la NA-132 hacia Tafalla. Aparca en las afueras y entra a pie.</p><p><strong>En tren:</strong> hay trenes regionales de Renfe entre Pamplona y Olite, de unos 35 minutos. Hay pocos al día: mira los horarios en Renfe.</p><p><strong>En autobús:</strong> la línea <strong>321</strong> va de la estación de autobuses de Pamplona (Yanguas y Miranda) a Olite en unos 50 minutos. Tienes los horarios en la tabla de abajo.</p><p><strong>Dónde aparcar:</strong> el centro es pequeño y medieval. Deja el coche en los aparcamientos de las afueras y entra andando: todo está a pocos minutos.</p><p><strong>Desde Pamplona:</strong> si duermes en la capital, aprovecha para hacer el <a href="https://www.civitatis.com/es/pamplona/free-tour-pamplona/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Pamplona</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Olite+Navarra" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
+<div class="guide__head"><span class="eyebrow">Sin coche</span><h2>Autobús Pamplona - Olite: horarios</h2><p>Línea 321, por la autopista. Unos 50 minutos de viaje.</p></div>
+<div style="overflow-x:auto;margin:1rem 0 1.6rem"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Día</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Pamplona → Olite</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Olite → Pamplona</th></tr></thead><tbody><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Lunes a viernes</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">8:20, 12:20, 13:10, 14:45, 18:10, 19:10</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">6:25, 9:25, 13:25, 14:28, 15:35, 19:28, 20:28</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Sábados</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">8:20, 10:00, 12:30, 13:10, 19:10</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">9:25, 11:18, 13:25, 18:28, 20:10</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Domingos y festivos</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">10:45*, 13:10, 15:00, 19:40</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">9:25, 13:28, 18:25</td></tr></tbody></table></div>
+<p>* La salida de las 10:45 es de la línea 322, que va por la carretera y tarda algo más de una hora.</p>
+<p>En Olite el autobús para en la <strong>calle Rúa Romana</strong> y en la <strong>calle Alcalde Maillata</strong>. Si quieres ver el palacio por la mañana, el sábado es el mejor día: sales a las 10:00 y llegas antes de las 11:00. Horarios de NBus, el servicio de autobuses del Gobierno de Navarra, consultados en diciembre de 2026: <a href="https://nbus.navarra.es/es/detalleLinea?codLinea=321&amp;y=2027" target="_blank" rel="noopener">míralos en su web</a> antes de salir.</p>
+<p>¿Prefieres ir con guía? La <a href="https://www.civitatis.com/es/olite/visita-guiada-olite-castillo/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Olite y su castillo</a> incluye la entrada al palacio y dura entre hora y media y dos horas. Si te gusta el vino, también puedes <a href="https://www.civitatis.com/es/olite/visita-bodegas-marco-real/?aid=110968" target="_blank" rel="noopener sponsored">visitar las bodegas Marco Real</a>, con cata, desde 18 €.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: las calles son empedradas.</li><li><b>Visita guiada o audioguía</b>: ayudan a entender la historia del palacio.</li><li><b>Combínalo con Ujué o Pamplona</b>: están cerca; mira nuestro artículo de <a href="/blog/pamplona-que-ver.html">Pamplona</a>.</li><li><b>Prueba el vino</b>: y los productos de la tierra, en una bodega o restaurante.</li><li><b>Evita el mediodía</b>: en verano el sol es fuerte.</li></ul></div>
 

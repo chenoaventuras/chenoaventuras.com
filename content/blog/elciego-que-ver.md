@@ -24,30 +24,28 @@ actividadesTitulo: 'Bodegas y visitas cerca de Elciego'
 faqTitulo: "Dudas sobre Elciego"
 faq:
   - q: "¿Qué bodegas se pueden visitar en Elciego?"
-    a: "En el propio Elciego hay seis bodegas visitables: Marqués de Riscal (1858), Valdelana, Murua, Pago de Larrea, Luberri Monje Amestoy y Viña Salceda. Todas piden reserva previa."
+    a: "Seis en el propio pueblo: Marqués de Riscal (1858), Valdelana, Murua, Pago de Larrea, Luberri Monje Amestoy y Viña Salceda. Todas piden reserva previa y los precios empiezan en unos 20 €."
   - q: "¿Cuánto cuesta visitar Marqués de Riscal?"
-    a: "Según su web, la visita básica cuesta 30 € por adulto y dura 90 minutos, con cata de tres vinos y picoteo. Hay visitas más completas de 45 y 60 €."
+    a: "En 2027, desde 35 € por adulto: 90 minutos, con bodega, viñedo, cata de cuatro vinos y aperitivo. Las visitas 2 y 3 cuestan 50 y 65 € y son para mayores de 18. La visita básica de 30 € deja de ofrecerse en 2027, según su web."
   - q: "¿Cuándo son las fiestas de Elciego?"
     a: "Las fiestas de la Virgen de la Plaza, alrededor del 8 de septiembre, con danzas tradicionales al son de gaiteros y tamboril."
   - q: "¿Qué ver en Elciego?"
     a: "El Hotel Marqués de Riscal de Gehry, la bodega con cava centenaria y el pueblo."
   - q: "¿Se puede visitar el hotel sin alojarse?"
     a: "Sí, se puede ver el edificio, y la bodega ofrece visitas guiadas con reserva."
-  - q: "¿Cuánto dura la visita a la bodega?"
-    a: "La visita básica de Marqués de Riscal dura unos 90 minutos, con calados, viñedo y cata. Reserva con antelación."
   - q: "¿Quién diseñó el hotel?"
     a: "Frank Gehry. Abrió el 10 de octubre de 2006."
   - q: "¿Qué hay cerca?"
     a: "Laguardia, el Valle Salado de Añana y Vitoria-Gasteiz."
 guia: /assets/guias/guia-alava-chenoaventuras.pdf
 guiaTitulo: 'Guía Álava en PDF'
-updated: 2026-12-15
+updated: 2026-12-28
 ---
 Un **hotel de titanio** diseñado por **Frank Gehry** en mitad de viñedos, una bodega centenaria y un pueblo pequeño de la Rioja Alavesa. **Elciego**, en Álava, es el lugar para ver arquitectura de vanguardia y vino, y se visita bien en **medio día**.
 
 Te cuento qué ver, cómo visitar la bodega y qué más hay cerca 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Elciego</strong> (Rioja Alavesa, Álava) se ve en medio día. Lo principal es el <strong>hotel de Frank Gehry</strong> de Marqués de Riscal (abrió en 2006; se ve sin alojarse) y la bodega. La visita básica dura unos 90 minutos y, según la web oficial, cuesta 30 € por adulto con cata de tres vinos: reserva con antelación. Está a pocos minutos de Laguardia.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Elciego</strong> (Rioja Alavesa, Álava) se ve en medio día. Lo principal es el <strong>hotel de Frank Gehry</strong> de Marqués de Riscal (abrió en 2006; se ve sin alojarse) y la bodega. La visita dura unos 90 minutos y en 2027 cuesta <strong>desde 35 €</strong> por adulto, con cata de cuatro vinos (31 € hasta fin de 2026). En el pueblo hay <strong>seis bodegas visitables</strong>, desde 20 €: reserva con antelación. Está a pocos minutos de Laguardia.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour por Laguardia + visita a una bodega con cata. <a class="btn" href="https://www.civitatis.com/es/laguardia/tour-laguardia-visita-bodega-cata/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
@@ -56,10 +54,27 @@ Te cuento qué ver, cómo visitar la bodega y qué más hay cerca 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Elciego: lo básico</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>🍷 Visita a la bodega</h3><p>La visita básica de Marqués de Riscal dura unos 90 minutos y, según la web oficial, cuesta <strong>30 €</strong> por adulto, con bodega, viñedo y cata de tres vinos; hay otras de 1 h 45 min por 45 € y 60 €. Reserva en la web oficial con antelación.</p></div>
+<div class="guide__tip"><h3>🍷 Visita a la bodega</h3><p>En 2027 la visita más sencilla de Marqués de Riscal (Sublimme) dura 90 minutos y cuesta <strong>35 €</strong> por adulto, con bodega, viñedo y cata de cuatro vinos. Hay otras de 1 h 45 min por 50 € y 65 €, solo para mayores de 18. Reserva en la web oficial con antelación.</p></div>
 <div class="guide__tip"><h3>🏨 El hotel</h3><p>Se puede ver el edificio sin alojarse. Tiene spa, restaurante con estrella Michelin y 61 habitaciones, según las guías.</p></div>
 <div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>Queda en la Rioja Alavesa, a pocos minutos de Laguardia. Lo cómodo es el coche.</p></div>
 </div>
+
+<!--enr-->
+<div class="guide__head"><span class="eyebrow">Enoturismo</span><h2>Bodegas en Elciego que puedes visitar</h2><p>Seis bodegas con dirección en el propio Elciego, según la Ruta del Vino de Rioja Alavesa. Todas piden <strong>reserva previa</strong>.</p></div>
+<p>Elciego tiene algo más de mil habitantes y, aun así, es uno de los pueblos con más bodegas de la <strong>Rioja Alavesa</strong>: el término municipal está cubierto de viñedos entre la sierra de Toloño y el Ebro.</p>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🍷 Marqués de Riscal</h3><p>Fundada en Elciego en <strong>1858</strong>, es una de las bodegas históricas de Rioja y la del hotel de Gehry. Según su web, en 2027 desaparece la visita básica de 30 € y la más sencilla pasa a ser la <strong>Sublimme</strong>: <strong>90 minutos</strong>, cata de cuatro vinos y aperitivo por <strong>35 €</strong> (16,35 € de 11 a 17 años y 4,70 € de 3 a 10). Hay visitas más completas de 50 y 65 €, y una combinada con el Valle Salado de Añana. Abre todos los días.</p></div>
+<div class="guide__tip"><h3>🍷 Bodegas Valdelana</h3><p>Bodega familiar con calados de los <strong>siglos XV y XVI</strong>, una <strong>Bodega Museo</strong> y el <strong>Jardín de las Variedades</strong>, con distintas uvas plantadas. Abre de lunes a domingo y tiene experiencias gastronómicas y alojamiento.</p></div>
+<div class="guide__tip"><h3>🍷 Bodegas Murua</h3><p>A la salida del pueblo, en la carretera de Laguardia. Visitas a bodega y viñedo de martes a sábado, en grupos pequeños (hasta 12 personas).</p></div>
+<div class="guide__tip"><h3>🍷 Pago de Larrea</h3><p>En la carretera de Cenicero. Visita a bodega y viñedo, wine bar y experiencias gastronómicas, de martes a sábado por la mañana (más horario en julio y agosto).</p></div>
+<div class="guide__tip"><h3>🍷 Luberri Monje Amestoy</h3><p>Bodega familiar fundada en <strong>1995</strong>, con visita y cata de lunes a viernes.</p></div>
+<div class="guide__tip"><h3>🍷 Viña Salceda</h3><p>Fundada en Elciego en <strong>1969</strong>, junto al Ebro; desde 1998 pertenece al grupo Chivite. Consulta en su web las visitas disponibles.</p></div>
+</div>
+<h3 style="margin-top:1.4rem">Cuánto cuesta visitar las bodegas de Elciego</h3>
+<div style="overflow-x:auto;margin:1rem 0 1.6rem"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Bodega</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Visita más sencilla</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Precio</th></tr></thead><tbody><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Marqués de Riscal</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">90 min, 4 vinos y aperitivo</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">31 € en 2026, 35 € en 2027</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Valdelana</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Bodega museo con cata</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">20 €</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Valdelana</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Bodega museo y Jardín de las Variedades</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">28 €</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Murua</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Visita rápida a viñedo y bodega, con cata</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">25 €</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Murua</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Experiencia Murua</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">40 €</td></tr></tbody></table></div>
+<p>Precios de las webs de cada bodega, consultados el 28 de diciembre de 2026. De las otras tres no tengo el precio confirmado: pregúntalo al reservar.</p>
+<p>¿No quieres conducir entre bodegas? Hay un <a href="https://www.civitatis.com/es/laguardia/tour-laguardia-visita-bodega-cata/?aid=110968" target="_blank" rel="noopener sponsored">tour por Laguardia con visita a una bodega y cata</a>, y a 10 minutos de Elciego puedes visitar las <a href="https://www.civitatis.com/es/laguardia/visita-bodegas-campillo/?aid=110968" target="_blank" rel="noopener sponsored">bodegas Campillo</a> o una bodega subterránea en el casco de Laguardia.</p>
+<p>Si quieres encadenar varias, la <strong>Ruta del Vino de Rioja Alavesa</strong> reúne bodegas, restaurantes y alojamientos de la comarca, y Laguardia y Samaniego quedan a pocos minutos.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Láminas de titanio y vino</h2></div>
 <p>El <strong>Hotel Marqués de Riscal</strong> es una obra de <strong>Frank Gehry</strong>, con láminas de metal que cambian de aspecto según la luz, sobre todo al atardecer. Abrió sus puertas el <strong>10 de octubre de 2006</strong>. Junto a él están los edificios históricos del siglo XIX de la bodega, formando la <strong>Ciudad del Vino</strong>.</p><div class="guide__legend"><h3>🌇 Mi consejo</h3><p>Ve al <strong>atardecer</strong>: la luz sobre las láminas de titanio y los viñedos de la Rioja Alavesa es espectacular.</p></div>
@@ -78,20 +93,6 @@ Te cuento qué ver, cómo visitar la bodega y qué más hay cerca 👇
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Bodega Marqués de Riscal:</strong> visita guiada con cava centenaria y cata.</li><li><strong>Spa de vinoterapia:</strong> en el hotel (confirma condiciones).</li><li><strong>Cerca:</strong> <a href="/blog/laguardia-que-ver.html">Laguardia</a>, <a href="/blog/valle-salado-anana.html">el Valle Salado de Añana</a> y <a href="/blog/vitoria-gasteiz-que-ver.html">Vitoria-Gasteiz</a>.</li></ul>
-
-<!--enr-->
-<div class="guide__head"><span class="eyebrow">Enoturismo</span><h2>Bodegas en Elciego que puedes visitar</h2><p>Seis bodegas con dirección en el propio Elciego, según la Ruta del Vino de Rioja Alavesa. Todas piden <strong>reserva previa</strong>.</p></div>
-<p>Elciego tiene algo más de mil habitantes y, aun así, es uno de los pueblos con más bodegas de la <strong>Rioja Alavesa</strong>: el término municipal está cubierto de viñedos entre la sierra de Toloño y el Ebro.</p>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🍷 Marqués de Riscal</h3><p>Fundada en Elciego en <strong>1858</strong>, es una de las bodegas históricas de Rioja y la del hotel de Gehry. Según su web, la visita básica dura <strong>90 minutos</strong> y cuesta <strong>30 €</strong> (calados, viñedo, cata de tres vinos y picoteo); hay visitas más completas de 45 y 60 €, y una combinada con el Valle Salado de Añana. Abre todos los días.</p></div>
-<div class="guide__tip"><h3>🍷 Bodegas Valdelana</h3><p>Bodega familiar con calados de los <strong>siglos XV y XVI</strong>, una <strong>Bodega Museo</strong> y el <strong>Jardín de las Variedades</strong>, con distintas uvas plantadas. Abre de lunes a domingo y tiene experiencias gastronómicas y alojamiento.</p></div>
-<div class="guide__tip"><h3>🍷 Bodegas Murua</h3><p>A la salida del pueblo, en la carretera de Laguardia. Visitas a bodega y viñedo de martes a sábado, en grupos pequeños (hasta 12 personas).</p></div>
-<div class="guide__tip"><h3>🍷 Pago de Larrea</h3><p>En la carretera de Cenicero. Visita a bodega y viñedo, wine bar y experiencias gastronómicas, de martes a sábado por la mañana (más horario en julio y agosto).</p></div>
-<div class="guide__tip"><h3>🍷 Luberri Monje Amestoy</h3><p>Bodega familiar fundada en <strong>1995</strong>, con visita y cata de lunes a viernes.</p></div>
-<div class="guide__tip"><h3>🍷 Viña Salceda</h3><p>Fundada en Elciego en <strong>1969</strong>, junto al Ebro; desde 1998 pertenece al grupo Chivite. Consulta en su web las visitas disponibles.</p></div>
-</div>
-<p>¿No quieres conducir entre bodegas? Hay un <a href="https://www.civitatis.com/es/laguardia/tour-laguardia-visita-bodega-cata/?aid=110968" target="_blank" rel="noopener sponsored">tour por Laguardia con visita a una bodega y cata</a>, y a 10 minutos de Elciego puedes visitar las <a href="https://www.civitatis.com/es/laguardia/visita-bodegas-campillo/?aid=110968" target="_blank" rel="noopener sponsored">bodegas Campillo</a> o una bodega subterránea en el casco de Laguardia.</p>
-<p>Si quieres encadenar varias, la <strong>Ruta del Vino de Rioja Alavesa</strong> reúne bodegas, restaurantes y alojamientos de la comarca, y Laguardia y Samaniego quedan a pocos minutos.</p>
 
 <div class="guide__head"><span class="eyebrow">El pueblo</span><h2>Qué ver en el casco de Elciego</h2></div>
 <p>Más allá del titanio, merece la pena pasear por el pueblo: la <strong>iglesia parroquial de San Andrés</strong>, que domina el caserío; la <strong>ermita de la Virgen de la Plaza</strong>, un capricho barroco del siglo XVII en la plaza Mayor; y las calles con <strong>casas de piedra blasonadas</strong>. Si vas a principios de septiembre, coincidirás con las <strong>fiestas de la Virgen de la Plaza</strong> (en torno al 8 de septiembre), con danzas tradicionales al son de gaiteros y tamboril.</p>
