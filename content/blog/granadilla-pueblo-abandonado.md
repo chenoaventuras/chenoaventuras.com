@@ -96,6 +96,8 @@ Te cuento su historia, cómo lo están recuperando y cómo visitarlo 👇
 
 <p>⛪ De camino pasas cerca de <a href="/blog/plasencia-que-ver.html">Plasencia</a>: merece una parada por sus dos catedrales y su muralla.</p>
 
+<p>👉 Muy cerca, el río Alagón dibuja el <a href="/blog/meandro-del-melero.html">Meandro del Melero</a>. Otro pueblo con historia: <a href="/blog/mogarraz-que-ver.html">Mogarraz y los retratos de sus fachadas</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el horario</b>: cierra a mediodía y algunos días de la semana.</li><li><b>Atardecer</b>: desde la muralla, con el sol sobre el embalse.</li><li><b>Hervás</b>: su barrio judío está a media hora.</li></ul></div>
 
 <!--faq-->

@@ -93,6 +93,8 @@ Te cuento su curiosa historia y qué ver en uno de los pueblos más bonitos de E
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Olivenza</h2></div>
 <div class="guide__howto"><p>Desde <strong>Badajoz</strong>, unos 25 minutos por la EX-107. Desde Mérida, alrededor de una hora.</p><p>El centro es pequeño y se recorre a pie; aparca en las calles de alrededor del castillo.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Castillo+de+Olivenza" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Si vienes en febrero, cuadra la visita con el <a href="/blog/carnaval-de-badajoz-2027.html">Carnaval de Badajoz</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Sube a la torre del homenaje</b>: las vistas de los tejados blancos y la llanura son estupendas.</li><li><b>Prueba la «técula mécula»</b>: el dulce típico de Olivenza, de origen portugués.</li><li><b>Cruza a Elvas</b>: la ciudad portuguesa amurallada, Patrimonio de la Humanidad, está a un paso.</li><li><b>Fíjate en los nombres de las calles</b>: en castellano y portugués.</li></ul></div>
 
 <p>Olivenza fue semifinalista del concurso de Ferrero Rocher 2026. Ganó Ciudad Rodrigo: <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher 2026</a>.</p>

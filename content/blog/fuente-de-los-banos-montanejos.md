@@ -104,6 +104,8 @@ Montanejos está en el **Alto Mijares**. Desde **Castellón**, por la CV-20; des
 - **Barranquismo, kayak y escalada**: Montanejos es uno de los paraísos de la aventura de la Comunidad Valenciana.
 - Y en La Vall d'Uixó, el río subterráneo navegable de las [Cuevas de San José](/blog/cuevas-de-san-jose-vall-duixo.html).
 
+<p>👉 Otro plan de agua y cañones: <a href="/blog/chulilla-puentes-colgantes.html">Chulilla</a>.</p>
+
 <!--faq-->
 
 ¿Te bañarías en la Fuente de los Baños? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más pozas y rincones de España, y échale un vistazo al resto del blog.

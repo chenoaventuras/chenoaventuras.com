@@ -87,6 +87,8 @@ Además, desde su muralla tienes una de las vistas más amplias de Tierra de Cam
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Urueña</h2></div>
 <div class="guide__howto"><p>Desde la autovía <strong>A-6</strong> (Madrid-A Coruña) hay salida hacia Urueña. Desde Valladolid se llega en unos 50 minutos.</p><p>Aparca fuera de la muralla, en la entrada del pueblo, y recórrelo a pie. La ermita de la Anunciada está abajo, a unos minutos en coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Urueña" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 En la misma Tierra de Campos: el <a href="/blog/castillo-de-ampudia.html">castillo de Ampudia</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve en fin de semana</b>: es cuando abren más librerías.</li><li><b>Sube a la muralla al atardecer</b>: el sol se pone sobre Tierra de Campos.</li><li><b>Visita la Fundación Joaquín Díaz</b>: una de las mejores colecciones de cultura tradicional de Castilla.</li><li><b>Llévate un libro de recuerdo</b>: es la mejor forma de apoyar el proyecto.</li></ul></div>
 
 <p>📍 <strong>Cerca:</strong> a unos 51 km está Zamora. Te cuento todo lo que ver en mi <a href="/blog/zamora-que-ver.html">guía de Zamora</a>.</p>

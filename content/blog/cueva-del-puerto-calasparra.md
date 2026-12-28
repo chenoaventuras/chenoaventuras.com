@@ -105,6 +105,8 @@ La cueva está a unos **9 km de Calasparra**. Desde **Murcia** son alrededor de 
 - **Santuario de la Virgen de la Esperanza**, en Calasparra, excavado en la roca junto al río Segura.
 - **[Caravaca de la Cruz](/blog/caravaca-de-la-cruz.html)**, a media hora.
 
+<p>👉 Muy cerca está <a href="/blog/cehegin-que-ver.html">Cehegín</a> y su casco antiguo.</p>
+
 <!--faq-->
 
 ¿Te animarías a ver las salas que brillan en la oscuridad? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más planes de aventura por España, y échale un vistazo al resto del blog para tu próxima escapada.

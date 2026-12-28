@@ -190,6 +190,8 @@ Aquí tienes todo: fechas, horarios, precios, qué incluye la entrada, qué se p
 
 <div class="guide__howto"><h3>🎄 Más planes de Navidad</h3><p>Si vas a pasar el día, combínalo con las luces de Gran Vía, Cortylandia y el mercado de la Plaza Mayor: lo tienes todo en mi guía de <a href="/blog/navidad-en-madrid.html">Navidad en Madrid 2026</a>.</p></div>
 
+<p>👉 Al lado, en Mejorada del Campo, está la <a href="/blog/catedral-de-justo.html">Catedral de Justo</a>, levantada por un solo hombre.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un plan de 4-5 horas</h2><ul><li><b>Antes de salir</b>: Compra la entrada y reserva las experiencias con hora.</li><li><b>16:00</b>: Entrada y paseo por el Bosque de estrellas, Linternas de Asia y el mercado.</li><li><b>Tarde</b>: Ice Festival, Viaje de Noel o pista de hielo en su turno.</li><li><b>Noche</b>: Noria, Vuelo de Santa y fuegos del Rocking Christmas.</li><li><b>Combínalo</b>: con una comida en Torrejón antes de entrar.</li></ul></div>
 
 

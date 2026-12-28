@@ -70,6 +70,8 @@ Aquí tienes el <strong>calendario de enero de 2027</strong> y las que más mere
 
 <!--actividades-->
 
+<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Antes de ir</h2><ul><li><b>Reserva pronto</b>: son pueblos pequeños y hay pocas camas.</li><li><b>Mira la web del ayuntamiento</b> unos días antes: muchos programas salen a mediados de enero.</li><li><b>Llega temprano</b>: en casi todas se corta el tráfico.</li><li><b>Abrígate</b>: casi todo es en la calle, de noche o en la montaña.</li></ul></div>
 
 <!--faq-->

@@ -186,6 +186,8 @@ Aquí no se paga una pulsera: **cada atracción tiene su propio precio**, casi t
 </div>
 
 
+<p>👉 Una excursión con brujas: la <a href="/blog/cuevas-de-zugarramurdi.html">cueva de Zugarramurdi</a>.</p>
+
 <div class="guide__plan">
 <span class="eyebrow" style="color:var(--gold-soft)">El plan de Cheno</span>
 <h2>Mis favoritas</h2>

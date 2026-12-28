@@ -96,6 +96,8 @@ Te dejo fechas, horarios y lugares 👇
 
 <!--actividades-->
 
+<p>👉 Un clásico de la ciudad: el <a href="/blog/submarino-peral.html">submarino Peral</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un día de Navidad en Cartagena</h2><ul><li><b>Mañana</b>: Teatro Romano, Museo y murallas.</li><li><b>Tarde</b>: Mercadillos y belén de la plaza de San Francisco.</li><li><b>Anochecer</b>: Calles iluminadas del centro.</li><li><b>Noche</b>: Lucidum Aqua en el parque de la Rambla (desde el 17 de diciembre).</li></ul></div>
 
 

@@ -78,6 +78,8 @@ Te cuento qué ver, cómo llegar y qué tener en cuenta 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> hasta Oviñana (Cudillero) y de ahí al cabo, por carretera local.</p><p><strong>Sin coche:</strong> el transporte público es limitado; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cabo+Vidío" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Otro cabo con acantilados: <a href="/blog/cabo-busto.html">Cabo Busto</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cabo Vidío en una hora</h2><ul><li><b>Mejor hora</b>: Atardecer, con luz suave.</li><li><b>Ropa</b>: Abrigo: hay viento.</li><li><b>Seguridad</b>: No te acerques al borde.</li><li><b>Combínalo</b>: con Cudillero y la playa del Silencio.</li></ul></div>
 
 <!--faq-->

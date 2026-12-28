@@ -84,6 +84,8 @@ Te cuento cómo llegar, cuándo bañarte con seguridad y qué ver por los alrede
 
 <!--actividades-->
 
+<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Revisa el mar</b> antes de ir: si hay oleaje, déjalo para otro día.</li><li><b>Escarpines:</b> la roca volcánica resbala y corta.</li><li><b>Sin comida ni alcohol</b> dentro del recinto, como indican las normas.</li><li><b>Hazlo temprano:</b> hay menos gente y mejor luz.</li><li><b>Lleva agua:</b> tendrás que ir al pueblo para comer o beber.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

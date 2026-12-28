@@ -75,6 +75,8 @@ Te cuento qué hay, qué ver y cómo combinar Navidad y patrimonio 👇
 
 <!--actividades-->
 
+<p>👉 Con niños, mira también <a href="/blog/dinopolis-teruel.html">Dinópolis</a> y sus días de apertura.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Teruel</h2><ul><li><b>Mañana</b>: Torres mudéjares y catedral.</li><li><b>17:00</b>: Plaza del Torico, con las luces ya preparadas.</li><li><b>Tarde</b>: Calle Amantes con las cortinas de LED.</li><li><b>Para cenar</b>: Jamón de Teruel. Más en mi guía de <a href="/blog/teruel-que-ver.html">qué ver en Teruel</a>.</li></ul></div>
 
 

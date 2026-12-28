@@ -92,6 +92,8 @@ Te dejo los **horarios**, las fechas y cómo organizar la ruta 👇
 
 <!--actividades-->
 
+<p>👉 Para comer con historia: <a href="/blog/sobrino-de-botin.html">Sobrino de Botín</a>, el restaurante más antiguo del mundo. Ya que entras en iglesias, no te saltes la <a href="/blog/capilla-sixtina-madrilena-san-antonio-alemanes.html">«Capilla Sixtina» de Madrid</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una ruta de belenes en un día</h2><ul><li><b>Mañana</b>: Palacio Real y Belén del Príncipe (abre a las 10:00).</li><li><b>Mediodía</b>: Belén de la Real Casa de Correos, en Sol.</li><li><b>Tarde</b>: CentroCentro, en Cibeles, antes de las 19:00 (último pase).</li><li><b>Para terminar</b>: Luces de la Gran Vía y mercado de la Plaza Mayor. Todo en mi guía de <a href="/blog/navidad-en-madrid.html">Navidad en Madrid</a>.</li></ul></div>
 
 

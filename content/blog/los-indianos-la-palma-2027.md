@@ -1,8 +1,9 @@
 ---
-title: 'Los Indianos 2027 en La Palma: fecha, talco y cómo vivirlo'
-seoTitle: 'Los Indianos 2027 (La Palma): fecha, talco y cómo ir'
-seoDescription: 'Los Indianos 2027 en Santa Cruz de La Palma: lunes 8 de febrero. Vestir de blanco, la batalla de talco, la Negra Tomasa, Los Indianitos el domingo 7 y cómo llegar.'
+title: 'Los Indianos 2027 en La Palma: cuándo son, programa y cómo ir'
+seoTitle: 'Los Indianos 2027: lunes 8 de febrero. Programa y ferris'
+seoDescription: 'Los Indianos 2027 son el lunes 8 de febrero en Santa Cruz de La Palma, fecha oficial. Horarios, Negra Tomasa, qué ponerse, ferri especial y fechas del Carnaval.'
 date: 2026-12-19T09:00:00.000Z
+updated: 2026-12-28
 lugar: 'Santa Cruz de La Palma'
 provincia: 'Santa Cruz de Tenerife'
 lat: 28.6836
@@ -19,7 +20,7 @@ eventoInfo:
   organizador: 'Ayuntamiento de Santa Cruz de La Palma'
   web: 'https://www.santacruzdelapalma.es/'
   precioMin: 0
-excerpt: 'Los Indianos 2027 es el lunes 8 de febrero en Santa Cruz de La Palma: todo el mundo de blanco, la batalla de talco y la Negra Tomasa. Cómo es, qué llevar y cómo llegar.'
+excerpt: 'Los Indianos 2027 son el lunes 8 de febrero en Santa Cruz de La Palma. Programa por horas, qué ponerse, ferri especial y las fechas de todo el Carnaval de La Palma.'
 cover: /assets/img/blog/los-indianos-la-palma-2027/portada.webp
 tags:
   - Actividades
@@ -29,14 +30,22 @@ actividadesTitulo: 'Para aprovechar el viaje a La Palma'
 actividades:
   - t: "Free tour por Santa Cruz de La Palma"
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/free-tour-santa-cruz-palma/"
-  - t: "Excursión al Roque de los Muchachos y Caldera de Taburiente"
-    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-roque-muchachos-caldera-taburiente/"
-  - t: "Excursión al volcán Tajogaite"
-    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-volcan-tajogaite/"
+  - t: "Tour en 4x4 por el centro y sur de La Palma"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/tour-4x4-la-palma/"
+  - t: "Espeleología en la Cueva de Las Palomas"
+    u: "https://www.civitatis.com/es/los-llanos-de-aridane/espeleologia-cueva-palomas/"
+  - t: "Observación de estrellas en el Roque de los Muchachos"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/observacion-estrellas-roque-muchachos/"
 faqTitulo: "Dudas sobre Los Indianos"
 faq:
   - q: "¿Cuándo es Los Indianos 2027?"
-    a: "El lunes 8 de febrero de 2027, Lunes de Carnaval, según varias fuentes y el calendario de ferris. El domingo 7 se celebra Los Indianitos, la versión infantil."
+    a: "El lunes 8 de febrero de 2027, Lunes de Carnaval. Es la fecha oficial que anunció el Ayuntamiento de Santa Cruz de La Palma. Los Indianitos, la versión infantil, suelen ser la víspera: el domingo 7."
+  - q: "¿A qué hora empiezan Los Indianos?"
+    a: "El programa de 2027 no está publicado. En 2026, el recibimiento a la Negra Tomasa fue a las 10:30, La Espera a las 10:45 y los actos de la plaza de España a las 11:30. La música siguió hasta la madrugada."
+  - q: "¿Cuándo es el Carnaval de La Palma 2027?"
+    a: "En Santa Cruz de La Palma, del 4 al 13 de febrero de 2027. Empieza el jueves 4 con el Coso Infantil y acaba el sábado 13 con la Piñata. El tema es Culturas del Mundo."
+  - q: "¿Es festivo el lunes de Los Indianos?"
+    a: "El festivo local de Santa Cruz de La Palma es el martes 9 de febrero, Martes de Carnaval. El lunes 8 no aparece entre los festivos locales del municipio."
   - q: "¿Qué es Los Indianos?"
     a: "Una fiesta de carnaval en Santa Cruz de La Palma que parodia a los emigrantes canarios que volvían de Cuba con fortuna. Se va vestido de blanco y se lanzan polvos de talco."
   - q: "¿Cómo hay que vestir?"
@@ -46,22 +55,31 @@ faq:
   - q: "¿Es gratis?"
     a: "Sí, la fiesta es en la calle y se disfruta gratis. El Ayuntamiento reparte el talco."
   - q: "¿Cómo se llega a La Palma?"
-    a: "En avión (el aeropuerto está a unos 10 minutos de Santa Cruz) o en ferri desde Tenerife. Reserva con tiempo porque esos días se llena."
+    a: "En avión (el aeropuerto está a unos 10 minutos de Santa Cruz) o en ferri. Para 2027 hay una salida especial de Baleària desde Las Palmas y Tenerife la noche del domingo 7. Reserva con tiempo porque esos días se llena."
 ---
 Cada Lunes de Carnaval, **Santa Cruz de La Palma** se llena de gente vestida de blanco y envuelta en una nube de **polvos de talco**. Es **Los Indianos**, un carnaval muy distinto a los demás: no hay desfiles de carrozas, hay una gran fiesta en la calle que parodia a los emigrantes que volvían de Cuba con fortuna.
 
 En **2027** Los Indianos es el **lunes 8 de febrero**. Te cuento cómo es, qué llevar y cómo organizarte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Los Indianos 2027</strong> es el <strong>lunes 8 de febrero</strong> en <strong>Santa Cruz de La Palma</strong>. Se va <strong>vestido de blanco</strong> y se lanzan <strong>polvos de talco</strong>. El domingo 7 se celebra <strong>Los Indianitos</strong>, la versión infantil. <em>La fecha es la que dan varias fuentes y los ferris; el programa oficial puede no estar publicado aún, así que confírmalo.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Los Indianos 2027</strong> son el <strong>lunes 8 de febrero</strong> en <strong>Santa Cruz de La Palma</strong>. La fecha es <strong>oficial</strong>: la anunció el Ayuntamiento. El ambiente empieza hacia las <strong>10:30</strong>, con la Negra Tomasa. Se va <strong>de blanco</strong> y es <strong>gratis</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🤍</b><span>Todo de blanco</span></div><div><b>🌫️</b><span>Polvos de talco</span></div><div><b>🎩</b><span>Sombrero panamá</span></div><div><b>🚢</b><span>Llegada de la Negra Tomasa</span></div><div><b>👨‍👩‍👧</b><span>Los Indianitos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Cuándo es Los Indianos 2027</h2></div>
+<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Cuándo son Los Indianos y el Carnaval de La Palma 2027</h2></div>
 <ol class="guide__timeline">
-<li><b>7 feb</b><span>Los Indianitos, la versión infantil (domingo)</span></li>
-<li><b>8 feb</b><span>Los Indianos, el día grande (Lunes de Carnaval)</span></li>
+<li><b>Jue 4 feb</b><span>Empieza el Carnaval de Santa Cruz de La Palma, con el Coso Infantil</span></li>
+<li><b>Dom 7 feb</b><span>Los Indianitos, la versión infantil (es lo habitual: la víspera)</span></li>
+<li><b>Lun 8 feb</b><span><strong>Los Indianos, el día grande</strong></span></li>
+<li><b>Mar 9 feb</b><span>Martes de Carnaval, festivo en la ciudad</span></li>
+<li><b>Sáb 13 feb</b><span>Piñata y fin del Carnaval</span></li>
 </ol>
+<p>El tema del Carnaval de 2027 es <strong>«Culturas del Mundo»</strong>, que ganó la votación popular. Pero el lunes manda el blanco.</p>
+
+<div class="guide__head"><span class="eyebrow">Programa</span><h2>Horario de Los Indianos: cómo es el día</h2><p>El programa de 2027 no está publicado. Este fue el de 2026, para que te hagas una idea.</p></div>
+
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora (2026)</th><th>Qué pasa</th><th>Dónde</th></tr></thead><tbody><tr><td><strong>10:30</strong></td><td>Recibimiento a la <strong>Negra Tomasa</strong> y su familia</td><td>Recinto Central</td></tr><tr><td><strong>10:45</strong></td><td><strong>La Espera</strong></td><td>Atrio del Ayuntamiento</td></tr><tr><td><strong>11:30</strong></td><td>La plaza de España pasa a llamarse <strong>plaza de La Habana</strong>, con música en directo</td><td>Plaza de España</td></tr><tr><td><strong>Desde las 11:00</strong></td><td>Conciertos seguidos hasta la noche</td><td>Plaza de la Alameda</td></tr><tr><td><strong>Desde las 12:00</strong></td><td>Parrandas</td><td>Plaza José Mata (y La Recova, desde las 15:00)</td></tr><tr><td><strong>Desde las 14:00</strong></td><td>Conciertos y verbena hasta la madrugada</td><td>Recinto Central</td></tr></tbody></table></div>
+<p>En la última edición pasaron por allí <strong>más de 70.000 personas</strong>, según el Ayuntamiento. En una isla de unos 86.000 habitantes.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -77,7 +95,7 @@ En **2027** Los Indianos es el **lunes 8 de febrero**. Te cuento cómo es, qué 
 <p>Los Indianos parodia a los <strong>emigrantes canarios que regresaban de Cuba</strong> y América con fortuna, y presumían de riqueza en su pueblo. Sus antecedentes se remontan al siglo XIX, aunque según la Enciclopedia Guanche la fiesta tal como se conoce hoy, con el talco y la parodia del indiano, se fue juntando sobre todo en las décadas de 1960 a 1980. Una explicación sostiene que el talco recuerda rituales cubanos para blanquear la piel, pero las fuentes lo dan como probable, no como seguro.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
-<div class="guide__howto"><p><strong>A La Palma:</strong> en avión al aeropuerto de La Palma (a unos 10 minutos de Santa Cruz) o en ferri desde Tenerife; los ferris refuerzan el servicio esos días, así que reserva con tiempo.</p><p><strong>En Santa Cruz:</strong> el casco histórico se hace a pie y ese día hay cortes de tráfico. Aparca fuera.</p></div>
+<div class="guide__howto"><p><strong>A La Palma:</strong> en avión al aeropuerto de La Palma (a unos 10 minutos de Santa Cruz) o en ferri desde Tenerife. Los ferris refuerzan esos días, pero se llenan.</p><p><strong>Ferri especial de Baleària:</strong> sale el domingo 7 de febrero de <strong>Las Palmas a las 19:00</strong> y de <strong>Santa Cruz de Tenerife a las 23:30</strong>. Llega el lunes a las 6:00 y vuelve a las 20:30. Lleva DJ a bordo y desayuno, y anunciaban butaca desde 36 € ida y vuelta por persona (reserva de dos).</p><p><strong>En Santa Cruz:</strong> el casco histórico se hace a pie y ese día hay cortes de tráfico. Aparca fuera.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ropa blanca que no te importe manchar</b>: el talco entra por todas partes.</li><li><b>Cuida los ojos y la cámara</b>: gafas y una funda para el móvil ayudan.</li><li><b>Reserva ya</b>: alojamiento y ferri se llenan.</li><li><b>Aprovecha la isla</b>: mira <a href="/blog/santa-cruz-de-la-palma-que-ver.html">qué ver en Santa Cruz de La Palma</a> y <a href="/blog/que-hacer-en-la-palma.html">qué hacer en La Palma</a>.</li></ul></div>
 
@@ -89,4 +107,4 @@ En **2027** Los Indianos es el **lunes 8 de febrero**. Te cuento cómo es, qué 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fecha según el calendario de ferris de Baleària y guías locales (consultadas el 19 de diciembre de 2026); el Ayuntamiento puede no haber publicado aún el programa. Historia según la Enciclopedia Guanche y mundolapalma.es. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-12.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-13.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-14.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-6.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-10.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Damen_bei_Los_Indianos.JPG" target="_blank" rel="noopener">joker.mg</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Fecha anunciada por el Ayuntamiento, según <a href="https://www.mundolapalma.es/2026/02/fecha-los-indianos-la-palma-2027.html" target="_blank" rel="noopener">mundolapalma.es</a>; fechas y tema del Carnaval, del <a href="https://www.santacruzdelapalma.es/" target="_blank" rel="noopener">Ayuntamiento de Santa Cruz de La Palma</a>; horarios de 2026, de Canarias7; festivos, del BOC según Diario de Avisos; ferri, de <a href="https://www.baleariacanarias.com/es/los-indianos-tinamar" target="_blank" rel="noopener">Baleària Canarias</a> (consultado el 28 de diciembre de 2026). Historia según la Enciclopedia Guanche y mundolapalma.es. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-12.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-13.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-14.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-6.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-10.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Damen_bei_Los_Indianos.JPG" target="_blank" rel="noopener">joker.mg</a> (CC BY-SA 3.0).</p>

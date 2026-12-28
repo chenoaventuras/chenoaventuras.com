@@ -81,6 +81,8 @@ Te cuento cómo llegar, qué riesgos tiene y qué ver por la zona 👇
 
 <p>Sigue la costa norte con el <a href="/blog/charco-azul-la-palma.html">Charco Azul</a> y el <a href="/blog/bosque-de-los-tilos.html">Bosque de Los Tilos</a>. Más planes en <a href="/blog/que-hacer-en-la-palma.html">qué hacer en La Palma</a>.</p>
 
+<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el mar</b> antes de bajar y no des la espalda al oleaje.</li><li><b>Baja con calzado cerrado:</b> hay escaleras y piedra suelta.</li><li><b>Respeta los avisos:</b> puede cerrarse por desprendimientos.</li><li><b>Lleva agua y crema:</b> no hay servicios.</li><li><b>Combínala</b> con Los Tilos y el Charco Azul en un mismo día.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

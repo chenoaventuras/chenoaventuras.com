@@ -90,6 +90,8 @@ Te dejo horarios, precios y qué ver 👇
 <li><span><strong>Cabalgata de Reyes (100 % eléctrica)</strong> · de la plaza de Bilbao a la avenida Gasteiz, con tramo final sin ruido para personas con TEA</span><b>5 ene · 19:00</b></li>
 </ul><p>El 24 de diciembre, de 10:00 a 15:00, Olentzero y Mari Domingi reciben a los niños en el Ayuntamiento. Los Reyes Magos llegan el 5 de enero a las 11:00 a la estación de tren.</p></div>
 
+<p>👉 Curiosidad a un paso de Vitoria: el <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>, un trozo de Burgos rodeado por Álava.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Vitoria</h2><ul><li><b>17:30</b>: carrusel y noria en la Virgen Blanca, con la ciudad iluminada desde arriba.</li><li><b>18:30</b>: paseo bajo los soportales de la plaza de España y su árbol.</li><li><b>19:30</b>: pintxos por la calle Dato y el casco medieval. De día, todo en mi guía de <a href="/blog/vitoria-gasteiz-que-ver.html">qué ver en Vitoria-Gasteiz</a>.</li><li><b>Y en el puente</b>: a una hora tienes la <a href="/blog/navidad-en-bilbao.html">Navidad de Bilbao</a> y los drones de <a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a> (4 de diciembre).</li></ul></div>
 
 

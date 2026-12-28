@@ -78,6 +78,8 @@ Te cuento su historia, la pelea entre pueblos por tener el hórreo más largo y 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Carnota</h2></div>
 <div class="guide__howto"><p>Desde <strong>Santiago de Compostela</strong>, unos 70 km (1 hora y cuarto) hacia Noia y luego por la costa.</p><p>El hórreo está en el centro del pueblo, junto a la iglesia. Hay sitio para aparcar cerca.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=H%C3%B3rreo%20de%20Carnota%2C%20Carnota%2C%20A%20Coru%C3%B1a" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Muy cerca, una cascada cae casi al mar: la <a href="/blog/fervenza-do-ezaro.html">Fervenza do Ézaro</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Playa de Carnota</b>: una de las playas más largas de Galicia, con 7 km de arena.</li><li><b>Monte Pindo</b>: el «Olimpo celta», justo al lado, con rutas por rocas de granito.</li><li><b>Fervenza do Ézaro</b>: la cascada que cae directamente al mar, a 15 minutos.</li></ul></div>
 
 <p>🗼 <strong>Sigue la costa:</strong> el <a href="/blog/cabo-fisterra.html">Cabo de Fisterra</a>.</p>

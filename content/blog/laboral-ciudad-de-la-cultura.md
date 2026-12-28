@@ -90,6 +90,8 @@ Te cuento qué ver, cómo visitarla y cuánto cuesta aproximadamente 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde el centro de Gijón por la carretera de Villaviciosa, unos 10 minutos (aprox.).</p><p><strong>Sin coche:</strong> hay autobuses urbanos hasta la Laboral; <strong>confirma líneas y horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Laboral+Ciudad+de+la+Cultura" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 En la misma ciudad: el <a href="/blog/acuario-de-gijon.html">Acuario de Gijón</a>. Otro plan bajo techo: bajar a la mina en el <a href="/blog/mumi-museo-de-la-mineria.html">MUMI</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Laboral en medio día</h2><ul><li><b>Mañana</b>: Visita guiada y subida a la torre.</li><li><b>Mediodía</b>: Comida en Gijón.</li><li><b>Tarde</b>: Paseo por el centro y Cimadevilla.</li><li><b>Consejo</b>: Reserva con antelación en temporada alta.</li></ul></div>
 
 <!--faq-->

@@ -81,6 +81,8 @@ Te cuento cómo es, cuánto se tarda, qué llevar y cómo organizar la vuelta �
 
 <p>Termina la travesía en el sur con los <a href="/blog/volcan-san-antonio-teneguia.html">volcanes San Antonio y Teneguía</a> y las <a href="/blog/salinas-y-faros-de-fuencaliente.html">salinas y faros de Fuencaliente</a>. Más ideas en <a href="/blog/que-hacer-en-la-palma.html">qué hacer en La Palma</a>.</p>
 
+<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sal con la primera luz:</b> evitas la niebla de la tarde.</li><li><b>Dos litros de agua</b> como mínimo: no hay fuentes.</li><li><b>Capa de abrigo:</b> en la cumbre sopla el viento.</li><li><b>Planifica la vuelta</b> antes de empezar.</li><li><b>Si dudas, haz solo un tramo:</b> la parte inicial es la más espectacular.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

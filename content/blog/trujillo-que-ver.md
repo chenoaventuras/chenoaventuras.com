@@ -96,6 +96,8 @@ Está a 40 minutos de Cáceres y es perfecta para medio día o una noche. Te cue
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Trujillo</h2></div>
 <div class="guide__howto"><p>En coche por la <strong>A-5</strong> (Madrid-Badajoz): sales directamente al pueblo. Desde Cáceres son unos 47 km por la A-58.</p><p>Aparca en la parte baja y sube a pie: las calles del casco antiguo son estrechas.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Plaza+Mayor+Trujillo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Hacia Badajoz, un teatro romano bajo un castillo: <a href="/blog/medellin-badajoz-que-ver.html">Medellín</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube al castillo al atardecer</b>: la luz sobre la dehesa es preciosa.</li><li><b>Cena en la Plaza Mayor</b>: con las fachadas iluminadas es otra experiencia.</li><li><b>Prueba el queso de la zona</b>: la torta del Casar y los quesos de cabra extremeños.</li><li><b>Combínalo con Cáceres y Guadalupe</b>: forman una ruta perfecta de dos o tres días.</li></ul></div>
 
 <!--faq-->

@@ -70,6 +70,8 @@ Te cuento qué ver, horarios (orientativos) y consejos 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> Alcalá la Real queda a unos 70 km de Jaén y de Granada. La fortaleza está en lo alto del cerro, con aparcamiento cerca.</p><p><strong>Consejo:</strong> lleva calzado cómodo, gorra y agua, porque el recinto es amplio y con poca sombra.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Fortaleza de la Mota, Alcalá la Real" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Muy cerca, ya en Córdoba: <a href="/blog/priego-de-cordoba.html">Priego de Córdoba</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Visita a la Mota</h2><ul><li><b>Mañana</b>: Visita guiada o con audioguía a la fortaleza.</li><li><b>Mediodía</b>: Comida en el pueblo (Alcalá la Real).</li><li><b>Tarde</b>: Torre del Homenaje y alcazaba con la luz del atardecer.</li><li><b>Verano</b>: ve a primera hora o por la tarde para evitar el calor.</li><li><b>Agosto</b>: consulta las noches especiales de «Veladas en la Frontera».</li></ul></div>
 
 <!--faq-->

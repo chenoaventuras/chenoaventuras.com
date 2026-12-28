@@ -106,6 +106,8 @@ Te cuento cómo llegar, qué ruta hacer y desde dónde se ve mejor 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Las Médulas</h2></div>
 <div class="guide__howto"><p>Desde <strong>Ponferrada</strong>, por la N-536 hacia Carucedo y luego el desvío a Las Médulas (unos 30 minutos). Hay aparcamiento a la entrada del pueblo.</p><p>Al <strong>Mirador de Orellán</strong> se llega en coche desde el pueblo de Orellán, y los últimos metros a pie.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Las%20M%C3%A9dulas%2C%20Le%C3%B3n" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Ya en Galicia, la aldea de las pallozas: <a href="/blog/o-cebreiro.html">O Cebreiro</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Empieza por el Centro de Recepción</b>: te dan mapas de las rutas.</li><li><b>Haz la Senda de las Valiñas</b>: es la más popular, corta y con las galerías más famosas.</li><li><b>Atardecer en Orellán</b>: con el sol bajo, los picos se ponen rojo fuego.</li><li><b>Ve en otoño</b>: los castaños y el rojo de la tierra hacen un contraste brutal.</li></ul></div>
 
 <!--faq-->

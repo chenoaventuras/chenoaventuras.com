@@ -75,6 +75,8 @@ Te cuento cuánto cuesta, cómo ahorrar, qué animales ver y cómo llegar 👇
 <div class="guide__tip"><h3>🎟️ Entradas</h3><p>Online en la web oficial o con la <a href="https://www.civitatis.com/es/valencia/entrada-bioparc-valencia/?aid=110968" target="_blank" rel="noopener sponsored">entrada de Civitatis</a>.</p></div>
 </div>
 
+<p>👉 Para salir de la ciudad: los <a href="/blog/chulilla-puentes-colgantes.html">puentes colgantes de Chulilla</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Compra online</b> y mira las promociones del momento.</li><li><b>Consulta la agenda</b> al entrar para no perderte los encuentros con los cuidadores.</li><li><b>Ve a primera hora</b>: los animales están más activos.</li><li><b>Haz doblete</b> con el <a href="/blog/oceanografic-valencia.html">Oceanogràfic</a> y la <a href="/blog/valencia-que-ver.html">guía de Valencia</a>.</li></ul></div>
 
 <!--faq-->

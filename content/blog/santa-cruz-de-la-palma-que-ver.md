@@ -77,6 +77,8 @@ Te cuento qué ver, en qué orden y cómo organizarlo 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> la ciudad tiene aparcamientos cerca del casco. Es mejor dejar el coche y recorrerla a pie.</p><p><strong>En guagua:</strong> hay líneas desde otros puntos de la isla; consulta horarios.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Santa Cruz de La Palma" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Santa Cruz de La Palma en un día</h2><ul><li><b>Mañana</b>: Avenida Marítima (balcones) y Barco de la Virgen.</li><li><b>Mediodía</b>: Comida canaria: papas arrugadas con mojo y queso palmero.</li><li><b>Tarde</b>: Calle Real, Plaza de España y la iglesia de El Salvador.</li><li><b>Atardecer</b>: Castillo de Santa Catalina.</li><li><b>Si tienes más días</b>: Caldera de Taburiente y Roque de los Muchachos.</li></ul></div>
 
 <!--faq-->

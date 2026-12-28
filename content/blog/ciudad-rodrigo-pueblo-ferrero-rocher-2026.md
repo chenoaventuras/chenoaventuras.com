@@ -136,4 +136,6 @@ guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
 <p class="guide__note">Datos del concurso y del encendido tomados de las noticias publicadas el 14 de diciembre de 2026 por Tribuna de Salamanca, Diario Jaén y OKDiario. Los horarios y el programa pueden cambiar: consulta al Ayuntamiento de Ciudad Rodrigo.</p>
 
 <!--actividades-->
+<p>👉 Para ver toda la sierra desde arriba, sube a la <a href="/blog/pena-de-francia.html">Peña de Francia</a>.</p>
+
 <!--faq-->

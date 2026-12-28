@@ -95,6 +95,8 @@ Te cuento su historia y dónde hacer la mejor foto del «barco fantasma» 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Telamon</h2></div>
 <div class="guide__howto"><p>Desde <strong>Arrecife</strong>, unos 10 minutos en coche hacia Costa Teguise. Aparca en la zona de Las Caletas o en la Avenida de los Corales.</p><p>Se ve desde el paseo y las rocas de la costa.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Barco%20Telamon%2C%20Costa%20Teguise%2C%20Lanzarote" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Y si es tu primera vez en la isla, no te vayas sin ver <a href="/blog/timanfaya.html">Timanfaya, las Montañas del Fuego</a>. Sigue hacia el norte y verás La Graciosa desde el <a href="/blog/mirador-del-rio.html">Mirador del Río</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Atardecer</b>: el óxido se pone naranja y el cielo hace el resto.</li><li><b>No te subas</b>: el barco es inestable y la zona tiene corrientes.</li><li><b>Jameos del Agua</b>: combínalo con la obra de César Manrique en el norte de la isla.</li></ul></div>
 
 <!--faq-->

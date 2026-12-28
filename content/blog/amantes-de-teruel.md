@@ -92,6 +92,8 @@ Visitar a los **Amantes de Teruel** es la excusa perfecta para descubrir una ciu
 
 <div class="article__callout article__callout--booking">🎟️ Reserva la visita guiada por Teruel en Civitatis: <a class="btn" href="https://www.civitatis.com/es/teruel/visita-guiada-teruel/?aid=110968" target="_blank" rel="noopener">Reservar en Civitatis</a></div>
 
+<p>👉 Con niños, el plan estrella es <a href="/blog/dinopolis-teruel.html">Dinópolis</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz la visita completa</b>: torre, claustro y ándito valen mucho la pena, no te quedes solo en el mausoleo.</li><li><b>Ven en febrero</b>: con Las Bodas de Isabel de Segura toda la ciudad se viste de época.</li><li><b>Prueba el jamón de Teruel</b>: con denominación de origen y en cualquier bar del centro.</li><li><b>Duerme y sigue a Albarracín</b>: está a 40 minutos y juntos forman una escapada de dos días perfecta.</li></ul></div>
 
 <!--faq-->

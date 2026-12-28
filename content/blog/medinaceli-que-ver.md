@@ -88,6 +88,8 @@ Te cuento qué ver en uno de los pueblos más bonitos de Castilla 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Medinaceli</h2></div>
 <div class="guide__howto"><p>Desde la <strong>A-2</strong> (Madrid-Zaragoza) hay una salida directa. El pueblo histórico está arriba, en el cerro; abajo, junto a la autovía, está la parte nueva.</p><p>Sube en coche al pueblo alto y aparca en la entrada, junto al arco.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Arco+romano+Medinaceli" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 ¿Sigues hacia Aragón? Las cascadas del <a href="/blog/monasterio-de-piedra.html">Monasterio de Piedra</a> quedan de camino.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve al atardecer</b>: la piedra del arco y la plaza se vuelven doradas.</li><li><b>Abrígate en invierno</b>: a 1.200 metros, el frío soriano se nota.</li><li><b>Combínalo con Sigüenza</b>: está a menos de media hora.</li><li><b>Busca la señal</b>: haz la foto del arco… y la de la señal que lo representa.</li></ul></div>
 
 <p>📍 A unos 40 km, <a href="/blog/molina-de-aragon-que-ver.html">Molina de Aragón</a> y su castillo.</p>

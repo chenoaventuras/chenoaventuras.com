@@ -110,6 +110,8 @@ Pero llegar al cráter no es tan simple como coger el teleférico: hace falta un
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Ver el Teide asomando por encima del mar de nubes al atardecer es de lo más bonito que he visto en Canarias. Sube con algo de abrigo: arriba refresca mucho aunque abajo haga calor.</p></div>
 
+<p>👉 Al bajar hacia el norte, para a ver el <a href="/blog/drago-milenario-icod.html">Drago Milenario de Icod</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva con semanas de antelación</b>: tanto el permiso al pico como el teleférico se agotan.</li><li><b>Sube sin prisas</b>: a más de 3.500 metros falta el aire: camina despacio y bebe agua.</li><li><b>Abrigo aunque sea verano</b>: arriba puede hacer frío y viento, y en invierno hay nieve.</li><li><b>Para en los Roques de García</b>: el mirador más famoso del parque, con el Teide detrás.</li><li><b>Si tienes problemas de corazón o respiratorios</b>: consulta antes: la altura no perdona.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/tenerife-que-ver.html">qué ver en Tenerife</a>, <a href="/blog/piramides-de-guimar.html">Pirámides de Güímar</a> y <a href="/blog/lago-martianez-puerto-de-la-cruz.html">Lago Martiánez</a>.</p>

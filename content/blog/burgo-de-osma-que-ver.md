@@ -121,6 +121,8 @@ Con 2-3 horas puedes recorrer con calma todo el casco histórico, y la dificulta
 
 <p>📍 <strong>Cerca:</strong> a unos 53 km está Soria. Te cuento todo lo que ver en mi <a href="/blog/soria-que-ver.html">guía de Soria</a>.</p>
 
+<p>👉 Una poza turquesa muy cerca: <a href="/blog/la-fuentona-de-muriel.html">La Fuentona de Muriel</a>.</p>
+
 <!--faq-->
 
 

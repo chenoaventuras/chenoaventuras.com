@@ -80,6 +80,8 @@ Te propongo una ruta a pie por el llamado **Triángulo de Oro**, edificio a edif
 
 <p>Para el resto de la ciudad, la fortaleza, las cuevas y los baluartes, mira el post de <a href="/blog/melilla-que-ver.html">qué ver en Melilla</a>. Y si vas en ferri desde Almería, aprovecha para conocer <a href="/blog/almeria-que-ver.html">Almería</a>, con su Alcazaba y sus refugios.</p>
 
+<p>👉 En esta misma costa está el <a href="/blog/penon-de-velez-de-la-gomera.html">Peñón de Vélez de la Gomera</a> y su frontera de pocos metros.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Ve por la tarde</b>: la luz cálida realza los colores de las fachadas.</li><li><b>Mira siempre hacia arriba</b>: los mejores detalles están en los pisos altos.</li><li><b>Haz un tour guiado</b> si quieres conocer la historia de cada casa.</li><li><b>Combínalo con Melilla la Vieja</b> en el mismo día.</li><li><b>Lleva el DNI</b>: lo necesitarás en el aeropuerto o el puerto.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -87,6 +87,8 @@ Te dejo las fechas, los horarios de los mercados y qué ver sin perderte la cate
 
 <!--actividades-->
 
+<p>👉 Una excursión desde Santiago: la <a href="/blog/fervenza-do-ezaro.html">Fervenza do Ézaro</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Santiago</h2><ul><li><b>17:00</b>: Mercado de Carreira do Conde, con calma.</li><li><b>18:00</b>: Rúa do Franco, praza de Praterías y praza Roxa iluminadas.</li><li><b>19:00</b>: Obradoiro con el árbol y la catedral al fondo.</li><li><b>Para cenar</b>: Zona vieja: tapas y pulpo. Más en mi guía de <a href="/blog/santiago-de-compostela-que-ver.html">qué ver en Santiago</a>.</li></ul></div>
 
 

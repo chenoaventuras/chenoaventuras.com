@@ -77,6 +77,8 @@ Te cuento cómo es la ruta, cuánto dura, qué riesgos tiene y cómo saber si es
 
 <p>Para ver la Caldera desde arriba, mira el <a href="/blog/caldera-de-taburiente.html">post de la Caldera de Taburiente</a>. Y para el resto de la isla, <a href="/blog/que-hacer-en-la-palma.html">qué hacer en La Palma</a>.</p>
 
+<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sal temprano:</b> así evitas el calor y las prisas al volver.</li><li><b>Mira la previsión</b> antes de entrar en el barranco.</li><li><b>Lleva calzado que se pueda mojar</b> y una muda seca en la mochila.</li><li><b>No bebas el agua del arroyo:</b> lleva la tuya.</li><li><b>No salgas del camino</b> ni pises la pared de la cascada.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

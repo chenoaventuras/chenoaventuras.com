@@ -80,6 +80,8 @@ Te cuento qué ver 👇
 
 <p>Aprovecha para ver <a href="/blog/teruel-que-ver.html">Teruel</a> y los <a href="/blog/amantes-de-teruel.html">Amantes</a>, o subir a <a href="/blog/albarracin-que-ver.html">Albarracín</a> y <a href="/blog/rubielos-de-mora.html">Rubielos de Mora</a>.</p>
 
+<p>👉 En la misma provincia está <a href="/blog/calamocha-pueblo-mas-frio.html">Calamocha</a>, el pueblo donde el termómetro bajó a 30 bajo cero.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Compra la entrada antes</b> y comprueba que ese día abre.</li><li><b>Llega a la apertura</b> para aprovechar el día entero.</li><li><b>Duerme en Teruel</b> y al día siguiente ve a Albarracín.</li></ul></div>
 
 <!--actividades-->

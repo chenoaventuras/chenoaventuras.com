@@ -76,6 +76,8 @@ Es uno de los lugares más impactantes de España, con fama de **pueblo fantasma
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Belchite</h2></div>
 <div class="guide__howto"><p>Desde <strong>Zaragoza</strong>, por la A-222 en unos 40 minutos. El Pueblo Viejo está junto al pueblo nuevo, con aparcamiento al lado.</p><p>Las visitas son <strong>siempre guiadas</strong> y en grupo. Compra las entradas en la web oficial antes de ir, sobre todo para las nocturnas.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Pueblo%20Viejo%20de%20Belchite" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Hacia Teruel queda <a href="/blog/calamocha-pueblo-mas-frio.html">Calamocha, el pueblo de los 30 grados bajo cero</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz la visita nocturna</b>: es la que tiene más ambiente, pero se agota rápido.</li><li><b>Ve con respeto</b>: es un lugar de memoria donde murieron muchas personas.</li><li><b>Lleva agua y gorra en verano</b>: el sol de la estepa aprieta y apenas hay sombra.</li><li><b>Combínalo con la presa romana de Almonacid de la Cuba</b>: hay entrada conjunta y está muy cerca.</li></ul></div>
 
 <!--faq-->

@@ -94,6 +94,8 @@ Se recorren andando, gratis, y al atardecer son espectaculares. Te cuento cómo 
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Ve al atardecer: el sol se esconde detrás de las dunas y la arena cambia de color en cuestión de minutos. Lleva agua, que andar por la arena cansa más de lo que parece.</p></div>
 
+<p>👉 Una playa más tranquila en la misma costa: <a href="/blog/patalavaca.html">Patalavaca</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve al amanecer o al atardecer</b>: menos calor y la mejor luz para fotos.</li><li><b>Respeta los senderos</b>: es una reserva natural y se multa salirse.</li><li><b>Cruza por la orilla</b>: de Playa del Inglés al Faro: un paseo precioso.</li><li><b>Combínalo con el Roque Nublo</b>: en el centro de la isla, a una hora en coche.</li></ul></div>
 
 <!--faq-->

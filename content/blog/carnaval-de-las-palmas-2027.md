@@ -106,6 +106,8 @@ En **2027** va del **22 de enero al 28 de febrero** y su tema es **«La música�
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
 <div class="guide__howto"><p><strong>En avión:</strong> el aeropuerto de Gran Canaria está a unos 25 km (aprox. 20-25 minutos en coche) de Las Palmas, con guaguas directas a la ciudad.</p><p><strong>Por la ciudad:</strong> el parque de Santa Catalina y Las Canteras se recorren a pie. En los días grandes hay cortes de tráfico: deja el coche lejos o usa la guagua.</p></div>
 
+<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva pronto</b>: febrero es temporada alta en Canarias.</li><li><b>Elige tu noche</b>: si solo puedes un día, la de la cabalgata o la de las galas tienen más ambiente.</li><li><b>Haz un plan de día</b>: entre noche y noche, pasea por <a href="/blog/las-palmas-vegueta.html">Vegueta</a> o sube a <a href="/blog/gran-canaria-que-ver.html">lo mejor de Gran Canaria</a>.</li><li><b>Disfrázate</b>: casi todo el mundo va disfrazado, también los turistas.</li></ul></div>
 
 <p>Para comparar, mira los <a href="/blog/carnavales-espana-2027.html">mejores carnavales de España en 2027</a>, el <a href="/blog/carnaval-de-tenerife-2027.html">de Tenerife</a> o el <a href="/blog/carnaval-de-cadiz.html">de Cádiz</a>.</p>

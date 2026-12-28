@@ -119,6 +119,8 @@ Con un día completo tienes de sobra para recorrer el casco antiguo, subir a los
 
 Y si te sobra media mañana, a media hora en coche tienes [Guadalest](/blog/guadalest-que-ver.html), uno de los pueblos más bonitos de España, colgado sobre su embalse.
 
+<p>👉 Justo al lado, el contraste total: <a href="/blog/benidorm-rascacielos.html">Benidorm y sus rascacielos</a>.</p>
+
 <!--faq-->
 
 Guarda este artículo para cuando toque planear la próxima escapada, y sígueme en [@chenoaventuras](https://www.instagram.com/chenoaventuras/) en Instagram — ahí suelo ir soltando los sitios antes de que lleguen aquí al blog.

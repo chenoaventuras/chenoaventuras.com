@@ -100,6 +100,8 @@ Están a 1 km uno del otro, así que mejor verlos juntos 👇
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>En los Jameos busca los cangrejos ciegos en el lago: al principio no sabía que esos puntitos blancos eran ellos. Son diminutos y solo viven aquí. Y en la Cueva de los Verdes piensa que, en los siglos XVI y XVII, los vecinos se refugiaban en ella para protegerse de los ataques piratas.</p></div>
 
+<p>👉 Al lado tienes otra obra de César Manrique: el <a href="/blog/mirador-del-rio.html">Mirador del Río</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Compra online</b>: la Cueva de los Verdes solo se vende con fecha y hora.</li><li><b>Ve temprano</b>: a media mañana llegan las excursiones en autobús.</li><li><b>No tires monedas</b>: en el lago de los Jameos matarías a los cangrejos.</li><li><b>Vuelve de noche</b>: algunos días los Jameos abren por la noche y la iluminación es mágica.</li></ul></div>
 
 <!--faq-->

@@ -81,6 +81,8 @@ Te cuento qué ver y algunas curiosidades que lo hacen único 👇
 
 <p>😈 Del 1 al 4 de febrero de 2027 es <a href="/blog/endiablada-almonacid-del-marquesado-2027.html">La Endiablada</a> de Almonacid del Marquesado (Cuenca): más de cien diablos con cencerros gigantes.</p>
 
+<p>👉 Cerca están los molinos de <a href="/blog/molinos-campo-de-criptana.html">Campo de Criptana</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira la agenda de eventos</b>: los torneos medievales son un espectáculo.</li><li><b>Sube al adarve</b>: las vistas de la llanura manchega desde las almenas son enormes.</li><li><b>Visita la colegiata de Belmonte</b>: en el pueblo, con un coro gótico precioso.</li><li><b>Combínalo con los molinos</b>: Mota del Cuervo y Campo de Criptana están cerca.</li></ul></div>
 
 <!--faq-->

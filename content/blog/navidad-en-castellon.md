@@ -90,6 +90,8 @@ Te dejo fechas, horarios y qué ver 👇
 
 <!--actividades-->
 
+<p>👉 Camino de Valencia, para en <a href="/blog/sagunto-que-ver.html">Sagunto</a> y su teatro romano.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Castellón</h2><ul><li><b>Mañana</b>: El Fadrí, la concatedral y el centro.</li><li><b>17:00</b>: Mercado de la plaza Borrull o Feria Medieval, según la fecha.</li><li><b>18:30</b>: Videomapping en la plaza Mayor (en las fechas del programa).</li><li><b>Para cenar</b>: Paella castellonense en el centro o en el Grao.</li></ul></div>
 
 

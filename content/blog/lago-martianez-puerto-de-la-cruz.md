@@ -128,6 +128,8 @@ El complejo está en la avenida de Colón, en el paseo marítimo de **Puerto de 
 - **El Jardín Botánico**, con árboles tropicales de todo el mundo.
 - Más Tenerife: el [Mirador de Chipeque](/blog/mirador-de-chipeque-tenerife.html), el [Teide](/blog/teide.html) o el [Arco de Tajao](/blog/arco-de-tajao-tenerife.html), en el sur.
 
+<p>👉 Un poco más al oeste está el <a href="/blog/drago-milenario-icod.html">Drago Milenario de Icod</a>.</p>
+
 <!--faq-->
 
 ¿Conocías el Lago Martiánez? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más rincones de Canarias, y échale un vistazo al resto del blog para tu próxima escapada.

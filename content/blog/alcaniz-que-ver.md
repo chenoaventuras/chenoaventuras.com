@@ -94,6 +94,8 @@ Te cuento qué se visita, a qué hora y cuánto cuesta 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Alcañiz</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Zaragoza, unos 105 km (hora y media) por la N-232; desde Teruel, unos 145 km (2 horas); desde Morella, 60 km.</p><p><strong>En autobús:</strong> hay líneas con Zaragoza. Consulta los horarios antes, porque son pocos en fin de semana.</p><p><strong>Aparcar:</strong> mejor en la parte baja. Desde la Plaza de España se sube al castillo andando en unos 15 minutos.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Castillo%20de%20los%20Calatravos%2C%20Alca%C3%B1iz" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 De camino a Zaragoza está el <a href="/blog/belchite-pueblo-viejo.html">Pueblo Viejo de Belchite</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llama a la oficina de turismo</b> el día antes y encadena visitas: una a las 11:00 y el castillo a las 12:30.</li><li><b>No te saltes los pasadizos</b>, que son baratos y curiosos.</li><li><b>Lleva calzado cómodo</b>: hay cuestas y muchos escalones.</li><li><b>Prueba las tortas de alma</b> en una panadería del centro.</li><li><b>Quédate a dormir</b> y al día siguiente haz el Matarraña.</li></ul></div>
 
 <!--faq-->

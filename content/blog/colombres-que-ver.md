@@ -88,6 +88,8 @@ Te cuento qué ver y cómo organizar la visita 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> por la A-8 hasta la salida de Colombres.</p><p><strong>Sin coche:</strong> hay autobuses a Colombres desde Llanes; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Colombres" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Colombres en medio día</h2><ul><li><b>Mañana</b>: Museo de la Emigración.</li><li><b>Mediodía</b>: Comida asturiana.</li><li><b>Tarde</b>: Cueva del Pindal o Llanes.</li><li><b>Consejo</b>: Confirma horarios del museo.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/playa-de-gulpiyuri.html">Playa de Gulpiyuri</a>, <a href="/blog/desfiladero-de-la-hermida.html">La Hermida</a> y <a href="/blog/sotres-que-ver.html">qué ver en Sotres</a>.</p>

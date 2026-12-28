@@ -86,6 +86,8 @@ Te dejo horarios, qué ver y cómo combinarlo con Vegueta y Triana 👇
 
 <!--actividades-->
 
+<p>👉 Y después de Reyes llega el <a href="/blog/carnaval-de-las-palmas-2027.html">Carnaval de Las Palmas 2027</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Las Palmas</h2><ul><li><b>Mañana</b>: Vegueta: catedral, Casa de Colón y el barrio histórico.</li><li><b>17:00</b>: Ciudad de la Navidad en la plaza de Canarias, con pista de hielo.</li><li><b>19:30</b>: Espectáculo de luz en la plaza de Santa Ana.</li><li><b>Para cenar</b>: Triana y Las Canteras. Todo en mi guía de <a href="/blog/las-palmas-vegueta.html">Las Palmas</a>.</li></ul></div>
 
 

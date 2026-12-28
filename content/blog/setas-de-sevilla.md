@@ -81,6 +81,8 @@ Te cuento cuánto cuesta, a qué hora subir y lo que hay escondido debajo 👇
 
 <p>Desde aquí tienes a un paseo la <a href="/blog/catedral-de-sevilla.html">Catedral y la Giralda</a>, el <a href="/blog/real-alcazar-sevilla.html">Real Alcázar</a> y la <a href="/blog/plaza-de-espana-sevilla.html">Plaza de España</a>. Todo junto, en mi guía de <a href="/blog/sevilla-que-ver.html">qué ver en Sevilla</a>.</p>
 
+<p>👉 Muy cerca de Sevilla está <a href="/blog/italica.html">Itálica</a>, donde se rodó Juego de Tronos. Para salir de la ciudad medio día: <a href="/blog/carmona-que-ver.html">Carmona</a> y su necrópolis.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Atardecer</b>: es el mejor momento, pero también el más lleno.</li><li><b>Compra online</b>: te ahorras la cola de la taquilla.</li><li><b>En verano, ve de noche</b>: a mediodía la pasarela quema.</li><li><b>Tapea en la plaza</b>: hay bares alrededor y dentro del mercado.</li></ul></div>
 
 <!--faq-->

@@ -103,6 +103,8 @@ Y si quieres verla desde dentro, tiene una **vía ferrata** pegada al agua que y
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Yo hice la vía ferrata y es de esas experiencias que no se olvidan: subes pegado a la pared con la cascada al lado. Si es tu primera ferrata, ve con guía y disfrútala sin prisas.</p></div>
 
+<p>👉 ¿Más adrenalina en el valle? La <a href="/blog/tirolina-ordesa-pirineos.html">Tirolina Ordesa Pirineos</a>, en Fiscal.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Ve en primavera</b> — con el deshielo la cascada está en su mejor momento.</li><li><b>Ojo con las rocas</b> — junto al agua resbalan mucho: mejor calzado con buena suela.</li><li><b>Haz la ferrata</b> — si te gusta la aventura: ver la cascada desde dentro es otra cosa.</li><li><b>Combínala</b> — con Torla y Ordesa, que están a 10 minutos.</li></ul><p>Es la parada perfecta para estirar las piernas: llegas, la ves y sigues ruta… o te quedas un buen rato hipnotizado 😍</p></div>
 
 <!--faq-->

@@ -90,6 +90,8 @@ Te cuento qué es el «triángulo del frío», por qué en verano se está tan b
 <div class="guide__head"><span class="eyebrow">Datos</span><h2>El récord de los -30 °C, con precisión</h2></div>
 <p>Según AEMET, el <strong>17 de diciembre de 1963</strong> se midieron <strong>-30 °C</strong> en el observatorio <strong>Calamocha-VOR</strong>, que en realidad estaba en el término de <strong>Fuentes Claras</strong>, junto a Calamocha. Es la temperatura más baja registrada en España en una zona habitada. Ese mismo día se hablaba de unos -28 °C en la cercana Molina de Aragón.</p>
 <p>El récord absoluto del país es aún más bajo (-32 °C en la estación de Estany Gento, en Lleida, en 1956), pero es un punto de montaña sin población. En tiempos recientes, la mínima más baja de Calamocha en la serie de AEMET es de <strong>-21,3 °C</strong> (12 de enero de 2021).</p>
+<p>👉 Si sigues hacia Zaragoza, para en el <a href="/blog/monasterio-de-piedra.html">Monasterio de Piedra</a>: cascadas y grutas en un mismo paseo.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Abrígate de verdad</b>: si vas en invierno, sobre todo al amanecer.</li><li><b>Prueba el jamón</b>: pide jamón de Teruel en cualquier bar.</li><li><b>Laguna de Gallocanta</b>: en invierno se llena de miles de grullas, a media hora.</li></ul></div>
 
 <!--faq-->

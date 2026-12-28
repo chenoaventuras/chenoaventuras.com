@@ -99,6 +99,8 @@ Te cuento qué ver en la aldea, cómo visitar el Parque Nacional (que no se pued
 
 <p>Y si haces ruta por Huelva, no te pierdas el paisaje marciano de <a href="/blog/rio-tinto.html">Río Tinto</a> ni la <a href="/blog/gruta-de-las-maravillas-aracena.html">Gruta de las Maravillas</a> de Aracena. Al otro lado del Guadalquivir te espera <a href="/blog/faro-de-chipiona.html">Chipiona</a>.</p>
 
+<p>👉 Muy cerca están los <a href="/blog/lugares-colombinos-huelva.html">Lugares Colombinos</a>, de donde salió Colón.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva prismáticos</b>: la diferencia para ver aves es enorme.</li><li><b>Reserva el 4x4</b>: las plazas son limitadas y es la única forma de entrar al corazón del parque.</li><li><b>Atardecer en la marisma</b>: con la ermita iluminada detrás.</li><li><b>Repelente de mosquitos</b>: junto a la marisma, imprescindible en primavera y otoño.</li><li><b>Evita la romería si buscas calma</b>: el resto del año la aldea es tranquilísima.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -114,6 +114,8 @@ Plazas de piedra dorada, palacios con escudos, iglesias que parecen sacadas de F
 
 <p>🏰 ¿Te quedas más días por Jaén? A unos 50 km está <a href="/blog/banos-de-la-encina-que-ver.html">Baños de la Encina</a>, con su castillo de quince torres entre olivos.</p>
 
+<p>👉 Para cambiar la piedra por la montaña: <a href="/blog/cazorla-que-ver.html">Cazorla</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Duerme en Úbeda</b>: de noche, sin excursiones, las plazas iluminadas son otra cosa.</li><li><b>Reserva la Sinagoga del Agua</b>: los pases son en grupos pequeños y en puentes se llenan.</li><li><b>Mira los horarios</b>: muchos monumentos cierran a mediodía y algunos los lunes o domingos por la tarde.</li><li><b>Visita una almazara</b>: es la mejor forma de entender esta tierra y llevarte un aceite de verdad.</li><li><b>Evita julio y agosto a mediodía</b>: en esta zona se superan con facilidad los 40 grados.</li></ul></div>
 
 <p>📍 <strong>Cerca:</strong> a unos 46 km está Jaén. Te cuento todo lo que ver en mi <a href="/blog/jaen-que-ver.html">guía de Jaén</a>.</p>

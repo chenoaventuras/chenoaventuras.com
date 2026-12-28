@@ -79,6 +79,8 @@ Te cuento qué ver, en qué orden y cómo aprovechar la visita 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En tren:</strong> Cercanías desde Valencia, en unos 30 minutos. La estación queda a unos 15-20 minutos andando del casco antiguo.</p><p><strong>En coche:</strong> deja el coche abajo y sube a pie o en coche al castillo si hace mucho calor.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Sagunto" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Para bañarte en agua templada: la <a href="/blog/fuente-de-los-banos-montanejos.html">Fuente de los Baños de Montanejos</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Sagunto en una mañana</h2><ul><li><b>Mañana</b>: Castillo de Sagunto, plazas y murallas.</li><li><b>Mediodía</b>: Teatro Romano y judería.</li><li><b>Comida</b>: Arroz en el casco antiguo o en el Puerto de Sagunto.</li><li><b>Tarde</b>: Plaza Mayor y museo.</li><li><b>Si tienes más tiempo</b>: Playa del Puerto de Sagunto o vuelta a Valencia.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cuevas-de-san-jose-vall-duixo.html">Cuevas de San José</a>.</p>

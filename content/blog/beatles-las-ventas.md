@@ -78,6 +78,8 @@ Te cuento cómo fue aquella noche y cómo visitar hoy la plaza 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Las Ventas</h2></div>
 <div class="guide__howto"><p>En <strong>metro</strong>, parada Ventas (líneas 2 y 5), justo enfrente de la plaza.</p><p>En coche, mejor evitar los días de festejos o conciertos.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Plaza%20de%20toros%20de%20Las%20Ventas%2C%20Madrid" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Más historia de Madrid: <a href="/blog/sobrino-de-botin.html">Sobrino de Botín</a>, el restaurante más antiguo del mundo.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Visita guiada</b>: incluye los tendidos, la capilla y el patio de caballos.</li><li><b>Concierto en Las Ventas</b>: en verano hay conciertos: escuchar música donde tocaron los Beatles tiene su gracia.</li><li><b>Combina</b>: con el Parque del Retiro, a 20 minutos andando.</li></ul></div>
 
 <!--faq-->

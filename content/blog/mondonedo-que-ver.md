@@ -84,6 +84,8 @@ Te cuento qué ver, su historia, el dulce que no puedes dejar de probar y cuánd
 
 <p>Combínalo con la <a href="/blog/playa-de-las-catedrales.html">playa de las Catedrales</a>, en la costa de Lugo, y con la ciudad de <a href="/blog/lugo-que-ver.html">Lugo</a> y su muralla romana.</p>
 
+<p>👉 En la costa, la villa con más encanto es <a href="/blog/viveiro-que-ver.html">Viveiro</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Compra una tarta</b> en una confitería tradicional.</li><li><b>Pasea por Os Muíños</b> sin prisa.</li><li><b>Visita el museo</b> de la catedral.</li><li><b>Ve en As San Lucas</b> si quieres ambiente.</li><li><b>Lleva paraguas</b>: estás en Galicia.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

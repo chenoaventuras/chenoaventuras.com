@@ -100,6 +100,8 @@ Te cuento sus leyendas (las reales y las inventadas), los mejores miradores, có
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>El atardecer frente a Es Vedrà fue de lo mejor del viaje: el cielo se pone naranja y el islote se queda en silueta. Si puedes, quédate hasta que el sol se esconda del todo.</p></div>
 
+<p>👉 Para el baño, la mejor vecina es <a href="/blog/cala-comte-ibiza.html">Cala Comte</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llega antes del atardecer</b>: en verano los miradores se llenan una hora antes.</li><li><b>Calzado cerrado</b>: el camino a la torre es de piedra suelta.</li><li><b>Atlantis solo si estás en forma</b> y de día.</li><li><b>Respeta la reserva</b>: no te acerques en barco a molestar a las aves.</li><li><b>Fuera de temporada</b>, la zona es mucho más tranquila y mágica.</li></ul></div>
 
 <!--te-puede-interesar-->

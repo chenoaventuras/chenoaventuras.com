@@ -102,6 +102,8 @@ Desde 2025 subir tiene sus normas: hay **reserva obligatoria** en horario de dí
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Antes de llegar al Roque, fíjate en las ventanas naturales que hay en la roca: enmarcan las montañas de Gran Canaria como si fueran un cuadro.</p></div>
 
+<p>👉 Otro barranco para el mismo viaje: <a href="/blog/guayadeque.html">Guayadeque</a>, con casas y restaurantes dentro de la roca. Para fotos distintas, el <a href="/blog/barranco-de-las-vacas.html">Barranco de las Vacas</a> y sus tobas de colores.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva con antelación</b>: las franjas de la mañana vuelan.</li><li><b>Abrigo y cortavientos</b>: arriba sopla fuerte y la temperatura baja mucho al atardecer.</li><li><b>Calzado de senderismo</b>: el camino tiene piedra suelta y escalones.</li><li><b>Combínalo con Tejeda y el Pico de las Nieves</b>: y no te vayas sin probar los dulces de almendra de Tejeda.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/gran-canaria-que-ver.html">qué ver en Gran Canaria</a>, <a href="/blog/puerto-de-mogan.html">Puerto de Mogán</a> y <a href="/blog/faro-de-sardina.html">Faro de Sardina</a>.</p>

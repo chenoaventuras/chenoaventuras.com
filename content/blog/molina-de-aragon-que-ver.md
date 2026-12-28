@@ -80,6 +80,8 @@ Te cuento qué ver 👇
 
 <p>Por la zona tienes <a href="/blog/siguenza-que-ver.html">Sigüenza</a> y <a href="/blog/atienza-que-ver.html">Atienza</a>. Y hacia Teruel, <a href="/blog/albarracin-que-ver.html">Albarracín</a>.</p>
 
+<p>👉 Ya en la provincia de Zaragoza tienes las cascadas del <a href="/blog/monasterio-de-piedra.html">Monasterio de Piedra</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llama a la oficina de turismo</b> antes de ir en invierno: las visitas al castillo son limitadas.</li><li><b>Abrígate</b> Molina es de lo más frío de España en invierno.</li><li><b>Ve al puente al atardecer</b> la piedra rojiza se enciende.</li></ul></div>
 
 <!--actividades-->

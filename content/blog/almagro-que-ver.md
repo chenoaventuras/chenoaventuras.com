@@ -110,6 +110,8 @@ Y no es lo único. Este pueblo de Ciudad Real tiene una de las plazas mayores m�
 <li><strong>Los molinos de Consuegra</strong>, los de Don Quijote: <a href="/blog/consuegra-molinos.html">aquí tienes cómo verlos</a>.</li>
 </ul>
 
+<p>👉 Otra plaza preciosa de La Mancha: la de <a href="/blog/villanueva-de-los-infantes.html">Villanueva de los Infantes</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve a ver una función</b>: visitar el Corral está bien, pero ver teatro dentro es otra cosa.</li><li><b>Coge el bono de monumentos</b>: sale más barato si vas a entrar en varios sitios.</li><li><b>Evita los lunes</b>: muchos monumentos y museos cierran.</li><li><b>En julio, reserva con tiempo</b>: con el festival, alojamiento y entradas se agotan.</li><li><b>Llévate berenjenas</b>: el mejor recuerdo de Almagro cabe en un tarro.</li></ul></div>
 
 <p>📍 Cerca de Almagro: el <a href="/blog/aeropuerto-ciudad-real.html">aeropuerto de Ciudad Real</a>, un aeropuerto que se quedó sin pasajeros.</p>

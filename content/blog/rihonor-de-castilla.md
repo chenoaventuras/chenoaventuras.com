@@ -82,6 +82,8 @@ Te cuento cómo es, cómo se llaman las dos mitades y qué ver allí 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Rihonor de Castilla</h2></div>
 <div class="guide__howto"><p>Desde <strong>Puebla de Sanabria</strong>, unos 35 minutos hacia Pedralba de la Pradería y luego hasta Rihonor.</p><p>Desde Bragança (Portugal) son unos 25 minutos.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Rihonor%20de%20Castilla%2C%20Zamora" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Otra frontera curiosa: la del <a href="/blog/penon-de-velez-de-la-gomera.html">Peñón de Vélez de la Gomera</a>, la más corta del mundo.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Cambia el reloj</b>: en la parte portuguesa es una hora menos.</li><li><b>Combínalo</b>: con el Lago de Sanabria y Puebla de Sanabria.</li><li><b>Bragança</b>: una ciudad amurallada muy bonita, a un paso.</li></ul></div>
 
 <!--faq-->

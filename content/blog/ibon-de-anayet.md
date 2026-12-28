@@ -107,6 +107,8 @@ La foto de portada es mía, dando saltos de alegría al llegar arriba (literalme
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Dormí en furgoneta en Formigal y por la mañana subí hasta los ibones. Arriba, con el pico Anayet delante y el ibón a tus pies, se te olvida la subida.</p></div>
 
+<p>👉 Al bajar, para en <a href="/blog/lanuza-pueblo-embalse-huesca.html">Lanuza</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>De junio a octubre</b> — es cuando la ruta suele estar sin nieve.</li><li><b>Mira el parte</b> — las tormentas de verano en alta montaña llegan rápido: sal temprano.</li><li><b>Abrigo en la mochila</b> — a 2.200 metros refresca aunque abajo haga calor.</li><li><b>Respeta el ibón</b> — no te bañes ni dejes nada: es un ecosistema muy frágil.</li></ul><p>Si vas con fuerzas, desde los ibones se puede seguir hacia el pico… pero eso ya es otra historia (y otro post) 😉</p></div>
 
 <!--faq-->

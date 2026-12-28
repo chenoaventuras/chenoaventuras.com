@@ -91,6 +91,8 @@ Te cuento cómo es la ruta, qué es el famoso **reventón**, cuándo ir para ver
 
 <p>Si te gustan los rincones de agua de Albacete, no te pierdas <a href="/blog/alcala-del-jucar.html">Alcalá del Júcar</a>, colgado sobre el río, ni las <a href="/blog/lagunas-de-ruidera.html">Lagunas de Ruidera</a>. Y para otra cascada de récord, el <a href="/blog/salto-del-nervion.html">Salto del Nervión</a>.</p>
 
+<p>👉 De camino, para en <a href="/blog/alcaraz-que-ver.html">Alcaraz</a>. En la misma sierra: <a href="/blog/ayna-que-ver.html">Aýna, la «Suiza manchega»</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve tras días de lluvia</b>: es cuando la cascada impresiona de verdad.</li><li><b>Llega temprano</b>: el aparcamiento es pequeño para los fines de semana.</li><li><b>Chubasquero</b>: en el mirador, con mucho caudal, acabas empapado.</li><li><b>Calzado con buena suela</b>: escaleras y piedras mojadas.</li><li><b>Duerme en Riópar Viejo</b>: de noche el pueblo es mágico.</li></ul></div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

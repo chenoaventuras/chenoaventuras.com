@@ -72,6 +72,8 @@ Te cuento fechas, qué ver y cómo combinarlo con la sierra de Guara y el Pirine
 
 <!--actividades-->
 
+<p>👉 La excursión estrella: el <a href="/blog/castillo-de-loarre.html">castillo de Loarre</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Huesca</h2><ul><li><b>Mañana</b>: Catedral y San Pedro el Viejo.</li><li><b>17:00</b>: Paseo por el Coso con las luces.</li><li><b>18:30</b>: Plaza López Allué y plaza de Santo Domingo.</li><li><b>Para cenar</b>: Tapas en el centro. Más en mi <a href="/blog/guia-huesca.html">guía de Huesca</a>.</li></ul></div>
 
 

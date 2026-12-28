@@ -96,6 +96,8 @@ Y la tierra sigue caliente: a pocos metros de profundidad hay cientos de grados.
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Lo más impresionante son las demostraciones del calor del volcán: echan agua en un agujero del suelo y sale disparada como un géiser. A pocos metros bajo tus pies hay cientos de grados.</p></div>
 
+<p>👉 A un paso de los volcanes, la lava llega al mar en <a href="/blog/los-hervideros-el-golfo.html">Los Hervideros</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llega temprano</b>: para evitar la cola del aparcamiento.</li><li><b>Siéntate a la izquierda del autobús</b>: suele tener las mejores vistas en el recorrido.</li><li><b>Sigue por la costa</b>: El Golfo, Los Hervideros y las Salinas de Janubio están muy cerca.</li><li><b>Reserva una ruta a pie</b>: las rutas guiadas del Parque Nacional se llenan pronto.</li></ul></div>
 
 <!--faq-->

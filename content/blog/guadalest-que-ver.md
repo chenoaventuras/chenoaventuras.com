@@ -134,6 +134,8 @@ El acceso al pueblo es gratuito (solo pagas si entras al castillo o a algún mus
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/cala-granadella.html">Cala Granadella</a>, <a href="/blog/playa-de-daimus.html">Playa de Daimús</a> y <a href="/blog/xativa-que-ver.html">qué ver en Xàtiva</a>.</p>
 
+<p>👉 Abajo, en la costa, está <a href="/blog/benidorm-rascacielos.html">Benidorm</a>.</p>
+
 <!--faq-->
 
 Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para más rincones así, y no olvides recoger tus residuos y respetar el entorno cuando vayas.

@@ -76,6 +76,8 @@ Te cuento qué ver, cuándo ir y cómo llegar 👇
 <div class="guide__tip"><h3>🏜️ Muy cerca</h3><p>Las Bardenas Reales, a un paso por Tudela: <a href="https://www.civitatis.com/es/tudela/tour-buggy-bardenas-reales/?aid=110968" target="_blank" rel="noopener sponsored">tour en buggy por las Bardenas</a>.</p></div>
 </div>
 
+<p>👉 Muy cerca, ya en Zaragoza: <a href="/blog/tarazona-que-ver.html">Tarazona</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva prismáticos</b> o zoom para ver los nidos de cerca.</li><li><b>Ve al atardecer</b>, cuando las cigüeñas vuelven a la Colegiata.</li><li><b>Pasea por los sotos</b> por la Avenida del Ebro.</li><li><b>Combínalo con</b> las <a href="/blog/bardenas-reales.html">Bardenas Reales</a> y Tudela.</li></ul></div>
 
 <!--faq-->

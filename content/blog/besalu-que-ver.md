@@ -96,6 +96,8 @@ Te cuento qué ver y cómo combinarlo con la zona volcánica de la Garrotxa 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Besalú</h2></div>
 <div class="guide__howto"><p>Desde <strong>Girona</strong> se llega en unos 30 minutos por la carretera de Olot (C-66). Desde <strong>Barcelona</strong>, en torno a hora y media por la AP-7.</p><p>Hay aparcamientos a la entrada del pueblo, junto al río. El casco histórico se recorre a pie.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Pont+de+Besalú" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Muy cerca está el <a href="/blog/teatro-museo-dali-figueres.html">Teatro-Museo Dalí de Figueres</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Visita el miqvé</b>: las visitas se organizan desde la Oficina de Turismo; pregunta horarios.</li><li><b>Combínalo con la Garrotxa</b>: volcanes, hayedos como la Fageda d'en Jordà y pueblos como Santa Pau.</li><li><b>Ve temprano</b>: a media mañana llegan muchos grupos desde la Costa Brava.</li><li><b>Para en el mirador de Castellfollit</b>: la vista del pueblo sobre el acantilado es espectacular.</li></ul></div>
 
 <!--faq-->

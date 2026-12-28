@@ -78,6 +78,8 @@ Te cuento su historia, las leyendas que lo rodean y qué pedir si te sientas a c
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Botín</h2></div>
 <div class="guide__howto"><p>Las paradas de metro más cercanas son <strong>Sol</strong>, <strong>Ópera</strong> y <strong>La Latina</strong>, todas a menos de 10 minutos andando.</p><p>Desde la Plaza Mayor, sal por el Arco de Cuchilleros y baja la escalera: el restaurante está a pocos metros.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Sobrino%20de%20Bot%C3%ADn%2C%20Calle%20de%20Cuchilleros%2017%2C%20Madrid" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Otra sorpresa del centro: la <a href="/blog/capilla-sixtina-madrilena-san-antonio-alemanes.html">«Capilla Sixtina» madrileña</a>. Otra historia de la ciudad: <a href="/blog/beatles-las-ventas.html">el día que los Beatles tocaron en Las Ventas</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Si no vas a comer</b>: la foto de la fachada es gratis. Ve temprano para que no haya gente.</li><li><b>Combínalo</b>: con la Plaza Mayor, el Mercado de San Miguel y el Madrid de los Austrias.</li><li><b>Haz la ruta de leyendas</b>: esta zona está llena de historias de fantasmas (te las cuento en otro post).</li></ul></div>
 
 <!--faq-->

@@ -80,6 +80,8 @@ Se llega andando, entre robles, y lo que queda impone 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Ochate</h2></div>
 <div class="guide__howto"><p>Desde <strong>Vitoria</strong>, toma la carretera hacia el Condado de Treviño y sigue hasta <strong>San Vicentejo</strong>. Desde allí sale la ruta a pie hasta Ochate.</p><p>El camino está señalizado en parte, pero conviene llevar el <strong>track descargado</strong> en el móvil y calzado de montaña. No hay servicios en la ruta.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=San%20Vicentejo%2C%20Trevi%C3%B1o" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Ochate está en un lugar raro de por sí: el <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>, tierra de Burgos dentro de Álava.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>No entres en las ruinas</b>: están muy deterioradas y pueden derrumbarse.</li><li><b>Ve con luz de día</b>: el camino tiene tramos de bosque y es fácil desorientarse al anochecer.</li><li><b>Elige un día de niebla</b>: si buscas ambiente de miedo, es cuando Ochate impresiona más.</li><li><b>Combínalo con Laguardia</b>: la villa amurallada de la Rioja Alavesa está a menos de una hora.</li></ul></div>
 
 <!--faq-->

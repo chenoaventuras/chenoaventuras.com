@@ -82,6 +82,8 @@ Te cuento qué ver, horarios y fechas clave 👇
 <div class="guide__tip"><h3>🕛 Campanadas infantiles</h3><p>El <strong>31 de diciembre a las 12:00</strong>, con pasacalles y animación en la Plaza Mayor.</p></div>
 </div>
 
+<p>👉 Y un juego para los peques: encontrar <a href="/blog/astronauta-catedral-salamanca.html">el astronauta de la Catedral de Salamanca</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Salamanca</h2><ul><li><b>18:30</b>: abre el Jardín de los Deseos en el Huerto de Calixto y Melibea.</li><li><b>19:30</b>: pase del videomapping de la rana en la Plaza Mayor (dura unos 10 minutos).</li><li><b>Después</b>: sube por la calle Libreros y la Rúa Mayor, pasando por la Casa de las Conchas, y vuelve a la Plaza Mayor por si hay concierto (hasta el 23 de diciembre).</li><li><b>21:00</b>: si te lo perdiste, hay un tercer pase de la rana del 18 de diciembre al 5 de enero (menos el 24 y el 31).</li><li><b>Para cenar</b>: tapas por la calle Van Dyck o el centro. De día, todo en mi guía de <a href="/blog/salamanca-que-ver.html">qué ver en Salamanca</a>.</li></ul></div>
 
 

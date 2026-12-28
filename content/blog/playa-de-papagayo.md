@@ -77,6 +77,8 @@ Cinco calas de **arena dorada y aguas turquesas** al sur de Lanzarote, dentro de
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p>Se llega desde <strong>Playa Blanca</strong> (Yaiza), por una pista de tierra de unos 5 km hasta el primer aparcamiento. Hay un camino cómodo desde el parking hasta las calas.</p><p>Como alternativa, el barco-taxi o los veleros que salen de Playa Blanca llegan directamente, sin pista. Revisa horarios y precios.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa+de+Papagayo+Lanzarote" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Al otro lado del sur de la isla te esperan <a href="/blog/los-hervideros-el-golfo.html">Los Hervideros y el charco verde de El Golfo</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llega antes de las 10:30</b>: en fines de semana de verano se llena.</li><li><b>Camina hasta la última cala</b>: cuanto más lejos del parking, menos gente.</li><li><b>Lleva todo lo necesario</b>: apenas hay servicios y casi no hay sombra.</li><li><b>Cuida el entorno</b>: es un espacio protegido: no te lleves arena ni dejes basura.</li><li><b>Revisa el viento</b>: en días de fuerte viento la playa se vuelve incómoda.</li></ul></div>
 
 <!--faq-->

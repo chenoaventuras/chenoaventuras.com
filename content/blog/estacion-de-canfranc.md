@@ -102,6 +102,8 @@ Así es la **Estación Internacional de Canfranc** en mi vídeo 👇
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Llegas por la carretera, ves aparecer la fachada entre las montañas y entiendes por qué la llaman la estación más bonita de España. No te quedes solo en la fachada: date una vuelta por las vías y los vagones antiguos de detrás, que es donde mejor se ve lo enorme que es.</p></div>
 
+<p>👉 En el valle de al lado está <a href="/blog/lanuza-pueblo-embalse-huesca.html">Lanuza</a>, el pueblo que volvió a la vida junto a un embalse. Bajando hacia Huesca, el <a href="/blog/castillo-de-loarre.html">castillo de Loarre</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Haz la visita guiada</b> — si quieres ver los interiores: se reserva en la web del Ayuntamiento.</li><li><b>Busca los detalles</b> — las ventanas, la marquesina y las vías antiguas tienen mucha historia.</li><li><b>Combínala con Jaca</b> — está a solo 15-20 minutos.</li><li><b>Ven en tren</b> — llegar en tren a la estación más bonita de España tiene su encanto 🚂</li></ul><p>Si te gustan las historias de espías, lee sobre el contrabando de oro de la Segunda Guerra Mundial antes de ir: la visita cambia por completo 🕵️</p></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/ibon-de-anayet.html">Valle de Tena</a>, <a href="/blog/raquetas-de-nieve-pirineo.html">Raquetas de nieve en el Pirineo aragonés</a> y <a href="/blog/cascada-del-sorrosal-broto.html">Broto</a>.</p>

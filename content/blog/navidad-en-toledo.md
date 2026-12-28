@@ -92,6 +92,8 @@ Te cuento las fechas, los horarios y lo que hay hasta Reyes 👇
 <li><span><strong>Cabalgata de Reyes</strong>, de Buenavista a la Puerta de Bisagra</span><b>5 ene, 18:00</b></li>
 </ul><p>El lugar de la fiesta de Nochevieja aún no está confirmado.</p></div>
 
+<p>👉 A media hora de Toledo tienes las <a href="/blog/barrancas-de-burujon.html">Barrancas de Burujón</a>. Para ver la ciudad desde fuera: la <a href="/blog/piedra-del-rey-moro-toledo.html">Piedra del Rey Moro</a> y su leyenda.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un día de Navidad en Toledo</h2><ul><li><b>Por la mañana</b>: Catedral, sinagogas y el mirador del Valle. Todo en mi guía de <a href="/blog/toledo-que-ver.html">qué ver en Toledo</a>.</li><li><b>Para comer</b>: unas migas o carcamusas, y mazapán de postre.</li><li><b>18:30</b>: paseo por el casco iluminado hasta Zocodover y su luz y sonido.</li><li><b>Si vas el 4 o el 5</b>: baja a la Puerta de Bisagra para el videomapping (19:00 a 20:30).</li></ul></div>
 
 

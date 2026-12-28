@@ -87,6 +87,8 @@ Una **alcazaba almohade** con una torre albarrana, una plaza con casas pintadas 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Mérida, unos 60 km por la autovía. Deja el coche en un parking del centro y recorre la ciudad a pie.</p><p><strong>En tren:</strong> hay conexión con Mérida y Madrid; consulta horarios.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Badajoz" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 En febrero la ciudad se transforma: <a href="/blog/carnaval-de-badajoz-2027.html">Carnaval de Badajoz 2027</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Badajoz en un día</h2><ul><li><b>Mañana</b>: Alcazaba y Torre de Espantaperros.</li><li><b>Mediodía</b>: Comida en la Plaza Alta.</li><li><b>Tarde</b>: Catedral, Plaza de España y museos.</li><li><b>Atardecer</b>: Puerta y Puente de Palmas.</li><li><b>Si tienes más días</b>: Mérida, Olivenza y Zafra.</li></ul></div>
 
 <!--faq-->

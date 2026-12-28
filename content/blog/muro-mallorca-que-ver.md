@@ -67,6 +67,8 @@ Te cuento qué ver y cuándo ir 👇
 
 <div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p>Muro representó a las <strong>Illes Balears</strong> en el concurso de la Navidad de Ferrero Rocher 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo quedó el concurso</a>.</p></div>
 
+<p>👉 En la misma mitad de la isla tienes las <a href="/blog/cuevas-del-drach.html">Cuevas del Drach</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva prismáticos</b> a s'Albufera.</li><li><b>Ve en enero</b> para vivir el Sant Antoni.</li><li><b>Desde el norte</b>, haz la <a href="https://www.civitatis.com/es/alcudia/excusion-soller-valldemosa/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Sóller y Valldemossa</a>.</li><li><b>Combínalo con</b> más planes en <a href="/blog/mallorca-que-ver.html">Mallorca</a>.</li></ul></div>
 
 <!--faq-->

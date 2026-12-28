@@ -97,6 +97,8 @@ Te cuento su historia, cómo conseguir entrada (se agotan) y qué ver 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Portlligat</h2></div>
 <div class="guide__howto"><p>Desde <strong>Cadaqués</strong>, unos 15 minutos a pie por un camino junto al mar. En coche hay un aparcamiento pequeño (de pago) cerca de la casa.</p><p>Cadaqués está a unos 40 minutos de Figueres.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Casa-Museu%20Salvador%20Dal%C3%AD%2C%20Portlligat%2C%20Cadaqu%C3%A9s" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>👉 Completa el día con el <a href="/blog/teatro-museo-dali-figueres.html">Teatro-Museo Dalí de Figueres</a>, donde está enterrado.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva ya</b>: en verano se agota con semanas de antelación.</li><li><b>Triángulo daliniano</b>: combina con el Teatro-Museo de Figueres y el Castillo de Púbol.</li><li><b>Pasea por</b> <a href="/blog/cadaques-que-ver.html">Cadaqués</a>, a un paseo.</li><li><b>Cap de Creus</b>: las rocas que inspiraban a Dalí están a 15 minutos.</li></ul></div>
 
 <!--faq-->
