@@ -768,6 +768,11 @@
     "Hórreo de Carnota",
     "Carnota"
   ],
+  "hospital-sant-pau-barcelona": [
+    "Hospital de Sant Pau",
+    "Recinto Modernista de Sant Pau",
+    "Recinto Modernista"
+  ],
   "hotel-formentor": [
     "Hotel Formentor",
     "Formentor"
@@ -1786,6 +1791,9 @@
   ],
   "teverga-que-ver": [
     "Teverga"
+  ],
+  "tibidabo-barcelona": [
+    "Tibidabo"
   ],
   "timanfaya": [
     "Timanfaya",
