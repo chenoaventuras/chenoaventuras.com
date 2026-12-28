@@ -81,7 +81,7 @@ Te cuento las fechas de **2027**, qué procesiones no te puedes perder y cómo p
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Después de Semana Santa</span><h2>El Bando de la Huerta</h2></div>
-<p>El <strong>primer martes después de la Semana Santa</strong> (30 de marzo de 2027) llega el <strong>Bando de la Huerta</strong>: ofrenda floral a la Virgen, misa en la catedral y desfile por la tarde con huertanos con trajes tradicionales. Según el portal de turismo regional, el entierro de la sardina cierra las fiestas de primavera en torno al <strong>3 de abril</strong>; confírmalo cuando salga el programa.</p>
+<p>El <strong>primer martes después de la Semana Santa</strong> (30 de marzo de 2027) llega el <strong>Bando de la Huerta</strong>: ofrenda floral a la Virgen, misa en la catedral y desfile por la tarde con huertanos con trajes tradicionales. Según el portal de turismo regional, el entierro de la sardina cierra las fiestas de primavera en torno al <strong>3 de abril</strong>; confírmalo cuando salga el programa. Aquí tienes la <a href="/blog/bando-de-la-huerta-murcia-2027.html">guía del Bando de la Huerta y el Entierro de la Sardina</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
 <div class="guide__howto"><p><strong>En tren o autobús:</strong> Murcia está bien conectada con Alicante, Valencia, Madrid y Cartagena. Reserva con antelación para esas fechas.</p><p><strong>Por la ciudad:</strong> el casco histórico es peatonal y las procesiones cortan calles. Deja el coche en un aparcamiento de las afueras y ve a pie.</p></div>
