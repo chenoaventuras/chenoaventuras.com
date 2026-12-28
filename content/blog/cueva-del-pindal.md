@@ -13,6 +13,8 @@ tags:
   - Asturias
 wide: true
 actividades:
+  - t: "Paddle surf por la costa de Llanes"
+    u: "https://www.civitatis.com/es/llanes/tour-paddle-surf-llanes/"
   - t: "Free tour por Llanes"
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
   - t: "Tour en kayak por Llanes"

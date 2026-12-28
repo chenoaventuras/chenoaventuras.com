@@ -22,6 +22,8 @@ faq:
   - q: "¿Cómo llegar a Formentor?"
     a: "Desde Port de Pollença por la Ma-2210; en verano hay restricciones de tráfico."
 actividades:
+  - t: "Paseo en lancha por Sa Calobra y Cala Tuent"
+    u: "https://www.civitatis.com/es/soller/paseo-lancha-calobra-cala-tuent/"
   - t: "Kayak, snorkel y coasteering en la bahía de Alcudia"
     u: "https://www.civitatis.com/es/alcudia/kayak-snorkel-coasteering-bahia-alcudia/"
   - t: "Barco a Sa Calobra desde Sóller"

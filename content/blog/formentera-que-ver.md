@@ -25,6 +25,8 @@ faq:
   - q: "¿Cuántos días hacen falta para ver Formentera?"
     a: "Con un día ves lo principal en una excursión desde Ibiza; con dos o tres la disfrutas sin prisas."
 actividades:
+  - t: "Barco a Formentera desde Ibiza"
+    u: "https://www.civitatis.com/es/ibiza-ciudad/barco-ibiza-formentera/"
   - t: "Paseo en barco por las calas de Formentera desde La Savina"
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
   - t: "Bautismo de buceo en Formentera"

@@ -15,6 +15,8 @@ tags:
 wide: true
 actividadesTitulo: 'Excursiones a las cuevas de Porto Cristo'
 actividades:
+  - t: "Excursión a las cuevas del Hams y Dinosaurland"
+    u: "https://www.civitatis.com/es/alcudia/excursion-cuevas-hams-dinosaurland/"
   - t: "Excursión a las cuevas del Drach con concierto desde el sur de Mallorca"
     u: "https://www.civitatis.com/es/palma-mallorca/excursion-cuevas-drach-medio-dia/"
   - t: "Excursión a las cuevas del Drach"

@@ -16,6 +16,10 @@ wide: true
 sinGuia: true
 coche: true
 actividades:
+  - t: "Visita guiada por el Palacio de la Magdalena"
+    u: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/"
+  - t: "Visita guiada por la catedral de Santander"
+    u: "https://www.civitatis.com/es/santander/visita-guiada-catedral-santander/"
   - t: "Free tour por Comillas"
     u: "https://www.civitatis.com/es/comillas/free-tour-comillas/"
   - t: "Excursión a Potes, Santo Toribio y Fuente Dé desde Santander"

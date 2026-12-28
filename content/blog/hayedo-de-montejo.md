@@ -13,6 +13,8 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Hayedo de Montejo'
 actividades:
+  - t: "Visita guiada por Buitrago del Lozoya"
+    u: "https://www.civitatis.com/es/buitrago-lozoya/visita-guiada-buitrago-lozoya/"
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
   - t: "Free tour por Buitrago del Lozoya"

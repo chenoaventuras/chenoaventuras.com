@@ -14,6 +14,8 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Cala Saona'
 actividades:
+  - t: "Barco a Formentera desde Ibiza"
+    u: "https://www.civitatis.com/es/ibiza-ciudad/barco-ibiza-formentera/"
   - t: "Paseo en barco por las calas de Formentera desde La Savina"
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
   - t: "Excursión a la isla de Espalmador"

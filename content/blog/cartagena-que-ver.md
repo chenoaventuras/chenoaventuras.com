@@ -14,6 +14,10 @@ tags:
 wide: true
 actividadesTitulo: 'Planes en Cartagena'
 actividades:
+  - t: "Castillo de la Concepción y ascensor panorámico"
+    u: "https://www.civitatis.com/es/cartagena/entrada-castillo-concepcion-ascensor-panoramico/"
+  - t: "Visita guiada por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/visita-guiada-cartagena/"
   - t: "Free tour por Cartagena"
     u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
   - t: "Entrada a la Muralla, Museo, Foro y Teatro Romano"

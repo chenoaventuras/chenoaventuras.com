@@ -14,6 +14,8 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Ses Illetes'
 actividades:
+  - t: "Barco a Formentera desde Ibiza"
+    u: "https://www.civitatis.com/es/ibiza-ciudad/barco-ibiza-formentera/"
   - t: "Paseo en barco por las calas de Formentera desde La Savina"
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
   - t: "Paseo en lancha con snorkel"

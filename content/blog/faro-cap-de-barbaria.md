@@ -31,6 +31,8 @@ faq:
   - q: "¿Qué ver cerca del faro de Barbaria?"
     a: "Sant Francesc Xavier, la capital de la isla, la playa de Migjorn, el faro de La Mola en el otro extremo y, al norte, Ses Illetes."
 actividades:
+  - t: "Barco a Formentera desde Ibiza"
+    u: "https://www.civitatis.com/es/ibiza-ciudad/barco-ibiza-formentera/"
   - t: "Paseo en barco por las calas de Formentera"
     u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
   - t: "Excursión a Formentera"

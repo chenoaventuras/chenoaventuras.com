@@ -32,6 +32,10 @@ faq:
   - q: "¿Por qué no se siguió fabricando?"
     a: "Se abandonó por desconfianza y motivos políticos, pese a sus buenas pruebas."
 actividades:
+  - t: "Castillo de la Concepción y ascensor panorámico"
+    u: "https://www.civitatis.com/es/cartagena/entrada-castillo-concepcion-ascensor-panoramico/"
+  - t: "Visita guiada por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/visita-guiada-cartagena/"
   - t: "Free tour por Cartagena"
     u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
   - t: "Paseo en barco por la bahía de Cartagena"

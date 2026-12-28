@@ -13,6 +13,8 @@ tags:
   - Asturias
 wide: true
 actividades:
+  - t: "Excursión a Avilés, Cudillero y Luarca desde Gijón"
+    u: "https://www.civitatis.com/es/gijon/excursion-aviles-cudillero-luarca/"
   - t: "Free tour por Cudillero"
     u: "https://www.civitatis.com/es/cudillero/free-tour-cudillero/"
   - t: "Excursión a Avilés, Cudillero y Luarca"

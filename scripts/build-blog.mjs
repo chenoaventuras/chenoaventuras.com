@@ -19,6 +19,19 @@ import { marked } from "marked";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.chenoaventuras.com";
 const CONTENT_DIR = join(ROOT, "content", "blog");
+// Actividades de Civitatis sin fechas libres ahora mismo (lo genera scripts/actividades-fechas.py): no se muestran
+const SIN_FECHAS_FILE = join(ROOT, "content", "actividades-sin-fechas.json");
+const SIN_FECHAS = new Set(existsSync(SIN_FECHAS_FILE) ? JSON.parse(readFileSync(SIN_FECHAS_FILE, "utf8")).sinFechas : []);
+const conFechas = (u) => !SIN_FECHAS.has((String(u).match(/civitatis\.com\/es\/([a-z0-9-]+\/[a-z0-9-]+)/) || [])[1]);
+// En el cuerpo del post: quita las tarjetas y avisos de reserva sin fechas y deja en texto normal los enlaces sueltos
+function quitarSinFechas(html) {
+  if (!SIN_FECHAS.size || !html.includes("civitatis.com/es/")) return html;
+  const caduca = (s) => { const m = s.match(/href="([^"]*civitatis\.com\/es\/[^"]*)"/); return Boolean(m) && !conFechas(m[1]); };
+  return html
+    .replace(/<div class="article__callout article__callout--booking">(?:(?!<\/?div)[\s\S])*<\/div>/g, (m) => (caduca(m) ? "" : m))
+    .replace(/<li>\s*<a (?:(?!<\/li>)[\s\S])*?actbox__name(?:(?!<\/li>)[\s\S])*<\/li>/g, (m) => (caduca(m) ? "" : m))
+    .replace(/<a [^>]*civitatis\.com\/es\/[^>]*>([\s\S]*?)<\/a>/g, (m, txt) => (caduca(m) ? txt : m));
+}
 const OUT_DIR = join(ROOT, "blog");
 const DEST_DIR = join(ROOT, "destinos");
 const OG_DEFAULT = SITE + "/assets/img/og-portada.jpg";
@@ -203,7 +216,7 @@ function readPosts() {
     const num = (v) => (v !== undefined && v !== null && v !== "" && Number.isFinite(Number(v)) ? Number(v) : null);
     const title = (data.title || slug).trim();
     const excerpt = (data.excerpt || data.description || "").trim();
-    let html = marked.parse(content);
+    let html = quitarSinFechas(marked.parse(content));
     // tamaño opcional: escribiendo ![texto](ruta.webp#small) o "#medium" en markdown
     html = html.replace(
       /<img([^>]*?)\ssrc="([^"]+?)#(small|medium)"([^>]*)>/g,
@@ -258,7 +271,7 @@ function readPosts() {
       // Para posts de un evento cuyas actividades son de otro sitio y confundirían en mitad del texto.
       actividadesSoloFinal: data.actividadesSoloFinal === true,
       actividades: Array.isArray(data.actividades)
-        ? data.actividades.filter((a) => a && a.t && a.u).map((a) => ({ t: String(a.t).trim(), u: String(a.u).trim() }))
+        ? data.actividades.filter((a) => a && a.t && a.u && conFechas(a.u)).map((a) => ({ t: String(a.t).trim(), u: String(a.u).trim() }))
         : [],
       // comer: [{ n, r, o, t, d, u }] → «¿Dónde comer?» (restaurantes mejor valorados en Google Maps)
       comer: Array.isArray(data.comer)

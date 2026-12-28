@@ -40,6 +40,8 @@ guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 actividadesTitulo: 'Actividades cerca de Liérganes'
 actividades:
+  - t: "Visita guiada por la catedral de Santander"
+    u: "https://www.civitatis.com/es/santander/visita-guiada-catedral-santander/"
   - t: "Entrada al Parque de la Naturaleza de Cabárceno"
     u: "https://www.getyourguide.es/santander-l95/obregon-ticket-de-entrada-al-parque-de-la-naturaleza-de-cabarceno-t485562/"
   - t: "Paseo en barco por la bahía de Santander"

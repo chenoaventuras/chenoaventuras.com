@@ -3,7 +3,7 @@ title: 'Parque Europa de Torrejón de Ardoz: réplicas de monumentos, horarios, 
 seoDescription: 'Parque Europa de Torrejón de Ardoz: entrada gratuita, horario de invierno de 9:00 a 20:00 (21:00 viernes, sábados y vísperas), réplicas de la Torre Eiffel, Brandeburgo y el Atomium, y cómo llegar desde Madrid.'
 seoTitle: 'Parque Europa Torrejón: horario, precio (gratis) y cómo llegar'
 date: 2026-10-25T12:00:00.000Z
-updated: 2026-12-07
+updated: 2026-12-28
 lugar: 'Parque Europa'
 lat: 40.4439
 lng: -3.4555
@@ -28,7 +28,11 @@ faq:
   - q: "¿Es gratis el Parque Europa de Torrejón?"
     a: "Sí, la entrada es gratuita. Las atracciones (tirolina, barcas, multiaventura, tiro con arco…) son de pago."
   - q: "¿Qué horario tiene?"
-    a: "De noviembre a marzo, de 9:00 a 20:00 (21:00 viernes, sábados y vísperas); abril, mayo y octubre, hasta las 22:00 o las 24:00; de junio a septiembre, hasta las 24:00 o la 1:00. Confírmalo antes de ir."
+    a: "De noviembre a marzo, de 9:00 a 20:00 (21:00 viernes, sábados y vísperas); abril, mayo y octubre, hasta las 22:00 (24:00 viernes, sábados y vísperas); de junio a septiembre, hasta las 24:00 (1:00 viernes, sábados y vísperas). Puede cambiar por mal tiempo."
+  - q: "¿Cuándo están encendidas las fuentes del Parque Europa?"
+    a: "De octubre a abril, sábados, domingos y festivos de 12:00 a 18:00. En verano, a diario desde las 20:00."
+  - q: "¿Hay visitas guiadas?"
+    a: "Sí, con el servicio oficial de guías del parque, reservando en el 636 736 051. Los grupos organizados no pueden hacer visitas guiadas por su cuenta."
   - q: "¿Qué monumentos hay?"
     a: "Réplicas de la Torre Eiffel, la Puerta de Brandeburgo, el Atomium, la Fontana di Trevi, la Torre de Belém, el Puente de Londres, la Puerta de Alcalá y un fragmento del Muro de Berlín, entre otros."
   - q: "¿Cómo llegar en transporte público?"
@@ -57,7 +61,10 @@ Viajar por **Europa sin salir de Madrid**: la **Torre Eiffel**, la **Puerta de B
 <div class="guide__tip"><h3>⏱️ Cuánto tiempo</h3><p>Un paseo básico lleva unas <strong>1,5 horas</strong>; con actividades y picnic, <strong>3 o 4 horas</strong>; o el día entero.</p></div>
 </div>
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un parque de 2010 con mucho detalle</h2></div>
+<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Horario oficial</span><h2>Horario del Parque Europa por meses</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Época</th><th>Domingo a jueves y festivos</th><th>Viernes, sábados y vísperas</th></tr></thead><tbody><tr><td>Noviembre a marzo</td><td>9:00-20:00</td><td>9:00-21:00</td></tr><tr><td>Abril, mayo y octubre</td><td>9:00-22:00</td><td>9:00-24:00</td></tr><tr><td>Junio a septiembre</td><td>9:00-24:00</td><td>9:00-1:00</td></tr></tbody></table></div>
+<p>¿Quieres ver las <strong>fuentes encendidas</strong> (Fontana di Trevi, cascada, Manneken Pis, barco vikingo)? De octubre a abril funcionan solo <strong>sábados, domingos y festivos, de 12:00 a 18:00</strong>. En mayo, también de lunes a viernes de 18:00 a 22:00. De junio a septiembre, a diario desde las 20:00 hasta el cierre y, los fines de semana, también de 12:00 a 15:00.</p>
+<div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un parque de 2010 con mucho detalle</h2></div>
 <p>El Parque Europa se inauguró el <strong>3 de septiembre de 2010</strong> como ampliación del antiguo parque junto al arroyo de la Ardoz. Ocupa unos <strong>233.000 m²</strong> (unos 190.000 m² de zonas verdes) y tiene unos <strong>5.000 árboles, 60.000 arbustos y 120.000 flores de temporada</strong>, además de <strong>tres lagos</strong>: el mayor, de unos 12.000 m² y apenas 60 cm de profundidad, es navegable; otro rodea el barco vikingo y otro la Torre de Belém. Hay unos 700 puntos de luz, y un camino principal de 2,4 km. Cada réplica tiene su panel explicativo y no todas están a tamaño real. Fuentes distintas hablan de entre 16 y 19 réplicas, así que cuéntalas tú mismo en el paseo.</p><div class="guide__legend"><h3>💡 Mi consejo</h3><p>Ve a última hora de la tarde: con la luz baja las réplicas y los lagos salen mucho mejor en las fotos, y en verano hay menos calor.</p></div>
 
 <div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Un paseo por Europa: las réplicas</h2></div>

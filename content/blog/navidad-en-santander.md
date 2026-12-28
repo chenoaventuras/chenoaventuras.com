@@ -27,6 +27,8 @@ eventoInfo:
   precioMin: 0
 actividadesTitulo: 'Planes para combinar con la Navidad'
 actividades:
+  - t: "Visita guiada por la catedral de Santander"
+    u: "https://www.civitatis.com/es/santander/visita-guiada-catedral-santander/"
   - t: "Paseo en barco por la bahía de Santander"
     u: "https://www.civitatis.com/es/santander/paseo-barco-bahia-santander/"
   - t: "Visita guiada por el Palacio de la Magdalena"

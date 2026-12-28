@@ -59,6 +59,8 @@ comer:
     d: "C. Bonifaz, 13"
 comerFecha: "diciembre de 2026"
 actividades:
+  - t: "Visita guiada por la catedral de Santander"
+    u: "https://www.civitatis.com/es/santander/visita-guiada-catedral-santander/"
   - t: "Paseo en barco por la bahía de Santander"
     u: "https://www.civitatis.com/es/santander/paseo-barco-bahia-santander/"
   - t: "Visita guiada por el Palacio de la Magdalena"

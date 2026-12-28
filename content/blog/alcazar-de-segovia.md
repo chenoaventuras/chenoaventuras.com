@@ -3,6 +3,7 @@ title: 'Alcázar de Segovia: precio, horario, cuándo es gratis y qué ver dentr
 seoTitle: 'Alcázar de Segovia: precio, horario, entrada gratis y torre'
 seoDescription: 'Alcázar de Segovia: precio de las entradas (10 € con torre, 7 € sin torre), horario, cuándo es gratis, la Torre de Juan II (152 escalones), qué ver dentro y cómo llegar desde Madrid.'
 date: 2026-11-22T22:00:00.000Z
+updated: 2026-12-28
 lugar: 'Alcázar de Segovia'
 lat: 40.9529
 lng: -4.1323
@@ -30,7 +31,9 @@ faq:
   - q: "¿Cuándo es gratis el Alcázar de Segovia?"
     a: "Los martes de 14:00 a 16:00, la entrada a Palacio + Museo es gratis para ciudadanos de la Unión Europea que la saquen en taquilla, salvo festivos y según aforo. La torre no entra."
   - q: "¿Qué horario tiene el Alcázar de Segovia?"
-    a: "Del 1 de noviembre al 31 de marzo, de 10:00 a 18:00; del 1 de abril al 31 de octubre, de 10:00 a 19:30. Abre todos los días; la venta termina 30 minutos antes. En 2026, el 24 y 31 de diciembre cierra a las 14:30 y el 25 está cerrado."
+    a: "Del 1 de noviembre al 31 de marzo, de 10:00 a 18:00; del 1 de abril al 31 de octubre, de 10:00 a 19:30. Abre todos los días; la venta termina 30 minutos antes. El 31 de diciembre de 2026 cierra a las 14:30."
+  - q: "¿Qué días cierra el Alcázar de Segovia en 2027?"
+    a: "El 1, el 6 y el 21 de enero y el 18 de junio está cerrado todo el día. El 5 de enero abre solo de 10:00 a 14:30. Puede haber algún cierre más por actos oficiales."
   - q: "¿Cuántos escalones tiene la Torre de Juan II?"
     a: "152, por una escalera de caracol estrecha. La visita a la torre no puede pasar de 25 minutos y no es accesible para personas con movilidad reducida."
   - q: "¿Cuánto dura la visita al Alcázar de Segovia?"
@@ -46,7 +49,7 @@ Una proa de piedra sobre la unión de dos ríos, torres con tejados de pizarra y
 
 Te cuento cuánto cuesta, cuándo es gratis, el horario y lo que no te puedes perder 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> <strong>Palacio + Museo + Torre: 10 €</strong> (reducida 8 €). <strong>Palacio + Museo: 7 €</strong> (reducida 5 €). Menores de 6 años, gratis. <strong>Horario:</strong> Noviembre-marzo, <strong>10:00-18:00</strong>; abril-octubre, <strong>10:00-19:30</strong>. Abre todos los días.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> <strong>Palacio + Museo + Torre: 10 €</strong> (reducida 8 €). <strong>Palacio + Museo: 7 €</strong> (reducida 5 €). Menores de 6 años, gratis. <strong>Horario:</strong> Noviembre-marzo, <strong>10:00-18:00</strong>; abril-octubre, <strong>10:00-19:30</strong>. Abre casi todos los días: <strong>en enero de 2027 cierra el 1, el 6 y el 21, y el día 5 solo abre de 10:00 a 14:30</strong>.</div>
 
 <p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-segovia.html">qué reservar en Segovia</a> antes de ir.</p>
 

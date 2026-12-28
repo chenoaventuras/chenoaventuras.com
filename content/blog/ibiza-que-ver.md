@@ -26,6 +26,10 @@ faq:
   - q: "¿Cómo ir de Ibiza a Formentera?"
     a: "En ferry desde el puerto de Ibiza hasta La Savina, en unos 30-60 minutos según el barco."
 actividades:
+  - t: "Barco a Formentera desde Ibiza"
+    u: "https://www.civitatis.com/es/ibiza-ciudad/barco-ibiza-formentera/"
+  - t: "Paseo en barco por las calas de Formentera"
+    u: "https://www.civitatis.com/es/formentera/barco-calas-formentera/"
   - t: "Paseo en barco por Es Vedrá desde San Antonio Abad"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-es-vedra/"
   - t: "Paseo en barco por Cala Bassa y Cala Conta"

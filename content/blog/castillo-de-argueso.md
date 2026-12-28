@@ -15,6 +15,8 @@ tags:
   - Cantabria
 wide: true
 actividades:
+  - t: "Visita guiada por Reinosa"
+    u: "https://www.civitatis.com/es/reinosa/visita-guiada-reinosa/"
   - t: "Excursión a Potes, Santo Toribio y Fuente Dé desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
   - t: "Visita guiada por el Poblado Cántabro de Argüeso"

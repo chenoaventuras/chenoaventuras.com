@@ -2,6 +2,7 @@
 title: 'Playa de Gulpiyuri: la playa sin mar de Asturias'
 seoTitle: 'Playa de Gulpiyuri: cómo llegar, mareas y consejos'
 date: 2026-10-20T08:00:00.000Z
+updated: 2026-12-28
 lugar: 'Playa de Gulpiyuri'
 lat: 43.4476
 lng: -4.8861
@@ -12,6 +13,8 @@ tags:
   - Asturias
 wide: true
 actividades:
+  - t: "Paddle surf por la costa de Llanes"
+    u: "https://www.civitatis.com/es/llanes/tour-paddle-surf-llanes/"
   - t: "Free tour por Llanes"
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
   - t: "Excursión a Llanes, Ribadesella y Tazones + Mirador del Fitu"
@@ -28,6 +31,12 @@ faq:
     a: "Con marea alta, sobre todo en mareas vivas. En marea baja se queda casi sin agua."
   - q: "¿Cómo se llega a la playa de Gulpiyuri?"
     a: "A pie, en unos 10 minutos desde Naves o desde la playa de San Antolín, en Llanes."
+  - q: "¿Dónde aparcar para ir a Gulpiyuri?"
+    a: "En el pueblo de Naves o en la playa de San Antolín, que tiene más sitio. Desde los dos se llega solo andando."
+  - q: "¿Se admiten perros en Gulpiyuri?"
+    a: "No. Según Turismo de Asturias, está prohibido llevar animales domésticos a la playa."
+  - q: "¿Es accesible para silla de ruedas o carrito?"
+    a: "No es accesible: la playa está hundida entre prados más altos y se llega por un camino agrícola."
   - q: "¿Se puede bañar en Gulpiyuri?"
     a: "Sí, con marea alta. No tiene servicios ni socorristas, así que ten cuidado."
 comer:
@@ -48,7 +57,7 @@ comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---
-Una playa de arena fina, con olas y agua salada… en mitad de un prado verde, sin el mar a la vista. **Gulpiyuri** es una de las rarezas más bonitas de España: una **playa interior** de apenas 50 metros.
+Una playa de arena y agua salada… en mitad de un prado verde, sin el mar a la vista. **Gulpiyuri** es una de las rarezas más bonitas de España: una **playa interior** de unos 40 metros.
 
 El truco está en la marea. Te cuento cuándo ir para verla con agua 👇
 
@@ -79,11 +88,11 @@ El truco está en la marea. Te cuento cuándo ir para verla con agua 👇
 
 <!--enr-->
 <div class="guide__head"><span class="eyebrow">Más datos</span><h2>Cómo se formó una playa sin mar</h2></div>
-<p>Gulpiyuri es una playa de unos <strong>40 metros</strong> que está a unos <strong>100 metros del mar</strong>, en mitad de un prado. La explicación más aceptada es que el oleaje excavó <strong>cuevas bajo tierra</strong> y, cuando el techo de una de ellas se hundió, dejó una depresión circular (una <strong>dolina</strong>) por la que el agua entra a través de un túnel subterráneo. Por eso el agua sube y baja con las <strong>mareas</strong>, aunque no hay oleaje.</p>
+<p>Gulpiyuri es una playa de unos <strong>40 metros</strong> que está a unos <strong>100 metros del mar</strong>, en mitad de un prado. La explicación más aceptada es que el oleaje excavó <strong>cuevas bajo tierra</strong> y, cuando el techo de una de ellas se hundió, dejó una depresión circular (una <strong>dolina</strong>) por la que el agua entra a través de un túnel subterráneo. Por eso el agua sube y baja con las <strong>mareas</strong>, con olas muy pequeñas o ninguna.</p>
 <p>Fue declarada <strong>monumento natural el 26 de diciembre de 2001</strong>. A veces se dice que es «la playa más pequeña del mundo», pero es una etiqueta popular, no un récord comprobado. No tiene servicios; se llega a pie desde Naves o San Antolín.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Gulpiyuri</h2></div>
-<div class="guide__howto"><p>Desde <strong>Llanes</strong>, por la A-8 o la N-634 hacia <strong>Naves</strong>. Aparca en Naves o junto a San Antolín y sigue el camino a pie (unos 10 minutos).</p><p>No hay servicios ni apenas señalización, así que lleva la ubicación en el móvil. En julio y agosto el aparcamiento se llena pronto.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa%20de%20Gulpiyuri" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Llanes</td><td>15 km</td><td>15 min</td></tr><tr><td>Ribadesella</td><td>19 km</td><td>15-20 min</td></tr><tr><td>Cangas de Onís</td><td>37 km</td><td>30 min</td></tr><tr><td>Gijón</td><td>76 km</td><td>1 h</td></tr><tr><td>Oviedo</td><td>96 km</td><td>1 h 10 min</td></tr><tr><td>Santander</td><td>102 km</td><td>1 h 10 min</td></tr><tr><td>Bilbao</td><td>191 km</td><td>2 h 15 min</td></tr></tbody></table></div><p>Distancias por carretera hasta Naves, aproximadas.</p><p>Desde <strong>Llanes</strong>, por la A-8 o la N-634 hacia <strong>Naves</strong>. Aparca en Naves o junto a San Antolín y sigue el camino a pie (unos 10 minutos). <strong>El acceso es solo peatonal</strong>: no metas el coche por los caminos agrícolas que van hacia la playa. Si Naves está lleno, el aparcamiento de San Antolín es más grande.</p><p>No hay servicios ni apenas señalización, así que lleva la ubicación en el móvil. En julio y agosto el aparcamiento se llena pronto.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa%20de%20Gulpiyuri" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve con marea alta</b>: mejor en mareas vivas (luna llena o nueva), que es cuando más se llena.</li><li><b>Madruga en verano</b>: antes de las 9:30 o ya por la tarde para encontrar sitio.</li><li><b>Ojo al bajar la marea</b>: al principio de la bajada se produce un desagüe que puede arrastrar.</li><li><b>Combínala con San Antolín</b>: está al lado y es una playa salvaje preciosa.</li></ul></div>
 

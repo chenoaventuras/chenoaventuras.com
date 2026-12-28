@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/el-escorial/entrada-monasterio-escorial/"
   - t: "Entrada al Valle de Cuelgamuros"
     u: "https://www.civitatis.com/es/el-escorial/entrada-valle-cuelgamuros/"
+  - t: "Free tour teatralizado de Ana de Austria por El Escorial"
+    u: "https://www.civitatis.com/es/el-escorial/free-tour-teatralizado-ana-austria/"
 faqTitulo: "Dudas sobre el Monasterio de El Escorial"
 updated: 2026-12-28
 faq:

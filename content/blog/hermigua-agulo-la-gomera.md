@@ -14,6 +14,12 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Hermigua y Agulo (La Gomera)'
 actividades:
+  - t: "Excursión a La Gomera desde el sur de Tenerife"
+    u: "https://www.civitatis.com/es/los-cristianos/excursion-la-gomera/"
+  - t: "Excursión a La Gomera desde el norte de Tenerife"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/excursion-la-gomera-norte-tenerife/"
+  - t: "La Gomera desde Tenerife con tour en 4x4"
+    u: "https://www.civitatis.com/es/playa-de-las-americas/excursion-la-gomera-tour-4x4/"
   - t: "Entrada al Parque Etnográfico de La Gomera (Hermigua)"
     u: "https://www.civitatis.com/es/hermigua/tour-parque-etnografico-gomera/"
   - t: "Tour por el interior de La Gomera y Garajonay"

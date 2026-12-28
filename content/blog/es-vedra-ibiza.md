@@ -1,6 +1,8 @@
 ---
 title: 'Es Vedrà: el islote mágico de Ibiza, sus leyendas, los miradores y Cala d''Hort'
 seoTitle: 'Es Vedrà (Ibiza): miradores, leyendas y cómo ir'
+seoDescription: 'Es Vedrà se ve gratis desde los miradores de Cala d''Hort: no se puede desembarcar. Los mejores sitios para el atardecer, la ruta a la Torre des Savinar, barcos y leyendas.'
+updated: 2026-12-28
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Es Vedrà'
 provincia: Islas Baleares

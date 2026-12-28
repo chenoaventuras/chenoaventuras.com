@@ -10,6 +10,10 @@ tags:
 wide: true
 actividadesTitulo: "Actividades cerca"
 actividades:
+  - t: "Visita guiada por el Palacio de la Magdalena"
+    u: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/"
+  - t: "Visita guiada por la catedral de Santander"
+    u: "https://www.civitatis.com/es/santander/visita-guiada-catedral-santander/"
   - t: "Tour de la Alhambra y los Palacios Nazaríes"
     u: "https://www.civitatis.com/es/granada/tour-alhambra-palacios-nazaries/"
   - t: "Paseo en barco por la bahía de Santander"
