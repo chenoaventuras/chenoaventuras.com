@@ -74,6 +74,8 @@ El calendario laboral de **2027** ya está publicado en el BOE. Estas son las fe
 
 <p>📅 Del 4 al 9 de septiembre: <a href="/blog/moros-y-cristianos-villena-2027.html">Moros y Cristianos de Villena</a>.</p>
 
+<p>📅 Fin de semana cercano al 10 de julio: <a href="/blog/vaquilla-del-angel-teruel-2027.html">Vaquilla del Ángel (Teruel)</a>.</p>
+
 <!--actividades-->
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para aprovechar los puentes</h2><ul><li><b>Reserva pronto</b>: los puentes largos y la Semana Santa son los de más demanda del año.</li><li><b>Pacta los días con la empresa</b>: para ampliar un puente con vacaciones hay que acordarlo con tiempo.</li><li><b>Sal temprano</b>: viernes por la tarde o sábado a primera hora evita los atascos.</li><li><b>Mira el tiempo</b> antes de cerrar planes de montaña o nieve.</li></ul></div>

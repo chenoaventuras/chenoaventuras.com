@@ -63,6 +63,8 @@ Según Wikipedia, se celebran desde **1997** y son **Fiesta de Interés Turísti
 
 <p>Si buscas más fiestas del año, mira el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos 2027</a>.</p>
 
+<p>Y en julio, la <a href="/blog/vaquilla-del-angel-teruel-2027.html">Vaquilla del Ángel</a>.</p>
+
 <!--actividades-->
 
 <!--faq-->
