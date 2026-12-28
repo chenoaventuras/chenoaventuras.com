@@ -75,7 +75,7 @@ Te dejo lo más importante del programa oficial 👇
 </ol>
 
 <div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Leganés 2027: hora y recorrido</h2></div>
-<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td>16:00</td><td>Aterrizan los Reyes</td><td>Plaza del Milenio</td></tr><tr><td><b>17:30</b></td><td><b>Gran Cabalgata</b></td><td>Fuente Grecia, hasta la Plaza Mayor</td></tr><tr><td>21:00</td><td>Saludo y videomapping</td><td>Casa Consistorial</td></tr><tr><td>Por la tarde</td><td>Cabalgata de La Fortuna</td><td>Sale de la calle Elvás</td></tr></tbody></table></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td>16:00</td><td>Aterrizan los Reyes</td><td>Plaza del Milenio</td></tr><tr><td><b>17:30</b></td><td><b>Gran Cabalgata</b></td><td>Fuente Grecia, hasta la Plaza Mayor</td></tr><tr><td>21:00</td><td>Saludo y videomapping</td><td>Casa Consistorial</td></tr><tr><td>17:30</td><td>Cabalgata de La Fortuna</td><td>Sale de la calle Elvás</td></tr></tbody></table></div>
 <p>💡 Este año sale <strong>una hora antes</strong> que el pasado. Delante va una novedad, la <strong>Carrera del Roscón</strong>. La hora y el lugar del aterrizaje dependen de la seguridad: confírmalos el mismo día.</p>
 <p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 

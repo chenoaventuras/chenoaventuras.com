@@ -54,7 +54,7 @@ relacionados:
   - navidad-en-valladolid
   - navidad-en-palencia
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Zamora** estrena en la **Plaza Mayor** una **cascada de hielo** de luz sobre sus letras, mantiene el **árbol de 17 metros** y enciende unos **200.000 puntos de luz LED**. El encendido fue el **27 de noviembre**, con gaitas y un magosto.
 
@@ -66,6 +66,11 @@ Te cuento los horarios, qué ver y cómo combinar la Navidad con el románico de
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>💡</b><span>200.000 puntos de luz</span></div><div><b>🎄</b><span>Árbol de 17 m</span></div><div><b>❄️</b><span>Cascada de hielo</span></div><div><b>🎶</b><span>Espectáculo 19, 20 y 21 h</span></div><div><b>⛪</b><span>Románico</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Zamora 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td>18:00</td><td>Música en directo</td><td>Plaza Mayor</td></tr><tr><td><b>18:30</b></td><td><b>Sale la cabalgata</b></td><td>Avenida de la Plaza de Toros</td></tr><tr><td>Al final</td><td>Entrega de llaves y fuegos</td><td>Plaza Mayor</td></tr></tbody></table></div>
+<p><strong>Recorrido</strong>: avenida de la Plaza de Toros, calle de la Amargura, avenida Príncipe de Asturias, Santa Clara, plaza de Sagasta y plaza Mayor.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en Zamora</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

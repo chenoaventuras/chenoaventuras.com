@@ -46,7 +46,7 @@ faq:
   - q: "¿Qué circos hay en Palencia en Navidad?"
     a: "El espectáculo «Draion», de Stellar Circus, en el recinto ferial, y el Circo de Navidad de Jean Philippe Kikolas en la plaza de San Francisco. El 2 de enero hay un espectáculo aéreo «Peter Pan» en el Parque del Salón."
   - q: "¿Cuándo es la Cabalgata de Reyes de Palencia?"
-    a: "El 5 de enero. La Cabalgata de Papá Noel es el 13 de diciembre."
+    a: "El 5 de enero a las 18:30, desde la calle Isaac Peral hasta la plaza Mayor."
   - q: "¿Qué es el Bautizo del Niño?"
     a: "Una fiesta de Interés Turístico Nacional que se celebra el 1 de enero; este año tiene también una versión infantil el 26 de diciembre."
   - q: "¿Qué más hay en Nochevieja y Reyes?"
@@ -56,7 +56,7 @@ relacionados:
   - navidad-en-burgos
   - navidad-en-leon
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Palencia** celebra la Navidad hasta el **10 de enero** con un **Bosque Mágico** renovado, el nuevo parque infantil **Navipalencia**, circos y dos cabalgatas. El encendido fue el **3 de diciembre** en la Plaza Mayor, con fuegos artificiales.
 
@@ -87,7 +87,7 @@ Te cuento las fechas, lo nuevo de 2026 y qué ver en la ciudad 👇
 <li><span>Nochevieja infantil</span><b>31 de diciembre</b></li>
 <li><span>Bautizo del Niño (Interés Turístico Nacional)</span><b>1 de enero</b></li>
 <li><span>Peter Pan aéreo (Parque del Salón)</span><b>2 de enero</b></li>
-<li><span>Cabalgata de Reyes</span><b>5 de enero</b></li>
+<li><span>Cabalgata de Reyes</span><b>5 de enero, 18:30</b></li>
 </ul></div>
 
 <p>📅 Y en primavera, la <a href="/blog/semana-santa-palencia-2027.html">Semana Santa de Palencia 2027</a>.</p>

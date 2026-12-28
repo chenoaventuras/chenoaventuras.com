@@ -44,7 +44,7 @@ faq:
   - q: "¿Hay pista de hielo en Cuenca?"
     a: "Sí, el programa de Navidad de Cuenca incluye una pista de hielo. Consulta fechas y horarios en el programa municipal."
   - q: "¿Cuándo es la Cabalgata de Reyes de Cuenca?"
-    a: "El 5 de enero. Los Reyes Magos estrenan este año trajes diseñados por Eduardo Ortega (Señorito Ortega)."
+    a: "El 5 de enero. La agenda Viaje Escolar anuncia la salida a las 18:00 de la calle Hermanos Becerril, con llegada a la plaza de la Constitución; confírmalo en el Ayuntamiento. Los Reyes Magos estrenan este año trajes diseñados por Eduardo Ortega (Señorito Ortega)."
   - q: "¿Qué son las preúvas infantiles?"
     a: "Una novedad de 2026: las primeras preúvas infantiles, el 30 de diciembre en la Plaza Mayor."
 relacionados:
@@ -52,7 +52,7 @@ relacionados:
   - puente-de-diciembre-2026
   - navidad-en-teruel
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **Cuenca** enciende este año **dos millones de luces LED** y suma un segundo encendido en el **Casco Antiguo** por los **30 años como Ciudad Patrimonio de la Humanidad**. El **Mercado Navideño de Carretería** (51 puestos) y una cabalgata por el centro completan el programa de unas **150 actividades**.
 
