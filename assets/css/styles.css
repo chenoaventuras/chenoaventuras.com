@@ -474,6 +474,13 @@ p { margin: 0 0 1em; }
 .article__body ul, .article__body ol { margin: 0 0 1.2em; padding-left: 1.4em; }
 .article__body li { margin: .3em 0; }
 .article__body li::marker { color: var(--olive); }
+/* Tablas de horarios y precios: solo las que no llevan estilo propio */
+.article__body table:not([style]) { width: 100%; border-collapse: separate; border-spacing: 0; font-size: .95rem; line-height: 1.45; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.article__body table:not([style]) th { background: var(--night); color: #fff; font-weight: 600; text-align: left; padding: .6rem .75rem; vertical-align: bottom; }
+.article__body table:not([style]) td { padding: .6rem .75rem; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.article__body table:not([style]) td:first-child { font-weight: 600; }
+.article__body table:not([style]) tbody tr:nth-child(even) td { background: #faf8f4; }
+@media (max-width: 480px) { .article__body table:not([style]) { font-size: .88rem; } .article__body table:not([style]) th, .article__body table:not([style]) td { padding: .5rem .55rem; } }
 .article__body a { color: var(--night); text-underline-offset: 2px; }
 .article__body a:hover { color: var(--teal); }
 .article__body img {

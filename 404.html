@@ -6,15 +6,15 @@
   <title>Página no encontrada · Chenoaventuras</title>
   <meta name="description" content="Esta página no existe. Vuelve al inicio de Chenoaventuras o echa una partida rápida mientras tanto." />
   <meta name="robots" content="noindex, follow" />
-  <link rel="preload" href="assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/Inter-Black.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="/assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/Inter-Black.otf" as="font" type="font/otf" crossorigin />
   <meta name="theme-color" content="#274c78" />
   <link rel="icon" href="/favicon.ico" sizes="32x32" />
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png" />
   <link rel="apple-touch-icon" href="/assets/img/favicon-180.png" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=si2" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=si2" />
   <script>
     document.documentElement.classList.add("js");
     (function () {
@@ -30,7 +30,7 @@
     .g404 {
       background:
         linear-gradient(120deg, rgba(31,62,100,.74), rgba(60,106,163,.58) 55%, rgba(90,144,207,.42)),
-        url("assets/img/minijuego-fondo.webp") center/cover no-repeat;
+        url("/assets/img/minijuego-fondo.webp") center/cover no-repeat;
       color: #fff;
       padding-top: clamp(44px, 8vw, 84px); padding-bottom: clamp(40px, 8vw, 72px);
     }
@@ -105,7 +105,7 @@
     :root[data-theme="dark"] .g404 {
       background:
         linear-gradient(150deg, rgba(11,15,22,.86), rgba(17,26,39,.78) 58%, rgba(22,33,47,.7)),
-        url("assets/img/minijuego-fondo.webp") center/cover no-repeat;
+        url("/assets/img/minijuego-fondo.webp") center/cover no-repeat;
     }
     :root[data-theme="dark"] .runner {
       background: #131822;
@@ -171,20 +171,20 @@
 
   <header class="site-header site-header--solid">
     <nav class="nav container" data-nav>
-      <a class="brand" href="index.html"><span class="brand__name">Cheno</span><span class="brand__tag">Aventuras</span></a>
+      <a class="brand" href="/index.html"><span class="brand__name">Cheno</span><span class="brand__tag">Aventuras</span></a>
       <button class="nav__toggle" type="button" data-nav-toggle aria-label="Abrir menú" aria-expanded="false"><span></span></button>
       <ul class="nav__links">
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li class="nav__maplink"><a href="mapa.html">Mapa</a></li>
-        <li><a href="equipo.html">Mi equipo</a></li>
-        <li><a href="servicios.html">Servicios</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="/index.html">Inicio</a></li>
+        <li><a href="/blog.html">Blog</a></li>
+        <li class="nav__maplink"><a href="/mapa.html">Mapa</a></li>
+        <li><a href="/equipo.html">Mi equipo</a></li>
+        <li><a href="/servicios.html">Servicios</a></li>
+        <li><a href="/contacto.html">Contacto</a></li>
         <li class="nav__social">
           <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
           <a href="https://www.tiktok.com/@chenoaventuras" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
-          <a href="mapa.html" class="nav__social--mapa" aria-label="Mapa"><svg viewBox="0 1.4 24 24" fill="currentColor" aria-hidden="true"><path d="M2.0 5.5 L2.0 5.8 L2.4 6.1 L2.6 6.5 L2.9 7.1 L2.7 7.9 L3.0 7.6 L3.8 8.0 L5.6 7.7 L6.4 7.7 L6.9 8.6 L5.9 9.7 L5.8 11.3 L5.3 12.4 L5.6 13.6 L5.7 14.2 L5.5 15.5 L5.0 16.0 L5.0 17.6 L5.7 17.5 L6.8 19.0 L7.9 20.1 L8.3 19.8 L8.6 19.2 L9.7 18.6 L11.2 18.6 L12.8 18.3 L13.3 18.6 L13.7 18.1 L15.2 16.7 L16.0 15.2 L17.1 14.4 L16.3 12.9 L17.4 11.0 L18.1 10.3 L18.7 9.5 L20.2 8.9 L21.8 7.9 L22.0 7.0 L21.8 6.8 L19.9 6.8 L19.0 6.4 L17.8 5.9 L16.7 6.0 L15.5 5.7 L14.4 5.5 L13.9 4.8 L13.6 4.9 L12.1 4.7 L10.7 4.6 L9.2 4.7 L7.8 4.4 L7.5 4.2 L5.6 4.5 L4.6 3.9 L3.4 4.8 L2.1 5.2Z"/></svg></a>
-          <a href="/minijuego" aria-label="Minijuego" class="nav__social--game"><img src="assets/img/minijuego-icono.webp" alt="Minijuego" width="34" height="34" loading="lazy" decoding="async" /></a>
+          <a href="/mapa.html" class="nav__social--mapa" aria-label="Mapa"><svg viewBox="0 1.4 24 24" fill="currentColor" aria-hidden="true"><path d="M2.0 5.5 L2.0 5.8 L2.4 6.1 L2.6 6.5 L2.9 7.1 L2.7 7.9 L3.0 7.6 L3.8 8.0 L5.6 7.7 L6.4 7.7 L6.9 8.6 L5.9 9.7 L5.8 11.3 L5.3 12.4 L5.6 13.6 L5.7 14.2 L5.5 15.5 L5.0 16.0 L5.0 17.6 L5.7 17.5 L6.8 19.0 L7.9 20.1 L8.3 19.8 L8.6 19.2 L9.7 18.6 L11.2 18.6 L12.8 18.3 L13.3 18.6 L13.7 18.1 L15.2 16.7 L16.0 15.2 L17.1 14.4 L16.3 12.9 L17.4 11.0 L18.1 10.3 L18.7 9.5 L20.2 8.9 L21.8 7.9 L22.0 7.0 L21.8 6.8 L19.9 6.8 L19.0 6.4 L17.8 5.9 L16.7 6.0 L15.5 5.7 L14.4 5.5 L13.9 4.8 L13.6 4.9 L12.1 4.7 L10.7 4.6 L9.2 4.7 L7.8 4.4 L7.5 4.2 L5.6 4.5 L4.6 3.9 L3.4 4.8 L2.1 5.2Z"/></svg></a>
+          <a href="/minijuego" aria-label="Minijuego" class="nav__social--game"><img src="/assets/img/minijuego-icono.webp" alt="Minijuego" width="34" height="34" loading="lazy" decoding="async" /></a>
         </li>
       </ul>
     </nav>
@@ -231,7 +231,7 @@
               <input id="score-name" type="text" maxlength="14" autocomplete="off" placeholder="Tu nombre" />
               <button type="submit" class="btn">Guardar</button>
             </div>
-            <p class="score-form__legal">Tu nombre se publicará en el ranking: mejor un apodo. <a href="politica-privacidad.html">Privacidad</a></p>
+            <p class="score-form__legal">Tu nombre se publicará en el ranking: mejor un apodo. <a href="/politica-privacidad.html">Privacidad</a></p>
           </form>
           <div class="scoreboard" hidden>
             <h2 class="scoreboard__title">Top 5 · Viaje por España</h2>
@@ -240,7 +240,7 @@
           <p class="viaje__hint">← → (o A / D) para andar · ESPACIO o ↑ para saltar. Mantén pulsado para saltar más alto. P para pausar.</p>
         </div>
         <div class="g404__actions">
-          <a class="btn" href="index.html">Volver al inicio</a>
+          <a class="btn" href="/index.html">Volver al inicio</a>
         </div>
       </div>
     </section>
@@ -259,17 +259,17 @@
             <a href="https://www.facebook.com/Chenoaventuras" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.397 20.997v-8.196h2.765l.411-3.209h-3.176V7.548c0-.926.258-1.56 1.587-1.56h1.684V3.127A22.336 22.336 0 0 0 14.201 3c-2.444 0-4.122 1.492-4.122 4.231v2.355H7.332v3.209h2.753v8.202h3.312z"/></svg></a>
           </div>
         </div>
-        <div><p class="footer-title">Explorar</p><ul class="footer-links"><li><a href="blog.html">Blog</a></li><li class="nav__maplink"><a href="mapa.html">Mapa</a></li><li><a href="equipo.html">Mi equipo</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
-        <div><p class="footer-title">Cheno</p><ul class="footer-links"><li><a href="contacto.html">Sobre mí y contacto</a></li><li><a href="servicios.html#dron">Vuelo con dron</a></li><li><a href="equipo.html#descuentos">Descuentos</a></li><li><a href="/minijuego">Minijuego</a></li><li><a href="politica-cookies.html">Política de cookies</a></li><li><a href="politica-privacidad.html">Política de privacidad</a></li></ul></div>
-        <div><p class="footer-title">Newsletter</p><p>Rutas y aventuras directas a tu correo.</p><form class="subscribe" data-demo><input type="email" placeholder="Tu email" required aria-label="Tu email" /><button class="btn btn--light" type="submit">Me apunto</button></form><p data-demo-msg hidden class="subscribe__ok">¡Vamos a la aventura!</p><p class="subscribe__legal">Al apuntarte aceptas la <a href="politica-privacidad.html">política de privacidad</a>.</p></div>
+        <div><p class="footer-title">Explorar</p><ul class="footer-links"><li><a href="/blog.html">Blog</a></li><li class="nav__maplink"><a href="/mapa.html">Mapa</a></li><li><a href="/equipo.html">Mi equipo</a></li><li><a href="/servicios.html">Servicios</a></li><li><a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+        <div><p class="footer-title">Cheno</p><ul class="footer-links"><li><a href="/contacto.html">Sobre mí y contacto</a></li><li><a href="/servicios.html#dron">Vuelo con dron</a></li><li><a href="/equipo.html#descuentos">Descuentos</a></li><li><a href="/minijuego">Minijuego</a></li><li><a href="/politica-cookies.html">Política de cookies</a></li><li><a href="/politica-privacidad.html">Política de privacidad</a></li></ul></div>
+        <div><p class="footer-title">Newsletter</p><p>Rutas y aventuras directas a tu correo.</p><form class="subscribe" data-demo><input type="email" placeholder="Tu email" required aria-label="Tu email" /><button class="btn btn--light" type="submit">Me apunto</button></form><p data-demo-msg hidden class="subscribe__ok">¡Vamos a la aventura!</p><p class="subscribe__legal">Al apuntarte aceptas la <a href="/politica-privacidad.html">política de privacidad</a>.</p></div>
       </div>
       <div class="footer-bottom"><span>© <span data-year>2026</span> Chenoaventuras. Todos los derechos reservados.</span><span>chenoaventuras.com</span></div>
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=mr3"></script>
+  <script src="/assets/js/main.js?v=mr3"></script>
   <script defer src="/_vercel/insights/script.js"></script>
-  <script src="assets/js/viaje-espana.js?v=19"></script>
+  <script src="/assets/js/viaje-espana.js?v=20"></script>
 <script>
   /* Top 5 del Viaje por España: ranking online (/api/scores?juego=espana) con copia local de respaldo */
   (function () {

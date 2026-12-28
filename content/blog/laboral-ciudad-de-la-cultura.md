@@ -3,6 +3,7 @@ title: 'Laboral Ciudad de la Cultura en Gijón: la antigua Universidad Laboral, 
 seoTitle: 'Universidad Laboral de Gijón: horarios, precios y subir a la torre'
 seoDescription: 'Universidad Laboral de Gijón: horarios y precios (visita guiada desde 6 €), cómo subir a la torre de 117 m, su historia y cómo llegar.'
 date: 2026-10-24T10:00:00.000Z
+updated: 2026-12-28
 lugar: 'Laboral Ciudad de la Cultura'
 lat: 43.5245
 lng: -5.6167
@@ -33,9 +34,11 @@ faq:
   - q: "¿Cuánto mide la torre?"
     a: "Unos 117,6 m sobre el patio central."
   - q: "¿Cuánto cuesta visitarla?"
-    a: "Según la web oficial, la visita guiada cuesta 6 € (4,50 € reducida) y dura entre 75 y 90 minutos; los precios cambian, confirma antes de ir."
+    a: "Según la web oficial, la visita guiada cuesta 6 € (4,50 € reducida) y dura unos 75 minutos. Subir solo al mirador de la torre cuesta 2,50 €. Los menores de 4 años no pagan."
+  - q: "¿Qué horario tienen las visitas guiadas en Navidad?"
+    a: "Del 21 de diciembre de 2026 al 6 de enero de 2027, todos los días a las 12:00 y a las 17:00, y la torre a las 11:00 y a las 16:00. No hay visitas el 24, 25 y 31 de diciembre ni el 1 y 6 de enero, y el 5 de enero solo por la mañana."
   - q: "¿Se puede subir a la torre?"
-    a: "Sí, con horario propio."
+    a: "Sí. La subida al mirador está incluida en la visita guiada y también se vende suelta por 2,50 €. Puede cancelarse si hace mal tiempo."
   - q: "¿Dónde está?"
     a: "En Gijón."
   - q: "¿Qué era antes la Laboral de Gijón?"
@@ -92,10 +95,15 @@ Te cuento qué ver, cómo visitarla y cuánto cuesta aproximadamente 👇
 
 <p>👉 En la misma ciudad: el <a href="/blog/acuario-de-gijon.html">Acuario de Gijón</a>. Otro plan bajo techo: bajar a la mina en el <a href="/blog/mumi-museo-de-la-mineria.html">MUMI</a>.</p>
 
+<div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario de las visitas y de la torre</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Fechas</th><th>Visita guiada</th><th>Mirador de la torre</th></tr></thead><tbody><tr><td>Navidad: 21 dic – 6 ene</td><td>Todos los días, 12:00 y 17:00</td><td>Todos los días, 11:00 y 16:00</td></tr><tr><td>Invierno: noviembre a marzo</td><td>Viernes, 17:00; fines de semana y festivos, 12:00 y 17:00</td><td>Viernes, 16:00; fines de semana y festivos, 11:00 y 16:00</td></tr><tr><td>Primavera y otoño</td><td>Lunes a viernes, 17:00; fines de semana y festivos, 12:00 y 17:00</td><td>Lunes a viernes, 16:00; fines de semana y festivos, 11:00, 16:00 y 18:30</td></tr><tr><td>Verano: julio a principios de septiembre</td><td>Todos los días, 10:30, 13:00 y 17:00</td><td>Todos los días, 12:00, 18:30 y 19:00</td></tr></tbody></table></div>
+<p>No hay visitas el <strong>24, 25 y 31 de diciembre ni el 1 y 6 de enero</strong>; el 5 de enero, solo por la mañana. Los <strong>sábados y domingos a las 17:00</strong> el recorrido es especial y entra en las <strong>antiguas cocinas y la lavandería</strong>. Son los horarios de 2026 (hasta el 6 de enero de 2027); los del resto de 2027 están por publicar.</p>
+<p><strong>Precio:</strong> visita guiada, 6 € (4,50 € de 4 a 11 años, mayores de 65 y familia numerosa); solo la torre, 2,50 €. A la torre se sube en <strong>ascensor</strong>, en grupos de cinco, y arriba se está entre 5 y 10 minutos.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Laboral en medio día</h2><ul><li><b>Mañana</b>: Visita guiada y subida a la torre.</li><li><b>Mediodía</b>: Comida en Gijón.</li><li><b>Tarde</b>: Paseo por el centro y Cimadevilla.</li><li><b>Consejo</b>: Reserva con antelación en temporada alta.</li></ul></div>
 
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Laboral_Ciudad_de_la_Cultura_(ex_Universidad_Laboral)_02.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Laboral_Ciudad_de_la_Cultura_(ex_Universidad_Laboral)_09.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Laboral_Ciudad_de_la_Cultura_(ex_Universidad_Laboral)_10.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Laboral_Ciudad_de_la_Cultura_(ex_Universidad_Laboral)_07.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Patio_de_la_Universidad_Laboral_de_Gij%C3%B3n_desde_la_biblioteca.jpg" target="_blank" rel="noopener">Torres05</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Universidad_Laboral_de_Gij%C3%B3n_desde_los_jardines.jpg" target="_blank" rel="noopener">Victorcamblorprieto</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Horarios y precios consultados el 28 de diciembre de 2026 en la web oficial de la Laboral. Pueden cambiar: compruébalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Laboral_Ciudad_de_la_Cultura_(ex_Universidad_Laboral)_02.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Laboral_Ciudad_de_la_Cultura_(ex_Universidad_Laboral)_09.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Laboral_Ciudad_de_la_Cultura_(ex_Universidad_Laboral)_10.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Laboral_Ciudad_de_la_Cultura_(ex_Universidad_Laboral)_07.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Patio_de_la_Universidad_Laboral_de_Gij%C3%B3n_desde_la_biblioteca.jpg" target="_blank" rel="noopener">Torres05</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Universidad_Laboral_de_Gij%C3%B3n_desde_los_jardines.jpg" target="_blank" rel="noopener">Victorcamblorprieto</a> (CC BY-SA 4.0).</p>

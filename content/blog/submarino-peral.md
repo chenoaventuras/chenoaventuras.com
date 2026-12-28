@@ -1,7 +1,9 @@
 ---
 title: 'Submarino Peral: el primer submarino eléctrico del mundo'
-seoTitle: 'Submarino Peral (Cartagena): historia y cómo verlo en el Museo Naval'
+seoTitle: 'Submarino Peral en Cartagena: horario, precio e historia'
+seoDescription: 'Dónde ver el submarino Peral: Museo Naval de Cartagena, de martes a sábado de 10:00 a 14:00 y con entrada gratuita. Su historia y por qué se abandonó.'
 date: 2026-10-10T09:00:00.000Z
+updated: 2026-12-28
 lugar: 'Museo Naval de Cartagena'
 lat: 37.5977
 lng: -0.9805
@@ -16,11 +18,15 @@ faq:
   - q: "¿Quién inventó el primer submarino eléctrico?"
     a: "El marino cartagenero Isaac Peral, con un submarino botado en 1888."
   - q: "¿Dónde se puede ver el submarino Peral?"
-    a: "En el Museo Naval de Cartagena, junto al puerto."
+    a: "En la Sala Isaac Peral del Museo Naval de Cartagena, junto al puerto."
+  - q: "¿Qué horario tiene el Museo Naval de Cartagena?"
+    a: "La Sala Isaac Peral, donde está el submarino, abre de martes a sábado de 10:00 a 14:00. El resto del museo, de martes a viernes de 9:00 a 14:00 y los sábados de 10:00 a 14:00. Cierra lunes, domingos y festivos."
+  - q: "¿Cuánto cuesta ver el submarino Peral?"
+    a: "La entrada es gratuita. El museo sugiere una aportación voluntaria de 3 €."
   - q: "¿Cuál fue el primer submarino eléctrico?"
     a: "El submarino de Isaac Peral, botado en 1888: el primer submarino totalmente eléctrico y con torpedos."
-  - q: "¿Dónde está el Submarino Peral?"
-    a: "En el Museo Naval de Cartagena."
+  - q: "¿Es lo mismo que el submarino S-81 Isaac Peral?"
+    a: "No. El S-81 es un submarino moderno de la Armada que lleva el nombre del inventor. El histórico, el de 1888, es el que está en el museo."
   - q: "¿Quién era Isaac Peral?"
     a: "Un marino e inventor nacido en Cartagena en 1851."
   - q: "¿Por qué no se siguió fabricando?"
@@ -51,7 +57,7 @@ En 1888, en San Fernando (Cádiz), se botó un invento que se adelantó a su tie
 
 Te cuento su historia, por qué no siguió adelante y dónde verlo hoy en Cartagena 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Museo Naval de Cartagena</strong>, junto al puerto. <strong>Tiempo:</strong> Con <strong>una hora</strong> ves el submarino y lo principal del museo. <strong>Precio:</strong> El Museo Naval suele ser de entrada <strong>gratuita o muy barata</strong>. Consulta horarios.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Museo Naval de Cartagena</strong>, junto al puerto. <strong>Tiempo:</strong> Con <strong>una hora</strong> ves el submarino y lo principal del museo. <strong>Precio:</strong> <strong>Gratis</strong> (aportación voluntaria de 3 €). <strong>Horario:</strong> de martes a sábado, de 10:00 a 14:00. Cierra domingos, lunes y festivos.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌊</b><span>Primer submarino eléctrico</span></div><div><b>🏛️</b><span>Cartagena</span></div><div><b>🔧</b><span>Interior</span></div><div><b>🗼</b><span>Torreta</span></div><div><b>🏠</b><span>Su antigua casa</span></div></div>
@@ -60,7 +66,7 @@ Te cuento su historia, por qué no siguió adelante y dónde verlo hoy en Cartag
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Museo Naval de Cartagena</strong>, junto al puerto.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>una hora</strong> ves el submarino y lo principal del museo.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El Museo Naval suele ser de entrada <strong>gratuita o muy barata</strong>. Consulta horarios.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>, con una aportación voluntaria de 3 €.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>Un invento adelantado a su época</h2></div>
@@ -73,6 +79,10 @@ Te cuento su historia, por qué no siguió adelante y dónde verlo hoy en Cartag
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/submarino-peral/portada.webp" alt="Submarino Peral expuesto en el puerto de Cartagena" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Su antigua casa</h3><p>Así se veía en el paseo del puerto, antes de entrar al museo.</p></div></li>
 </ol>
 
+
+<div class="guide__head"><span class="eyebrow">Horario</span><h2>Cuándo se puede ver el submarino Peral</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Museo Naval</th><th>Horario</th></tr></thead><tbody><tr><td>Sala Isaac Peral (el submarino)</td><td>Martes a sábado, 10:00 – 14:00</td></tr><tr><td>Resto del museo</td><td>Martes a viernes, 9:00 – 14:00; sábados, 10:00 – 14:00</td></tr><tr><td>Lunes, domingos y festivos</td><td>Cerrado</td></tr></tbody></table></div>
+<p>El detalle importante: <strong>solo abre por la mañana y el domingo no se puede ver</strong>. Si pasas el fin de semana en Cartagena, déjalo para el sábado.</p>
 
 <!--actividades-->
 
@@ -91,4 +101,4 @@ Te cuento su historia, por qué no siguió adelante y dónde verlo hoy en Cartag
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Horarios, accesos y precios pueden cambiar: consúltalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ASubmarino_Peral_01.jpg" target="_blank" rel="noopener">Tordo12</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASubmarino_peral_interior.JPG" target="_blank" rel="noopener">MdeVicente</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Submarino_peral_torreta.JPG" target="_blank" rel="noopener">MdeVicente</a> (CC0).</p>
+<p class="guide__note">Horarios y precio consultados el 28 de diciembre de 2026 en la web oficial de turismo de la Región de Murcia. Pueden cambiar: compruébalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ASubmarino_Peral_01.jpg" target="_blank" rel="noopener">Tordo12</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASubmarino_peral_interior.JPG" target="_blank" rel="noopener">MdeVicente</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Submarino_peral_torreta.JPG" target="_blank" rel="noopener">MdeVicente</a> (CC0).</p>

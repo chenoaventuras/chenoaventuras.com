@@ -109,7 +109,7 @@ function shell({ title, description, canonical, alternateEs, image, ogType = "we
   <meta property="og:url" content="${esc(canonical)}" />
   <meta property="og:image" content="${esc(img)}" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261216a" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261228a" />
   <script>document.documentElement.classList.add("js");</script>${jsonld ? `\n  <script type="application/ld+json">\n${jsonld}\n  </script>` : ""}
 </head>
 <body>

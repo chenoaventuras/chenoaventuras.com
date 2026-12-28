@@ -1,7 +1,9 @@
 ---
 title: 'Drago Milenario de Icod: el árbol más famoso de Canarias'
-seoTitle: 'Drago Milenario de Icod de los Vinos: precio, edad y curiosidades'
+seoTitle: 'Drago Milenario de Icod: precio, horario y cómo verlo gratis'
+seoDescription: 'Drago Milenario de Icod de los Vinos: horario y precio del Parque del Drago (5 €), desde dónde se ve gratis, edad real, sangre de drago y cómo llegar.'
 date: 2026-10-10T09:00:00.000Z
+updated: 2026-12-28
 lugar: 'Drago Milenario, Icod de los Vinos'
 lat: 28.3666
 lng: -16.7222
@@ -18,7 +20,9 @@ faq:
   - q: "¿Cuánto mide el Drago Milenario?"
     a: "Unos 18 metros de alto y unos 20 metros de perímetro en la base."
   - q: "¿Se paga por ver el Drago?"
-    a: "Verlo desde la plaza es gratis. Entrar al Parque del Drago es de pago."
+    a: "Verlo desde la plaza es gratis. Entrar al Parque del Drago cuesta 5 € para adultos, 3 € para estudiantes y pensionistas y 2,50 € de 6 a 11 años; los menores de 6 no pagan. Los residentes canarios pagan 2 € (1 € estudiantes, pensionistas y niños)."
+  - q: "¿Qué horario tiene el Parque del Drago?"
+    a: "Abre todos los días: de abril a octubre, de 9:00 a 20:00; de noviembre a marzo, de 9:00 a 18:00."
   - q: "¿Qué es la sangre de drago?"
     a: "La resina roja que sale del tronco. Se ha usado como medicina y tinte."
   - q: "¿Cómo llegar al Drago Milenario?"
@@ -54,7 +58,7 @@ Parece un árbol sacado de la época de los dinosaurios. El **Drago Milenario** 
 
 Te cuento su edad real (no es tan «milenario» como dice el nombre), sus leyendas y cómo verlo de cerca 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Icod de los Vinos</strong>, al norte de Tenerife, a unos 50 minutos de Santa Cruz. <strong>Tiempo:</strong> La visita al <strong>Parque del Drago</strong> lleva entre 30 y 45 minutos. <strong>Precio:</strong> Se ve <strong>gratis</strong> desde la plaza de la iglesia. Entrar al parque, al pie del árbol, cuesta unos pocos euros.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Icod de los Vinos</strong>, al norte de Tenerife, a unos 50 minutos de Santa Cruz. <strong>Tiempo:</strong> La visita al <strong>Parque del Drago</strong> lleva entre 30 y 45 minutos. <strong>Precio:</strong> Se ve <strong>gratis</strong> desde la plaza de la iglesia. Entrar al parque, al pie del árbol, cuesta <strong>5 €</strong>. <strong>Horario:</strong> todos los días de 9:00 a 20:00 (hasta las 18:00 de noviembre a marzo).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌳</b><span>Drago milenario</span></div><div><b>🩸</b><span>Sangre de drago</span></div><div><b>🌴</b><span>Parque del Drago</span></div><div><b>🏘️</b><span>Icod de los Vinos</span></div><div><b>📸</b><span>Fotos</span></div></div>
@@ -63,7 +67,7 @@ Te cuento su edad real (no es tan «milenario» como dice el nombre), sus leyend
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Icod de los Vinos</strong>, al norte de Tenerife, a unos 50 minutos de Santa Cruz.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita al <strong>Parque del Drago</strong> lleva entre 30 y 45 minutos.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Se ve <strong>gratis</strong> desde la plaza de la iglesia. Entrar al parque, al pie del árbol, cuesta unos pocos euros.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Se ve <strong>gratis</strong> desde la plaza de la iglesia. Entrar al parque, al pie del árbol, cuesta <strong>5 €</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>¿Cuántos años tiene de verdad?</h2></div>
@@ -77,6 +81,11 @@ Te cuento su edad real (no es tan «milenario» como dice el nombre), sus leyend
 </ol>
 
 
+<div class="guide__head"><span class="eyebrow">Horario y entradas</span><h2>Parque del Drago: horario y precios</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Temporada</th><th>Horario</th></tr></thead><tbody><tr><td>Abril a octubre</td><td>Todos los días, 9:00 – 20:00</td></tr><tr><td>Noviembre a marzo</td><td>Todos los días, 9:00 – 18:00</td></tr></tbody></table></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Entrada</th><th>General</th><th>Residentes canarios</th></tr></thead><tbody><tr><td>Adultos</td><td>5 €</td><td>2 €</td></tr><tr><td>Estudiantes y pensionistas</td><td>3 €</td><td>1 €</td></tr><tr><td>De 6 a 11 años</td><td>2,50 €</td><td>1 €</td></tr><tr><td>Menores de 6</td><td>Gratis</td><td>Gratis</td></tr></tbody></table></div>
+<p><strong>¿Merece la pena pagar?</strong> Si vas de paso, desde la plaza se ve el árbol entero y sin entrada. El parque te compensa si quieres llegar al pie del tronco y pasear por el jardín de plantas canarias.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Drago</h2></div>
@@ -88,4 +97,4 @@ Te cuento su edad real (no es tan «milenario» como dice el nombre), sus leyend
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Horarios y precios pueden cambiar: consúltalos en la web oficial antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ADrago_milenario%2C_Icod_de_los_Vinos%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-13%2C_DD_01.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AParque_del_Drago_-_Drago_de_Icod_de_los_Vinos_01.jpg" target="_blank" rel="noopener">H. Zell</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AAt_Icod_de_los_Vinos_2022_036.jpg" target="_blank" rel="noopener">Photograph by Mike Peel (www.mikepeel.net).</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Drago_milenario,_Icod_de_los_Vinos,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_10.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Horarios y precios consultados el 28 de diciembre de 2026 en la web de Turismo de Icod de los Vinos. Pueden cambiar: compruébalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ADrago_milenario%2C_Icod_de_los_Vinos%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-13%2C_DD_01.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AParque_del_Drago_-_Drago_de_Icod_de_los_Vinos_01.jpg" target="_blank" rel="noopener">H. Zell</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AAt_Icod_de_los_Vinos_2022_036.jpg" target="_blank" rel="noopener">Photograph by Mike Peel (www.mikepeel.net).</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Drago_milenario,_Icod_de_los_Vinos,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_10.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0).</p>

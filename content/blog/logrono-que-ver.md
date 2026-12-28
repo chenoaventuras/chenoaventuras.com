@@ -101,7 +101,7 @@ Te cuento qué ver, cómo ir de pinchos como un local, sus fiestas del vino y la
 <ul>
 <li><strong>Laguardia</strong> (a unos 20 minutos): pueblo amurallado sobre bodegas en la Rioja Alavesa. Te lo cuento en <a href="/blog/laguardia-que-ver.html">qué ver en Laguardia</a>.</li>
 <li><strong>Haro</strong> (a unos 45 minutos): la capital del Rioja, con su barrio de la Estación lleno de bodegas históricas y la Batalla del Vino: <a href="/blog/haro-que-ver.html">qué ver en Haro</a>.</li>
-<li><strong>San Millán de la Cogolla</strong> (a unos 45 minutos): los monasterios de <strong>Suso y Yuso</strong>, Patrimonio de la Humanidad, donde se escribieron las primeras palabras conocidas en castellano.</li>
+<li><strong>San Millán de la Cogolla</strong> (a unos 45 minutos): los monasterios de <strong>Suso y Yuso</strong>, Patrimonio de la Humanidad, donde se escribieron las primeras palabras conocidas en castellano. Suso está en obras hasta el verano de 2027; Yuso sí se visita.</li>
 <li><strong>Ezcaray y la sierra de la Demanda</strong>, y pueblos como <a href="/blog/cuzcurrita-rio-tiron-que-ver.html">Cuzcurrita de Río Tirón</a>.</li>
 </ul>
 

@@ -2,7 +2,7 @@
 title: 'Santa María del Naranco y San Miguel de Lillo: el prerrománico asturiano, visitas y cómo llegar'
 seoTitle: 'Santa María del Naranco: horario, precio y cómo llegar'
 seoDescription: 'Santa María del Naranco y San Miguel de Lillo (Oviedo): horario, precio de la visita guiada (5 €), lunes gratis, cómo llegar en coche o en el bus A e historia del palacio de Ramiro I.'
-updated: 2026-11-02
+updated: 2026-12-28
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Santa María del Naranco'
 lat: 43.379
@@ -50,7 +50,7 @@ Un palacio del siglo IX convertido en iglesia, en la ladera de un monte con vist
 
 Te cuento su historia, cómo visitarlo y cómo llegar 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Santa María del Naranco</strong> está en la ladera del monte Naranco, a unos 4 km de Oviedo. Se construyó en la década del 840 por orden de Ramiro I y es Patrimonio de la Humanidad desde 1985. Confirma horarios, precios y cierres en la web oficial (santamariadelnaranco.es).</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Santa María del Naranco</strong> está en la ladera del monte Naranco, a unos 4 km de Oviedo. Se construyó en la década del 840 por orden de Ramiro I y es Patrimonio de la Humanidad desde 1985. La visita guiada cuesta <strong>5 €</strong> e incluye San Miguel de Lillo; los lunes se entra gratis y sin guía. En invierno abre de 10:00 a 14:30 (domingos y lunes, hasta las 12:30).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Santa María del Naranco</span></div><div><b>⛪</b><span>San Miguel de Lillo</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>🏛️</b><span>Prerrománico</span></div><div><b>🌄</b><span>Monte Naranco</span></div></div>
@@ -60,7 +60,7 @@ Te cuento su historia, cómo visitarlo y cómo llegar 👇
 <div class="guide__tip"><h3>🏛️ Origen</h3><p>Se construyó en la década del 840, por orden de Ramiro I. Lo más aceptado es que era un aula regia palaciega.</p></div>
 <div class="guide__tip"><h3>🧭 Dónde está</h3><p>En la ladera sur del monte Naranco, a unos 4 km de Oviedo.</p></div>
 <div class="guide__tip"><h3>🌍 Patrimonio</h3><p>Patrimonio de la Humanidad desde 1985, dentro del conjunto «Monumentos de Oviedo y del Reino de Asturias».</p></div>
-<div class="guide__tip"><h3>🎟️ Visitas</h3><p>Confirma horarios, precios y posibles cierres en la web oficial (santamariadelnaranco.es).</p></div>
+<div class="guide__tip"><h3>🎟️ Visitas</h3><p>De octubre a marzo: martes a sábado, 10:00 – 14:30; domingos y lunes, 10:00 – 12:30. De abril a septiembre: 9:30 – 13:00 y, de martes a sábado, también 15:30 – 19:00. <strong>5 €</strong> con guía; lunes gratis.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>

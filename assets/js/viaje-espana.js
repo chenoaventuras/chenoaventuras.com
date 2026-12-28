@@ -25,7 +25,7 @@
 
   /* ---------- sprites del senderista (los mismos del inicio) ---------- */
   var frames = [];
-  for (var fi = 1; fi <= 8; fi++) { var im = new Image(); im.src = "assets/img/walker/" + fi + ".webp"; frames.push(im); }
+  for (var fi = 1; fi <= 8; fi++) { var im = new Image(); im.src = "/assets/img/walker/" + fi + ".webp"; frames.push(im); }
 
   /* ---------- zonas ---------- */
   var ZW = 60 * T; // ancho de cada zona
@@ -83,7 +83,7 @@
       mg.drawImage(c, e, 0, sw, mh, 0, 0, sw, mh); mg.save(); mg.translate(sw * 2, 0); mg.scale(-1, 1); mg.drawImage(c, e, 0, sw, mh, 0, 0, sw, mh); mg.restore();
       z.cropH = mh; z.tinted = m;
     };
-    img.src = "assets/img/minijuego-fondos/" + z.bg + ".webp";
+    img.src = "/assets/img/minijuego-fondos/" + z.bg + ".webp";
   });
 
   /* ---------- baldosas del suelo (patrones) ---------- */
@@ -678,7 +678,7 @@
    "molino", "aspas", "olivo", "naranjo", "manzano", "palmera", "cipres", "vina", "km0", "farola", "casa", "sagrada", "banco",
    "caserio", "ermita", "corral", "casita", "fuente", "horreo", "faro", "bodega", "chimenea", "toro", "paella",
    "oveja", "paloma", "gaviota", "paja", "queso", "barril", "roca", "naranja", "fruta", "manzana",
-   "bpaja", "bbarril", "valla", "muro", "harri", "toldo", "madera", "piedra"].concat(ZONES.map(function (z) { return "sello-" + z.id; })).forEach(function (k) { var im = new Image(); im.src = "assets/img/minijuego-sprites/" + k + ".webp"; SPR[k] = im; });
+   "bpaja", "bbarril", "valla", "muro", "harri", "toldo", "madera", "piedra"].concat(ZONES.map(function (z) { return "sello-" + z.id; })).forEach(function (k) { var im = new Image(); im.src = "/assets/img/minijuego-sprites/" + k + ".webp"; SPR[k] = im; });
   function sprOk(k) { var im = SPR[k]; return im && im.complete && im.naturalWidth; }
   // dibuja la figura con la base en (cx, bottom) y alto dh; flip la gira (las figuras miran a la izquierda)
   function drawSpr(k, cx, bottom, dh, flip) {
