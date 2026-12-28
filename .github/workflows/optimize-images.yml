@@ -40,7 +40,14 @@ jobs:
             git config user.email "chenoaventuras@gmail.com"
             git add -A
             git commit -m "chore: imágenes convertidas a WebP"
-            git push
+            # Si alguien ha subido algo mientras tanto, ponerse al día y reintentar
+            for i in 1 2 3 4 5; do
+              git push && exit 0
+              echo "Push rechazado (main ha cambiado). Reintento $i…"
+              sleep $((i * 10))
+              git pull --rebase origin main
+            done
+            exit 1
           else
             echo "Sin cambios."
           fi
