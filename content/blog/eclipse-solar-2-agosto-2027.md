@@ -8,16 +8,6 @@ provincia: Cádiz
 lat: 36.0143
 lng: -5.6044
 evento: true
-eventoInfo:
-  nombre: 'Eclipse total de Sol del 2 de agosto de 2027'
-  inicio: '2027-08-02T09:40:00+02:00'
-  fin: '2027-08-02T12:06:00+02:00'
-  lugar: 'Estrecho de Gibraltar, Costa del Sol, Ceuta y Melilla'
-  localidad: 'Tarifa'
-  region: 'Andalucía'
-  organizador: 'Trío de Eclipses (Gobierno de España)'
-  web: 'https://trioeclipses.es/'
-  precioMin: 0
 excerpt: 'El 2 de agosto de 2027 se hará de noche a media mañana en el sur de España. Hora y duración oficiales del eclipse total en 105 municipios, los mejores sitios para verlo, cómo moverte y cómo mirarlo sin riesgo.'
 cover: /assets/img/blog/eclipse-solar-2-agosto-2027/portada.webp
 tags:
