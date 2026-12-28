@@ -22,8 +22,6 @@ faq:
     a: "La del Peñón de Vélez de la Gomera entre España y Marruecos, de unos 85 metros."
   - q: "¿Cuánto mide la frontera del Peñón de Vélez?"
     a: "Unos 85 metros, en el istmo de arena que une el peñón con la costa de Marruecos. Por eso se la considera la frontera terrestre más corta del mundo."
-  - q: "¿Cuál es la frontera más corta de España?"
-    a: "La del Peñón de Vélez de la Gomera con Marruecos, de unos 85 metros."
   - q: "¿Se puede visitar el Peñón de Vélez?"
     a: "No, es zona militar y no se puede cruzar la frontera."
   - q: "¿Por qué es de España?"

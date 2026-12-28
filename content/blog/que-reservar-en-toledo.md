@@ -37,7 +37,7 @@ Toledo se ve en un día, pero con guía se entiende mucho mejor. Esto es lo que 
 <li><strong>Catedral:</strong> 12 € la entrada básica, 8 € la reducida y 6 € de 8 a 14 años; menores de 8, gratis. De lunes a sábado de 10:00 a 18:30 y domingos de 14:00 a 18:30; se puede acceder hasta 30 minutos antes del cierre</li>
 <li><strong>Llegar desde Madrid:</strong> en tren Avant desde Atocha tardas unos 30-35 minutos; en autobús, alrededor de una hora</li>
 <li><strong>De la estación al casco:</strong> hay una cuesta: cuenta de 20 a 30 minutos a pie o toma un autobús urbano</li>
-<li><strong>Puy du Fou:</strong> a unos 75 km de Madrid; la temporada 2026 acaba el 5 de enero de 2027 y la de 2027 empieza el 13 de marzo. Entrada de día desde unos 31 € y con espectáculo nocturno desde unos 54 €</li>
+<li><strong>Puy du Fou:</strong> a unos 75 km de Madrid; la temporada 2026 acaba el 5 de enero de 2027 y la de 2027 empieza el 13 de marzo. En 2027, entrada de día desde 33 € y con El Sueño de Toledo desde 68 € (<a href="/blog/puy-du-fou-toledo.html">días y horarios</a>)</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <div class="guide__head"><span class="eyebrow">Monumentos</span><h2>Catedral y tres culturas</h2></div>

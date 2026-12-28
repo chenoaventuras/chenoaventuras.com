@@ -15,11 +15,11 @@ wide: true
 faqTitulo: "Dudas sobre el Templo de Debod"
 faq:
   - q: "¿Hay que reservar para entrar al Templo de Debod?"
-    a: "La entrada es gratuita y el Ayuntamiento recomienda reservarla con antelación en su web oficial de reservas. Sin reserva, entrarás solo si queda aforo libre en ese turno."
-  - q: "¿Cuánto cuesta entrar al Templo de Debod?"
-    a: "Es gratis, tanto el interior como el exterior."
+    a: "El Ayuntamiento recomienda reservar con antelación en su web oficial, y es gratis. Sin reserva, entrarás solo si queda aforo libre en ese turno."
   - q: "¿Qué horario tiene el Templo de Debod?"
     a: "El interior abre de martes a domingo y festivos de 10:00 a 20:00 (última entrada 19:30); del 15 de junio al 15 de septiembre, de 10:00 a 19:00. Cierra los lunes, el 1 y 6 de enero, el 1 de mayo y el 24, 25 y 31 de diciembre. El exterior está abierto siempre."
+  - q: "¿Está cerrado el Templo de Debod por obras en 2027?"
+    a: "No del todo. Del 25 de enero al 22 de febrero de 2027 cierran las salas del piso superior por obras de mantenimiento en la cubierta, según el Ayuntamiento de Madrid."
   - q: "¿El Templo de Debod es gratis?"
     a: "Sí. Tanto el interior como el exterior son gratis. Para el interior conviene reservar porque el aforo es pequeño."
   - q: "¿Dónde se sacan las entradas del Templo de Debod?"
@@ -58,13 +58,13 @@ comer:
     t: "Restaurante italiano"
     d: "C. del Espíritu Santo, 16"
 comerFecha: "diciembre de 2026"
-updated: 2026-12-15
+updated: 2026-12-28
 ---
 Tiene más de **2.000 años**, viene de las orillas del **Nilo** y está en pleno centro de **Madrid**. El **Templo de Debod** es un templo egipcio auténtico, piedra a piedra, y su atardecer es uno de los más famosos de la ciudad.
 
 Te cuento su historia y cómo visitarlo (también por dentro) 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Templo de Debod</strong> es <strong>gratis</strong> (interior y exterior). El interior abre de <strong>martes a domingo de 10:00 a 20:00</strong> (última entrada 19:30; en verano, hasta las 19:00) y cierra los lunes; se recomienda <strong>reservar gratis</strong> en madrid.es/debodreservas. El exterior está abierto siempre y se ve iluminado de noche.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Templo de Debod</strong> es <strong>gratis</strong> (interior y exterior). El interior abre de <strong>martes a domingo de 10:00 a 20:00</strong> (última entrada 19:30; en verano, hasta las 19:00) y cierra los lunes; se recomienda <strong>reservar gratis</strong> en madrid.es/debodreservas. El exterior está abierto siempre y se ve iluminado de noche. <strong>Aviso:</strong> del <strong>25 de enero al 22 de febrero de 2027</strong> cierran las salas del piso superior por obras en la cubierta.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Free tour por Madrid. <a class="btn" href="https://www.civitatis.com/es/madrid/free-tour-madrid/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
@@ -89,7 +89,8 @@ Te cuento su historia y cómo visitarlo (también por dentro) 👇
 <div class="guide__tip"><h3>🌅 El exterior</h3><p>Los pórticos, el estanque y la explanada se pueden ver <strong>a cualquier hora</strong> y sin entrada. Es donde todo el mundo va al atardecer.</p></div>
 <div class="guide__tip"><h3>🌙 De noche</h3><p>Con el templo iluminado y reflejado en el estanque, la foto nocturna es casi tan buena como la del atardecer, y con mucha menos gente.</p></div>
 </div>
-<p>Datos consultados en noviembre de 2026 en la web turística oficial de Madrid. Los horarios pueden cambiar: confírmalos antes de ir.</p>
+<p><strong>Obras en 2027:</strong> según el Ayuntamiento de Madrid, del 25 de enero al 22 de febrero permanecen cerradas las salas del piso superior por mantenimiento de la cubierta. Si quieres ver el templo entero por dentro, ve antes o después.</p>
+<p>Datos consultados en diciembre de 2026 en las webs oficiales del Ayuntamiento y de turismo de Madrid. Los horarios pueden cambiar: confírmalos antes de ir.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en el Templo de Debod</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

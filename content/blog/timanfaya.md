@@ -21,8 +21,6 @@ faq:
     a: "Del 1 de septiembre de 1730 al 16 de abril de 1736, casi seis años."
   - q: "¿Cuántos volcanes tiene el parque?"
     a: "Más de 25."
-  - q: "¿Cuánto cuesta entrar a Timanfaya?"
-    a: "La entrada a las Montañas del Fuego incluye la Ruta de los Volcanes y las demostraciones. Consulta el precio actual en la web de los Centros Turísticos de Lanzarote."
   - q: "¿Se puede visitar Timanfaya por libre?"
     a: "La Ruta de los Volcanes solo se hace en el autobús oficial. Para caminar hay rutas guiadas gratuitas del Parque Nacional con reserva."
   - q: "¿Cuánto dura la visita a Timanfaya?"

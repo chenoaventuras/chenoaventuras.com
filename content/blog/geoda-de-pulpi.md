@@ -15,13 +15,11 @@ wide: true
 faqTitulo: "Dudas sobre la Geoda de Pulpí"
 faq:
   - q: "¿Cuánto cuesta la entrada a la Geoda de Pulpí?"
-    a: "22 euros los adultos y 10 euros de 8 a 16 años. Los residentes tienen precio reducido."
+    a: "25 € los adultos y 12 € de 8 a 16 años. La tarifa especial, para familias numerosas, jubilados, carné joven y discapacidad, es de 18 €."
   - q: "¿Cómo se compran las entradas de la Geoda de Pulpí?"
     a: "Online y con antelación, porque el aforo es pequeño."
   - q: "¿Cuánto dura la visita a la Geoda de Pulpí?"
-    a: "Alrededor de 1 hora y media."
-  - q: "¿Se puede entrar dentro de la geoda?"
-    a: "No, se ve asomándose por una abertura para protegerla."
+    a: "2 horas, según la web oficial, y hay que llegar 30 minutos antes."
   - q: "¿Dónde está la Geoda de Pulpí?"
     a: "En la Mina Rica, en Pilar de Jaravía (Pulpí, Almería), cerca de San Juan de los Terreros."
   - q: "¿Cuánto mide la Geoda de Pulpí?"
@@ -51,7 +49,7 @@ comer:
     r: 4.4
     o: 185
     t: "Bar restaurante"
-updated: 2026-12-15
+updated: 2026-12-28
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
@@ -62,7 +60,7 @@ Las plazas vuelan, así que te cuento cómo conseguir entradas 👇
 
 
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada a la <strong>Geoda de Pulpí</strong> cuesta <strong>25 € los adultos</strong>, <strong>12 € de 8 a 16 años</strong> y 18 € la tarifa especial. Hay que <strong>reservar online con antelación</strong> (grupos de 14 personas como máximo; en diciembre quedan pocos pases) y la visita dura unas <strong>2 horas</strong>. Abre de martes a domingo. No se entra en la geoda: se ve asomándose por una abertura. Está en la <strong>Mina Rica</strong>, en Pilar de Jaravía (Pulpí, Almería).</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada a la <strong>Geoda de Pulpí</strong> cuesta <strong>25 € los adultos</strong>, <strong>12 € de 8 a 16 años</strong> y 18 € la tarifa especial. Hay que <strong>reservar online con antelación</strong> (grupos de 14 personas como máximo) y la visita dura unas <strong>2 horas</strong>. Abre de martes a domingo. No se entra en la geoda: se ve asomándose por una abertura. Está en la <strong>Mina Rica</strong>, en Pilar de Jaravía (Pulpí, Almería).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💎</b><span>Cristales gigantes</span></div><div><b>⛏️</b><span>Mina Rica</span></div><div><b>🏛️</b><span>Centro de visitantes</span></div><div><b>🎟️</b><span>Precio</span></div><div><b>🏜️</b><span>Paisaje minero</span></div></div>
@@ -71,7 +69,7 @@ Las plazas vuelan, así que te cuento cómo conseguir entradas 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Mina Rica</strong>, en Pilar de Jaravía (<strong>Pulpí</strong>, Almería), cerca de la costa de San Juan de los Terreros.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita guiada dura <strong>2 horas</strong>, en grupos de 14 personas como máximo, y hay que llegar 30 minutos antes. Se bajan 164 escalones: lleva calzado deportivo o botas.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>25 €</strong> adultos y 12 € de 8 a 16 años (con DNI o libro de familia). <strong>18 €</strong> para familias numerosas, jubilados, discapacidad >33 % y carné joven. Reserva online; abre de martes a domingo, de 9:30 a 13:30 y de 15:30 a 19:30. Según el calendario oficial del 15 de diciembre, del 24 al 31 de diciembre estaba agotado y el 1-3 de enero cerrado.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>25 €</strong> adultos y 12 € de 8 a 16 años (con DNI o libro de familia). <strong>18 €</strong> para familias numerosas, jubilados, discapacidad >33 % y carné joven. Reserva online; abre de martes a domingo, de 9:30 a 13:30 y de 15:30 a 19:30. En vacaciones vuela: a 15 de diciembre de 2026 ya estaban agotados los días del 24 al 31.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un tesoro escondido en una mina</h2></div>

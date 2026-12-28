@@ -13,14 +13,12 @@ tags:
 wide: true
 faqTitulo: "Dudas sobre el Salto del Nervión"
 faq:
-  - q: "¿Cuándo hay agua en el Salto del Nervión?"
-    a: "Solo después de lluvias intensas o con el deshielo, normalmente en invierno y primavera; en verano suele estar seco."
   - q: "¿Dónde está el Salto del Nervión?"
     a: "En el Monumento Natural de Monte Santiago, en el límite entre Burgos y Álava, cerca del puerto de Orduña."
   - q: "¿Cuál es la cascada más alta de España?"
     a: "El Salto del Nervión, con 222 metros de caída, es la más alta de la península ibérica."
   - q: "¿Cuándo lleva agua el Salto del Nervión?"
-    a: "En épocas de lluvia y deshielo, normalmente de otoño a primavera. En verano suele estar seco."
+    a: "Solo después de lluvias intensas o con el deshielo, normalmente de otoño a primavera. En verano suele estar seco."
   - q: "¿Cuánto se tarda en llegar al mirador?"
     a: "Unos 30-40 minutos andando desde el aparcamiento de Monte Santiago, por pista fácil."
   - q: "¿Es gratis?"

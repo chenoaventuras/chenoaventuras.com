@@ -14,11 +14,9 @@ igPermalink: 'https://www.instagram.com/reel/DR7WTgNDCew/'
 faqTitulo: "Dudas sobre las cascadas de Ouzoud"
 faq:
   - q: "¿Cuánto miden las Cascadas de Ouzoud?"
-    a: "Unos 110 metros de caída, repartidos en tres saltos."
+    a: "Unos 110 metros de caída, repartidos en tres saltos. Se la considera la cascada más alta de Marruecos."
   - q: "¿A cuánto están las cascadas de Ouzoud de Marrakech?"
     a: "A poco más de 2 horas en coche, así que se visitan bien en una excursión de un día."
-  - q: "¿Cuánto miden las cascadas de Ouzoud?"
-    a: "Casi 100 metros de caída repartidos en varios saltos: son las cascadas más altas de Marruecos."
   - q: "¿Se puede bañar en las cascadas de Ouzoud?"
     a: "Sí, en las pozas naturales de la base, sobre todo en los meses de calor."
   - q: "¿Cómo llegar a las cascadas de Ouzoud desde Marrakech?"
@@ -31,7 +29,7 @@ actividades:
 guia: /assets/guias/guia-marrakech-chenoaventuras.pdf
 guiaTitulo: 'Guía Marrakech y alrededores en PDF'
 ---
-En pleno Atlas Medio marroquí, a poco más de dos horas de Marrakech, el agua se despeña casi 100 metros entre paredes de roca ocre, creando uno de los paisajes más espectaculares de todo Marruecos. Son las Cascadas de Ouzoud, y si estás por la zona, merecen una excursión de un día entero.
+En pleno Atlas Medio marroquí, a poco más de dos horas de Marrakech, el agua se despeña unos 110 metros entre paredes de roca ocre, creando uno de los paisajes más espectaculares de todo Marruecos. Son las Cascadas de Ouzoud, y si estás por la zona, merecen una excursión de un día entero.
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Cataratas</span></div><div><b>🏊</b><span>Pozas</span></div><div><b>🐒</b><span>Monos</span></div><div><b>🛶</b><span>Barca</span></div><div><b>🇲🇦</b><span>Marruecos</span></div></div>
@@ -40,7 +38,7 @@ Puedes ver el vídeo completo en [este reel de Instagram](https://www.instagram.
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en las Cascadas de Ouzoud</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cascadas-de-ouzoud/cascada.webp" alt="Cascada de Ouzoud cayendo entre rocas rojizas y vegetación" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las cataratas más altas de Marruecos</h3><p>Con una caída de agua de casi 100 metros repartida en varios saltos, Ouzoud está considerada la cascada más alta de Marruecos. El contraste entre el rojo de la roca, el verde de la vegetación que crece alrededor y el blanco de la espuma del agua es lo que convierte a este lugar en una parada obligatoria para cualquiera que visite la región.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cascadas-de-ouzoud/cascada.webp" alt="Cascada de Ouzoud cayendo entre rocas rojizas y vegetación" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las cataratas más altas de Marruecos</h3><p>Con una caída de agua de unos 110 metros repartida en tres saltos, Ouzoud está considerada la cascada más alta de Marruecos. El contraste entre el rojo de la roca, el verde de la vegetación que crece alrededor y el blanco de la espuma del agua es lo que convierte a este lugar en una parada obligatoria para cualquiera que visite la región.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cascadas-de-ouzoud/barcas.webp" alt="Barca de colores acercándose al pie de la cascada de Ouzoud" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Cómo visitar las cascadas</h3><p>Existen varios senderos que permiten bajar hasta la base de las cascadas y verlas desde distintos ángulos, y también es posible contratar pequeñas embarcaciones que se acercan hasta el pie del salto de agua para sentir de cerca la fuerza de la corriente. La mayoría de las excursiones desde Marrakech incluyen tiempo libre tanto para caminar por los miradores superiores como para bajar hasta el agua. <!--actividades--> <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Además de la cascada, los protagonistas son los monos de Berbería: se acercan muchísimo, así que guarda bien la comida. Y súbete a las barcas de colores que te llevan casi debajo del salto.</p></div> <!--enr--></p></div></li>
 </ol>
 

@@ -22,8 +22,6 @@ actividades:
 faqTitulo: "Dudas sobre Los Hervideros y El Golfo"
 updated: 2026-12-15
 faq:
-  - q: "¿Por qué se llama Los Hervideros?"
-    a: "Porque el agua que entra en las cuevas de lava forma espuma y parece que hierve."
   - q: "¿Dónde están Los Hervideros?"
     a: "En la costa suroeste de Lanzarote, entre las Salinas de Janubio y El Golfo, junto a la carretera LZ-703."
   - q: "¿Se puede bajar a la Laguna Verde?"

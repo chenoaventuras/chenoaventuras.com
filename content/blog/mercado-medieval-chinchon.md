@@ -15,8 +15,6 @@ tags:
 igPermalink: 'https://www.instagram.com/reel/DUygejhDDnD/'
 faqTitulo: "Dudas sobre el Mercado Medieval de Chinchón"
 faq:
-  - q: "¿Cuándo es el Mercado Medieval de Chinchón?"
-    a: "Normalmente en febrero, durante un fin de semana, de la mañana a la noche. Las fechas exactas cambian cada año."
   - q: "¿Cuánto cuesta el Mercado Medieval de Chinchón?"
     a: "La entrada es gratis: solo pagas lo que compres de comida o artesanía."
   - q: "¿Qué hay en el Mercado Medieval de Chinchón?"
@@ -24,7 +22,7 @@ faq:
   - q: "¿Cómo llegar a Chinchón desde Madrid?"
     a: "En coche, a unos 45 km al sureste de la capital, con aparcamientos habilitados. También hay transporte público."
   - q: "¿Cuándo es el Mercado Medieval de Chinchón 2027?"
-    a: "Suele celebrarse un fin de semana de febrero; para 2027 se espera a finales de febrero. Confirma las fechas en la web del Ayuntamiento."
+    a: "Un fin de semana de febrero, pero el Ayuntamiento todavía no ha publicado las fechas de 2027. En 2026 fue del 13 al 15 de febrero."
   - q: "¿Desde cuándo se celebra el Mercado Medieval de Chinchón?"
     a: "Desde 2004, cada mes de febrero."
   - q: "¿Dónde aparcar en el Mercado Medieval de Chinchón?"
@@ -66,7 +64,7 @@ Puedes ver cómo es en [este reel de Instagram](https://www.instagram.com/reel/D
 ## Lo básico
 
 - **Cuándo:** cada año en **febrero**, durante un fin de semana. En **2026** fue del **13 al 15 de febrero**.
-- **Próxima edición:** a finales de **febrero de 2027** (fechas aún sin confirmar: consulta la web del Ayuntamiento).
+- **Próxima edición:** en **febrero de 2027**. A 28 de diciembre el Ayuntamiento no ha publicado las fechas, y las agendas de internet se contradicen: unas dicen del 5 al 7 y otras, del 26 al 28. No reserves nada hasta que sea oficial.
 - **Precio:** **gratis**. Solo pagas lo que compres o comas.
 - **Dónde:** en la **Plaza Mayor** y las calles del casco histórico.
 

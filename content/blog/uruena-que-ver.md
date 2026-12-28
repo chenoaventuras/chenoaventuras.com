@@ -19,8 +19,6 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
 actividadesTitulo: 'Actividades en Valladolid'
 faq:
-  - q: "¿Por qué Urueña es Villa del Libro?"
-    a: "Porque desde 2007 fue la primera villa del libro de España, con librerías, museos y exposiciones dedicados a los libros."
   - q: "¿Por qué Urueña es la Villa del Libro?"
     a: "Porque en 2007 se convirtió en la primera Villa del Libro de España, con librerías, talleres y un centro dedicado a la lectura."
   - q: "¿Cuántas librerías hay en Urueña?"

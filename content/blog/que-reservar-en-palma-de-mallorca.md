@@ -17,12 +17,10 @@ faqTitulo: "Dudas sobre reservar en Palma de Mallorca"
 faq:
   - q: "¿Qué hay que reservar antes de ir a Palma?"
     a: "Las cuevas del Drach y la excursión a Sóller y Valldemossa, sobre todo en temporada alta."
-  - q: "¿Cuánto cuestan las cuevas del Drach?"
-    a: "18,50 € online para adultos y 19,50 € en taquilla, según su web oficial."
   - q: "¿Merece la pena el paseo en barco por la bahía?"
     a: "Es un plan tranquilo para ver Palma desde el mar."
   - q: "¿Cuánto cuestan las Cuevas del Drach?"
-    a: "18,50 € online y 19,50 € en taquilla; incluye concierto y barca."
+    a: "18,50 € online para adultos y 19,50 € en taquilla, según su web oficial. Incluye el concierto y el paseo en barca."
   - q: "¿Cuánto cuesta la Cartuja de Valldemossa?"
     a: "12,50 € la entrada general, según su web oficial; la celda de Chopin y George Sand se paga aparte."
 ---

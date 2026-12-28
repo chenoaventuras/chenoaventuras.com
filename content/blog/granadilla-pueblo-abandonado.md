@@ -16,8 +16,6 @@ faq:
     a: "Por la construcción del embalse de Gabriel y Galán: se expropió el pueblo al considerarlo inundable, aunque el agua nunca llegó a cubrirlo."
   - q: "¿Cuándo se fueron los últimos vecinos de Granadilla?"
     a: "Hacia 1964; el municipio se disolvió en 1965."
-  - q: "¿Por qué está abandonado Granadilla?"
-    a: "Fue expropiado hacia 1960 al construirse el embalse de Gabriel y Galán, aunque el agua nunca lo cubrió."
   - q: "¿Se puede visitar Granadilla?"
     a: "Sí, gratis y con horario de visita."
   - q: "¿Vive alguien en Granadilla?"

@@ -21,8 +21,6 @@ faq:
     a: "Según el organismo de turismo local, sí: es el único ejemplo de población medieval fortificada que se conserva en el litoral catalán."
   - q: "¿Qué película rodó Ava Gardner en Tossa?"
     a: "«Pandora y el holandés errante» (1951), rodada en 1950 con James Mason."
-  - q: "¿Dónde está la estatua de Ava Gardner?"
-    a: "En la Vila Vella de Tossa de Mar, inaugurada en 1998."
   - q: "¿La Vila Vella es gratis?"
     a: "Sí, se recorre libremente."
   - q: "¿Qué más ver en Tossa?"
@@ -32,7 +30,7 @@ faq:
   - q: "¿Qué es el Pelegrí de Tossa?"
     a: "Una peregrinación a pie de 40 km que se hace cada 20 de enero desde Tossa de Mar hasta Santa Coloma de Farners, por un voto a San Sebastián de hace más de 500 años."
   - q: "¿Dónde está la estatua de Ava Gardner en Tossa?"
-    a: "En la Vila Vella, en un mirador de la zona amurallada. Se llega andando desde la playa grande."
+    a: "En la Vila Vella, en un mirador de la zona amurallada. Se inauguró en 1998 y se llega andando desde la playa grande."
   - q: "¿Cuánto se tarda en ver la Vila Vella?"
     a: "Entre una y dos horas, subiendo a las torres y al faro y paseando por las callejuelas."
 actividades:

@@ -14,8 +14,6 @@ tags:
 wide: true
 faqTitulo: "Dudas sobre El Rocío y Doñana"
 faq:
-  - q: "¿Cuándo es la romería del Rocío?"
-    a: "En Pentecostés, normalmente en mayo o junio; la salida de la Virgen es de madrugada, el lunes."
   - q: "¿Se puede entrar por libre en el Parque Nacional de Doñana?"
     a: "El interior del Parque Nacional solo se visita con las rutas guiadas autorizadas (en 4x4 desde El Acebuche o combinando barco desde Sanlúcar). Por libre puedes recorrer los senderos de los centros de visitantes y el entorno de El Rocío."
   - q: "¿Cuánto cuesta la visita en 4x4 por Doñana?"
@@ -25,7 +23,7 @@ faq:
   - q: "¿Por qué las calles de El Rocío son de arena?"
     a: "Porque la aldea está pensada para los caballos y las carretas de la romería. Las calles son de arena y las casas tienen barandas para atar los caballos."
   - q: "¿Cuándo es la romería de El Rocío?"
-    a: "En Pentecostés, entre mayo y junio según el año. Llegan cientos de miles de personas de toda España y la aldea se llena por completo."
+    a: "En Pentecostés, entre mayo y junio según el año. La salida de la Virgen es de madrugada, el lunes. Llegan cientos de miles de personas y la aldea se llena por completo."
   - q: "¿Cuál es la mejor época para visitar Doñana?"
     a: "De otoño a primavera, cuando la marisma tiene agua y llegan las aves migratorias. En verano la marisma se seca y hace mucho calor."
   - q: "¿Se puede ver el lince ibérico en Doñana?"

@@ -26,8 +26,6 @@ faq:
     a: "Sí, están dentro de un parque etnográfico con entrada."
   - q: "¿Dónde están las Pirámides de Güímar?"
     a: "En Güímar, en el sureste de Tenerife, a unos 25 km de Santa Cruz."
-  - q: "¿Cómo llegar a las Pirámides de Güímar?"
-    a: "En coche: están en Güímar, en el sureste de Tenerife, a unos 25 km de Santa Cruz."
   - q: "¿Cuánto cuesta entrar a las Pirámides de Güímar?"
     a: "Según la web oficial del parque, la entrada básica cuesta 12,50 €, la completa (exposiciones, jardines y rutas exteriores, para una visita de al menos 2 horas) 18 € y la completa con audioguía 26 €. Una guía indica tarifas más baratas para residentes canarios (8,50 € la estándar), pero no he podido confirmar que siga vigente."
   - q: "¿Qué horario tienen las Pirámides de Güímar?"

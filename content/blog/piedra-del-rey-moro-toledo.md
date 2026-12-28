@@ -21,11 +21,9 @@ faq:
   - q: "¿Cuál es la leyenda de la Piedra del Rey Moro?"
     a: "Cuenta que desde aquí se lanzó al vacío el último rey musulmán de Toledo, antes que rendirse tras perder la ciudad."
   - q: "¿Se puede ir con niños o perros a la Piedra del Rey Moro?"
-    a: "No es lo más recomendable con niños pequeños o perros: el terreno es irregular y tiene algo de desnivel. Y no hay fuentes, lleva agua."
+    a: "Sí, pero con cuidado: el terreno es irregular y tiene algo de desnivel, así que con niños muy pequeños no es lo más recomendable. No hay fuentes: lleva agua."
   - q: "¿Cuál es la mejor hora para ir a la Piedra del Rey Moro?"
     a: "Al atardecer, cuando el sol tiñe de naranja la catedral y el Alcázar."
-  - q: "¿Se puede ir con niños a la Piedra del Rey Moro?"
-    a: "Sí, pero con cuidado: el terreno es irregular y con algo de desnivel."
 actividades:
   - t: "Tour nocturno por el Toledo misterioso"
     u: "https://www.civitatis.com/es/toledo/tour-toledo-misterioso/"
