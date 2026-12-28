@@ -3,6 +3,7 @@ title: 'Carnaval de Las Palmas de Gran Canaria 2027: fechas, galas y qué ver'
 seoTitle: 'Carnaval de Las Palmas 2027: fechas, galas y Entierro de la Sardina'
 seoDescription: 'Carnaval de Las Palmas de Gran Canaria 2027, «La música»: del 22 de enero al 28 de febrero. Gala de la Reina el 8 de febrero, Martes de Carnaval el 9 y Entierro de la Sardina el 28. Qué ver y cómo llegar.'
 date: 2026-12-18T09:00:00.000Z
+updated: 2026-12-28
 lugar: 'Carnaval de Las Palmas de Gran Canaria'
 provincia: 'Las Palmas'
 lat: 28.1425
@@ -55,6 +56,8 @@ faq:
     a: "Sí: en 2027, el 9 de febrero es festivo en Las Palmas de Gran Canaria."
   - q: "¿Cuándo es el Entierro de la Sardina?"
     a: "El domingo 28 de febrero de 2027 a las 19:00, y termina en la playa de Las Canteras."
+  - q: "¿Cuándo actúa Quevedo en el Carnaval de Las Palmas 2027?"
+    a: "El sábado 27 de febrero de 2027, según anunció él mismo el 25 de diciembre. A 28 de diciembre no se habían publicado la hora ni el escenario."
   - q: "¿Dónde se celebra el carnaval?"
     a: "El centro de la fiesta es el parque de Santa Catalina, entre el Puerto y la playa de Las Canteras, donde se monta el gran escenario de los concursos y las galas."
 ---
@@ -88,9 +91,12 @@ En **2027** va del **22 de enero al 28 de febrero** y su tema es **«La música�
 <li><b>Sáb 20 feb</b><span><strong>Gran Cabalgata</strong> (16:00) y noche de carnaval</span></li>
 <li><b>Dom 21 feb</b><span>Carnaval sénior (12:00)</span></li>
 <li><b>Jue 25 feb</b><span>Concurso «Divas por la corona» (21:00)</span></li>
-<li><b>26 y 27 feb</b><span>Noches de carnaval</span></li>
+<li><b>Vie 26 feb</b><span>Noche de carnaval</span></li>
+<li><b>Sáb 27 feb</b><span>Noche de carnaval y actuación de <strong>Quevedo</strong></span></li>
 <li><b>Dom 28 feb</b><span>Carnaval de día y Viudas a la Carrera (13:00) y <strong>Entierro de la Sardina</strong> (19:00)</span></li>
 </ol>
+
+<div class="guide__legend"><h3>🎤 Quevedo en el Carnaval de Las Palmas</h3><p>El propio cantante lo anunció el 25 de diciembre: estará el <strong>sábado 27 de febrero</strong>. El sitio y la hora aún no se han publicado. El lunes 22 canta en el <a href="/blog/carnaval-de-tenerife-2027.html">Carnaval de Tenerife</a>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

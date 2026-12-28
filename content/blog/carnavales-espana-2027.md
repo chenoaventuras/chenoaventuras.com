@@ -109,6 +109,8 @@ Aquí tienes las **fechas del Carnaval 2027** en 45 sitios de España, con busca
 
 <p>🎤 El concurso del Carnaval de Cádiz empieza el 8 de enero: mira el <a href="/blog/final-falla-coac-2027.html">calendario del COAC y la final del Falla 2027</a> (viernes 5 de febrero).</p>
 
+<p>🎤 Novedad: <strong>Quevedo</strong> canta en los dos grandes carnavales canarios, el <strong>lunes 22 de febrero</strong> en <a href="/blog/carnaval-de-tenerife-2027.html">Santa Cruz de Tenerife</a> (gratis) y el <strong>sábado 27</strong> en <a href="/blog/carnaval-de-las-palmas-2027.html">Las Palmas</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Antes de reservar</h2><ul><li><b>Reserva el alojamiento ya</b>: en Cádiz y Santa Cruz los hoteles vuelan meses antes.</li><li><b>Mira la web oficial</b> de cada carnaval en enero: es cuando salen los programas con horarios.</li><li><b>Lleva disfraz</b>, aunque sea sencillo: en todos estos carnavales el que va sin disfraz es el raro.</li><li><b>Duerme fuera si hace falta</b>: San Fernando o El Puerto para Cádiz, La Laguna para Tenerife.</li></ul></div>
 
 <p>🎭 Más fiestas de invierno: <a href="/blog/jarramplas-piornal-2027.html">el Jarramplas de Piornal</a> (19 y 20 de enero) y <a href="/blog/calcotada-valls-2027.html">la Calçotada de Valls</a> (31 de enero).</p>
