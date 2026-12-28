@@ -3,6 +3,7 @@ title: 'Trasmoz: el único pueblo excomulgado y maldito de España'
 seoTitle: 'Trasmoz, el pueblo maldito: brujas, castillo y Bécquer'
 seoDescription: 'Trasmoz (Zaragoza), el pueblo excomulgado y maldito: por qué lo excomulgaron, las brujas, Bécquer, el castillo y qué ver junto al Moncayo.'
 date: 2026-10-11T08:00:00.000Z
+updated: 2026-12-28
 lugar: 'Trasmoz'
 lat: 41.8269
 lng: -1.7236
@@ -19,6 +20,8 @@ faq:
     a: "Según la tradición, sí: la maldición de 1511 nunca se ha levantado y solo el Papa podría hacerlo."
   - q: "¿Qué tiene que ver Bécquer con Trasmoz?"
     a: "Bécquer vivió una temporada en el Monasterio de Veruela y escribió sobre Trasmoz y sus brujas en sus Cartas desde mi celda."
+  - q: "¿Qué horario tiene el castillo de Trasmoz?"
+    a: "En invierno, sábados, domingos y festivos de 11:00 a 14:30, según Turismo de Tarazona y el Moncayo. La entrada ronda los 2 €. Si vas en grupo o entre semana, pregunta antes en el Ayuntamiento."
   - q: "¿Cuándo es la feria de brujería de Trasmoz?"
     a: "Se celebra en julio. Consulta las fechas exactas con el ayuntamiento."
   - q: "¿Pueden los vecinos de Trasmoz ir a misa?"
@@ -46,7 +49,7 @@ Hay pueblos con leyenda y luego está **Trasmoz**. Un pueblecito del Moncayo, co
 
 Brujas, un castillo en ruinas y un poeta que se inspiró en todo ello. Te cuento la historia 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Trasmoz</strong> está en las faldas del Moncayo (Zaragoza), a unos 20 km de Tarazona y una hora de Zaragoza. El pueblo y el castillo se ven en 1-2 horas; suma el Monasterio de Veruela y Tarazona para un día completo. Pasear es gratis; consulta los horarios del castillo con el ayuntamiento, porque no siempre está abierto.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Trasmoz</strong> está en las faldas del Moncayo (Zaragoza), a unos 20 km de Tarazona y una hora de Zaragoza. El pueblo y el castillo se ven en 1-2 horas; suma el Monasterio de Veruela y Tarazona para un día completo. Pasear es gratis; el castillo abre en invierno sábados, domingos y festivos de 11:00 a 14:30.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧙</b><span>Tía Casca</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>⛪</b><span>Excomunión</span></div><div><b>🏔️</b><span>Moncayo</span></div><div><b>📖</b><span>Bécquer</span></div></div>
@@ -55,7 +58,7 @@ Brujas, un castillo en ruinas y un poeta que se inspiró en todo ello. Te cuento
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En las faldas del <strong>Moncayo</strong> (Zaragoza), a unos <strong>20 km de Tarazona</strong> y una hora de Zaragoza.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El pueblo y el castillo en <strong>1-2 horas</strong>. Suma el Monasterio de Veruela y Tarazona para un día completo.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. Consulta horarios del castillo con el ayuntamiento, porque no siempre está abierto.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. El castillo cuesta unos <strong>2 €</strong> y en invierno abre <strong>sábados, domingos y festivos de 11:00 a 14:30</strong>. Entre semana, pregunta antes en el ayuntamiento.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Excomulgado y maldito</h2></div>
@@ -89,4 +92,4 @@ Brujas, un castillo en ruinas y un poeta que se inspiró en todo ello. Te cuento
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta los horarios del castillo y las fechas de la feria con el Ayuntamiento de Trasmoz. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ATrasmoz_-_DSC_8770.JPG" target="_blank" rel="noopener">Juanje 2712</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrasmoz%2C_Zaragoza%2C_Espa%C3%B1a%2C_2016-01-03%2C_DD_21.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AVista_del_Moncayo%2C_Trasmoz%2C_Zaragoza%2C_Espa%C3%B1a%2C_2015.jpg" target="_blank" rel="noopener">Benjamín Núñez González</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMonasterio_de_Veruela%2C_Vera_de_Moncayo%2C_Espa%C3%B1a%2C_2012-09-03%2C_DD_01.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATarazona_2.jpg" target="_blank" rel="noopener">Gargoileh</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Trasmoz_-_Castillo_-_DSC_8776.JPG" target="_blank" rel="noopener">Juanje 2712</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Horario del castillo consultado el 28 de diciembre de 2026 en Turismo de Tarazona y el Moncayo. Confirma los horarios del castillo y las fechas de la feria con el Ayuntamiento de Trasmoz. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ATrasmoz_-_DSC_8770.JPG" target="_blank" rel="noopener">Juanje 2712</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATrasmoz%2C_Zaragoza%2C_Espa%C3%B1a%2C_2016-01-03%2C_DD_21.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AVista_del_Moncayo%2C_Trasmoz%2C_Zaragoza%2C_Espa%C3%B1a%2C_2015.jpg" target="_blank" rel="noopener">Benjamín Núñez González</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMonasterio_de_Veruela%2C_Vera_de_Moncayo%2C_Espa%C3%B1a%2C_2012-09-03%2C_DD_01.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATarazona_2.jpg" target="_blank" rel="noopener">Gargoileh</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Trasmoz_-_Castillo_-_DSC_8776.JPG" target="_blank" rel="noopener">Juanje 2712</a> (CC BY-SA 3.0).</p>

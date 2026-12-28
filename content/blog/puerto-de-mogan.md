@@ -33,7 +33,7 @@ faq:
   - q: "¿Qué ver en Puerto de Mogán?"
     a: "El puerto, los canales y puentes, las calles con casas blancas y buganvillas, las terrazas y el mercadillo de los viernes."
   - q: "¿Cuándo es el mercadillo?"
-    a: "Los viernes. Confirma el horario antes de ir."
+    a: "Los viernes por la mañana, más o menos de 9:00 a 14:00. Ve temprano: aparcar se complica pronto."
   - q: "¿Cómo se llega?"
     a: "En coche por el suroeste de la isla, aparcando en las afueras, o en barco con excursiones desde Puerto Rico."
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf

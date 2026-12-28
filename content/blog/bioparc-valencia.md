@@ -3,6 +3,7 @@ title: 'Bioparc Valencia: precio de las entradas, horario, animales y cómo lleg
 seoTitle: 'Bioparc Valencia: precio, descuentos, horario y cómo llegar'
 seoDescription: 'Bioparc Valencia: precio de las entradas (desde 29,50 €, niños desde 23,50 €), descuentos online y de tarde, horario, la selva ecuatorial y Madagascar, parking (7 €) y cómo llegar en metro.'
 date: 2026-11-23T20:00:00.000Z
+updated: 2026-12-28
 lugar: 'Bioparc Valencia'
 lat: 39.4781
 lng: -0.4071
@@ -28,7 +29,7 @@ faq:
   - q: "¿Hay descuentos en el Bioparc?"
     a: "Sí: familias numerosas o monoparentales, menores de 25 con carné joven o universitario y personas con diversidad funcional pagan desde 25 € (general) y 19,90 € (reducida). Hay un 20 % de descuento en entradas de tarde (BIOTARDEO, online)."
   - q: "¿Qué horario tiene el Bioparc Valencia?"
-    a: "Abre todos los días del año. El horario de apertura y cierre cambia según la temporada y se consulta en el calendario de su web; se puede entrar hasta una hora antes del cierre."
+    a: "Abre todos los días del año a las 10:00, salvo el 25 de diciembre y el 1 de enero, que abre a las 11:00. La hora de cierre cambia según la luz de cada época y está en el calendario de su web; se puede entrar hasta una hora antes. Si sales, no puedes volver a entrar."
   - q: "¿Cuánto cuesta aparcar en el Bioparc?"
     a: "El aparcamiento cuesta como máximo 7 € para la visita (hasta 10 horas), desde las 8:00 hasta una hora después del cierre. Altura máxima, 2,10 m."
   - q: "¿Cómo llegar al Bioparc en transporte público?"
@@ -42,7 +43,7 @@ Gorilas a pocos metros, lémures saltando en una isla de Madagascar y una sabana
 
 Te cuento cuánto cuesta, cómo ahorrar, qué animales ver y cómo llegar 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> General <strong>desde 29,50 €</strong>; de 4 a 12 años y mayores de 65, <strong>desde 23,50 €</strong>. Menores de 4, gratis. <strong>Horario:</strong> Abre <strong>todos los días del año</strong>; el horario cambia según la temporada (consúltalo en su calendario). Último acceso, una hora antes del cierre.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> General <strong>desde 29,50 €</strong>; de 4 a 12 años y mayores de 65, <strong>desde 23,50 €</strong>. Menores de 4, gratis. <strong>Horario:</strong> Abre <strong>todos los días del año</strong> a las <strong>10:00</strong> (a las 11:00 el 25 de diciembre y el 1 de enero); la hora de cierre cambia según la época. Último acceso, una hora antes del cierre.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦍</b><span>Gorilas</span></div><div><b>🦒</b><span>Sabana africana</span></div><div><b>🐒</b><span>Madagascar</span></div><div><b>💸</b><span>Descuentos online</span></div><div><b>🅿️</b><span>Parking 7 €</span></div></div>
@@ -51,7 +52,7 @@ Te cuento cuánto cuesta, cómo ahorrar, qué animales ver y cómo llegar 👇
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>desde 29,50 €</strong>; de 4 a 12 años y mayores de 65, <strong>desde 23,50 €</strong>. Menores de 4, gratis.</p></div>
 <div class="guide__tip"><h3>💸 Ahorra</h3><p><strong>1 € menos</strong> comprando online, <strong>20 %</strong> en entradas de tarde (BIOTARDEO).</p></div>
-<div class="guide__tip"><h3>🕙 Horario</h3><p>Abre <strong>todos los días del año</strong>; el horario cambia según la temporada (consúltalo en su calendario). Último acceso, una hora antes del cierre.</p></div>
+<div class="guide__tip"><h3>🕙 Horario</h3><p>Abre <strong>todos los días del año</strong> a las <strong>10:00</strong> (a las 11:00 el 25 de diciembre y el 1 de enero); la hora de cierre cambia según la época. Último acceso, una hora antes del cierre.</p></div>
 <div class="guide__tip"><h3>🅿️ Parking</h3><p>Máximo <strong>7 €</strong> por la visita, sin reserva. Altura máxima, 2,10 m.</p></div>
 </div>
 

@@ -1,7 +1,8 @@
 ---
 title: 'Qué ver en Sóller: el tren de madera, el puerto y la Serra de Tramuntana'
-seoTitle: 'Qué ver en Sóller: tren de Sóller, tranvía, puerto y rutas'
+seoTitle: 'Tren de Sóller: precio, horario, cierre de invierno y qué ver'
 date: 2026-10-10T08:00:00.000Z
+updated: 2026-12-28
 lugar: 'Sóller'
 lat: 39.7667
 lng: 2.715
@@ -14,6 +15,10 @@ wide: true
 faq:
   - q: "¿Cuánto se tarda en el Tren de Sóller desde Palma?"
     a: "Alrededor de una hora, con una parada en un mirador sobre el valle."
+  - q: "¿Cuándo cierra el Tren de Sóller en invierno?"
+    a: "Este invierno, desde el 23 de noviembre de 2026 hasta el 1 de febrero de 2027, según su web. Mientras tanto puedes ir en el autobús 204 desde Palma o en coche."
+  - q: "¿Cuánto cuesta el Tren de Sóller?"
+    a: "De Palma a Sóller, 23 € la ida y 30 € la ida y vuelta. El combinado de tren y tranvía hasta el Port de Sóller, ida y vuelta, 40 €. El tranvía suelto, 10 € por trayecto."
   - q: "¿Cómo se va del pueblo de Sóller al puerto?"
     a: "En el tranvía histórico que une Sóller con el Port de Sóller, o en coche y autobús por carretera."
   - q: "¿Qué ruta hacer desde Sóller?"
@@ -57,7 +62,7 @@ Un valle lleno de **naranjos** rodeado por las montañas más altas de Mallorca,
 
 Te cuento qué ver, cómo llegar en el tren y qué ruta hacer por la Serra de Tramuntana 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Sóller</strong> está a unos 30 km de Palma, en la Serra de Tramuntana. El <strong>Tren de Sóller</strong> sale de Palma y tarda alrededor de una hora; desde el pueblo, un tranvía histórico baja al puerto. Con un día ves el pueblo y el puerto; si quieres hacer rutas, quédate al menos una noche. Consulta precios y horarios del tren en su web.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Sóller</strong> está a unos 30 km de Palma, en la Serra de Tramuntana. El <strong>Tren de Sóller</strong> sale de Palma, tarda alrededor de una hora y cuesta 30 € ida y vuelta. <strong>Ojo: está cerrado del 23 de noviembre de 2026 al 1 de febrero de 2027.</strong> Desde el pueblo, un tranvía histórico baja al puerto. Con un día ves el pueblo y el puerto; si quieres hacer rutas, quédate al menos una noche. Consulta precios y horarios del tren en su web.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚂</b><span>Tren de madera</span></div><div><b>🚋</b><span>Tranvía</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🍊</b><span>Valle de los naranjos</span></div><div><b>⛪</b><span>Sant Bartomeu</span></div></div>
@@ -65,7 +70,7 @@ Te cuento qué ver, cómo llegar en el tren y qué ruta hacer por la Serra de Tr
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Sóller</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa norte de <strong>Mallorca</strong>, a unos 30 km de Palma, en plena <strong>Serra de Tramuntana</strong>.</p></div>
-<div class="guide__tip"><h3>🚂 El tren</h3><p>El <strong>Tren de Sóller</strong> sale de Palma y tarda alrededor de <strong>una hora</strong>. Desde Sóller, un <strong>tranvía</strong> histórico baja hasta el puerto. Consulta precios y horarios en su web: cambian según la temporada.</p></div>
+<div class="guide__tip"><h3>🚂 El tren</h3><p>El <strong>Tren de Sóller</strong> sale de Palma y tarda alrededor de <strong>una hora</strong>. Desde Sóller, un <strong>tranvía</strong> histórico baja hasta el puerto. <strong>Cerrado hasta el 1 de febrero de 2027.</strong></p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un día da para el pueblo y el puerto. Si quieres hacer rutas por la sierra, quédate al menos una noche.</p></div>
 </div>
 
@@ -86,6 +91,12 @@ Te cuento qué ver, cómo llegar en el tren y qué ruta hacer por la Serra de Tr
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Fiestas de Sóller</h2></div>
 <div class="guide__legend"><h3>⚔️ Es Firó</h3><p>El <strong>lunes después del segundo domingo de mayo</strong>, Sóller recuerda cómo sus vecinos rechazaron el ataque de unos <strong>corsarios</strong> en 1561. Es una batalla de <strong>moros y cristianos</strong> muy viva: desembarco de los «moros» en el puerto, combates por las calles y la plaza, y una gran batalla en la playa. Cientos de vecinos participan disfrazados, con trabucos de pólvora.</p></div><p><strong>Mi consejo:</strong> Si vas a Es Firó, ponte ropa que se pueda manchar y deja el móvil a buen recaudo: hay mucha pólvora y empujones.</p>
 
+<div class="guide__head"><span class="eyebrow">Tren y tranvía</span><h2>Tren de Sóller: cierre de invierno, precios y horario</h2></div>
+<div class="guide__legend"><h3>🚧 Cerrado hasta el 1 de febrero</h3><p>La web oficial anuncia el cierre anual del tren <strong>desde el 23 de noviembre de 2026 hasta el 1 de febrero de 2027</strong>. Si viajas en esas fechas, ve en el <strong>autobús 204</strong> desde Palma o en coche por el túnel. Para el tranvía al puerto, comprueba antes si circula: las fuentes no coinciden.</p></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Trayecto</th><th>Ida</th><th>Ida y vuelta</th></tr></thead><tbody><tr><td>Palma – Sóller (tren)</td><td>23 €</td><td>30 €</td></tr><tr><td>Palma – Bunyola (tren)</td><td>11 €</td><td>19 €</td></tr><tr><td>Sóller – Port de Sóller (tranvía)</td><td>10 €</td><td>Dos billetes de 10 €</td></tr><tr><td>Palma – Port de Sóller (tren + tranvía)</td><td>—</td><td>40 €</td></tr></tbody></table></div>
+<p>En noviembre, antes del cierre, los trenes salían de <strong>Palma a las 10:30, 12:50, 15:10 y 18:00</strong>, y de <strong>Sóller a las 9:00, 11:40, 14:00 y 17:00</strong>. En temporada alta el horario cambia. El <strong>tranvía</strong> sale cada hora: de Sóller a las horas en punto (de 8:00 a 19:00) y del puerto a las y media (de 8:30 a 19:30).</p>
+<p><strong>¿Qué billete compensa?</strong> Si vas a bajar al puerto, el combinado de 40 €: por separado, tren y tranvía suman 50 €.</p>
+
 <!--actividades-->
 
 <!--cerca-->
@@ -93,7 +104,7 @@ Te cuento qué ver, cómo llegar en el tren y qué ruta hacer por la Serra de Tr
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/valldemossa-que-ver.html">Valldemossa</a>:</strong> la Cartuja de Chopin (a unos 30 minutos en coche).</li><li><strong><a href="/blog/sa-calobra.html">Sa Calobra</a>:</strong> el Torrent de Pareis (a unos 30 minutos en coche).</li><li><strong><a href="/blog/palma-de-mallorca-que-ver.html">Palma de Mallorca</a>:</strong> catedral y Almudaina (a menos de una hora en coche).</li><li><strong><a href="/blog/hotel-formentor.html">Platja de Formentor</a>:</strong> el cabo de Formentor (a poco más de una hora en coche).</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Sóller</h2></div>
-<div class="guide__howto"><p><strong>En tren:</strong> desde la estación del Tren de Sóller en Palma, junto a la plaza de España. Es la opción más bonita.</p><p><strong>En coche o autobús:</strong> por el túnel de Sóller se llega en unos 30 minutos desde Palma. También hay autobuses regulares. En verano aparcar en el centro es complicado.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Sóller+Mallorca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://trendesoller.com/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg> Tren de Sóller</a></div></div>
+<div class="guide__howto"><p><strong>En tren:</strong> desde la estación del Tren de Sóller en Palma, junto a la plaza de España. Es la opción más bonita, pero no circula del 23 de noviembre de 2026 al 1 de febrero de 2027.</p><p><strong>En coche o autobús:</strong> por el túnel de Sóller se llega en unos 30 minutos desde Palma. También hay autobuses regulares. En verano aparcar en el centro es complicado.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Sóller+Mallorca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://trendesoller.com/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg> Tren de Sóller</a></div></div>
 
 <p>👉 En el otro lado de la isla están las <a href="/blog/cuevas-del-drach.html">Cuevas del Drach</a>.</p>
 
@@ -103,4 +114,4 @@ Te cuento qué ver, cómo llegar en el tren y qué ruta hacer por la Serra de Tr
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los horarios y precios del tren y el tranvía cambian según la temporada: consúltalos en la web oficial. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AS%C3%B3ller_Monumental.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AS%C3%B3ller_Tren_de_S%C3%B3ller-4334.jpg" target="_blank" rel="noopener">Isiwal</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AFerrocarril_de_S%C3%B3ller_%28Roter_Blitz%29.jpg" target="_blank" rel="noopener">Otto Domes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AView_from_Pla%C3%A7a_de_Santa_Catarina_in_Port_de_S%C3%B3ller_08.jpg" target="_blank" rel="noopener">Kritzolina</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AS%C3%B3ller._Ajuntament._Vista_%282%29.jpg" target="_blank" rel="noopener">Joan Gené</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:View_of_S%C3%B3ller_from_Ma-10_02.jpg" target="_blank" rel="noopener">Kritzolina</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Precios, horarios y cierre del tren consultados el 28 de diciembre de 2026 en la web oficial del Tren de Sóller. Cambian según la temporada: compruébalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AS%C3%B3ller_Monumental.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AS%C3%B3ller_Tren_de_S%C3%B3ller-4334.jpg" target="_blank" rel="noopener">Isiwal</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AFerrocarril_de_S%C3%B3ller_%28Roter_Blitz%29.jpg" target="_blank" rel="noopener">Otto Domes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AView_from_Pla%C3%A7a_de_Santa_Catarina_in_Port_de_S%C3%B3ller_08.jpg" target="_blank" rel="noopener">Kritzolina</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AS%C3%B3ller._Ajuntament._Vista_%282%29.jpg" target="_blank" rel="noopener">Joan Gené</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:View_of_S%C3%B3ller_from_Ma-10_02.jpg" target="_blank" rel="noopener">Kritzolina</a> (CC BY-SA 4.0).</p>

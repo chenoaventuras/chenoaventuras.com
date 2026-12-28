@@ -23,7 +23,7 @@ faq:
   - q: "¿Es la Serra de Tramuntana Patrimonio de la Humanidad?"
     a: "Sí, desde 2011, como paisaje cultural."
   - q: "¿Hace falta coche en Mallorca?"
-    a: "Para la Tramuntana y las calas, sí. Palma se recorre a pie y hay tren a Sóller."
+    a: "Para la Tramuntana y las calas, sí. Palma se recorre a pie y hay tren a Sóller (este invierno, cerrado del 23 de noviembre de 2026 al 1 de febrero de 2027)."
 actividades:
   - t: "Free tour por Palma de Mallorca"
     u: "https://www.civitatis.com/es/palma-mallorca/free-tour-palma-mallorca/"
@@ -104,7 +104,7 @@ La **Serra de Tramuntana** es Patrimonio de la Humanidad. Te dejo mis imprescind
 
 <p>🔥 El martes 19 de enero de 2027 es la <a href="/blog/sant-sebastia-palma-2027.html">Revetla de Sant Sebastià en Palma</a>: conciertos gratis en cinco plazas, hogueras y torrada en la calle.</p>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Mallorca en 4 días</h2><ul><li><b>Día 1 · Palma</b>: Catedral, casco antiguo, Castillo de Bellver al atardecer.</li><li><b>Día 2 · Tramuntana</b>: Valldemossa, Deià y Sóller (en coche o con el tren de madera desde Palma).</li><li><b>Día 3 · Norte</b>: Sa Calobra por la mañana y el Cap de Formentor por la tarde (consulta el horario del bus lanzadera en verano).</li><li><b>Día 4 · Sureste</b>: Cuevas del Drach, Caló des Moro temprano y Es Trenc para terminar.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Mallorca en 4 días</h2><ul><li><b>Día 1 · Palma</b>: Catedral, casco antiguo, Castillo de Bellver al atardecer.</li><li><b>Día 2 · Tramuntana</b>: Valldemossa, Deià y Sóller (en coche o con el tren de madera desde Palma, cerrado del 23 de noviembre de 2026 al 1 de febrero de 2027).</li><li><b>Día 3 · Norte</b>: Sa Calobra por la mañana y el Cap de Formentor por la tarde (consulta el horario del bus lanzadera en verano).</li><li><b>Día 4 · Sureste</b>: Cuevas del Drach, Caló des Moro temprano y Es Trenc para terminar.</li></ul></div>
 
 <p>🎻 <strong>En el este de la isla:</strong> las <a href="/blog/cuevas-del-drach.html">Cuevas del Drach</a>, con precios, pases y el concierto del lago.</p>
 

@@ -3,6 +3,7 @@ title: 'Llívia: el pueblo español rodeado por Francia'
 seoTitle: 'Llívia: el enclave español en Francia y su farmacia medieval'
 seoDescription: 'Llívia, el pueblo español rodeado por Francia: por qué se quedó en España, qué ver y qué hacer, la farmacia más antigua y cómo llegar al enclave.'
 date: 2026-10-10T09:00:00.000Z
+updated: 2026-12-28
 lugar: 'Llívia'
 lat: 42.4639
 lng: 1.9791
@@ -29,6 +30,10 @@ faq:
     a: "Sí, unos kilómetros de carretera francesa separan Llívia de Puigcerdà."
   - q: "¿Qué es la farmacia de Llívia?"
     a: "La farmacia Esteve, una de las más antiguas de Europa, que se conserva en el Museo Municipal."
+  - q: "¿Qué horario tiene el Museo de Llívia?"
+    a: "De miércoles a viernes, de 9:30 a 14:00 y de 15:30 a 18:30; los sábados, de 10:00 a 14:00 y de 15:30 a 19:00; domingos, de 9:30 a 14:30. Cierra lunes y martes, salvo en agosto, y el 1 y 6 de enero."
+  - q: "¿Cuánto cuesta ver la farmacia de Llívia?"
+    a: "La entrada al museo cuesta 4 €; de 13 a 30 años y mayores de 65, 3 €; de 6 a 12 años, 1 €."
   - q: "¿Hay control de frontera?"
     a: "No, se cruza libremente."
   - q: "¿Cómo llegar a Llívia?"
@@ -61,7 +66,7 @@ Para llegar a **Llívia** desde España tienes que **pasar por Francia**. Este p
 
 Te cuento cómo pasó, qué es la carretera «neutral» y la farmacia medieval que guarda su museo 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Cerdanya</strong>, a unos 6 km de Puigcerdà, rodeada por el departamento francés de los Pirineos Orientales. <strong>Precio:</strong> El pueblo es <strong>gratis</strong>. El Museo Municipal, con la farmacia, tiene entrada barata.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Cerdanya</strong>, a unos 6 km de Puigcerdà, rodeada por el departamento francés de los Pirineos Orientales. <strong>Precio:</strong> El pueblo es <strong>gratis</strong>. El Museo Municipal, con la farmacia, cuesta 4 € y cierra lunes y martes.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗺️</b><span>Rodeado por Francia</span></div><div><b>💊</b><span>Farmacia antigua</span></div><div><b>🛣️</b><span>Carretera neutral</span></div><div><b>🏛️</b><span>Museo Municipal</span></div><div><b>🏘️</b><span>Pueblo</span></div></div>
@@ -70,7 +75,7 @@ Te cuento cómo pasó, qué es la carretera «neutral» y la farmacia medieval q
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Cerdanya</strong>, a unos 6 km de Puigcerdà, rodeada por el departamento francés de los Pirineos Orientales.</p></div>
 <div class="guide__tip"><h3>🛂 Frontera</h3><p>No hay controles: se cruza libremente por la carretera que une Puigcerdà con Llívia.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El pueblo es <strong>gratis</strong>. El Museo Municipal, con la farmacia, tiene entrada barata.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>El pueblo es <strong>gratis</strong>. El Museo Municipal, con la farmacia, cuesta <strong>4 €</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Por qué Llívia es española</h2></div>
@@ -91,6 +96,10 @@ Te cuento cómo pasó, qué es la carretera «neutral» y la farmacia medieval q
 <!--cerca-->
 <div class="guide__head"><span class="eyebrow">Qué ver cerca</span><h2>Para completar la escapada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/os-de-civis.html">Os de Civís</a>:</strong> el pueblo al que solo se llega por Andorra (a poco más de una hora en coche).</li><li><strong>Puigcerdà:</strong> a 10 minutos, con lago y casco antiguo.</li><li><strong>Parque Natural Cadí-Moixeró:</strong> rutas y miradores en los Pirineos.</li></ul>
+
+<div class="guide__head"><span class="eyebrow">Museo y farmacia</span><h2>Horario y precio del Museo de Llívia</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Mañana</th><th>Tarde</th></tr></thead><tbody><tr><td>Lunes y martes</td><td>Cerrado</td><td>Cerrado</td></tr><tr><td>Miércoles a viernes</td><td>9:30 – 14:00</td><td>15:30 – 18:30</td></tr><tr><td>Sábado</td><td>10:00 – 14:00</td><td>15:30 – 19:00</td></tr><tr><td>Domingo</td><td>9:30 – 14:30</td><td>Cerrado</td></tr></tbody></table></div>
+<p>En <strong>agosto</strong> abre todos los días de 10:00 a 14:00 y de 15:30 a 19:00. Cierra el 1 y 6 de enero y el 8, 24, 25 y 26 de diciembre, entre otros festivos. <strong>Entrada:</strong> 4 € adultos, 3 € de 13 a 30 años y mayores de 65, y 1 € de 6 a 12 años.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Llívia</h2></div>
 <div class="guide__howto"><p>Desde <strong>Puigcerdà</strong> son unos 10 minutos en coche por la carretera que cruza Francia.</p><p>Desde Barcelona, unas 2 horas por el túnel del Cadí.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Ll%C3%ADvia%2C%20Girona" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
