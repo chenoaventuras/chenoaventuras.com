@@ -124,6 +124,8 @@ Casi la mitad de la isla es **Reserva de la Biosfera**. Te dejo mis 17 imprescin
 
 <!--faq-->
 
+<p>🎭 En marzo, el sur de la isla se disfraza: mira el <a href="/blog/carnaval-de-maspalomas-2027.html">Carnaval de Maspalomas 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/la-gomera-que-ver.html">La Gomera</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>

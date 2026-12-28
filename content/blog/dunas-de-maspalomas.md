@@ -102,6 +102,8 @@ Se recorren andando, gratis, y al atardecer son espectaculares. Te cuento cómo 
 
 <!--faq-->
 
+<p>🎭 Si vienes en marzo, del 2 al 14 de marzo de 2027 se celebra aquí mismo el <a href="/blog/carnaval-de-maspalomas-2027.html">Carnaval de Maspalomas</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3A13_Charca_de_Maspalomas_i_dunes.jpg" target="_blank" rel="noopener">Enric</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:GC_Dunas_de_Maspalomas_R09.jpg" target="_blank" rel="noopener">Marc Ryckaert (MJJR)</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:GC_Faro_de_Maspalomas_R05.jpg" target="_blank" rel="noopener">Marc Ryckaert (MJJR)</a> (CC BY 3.0).</p>
