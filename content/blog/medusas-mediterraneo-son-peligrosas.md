@@ -37,6 +37,8 @@ La gran mayoría, no. La medusa que más nos encontramos en nuestras costas es l
 
 Lo que sí existe, aunque mucho menos habitual, son especies bastante más urticantes, como la carabela portuguesa. No es técnicamente una medusa (es una colonia de organismos), pero se le parece y su veneno es mucho más potente. Por suerte, en el Mediterráneo aparece de forma puntual, sobre todo cuando corrientes atlánticas la arrastran hacia el estrecho. Si alguna vez ves algo azulado con forma de bolsa flotando en la superficie con un flotador tipo "cresta", mejor no te acerques.
 
+Y en el otro extremo está la <a href="/blog/medusa-huevo-frito.html">medusa huevo frito</a>, grande, amarilla y casi inofensiva: en su página te enseño, con fotos, cómo distinguir la que pica de la que no.
+
 Así que la respuesta corta es: la inmensa mayoría de las medusas que te vas a encontrar nadando por aquí son molestas, no peligrosas. Y encima, si vas con cuidado y sabes identificarlas, el riesgo baja todavía más.
 
 ## ¿Qué hacer si te pica una medusa?
