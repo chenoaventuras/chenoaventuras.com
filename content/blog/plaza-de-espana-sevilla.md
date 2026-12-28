@@ -30,6 +30,10 @@ faq:
     a: "La llegada de Anakin y Padmé a Naboo, cuando pasean por la plaza del palacio de Theed. Se rodó en septiembre de 2000."
   - q: "¿Dónde se ha rodado Star Wars en España además de Sevilla?"
     a: "En el sur de Fuerteventura (Han Solo) y, para la temporada 2 de Andor, en la Ciudad de las Artes de Valencia, el castillo de Xàtiva y Montserrat."
+  - q: "¿Se rodó Juego de Tronos en la Plaza de España de Sevilla?"
+    a: "No. En Sevilla se rodó en el Real Alcázar, que hizo de Jardines del Agua de Dorne en la quinta temporada."
+  - q: "¿Qué películas se han rodado en la Plaza de España?"
+    a: "Entre otras, Lawrence de Arabia (1962), El viento y el león (1975), Star Wars: Episodio II (2002) y El dictador (2012)."
   - q: "¿Cuántos bancos de provincias tiene?"
     a: "Hay un banco de azulejos dedicado a cada provincia española de la época, con su escudo, su mapa y una escena histórica."
   - q: "¿Quién construyó la Plaza de España?"
@@ -96,7 +100,9 @@ Te cuento sus curiosidades, qué no te puedes perder y lo que tienes que saber a
 <div class="guide__tip"><h3>💻 Qué es digital</h3><p>Las <strong>cúpulas</strong> sobre las torres y los edificios del fondo. Por eso en pantalla parece una ciudad entera.</p></div>
 </div>
 <div class="guide__legend"><h3>📸 Cómo hacer la misma foto</h3><p>Cruza uno de los puentes, ponte junto a la <strong>fuente central</strong> y mira hacia el semicírculo: es el plano general. Para el paseo de Anakin y Padmé, entra en la <strong>galería</strong> y busca la fila de columnas. Ve a primera hora, porque a media mañana llegan los grupos.</p></div>
-<p>No fue el único rodaje: ya había salido en <strong>«Lawrence de Arabia»</strong>, como cuartel británico en El Cairo. Y Star Wars ha vuelto a España varias veces: aquí tienes <a href="/blog/star-wars-en-espana.html">los cinco lugares de Star Wars en España</a>.</p>
+<div class="guide__head"><span class="eyebrow">Más cine</span><h2>Otras películas rodadas en la Plaza de España</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Película</th><th>Qué es aquí la plaza</th></tr></thead><tbody><tr><td><b>Lawrence de Arabia</b><br><small>1962</small></td><td>El cuartel general británico en El Cairo</td></tr><tr><td><b>El viento y el león</b><br><small>1975, con Sean Connery</small></td><td>Un lugar de Marruecos por donde desfilan las tropas</td></tr><tr><td><b>Star Wars: Episodio II</b><br><small>2002</small></td><td>El palacio de Naboo</td></tr><tr><td><b>El dictador</b><br><small>2012, con Sacha Baron Cohen</small></td><td>La mansión del dictador, retocada por ordenador</td></tr></tbody></table></div>
+<p><strong>¿Y Juego de Tronos?</strong> No se rodó aquí. Los jardines de Dorne son los del <a href="/blog/real-alcazar-sevilla.html">Real Alcázar de Sevilla</a>, a unos 15-20 minutos andando. Y si lo tuyo es la galaxia, aquí tienes <a href="/blog/star-wars-en-espana.html">los cinco lugares de Star Wars en España</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>Construida para una exposición</h2></div>
 <p>La plaza la diseñó el arquitecto sevillano <strong>Aníbal González</strong> para la <strong>Exposición Iberoamericana de 1929</strong>. Su forma de semicírculo es simbólica: representa a España «abrazando» a sus antiguos territorios de América, hacia donde mira, en dirección al río Guadalquivir.</p>

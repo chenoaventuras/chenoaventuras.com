@@ -37,15 +37,19 @@ faq:
   - q: "¿Cuánto tiempo se necesita para ver Orbaneja?"
     a: "Con un par de horas recorres el pueblo y la cascada. Si haces la senda hasta las rocas, cuenta medio día."
   - q: "¿Hay que pagar para ver la cascada?"
-    a: "No, el pueblo y la cascada se visitan gratis."
+    a: "No, el pueblo y la cascada se visitan gratis. Solo se paga por entrar en la Cueva del Agua: entre 2 y 5 €, según la fuente."
+  - q: "¿Se puede visitar la Cueva del Agua de Orbaneja?"
+    a: "Sí, en temporada. En julio y agosto abre a diario; en primavera y otoño, sobre todo fines de semana y festivos. De noviembre a Semana Santa suele estar cerrada. Confirma el horario antes de ir."
+  - q: "¿Orbaneja del Castillo tiene castillo?"
+    a: "Hoy no. Queda el nombre: la «muralla» que se ve sobre el pueblo es natural, de roca caliza."
   - q: "¿Cómo llegar a Orbaneja del Castillo?"
-    a: "En coche por la N-623 (Burgos-Santander): en Escalada, hacia el km 60,5, tomas la BU-643 y en 5-6 km llegas al pueblo. Desde Burgos se tarda algo más de una hora; desde Santander, hora y media; desde Madrid, unas 3 horas y cuarto."
+    a: "En coche por la N-623 (Burgos-Santander): en Escalada, hacia el km 60,5, tomas la BU-643 y en 5-6 km llegas al pueblo. Son 67 km y una hora desde Burgos, 99 km y hora y tres cuartos desde Santander, y 310 km y unas 3 horas y 45 minutos desde Madrid."
   - q: "¿Dónde aparcar en Orbaneja del Castillo?"
     a: "En los aparcamientos de la entrada del pueblo, junto a la carretera. El casco antiguo no es para coches. Los fines de semana de primavera y otoño se llenan pronto."
   - q: "¿Merece la pena ir a Orbaneja en invierno?"
     a: "Sí: tras las lluvias y el deshielo la cascada lleva mucha agua y hay menos gente. Eso sí, la N-623 cruza el Páramo de Masa, a más de 1.000 metros, y puede tener nieve o hielo."
   - q: "¿A cuánto está Orbaneja del Castillo de Burgos?"
-    a: "A algo más de una hora en coche. Está en el norte de la provincia, casi en el límite con Cantabria."
+    a: "A 67 km, alrededor de una hora en coche. Está en el norte de la provincia, casi en el límite con Cantabria."
 comer:
   - n: "Bar Mesón Valdelateja"
     r: 4.3
@@ -63,7 +67,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
-updated: 2026-12-15
+updated: 2026-12-28
 ---
 Un pueblo de piedra encajado bajo unas peñas gigantes, en pleno cañón del Ebro… y una **cascada que nace en una cueva y baja atravesando el pueblo** hasta el río. **Orbaneja del Castillo** parece sacado de un cuento, y es uno de los pueblos más fotografiados de Burgos.
 
@@ -103,23 +107,20 @@ Te cuento qué ver, cuándo ir para pillar la cascada en su mejor momento y cóm
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/orbaneja-del-castillo/canon.webp" alt="Cañón del Ebro junto a Orbaneja del Castillo" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El cañón del Ebro</h3><p>Desde los miradores ves cómo el Ebro serpentea encajonado entre paredes de roca.</p></div></li>
 </ol>
 
+<div class="guide__head"><span class="eyebrow">Por dentro</span><h2>La Cueva del Agua: ¿se puede entrar?</h2></div>
+<p><strong>Sí, pero no todo el año.</strong> Es la cueva de la que sale la cascada, en el centro del pueblo. La visita es corta, de 10 a 20 minutos, por libre y con el camino iluminado.</p>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Época</th><th>¿Abre?</th></tr></thead><tbody><tr><td><b>Julio y agosto</b></td><td>Todos los días. En 2026: de lunes a jueves, 10:30-14:10 y 16:30-19:10; viernes, fines de semana y festivos, 10:00-19:40</td></tr><tr><td><b>Primavera y otoño</b></td><td>Normalmente, solo fines de semana y festivos</td></tr><tr><td><b>De noviembre a Semana Santa</b></td><td>Suele estar cerrada. La boca de la cueva y la cascada se ven igual desde fuera</td></tr></tbody></table></div>
+<p>El precio cambia según la fuente: <strong>entre 2 y 5 € por persona</strong>. Lleva efectivo, algo de abrigo y calzado que no resbale. Si baja mucha agua, la cierran.</p>
+<div class="guide__tips guide__tips--2"><div class="guide__tip"><h3>🐫 El beso de los camellos</h3><p>Mira a lo alto de las peñas: hay una roca que parece <strong>dos camellos besándose</strong>. En el pueblo la llaman la <strong>Ventana Cerrada</strong>. Hay quien ve el mapa de África en el hueco.</p></div><div class="guide__tip"><h3>⚙️ Los cinco molinos</h3><p>La cascada más fotografiada de Burgos fue antes una herramienta: su agua movía <strong>cinco molinos de harina</strong>.</p></div></div>
+
 <!--cerca-->
 <div class="guide__head"><span class="eyebrow">Qué ver cerca</span><h2>Para completar la escapada</h2></div>
-<ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/merindades-burgos-que-ver.html">Merindades de Burgos</a>:</strong> Puentedey, la Yecla y Frías (a poco más de una hora en coche).</li><li><strong><a href="/blog/aguilar-de-campoo-que-ver.html">Aguilar de Campoo</a>:</strong> la Colegiata y el monasterio (a poco más de una hora en coche).</li><li><strong>Cañón del Ebro:</strong> una ruta panorámica por los miradores del Ebro, a unos 20 minutos.</li></ul>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/merindades-burgos-que-ver.html">Merindades de Burgos</a>:</strong> Puentedey, Ojo Guareña y Frías (a poco más de una hora en coche).</li><li><strong><a href="/blog/aguilar-de-campoo-que-ver.html">Aguilar de Campoo</a>:</strong> la Colegiata y el monasterio (a una hora en coche).</li><li><strong>Pozo Azul (Covanera):</strong> un manantial de agua azul al que llegas con un paseo corto. Está a una media hora en coche.</li><li><strong>Cañón del Ebro:</strong> una ruta panorámica por los miradores del Ebro, a unos 20 minutos.</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Orbaneja del Castillo</h2></div>
-<div class="guide__howto"><ul class="guide__prices">
-<li><span>Desde <strong>Aguilar de Campoo</strong></span><b>unos 47 km</b></li>
-<li><span>Desde <strong>Burgos</strong></span><b>unos 64 km · algo más de 1 h</b></li>
-<li><span>Desde <strong>Reinosa</strong></span><b>unos 64 km</b></li>
-<li><span>Desde <strong>Santander</strong></span><b>unos 112 km · 1 h 30 min</b></li>
-<li><span>Desde <strong>Vitoria</strong></span><b>unos 140 km</b></li>
-<li><span>Desde <strong>Bilbao</strong></span><b>unos 150 km</b></li>
-<li><span>Desde <strong>Logroño</strong></span><b>unos 157 km</b></li>
-<li><span>Desde <strong>Valladolid</strong></span><b>unos 190 km</b></li>
-<li><span>Desde <strong>Madrid</strong></span><b>unos 305 km · 3 h 15 min</b></li>
-</ul><p>Orbaneja está en el norte de Burgos, junto a la carretera <strong>N-623</strong> (Burgos-Santander). La clave es el cruce de <strong>Escalada</strong>: allí sales de la N-623 y tomas la <strong>BU-643</strong>, que en unos 5-6 km te deja en la entrada del pueblo, con la cascada a la vista.</p>
-<p><strong>Desde Burgos:</strong> coge la <strong>N-623</strong> en dirección a Santander, cruza el Páramo de Masa y baja hasta <strong>Escalada</strong> (hacia el km 60,5). Allí desvíate por la <strong>BU-643</strong> hacia Orbaneja.</p><p><strong>Desde Santander:</strong> por la misma N-623 en dirección a Burgos hasta Escalada.</p><p><strong>Desde Madrid:</strong> por la <strong>A-1</strong> hasta Burgos y allí la N-623 hacia Santander.</p><p><strong>En autobús:</strong> hay autobuses de línea entre Burgos y Santander que pasan por la zona, pero con muy pocas frecuencias. Para moverte por el cañón y los pueblos de alrededor, lo práctico es el <strong>coche</strong>.</p><p><strong>Dónde aparcar:</strong> el casco antiguo no es para coches (calles estrechas y empinadas). Hay <strong>aparcamientos a la entrada del pueblo</strong>, junto a la carretera, a pocos minutos a pie de la cascada. Los fines de semana de primavera y otoño se llenan: mejor llegar antes de las 11.</p><p><strong>En invierno:</strong> la N-623 sube al <strong>Páramo de Masa</strong>, a más de 1.000 metros, y puede tener nieve o hielo. Mira el estado de la carretera antes de salir y lleva cadenas si hay aviso.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Orbaneja+del+Castillo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>En coche</th></tr></thead><tbody><tr><td><b>Burgos</b></td><td>67 km</td><td>1 h</td></tr><tr><td><b>Reinosa</b></td><td>55 km</td><td>1 h</td></tr><tr><td><b>Aguilar de Campoo</b></td><td>52 km</td><td>1 h</td></tr><tr><td><b>Santander</b></td><td>99 km</td><td>1 h 45 min</td></tr><tr><td><b>Bilbao</b></td><td>131 km</td><td>2 h 20 min</td></tr><tr><td><b>Vitoria</b></td><td>143 km</td><td>2 h 10 min</td></tr><tr><td><b>Valladolid</b></td><td>193 km</td><td>2 h 30 min</td></tr><tr><td><b>Madrid</b></td><td>310 km</td><td>3 h 45 min</td></tr></tbody></table></div>
+<div class="guide__howto"><p>Orbaneja está en el norte de Burgos, junto a la carretera <strong>N-623</strong> (Burgos-Santander). La clave es el cruce de <strong>Escalada</strong>: allí sales de la N-623 y tomas la <strong>BU-643</strong>, que en unos 5-6 km te deja en la entrada del pueblo, con la cascada a la vista.</p>
+<p><strong>Desde Burgos:</strong> coge la <strong>N-623</strong> en dirección a Santander, cruza el Páramo de Masa y baja hasta <strong>Escalada</strong> (hacia el km 60,5). Allí desvíate por la <strong>BU-643</strong> hacia Orbaneja.</p><p><strong>Desde Santander:</strong> por la misma N-623 en dirección a Burgos hasta Escalada.</p><p><strong>Desde Madrid:</strong> por la <strong>A-1</strong> hasta Burgos y allí la N-623 hacia Santander.</p><p><strong>En autobús:</strong> hay autobuses de línea entre Burgos y Santander que pasan por la zona, pero con muy pocas frecuencias. Para moverte por el cañón y los pueblos de alrededor, lo práctico es el <strong>coche</strong>.</p><p><strong>Dónde aparcar:</strong> el casco antiguo no es para coches (calles estrechas y empinadas). Hay <strong>aparcamientos a la entrada del pueblo</strong>, junto a la carretera, a pocos minutos a pie de la cascada. Los fines de semana de primavera y otoño se llenan: mejor llegar antes de las 11. En verano y festivos se suele habilitar otro en <strong>Venta Orbaneja</strong>, a unos 2,5 km, con lanzadera gratis.</p><p><strong>En invierno:</strong> la N-623 sube al <strong>Páramo de Masa</strong>, a más de 1.000 metros, y puede tener nieve o hielo. Mira el estado de la carretera antes de salir y lleva cadenas si hay aviso.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Orbaneja+del+Castillo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Mi consejo: quédate hasta el atardecer. Cuando se encienden las luces del pueblo y la cascada sigue bajando entre las casas, es de las estampas más bonitas de Burgos.</p></div>
 
@@ -131,4 +132,4 @@ Te cuento qué ver, cuándo ir para pillar la cascada en su mejor momento y cóm
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre y noviembre de 2026. El caudal de la cascada depende de las lluvias. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AOrbanejaDelCastilloDesdeElEste_6222627---_6222632.jpg" target="_blank" rel="noopener">Rowanwindwhistler</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMini_cascadas_en_Orbaneja_del_Castillo.JPG" target="_blank" rel="noopener">Vanessa Herrrero</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:Orbaneja_del_Castillo_-_032_(36569297442).jpg" target="_blank" rel="noopener">Luis Rogelio HM</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Orbaneja_del_Castillo_-_018_(32657889528).jpg" target="_blank" rel="noopener">Luis Rogelio HM</a> (CC BY-SA 2.0).</p>
+<p class="guide__note">Información consultada entre octubre y diciembre de 2026. Los horarios de la cueva son orientativos. El caudal de la cascada depende de las lluvias. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AOrbanejaDelCastilloDesdeElEste_6222627---_6222632.jpg" target="_blank" rel="noopener">Rowanwindwhistler</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMini_cascadas_en_Orbaneja_del_Castillo.JPG" target="_blank" rel="noopener">Vanessa Herrrero</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:Orbaneja_del_Castillo_-_032_(36569297442).jpg" target="_blank" rel="noopener">Luis Rogelio HM</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Orbaneja_del_Castillo_-_018_(32657889528).jpg" target="_blank" rel="noopener">Luis Rogelio HM</a> (CC BY-SA 2.0).</p>
