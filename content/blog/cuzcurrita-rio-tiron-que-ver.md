@@ -26,6 +26,8 @@ faq:
 actividades:
   - t: "Visita a Bodegas Bilbaínas (Haro, cerca)"
     u: "https://www.civitatis.com/es/haro/visita-bodegas-bilbainas/"
+  - t: "Visita guiada por Haro"
+    u: "https://www.civitatis.com/es/haro/visita-guiada-haro/"
 comer:
   - n: "Lumbre Restaurante"
     r: 4.8

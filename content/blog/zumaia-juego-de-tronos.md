@@ -31,6 +31,8 @@ faq:
 actividades:
   - t: "Paseo en barco por el Flysch de Zumaia (corto)"
     u: "https://www.civitatis.com/es/zumaia/paseo-barco-flysch-zumaia/"
+  - t: "Paseo en barco por el Flysch de Zumaia, Motrico y Deva"
+    u: "https://www.civitatis.com/es/zumaia/barco-flysch-zumaia-motrico-deva/"
 comer:
   - n: "Muina Taberna"
     r: 4.7

@@ -28,6 +28,8 @@ faq:
 actividades:
   - t: "Visita guiada por Sanlúcar de Barrameda"
     u: "https://www.civitatis.com/es/sanlucar-de-barrameda/visita-guiada-sanlucar/"
+  - t: "Visita guiada por las Bodegas Barbadillo (Sanlúcar)"
+    u: "https://www.civitatis.com/es/sanlucar-de-barrameda/tour-bodegas-barbadillo/"
 comer:
   - n: "GHOA"
     r: 4.8

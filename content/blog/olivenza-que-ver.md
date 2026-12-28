@@ -29,6 +29,8 @@ faq:
 actividades:
   - t: "Visita guiada por Olivenza"
     u: "https://www.civitatis.com/es/olivenza/visita-guiada-olivenza/"
+  - t: "Tour del toro en 4x4 por los Llanos de Olivenza"
+    u: "https://www.civitatis.com/es/olivenza/tour-toro-4x4-llanos-olivenza/"
 comer:
   - n: "Restaurante La rala"
     r: 4.6

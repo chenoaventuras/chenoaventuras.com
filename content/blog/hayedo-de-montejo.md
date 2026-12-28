@@ -15,6 +15,8 @@ actividadesTitulo: 'Actividades cerca de Hayedo de Montejo'
 actividades:
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
+  - t: "Free tour por Buitrago del Lozoya"
+    u: "https://www.civitatis.com/es/buitrago-lozoya/free-tour-buitrago-lozoya/"
 faqTitulo: "Dudas sobre el Hayedo de Montejo"
 faq:
   - q: "¿Hay que reservar para entrar al Hayedo de Montejo?"

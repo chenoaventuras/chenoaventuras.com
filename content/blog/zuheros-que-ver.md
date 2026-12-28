@@ -16,6 +16,8 @@ wide: true
 actividades:
   - t: "Tour privado por Zuheros"
     u: "https://www.civitatis.com/es/zuheros/tour-privado-zuheros/"
+  - t: "Visita guiada por Cabra"
+    u: "https://www.civitatis.com/es/cabra/visita-guiada-cabra/"
 actividadesTitulo: 'Actividades en Zuheros'
 faqTitulo: "Dudas sobre Zuheros"
 faq:

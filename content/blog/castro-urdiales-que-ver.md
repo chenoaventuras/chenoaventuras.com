@@ -40,6 +40,8 @@ comerFecha: "diciembre de 2026"
 actividades:
   - t: "Visita guiada por Castro Urdiales"
     u: "https://www.civitatis.com/es/castro-urdiales/visita-guiada-castro-urdiales/"
+  - t: "Visita a una fábrica de anchoas con degustación (Santoña)"
+    u: "https://www.civitatis.com/es/santona/visita-fabrica-anchoas-degustacion/"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 ---
