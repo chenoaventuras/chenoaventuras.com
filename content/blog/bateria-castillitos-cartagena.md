@@ -3,7 +3,7 @@ title: 'Batería de Castillitos (Cartagena): cómo llegar, fotos y qué ver'
 seoTitle: 'Batería de Castillitos: cómo llegar, precio y qué ver'
 seoDescription: 'Batería de Castillitos (Cartagena): cómo llegar por la carretera de Cabo Tiñoso, si se paga (es gratis), horario, sus cañones Vickers y las mejores fotos.'
 date: 2026-08-19T18:07:01.000Z
-updated: 2026-12-15
+updated: 2026-12-28
 lugar: 'Batería de Castillitos'
 lat: 37.54
 lng: -1.1209
@@ -35,6 +35,8 @@ faq:
     a: "No tiene horario: es un espacio al aire libre y se puede visitar cualquier día y a cualquier hora."
   - q: "¿Se puede entrar dentro de la batería?"
     a: "No. Lo que se recorre es el exterior: las torres, las murallas y la explanada de los cañones. Las dependencias interiores no están abiertas al público."
+  - q: "¿Cuánto se tarda desde Cartagena?"
+    a: "Unos 45 minutos en coche para 29 km, porque el último tramo es de curvas. Desde Murcia, alrededor de 1 h 15."
   - q: "¿Cuánto tiempo se necesita?"
     a: "Con una hora tienes de sobra para verla con calma y hacer fotos. Si sumas las otras baterías de la zona o una ruta a pie, cuenta media mañana."
   - q: "¿Se puede ir en autocaravana?"
@@ -68,13 +70,13 @@ Aquí te cuento cómo llegar, dónde aparcar, qué ver y las fotos que no te pue
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Batería de Castillitos</strong>, en Cabo Tiñoso (Cartagena), se visita <strong>gratis</strong>, sin reservar y sin horario fijo, y el aparcamiento también es gratis. Con una hora la ves con calma. No hay bar, tienda ni fuente: lleva agua. Se construyó entre 1933 y 1936 y al atardecer es cuando mejor luce.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>💣</b><span>Cañones Vickers</span></div><div><b>🏰</b><span>Fortaleza</span></div><div><b>🌊</b><span>Acantilado</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🕰️</b><span>Visitas guiadas</span></div></div>
+<div class="etiles"><div><b>💣</b><span>Cañones Vickers</span></div><div><b>🏰</b><span>Fortaleza</span></div><div><b>🌊</b><span>Acantilado</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🆓</b><span>Gratis</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la visita</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>, tanto la visita como el aparcamiento. No hay que reservar.</p></div>
 <div class="guide__tip"><h3>⚠️ Ojo con el interior</h3><p>La ficha oficial de turismo de Cartagena marca la batería como <strong>«no visitable»</strong> por dentro: lo que se disfruta es la explanada, los cañones y las vistas desde fuera. No hay visitas guiadas oficiales a esta batería.</p></div>
-<div class="guide__tip"><h3>🕒 Horario</h3><p><strong>Sin horario</strong>: es un espacio al aire libre y se puede ir cualquier día a cualquier hora. Al atardecer es cuando más luce.</p></div>
+<div class="guide__tip"><h3>🕒 Horario</h3><p><strong>Sin horario</strong>: es un espacio al aire libre y se puede ir cualquier día a cualquier hora. Al atardecer es cuando más luce: a mediados de mes, el sol se pone hacia las <strong>17:50 en diciembre</strong>, las <strong>19:10 en marzo</strong>, las <strong>21:25 en junio</strong> y las <strong>20:15 en septiembre</strong>. Baja antes de que sea noche cerrada.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>una hora</strong> la ves con calma. No hay bar, tienda ni fuente: <strong>lleva agua</strong>, sobre todo en verano.</p></div>
 </div>
 
@@ -95,9 +97,9 @@ Aquí te cuento cómo llegar, dónde aparcar, qué ver y las fotos que no te pue
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Batería de Castillitos</h2></div>
-<div class="guide__howto"><p>Desde <strong>Cartagena</strong>, coge la carretera hacia <strong>La Azohía</strong>. A la altura del <strong>km 7</strong> sale el desvío señalizado hacia <strong>Campillo de Adentro y el Faro de Cabo Tiñoso</strong>. Desde ahí quedan unos <strong>7 km de carretera de montaña</strong>, que se asfaltó entera en 2025: ahora se sube sin problema en cualquier coche, pero es estrecha y con muchas curvas, así que ve con calma.</p><p>Desde el Puerto de Mazarrón se tarda unos <strong>35-40 minutos</strong>. Arriba hay un <strong>aparcamiento gratuito</strong> pequeño, a un paseo corto de la fortaleza. En fin de semana se llena: mejor ir pronto o a última hora. Con autocaravana o furgoneta grande, no es recomendable.</p><p><strong>Para completar el día:</strong> si te interesa la historia militar de Cartagena, en la ciudad está el <a href="https://www.civitatis.com/es/cartagena/entrada-museo-refugio-guerra-civil/?aid=110968" target="_blank" rel="noopener sponsored">Museo-Refugio de la Guerra Civil</a>, y también hay un <a href="https://www.civitatis.com/es/cartagena/free-tour-cartagena/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Cartagena</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Bater%C3%ADa+de+Castillitos+Cartagena" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://turismo.cartagena.es/detalle_arquitectura_defensiva.asp?id=17" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg> Ficha de Turismo de Cartagena</a></div></div>
+<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>La Azohía</td><td>14 km</td><td>25 min</td></tr><tr><td>Cartagena</td><td>29 km</td><td>45 min</td></tr><tr><td>Puerto de Mazarrón</td><td>21 km</td><td>30-40 min</td></tr><tr><td>Murcia</td><td>73 km</td><td>1 h 15 min</td></tr></tbody></table></div><p>Desde <strong>Cartagena</strong>, coge la carretera hacia <strong>La Azohía</strong>. A la altura del <strong>km 7</strong> sale el desvío señalizado hacia <strong>Campillo de Adentro y el Faro de Cabo Tiñoso</strong>. Desde ahí quedan unos <strong>7 km de carretera de montaña</strong>, que se asfaltó entera en 2025: ahora se sube sin problema en cualquier coche, pero es estrecha y con muchas curvas, así que ve con calma.</p><p>Desde el Puerto de Mazarrón se tarda unos <strong>35-40 minutos</strong>. Arriba hay un <strong>aparcamiento gratuito</strong> pequeño, a un paseo corto de la fortaleza. En fin de semana se llena: mejor ir pronto o a última hora. Con autocaravana o furgoneta grande, no es recomendable.</p><p><strong>Para completar el día:</strong> si te interesa la historia militar de Cartagena, en la ciudad está el <a href="https://www.civitatis.com/es/cartagena/entrada-museo-refugio-guerra-civil/?aid=110968" target="_blank" rel="noopener sponsored">Museo-Refugio de la Guerra Civil</a>, y también hay un <a href="https://www.civitatis.com/es/cartagena/free-tour-cartagena/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Cartagena</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Bater%C3%ADa+de+Castillitos+Cartagena" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://turismo.cartagena.es/detalle_arquitectura_defensiva.asp?id=17" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg> Ficha de Turismo de Cartagena</a></div></div>
 
-<div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Me pasé un buen rato recorriendo el interior: pasillos, garitas y ventanas que dan al mar. Cada hueco enmarca un trozo de costa distinto, así que no te quedes solo en la entrada.</p></div>
+<div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Me pasé un buen rato recorriendo el recinto: pasillos, garitas y ventanas que dan al mar. Cada hueco enmarca un trozo de costa distinto, así que no te quedes solo en la entrada.</p></div>
 
 <p>👉 En Cartagena puedes ver el <a href="/blog/submarino-peral.html">submarino Peral</a>, el primero eléctrico del mundo.</p>
 
