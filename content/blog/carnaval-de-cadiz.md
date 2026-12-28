@@ -3,6 +3,7 @@ title: 'Carnaval de Cádiz 2027: fechas, el concurso del Falla y cómo vivirlo e
 seoTitle: 'Carnaval de Cádiz 2027: fechas, final del COAC y qué ver'
 seoDescription: 'Carnaval de Cádiz 2027: del 4 al 14 de febrero, con la Gran Final del COAC el 5 de febrero en el Gran Teatro Falla. Qué son chirigotas, comparsas y coros, dónde verlos gratis en la calle y consejos.'
 date: 2026-11-18T11:00:00.000Z
+updated: 2026-12-28
 lugar: 'Carnaval de Cádiz'
 provincia: 'Cádiz'
 lat: 36.5326
@@ -19,8 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/cadiz/free-tour-cadiz/"
   - t: "Visita guiada por Cádiz"
     u: "https://www.civitatis.com/es/cadiz/visita-guiada-cadiz/"
-  - t: "Free tour de tapas por Cádiz"
-    u: "https://www.civitatis.com/es/cadiz/tour-tapas-cadiz/"
+  - t: "Free tour sobre el Carnaval de Cádiz"
+    u: "https://www.civitatis.com/es/cadiz/free-tour-carnaval-cadiz/"
   - t: "Visita guiada por la Catedral y la Torre Tavira"
     u: "https://www.civitatis.com/es/cadiz/visita-catedral-torre-tavira/"
   - t: "Paseo en catamarán por la bahía al atardecer"
@@ -62,7 +63,7 @@ Te cuento las fechas de 2027, cómo funciona el famoso concurso del Falla y cóm
 <li><b>24-29 ene</b><span>Cuartos de final</span></li>
 <li><b>1-3 feb</b><span>Semifinales</span></li>
 <li><b>Jue 4 feb</b><span>Empieza el carnaval en la calle</span></li>
-<li><b>Vie 5 feb</b><span><strong>Gran Final del COAC</strong></span></li>
+<li><b>Vie 5 feb</b><span><strong><a href="/blog/final-falla-coac-2027.html">Gran Final del COAC</a></strong></span></li>
 <li><b>Sáb 6 feb</b><span>Pregón en la plaza de San Antonio</span></li>
 <li><b>Dom 7 feb</b><span><strong>Gran Cabalgata Magna</strong></span></li>
 <li><b>Lun 8 feb</b><span><strong>Lunes de Coros</strong> (festivo local en Cádiz)</span></li>
@@ -82,7 +83,9 @@ Te cuento las fechas de 2027, cómo funciona el famoso concurso del Falla y cóm
 
 <div class="guide__head"><span class="eyebrow">En la calle</span><h2>Cómo vivirlo sin entrada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Dónde escuchar agrupaciones:</strong> las plazas y calles del casco antiguo, sobre todo alrededor del <strong>Mercado Central</strong>, la Plaza de la Catedral, el Mentidero y el barrio de La Viña.</li><li><strong>El primer fin de semana</strong> es el más multitudinario: hay ambiente en toda la ciudad, pero también mucha gente.</li><li><strong>Entre semana</strong>, las agrupaciones siguen cantando y se escuchan mucho mejor.</li><li><strong>Las «ilegales»:</strong> grupos de amigos que no se presentan al concurso y solo cantan en la calle. Muchos gaditanos dicen que lo mejor del carnaval está aquí.</li><li><strong>Disfrázate:</strong> en Cádiz casi todo el mundo va disfrazado, y vale cualquier cosa con gracia.</li></ul>
-<div class="guide__legend"><h3>🎟️ Entradas del Falla</h3><p>Las entradas para el concurso se venden por fases y se agotan en minutos, sobre todo las de semifinales y la final. Si no consigues, en Cádiz se sigue en directo por la radio y la televisión en bares y casas.</p></div>
+<p>🎤 ¿Sigues el concurso? Aquí tienes la <a href="/blog/final-falla-coac-2027.html">final del Falla 2027 y el calendario del COAC</a>: quién canta cada noche, precios y dónde verlo gratis.</p>
+
+<div class="guide__legend"><h3>🎟️ Entradas del Falla</h3><p>Se venden por fases. Las de <strong>preliminares de 2027</strong> ya están agotadas; las de cuartos, semifinales y final aún no tenían fecha de venta a 28 de diciembre. Si no consigues, en Cádiz se sigue en directo por la radio y la televisión en bares y casas.</p></div>
 
 <!--actividades-->
 

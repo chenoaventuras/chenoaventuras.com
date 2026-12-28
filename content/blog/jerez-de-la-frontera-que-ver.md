@@ -109,6 +109,8 @@ El truco está en los horarios: el Alcázar cierra a primera hora de la tarde y 
 
 <p>¿Te apetece un pueblo blanco con playa? A una hora tienes <a href="/blog/vejer-de-la-frontera-que-ver.html">Vejer de la Frontera</a>, con su muralla y El Palmar.</p>
 
+<p>🎤 El concurso del Carnaval de Cádiz empieza el 8 de enero: mira el <a href="/blog/final-falla-coac-2027.html">calendario del COAC y la final del Falla 2027</a> (viernes 5 de febrero).</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira primero el calendario de los caballos</b> y organiza el resto alrededor.</li><li><b>El Alcázar, siempre por la mañana.</b></li><li><b>Si vas a catar vino, no conduzcas</b>: el centro se hace andando.</li><li><b>En la feria y en el Gran Premio de motos</b>, los hoteles se agotan. Aquí tienes las fechas de la <a href="/blog/feria-del-caballo-jerez-2027.html">Feria del Caballo 2027</a>.</li><li><b>En verano hace mucho calor</b>: deja las bodegas, que son frescas, para el mediodía.</li></ul></div>
 
 <!--faq-->

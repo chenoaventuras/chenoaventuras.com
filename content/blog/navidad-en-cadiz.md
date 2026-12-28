@@ -88,6 +88,8 @@ Te cuento fechas y horarios 👇
 <li><span><strong>Cabalgata de Reyes</strong> (recorrido por publicar)</span><b>5 ene, 18:00</b></li>
 </ul></div>
 
+<p>🎤 El concurso del Carnaval de Cádiz empieza el 8 de enero: mira el <a href="/blog/final-falla-coac-2027.html">calendario del COAC y la final del Falla 2027</a> (viernes 5 de febrero).</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Cádiz</h2><ul><li><b>17:30</b>: atardecer en la Caleta y paseo por el barrio de la Viña.</li><li><b>19:00</b>: pase de luces en San Juan de Dios.</li><li><b>19:30</b>: calle Ancha, el Belén Municipal y la plaza de San Antonio.</li><li><b>Para cenar</b>: pescaíto frito por el centro. De día, todo en mi guía de <a href="/blog/cadiz-que-ver.html">qué ver en Cádiz</a>.</li></ul></div>
 
 
