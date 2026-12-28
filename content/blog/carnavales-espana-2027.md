@@ -100,6 +100,8 @@ Aquí tienes las **fechas del Carnaval 2027** de los siete que más merecen el v
 
 <p>🔔 Y en Cantabria, el 3 de enero, <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>, una mascarada de invierno con zarramacos y un oso.</p>
 
+<p>😈 Del 1 al 4 de febrero de 2027 es <a href="/blog/endiablada-almonacid-del-marquesado-2027.html">La Endiablada</a> de Almonacid del Marquesado (Cuenca): más de cien diablos con cencerros gigantes.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Antes de reservar</h2><ul><li><b>Reserva el alojamiento ya</b>: en Cádiz y Santa Cruz los hoteles vuelan meses antes.</li><li><b>Mira la web oficial</b> de cada carnaval en enero: es cuando salen los programas con horarios.</li><li><b>Lleva disfraz</b>, aunque sea sencillo: en todos estos carnavales el que va sin disfraz es el raro.</li><li><b>Duerme fuera si hace falta</b>: San Fernando o El Puerto para Cádiz, La Laguna para Tenerife.</li></ul></div>
 
 <p>🎭 Más fiestas de invierno: <a href="/blog/jarramplas-piornal-2027.html">el Jarramplas de Piornal</a> (19 y 20 de enero) y <a href="/blog/calcotada-valls-2027.html">la Calçotada de Valls</a> (31 de enero).</p>

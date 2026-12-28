@@ -82,6 +82,8 @@ En **2027** el Día de San Sebastián es el **miércoles 20 de enero**. Te cuent
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
 <div class="guide__howto"><p><strong>En tren o autobús:</strong> San Sebastián tiene buena conexión con Bilbao, Pamplona y Madrid. Reserva con antelación, porque ese día la ciudad se llena.</p><p><strong>Por la ciudad:</strong> el casco viejo es peatonal y se hace a pie. En 2027 el 20 de enero vuelve a ser fiesta local, y el tráfico está muy limitado.</p></div>
 
+<p>📅 Más planes para este mes: <a href="/blog/fiestas-enero-2027.html">todas las fiestas de enero de 2027</a>, día a día.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llega pronto a la plaza</b>: para el izado de medianoche se llena.</li><li><b>Abrígate</b>: es enero y se pasa mucho rato en la calle.</li><li><b>Ve de pintxos</b>: en el casco viejo, entre desfile y desfile. Mira <a href="/blog/san-sebastian-que-ver.html">qué ver en San Sebastián</a>.</li><li><b>Reserva alojamiento ya</b>: faltan pocas semanas.</li></ul></div>
 
 <p>Si vas en fechas navideñas, mira la <a href="/blog/navidad-en-san-sebastian.html">Navidad en San Sebastián</a>, o planea un fin de semana con <a href="/blog/bilbao-que-ver.html">Bilbao</a>.</p>

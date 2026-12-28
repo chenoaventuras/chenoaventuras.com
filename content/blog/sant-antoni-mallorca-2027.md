@@ -81,6 +81,8 @@ En **2027**, el santo cae en **domingo 17 de enero**, así que la gran noche, la
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> sa Pobla está en el norte de la isla, a unos 40 km de Palma. Es la mejor opción, pero la noche de la revetla aparcar es difícil: deja el coche a las afueras y camina.</p><p><strong>Alojamiento:</strong> reserva con tiempo si quieres dormir cerca; si no, la opción cómoda es dormir en Palma o Alcúdia y volver en coche, con un conductor que no beba.</p></div>
 
+<p>📅 Más planes para este mes: <a href="/blog/fiestas-enero-2027.html">todas las fiestas de enero de 2027</a>, día a día.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Abrígate</b>: en enero las noches en Mallorca son frescas.</li><li><b>Llega pronto</b> al piromusical de sa Pobla para coger sitio.</li><li><b>Lleva una linterna pequeña</b>: algunas calles están poco iluminadas.</li><li><b>Aprovecha el día</b>: mira <a href="/blog/mallorca-que-ver.html">qué ver en Mallorca</a> y <a href="/blog/palma-de-mallorca-que-ver.html">qué ver en Palma</a>.</li></ul></div>
 
 <p>Si buscas más planes de invierno, mira los <a href="/blog/carnavales-espana-2027.html">carnavales de España en 2027</a>.</p>

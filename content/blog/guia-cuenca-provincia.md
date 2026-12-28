@@ -55,6 +55,8 @@ Aquí tienes todos los sitios agrupados por zonas, y la **guía completa en PDF*
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ruta-de-las-caras-buendia/portada.webp" alt="Ruta de las Caras" loading="lazy" decoding="async" /><span class="gcard__n">12</span></div><div class="gcard__body"><h3>Ruta de las Caras</h3><p>La Ruta de las Caras de Buendía (Cuenca): rostros gigantes tallados en la roca en mitad de un pinar junto al embalse. Cómo llegar, qué ver y su aire de misterio.</p><p class="gcard__links"><a class="gbtn gbtn--reel" href="/blog/ruta-de-las-caras-buendia.html">Leer más</a></p></div></li>
 </ol>
 
+<p>😈 Del 1 al 4 de febrero de 2027 es <a href="/blog/endiablada-almonacid-del-marquesado-2027.html">La Endiablada</a> de Almonacid del Marquesado (Cuenca): más de cien diablos con cencerros gigantes.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cuenca en 3 días</h2><ul><li><b>Día 1</b>: Cuenca ciudad: las Casas Colgadas y las hoces.</li><li><b>Día 2</b>: Serranía: Ciudad Encantada, Ventano del Diablo y nacimiento del río Cuervo.</li><li><b>Día 3</b>: Ruta de las Caras y castillo de Belmonte.</li></ul></div>
 
 <!--faq-->

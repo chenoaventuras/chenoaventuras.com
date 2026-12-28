@@ -69,6 +69,8 @@ En <strong>2027</strong>, si se mantiene la regla habitual, la fiesta principal 
 <div class="guide__head"><span class="eyebrow">La fiesta</span><h2>Cómo es la fiesta de Santa Águeda</h2></div>
 <p>Según la información de Turismo de Castilla y León y del Turismo de Segovia, el <strong>jueves anterior</strong> las alcaldesas visitan a las autoridades para avisar de la fiesta. El <strong>domingo</strong> hay <strong>procesión</strong>, <strong>baile de las alcaldesas</strong>, misa, pregón y entrega de nombramientos, y la jornada termina con la <strong>quema del pelele</strong>. La fiesta recuerda, según la tradición, el año <strong>1227</strong>, y fue declarada de <strong>Interés Turístico Nacional</strong> en 1972.</p>
 
+<p>😈 Del 1 al 4 de febrero de 2027 es <a href="/blog/endiablada-almonacid-del-marquesado-2027.html">La Endiablada</a> de Almonacid del Marquesado (Cuenca): más de cien diablos con cencerros gigantes.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Abrígate</b>: en febrero hace frío en Segovia.</li><li><b>Llega temprano</b> para coger buen sitio en la plaza.</li><li><b>Combina con la ciudad</b>: los <a href="/blog/pueblos-de-colores-segovia.html">pueblos de colores de Segovia</a>, el <a href="/blog/acueducto-de-segovia.html">Acueducto</a> y el <a href="/blog/alcazar-de-segovia.html">Alcázar</a>.</li><li><b>Prueba el cochinillo</b> en la ciudad.</li></ul></div>
 
 <p>Si te gustan las tradiciones, mira también los <a href="/blog/carnavales-espana-2027.html">carnavales de España 2027</a> y la <a href="/blog/semana-santa-2027.html">Semana Santa 2027</a>.</p>

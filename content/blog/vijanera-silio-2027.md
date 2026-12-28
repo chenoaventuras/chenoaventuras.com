@@ -103,6 +103,8 @@ En <strong>2027</strong> es el <strong>domingo 3 de enero</strong>. Aquí tienes
 
 <!--actividades-->
 
+<p>📅 Mira también el <a href="/blog/fiestas-enero-2027.html">calendario de fiestas de enero de 2027</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Madruga</b>: a las 10:00 ya tienes que estar aparcado.</li><li><b>Abrígate y lleva botas</b>: en esa zona hiela a menudo en enero, y se aparca en prados.</li><li><b>Colócate en la Raya</b> antes de las 12:30: es el baile más bestia del día.</li><li><b>Lleva algo de comer</b>: el pueblo es pequeño y los bares se llenan.</li><li><b>Con niños</b>: el sábado a las 12:00 sale la versión infantil, con mucha menos gente.</li></ul></div>
 
 <p>¿Te gustan las fiestas raras? Mira también el <a href="/blog/jarramplas-piornal-2027.html">Jarramplas de Piornal</a> (19 y 20 de enero), la <a href="/blog/tamborrada-san-sebastian-2027.html">Tamborrada de San Sebastián</a> y el <a href="/blog/entroido-ourense-2027.html">Entroido de Ourense</a>.</p>

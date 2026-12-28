@@ -75,6 +75,8 @@ Te cuento fechas, qué ver y cómo combinarlo con las Casas Colgadas 👇
 
 <!--actividades-->
 
+<p>😈 Del 1 al 4 de febrero de 2027 es <a href="/blog/endiablada-almonacid-del-marquesado-2027.html">La Endiablada</a> de Almonacid del Marquesado (Cuenca): más de cien diablos con cencerros gigantes.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Cuenca</h2><ul><li><b>Mañana</b>: Casas Colgadas y puente de San Pablo.</li><li><b>17:00</b>: Mercado Navideño de Carretería.</li><li><b>18:30</b>: Plaza Mayor y Casco Antiguo con las luces.</li><li><b>Para cenar</b>: Morteruelo y zarajos. Más en mi <a href="/blog/guia-cuenca.html">guía de Cuenca</a>.</li></ul></div>
 
 

@@ -79,6 +79,8 @@ Te cuento qué ver y algunas curiosidades que lo hacen único 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Belmonte</h2></div>
 <div class="guide__howto"><p>Desde <strong>Madrid</strong>, unas dos horas por la A-3 y la N-420. Desde <strong>Cuenca</strong>, alrededor de una hora y media.</p><p>Hay aparcamiento junto al castillo, en lo alto del cerro. El pueblo, con su colegiata, merece un paseo después.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Castillo+de+Belmonte" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>😈 Del 1 al 4 de febrero de 2027 es <a href="/blog/endiablada-almonacid-del-marquesado-2027.html">La Endiablada</a> de Almonacid del Marquesado (Cuenca): más de cien diablos con cencerros gigantes.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira la agenda de eventos</b>: los torneos medievales son un espectáculo.</li><li><b>Sube al adarve</b>: las vistas de la llanura manchega desde las almenas son enormes.</li><li><b>Visita la colegiata de Belmonte</b>: en el pueblo, con un coro gótico precioso.</li><li><b>Combínalo con los molinos</b>: Mota del Cuervo y Campo de Criptana están cerca.</li></ul></div>
 
 <!--faq-->

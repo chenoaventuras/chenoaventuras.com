@@ -87,6 +87,8 @@ Aquí te dejo todo lo que he visitado y hecho allí: lo imprescindible de la ciu
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>En Cuenca no paré: tirolina, barranquismo, vía ferrata, quads por la serranía y el Ventano del Diablo. Mi consejo: aventura por la mañana y la ciudad para la noche, cuando la catedral y las Casas Colgadas están iluminadas.</p></div>
 
+<p>😈 Del 1 al 4 de febrero de 2027 es <a href="/blog/endiablada-almonacid-del-marquesado-2027.html">La Endiablada</a> de Almonacid del Marquesado (Cuenca): más de cien diablos con cencerros gigantes.</p>
+
 <div class="guide__plan">
 <span class="eyebrow" style="color:var(--gold-soft)">El plan de Cheno</span>
 <h2>Mi ruta en 3 días</h2>

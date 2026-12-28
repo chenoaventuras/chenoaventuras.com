@@ -76,6 +76,8 @@ La <strong>45.ª edición</strong> será el <strong>domingo 31 de enero de 2027<
 <p>La fiesta se celebra en pleno centro de Valls, entre la <strong>plaça del Blat</strong>, la <strong>plaça del Pati</strong>, la Cooperativa Agrícola y la calle Sant Antoni. Para 2027 la organización ha anunciado demostraciones de cocción, mercado, los concursos de cultivadores, salsa y comer calçots, y la degustación popular.</p>
 <p>Valls es también una ciudad <strong>castellera</strong>: en 2026, al empezar el concurso de comer calçots, la <strong>Colla Joves Xiquets de Valls</strong> y la <strong>Colla Vella dels Xiquets de Valls</strong> levantaron pilares en la plaça del Pati. Si hay castells en 2027, lo dirá el programa.</p>
 
+<p>📅 Más planes para este mes: <a href="/blog/fiestas-enero-2027.html">todas las fiestas de enero de 2027</a>, día a día.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Llega pronto</b>: el concurso de comer llena la plaça del Pati.</li><li><b>Compra el tique de degustación</b> en cuanto llegues; en 2026 se vendía en el Ajuntament, el IEV y la plaça del Pati.</li><li><b>Ropa que no te importe manchar</b>: el calçot negro y la salsa manchan.</li><li><b>Alarga el día</b> en <a href="/blog/tarragona-que-ver.html">Tarragona</a> o <a href="/blog/montblanc-que-ver.html">Montblanc</a>, a poca distancia.</li></ul></div>
 
 <p>Si te gustan las fiestas de invierno, mira también los <a href="/blog/carnavales-espana-2027.html">carnavales de España 2027</a> y <a href="/blog/sant-antoni-mallorca-2027.html">Sant Antoni en Mallorca</a>.</p>
