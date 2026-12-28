@@ -132,7 +132,7 @@ Te cuento qué ver, qué playa elegir según el viento y cómo cruzar a Tánger 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Apúntate al <a href="https://www.civitatis.com/es/tarifa/free-tour-tarifa/?aid=110968" target="_blank" rel="noopener sponsored" style="color:inherit">free tour</a></b>: sale de la Puerta de Jerez y termina en la isla de las Palomas.</li><li><b>Lleva cortavientos</b>, también en verano. Lo vas a usar.</li><li><b>Evita el lunes</b>: cierran el castillo y Baelo Claudia.</li><li><b>En agosto, reserva todo</b>: alojamiento, ferry y clases.</li><li><b>Prueba el atún</b> si vienes entre abril y junio, en plena temporada.</li></ul></div>
 
-Para seguir por la provincia: [qué ver en Cádiz](/blog/cadiz-que-ver.html), [Jerez de la Frontera](/blog/jerez-de-la-frontera-que-ver.html) y, cruzando desde Algeciras, [Ceuta](/blog/ceuta-que-ver.html).
+Para seguir por la provincia: [qué ver en Cádiz](/blog/cadiz-que-ver.html), [Conil](/blog/conil-que-ver.html), [Jerez de la Frontera](/blog/jerez-de-la-frontera-que-ver.html) y, cruzando desde Algeciras, [Ceuta](/blog/ceuta-que-ver.html).
 
 <!--faq-->
 

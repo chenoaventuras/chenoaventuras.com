@@ -96,7 +96,7 @@ Te cuento qué ver, la cámara oscura de la Torre Tavira, cuándo ver el atardec
 
 <p>🌑 <strong>2 de agosto de 2027:</strong> Cádiz se quedará a oscuras 2 minutos y 55 segundos. Mira la <a href="/blog/eclipse-solar-2-agosto-2027.html">guía del eclipse total</a>, con la hora en cada pueblo.</p>
 
-<p>A 50 minutos al sur está <a href="/blog/vejer-de-la-frontera-que-ver.html">Vejer de la Frontera</a>, uno de los pueblos blancos más bonitos de la provincia.</p>
+<p>A 50 minutos al sur está <a href="/blog/vejer-de-la-frontera-que-ver.html">Vejer de la Frontera</a>, uno de los pueblos blancos más bonitos de la provincia. Y al lado, <a href="/blog/conil-que-ver.html">Conil</a>, con sus calas de roca roja.</p>
 
 <p>🎤 El concurso del Carnaval de Cádiz empieza el 8 de enero: mira el <a href="/blog/final-falla-coac-2027.html">calendario del COAC y la final del Falla 2027</a> (viernes 5 de febrero).</p>
 
