@@ -80,7 +80,7 @@ La <strong>45.ª edición</strong> será el <strong>domingo 31 de enero de 2027<
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Llega pronto</b>: el concurso de comer llena la plaça del Pati.</li><li><b>Compra el tique de degustación</b> en cuanto llegues; en 2026 se vendía en el Ajuntament, el IEV y la plaça del Pati.</li><li><b>Ropa que no te importe manchar</b>: el calçot negro y la salsa manchan.</li><li><b>Alarga el día</b> en <a href="/blog/tarragona-que-ver.html">Tarragona</a> o <a href="/blog/montblanc-que-ver.html">Montblanc</a>, a poca distancia.</li></ul></div>
 
-<p>Si te gustan las fiestas de invierno, mira también los <a href="/blog/carnavales-espana-2027.html">carnavales de España 2027</a> y <a href="/blog/sant-antoni-mallorca-2027.html">Sant Antoni en Mallorca</a>.</p>
+<p>Si te gustan las fiestas de invierno, mira también el <a href="/blog/carnaval-de-tarragona-2027.html">Carnaval de Tarragona</a>, que ese mismo fin de semana ya ha empezado, los <a href="/blog/carnavales-espana-2027.html">carnavales de España 2027</a> y <a href="/blog/sant-antoni-mallorca-2027.html">Sant Antoni en Mallorca</a>.</p>
 
 <!--actividades-->
 
