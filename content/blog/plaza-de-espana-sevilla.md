@@ -1,6 +1,6 @@
 ---
 title: 'Plaza de España de Sevilla: curiosidades, Star Wars y qué ver'
-seoTitle: 'Plaza de España de Sevilla y Star Wars: dónde se rodó, horario y entrada'
+seoTitle: 'Plaza de España de Sevilla y Star Wars: rodaje, horario y entrada'
 seoDescription: 'Dónde se rodó Star Wars en la Plaza de España de Sevilla (Naboo, Episodio II), horario, si es gratis, los bancos de provincias y curiosidades.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Plaza de España (Sevilla)'

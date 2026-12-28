@@ -1,6 +1,6 @@
 ---
 title: 'Congost de Mont-rebei: guía para visitar el desfiladero (y aviso sobre Montfalcó)'
-seoTitle: 'Congost de Mont-rebei: ruta, parking, kayak y pasarelas de Montfalcó (2026)'
+seoTitle: 'Congost de Mont-rebei: ruta, parking, kayak y pasarelas (2026)'
 seoDescription: 'Guía para visitar el Congost de Mont-rebei: la ruta desde La Masieta, el puente colgante, cómo reservar parking. Cómo llegar y consejos.'
 date: 2026-10-10T12:00:00.000Z
 lugar: 'Congost de Mont-rebei'

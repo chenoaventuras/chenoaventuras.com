@@ -1,6 +1,6 @@
 ---
 title: 'Qué ver en Teguise (Lanzarote): mercadillo del domingo, castillo y casco histórico'
-seoTitle: 'Qué ver en Teguise: mercadillo del domingo, castillo y casco histórico'
+seoTitle: 'Qué ver en Teguise: mercadillo del domingo, castillo y casco'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Teguise'
 lat: 29.0605

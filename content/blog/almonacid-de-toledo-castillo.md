@@ -1,6 +1,6 @@
 ---
 title: 'Castillo de Almonacid de Toledo: ruinas, historia y vistas de 360 grados'
-seoTitle: 'Castillo de Almonacid de Toledo: historia, cómo llegar y estado actual'
+seoTitle: 'Castillo de Almonacid de Toledo: historia, cómo llegar y estado'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Almonacid de Toledo'
 lat: 39.7167
