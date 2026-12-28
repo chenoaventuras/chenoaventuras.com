@@ -83,6 +83,8 @@ La flor no tiene fecha fija: depende del tiempo de cada año. Te cuento cuándo 
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Ruta de la sierra (circular, unos 50 km):</strong> Valdastillas, Piornal, Barrado, Cabrero, Casas del Castañar, El Torno y Rebollar. Es la de las vistas desde arriba.</li><li><strong>Ruta del río (lineal, unos 30 km):</strong> por la N-110, junto al río Jerte: Navaconcejo, Cabezuela del Valle, Jerte, Tornavacas y el puerto de Tornavacas.</li></ul>
 <p><strong>Piornal</strong>, a 1.175 metros, es el pueblo más alto del valle, y <strong>Navaconcejo</strong>, a 455, el más bajo. Por eso la flor llega antes a los pueblos del río y después a los de la sierra.</p>
 
+<p>⛪ La puerta del valle es <a href="/blog/plasencia-que-ver.html">Plasencia</a>: si el Jerte está lleno, duerme allí y aprovecha para ver sus dos catedrales.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve entre semana</b> si puedes: los fines de semana de flor hay mucho tráfico en la N-110.</li><li><b>Mira el estado de la floración</b> antes de salir: un temporal puede tirar la flor en un día.</li><li><b>Aparca solo donde esté permitido</b> y no entres en las fincas.</li><li><b>Combina el viaje</b> con <a href="/blog/hervas-que-ver.html">Hervás</a>, <a href="/blog/monfrague.html">Monfragüe</a> o <a href="/blog/caceres-que-ver.html">Cáceres</a>.</li></ul></div>
 
 <p>Si te gustan los paisajes en flor, mira también los <a href="/blog/almendros-en-flor-2027.html">almendros en flor 2027</a>. Y si vas en enero, en Piornal se celebra <a href="/blog/jarramplas-piornal-2027.html">el Jarramplas</a>.</p>

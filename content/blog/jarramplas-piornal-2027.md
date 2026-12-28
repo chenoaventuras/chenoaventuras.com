@@ -74,6 +74,8 @@ Es una de las fiestas más raras de España y está declarada de <strong>Interé
 <p>Su origen <strong>no está claro</strong>. Hay varias teorías, y la fiesta se asocia a <strong>San Sebastián</strong>, cuyo día es el 20 de enero.</p>
 <p>Piornal está en plena <strong>Sierra de Tormantos</strong>, a <strong>1.175 metros</strong>: es el municipio más alto de Extremadura. En enero hace frío de verdad y puede nevar.</p>
 
+<p>⛪ Si buscas dónde dormir o comer antes o después de la fiesta, mira qué ver en <a href="/blog/plasencia-que-ver.html">Plasencia</a>.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Mantén la distancia</b>: los nabos van con fuerza. Mira desde un sitio protegido y sigue las indicaciones de la organización.</li><li><b>Abrígate mucho</b>: a 1.175 metros, en enero, las noches son muy frías.</li><li><b>Ropa vieja</b>: con tanto nabo, acabarás manchado.</li><li><b>Vuelve en primavera</b> para ver el <a href="/blog/cerezo-en-flor-valle-del-jerte-2027.html">Cerezo en Flor del Valle del Jerte</a> o <a href="/blog/los-pilones-jerte.html">Los Pilones</a>.</li></ul></div>
 
 <p>Si te gustan las fiestas raras, mira también el <a href="/blog/carnaval-del-toro-ciudad-rodrigo-2027.html">Carnaval del Toro de Ciudad Rodrigo</a> y el <a href="/blog/entroido-ourense-2027.html">Entroido de Ourense</a>.</p>

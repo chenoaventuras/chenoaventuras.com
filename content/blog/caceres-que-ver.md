@@ -91,6 +91,8 @@ Tan bien conservada está que Juego de Tronos la eligió para rodar escenas de D
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Cáceres</h2></div>
 <div class="guide__howto"><p>En coche, por la <strong>A-5</strong> desde Madrid (unas 3 horas) o por la <strong>A-66</strong> desde Sevilla o Salamanca. También hay tren y autobús desde Madrid.</p><p>La Ciudad Monumental es peatonal: deja el coche en un aparcamiento cerca de la Plaza Mayor y súbela a pie.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Plaza+Mayor+Cáceres" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>⛪ ¿Sigues por el norte? A una hora está <a href="/blog/plasencia-que-ver.html">Plasencia</a>, la ciudad de las dos catedrales y la entrada al Valle del Jerte.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Vuelve de noche</b>: la Ciudad Monumental iluminada y casi vacía es lo mejor de Cáceres.</li><li><b>Sube a una torre</b>: Bujaco o el campanario de la concatedral: las vistas valen la pena.</li><li><b>Prueba la torta del Casar</b>: un queso cremoso que se come con cuchara, típico de la zona.</li><li><b>Combínalo con Trujillo y Mérida</b>: están a menos de una hora y se hacen en un fin de semana.</li></ul></div>
 
 <!--faq-->

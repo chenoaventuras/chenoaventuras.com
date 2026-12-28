@@ -90,6 +90,8 @@ Te cuento qué ver, cómo hacer la mejor foto del Puente Nuevo (desde abajo) y a
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Ronda</h2></div>
 <div class="guide__howto"><p>En <strong>coche</strong> se llega desde Málaga o Marbella por carreteras de montaña con muy buenas vistas. Lo mejor es dejar el coche en uno de los <strong>aparcamientos públicos</strong> del centro y moverte andando.</p><p>Ronda también tiene <strong>estación de tren</strong> y autobuses desde Málaga, Sevilla y la Costa del Sol.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Puente+Nuevo+Ronda" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>🗿 A hora y media en coche está <a href="/blog/antequera-que-ver.html">Antequera</a>: dólmenes prehistóricos, Alcazaba y el Torcal.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Baja al fondo del Tajo</b>: la vista del puente desde abajo es la que buscan todos los fotógrafos.</li><li><b>Ve temprano o quédate a dormir</b>: a media mañana llegan las excursiones de la costa.</li><li><b>La Mina de la Casa del Rey Moro</b>: una escalera excavada en la roca que baja hasta el río: lleva calzado cómodo.</li><li><b>Combínala con Setenil</b>: el pueblo bajo la roca está a solo 20 minutos.</li></ul></div>
 
 <!--faq-->

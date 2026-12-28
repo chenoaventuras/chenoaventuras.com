@@ -99,6 +99,8 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Yuste</h2></div>
 <div class="guide__howto"><p>Desde <strong>Plasencia</strong>, unos 45 minutos por la EX-203 hacia Jaraíz de la Vera y Cuacos de Yuste.</p><p>El monasterio está a 2 km de Cuacos, con aparcamiento.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Monasterio%20de%20Yuste%2C%20Cuacos%20de%20Yuste" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>⛪ Completa el viaje en <a href="/blog/plasencia-que-ver.html">Plasencia</a>, a unos 45 minutos: dos catedrales unidas, muralla y barrio judío.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ruta del Emperador</b>: sendero que sigue el camino que hizo Carlos V desde Tornavacas hasta Jarandilla.</li><li><b>Gargantas de La Vera</b>: pozas naturales para bañarse en verano.</li><li><b>Pimentón</b>: La Vera es la tierra del pimentón: llévate una lata.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/hervas-que-ver.html">qué ver en Hervás</a>, <a href="/blog/los-pilones-jerte.html">Los Pilones</a> y <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla</a>.</p>

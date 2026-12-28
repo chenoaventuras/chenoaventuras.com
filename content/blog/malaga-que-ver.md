@@ -101,6 +101,8 @@ Te cuento qué ver, cuándo entrar gratis en la Alcazaba, cómo subir a las cubi
 
 <p>Desde Málaga, a 15 minutos está la <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>, que se formó bajo el mar, y a menos de una hora tienes el <a href="/blog/caminito-del-rey.html">Caminito del Rey</a>, <a href="/blog/frigiliana-que-ver.html">Frigiliana</a> y <a href="/blog/ronda-que-ver.html">Ronda</a>, y el pueblo azul de <a href="/blog/juzcar-pueblo-pitufo.html">Júzcar</a>.</p>
 
+<p>🗿 <strong>A unos 50 km:</strong> <a href="/blog/antequera-que-ver.html">Antequera</a>, con dólmenes de 6.000 años Patrimonio Mundial y una Alcazaba con vistas.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Domingo por la tarde</b>: Alcazaba y Gibralfaro gratis.</li><li><b>Sube a Gibralfaro</b> en autobús y baja andando.</li><li><b>Espetos al atardecer</b> en la Malagueta.</li><li><b>Pide un «sombra»</b> en una cafetería del centro.</li><li><b>Evita agosto a mediodía</b>: hace mucho calor y hay mucha gente.</li></ul></div>
 
 <p>🦇 <strong>Excursión desde Málaga:</strong> la <a href="/blog/cueva-de-nerja.html">Cueva de Nerja</a>.</p>

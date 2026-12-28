@@ -94,6 +94,8 @@ Te cuento su historia, cómo lo están recuperando y cómo visitarlo 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Granadilla</h2></div>
 <div class="guide__howto"><p>Desde <strong>Plasencia</strong>, unos 35 minutos hacia Zarza de Granadilla y luego por la carretera del embalse.</p><p>Se deja el coche en el aparcamiento junto a la puerta de la muralla.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Granadilla%2C%20Zarza%20de%20Granadilla%2C%20C%C3%A1ceres" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>⛪ De camino pasas cerca de <a href="/blog/plasencia-que-ver.html">Plasencia</a>: merece una parada por sus dos catedrales y su muralla.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el horario</b>: cierra a mediodía y algunos días de la semana.</li><li><b>Atardecer</b>: desde la muralla, con el sol sobre el embalse.</li><li><b>Hervás</b>: su barrio judío está a media hora.</li></ul></div>
 
 <!--faq-->

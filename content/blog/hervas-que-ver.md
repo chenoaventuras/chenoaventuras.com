@@ -104,6 +104,8 @@ Te cuento qué ver y qué rutas hacer por el Valle del Ambroz 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Hervás</h2></div>
 <div class="guide__howto"><p>Está junto a la autovía <strong>A-66</strong>, a una hora y cuarto de Cáceres y a una hora de Salamanca. Desde Madrid son unas tres horas.</p><p>Aparca en la parte baja del pueblo, cerca del río, y recorre el barrio judío a pie.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Barrio+Judío+Hervás" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
+<p>⛪ A unos 40 km tienes <a href="/blog/plasencia-que-ver.html">Plasencia</a>, con otro barrio judío, dos catedrales pegadas y una de las plazas con más vida de Extremadura.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz la ruta del Castañar</b>: un sendero entre castaños centenarios, espectacular en otoño.</li><li><b>Recorre la Vía Verde de la Plata</b>: pasa por Hervás y es ideal para hacer en bici.</li><li><b>Combínalo con el Valle del Jerte</b>: a menos de una hora, con la Garganta de los Infiernos y sus pozas.</li><li><b>Prueba las cerezas y las castañas</b>: según la temporada, son lo más típico del norte de Cáceres.</li></ul></div>
 
 <!--faq-->

@@ -84,6 +84,8 @@ Se visita gratis y en coche llegas a casi todos los miradores. Te cuento cómo a
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Monfragüe</h2></div>
 <div class="guide__howto"><p>Desde <strong>Plasencia</strong>, unos 25 km por la EX-208; desde <strong>Trujillo</strong>, unos 50 km. Desde Cáceres, una hora en coche.</p><p>Aparca en los miradores (hay plazas junto a la carretera) y empieza por Villarreal de San Carlos para coger un mapa de rutas.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Salto+del+Gitano+Monfragüe" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al Salto del Gitano</a></div></div>
 
+<p>⛪ Para dormir o comer cerca del parque, la mejor base es <a href="/blog/plasencia-que-ver.html">Plasencia</a>: dos catedrales unidas, muralla gratis y mucho ambiente.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva prismáticos</b>: o el teleobjetivo: hay aves que crían en paredes lejanas.</li><li><b>Ve a media mañana</b>: cuando los buitres empiezan a volar con las corrientes de aire caliente.</li><li><b>Haz una ruta a pie</b>: la ruta roja desde Villarreal de San Carlos sube al castillo y baja al Salto del Gitano.</li><li><b>Respeta las normas</b>: no salgas de los caminos ni hagas ruido: es zona de cría.</li></ul></div>
 
 <!--faq-->
