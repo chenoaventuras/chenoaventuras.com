@@ -94,6 +94,8 @@ Te cuento qué ver y cómo organizar la subida al castillo 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Reserva el castillo online</b>: el aforo es limitado y en taquilla quedan pocas entradas.</li><li><b>Sube a primera hora</b>: en verano el sol pega fuerte en la ladera.</li><li><b>Busca el cuadro de Felipe V</b>: en el Museo de Bellas Artes (L'Almodí).</li><li><b>Bebe de sus fuentes</b>: Xàtiva es famosa por sus fuentes públicas; la de los 25 caños es la más conocida.</li></ul></div>
 
+<p>🎬 El castillo aparece en la serie «Andor»: mira <a href="/blog/star-wars-en-espana.html">los lugares de Star Wars en España</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

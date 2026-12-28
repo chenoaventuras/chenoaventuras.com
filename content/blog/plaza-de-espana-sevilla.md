@@ -26,6 +26,10 @@ faq:
     a: "Abre todos los días, normalmente de 8:00 a 22:00. Por la noche se cierra."
   - q: "¿Qué película de Star Wars se rodó en la Plaza de España?"
     a: "«Star Wars: Episodio II – El ataque de los clones» (2002), donde aparece como un palacio del planeta Naboo."
+  - q: "¿Qué escena de Star Wars se rodó en Sevilla?"
+    a: "La llegada de Anakin y Padmé a Naboo, cuando pasean por la plaza del palacio de Theed. Se rodó en septiembre de 2000."
+  - q: "¿Dónde se ha rodado Star Wars en España además de Sevilla?"
+    a: "En el sur de Fuerteventura (Han Solo) y, para la temporada 2 de Andor, en la Ciudad de las Artes de Valencia, el castillo de Xàtiva y Montserrat."
   - q: "¿Cuántos bancos de provincias tiene?"
     a: "Hay un banco de azulejos dedicado a cada provincia española de la época, con su escudo, su mapa y una escena histórica."
   - q: "¿Quién construyó la Plaza de España?"
@@ -63,7 +67,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-sevilla-chenoaventuras.pdf
 guiaTitulo: 'Guía Sevilla en PDF'
-updated: 2026-12-15
+updated: 2026-12-28
 ---
 Hay sitios que salen en todas las fotos de Sevilla, y la **Plaza de España** es el número uno. Un semicírculo enorme de ladrillo y azulejo, con torres, puentes, un canal donde puedes remar en barca… y tanto aire de palacio de cuento que **hasta Star Wars la eligió para rodar**.
 
@@ -83,8 +87,19 @@ Te cuento sus curiosidades, qué no te puedes perder y lo que tienes que saber a
 <div class="guide__tip"><h3>🚣 Las barcas</h3><p>Puedes alquilar una <strong>barca de remos</strong> y recorrer el canal. El precio lo marca el servicio de alquiler en el propio embarcadero.</p></div>
 </div>
 
+<div class="guide__head"><span class="eyebrow">Naboo</span><h2>Star Wars en la Plaza de España: la escena y dónde se rodó</h2></div>
+<p>En <strong>«Star Wars: Episodio II – El ataque de los clones»</strong> (2002), esta plaza es el palacio de <strong>Theed</strong>, la capital del planeta <strong>Naboo</strong>. Es la escena en la que <strong>Anakin y Padmé</strong> llegan a Naboo y caminan charlando por la plaza. En la película dura menos de un minuto.</p>
+<div class="guide__tips">
+<div class="guide__tip"><h3>📅 Cuándo se rodó</h3><p>En <strong>septiembre de 2000</strong>. Alguna fuente concreta el 13 de septiembre. La Andalucía Film Commission habla de dos días y 50 extras; otras, de una sola jornada.</p></div>
+<div class="guide__tip"><h3>🎬 Quién vino</h3><p>Un testigo contó en La Voz del Sur que vio llegar a <strong>George Lucas</strong> y, a lo lejos, a <strong>Natalie Portman y Hayden Christensen</strong> repitiendo la escena. Otra web dice que no consta que los actores pisaran la plaza.</p></div>
+<div class="guide__tip"><h3>🏛️ Qué se reconoce</h3><p>La <strong>galería de arcos</strong>, uno de los <strong>puentes</strong> del canal y la <strong>explanada con la fuente</strong>.</p></div>
+<div class="guide__tip"><h3>💻 Qué es digital</h3><p>Las <strong>cúpulas</strong> sobre las torres y los edificios del fondo. Por eso en pantalla parece una ciudad entera.</p></div>
+</div>
+<div class="guide__legend"><h3>📸 Cómo hacer la misma foto</h3><p>Cruza uno de los puentes, ponte junto a la <strong>fuente central</strong> y mira hacia el semicírculo: es el plano general. Para el paseo de Anakin y Padmé, entra en la <strong>galería</strong> y busca la fila de columnas. Ve a primera hora, porque a media mañana llegan los grupos.</p></div>
+<p>No fue el único rodaje: ya había salido en <strong>«Lawrence de Arabia»</strong>, como cuartel británico en El Cairo. Y Star Wars ha vuelto a España varias veces: aquí tienes <a href="/blog/star-wars-en-espana.html">los cinco lugares de Star Wars en España</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>Construida para una exposición</h2></div>
-<p>La plaza la diseñó el arquitecto sevillano <strong>Aníbal González</strong> para la <strong>Exposición Iberoamericana de 1929</strong>. Su forma de semicírculo es simbólica: representa a España «abrazando» a sus antiguos territorios de América, hacia donde mira, en dirección al río Guadalquivir.</p><div class="guide__legend"><h3>🎬 La plaza de Star Wars</h3><p>En <strong>«Star Wars: Episodio II – El ataque de los clones»</strong> (2002), la Plaza de España aparece como un palacio del planeta <strong>Naboo</strong>: Anakin y Padmé pasean por su galería. Antes ya había salido en <strong>«Lawrence de Arabia»</strong>, haciendo de cuartel británico en El Cairo.</p></div>
+<p>La plaza la diseñó el arquitecto sevillano <strong>Aníbal González</strong> para la <strong>Exposición Iberoamericana de 1929</strong>. Su forma de semicírculo es simbólica: representa a España «abrazando» a sus antiguos territorios de América, hacia donde mira, en dirección al río Guadalquivir.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo se hizo</span><h2>Una obra de años para la Exposición de 1929</h2></div>
 <p>Aníbal González proyectó la plaza para la <strong>Exposición Iberoamericana de 1929</strong>, la gran cita con la que Sevilla quiso mostrarse al mundo, y la concibió como el edificio estrella del certamen, de ladrillo visto, cerámica y hierro forjado. Las obras fueron largas y las fuentes no coinciden en cuándo empezaron (se citan 1914 y la década de 1920). Lo que sí consta es que González dimitió en <strong>1926</strong> sin verla terminada y que la acabó el arquitecto <strong>Vicente Traver</strong>, en <strong>1928</strong>. Es el mejor ejemplo del estilo <strong>regionalista</strong> que Aníbal González impulsó en la Sevilla de principios del siglo XX, y se nota en los detalles: cada azulejo y cada barandilla de cerámica forman parte del decorado.</p>
