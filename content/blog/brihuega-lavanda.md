@@ -14,6 +14,14 @@ tags:
   - Castilla-La Mancha
 wide: true
 actividades:
+  - t: "Tour por los campos de lavanda de Brihuega y destilería"
+    u: "https://www.civitatis.com/es/brihuega/tour-campos-lavanda-brihuega-destileria/"
+  - t: "Free tour por Brihuega"
+    u: "https://www.civitatis.com/es/brihuega/free-tour-brihuega/"
+  - t: "Visita guiada por Brihuega"
+    u: "https://www.civitatis.com/es/brihuega/visita-guiada-brihuega/"
+  - t: "Paseo en globo por los campos de lavanda"
+    u: "https://www.civitatis.com/es/brihuega/paseo-globo-campos-lavanda-brihuega/"
   - t: "Excursión a los campos de lavanda de Brihuega desde Madrid"
     u: "https://www.civitatis.com/es/madrid/excursion-campos-lavanda-brihuega/"
 actividadesTitulo: 'Actividades en Brihuega'

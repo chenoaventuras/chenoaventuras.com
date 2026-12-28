@@ -34,6 +34,8 @@ faq:
   - q: "¿Cuánto se tarda en ver la Vila Vella?"
     a: "Entre una y dos horas, subiendo a las torres y al faro y paseando por las callejuelas."
 actividades:
+  - t: "Bautismo de buceo en Tossa de Mar"
+    u: "https://www.civitatis.com/es/tossa-de-mar/bautismo-buceo-tossa-mar/"
   - t: "Tossa de Mar: kayak guiado y snorkel"
     u: "https://www.getyourguide.es/tossa-de-mar-l90930/tossa-de-mar-excursion-guiada-en-kayak-y-snorkel-t475482/"
   - t: "Kayak y snorkel en Tossa de Mar"

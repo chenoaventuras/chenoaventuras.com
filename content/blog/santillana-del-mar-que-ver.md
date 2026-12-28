@@ -12,6 +12,8 @@ tags:
   - Cantabria
 wide: true
 actividades:
+  - t: "Visita guiada por el Palacio de Velarde"
+    u: "https://www.civitatis.com/es/santillana-del-mar/visita-guiada-palacio-velarde/"
   - t: "Free tour por Santillana del Mar"
     u: "https://www.civitatis.com/es/santillana-del-mar/free-tour-santillana-del-mar/"
   - t: "Visita guiada a Altamira"

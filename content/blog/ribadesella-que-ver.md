@@ -34,6 +34,8 @@ updated: 2026-12-15
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 actividades:
+  - t: "Espeleología en las cuevas de los Picos de Europa"
+    u: "https://www.civitatis.com/es/ribadesella/espeleologia-cuevas-picos-europa/"
   - t: "Tour privado por Ribadesella"
     u: "https://www.civitatis.com/es/ribadesella/tour-privado-ribadesella/"
   - t: "Excursión a los Lagos de Covadonga desde Cangas de Onís"

@@ -11,7 +11,10 @@ tags:
   - Pueblos
   - Comunidad Valenciana
 igPermalink: 'https://www.instagram.com/reel/DcZMPGpRAHv/'
+actividadesTitulo: 'Actividades en Altea y Alicante'
 actividades:
+  - t: "Free tour por Altea"
+    u: "https://www.civitatis.com/es/altea/free-tour-altea/"
   - t: "Excursión a Guadalest y Altea desde Alicante"
     u: "https://www.civitatis.com/es/alicante/excursion-guadalest-altea/"
   - t: "Ferry a la isla de Tabarca"

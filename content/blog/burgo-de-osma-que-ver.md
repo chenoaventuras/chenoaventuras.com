@@ -27,6 +27,8 @@ faq:
   - q: "¿Cuándo son las Jornadas de la Matanza de El Burgo de Osma?"
     a: "Los sábados de invierno, aproximadamente de enero a marzo. Hay que reservar con mucha antelación."
 actividades:
+  - t: "Tour nocturno por El Burgo de Osma"
+    u: "https://www.civitatis.com/es/el-burgo-de-osma/tour-panoramico-nocturno-burgo-osma/"
   - t: "Tour panorámico por El Burgo de Osma"
     u: "https://www.civitatis.com/es/el-burgo-de-osma/tour-panoramico-burgo-osma/"
   - t: "Entrada al balneario Castilla Termal Burgo de Osma"

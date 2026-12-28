@@ -27,6 +27,8 @@ tags:
 wide: true
 actividadesTitulo: 'Para aprovechar el viaje a Úbeda'
 actividades:
+  - t: "Visita guiada por Úbeda"
+    u: "https://www.civitatis.com/es/ubeda/visita-guiada-ubeda/"
   - t: "Úbeda y Baeza al completo con entradas"
     u: "https://www.civitatis.com/es/ubeda/oferta-ubeda-baeza-completo/"
   - t: "Free tour por Úbeda"

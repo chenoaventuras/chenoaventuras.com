@@ -11,8 +11,12 @@ tags:
   - Pueblos
   - Castilla y León
 wide: true
-actividadesTitulo: 'Actividades cerca de Lerma'
+actividadesTitulo: 'Actividades en Lerma y cerca'
 actividades:
+  - t: "Visita guiada por el Monasterio de Lerma"
+    u: "https://www.civitatis.com/es/lerma/visita-guiada-monasterio-lerma/"
+  - t: "Entrada a Territorio Artlanza"
+    u: "https://www.civitatis.com/es/quintanilla-del-agua/entrada-territorio-artlanza/"
   - t: "Visita guiada por la catedral de Burgos"
     u: "https://www.civitatis.com/es/burgos/visita-guiada-catedral-burgos/"
   - t: "Free tour por Burgos"

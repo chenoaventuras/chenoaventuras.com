@@ -32,6 +32,8 @@ faq:
   - q: "¿Qué se puede ver gratis en el Desierto de Tabernas?"
     a: "Recorrer el paraje, sus ramblas y miradores es gratis. Los poblados del oeste tienen entrada."
 actividades:
+  - t: "Observación de estrellas en el desierto de Tabernas"
+    u: "https://www.civitatis.com/es/tabernas/observacion-estrellas-desierto-tabernas/"
   - t: "Excursión al Parque natural Cabo de Gata desde Almería"
     u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata/"
   - t: "Tour en 4x4 por Cabo de Gata"

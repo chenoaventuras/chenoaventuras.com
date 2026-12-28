@@ -13,6 +13,8 @@ tags:
   - Asturias
 wide: true
 actividades:
+  - t: "Entrada al Museo de Fernando Alonso"
+    u: "https://www.civitatis.com/es/llanera/entrada-museo-fernando-alonso/"
   - t: "Free tour por Oviedo"
     u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
   - t: "Visita guiada por la catedral de Oviedo"

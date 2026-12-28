@@ -13,6 +13,8 @@ tags:
   - Asturias
 wide: true
 actividades:
+  - t: "Tour de los misterios y leyendas de Avilés"
+    u: "https://www.civitatis.com/es/aviles/tour-misterios-leyendas/"
   - t: "Free tour por Avilés"
     u: "https://www.civitatis.com/es/aviles/free-tour-aviles/"
   - t: "Visita guiada por Avilés"

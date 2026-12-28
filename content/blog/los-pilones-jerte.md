@@ -24,6 +24,8 @@ faq:
   - q: "¿Dónde empieza la ruta de Los Pilones?"
     a: "En el Centro de Interpretación de la Garganta de los Infiernos, junto al pueblo de Jerte (Cáceres). Desde allí son unos 3 km fáciles hasta las pozas."
 actividades:
+  - t: "Tour en 4x4 por Los Pilones y cascadas del Jerte"
+    u: "https://www.civitatis.com/es/jerte/tour-valle-jerte/"
   - t: "Tour en 4x4 por la Garganta de los Infiernos y Los Pilones"
     u: "https://www.civitatis.com/es/jerte/tour-4x4-garganta-infiernos/"
   - t: "Tour en 4x4 por el Valle del Jerte + recogida de cerezas"

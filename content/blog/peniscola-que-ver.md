@@ -27,6 +27,12 @@ faq:
   - q: "¿Cuándo son las fiestas de Peñíscola?"
     a: "En septiembre, desde el día 7, en honor a la Virgen de la Ermitana. Son de Interés Turístico Nacional."
 actividades:
+  - t: "Free tour por Peñíscola"
+    u: "https://www.civitatis.com/es/peniscola/free-tour-peniscola/"
+  - t: "Tour nocturno de los misterios y leyendas de Peñíscola"
+    u: "https://www.civitatis.com/es/peniscola/tour-nocturno-peniscola/"
+  - t: "Excursión a las cuevas de San José"
+    u: "https://www.civitatis.com/es/peniscola/excursion-cuevas-san-jose/"
   - t: "Visita guiada por Peñíscola y el Castillo del Papa Luna"
     u: "https://www.civitatis.com/es/peniscola/visita-guiada-peniscola/"
   - t: "Tour por Peñíscola con Indiana Jones"

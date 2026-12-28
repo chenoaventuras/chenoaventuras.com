@@ -28,6 +28,8 @@ faq:
   - q: "¿A qué distancia están Las Médulas de Ponferrada?"
     a: "A unos 20 km, unos 30 minutos en coche."
 actividades:
+  - t: "Free tour de los misterios y leyendas de Ponferrada"
+    u: "https://www.civitatis.com/es/ponferrada/free-tour-misterios-leyendas/"
   - t: "Visita guiada por Ponferrada y su castillo"
     u: "https://www.civitatis.com/es/ponferrada/visita-guiada-ponferrada/"
   - t: "Visita guiada al castillo de Ponferrada"

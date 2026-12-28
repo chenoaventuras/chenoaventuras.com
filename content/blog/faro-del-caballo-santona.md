@@ -33,6 +33,8 @@ comer:
     d: "C. Gral. Salinas, 2"
 comerFecha: "diciembre de 2026"
 actividades:
+  - t: "Visita a una fábrica conservera y a las marismas de Santoña"
+    u: "https://www.civitatis.com/es/santona/visita-fabrica-conservera-marismas-santona/"
   - t: "Visita a una fábrica de anchoas con degustación"
     u: "https://www.civitatis.com/es/santona/visita-fabrica-anchoas-degustacion/"
   - t: "Excursión a Santoña y Laredo"

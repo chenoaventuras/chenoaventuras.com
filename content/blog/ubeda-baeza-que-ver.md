@@ -14,6 +14,10 @@ tags:
   - Andalucía
 wide: true
 actividades:
+  - t: "Visita guiada por Úbeda"
+    u: "https://www.civitatis.com/es/ubeda/visita-guiada-ubeda/"
+  - t: "Visita guiada por Baeza"
+    u: "https://www.civitatis.com/es/baeza/visita-guiada-baeza/"
   - t: "Úbeda y Baeza al completo con entradas"
     u: "https://www.civitatis.com/es/ubeda/oferta-ubeda-baeza-completo/"
   - t: "Free tour por Úbeda"

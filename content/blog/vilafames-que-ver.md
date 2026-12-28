@@ -13,13 +13,15 @@ tags:
   - Comunidad Valenciana
 wide: true
 actividades:
+  - t: "Free tour por Vilafamés"
+    u: "https://www.civitatis.com/es/villafames/free-tour-villafames/"
   - t: "Excursión a Peñíscola desde Benicàssim"
     u: "https://www.civitatis.com/es/benicassim/excursion-peniscola/"
   - t: "Excursión a Morella desde Benicàssim"
     u: "https://www.civitatis.com/es/benicassim/excursion-morella/"
   - t: "Excursión a las Cuevas de San José"
     u: "https://www.civitatis.com/es/benicassim/excursion-cuevas-san-jose/"
-actividadesTitulo: 'Actividades desde Benicàssim'
+actividadesTitulo: 'Actividades en Vilafamés y desde Benicàssim'
 faqTitulo: "Dudas sobre Vilafamés"
 faq:
   - q: "¿Qué ver en Vilafamés?"

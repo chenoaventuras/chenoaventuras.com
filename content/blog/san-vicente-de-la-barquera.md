@@ -44,6 +44,8 @@ comer:
     d: "C. Mata Linares, 11"
 comerFecha: "diciembre de 2026"
 actividades:
+  - t: "Visita guiada por la Cueva El Soplao"
+    u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/visita-guiada-cueva-soplao/"
   - t: "Free tour por San Vicente de la Barquera"
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/free-tour-san-vicente-barquera/"
   - t: "Excursión a la Costa Occidental de Cantabria en grupo reducido desde Santander"

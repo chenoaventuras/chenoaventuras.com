@@ -16,6 +16,8 @@ wide: true
 sinGuia: true
 coche: true
 actividades:
+  - t: "Free tour por Comillas"
+    u: "https://www.civitatis.com/es/comillas/free-tour-comillas/"
   - t: "Excursión a Potes, Santo Toribio y Fuente Dé desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
   - t: "Excursión a Cabárceno desde Santander"

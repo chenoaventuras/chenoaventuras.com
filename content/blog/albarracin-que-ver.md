@@ -36,6 +36,10 @@ faq:
   - q: "¿Cómo llegar a Albarracín desde Valencia o Zaragoza?"
     a: "En coche, en unas dos horas y media desde cualquiera de las dos."
 actividades:
+  - t: "Free tour por Albarracín"
+    u: "https://www.civitatis.com/es/albarracin/free-tour-albarracin/"
+  - t: "Tour al atardecer por Albarracín"
+    u: "https://www.civitatis.com/es/albarracin/tour-atardecer-albarracin/"
   - t: "Visita guiada por Albarracín"
     u: "https://www.civitatis.com/es/albarracin/visita-guiada-albarracin/"
   - t: "Visita guiada por el Castillo de Albarracín"

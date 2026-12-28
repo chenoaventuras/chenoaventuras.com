@@ -27,6 +27,8 @@ faq:
   - q: "¿Qué fiestas se celebran en Astorga?"
     a: "La Semana Santa (Interés Turístico Nacional), Astures y Romanos a finales de julio (Interés Turístico Regional) y las fiestas de Santa Marta a finales de agosto."
 actividades:
+  - t: "Tour de Astorga al completo con entradas"
+    u: "https://www.civitatis.com/es/astorga/tour-astorga-completo-entradas/"
   - t: "Visita guiada por el Palacio Episcopal (Gaudí) de Astorga"
     u: "https://www.civitatis.com/es/astorga/visita-guiada-palacio-episcopal-astorga/"
   - t: "Free tour por Astorga"

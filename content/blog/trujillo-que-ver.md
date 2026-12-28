@@ -25,6 +25,10 @@ faq:
   - q: "¿Qué ver cerca de Trujillo?"
     a: "Cáceres, a 40 minutos; el Parque Nacional de Monfragüe, a unos 45; y Guadalupe y su monasterio, a una hora y media."
 actividades:
+  - t: "Free tour por el Trujillo de las 3 culturas"
+    u: "https://www.civitatis.com/es/trujillo/visita-trujillo-tres-culturas/"
+  - t: "Visita a las bodegas Habla"
+    u: "https://www.civitatis.com/es/trujillo/visita-bodegas-habla/"
   - t: "Free tour por Trujillo"
     u: "https://www.civitatis.com/es/trujillo/visita-guiada-trujillo/"
   - t: "Tour de Trujillo al completo con entradas"

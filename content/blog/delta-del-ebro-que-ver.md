@@ -14,6 +14,8 @@ tags:
   - Cataluña
 wide: true
 actividades:
+  - t: "Tour por el Delta del Ebro"
+    u: "https://www.civitatis.com/es/deltebre/tour-delta-ebro/"
   - t: "Avistamiento de flamencos en el Delta del Ebro al atardecer"
     u: "https://www.civitatis.com/es/poblenou-del-delta/avistamiento-flamencos-delta-ebro-atardecer/"
   - t: "Free tour por Tarragona"

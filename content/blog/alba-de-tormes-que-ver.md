@@ -13,8 +13,10 @@ tags:
   - Pueblos
   - Castilla y León
 wide: true
-actividadesTitulo: 'Planes en Salamanca para combinar'
+actividadesTitulo: 'Actividades en Alba de Tormes y Salamanca'
 actividades:
+  - t: "Free tour por Alba de Tormes"
+    u: "https://www.civitatis.com/es/alba-de-tormes/free-tour-alba-tormes/"
   - t: "Free tour por Salamanca"
     u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
   - t: "Visita guiada por la Universidad de Salamanca"
