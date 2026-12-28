@@ -105,6 +105,8 @@ Te cuento qué ver, qué molinos se pueden visitar por dentro y cuándo ir para 
 
 <!--faq-->
 
+<p>🎭 Del 30 de enero al 10 de febrero de 2027, a media hora de aquí, se celebra el <a href="/blog/carnaval-de-herencia-2027.html">Carnaval de Herencia</a>, con su personaje en pijama de rayas.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Consulta horarios y precios del castillo y los molinos visitables en la Oficina de Turismo de Consuegra (molino Bolero). Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AWLM14ES_-_Molinos_La_Mancha_-_Hugo_D%C3%ADaz-Rega%C3%B1%C3%B3n.jpg" target="_blank" rel="noopener">Hugo Díaz-Regañón</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMolinos_vistos_desde_el_castillo_de_Consuegra.jpg" target="_blank" rel="noopener">Antonio Leyva</a> (CC BY 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3AConsuegra_molinos_y_castillo-%28DavidDaguerro%29.JPG" target="_blank" rel="noopener">DavidDaguerro (Madrid)</a> (CC BY-SA 4.0).</p>

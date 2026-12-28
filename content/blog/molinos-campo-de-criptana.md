@@ -77,6 +77,8 @@ Te cuento qué ver, qué molinos se visitan y cuándo ir 👇
 
 <!--faq-->
 
+<p>🎭 Si vienes en febrero, aprovecha para ver el <a href="/blog/carnaval-de-herencia-2027.html">Carnaval de Herencia</a>: el gran desfile es el martes 9 de febrero de 2027.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026 en guías de viaje y webs de turismo. Los molinos abiertos y los horarios cambian: confírmalos en la oficina de turismo (en el molino Poyatos). Fotos con dron propio (abril de 2024).</p>
