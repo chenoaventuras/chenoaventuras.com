@@ -86,6 +86,8 @@ Te cuento las fechas de **2027**, qué procesiones no te puedes perder y cómo p
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
 <div class="guide__howto"><p><strong>En tren o autobús:</strong> Murcia está bien conectada con Alicante, Valencia, Madrid y Cartagena. Reserva con antelación para esas fechas.</p><p><strong>Por la ciudad:</strong> el casco histórico es peatonal y las procesiones cortan calles. Deja el coche en un aparcamiento de las afueras y ve a pie.</p></div>
 
+<p>⛪ ¿Primera vez en la ciudad? Aquí tienes <a href="/blog/murcia-que-ver.html">qué ver en Murcia</a>, con horarios y una ruta de un día.</p>
+
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Madruga para los Salzillos</b>: la procesión sale a las 6:00 y los sitios buenos se cogen antes.</li><li><b>Lleva bolsa para los caramelos</b>, sobre todo si vas con niños.</li><li><b>Reserva alojamiento ya</b>: la Semana Santa es temporada alta.</li><li><b>Combínalo</b> con la <a href="/blog/semana-santa-cartagena-2027.html">Semana Santa de Cartagena</a> o la de <a href="/blog/semana-santa-lorca-2027.html">Lorca</a>, también en la Región de Murcia. Mira más en <a href="/blog/donde-ir-semana-santa-2027.html">dónde ir en Semana Santa 2027</a>.</li></ul></div>
 
 <!--actividades-->

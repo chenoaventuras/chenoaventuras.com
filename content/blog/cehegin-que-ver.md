@@ -78,6 +78,8 @@ Te cuento qué ver, sus fiestas y cómo llegar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: el casco es de cuestas.</li><li><b>Busca los escudos</b> en las fachadas: hay más de cien.</li><li><b>En septiembre</b> (del 8 al 14) son las fiestas de la Virgen de las Maravillas, cuyo santuario está en el pueblo.</li><li><b>Ve en fin de semana</b> para visitar Begastri.</li><li><b>Combínalo con</b> <a href="/blog/caravaca-de-la-cruz.html">Caravaca de la Cruz</a> o el <a href="/blog/rafting-canon-de-almadenes.html">Cañón de Almadenes</a>.</li></ul></div>
 
+<p>⛪ Más cerca de la costa, no te saltes la capital: <a href="/blog/murcia-que-ver.html">qué ver en Murcia</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

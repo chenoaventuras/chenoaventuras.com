@@ -113,6 +113,8 @@ Son dos fiestas en una, y las dos tienen el título de **Interés Turístico Int
 
 Para completar el viaje, mira [la Semana Santa de Murcia](/blog/semana-santa-murcia-2027.html), que es justo antes, [qué ver en Cartagena](/blog/cartagena-que-ver.html) y [Caravaca de la Cruz](/blog/caravaca-de-la-cruz.html). ¿Te quedas con ganas de más sardina? En febrero la entierran en [el Carnaval de Madrid](/blog/carnaval-de-madrid-2027.html).
 
+<p>⛪ Entre desfile y desfile, aprovecha la ciudad: <a href="/blog/murcia-que-ver.html">qué ver en Murcia</a> en uno o dos días.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
