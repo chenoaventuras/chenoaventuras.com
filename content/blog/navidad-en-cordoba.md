@@ -68,7 +68,7 @@ Te cuento las fechas del programa oficial y qué no perderte 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Navidad en Córdoba</h2></div>
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>📅 Encendido</h3><p><strong>3 de diciembre a las 19:00</strong> en Cruz Conde, junto a las Tendillas.</p></div>
-<div class="guide__tip"><h3>⭐ Belén Municipal</h3><p>Se inaugura el <strong>3 de diciembre a las 17:30</strong>, antes del encendido.</p></div>
+<div class="guide__tip"><h3>⭐ Belén Municipal</h3><p>Se inauguró el <strong>3 de diciembre a las 17:30</strong>, antes del encendido.</p></div>
 <div class="guide__tip"><h3>🚁 Drones</h3><p><strong>7 de diciembre</strong> en la Ribera, pases a las 19:00 y a las 20:00.</p></div>
 <div class="guide__tip"><h3>💶 Precio</h3><p>Las actividades del programa municipal son en la calle y <strong>gratis</strong>.</p></div>
 </div>

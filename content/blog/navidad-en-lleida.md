@@ -36,7 +36,7 @@ actividades:
 faqTitulo: "Dudas sobre la Navidad en Lleida"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Lleida en 2026?"
-    a: "El viernes 27 de noviembre de 2026. Según el Ayuntamiento, el acto es a las 18:30 en la plaça de la Paeria, con videoproyección en la fachada; algunas fuentes también hablan de un acto a las 19:15 en la plaza Ricard Viñes. La campaña llega hasta el 6 de enero."
+    a: "El viernes 27 de noviembre de 2026. Según el Ayuntamiento, el acto fue a las 18:30 en la plaça de la Paeria, con videoproyección en la fachada; algunas fuentes también hablan de un acto a las 19:15 en la plaza Ricard Viñes. La campaña llega hasta el 6 de enero."
   - q: "¿Cuántas luces tiene Lleida en Navidad 2026?"
     a: "20,5 kilómetros de calles con alumbrado navideño (un 10,7 % más que el año pasado) y, por primera vez, más de mil motivos: 1.011 elementos ornamentales en 124 calles (973 bidimensionales y 38 tridimensionales), 15 árboles de Navidad y tres grandes regalos decorativos. El presupuesto supera el millón de euros."
   - q: "¿Qué árboles destacan en Lleida?"

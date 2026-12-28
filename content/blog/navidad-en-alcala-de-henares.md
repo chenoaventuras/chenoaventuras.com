@@ -40,7 +40,7 @@ faq:
   - q: "¿Qué es el Tren Navideño de Alcalá?"
     a: "Un recorrido de ida y vuelta desde la plaza de Cervantes hasta el Gran Belén Monumental de la antigua Fábrica Gal. Cuesta 3 euros por persona."
   - q: "¿Dónde está el Gran Belén Monumental de Alcalá?"
-    a: "En la antigua Fábrica Gal, obra de la Asociación Complutense de Belenistas. Se inauguró el 1 de diciembre y se puede visitar hasta el 4 de enero. Además, el Gran Belén Tradicional de la Capilla del Oidor se inaugura el 6 de diciembre y el Belén Viviente se hace en el Patio de Armas del Palacio Arzobispal."
+    a: "En la antigua Fábrica Gal, obra de la Asociación Complutense de Belenistas. Se inauguró el 1 de diciembre y se puede visitar hasta el 4 de enero. Además, el Gran Belén Tradicional de la Capilla del Oidor se inauguró el 6 de diciembre y el Belén Viviente se hace en el Patio de Armas del Palacio Arzobispal."
   - q: "¿Qué es la Casa de la Navidad de Alcalá?"
     a: "Una novedad de 2026 en el Centro FIA, en la calle Paula Montal, junto al centro comercial Alcalá Magna, del 22 de diciembre al 5 de enero, con talleres, magia y espectáculos para niños y familias, por la mañana y por la tarde."
   - q: "¿Cuándo es la Cabalgata de Reyes de Alcalá de Henares?"

@@ -44,7 +44,7 @@ faq:
   - q: "¿Hasta cuándo está el espectáculo de luz y sonido de Zocodover?"
     a: "Hasta el 7 de enero de 2027. Según la programación publicada, hay dos pases diarios de lunes a jueves y hasta cuatro los fines de semana y festivos; las horas concretas no se han publicado."
   - q: "¿Cuándo se inauguran los belenes de Toledo?"
-    a: "El viernes 11 de diciembre de 2026 se inauguran los belenes de Santo Domingo el Real, las Casas Consistoriales y la plaza de Zocodover."
+    a: "El viernes 11 de diciembre de 2026 se inauguraron los belenes de Santo Domingo el Real, las Casas Consistoriales y la plaza de Zocodover."
   - q: "¿Cuándo es la Cabalgata de Reyes de Toledo 2027?"
     a: "El martes 5 de enero de 2027 a las 18:00. Sale del barrio de Buenavista y termina en la Puerta de Bisagra. El 2 de enero hay un pasacalles del Heraldo Real."
   - q: "¿Hay pista de hielo en Toledo?"

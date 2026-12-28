@@ -44,7 +44,7 @@ faq:
   - q: "¿Dónde está la pista de hielo de Aranjuez?"
     a: "En la calle de las Infantas, junto a la Oficina de Turismo, con un carrusel en la Plaza de Santiago Rusiñol. Según el programa, abre de 16:00 a 20:00 desde el 18 de diciembre hasta el 5 de enero, aunque el programa no la recoge los días 24, 25 y 31 de diciembre ni el 1 de enero."
   - q: "¿Qué es el Reino Mágico de Aranjuez?"
-    a: "Un espacio en la Plaza de la Constitución del Museo Leyendas de la Magia con talleres, juegos y el Teatro de los Prodigios, con pases de magia a las 16:30, 17:30, 18:30 y 19:30. Empieza el 18 de diciembre; los días 30 de diciembre y del 2 al 4 de enero es por la mañana (11:00 a 14:00)."
+    a: "Un espacio en la Plaza de la Constitución del Museo Leyendas de la Magia con talleres, juegos y el Teatro de los Prodigios, con pases de magia a las 16:30, 17:30, 18:30 y 19:30. Empezó el 18 de diciembre; los días 30 de diciembre y del 2 al 4 de enero es por la mañana (11:00 a 14:00)."
   - q: "¿Cómo son las Campanadas de Aranjuez?"
     a: "El 30 de diciembre hay fiesta de preuvas con la Orquesta Invictus y campanadas a las 20:59. El 31 de diciembre hay campanadas infantiles a las 12:00 con 12 gominolas (hasta agotar existencias), y a medianoche las Campanadas de Fin de Año en la Plaza de la Constitución, con fiesta con DJ hasta las 03:00."
   - q: "¿A qué hora es la Cabalgata de Reyes de Aranjuez?"

@@ -71,7 +71,7 @@ Te cuento las fechas oficiales de 2026, los horarios y qué ver 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Navidad en Barcelona</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📅 Cuándo</h3><p>Del <strong>21 de noviembre</strong> (abre el mercado de la Sagrada Família) al <strong>6 de enero</strong>. Las luces se encienden el <strong>jueves 26 de noviembre</strong> a las 18:00.</p></div>
+<div class="guide__tip"><h3>📅 Cuándo</h3><p>Del <strong>21 de noviembre</strong> (abre el mercado de la Sagrada Família) al <strong>6 de enero</strong>. Las luces se encendieron el <strong>jueves 26 de noviembre</strong> a las 18:00.</p></div>
 <div class="guide__tip"><h3>🕔 Horario de las luces</h3><p>De domingo a jueves, de <strong>17:30 a 01:00</strong>; viernes y sábados, hasta las <strong>02:00</strong>. El 24, 25 y 31 de diciembre y el 5 de enero, también hasta las 02:00.</p></div>
 <div class="guide__tip"><h3>💶 Precio</h3><p>Casi todo es <strong>gratis</strong>: luces, mercados, la proyección de Sant Jaume y la cabalgata.</p></div>
 <div class="guide__tip"><h3>🚇 Cómo moverte</h3><p>En <strong>metro</strong>: Passeig de Gràcia (L2, L3, L4) para las luces, Jaume I (L4) para la Catedral y Sant Jaume, y Sagrada Família (L2, L5).</p></div>

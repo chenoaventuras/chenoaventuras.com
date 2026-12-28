@@ -36,7 +36,7 @@ actividades:
 faqTitulo: "Dudas sobre la Navidad en Girona"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad de Girona en 2026?"
-    a: "El viernes 27 de noviembre de 2026. A las 17:00 sale una cercavila del carrer del Migdia a la plaça de Catalunya; a las 18:00 la compañía Cascai Teatre presenta «La primera llum de Nadal» y se encienden las luces, con el botón pulsado por comerciantes que se jubilan este año; a las 19:00, una chocolatada popular inaugura el mercado de Nadal."
+    a: "El viernes 27 de noviembre de 2026. A las 17:00 salió una cercavila del carrer del Migdia a la plaça de Catalunya; a las 18:00 la compañía Cascai Teatre presenta «La primera llum de Nadal» y se encienden las luces, con el botón pulsado por comerciantes que se jubilan este año; a las 19:00, una chocolatada popular inaugura el mercado de Nadal."
   - q: "¿Dónde está el mercado de Navidad de Girona?"
     a: "En la plaça de la Independència, con artesanía, figuras de belén, juguetes de madera y productos gastronómicos. Abre del 27 de noviembre al 5 de enero, de 10:30 a 21:00, con entrada libre; el 24 y el 31 de diciembre y el 5 de enero cierra a las 19:00 y no abre el 25 ni el 26 de diciembre ni el 1 de enero."
   - q: "¿Cuándo es la pista de hielo de Girona 2026?"

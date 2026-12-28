@@ -44,7 +44,7 @@ faq:
   - q: "¿Dónde ver los belenes de Cartagena?"
     a: "El del Palacio Consistorial abre el 4 de diciembre a las 18:30; el municipal de la plaza de San Francisco, del 6 de diciembre al 10 de enero (10:00-22:00); y el belén a tamaño real de las Antiguas Puertas de Madrid, del 12 de diciembre al 6 de enero. Hay belenes vivientes en Pozo Estrecho y de la Cofradía California (28 de diciembre)."
   - q: "¿Qué es Lucidum Aqua?"
-    a: "Una experiencia inmersiva con figuras de luz y seda en el parque de la Rambla. Se inaugura el 17 de diciembre a las 20:30 y está abierta hasta el 9 de enero."
+    a: "Una experiencia inmersiva con figuras de luz y seda en el parque de la Rambla. Se inauguró el 17 de diciembre a las 20:30 y está abierta hasta el 9 de enero."
   - q: "¿Cuándo llega Papá Noel a Cartagena?"
     a: "El desfile es el martes 22 de diciembre a las 18:30, desde la plaza del Ayuntamiento por la calle Mayor, Puertas de Murcia, Jabonerías, Tolosa Latour y la calle del Carmen hasta la plaza del Icue. Las recepciones son el 22 (20:00-22:00), el 23 (11:00-13:30 y 17:00-20:00) y el 24 (11:00-13:30)."
   - q: "¿Cómo son las Preúvas y la Nochevieja en Cartagena?"
@@ -72,7 +72,7 @@ Te dejo fechas, horarios y lugares 👇
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Cartagena en Navidad</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cartagena-que-ver/puerto.webp" alt="Puerto de Cartagena" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Puerto de Cartagena</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Encendido y mercado</span></p><p>La Explanada del Puerto acoge el encendido y, desde el 17 de diciembre, el mercado. (Foto de otra época del año).</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cartagena-que-ver/consistorial.webp" alt="Palacio Consistorial de Cartagena" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Palacio Consistorial</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Belén desde el 4 dic</span></p><p>En el Palacio Consistorial se inaugura el belén el 4 de diciembre a las 18:30. (Foto de otra época del año).</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cartagena-que-ver/consistorial.webp" alt="Palacio Consistorial de Cartagena" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Palacio Consistorial</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Belén desde el 4 dic</span></p><p>En el Palacio Consistorial se inauguró el belén el 4 de diciembre a las 18:30. (Foto de otra época del año).</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cartagena-que-ver/teatro.webp" alt="Teatro Romano de Cartagena" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Teatro Romano</h3><p class="gcard__meta"><span class="gcard__price">Todo el año</span><span class="gcard__age">Consulta horarios</span></p><p>El gran clásico de Cartagena. Más en mi guía de <a href="/blog/cartagena-que-ver.html">qué ver en Cartagena</a>. (Foto de otra época del año).</p></div></li>
 </ol>
 

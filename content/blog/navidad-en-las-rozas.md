@@ -38,7 +38,7 @@ faq:
   - q: "¿Qué pistas de hielo hay en Las Rozas esta Navidad?"
     a: "Dos: la del bulevar de la calle Camilo José Cela (prevista del 27 de noviembre al 9 de enero) y la de la calle Real, junto a Javerianas (prevista del 28 de noviembre al 10 de enero). Las fechas dependen de la meteorología."
   - q: "¿Cuándo es el mercado navideño de Las Rozas?"
-    a: "Empieza el 4 de diciembre en la calle Real y se mantiene hasta el 6 de enero."
+    a: "Empezó el 4 de diciembre en la calle Real y se mantiene hasta el 6 de enero."
   - q: "¿Qué es Navilandia?"
     a: "Un espacio con talleres, juegos, animación y Casa de Papá Noel, de inspiración escandinava, en el Centro Multiusos Alcalde Bonifacio de Santiago. Abre el 18 de diciembre y se inaugura oficialmente el 19."
   - q: "¿Cuándo es el Vals de la Navidad?"

@@ -39,7 +39,7 @@ faq:
   - q: "¿Hay pista de hielo en Granada en Navidad 2026?"
     a: "Sí, dentro de Inverland, el poblado navideño del Paseo del Salón, que abrió el 2 de diciembre y sigue hasta el 6 de enero. Además de la pista tiene tirolina, carrusel y trenecito."
   - q: "¿Cuándo se encienden las luces de Navidad de Granada en 2026?"
-    a: "El miércoles 2 de diciembre de 2026. El acto empieza a las 18:30 en Puerta Real con música en directo y un pasacalles que sale de la plaza del Carmen a las 18:45; el encendido oficial es a las 19:30."
+    a: "El miércoles 2 de diciembre de 2026. El acto empezó a las 18:30 en Puerta Real con música en directo y un pasacalles que sale de la plaza del Carmen a las 18:45; el encendido oficial es a las 19:30."
   - q: "¿Dónde es el encendido de luces de Granada?"
     a: "En Puerta Real. Este año el acto se hace allí en lugar de en la plaza del Carmen, que es donde sale el pasacalles."
   - q: "¿Hasta cuándo están las luces de Navidad en Granada?"

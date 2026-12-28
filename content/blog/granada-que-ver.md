@@ -50,7 +50,7 @@ Hay ciudades bonitas y luego está **Granada**: un palacio nazarí colgado sobre
 
 En este post te cuento todo lo que necesitas: cómo conseguir entradas para la Alhambra (que es lo que más quebraderos de cabeza da), qué ver en el Albaicín y el Sacromonte, los mejores miradores, dónde aparcar sin llevarte una multa y qué hacer si te sobra un día 👇
 
-<div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Las luces se encienden el 2 de diciembre en Puerta Real. Horarios, el abeto de Plaza Nueva y los belenes en mi post de <a href="/blog/navidad-en-granada.html">Navidad en Granada 2026</a>.</div>
+<div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Las luces se encendieron el 2 de diciembre en Puerta Real. Horarios, el abeto de Plaza Nueva y los belenes en mi post de <a href="/blog/navidad-en-granada.html">Navidad en Granada 2026</a>.</div>
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Al pie de <strong>Sierra Nevada</strong>, en Andalucía oriental. A unos <strong>420 km de Madrid</strong> y a hora y media de la costa. <strong>Tiempo:</strong> <strong>Dos días</strong> para verla bien: uno entero para la Alhambra y otro para el Albaicín, el Sacromonte y el centro. <strong>Entradas:</strong> La Alhambra general cuesta <strong>21 € en taquilla</strong> (unos 22,27 € online). Cómprala con <strong>semanas de antelación</strong>.</div>
 

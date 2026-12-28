@@ -75,7 +75,7 @@ Te cuento qué hay, con horarios 👇
 
 <div class="guide__head"><span class="eyebrow">Apunta las fechas</span><h2>Fechas clave en Murcia</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>⭐ Belén municipal</h3><p>Se inaugura el <strong>7 de diciembre a las 18:00</strong> en el Palacio Episcopal. Hay cerca de 50 belenes en el municipio.</p></div>
+<div class="guide__tip"><h3>⭐ Belén municipal</h3><p>Se inauguró el <strong>7 de diciembre a las 18:00</strong> en el Palacio Episcopal. Hay cerca de 50 belenes en el municipio.</p></div>
 <div class="guide__tip"><h3>🚁 Drones y Emisario Real</h3><p>El <strong>4 de enero</strong>, con espectáculo de drones y la llegada del Emisario Real a la Glorieta.</p></div>
 <div class="guide__tip"><h3>👑 Cabalgata de Reyes</h3><p>El <strong>5 de enero a las 17:00</strong>, de la avenida San Juan de la Cruz a la plaza Circular. Los Reyes llegan por la mañana al Ayuntamiento.</p></div>
 </div>

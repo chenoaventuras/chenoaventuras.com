@@ -44,7 +44,7 @@ faq:
   - q: "¿Cuándo abre el mercado navideño de Elche?"
     a: "La Plaza de la Navidad y el Mercado Navideño se inauguraron el 4 de diciembre. El Belén Municipal y el pregón de Navidad fueron el 5 de diciembre."
   - q: "¿Cuándo es la cabalgata de Papá Noel de Elche?"
-    a: "El 19 de diciembre. El Belén Viviente del Hort del Xocolater se inaugura el 25 de diciembre."
+    a: "El 19 de diciembre. El Belén Viviente del Hort del Xocolater se inauguró el 25 de diciembre."
   - q: "¿Qué son las Fiestas de la Venida de la Virgen?"
     a: "Se celebran del 26 al 30 de diciembre en Elche y mezclan tradición y Navidad: el programa municipal las incluye en el calendario navideño."
   - q: "¿Cómo es la Nochevieja en Elche?"
