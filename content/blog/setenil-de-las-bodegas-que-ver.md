@@ -111,7 +111,7 @@ Te cuento qué ver, el origen de su curioso nombre y cómo llegar 👇
 <div class="guide__howto"><p>Lo más práctico es ir en <strong>coche</strong>; desde Ronda se llega por Arriate. Distancias y tiempos aproximados:</p><ul class="guide__prices">
 <li><span>Desde <strong>Olvera</strong></span><b>17 km · 20 min</b></li>
 <li><span>Desde <strong><a href="/blog/ronda-que-ver.html">Ronda</a></strong></span><b>19 km · 25 min</b></li>
-<li><span>Desde <strong>Marbella</strong></span><b>75 km · 1 h 20 min</b></li>
+<li><span>Desde <strong><a href="/blog/marbella-que-ver.html">Marbella</a></strong></span><b>75 km · 1 h 20 min</b></li>
 <li><span>Desde <strong>Málaga</strong></span><b>100 km · 1 h 40 min</b></li>
 <li><span>Desde <strong>Jerez</strong></span><b>105 km · 1 h 40 min</b></li>
 <li><span>Desde <strong>Sevilla</strong></span><b>115 km · 1 h 45 min</b></li>
