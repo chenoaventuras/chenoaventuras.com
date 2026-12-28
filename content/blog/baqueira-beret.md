@@ -1,8 +1,9 @@
 ---
 title: 'Baqueira Beret: la estación de esquí más grande de España (temporada 2026-2027)'
-seoTitle: 'Baqueira Beret 2026-2027: apertura, forfait (71,50 €) y cómo llegar'
-seoDescription: 'Baqueira Beret, en el Valle de Arán (Lleida): apertura aplazada por falta de nieve (iba a ser el 28 de noviembre de 2026), forfait de día a 71,50 €, sus cuatro zonas (Baqueira, Beret, Bonaigua y Baciver), el nuevo aparcamiento de pago y cómo llegar.'
+seoTitle: 'Baqueira Beret: forfait (71,50 €), pistas abiertas y cómo llegar'
+seoDescription: 'Baqueira Beret, en el Valle de Arán (Lleida): abierta desde el 19 de diciembre de 2026, forfait de día a 71,50 €, sus cuatro zonas (Baqueira, Beret, Bonaigua y Baciver), el nuevo aparcamiento de pago y cómo llegar.'
 date: 2026-11-19T14:00:00.000Z
+updated: 2026-12-28
 lugar: 'Baqueira Beret'
 provincia: 'Lleida'
 lat: 42.6983
@@ -23,7 +24,7 @@ actividadesTitulo: 'Clases en Baqueira Beret'
 faqTitulo: "Dudas sobre Baqueira Beret"
 faq:
   - q: "¿Cuándo abre Baqueira Beret en la temporada 2026-2027?"
-    a: "Iba a abrir el 28 de noviembre de 2026, pero el 24 de noviembre aplazó el inicio de temporada por falta de nieve y dará una nueva fecha según cómo evolucione. El cierre previsto es el 4 de abril de 2027."
+    a: "Abrió el sábado 19 de diciembre de 2026 con 54 km, tras aplazar el inicio por falta de nieve. El 24 de diciembre tenía 101 km esquiables y preveía llegar a 133. El cierre previsto es el 4 de abril de 2027."
   - q: "¿Cuánto cuesta el forfait de un día en Baqueira en 2026-2027?"
     a: "71,50 € el día suelto para adulto. Si compras el fin de semana, sale a 66,50 € por día. El forfait de temporada general cuesta 1.400 € para adultos."
   - q: "¿Hay que pagar el aparcamiento en Baqueira?"
@@ -39,14 +40,14 @@ En el **Valle de Arán**, el rincón más atlántico del Pirineo catalán, está
 
 Te cuento las fechas de esta temporada, cuánto cuesta y cómo organizarte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Baqueira Beret</strong> es la estación más grande de España, en el Valle de Arán. El forfait de día para adulto cuesta 71,50 € y el cierre previsto es el 4 de abril de 2027. La apertura del 28 de noviembre se aplazó por falta de nieve: confirma la fecha en su web antes de ir.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Baqueira Beret</strong> es la estación más grande de España, en el Valle de Arán. El forfait de día para adulto cuesta 71,50 € y el cierre previsto es el 4 de abril de 2027. Está <strong>abierta desde el 19 de diciembre</strong>: el 24 tenía 101 km esquiables, con previsión de llegar a 133.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>⛷️</b><span>La más grande de España</span></div><div><b>🏔️</b><span>4 zonas</span></div><div><b>🎟️</b><span>71,50 € el día</span></div><div><b>📅</b><span>28 nov - 4 abr</span></div><div><b>🧀</b><span>Cocina aranesa</span></div></div>
+<div class="etiles"><div><b>⛷️</b><span>La más grande de España</span></div><div><b>🏔️</b><span>4 zonas</span></div><div><b>🎟️</b><span>71,50 € el día</span></div><div><b>📅</b><span>19 dic - 4 abr</span></div><div><b>🧀</b><span>Cocina aranesa</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Temporada 2026-2027</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📅 Fechas</h3><p>La apertura del <strong>28 de noviembre</strong> se ha <strong>aplazado por falta de nieve</strong>; la estación dará nueva fecha cuando nieve. Cierre previsto el <strong>4 de abril de 2027</strong>. Mira las <a href="/blog/apertura-estaciones-esqui-2026.html">fechas de apertura de todas las estaciones</a>.</p></div>
+<div class="guide__tip"><h3>📅 Fechas</h3><p><strong>Abierta desde el 19 de diciembre de 2026</strong>. El 24 tenía 101 km esquiables y preveía llegar a 133. Cierre previsto el <strong>4 de abril de 2027</strong>. Mira las <a href="/blog/apertura-estaciones-esqui-2026.html">fechas de apertura de todas las estaciones</a>.</p></div>
 <div class="guide__tip"><h3>🎟️ Forfait</h3><ul class="guide__prices"><li><span>Día (adulto)</span><b>71,50 €</b></li><li><span>Fin de semana (por día)</span><b>66,50 €</b></li><li><span>Temporada (adulto)</span><b>1.400 €</b></li></ul></div>
 <div class="guide__tip"><h3>🅿️ Novedad</h3><p>El aparcamiento de la <strong>cota 1500</strong> pasa a ser de pago (hasta unos 12 € al día), y hay un <strong>telesilla nuevo</strong> en la cota 1800.</p></div>
 </div>

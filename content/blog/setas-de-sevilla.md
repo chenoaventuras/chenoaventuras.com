@@ -1,8 +1,9 @@
 ---
 title: 'Setas de Sevilla: el mirador sobre la estructura de madera más grande del mundo'
 seoTitle: 'Setas de Sevilla: precio (16 €), horario y mejor hora para subir'
-seoDescription: 'Setas de Sevilla (Metropol Parasol): la entrada cuesta desde 16 € e incluye el Mirador 360º, la película Feeling Sevilla y el espectáculo de luces Aurora. Horario hasta la 1:00, el Antiquarium romano y consejos.'
+seoDescription: 'Setas de Sevilla (Metropol Parasol): la entrada cuesta desde 16 € e incluye el Mirador 360º, la película Feeling Sevilla y el espectáculo de luces Aurora. Horario de invierno y verano, el Antiquarium romano y consejos.'
 date: 2026-11-18T14:00:00.000Z
+updated: 2026-12-28
 lugar: 'Setas de Sevilla'
 provincia: 'Sevilla'
 lat: 37.3934
@@ -32,7 +33,7 @@ faq:
   - q: "¿Cuánto cuesta subir a las Setas de Sevilla?"
     a: "La entrada general cuesta desde 16 € e incluye el Mirador 360º, la película multisensorial «Feeling Sevilla» y, por la noche, el espectáculo de luces «Aurora»."
   - q: "¿Qué horario tienen las Setas de Sevilla?"
-    a: "Abren todos los días de 9:30 a 1:00 de la madrugada, con último acceso a las 0:15. El espectáculo Aurora es de 21:30 a 1:00 (de abril a octubre)."
+    a: "De noviembre a marzo, todos los días de 9:30 a 0:30, con último acceso a las 23:45 y el espectáculo Aurora de 17:30 a 0:30. De abril a octubre abren hasta la 1:00, con último acceso a las 0:15 y Aurora desde las 21:30."
   - q: "¿Cuál es la mejor hora para subir a las Setas?"
     a: "Al atardecer: ves la puesta de sol sobre los tejados con la Giralda al fondo y, al anochecer, empiezan las luces. Por la mañana temprano hay menos gente."
   - q: "¿Qué hay debajo de las Setas de Sevilla?"
@@ -48,15 +49,15 @@ En plena **Plaza de la Encarnación**, entre casas encaladas e iglesias barrocas
 
 Te cuento cuánto cuesta, a qué hora subir y lo que hay escondido debajo 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Entrada:</strong> La general cuesta <strong>desde 16 €</strong> e incluye el <strong>Mirador 360º</strong>, la película <strong>«Feeling Sevilla»</strong> y el espectáculo de luces <strong>«Aurora»</strong>. <strong>Horario:</strong> Todos los días de <strong>9:30 a 1:00</strong>. Último acceso, a las <strong>0:15</strong>. Aurora, de 21:30 a 1:00 (de abril a octubre).</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Entrada:</strong> La general cuesta <strong>desde 16 €</strong> e incluye el <strong>Mirador 360º</strong>, la película <strong>«Feeling Sevilla»</strong> y el espectáculo de luces <strong>«Aurora»</strong>. <strong>Horario:</strong> En invierno (nov-mar), de <strong>9:30 a 0:30</strong>, con último acceso a las <strong>23:45</strong> y Aurora desde las 17:30. De abril a octubre, hasta la <strong>1:00</strong> y Aurora desde las 21:30.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🍄</b><span>Madera gigante</span></div><div><b>🌇</b><span>Mirador 360º</span></div><div><b>🌃</b><span>Abierto hasta la 1:00</span></div><div><b>🏺</b><span>Ruinas romanas</span></div><div><b>🎟️</b><span>Desde 16 €</span></div></div>
+<div class="etiles"><div><b>🍄</b><span>Madera gigante</span></div><div><b>🌇</b><span>Mirador 360º</span></div><div><b>🌃</b><span>Abierto de noche</span></div><div><b>🏺</b><span>Ruinas romanas</span></div><div><b>🎟️</b><span>Desde 16 €</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Precio y horario</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Entrada</h3><p>La general cuesta <strong>desde 16 €</strong> e incluye el <strong>Mirador 360º</strong>, la película <strong>«Feeling Sevilla»</strong> y el espectáculo de luces <strong>«Aurora»</strong>.</p></div>
-<div class="guide__tip"><h3>🕒 Horario</h3><p>Todos los días de <strong>9:30 a 1:00</strong>. Último acceso, a las <strong>0:15</strong>. Aurora, de 21:30 a 1:00 (de abril a octubre).</p></div>
+<div class="guide__tip"><h3>🕒 Horario</h3><p>En invierno (nov-mar), de <strong>9:30 a 0:30</strong>, con último acceso a las <strong>23:45</strong> y Aurora desde las 17:30. De abril a octubre, hasta la <strong>1:00</strong> y Aurora desde las 21:30.</p></div>
 <div class="guide__tip"><h3>🌅 Mejor hora</h3><p>Sube <strong>una hora antes del atardecer</strong>: verás la ciudad con luz dorada y, después, encendida.</p></div>
 </div>
 
@@ -66,7 +67,7 @@ Te cuento cuánto cuesta, a qué hora subir y lo que hay escondido debajo 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/setas-de-sevilla/madera.webp" alt="Retícula de madera de las Setas de Sevilla vista desde abajo" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La retícula de madera</h3><p>Miles de piezas de madera encajadas forman una cuadrícula que, según la luz, parece un panal o una ola.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/setas-de-sevilla/pasarela.webp" alt="Pasarela ondulante sobre la cubierta de las Setas de Sevilla" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La pasarela</h3><p>Un recorrido que sube y baja por encima de las setas. Vas caminando literalmente sobre la estructura.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/setas-de-sevilla/giralda.webp" alt="Vista de la Giralda y la catedral desde el mirador de las Setas" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El Mirador 360º</h3><p>El punto más alto, con Sevilla entera alrededor: la <strong>Giralda</strong>, las torres de las iglesias y, al fondo, la Torre Sevilla.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/setas-de-sevilla/noche.webp" alt="Las Setas de Sevilla iluminadas de noche" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>De noche</h3><p>Al anochecer la estructura se ilumina, y de abril a octubre hay espectáculo de luces, <strong>Aurora</strong>, sobre la pasarela.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/setas-de-sevilla/noche.webp" alt="Las Setas de Sevilla iluminadas de noche" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>De noche</h3><p>Al anochecer la estructura se ilumina, y empieza <strong>Aurora</strong>, el espectáculo de luces sobre la pasarela. En invierno arranca a las 17:30, así que lo ves aunque no trasnoches.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/setas-de-sevilla/antiquarium.webp" alt="Escaleras y entrada al Antiquarium bajo las Setas de Sevilla" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El Antiquarium</h3><p>Bajo la plaza, los restos de casas <strong>romanas</strong> con mosaicos y de época andalusí que aparecieron al excavar. Se visita con entrada aparte.</p></div></li>
 </ol>
 
@@ -89,4 +90,4 @@ Te cuento cuánto cuesta, a qué hora subir y lo que hay escondido debajo 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Precio y horario consultados en noviembre de 2026 en la web oficial, setasdesevilla.com. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_2019_(3).jpg" target="_blank" rel="noopener">Gzzz</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_5.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_9.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_11.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg" target="_blank" rel="noopener">Benjamin Smith</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Parasol_Metropol_Sevilla.JPG" target="_blank" rel="noopener">Michimaya</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_2019_(7).jpg" target="_blank" rel="noopener">Gzzz</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Precio y horario consultados el 28 de diciembre de 2026 en la web oficial, setasdesevilla.com. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_2019_(3).jpg" target="_blank" rel="noopener">Gzzz</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_5.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_9.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_11.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg" target="_blank" rel="noopener">Benjamin Smith</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Parasol_Metropol_Sevilla.JPG" target="_blank" rel="noopener">Michimaya</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_2019_(7).jpg" target="_blank" rel="noopener">Gzzz</a> (CC BY-SA 4.0).</p>
