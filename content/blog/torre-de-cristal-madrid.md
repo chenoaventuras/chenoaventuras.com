@@ -33,17 +33,21 @@ faq:
   - q: "¿Cuántas plantas tiene la Torre de Cristal?"
     a: "50 plantas, según el registro del CTBUH (el organismo internacional de rascacielos). Algunas fuentes hablan de 52 contando las técnicas."
   - q: "¿Cuánto miden las Cuatro Torres?"
-    a: "Torre de Cristal, 249 m; Torre Cepsa, 248 m; Torre PwC, 236 m; y Torre Emperador, 224 m. La quinta, Caleido, ronda los 175-180 m."
+    a: "Torre de Cristal, 249 m; Torre Moeve (antes Cepsa), 248 m; Torre PwC, 236 m; y Torre Emperador, 224 m. La quinta, Caleido, mide 181 m."
+  - q: "¿Se puede subir a las 4 Torres de Madrid?"
+    a: "No hay mirador público en ninguna. Para ver Madrid desde arriba puedes comer en el restaurante Élkar (planta 33 de la Torre Emperador) o alojarte en el hotel Eurostars Madrid Tower, en la Torre PwC."
   - q: "¿Se puede subir a la Torre de Cristal?"
     a: "No, son oficinas privadas y no tiene mirador público."
+  - q: "¿Cuál es la torre más alta de España?"
+    a: "Entre los edificios, la Torre de Cristal, con 249 metros. Si se cuentan antenas, la Torreta de Guardamar (Alicante) ronda los 380 metros, y la Torre de Collserola (Barcelona) mide 288."
   - q: "¿Quién la diseñó?"
     a: "El arquitecto argentino César Pelli. Se terminó en 2008."
   - q: "¿Dónde están las Cuatro Torres de Madrid?"
     a: "Al final del Paseo de la Castellana, junto a la estación de Chamartín."
-  - q: "¿Dónde está la Torre de Cristal?"
-    a: "En las Cuatro Torres, al norte del Paseo de la Castellana (Madrid). La parada de metro más cercana es Begoña."
-  - q: "¿Dónde subir a un mirador en Madrid si no se puede subir a la Torre de Cristal?"
-    a: "Una opción es el Mirador Madrid, en el Palacio de Cibeles (CentroCentro): se sube con entrada de pago (pases desde unos 4,50 € según Madrid Destino) y hay visitas guiadas gratuitas de 30 minutos con reserva previa (martes y jueves a las 11:30 y miércoles y viernes a las 17:00, según CentroCentro). Confirma horarios y precios en su web. Tienes más opciones en nuestro post de miradores de Madrid."
+  - q: "¿Cómo llegar a la Torre de Cristal?"
+    a: "En metro, bájate en Begoña (línea 10). En Cercanías, en Chamartín, a unos 20 minutos a pie. Está en el Paseo de la Castellana, 259."
+  - q: "¿Dónde subir a un mirador en Madrid?"
+    a: "El Mirador Madrid, en el Palacio de Cibeles: 4 € la entrada general, de martes a domingo de 10:30 a 14:00 y de 16:00 a 19:30. Tienes más opciones en nuestro post de miradores de Madrid."
 guia: /assets/guias/guia-madrid-curioso-chenoaventuras.pdf
 guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:
@@ -61,14 +65,14 @@ comer:
     o: 882
     t: "Restaurante especializado en tapas"
     d: "C. de Pedro Rico, 41"
-updated: 2026-12-15
+updated: 2026-12-28
 comerFecha: "diciembre de 2026"
 ---
 Al norte de la Castellana hay cuatro gigantes que se ven desde casi todo Madrid. El más alto es la **Torre de Cristal**: **249 metros** y **50 plantas**. Es el **edificio más alto de España** y uno de los más altos de la Unión Europea.
 
 Te cuento sus curiosidades y dónde hacer las mejores fotos de las Cuatro Torres 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Torre de Cristal</strong> mide <strong>249 metros</strong> y tiene <strong>50 plantas</strong>: es el <strong>edificio más alto de España</strong>. Está en las Cuatro Torres, junto a Chamartín, y <strong>no se puede subir</strong> (son oficinas privadas, sin mirador público). Le sigue la Torre Cepsa (hoy Moeve), con unos 248 m.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Torre de Cristal</strong> mide <strong>249 metros</strong> y tiene <strong>50 plantas</strong>: es el <strong>edificio más alto de España</strong>. Está en las Cuatro Torres, junto a Chamartín, y <strong>no se puede subir</strong> (son oficinas privadas, sin mirador público). Le siguen la Torre Moeve, antes Cepsa (248 m), la Torre PwC (236 m) y la Torre Emperador (224 m).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏢</b><span>Rascacielos más alto</span></div><div><b>🪟</b><span>Reflejos</span></div><div><b>🌙</b><span>De noche</span></div><div><b>📏</b><span>Récord</span></div><div><b>🏙️</b><span>Cuatro Torres</span></div></div>
@@ -81,11 +85,12 @@ Te cuento sus curiosidades y dónde hacer las mejores fotos de las Cuatro Torres
 </div>
 
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>El edificio más alto de España</h2></div>
-<p>La diseñó el arquitecto argentino <strong>César Pelli</strong> y se terminó en <strong>2008</strong>. Su forma acaba en planos inclinados, como un <strong>cristal tallado</strong>, y toda la fachada es de vidrio: según cómo le dé la luz, cambia de color.</p><p>Las otras torres del conjunto son la Torre Emperador (antes Torre Espacio), la Torre PwC y la Torre Cepsa, a las que se sumó después una quinta, la Torre Caleido.</p><div class="guide__legend"><h3>📏 Un récord europeo</h3><p>Es el edificio más alto de España y el <strong>cuarto más alto de la Unión Europea</strong>. En días claros, las torres se ven desde la sierra de Madrid.</p></div>
+<p>La diseñó el arquitecto argentino <strong>César Pelli</strong> y se terminó en <strong>2008</strong>. Su forma acaba en planos inclinados, como un <strong>cristal tallado</strong>, y toda la fachada es de vidrio: según cómo le dé la luz, cambia de color.</p><p>Las otras torres del conjunto son la Torre Emperador (antes Torre Espacio), la Torre PwC y la Torre Cepsa, a las que se sumó después una quinta, la Torre Caleido.</p><div class="guide__legend"><h3>🌿 Un jardín en el último piso</h3><p>En lo más alto, detrás del cristal, hay un <strong>jardín vertical de 600 m²</strong>. No se visita, pero se adivina desde fuera. El edificio tiene además 27 ascensores y 44.000 m² de vidrio en la fachada.</p></div>
+<div class="guide__legend"><h3>📏 ¿Edificio o torre? No es lo mismo</h3><p>La Torre de Cristal es el <strong>edificio</strong> más alto de España y el cuarto de la Unión Europea. Si cuentas antenas y torres de comunicaciones, hay cosas más altas: la <strong>Torreta de Guardamar</strong> (Alicante), una antena de unos 380 metros, y la <strong>Torre de Collserola</strong> (Barcelona), de 288.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Alturas</span><h2>Cuánto miden las Cuatro Torres (y la quinta)</h2></div>
-<ul class="guide__prices" style="margin:0 0 1rem;"><li><span>🥇 Torre de Cristal</span><b>249 m · 50 plantas</b></li><li><span>🥈 Torre Cepsa (hoy Torre Moeve)</span><b>248 m</b></li><li><span>🥉 Torre PwC</span><b>236 m</b></li><li><span>Torre Emperador (antes Torre Espacio)</span><b>224 m</b></li><li><span>Torre Caleido (la quinta)</span><b>unos 175-180 m</b></li></ul>
-<p>La Torre de Cristal le gana a la Torre Cepsa por <strong>menos de un metro</strong>. Las cifras de plantas cambian según la fuente, porque unas cuentan solo las de oficinas y otras también las técnicas.</p>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Torre</th><th>Altura</th><th>Qué hay dentro</th></tr></thead><tbody><tr><td>🥇 <strong>Torre de Cristal</strong></td><td><strong>249 m</strong></td><td>Oficinas y un jardín en lo alto</td></tr><tr><td>🥈 Torre Moeve (antes Cepsa)</td><td>248 m</td><td>Oficinas; es de Norman Foster</td></tr><tr><td>🥉 Torre PwC</td><td>236 m</td><td>Hotel Eurostars Madrid Tower</td></tr><tr><td>Torre Emperador (antes Espacio)</td><td>224 m</td><td>Oficinas y el restaurante Élkar</td></tr><tr><td>Caleido (la quinta, de 2021)</td><td>181 m</td><td>Zona comercial y espacios verdes</td></tr></tbody></table></div>
+<p>La Torre de Cristal le gana a la Torre Moeve por <strong>menos de un metro</strong>. Las cifras de plantas cambian según la fuente, porque unas cuentan solo las de oficinas y otras también las técnicas.</p>
 
 <div class="guide__head"><span class="eyebrow">Fotos</span><h2>Dónde ver la Torre de Cristal</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -95,10 +100,16 @@ Te cuento sus curiosidades y dónde hacer las mejores fotos de las Cuatro Torres
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Alternativa</span><h2>¿Dónde subir a ver Madrid desde arriba?</h2></div>
-<p>La Torre de Cristal <strong>no tiene mirador público</strong>, así que si buscabas subir a lo alto, hay otras opciones. Una de las más conocidas es el <strong>Mirador Madrid</strong>, en el <strong>Palacio de Cibeles</strong> (CentroCentro): se sube con entrada de pago (pases desde unos <strong>4,50 €</strong> según Madrid Destino) y hay <strong>visitas guiadas gratuitas</strong> de 30 minutos, con aforo de 9 personas y reserva previa (martes y jueves a las 11:30, miércoles y viernes a las 17:00, según CentroCentro). Confirma precios y horarios en su web antes de ir. Tienes más ideas, gratis y de pago, en <a href="/blog/miradores-de-madrid.html">los mejores miradores de Madrid</a>.</p>
+<p>A la Torre de Cristal no se sube, pero en las torres de al lado sí hay dos formas de ver Madrid desde arriba, consumiendo o durmiendo allí:</p>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🍽️ Restaurante Élkar</h3><p>En la <strong>planta 33 de la Torre Emperador</strong>, a unos 160 metros. Turismo de Madrid lo presenta como el restaurante más alto de España. Reserva y confirma horario en su web.</p></div>
+<div class="guide__tip"><h3>🛏️ Eurostars Madrid Tower</h3><p>Hotel de 5 estrellas que ocupa las <strong>primeras 30 plantas de la Torre PwC</strong>, con habitaciones con vistas y comedor panorámico.</p></div>
+<div class="guide__tip"><h3>🏛️ Mirador Madrid</h3><p>En el <strong>Palacio de Cibeles</strong>, el mirador público de toda la vida: <strong>4 €</strong> (2 € reducida; +0,50 € si compras por internet). De martes a domingo, 10:30-14:00 y 16:00-19:30, con pases cada 30 minutos.</p></div>
+</div>
+<p>El Mirador Madrid cierra los lunes, el 24, 25 y 31 de diciembre y el 1, 5 y 6 de enero. Hay visitas guiadas gratuitas con reserva: martes y jueves a las 11:30, y miércoles y viernes a las 17:00. Tienes más ideas, gratis y de pago, en <a href="/blog/miradores-de-madrid.html">los mejores miradores de Madrid</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a las Cuatro Torres</h2></div>
-<div class="guide__howto"><p>En metro, parada <strong>Begoña</strong> (línea 10) o <strong>Chamartín</strong>. En tren de Cercanías, estación de Chamartín.</p><p>Desde allí, la Torre de Cristal está a unos minutos a pie por la Castellana.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Torre%20de%20Cristal%2C%20Paseo%20de%20la%20Castellana%20259C%2C%20Madrid" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p><strong>En metro:</strong> la parada más cercana es <strong>Begoña</strong> (línea 10). Desde <strong>Chamartín</strong> (líneas 1 y 10) también se llega andando.</p><p><strong>En tren:</strong> Cercanías hasta Chamartín. La Torre de Cristal queda a 1,5 km, unos 20 minutos a pie.</p><p><strong>En autobús:</strong> pasan cerca las líneas 66, 67, 124, 134, 135, 147, 173, 174, 175, 176, 178 y 179.</p><p><strong>Dirección:</strong> Paseo de la Castellana, 259. Las torres tienen aparcamiento subterráneo.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Torre%20de%20Cristal%2C%20Paseo%20de%20la%20Castellana%20259C%2C%20Madrid" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz fotos desde lejos</b>: desde parques altos de Madrid se ve el skyline completo con las torres.</li><li><b>Ve al atardecer</b>: el vidrio se tiñe de naranja y rosa.</li><li><b>Combina</b>: con un paseo por la Castellana o el Santiago Bernabéu, que está cerca.</li></ul></div>
 
@@ -111,4 +122,4 @@ Te cuento sus curiosidades y dónde hacer las mejores fotos de las Cuatro Torres
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Horarios y precios pueden cambiar: consúltalos en la web oficial antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ATorre_de_Cristal_%28Madrid%29_-_03.jpg" target="_blank" rel="noopener">Carlos Delgado</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMadrid_-_CTBA%2C_Torre_Espacio%2C_Torre_de_Cristal_y_Torre_PwC.JPG" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ANightCTBA.jpg" target="_blank" rel="noopener">Elfodelbosque</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_Sacyr_Vallehermoso_%26_Torre_Caja_Madrid_reflejadas_en_Torre_de_Cristal.jpg" target="_blank" rel="noopener">Carlos Delgado</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Alturas de las torres, precios y horarios según Turismo de Madrid; otros datos, de Wikipedia y de la web de Eurostars. Consultado en diciembre de 2026. Horarios y precios pueden cambiar: consúltalos en la web oficial antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ATorre_de_Cristal_%28Madrid%29_-_03.jpg" target="_blank" rel="noopener">Carlos Delgado</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMadrid_-_CTBA%2C_Torre_Espacio%2C_Torre_de_Cristal_y_Torre_PwC.JPG" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ANightCTBA.jpg" target="_blank" rel="noopener">Elfodelbosque</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_Sacyr_Vallehermoso_%26_Torre_Caja_Madrid_reflejadas_en_Torre_de_Cristal.jpg" target="_blank" rel="noopener">Carlos Delgado</a> (CC BY-SA 3.0).</p>
