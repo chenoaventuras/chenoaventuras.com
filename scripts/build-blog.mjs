@@ -349,7 +349,7 @@ function dateLine(p) {
 
 // Miniatura de 640 px (si existe) para tarjetas y mapa; el hero del post usa la original.
 function thumbOf(cover) {
-  if (!cover || !/^\/assets\/img\/(instagram|blog)\/[^/]+\.webp$/.test(cover)) return cover;
+  if (!cover || !/^\/assets\/img\/(instagram|blog)\/.+\.webp$/.test(cover) || /-640\.webp$/.test(cover)) return cover;
   const t = cover.replace(/\.webp$/, "-640.webp");
   return existsSync(join(ROOT, t.slice(1))) ? t : cover;
 }

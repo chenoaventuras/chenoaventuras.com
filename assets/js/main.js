@@ -1436,8 +1436,9 @@
   // Dibujos de fondo
   const dibs = [...box.querySelectorAll(".dibujos img")], dn = box.querySelector("[data-dib-name]");
   let k = 0;
-  function nextDib() { dibs.forEach((d, i) => d.classList.toggle("on", i === k)); dn.textContent = dibs[k].dataset.name; k = (k + 1) % dibs.length; }
-  dibs.forEach((d) => (d.loading = "eager"));
+  // Cada foto se descarga justo antes de mostrarse (antes bajaban las 8 a la vez al abrir la página)
+  const cargaDib = (d) => { if (d && d.dataset.src) { d.loading = "eager"; d.src = d.dataset.src; d.removeAttribute("data-src"); } };
+  function nextDib() { cargaDib(dibs[k]); dibs.forEach((d, i) => d.classList.toggle("on", i === k)); dn.textContent = dibs[k].dataset.name; k = (k + 1) % dibs.length; setTimeout(() => cargaDib(dibs[k]), 2500); }
   nextDib(); setInterval(nextDib, 5000);
 })();
 

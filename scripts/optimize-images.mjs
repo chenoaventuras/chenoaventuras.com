@@ -130,4 +130,26 @@ if (renames.length) {
   }
 }
 
+// Miniaturas de 640 px de las portadas del blog (las usan las tarjetas del blog,
+// «Más planes cerca» y el mapa: build-blog.mjs → thumbOf). Solo se crean si faltan.
+let thumbs = 0;
+for (const md of listMarkdown("content/blog")) {
+  const m = /^cover:\s*["']?(\/assets\/img\/blog\/[^"'\s]+\.webp)/m.exec(readFileSync(join(ROOT, md), "utf8"));
+  if (!m || m[1].endsWith("-640.webp")) continue;
+  const src = join(ROOT, m[1].slice(1));
+  const out = src.replace(/\.webp$/, "-640.webp");
+  try {
+    statSync(out);
+    continue;
+  } catch {}
+  try {
+    if (webpSize(src)[0] <= 800) continue;
+    execFileSync("cwebp", ["-quiet", "-q", "75", "-resize", "640", "0", src, "-o", out]);
+    thumbs++;
+  } catch (e) {
+    console.log(`miniatura no creada: ${m[1]} (${e.message})`);
+  }
+}
+if (thumbs) console.log(`miniaturas de portada creadas: ${thumbs}`);
+
 if (!renames.length) console.log("Nada que convertir.");
