@@ -80,6 +80,8 @@ Es uno de los festivales medievales **más antiguos de España** y está a una h
 
 En la misma escapada: la [lavanda de Brihuega](/blog/brihuega-lavanda.html), que florece justo en julio, [Sigüenza](/blog/siguenza-que-ver.html) y [Atienza](/blog/atienza-que-ver.html), el pueblo de la Caballada, una fiesta de origen medieval.
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/guadalajara-que-ver.html">qué ver en Guadalajara capital</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

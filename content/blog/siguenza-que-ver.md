@@ -97,7 +97,7 @@ Te cuento qué ver y cómo combinar historia y naturaleza 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Haz la visita guiada de la catedral</b>: con ella ves el Doncel, la sacristía y el claustro.</li><li><b>Toma algo en el patio del Parador</b>: aunque no duermas allí.</li><li><b>Ruta por el río Dulce</b>: la senda entre Pelegrina y La Cabrera es preciosa en otoño.</li><li><b>Prueba el cabrito y los dulces seguntinos</b>: las yemas del Doncel son típicas.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/barranco-del-rio-dulce.html">Barranco del Río Dulce y Hoz de Pelegrina</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/barranco-del-rio-dulce.html">Barranco del Río Dulce y Hoz de Pelegrina</a> y <a href="/blog/guadalajara-que-ver.html">qué ver en Guadalajara capital</a>.</p>
 
 <!--faq-->
 

@@ -81,6 +81,8 @@ Es la **playa de Sotavento**, en el sur de Fuerteventura. La foto que has visto 
 
 Más Fuerteventura: [qué ver en la isla](/blog/fuerteventura-que-ver.html), [El Cotillo](/blog/el-cotillo-fuerteventura.html), [cuevas de Ajuy](/blog/cuevas-de-ajuy.html) y [Betancuria](/blog/betancuria-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/oasis-wildlife-fuerteventura.html">Oasis Wildlife, el zoo de La Lajita</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

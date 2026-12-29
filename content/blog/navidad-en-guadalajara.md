@@ -91,6 +91,8 @@ Te cuento fechas, qué ver y cómo es la Cabalgata 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Guadalajara</h2><ul><li><b>Mañana</b>: Palacio del Infantado y casco histórico.</li><li><b>17:00</b>: Paseo de la Navidad en los parques de la Concordia, San Roque o Adoratrices.</li><li><b>19:00</b>: Calle Mayor y plaza Mayor con las luces.</li><li><b>Para cenar</b>: Cordero asado y migas. Más planes en mi guía de los <a href="/blog/pueblos-negros-guadalajara.html">pueblos negros de Guadalajara</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/guadalajara-que-ver.html">qué ver en Guadalajara capital</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

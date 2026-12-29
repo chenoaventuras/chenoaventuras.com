@@ -119,6 +119,8 @@ Te cuento qué ver y qué aventuras hacer 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Haz el kayak por el foso</b>: la experiencia más diferente de Ceuta.</li><li><b>Rodea el Monte Hacho</b>: miradores al Estrecho y, en días claros, Gibraltar enfrente.</li><li><b>Snorkel en sus calas</b>: las aguas del Estrecho son muy ricas en vida marina.</li><li><b>Prueba la mezcla de culturas</b>: un té con hierbabuena en una tetería después de comer pescado del Estrecho.</li><li><b>Atardecer en el Chorrillo o en Benzú</b>: con Marruecos y la Mujer Muerta al fondo.</li><li><b>Aprovecha que no hay IVA</b>: llena el depósito antes de coger el ferry de vuelta.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/parque-maritimo-ceuta.html">el Parque Marítimo del Mediterráneo</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

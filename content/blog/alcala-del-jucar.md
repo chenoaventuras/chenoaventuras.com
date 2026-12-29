@@ -100,6 +100,8 @@ Y lo mejor está dentro de la roca: **cuevas que atraviesan la montaña de lado 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Entra en una cueva</b>: es la experiencia más especial de Alcalá: atravesar la montaña por dentro.</li><li><b>Calzado cómodo</b>: las cuestas hasta el castillo son serias.</li><li><b>Ven en verano a bañarte</b>: la playa fluvial del Júcar es muy agradable.</li><li><b>Recorre la hoz</b>: hay rutas a pie y miradores en la carretera hacia Jorquera y Cofrentes.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albacete-que-ver.html">qué ver en Albacete en un día</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

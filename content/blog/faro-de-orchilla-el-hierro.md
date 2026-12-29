@@ -69,6 +69,8 @@ Te cuento cómo llegar, qué ver y qué combinar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Faro de Orchilla y miradores</h2><ul><li><b>Mañana</b>: Mirador de La Peña y de Jinama, antes de que suba la niebla.</li><li><b>Mediodía</b>: Comida en El Golfo o Valverde.</li><li><b>Tarde</b>: Faro de Orchilla y meridiano cero.</li><li><b>Atardecer</b>: la luz sobre la lava en el faro.</li><li><b>Si tienes más días</b>: Sabinar y Ermita de los Reyes.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ecomuseo-de-guinea-el-hierro.html">el Ecomuseo de Guinea y sus lagartos gigantes</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

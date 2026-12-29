@@ -89,7 +89,7 @@ Se llega en ferry desde Ibiza y se recorre en bici o moto. Te cuento qué ver �
 </ol>
 
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/faro-de-la-mola-formentera.html">Faro de la Mola</a> y <a href="/blog/ferry-ibiza-formentera.html">ferry de Ibiza a Formentera</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/faro-de-la-mola-formentera.html">Faro de la Mola</a>, <a href="/blog/ferry-ibiza-formentera.html">ferry de Ibiza a Formentera</a> y <a href="/blog/isla-de-espalmador.html">la isla de Espalmador</a>.</p>
 
 <!--actividades-->
 

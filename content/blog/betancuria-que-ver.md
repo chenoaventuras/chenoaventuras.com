@@ -80,6 +80,8 @@ Te cuento qué ver, el estado del mirador y cómo llegar 👇
 
 <p>🕳️ <strong>A 20 minutos:</strong> las <a href="/blog/cuevas-de-ajuy.html">cuevas de Ajuy</a>, en la costa oeste.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/oasis-wildlife-fuerteventura.html">Oasis Wildlife, el zoo de La Lajita</a> y <a href="/blog/calderon-hondo.html">la ruta al volcán Calderón Hondo</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -78,6 +78,8 @@ Te cuento cómo llegar, el sendero y lo que no debes hacer 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlas al máximo</h2><ul><li><b>Ve con buena mar</b>: con oleaje, las escaleras de la cueva grande pueden ser peligrosas.</li><li><b>Mejor a primera hora o al atardecer</b>: menos gente y una luz preciosa sobre el acantilado.</li><li><b>Calzado cerrado</b>: nada de chanclas en el sendero.</li><li><b>Combínalo con</b> <a href="/blog/betancuria-que-ver.html">Betancuria</a>, la antigua capital de la isla, y con la <a href="/blog/fuerteventura-que-ver.html">guía de qué ver en Fuerteventura</a>.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/oasis-wildlife-fuerteventura.html">Oasis Wildlife, el zoo de La Lajita</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

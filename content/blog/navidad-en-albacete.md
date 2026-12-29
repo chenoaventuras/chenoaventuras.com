@@ -77,6 +77,8 @@ Te cuento los horarios, cuántas luces hay y qué ver 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Albacete</h2><ul><li><b>Mañana</b>: Catedral y centro histórico.</li><li><b>17:30</b>: Paseo por el centro peatonal.</li><li><b>18:00-21:30</b>: Túnel de luz de la calle Ancha (pases a las 18, 19, 20, 21 y 21:30).</li><li><b>Para cenar</b>: Atascaburras o gazpacho manchego, típicos de la zona.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albacete-que-ver.html">qué ver en Albacete en un día</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

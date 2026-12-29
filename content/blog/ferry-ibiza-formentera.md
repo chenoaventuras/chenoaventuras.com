@@ -78,6 +78,8 @@ A **Formentera** no se llega en avión: no tiene aeropuerto. Se llega en **barco
 
 Prepara el resto con [qué ver en Formentera](/blog/formentera-que-ver.html) y [qué ver en Ibiza](/blog/ibiza-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/isla-de-espalmador.html">la isla de Espalmador</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

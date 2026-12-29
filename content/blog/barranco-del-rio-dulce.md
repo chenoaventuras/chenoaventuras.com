@@ -78,6 +78,8 @@ El **Barranco del Río Dulce** está al lado de Sigüenza, en Guadalajara, y su 
 
 Sigue por la zona: [Sigüenza](/blog/siguenza-que-ver.html), [Atienza](/blog/atienza-que-ver.html) y los [pueblos negros](/blog/pueblos-negros-guadalajara.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/guadalajara-que-ver.html">qué ver en Guadalajara capital</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
