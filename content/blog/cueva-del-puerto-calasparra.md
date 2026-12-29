@@ -3,6 +3,7 @@ title: 'Cueva del Puerto: la única en Europa con dos salas luminiscentes'
 date: 2025-10-12T09:41:10.000Z
 lugar: 'Cueva del Puerto'
 seoTitle: 'Cueva del Puerto (Calasparra): dos salas luminiscentes'
+seoDescription: 'Cueva del Puerto (Calasparra): su sala de minerales que brillan en la oscuridad, precio (16 €, niños 14 €), cuánto dura la visita y cómo reservar.'
 lat: 38.2945
 lng: -1.6332
 excerpt: 'La Cueva del Puerto, en Calasparra, es la única cueva de Europa con dos salas de minerales luminiscentes. Qué ver, precio y cómo visitarla.'

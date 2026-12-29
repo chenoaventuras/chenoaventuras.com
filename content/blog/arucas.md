@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Arucas: la catedral neogótica, el ron y la montaña con mirador'
 seoTitle: 'Qué ver en Arucas (Gran Canaria): iglesia, ron y mirador'
+seoDescription: 'Qué ver en Arucas (Gran Canaria): la iglesia que todos llaman catedral, la destilería de ron Arehucas y el mirador de la Montaña. A 15 min de Las Palmas.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Arucas'
 lat: 28.1195

@@ -1,6 +1,7 @@
 ---
 title: 'Cueva del Pindal: arte rupestre Patrimonio de la Humanidad en Ribadedeva'
 seoTitle: 'Cueva del Pindal: qué ver, visitas y cómo llegar'
+seoDescription: 'Cueva del Pindal (Asturias): entrada 3,13 €, solo con reserva por teléfono. Qué pinturas paleolíticas se ven, cómo reservar y cómo llegar desde Pimiango.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Cueva del Pindal'
 lat: 43.3883

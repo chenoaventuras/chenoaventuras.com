@@ -1,6 +1,7 @@
 ---
 title: 'Los Barruecos: rocas gigantes, cigüeñas y el museo más loco de Extremadura'
 seoTitle: 'Los Barruecos (Malpartida de Cáceres): rutas y Museo Vostell'
+seoDescription: 'Los Barruecos (Cáceres): bolos de granito gigantes, cigüeñas que anidan sobre las rocas y el Museo Vostell. Gratis, a 14 km de Cáceres. Cuándo ir.'
 date: 2026-10-11T10:00:00.000Z
 lugar: 'Los Barruecos'
 lat: 39.4369

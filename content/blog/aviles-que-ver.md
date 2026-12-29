@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Avilés: el casco histórico, la calle Galiana, el Centro Niemeyer y el Bollo de Pascua'
 seoTitle: 'Qué ver en Avilés: casco histórico, Niemeyer y calle Galiana'
+seoDescription: 'Qué ver en Avilés en un día: los soportales de Galiana y Rivero, el Centro Niemeyer, palacios y la Fiesta del Bollo. A 25 km de Gijón y 27 de Oviedo.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Avilés'
 lat: 43.5547

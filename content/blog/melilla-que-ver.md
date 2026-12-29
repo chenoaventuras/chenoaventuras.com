@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Melilla: una fortaleza sobre el mar y una ciudad modernista'
 seoTitle: 'Qué ver en Melilla: Melilla la Vieja, cuevas y ruta modernista'
+seoDescription: 'Qué ver en Melilla en uno o dos días: Melilla la Vieja, las Cuevas del Conventico, la cala de Trápana y sus edificios modernistas. Cómo llegar.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Melilla'
 lat: 35.292

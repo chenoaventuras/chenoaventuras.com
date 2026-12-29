@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Covarrubias: la cuna de Castilla en el valle del Arlanza'
 seoTitle: 'Qué ver en Covarrubias (Burgos): torreón, colegiata y Kristina'
+seoDescription: 'Qué ver en Covarrubias (Burgos): el torreón, la colegiata y la tumba de una princesa noruega. En medio día, o entero con Santo Domingo de Silos.'
 date: 2026-10-11T10:00:00.000Z
 lugar: 'Covarrubias'
 destino: burgos

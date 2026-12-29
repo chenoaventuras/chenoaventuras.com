@@ -1,6 +1,7 @@
 ---
 title: 'La Albufera de Valencia: paseo en barca, atardecer, El Palmar y la cuna del arroz'
 seoTitle: 'Albufera de Valencia: barca, atardecer y El Palmar'
+seoDescription: 'Albufera de Valencia: paseo en barca por menos de 10 €, dónde ver el atardecer, comer all i pebre en El Palmar y cómo llegar desde Valencia.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'La Albufera'
 provincia: Valencia

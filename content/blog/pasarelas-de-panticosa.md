@@ -5,6 +5,7 @@ updated: 2026-11-30
 destino: pirineo-aragones
 lugar: 'Panticosa'
 seoTitle: 'Pasarelas de Panticosa: puentes colgantes del Caldarés'
+seoDescription: 'Pasarelas de Panticosa: entrada 3 € online, ruta circular de una hora y mínimo 7 años y 1,30 m. Qué días abren, cuándo cierran y cómo reservar.'
 lat: 42.7237
 lng: -0.2844
 excerpt: 'Las Pasarelas de Panticosa cruzan el río Caldarés con puentes colgantes y vistas de vértigo. Precio, horario y requisitos de esta ruta circular de una hora.'

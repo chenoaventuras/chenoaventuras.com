@@ -1,6 +1,7 @@
 ---
 title: 'Arribes del Duero: los mejores miradores y qué ver en un día'
 seoTitle: 'Arribes del Duero: miradores, rutas y consejos para visitarlos'
+seoDescription: 'Arribes del Duero en coche: el mirador del Fraile, el Picón de Felipe, la presa de Aldeadávila y Fermoselle. Ruta de un día, mejor época y consejos.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Arribes del Duero'
 lat: 41.2308

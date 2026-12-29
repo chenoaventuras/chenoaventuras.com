@@ -1,6 +1,7 @@
 ---
 title: 'La Farga de l''Arion: un olivo plantado en tiempos de los romanos'
 seoTitle: 'Farga de l''Arion (Ulldecona): el olivo del año 314'
+seoDescription: 'Un olivo plantado en el año 314 que sigue vivo: la Farga de l’Arion, en Ulldecona (Tarragona). Se ve gratis en una hora. Cómo llegar y qué más ver.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Farga de l''Arion, Ulldecona'
 lat: 40.6255

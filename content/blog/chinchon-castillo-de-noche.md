@@ -1,5 +1,6 @@
 ---
 title: 'Chinchón de noche: el castillo que vigila la Plaza Mayor'
+seoDescription: 'Chinchón de noche: la Plaza Mayor iluminada y el castillo de los Condes en lo alto. Dónde verlo, por qué está cerrado y cómo llegar.'
 date: 2025-10-21T18:33:21.000Z
 destino: chinchon
 lugar: 'Chinchón'

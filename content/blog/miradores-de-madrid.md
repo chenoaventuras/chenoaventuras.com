@@ -1,6 +1,7 @@
 ---
 title: 'Los mejores miradores de Madrid: gratis, de pago y para el atardecer'
 seoTitle: 'Miradores de Madrid: los mejores, gratis y para ver el atardecer'
+seoDescription: 'Miradores de Madrid gratis (Debod, Cerro del Tío Pío, Las Vistillas) y de pago (Faro de Moncloa, Círculo de Bellas Artes). Dónde ver el atardecer.'
 date: 2026-10-11T11:00:00.000Z
 lugar: 'Miradores de Madrid'
 lat: 40.4168

@@ -1,6 +1,7 @@
 ---
 title: 'El campanario hundido de La Muedra: la torre que sale del embalse de la Cuerda del Pozo (Soria)'
 seoTitle: 'El campanario hundido de Soria: La Muedra y el embalse Cuerda del Pozo'
+seoDescription: 'El campanario que asoma del agua en Soria es lo que queda de La Muedra. Por qué se inundó el pueblo, cuándo se ve la torre y cómo llegar.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'La Muedra (embalse de la Cuerda del Pozo)'
 lat: 41.862

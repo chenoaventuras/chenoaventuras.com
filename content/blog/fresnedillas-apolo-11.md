@@ -1,6 +1,7 @@
 ---
 title: 'Fresnedillas de la Oliva: el pueblo de Madrid que habló con la Luna'
 seoTitle: 'Fresnedillas y la NASA: la estación española del Apolo 11'
+seoDescription: 'Una estación de la NASA en la sierra de Madrid ayudó a llegar a la Luna. La historia de Fresnedillas y qué puedes visitar hoy cerca, gratis.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Fresnedillas de la Oliva'
 lat: 40.4892

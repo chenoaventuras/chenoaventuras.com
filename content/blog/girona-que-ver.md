@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Girona en un día: Casas del Onyar, Catedral, Call Jueu y murallas'
 seoTitle: 'Qué ver en Girona en un día: imprescindibles, mapa y consejos'
+seoDescription: 'Qué ver en Girona en un día: las casas del Onyar, la catedral y sus 90 escalones, el barrio judío y las murallas. A menos de una hora en tren de Barcelona.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Girona'
 lat: 41.9794

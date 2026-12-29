@@ -1,6 +1,7 @@
 ---
 title: 'La Cueva de Hércules y el Toledo de las leyendas'
 seoTitle: 'Cueva de Hércules (Toledo): leyenda, horario y ruta'
+seoDescription: 'La Cueva de Hércules de Toledo se visita gratis: la leyenda del rey Rodrigo, qué se ve dentro y una ruta por el Toledo de las leyendas. Horario y consejos.'
 date: 2026-10-15T08:00:00.000Z
 lugar: 'Cueva de Hércules'
 lat: 39.8573

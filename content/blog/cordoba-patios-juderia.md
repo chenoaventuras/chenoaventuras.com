@@ -1,6 +1,7 @@
 ---
 title: 'Córdoba más allá de la Mezquita: los patios, la judería, el Alcázar y la Calleja de las Flores'
 seoTitle: 'Qué ver en Córdoba: patios, judería y Calleja de las Flores'
+seoDescription: 'Qué ver en Córdoba además de la Mezquita: los patios en mayo y los que abren todo el año, la judería, la Calleja de las Flores y el Alcázar. Plan de dos días.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Judería de Córdoba'
 provincia: Córdoba

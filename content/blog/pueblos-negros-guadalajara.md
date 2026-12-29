@@ -1,6 +1,7 @@
 ---
 title: 'Ruta de los pueblos negros de Guadalajara: pizarra, cascadas y hayedos a hora y media de Madrid'
 seoTitle: 'Pueblos negros de Guadalajara: ruta, cascada y hayedo'
+seoDescription: 'Ruta por los pueblos negros de Guadalajara en un día: Campillo de Ranas, Majaelrayo, Valverde de los Arroyos y la cascada de Despeñalagua.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Valverde de los Arroyos'
 provincia: Guadalajara

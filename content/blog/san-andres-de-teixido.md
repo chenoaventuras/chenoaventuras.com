@@ -1,6 +1,7 @@
 ---
 title: 'San Andrés de Teixido: vai de morto quen non foi de vivo'
 seoTitle: 'San Andrés de Teixido: leyenda, rituales y acantilados'
+seoDescription: '«Vai de morto quen non foi de vivo»: la leyenda de San Andrés de Teixido, sus rituales, la fuente de tres caños y los acantilados de Herbeira. Cómo llegar.'
 date: 2026-10-11T09:00:00.000Z
 lugar: 'San Andrés de Teixido'
 lat: 43.7128

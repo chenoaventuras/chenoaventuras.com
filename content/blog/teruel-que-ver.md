@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Teruel: torres mudéjares, el Torico y los Amantes en un día'
 seoTitle: 'Qué ver en Teruel: torres mudéjares, Torico y Amantes'
+seoDescription: 'Qué ver en Teruel en uno o dos días: torres mudéjares (El Salvador, 3 €), Amantes (9 €), catedral y Plaza del Torico. Cómo llegar y plan.'
 date: 2026-10-20T10:00:00.000Z
 updated: 2026-12-29
 lugar: 'Teruel'

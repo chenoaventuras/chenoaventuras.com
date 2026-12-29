@@ -1,6 +1,7 @@
 ---
 title: 'Cañón del Río Lobos: la ermita templaria del centro del mundo'
 seoTitle: 'Cañón del Río Lobos: ermita de San Bartolomé y rutas'
+seoDescription: 'Cañón del Río Lobos: paseo de 1-2 horas a la ermita templaria de San Bartolomé, la Cueva Grande y los buitres. Gratis: cómo llegar desde Ucero.'
 date: 2026-10-11T08:00:00.000Z
 lugar: 'Cañón del Río Lobos'
 lat: 41.7741

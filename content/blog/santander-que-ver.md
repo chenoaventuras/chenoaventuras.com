@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Santander: el Palacio de la Magdalena, el Sardinero, el Centro Botín y el faro de Cabo Mayor'
 seoTitle: 'Qué ver en Santander: Magdalena, Sardinero y Botín'
+seoDescription: 'Qué ver en Santander en un día: la Magdalena, el Sardinero, el Centro Botín, Cabo Mayor y dónde encajar unas rabas. Precios y plan de hasta 4 días.'
 date: 2026-10-12T13:00:00.000Z
 updated: 2026-12-29
 lugar: 'Santander'

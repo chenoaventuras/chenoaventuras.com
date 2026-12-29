@@ -1,6 +1,7 @@
 ---
 title: 'Frómista y el Canal de Castilla: la joya del románico y el «mar» que se quiso abrir en mitad de la meseta'
 seoTitle: 'Frómista y Canal de Castilla: San Martín, esclusas y barco'
+seoDescription: 'Frómista en medio día: San Martín, joya del románico, la esclusa cuádruple del Canal de Castilla y el barco (unos 5 €). Con ruta en bici por el camino de sirga.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Frómista'
 provincia: Palencia

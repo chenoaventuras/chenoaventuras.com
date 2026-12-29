@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Sepúlveda: iglesias románicas, cordero asado y puerta de las Hoces del Duratón'
 seoTitle: 'Qué ver en Sepúlveda (Segovia): románico, cordero asado y Hoces del Duratón'
+seoDescription: 'Qué ver en Sepúlveda (Segovia): iglesias románicas, cordero asado en horno de leña y las Hoces del Duratón al lado. Cómo organizar el día y cuándo reservar.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Sepúlveda'
 lat: 41.2996

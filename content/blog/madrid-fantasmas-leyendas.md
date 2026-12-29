@@ -1,6 +1,7 @@
 ---
 title: 'Fantasmas de Madrid: el Palacio de Linares y otras leyendas'
 seoTitle: 'Fantasmas de Madrid: Palacio de Linares y Siete Chimeneas'
+seoDescription: 'Ruta por el Madrid de los fantasmas: el Palacio de Linares, la Casa de las Siete Chimeneas y la calle de la Cabeza. A pie, en 2-3 horas y casi todo gratis.'
 date: 2026-10-15T08:00:00.000Z
 lugar: 'Madrid'
 lat: 40.4195

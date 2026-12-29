@@ -1,6 +1,7 @@
 ---
 title: 'El Naranjito: la historia del barco de las naranjas hundido en Cabo de Palos'
 seoTitle: 'Pecio Naranjito (Cabo de Palos): historia, profundidad y cómo bucearlo'
+seoDescription: 'El Naranjito se hundió en 1946 cargado de naranjas frente a Cabo de Palos. Su historia, a qué profundidad está (26-44 m) y qué título hace falta para bucearlo.'
 date: 2026-10-11T09:00:00.000Z
 lugar: 'Pecio Naranjito, Cabo de Palos'
 lat: 37.63

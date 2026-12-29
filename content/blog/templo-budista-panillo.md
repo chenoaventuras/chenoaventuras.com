@@ -1,6 +1,7 @@
 ---
 title: 'Templo budista de Panillo: el Tíbet en el Pirineo de Huesca'
 seoTitle: 'Templo budista de Panillo (Dag Shang Kagyu): visita y horarios'
+seoDescription: 'Un templo budista tibetano en el Pirineo, en Panillo (Huesca): cómo visitar Dag Shang Kagyu, qué ver, normas y otros templos budistas de España.'
 date: 2026-10-10T08:10:00.000Z
 lugar: 'Dag Shang Kagyu (Panillo)'
 lat: 42.1955

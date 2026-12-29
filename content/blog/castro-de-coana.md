@@ -1,6 +1,7 @@
 ---
 title: 'Castro de Coaña: el poblado de la Edad del Hierro mejor conservado de Asturias, cómo visitarlo'
 seoTitle: 'Castro de Coaña: historia, qué ver y cómo visitarlo'
+seoDescription: 'Castro de Coaña (Asturias): 80 cabañas de la Edad del Hierro. Entrada 3,13 €, gratis los miércoles. Horario, qué ver y qué hay cerca.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Castro de Coaña'
 lat: 43.5108

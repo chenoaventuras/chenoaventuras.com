@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Lerma: la villa ducal con una plaza más grande que la de Salamanca'
 seoTitle: 'Qué ver en Lerma (Burgos): Palacio Ducal, plaza mayor y curiosidades'
+seoDescription: 'Qué ver en Lerma, a 2 horas de Madrid por la A-1: el Palacio Ducal hoy Parador, su enorme plaza, la colegiata y el mirador de los Arcos.'
 date: 2026-10-11T12:00:00.000Z
 lugar: 'Lerma'
 lat: 42.0264

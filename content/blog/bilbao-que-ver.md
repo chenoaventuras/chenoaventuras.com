@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Bilbao: el Guggenheim, el Casco Viejo, pintxos en la Plaza Nueva y las vistas de Artxanda'
 seoTitle: 'Qué ver en Bilbao: Guggenheim, Casco Viejo y pintxos'
+seoDescription: 'Qué ver en Bilbao en uno o dos días: Guggenheim, paseo de la ría, Siete Calles, pintxos en la Plaza Nueva y el funicular de Artxanda. Con precios.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Bilbao'
 provincia: Bizkaia

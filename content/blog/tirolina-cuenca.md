@@ -1,5 +1,6 @@
 ---
 title: 'La tirolina de Cuenca: volar sobre la Hoz del Huécar'
+seoDescription: 'Tirolina de Cuenca: 445 m sobre la Hoz del Huécar, hasta 80 km/h, desde 28 €. Cuánto dura, requisitos y cómo reservar para tirarte en pareja.'
 date: 2025-10-28T21:00:13.000Z
 updated: 2026-12-29
 destino: cuenca

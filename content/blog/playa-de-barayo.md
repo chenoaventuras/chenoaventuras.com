@@ -1,6 +1,7 @@
 ---
 title: 'Playa de Barayo: la reserva natural de dunas y marismas de Valdés y Navia, cómo llegar y normas'
 seoTitle: 'Playa de Barayo: cómo llegar, dunas y reserva natural'
+seoDescription: 'Playa de Barayo (Navia y Valdés): 670 m de arena oscura, dunas y marismas en una reserva natural sin urbanizar. Cómo llegar, normas y aves que se ven.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Playa de Barayo'
 lat: 43.5609

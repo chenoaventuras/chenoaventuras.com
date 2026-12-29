@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Pontevedra: la ciudad sin coches, sus plazas de piedra, la Peregrina y el loro Ravachol'
 seoTitle: 'Qué ver en Pontevedra: casco histórico y plazas'
+seoDescription: 'Qué ver en Pontevedra en un día: la Peregrina, sus plazas, las ruinas de Santo Domingo, el museo gratis y el loro Ravachol. A 30 km de Vigo.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Pontevedra'
 provincia: Pontevedra

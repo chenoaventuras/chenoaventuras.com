@@ -1,6 +1,7 @@
 ---
 title: 'Playa del Silencio (Gavieiru): cómo llegar, aparcar y qué ver en esta playa de cantos de Cudillero'
 seoTitle: 'Playa del Silencio: cómo llegar y qué ver (Cudillero)'
+seoDescription: 'Playa del Silencio (Cudillero): dónde aparcar, porque solo caben unos 5 coches abajo, los 25 minutos a pie, cómo son los cantos rodados y qué ver cerca.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Playa del Silencio'
 lat: 43.5673

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Santillana del Mar, la villa de las tres mentiras'
 seoTitle: 'Qué ver en Santillana del Mar (Cantabria) y Altamira'
+seoDescription: 'Qué ver en Santillana del Mar en 2-3 horas: la colegiata, las casonas y por qué la llaman la villa de las tres mentiras. Con Altamira a 2 km.'
 date: 2026-10-11T08:00:00.000Z
 lugar: 'Santillana del Mar'
 lat: 43.3897

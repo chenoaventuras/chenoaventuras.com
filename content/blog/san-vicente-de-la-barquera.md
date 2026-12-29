@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en San Vicente de la Barquera: la villa marinera con los Picos de fondo'
 seoTitle: 'Qué ver en San Vicente de la Barquera: puente, castillo y La Folía'
+seoDescription: 'Qué ver en San Vicente de la Barquera en medio día: puente de la Maza, castillo, Santa María y playas. Y dónde sacar la foto con los Picos de Europa.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'San Vicente de la Barquera'
 provincia: Cantabria

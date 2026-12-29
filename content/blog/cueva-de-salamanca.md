@@ -1,6 +1,7 @@
 ---
 title: 'La Cueva de Salamanca: donde el diablo daba clases'
 seoTitle: 'Cueva de Salamanca: leyenda del diablo y Salamanca mágica'
+seoDescription: 'La cueva donde el diablo daba clases de magia está en Salamanca y es gratis. La leyenda, cómo visitarla y una ruta por la ciudad misteriosa.'
 date: 2026-10-15T08:00:00.000Z
 lugar: 'Cueva de Salamanca'
 lat: 40.9598

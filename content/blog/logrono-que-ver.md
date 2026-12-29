@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Logroño: la calle Laurel, la Redonda, el Camino de Santiago y bodegas en plena ciudad'
 seoTitle: 'Qué ver en Logroño: calle Laurel, Redonda y bodegas'
+seoDescription: 'Qué ver en Logroño: pinchos por la calle Laurel, la Redonda, el puente de Piedra y bodegas en la propia ciudad. Plan de un día o fin de semana.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Logroño'
 provincia: La Rioja
