@@ -1,6 +1,8 @@
 ---
 title: 'Ruta del río Borosa: pasarelas, túneles y cascadas en Cazorla'
-seoTitle: 'Ruta del río Borosa (Cazorla): distancia, pasarelas y túneles'
+seoTitle: 'Ruta del río Borosa: ¿está abierta? Desvío y distancias'
+seoDescription: 'La ruta del río Borosa, en Cazorla, está abierta con un desvío por las obras de la Cerrada de Elías. Distancias, túneles, cascadas y cómo llegar.'
+updated: 2026-12-29
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Río Borosa'
 lat: 37.986
@@ -13,6 +15,8 @@ tags:
 wide: true
 faqTitulo: "Dudas sobre la ruta del río Borosa"
 faq:
+  - q: "¿Está abierta la ruta del río Borosa?"
+    a: "Sí, casi entera. La Cerrada de Elías se cerró por los temporales de principios de 2026 y se rodea por la pista forestal. La Junta preveía reabrirla antes de acabar 2026, pero a 29 de diciembre no hemos visto confirmación."
   - q: "¿Cuántos kilómetros tiene la ruta del río Borosa?"
     a: "Depende de hasta dónde llegues: a la Cerrada de Elías son unos 8-10 km ida y vuelta, y hasta la laguna de Aguas Negras unos 21-24 km ida y vuelta."
   - q: "¿Es difícil?"
@@ -44,6 +48,8 @@ Lo mejor es que la puedes adaptar: desde un paseo de un par de horas hasta un d�
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ruta del río Borosa</strong>: <strong>gratis</strong> y sin reserva. Opción corta hasta la Cerrada de Elías: 8-10 km ida y vuelta (2-3 h), casi llana. Opción completa hasta la laguna de Aguas Negras: 21-24 km ida y vuelta, un día entero.</div>
 
+<div class="article__callout">🚧 <strong>Ojo con la Cerrada de Elías</strong>, el tramo de las pasarelas. Los temporales de principios de 2026 lo destrozaron y se han colocado pasarelas nuevas <strong>en helicóptero</strong>. Mientras duran las obras se <strong>rodea por la pista forestal</strong> y el resto se puede hacer. La reapertura completa estaba prevista antes de acabar 2026: pregunta en el <strong>centro de visitantes Torre del Vinagre</strong> si ya se pasa.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Pozas turquesa</span></div><div><b>🌉</b><span>Pasarelas</span></div><div><b>🕳️</b><span>Túneles</span></div><div><b>💦</b><span>Cascadas</span></div><div><b>🥾</b><span>Cerrada de Elías</span></div></div>
 
@@ -60,7 +66,7 @@ Lo mejor es que la puedes adaptar: desde un paseo de un par de horas hasta un d�
 <div class="guide__head"><span class="eyebrow">El recorrido</span><h2>Qué vas a ver en la ruta del Borosa</h2><p>De menos a más, según avanzas río arriba.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ruta-rio-borosa/pozas.webp" alt="Pozas de agua turquesa en el río Borosa" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las pozas turquesa</h3><p>Desde los primeros kilómetros el río forma pozas de un color increíble entre las rocas.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ruta-rio-borosa/cerrada.webp" alt="Cerrada de Elías en el río Borosa" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La Cerrada de Elías</h3><p>La joya de la ruta: el río se encajona en un cañón estrecho que se recorre por pasarelas de madera.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ruta-rio-borosa/cerrada.webp" alt="Cerrada de Elías en el río Borosa" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La Cerrada de Elías</h3><p>La joya de la ruta: el río se encajona en un cañón estrecho que se recorre por pasarelas. Comprueba antes que haya reabierto.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ruta-rio-borosa/pasarela.webp" alt="Pasarela de madera sobre el río Borosa" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las pasarelas</h3><p>Van pegadas a la roca y casi tocando el agua. Es el tramo más fotogénico de todo el camino.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ruta-rio-borosa/cascada.webp" alt="Cascada en la ruta del río Borosa" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Las cascadas</h3><p>Pasada la central, el camino sube y aparecen saltos de agua como el Salto de los Órganos.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ruta-rio-borosa/tunel.webp" alt="Túnel excavado en la roca en la ruta del Borosa" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Los túneles</h3><p>En la parte alta se cruzan túneles excavados para el canal. Algunos son largos: lleva frontal o linterna.</p></div></li>
