@@ -97,6 +97,8 @@ Te cuento qué ver, cuánto cuestan los museos y cómo montarte el día 👇
 
 Más escapadas cerca: [Tarragona](/blog/tarragona-que-ver.html), [Montserrat](/blog/montserrat.html), [Cardona y su montaña de sal](/blog/cardona-montana-de-sal.html) y, para la ciudad, [qué ver en Barcelona](/blog/barcelona-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

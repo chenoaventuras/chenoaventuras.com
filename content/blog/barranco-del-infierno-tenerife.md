@@ -101,6 +101,8 @@ El **Barranco del Infierno** es una de las rutas más famosas de la isla, con pl
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva con antelación</b>: hay unas 300 plazas al día y en temporada alta se agotan días o semanas antes.</li><li><b>En verano, ve a primera hora</b>: del 1 de junio al 15 de septiembre solo se entra por la mañana y el calor aprieta.</li><li><b>Lleva agua y calzado de montaña</b>: no hay fuentes en el camino y hay tramos con piedra suelta.</li><li><b>Ojo con los niños y las mascotas</b>: no se admiten menores de 5 años ni animales.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

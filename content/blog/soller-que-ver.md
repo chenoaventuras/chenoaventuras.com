@@ -110,6 +110,8 @@ Te cuento qué ver, cómo llegar en el tren y qué ruta hacer por la Serra de Tr
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ida en tren, vuelta en bus</b>: así ves el paisaje de la sierra y vuelves más rápido.</li><li><b>Prueba el zumo y el helado de naranja</b>: son la especialidad del valle.</li><li><b>Haz el barranc de Biniaraix</b>: una de las rutas más bonitas de la Tramuntana, con la aldea de Biniaraix al inicio.</li><li><b>Atardecer en el puerto</b>: desde el faro de Cap Gros, el sol cae sobre el mar.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

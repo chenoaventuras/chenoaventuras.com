@@ -116,6 +116,8 @@ Pero llegar al cráter no es tan simple como coger el teleférico: hace falta un
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/tenerife-que-ver.html">qué ver en Tenerife</a>, <a href="/blog/piramides-de-guimar.html">Pirámides de Güímar</a> y <a href="/blog/lago-martianez-puerto-de-la-cruz.html">Lago Martiánez</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a> y <a href="/blog/siam-park-tenerife.html">Siam Park</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

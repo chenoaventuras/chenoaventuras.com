@@ -90,6 +90,8 @@ Te cuento qué ver, cuánto cuesta (orientativo) y cómo combinarlo con Montblan
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Poblet en una mañana</h2><ul><li><b>Mañana</b>: Visita al monasterio: Puerta Real, Panteón Real, claustro y refectorio.</li><li><b>Mediodía</b>: Comida en Montblanc o en los pueblos cercanos.</li><li><b>Tarde</b>: Montblanc y sus murallas.</li><li><b>Si tienes más días</b>: Santes Creus, Vallbona de les Monges y las cuevas de L'Espluga.</li><li><b>Consejo</b>: respeta los horarios, porque los monjes tienen su vida diaria.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

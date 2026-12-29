@@ -82,6 +82,8 @@ Te cuento cuánto cuesta, cuándo no pagar, por qué puerta entrar y qué obras 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Si vas gratis</b>, ponte en la cola un rato antes: en temporada alta se llena.</li><li><b>Haz una lista</b> de 8 o 10 obras: el museo es enorme y es mejor ver pocas bien.</li><li><b>Audioguía o guía</b>: cambia mucho entender lo que estás viendo.</li><li><b>Combínalo con</b> el <a href="/blog/palacio-real-de-madrid.html">Palacio Real</a> y <a href="/blog/madrid-que-ver.html">qué ver en Madrid</a>.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-reina-sofia-madrid.html">Museo Reina Sofía</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

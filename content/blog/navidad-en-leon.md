@@ -73,6 +73,8 @@ Te dejo el horario de cada día, dónde están las atracciones y qué ver en el 
 </div>
 <p class="guide__note">Datos del programa municipal publicado por la prensa local (Diario de León y Leonoticias). Pueden cambiar: confírmalo en la web del Ayuntamiento.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-leon.html">catedral de León</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

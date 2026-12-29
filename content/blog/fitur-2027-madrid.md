@@ -89,7 +89,7 @@ De miércoles a viernes es solo para quien trabaja en esto. **El fin de semana e
 
 ¿Haces noche? Mira [qué ver en Madrid](/blog/madrid-que-ver.html), [qué reservar en Madrid](/blog/que-reservar-en-madrid.html) y los [miradores de Madrid](/blog/miradores-de-madrid.html). Y si buscas más planes, están las [fiestas de enero 2027](/blog/fiestas-enero-2027.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino en Madrid</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino en Madrid</a> y <a href="/blog/museo-reina-sofia-madrid.html">Museo Reina Sofía</a>.</p>
 
 <!--faq-->
 

@@ -97,6 +97,8 @@ Te cuento qué días ir, qué se paga y qué significa cada cosa 👇
 
 Para completar la escapada, mira [qué ver en Tarragona](/blog/tarragona-que-ver.html), [la Calçotada de Valls](/blog/calcotada-valls-2027.html) y [Montblanc](/blog/montblanc-que-ver.html). Y si prefieres comparar, aquí tienes [todos los carnavales de España 2027](/blog/carnavales-espana-2027.html) y [el de Vinaròs](/blog/carnaval-de-vinaros-2027.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

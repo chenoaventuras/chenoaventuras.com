@@ -113,6 +113,8 @@ Desde **La Laguna**, sube por la **TF-24** hacia La Esperanza y el Teide. Hacia 
 - **El bosque de La Esperanza**, con pinares y áreas recreativas por el camino.
 - Más Tenerife: el [Arco de Tajao](/blog/arco-de-tajao-tenerife.html) en el sur, el [Lago Martiánez](/blog/lago-martianez-puerto-de-la-cruz.html) en Puerto de la Cruz o el [Barranco del Infierno](/blog/barranco-del-infierno-tenerife.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a>.</p>
+
 <!--faq-->
 
 ¿Conocías el Mirador de Chipeque? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más rincones de Canarias, y échale un vistazo al resto del blog.

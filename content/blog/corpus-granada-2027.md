@@ -88,6 +88,8 @@ Y lo mejor: esa mujer enseña **la moda del verano** 👇
 
 Para el resto del viaje: [qué ver en Granada](/blog/granada-que-ver.html), [entradas de la Alhambra](/blog/alhambra-entradas-que-ver.html) y [qué reservar en Granada](/blog/que-reservar-en-granada.html). Y si te gusta el Corpus, mira también el [de Toledo](/blog/corpus-christi-toledo-2027.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

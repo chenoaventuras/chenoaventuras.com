@@ -100,6 +100,8 @@ Te cuento a qué hora es el encendido, qué calles merecen la pena y cómo combi
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un día de Navidad en Granada</h2><ul><li><b>Por la mañana</b>: la Alhambra, con la entrada comprada con tiempo. En diciembre se agotan. Todo en mi guía de <a href="/blog/alhambra-entradas-que-ver.html">la Alhambra</a>.</li><li><b>Al atardecer</b>: sube al <strong>mirador de San Nicolás</strong> para ver la Alhambra con Sierra Nevada nevada detrás.</li><li><b>18:30</b>: baja a Plaza Nueva, que es cuando se encienden las luces, y sigue por Reyes Católicos hasta Puerta Real.</li><li><b>Para cenar</b>: tapas por el centro; en Granada te ponen una con cada bebida.</li><li><b>Al día siguiente</b>: más ideas en <a href="/blog/granada-que-ver.html">qué ver en Granada</a> o sube a la nieve a <a href="/blog/sierra-nevada-esqui.html">Sierra Nevada</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

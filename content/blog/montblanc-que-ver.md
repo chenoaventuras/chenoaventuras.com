@@ -95,6 +95,8 @@ Una muralla medieval casi intacta, torres, portales y un casco antiguo que parec
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ven a la Semana Medieval</b>: en abril, en torno a Sant Jordi: mercado, torneos y la leyenda representada sobre la muralla.</li><li><b>Sube al mirador de Santa Maria</b>: tendrás toda la muralla y la Conca de Barberà a tus pies.</li><li><b>Combínalo con Poblet</b>: está a 10 minutos y es imprescindible.</li><li><b>Prueba los vinos de la zona</b>: la Conca de Barberà tiene su propia denominación de origen.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

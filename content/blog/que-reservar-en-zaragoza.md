@@ -76,6 +76,8 @@ Zaragoza se ve a pie en un día. Esto es lo que yo reservaría. Para el itinerar
 
 <p>👉 Una excursión que impresiona: el <a href="/blog/belchite-pueblo-viejo.html">Pueblo Viejo de Belchite</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a>.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>

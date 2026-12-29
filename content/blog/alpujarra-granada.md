@@ -96,7 +96,7 @@ Te cuento qué pueblos ver, en qué orden, la ruta a pie más bonita (la del Bar
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Duerme en un pueblo</b>: al atardecer, cuando se van los coches de excursión, la Alpujarra es otra.</li><li><b>Prueba el agua de la Fuente Agria</b>: sabe a hierro y tiene burbujas naturales.</li><li><b>Lleva abrigo</b>: Capileira y Trevélez están a casi 1.500 metros.</li><li><b>Calzado de montaña</b>: hasta para pasear, las calles son empinadas y empedradas.</li><li><b>Compra jamón en Trevélez</b>: en los secaderos te dejan probar.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/salobrena-que-ver.html">qué ver en Salobreña</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/salobrena-que-ver.html">qué ver en Salobreña</a> y <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

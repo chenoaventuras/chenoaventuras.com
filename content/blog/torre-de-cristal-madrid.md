@@ -115,6 +115,8 @@ Te cuento sus curiosidades y dónde hacer las mejores fotos de las Cuatro Torres
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/templo-de-debod.html">Templo de Debod</a>, <a href="/blog/palacio-real-de-madrid.html">Palacio Real de Madrid</a> y <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/tour-bernabeu-madrid.html">Tour Bernabéu</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

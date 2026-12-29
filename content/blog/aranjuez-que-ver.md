@@ -85,7 +85,7 @@ Y para llegar hay una forma de cuento: el **Tren de la Fresa**, un tren históri
 </ol>
 
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/chinchon-castillo-de-noche.html">Chinchón de noche</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/chinchon-castillo-de-noche.html">Chinchón de noche</a> y <a href="/blog/parque-warner-madrid.html">Parque Warner</a>.</p>
 
 <!--actividades-->
 

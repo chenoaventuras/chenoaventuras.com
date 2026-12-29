@@ -88,6 +88,8 @@ Te cuento qué ver, cuándo ir y cómo moverte por el delta 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Delta del Ebro en un día</h2><ul><li><b>Mañana</b>: Deltebre, el mirador Zigurat y un paseo por los arrozales.</li><li><b>Mediodía</b>: Arroz del delta con pescado o marisco.</li><li><b>Tarde</b>: El Garxal, Riumar y la playa.</li><li><b>Atardecer</b>: Observación de flamencos.</li><li><b>Si tienes más días</b>: Punta de la Banya (según el acceso), Sant Carles de la Ràpita y la Vía Verde.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

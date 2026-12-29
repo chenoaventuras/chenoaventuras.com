@@ -118,6 +118,8 @@ En **2027** la alegoría es **«Roma Eterna: el Imperio del Carnaval»**, y hay 
 
 <p>Si quieres comparar con otros carnavales, mira mi guía del <a href="/blog/carnaval-de-cadiz.html">Carnaval de Cádiz 2027</a> o la de <a href="/blog/carnavales-espana-2027.html">los mejores carnavales de España en 2027</a>. Y si vas unos días más, aquí tienes <a href="/blog/tenerife-que-ver.html">qué ver en Tenerife</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
