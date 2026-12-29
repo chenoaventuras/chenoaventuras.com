@@ -23,7 +23,7 @@ actividades:
 faqTitulo: "Dudas sobre la Fuente de los Baños"
 faq:
   - q: "¿Hay que pagar para bañarse en la Fuente de los Baños de Montanejos?"
-    a: "Fuera de temporada alta es gratis. En verano la entrada cuesta 3 € por la web y 3,50 € en taquilla si quedan plazas."
+    a: "Fuera de temporada alta es gratis. En verano la entrada cuesta 3 € por la web y 4,50 € en taquilla si quedan plazas (precios de 2026)."
   - q: "¿Hay que reservar para la Fuente de los Baños?"
     a: "En verano, sí conviene: las entradas se compran en la web y en taquilla solo se venden si sobran."
   - q: "¿A qué temperatura está el agua de Montanejos?"
@@ -108,4 +108,6 @@ Montanejos está en el **Alto Mijares**. Desde **Castellón**, por la CV-20; des
 
 <!--faq-->
 
-¿Te bañarías en la Fuente de los Baños? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más pozas y rincones de España, y échale un vistazo al resto del blog.
+¿Te bañarías en la Fuente de los Baños? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más pozas y rincones de España, y échale un vistazo al resto del blog.<p>♨️ Si lo que quieres es agua caliente de verdad en invierno, mira estas <a href="/blog/aguas-termales-gratis-espana.html">aguas termales gratis</a>.</p>
+
+
