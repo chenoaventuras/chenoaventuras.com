@@ -3,6 +3,7 @@ title: 'Qué ver en Zamora: la ciudad del románico, su catedral de escamas y el
 seoTitle: 'Qué ver en Zamora en un día: catedral, románico y castillo'
 seoDescription: 'Qué ver en Zamora en un día: la catedral, el castillo, las iglesias románicas, el Portillo de la Lealtad, las Aceñas de Olivares y el modernismo.'
 date: 2026-10-12T13:00:00.000Z
+updated: 2026-12-29
 lugar: 'Zamora'
 provincia: Zamora
 lat: 41.5034
@@ -49,7 +50,7 @@ Una ciudad dorada sobre un cerro, asomada al Duero, con más iglesias románicas
 
 Te cuento qué ver, la historia del cerco que dio lugar a un refrán, su ruta del románico y del modernismo, qué comer y qué ver cerca 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Zamora</strong> está a orillas del Duero, a 65 km de Salamanca, 100 de Valladolid y unos 250 de Madrid. Con un día ves el casco histórico; con dos, añade Toro o los Arribes. Pasear es gratis; la catedral con sus museos tiene entrada conjunta (consulta horarios). De su cerco de 1072 viene el refrán «No se ganó Zamora en una hora».</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Zamora</strong> está a orillas del Duero, a 65 km de Salamanca, 100 de Valladolid y unos 250 de Madrid. Con un día ves el casco histórico; con dos, añade Toro o los Arribes. Pasear es gratis; la catedral con sus museos cuesta <strong>6 €</strong> (gratis los lunes por la tarde). De su cerco de 1072 viene el refrán «No se ganó Zamora en una hora».</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🌉</b><span>Puente de Piedra</span></div><div><b>🏺</b><span>Aceñas de Olivares</span></div><div><b>⛪</b><span>Románico</span></div></div>
@@ -58,7 +59,7 @@ Te cuento qué ver, la historia del cerco que dio lugar a un refrán, su ruta de
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>A orillas del <strong>Duero</strong>, a 65 km de Salamanca, 100 de Valladolid y unos 250 de Madrid.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para el casco histórico. <strong>Dos</strong> con una escapada a Toro o los Arribes.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. La catedral con sus museos tiene entrada conjunta (consulta horarios).</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. La catedral con sus museos cuesta <strong>6 €</strong> y es gratis los lunes por la tarde. En invierno abre de 10:00 a 14:00 y de 16:30 a 19:00.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>«No se ganó Zamora en una hora»</h2></div>
@@ -122,4 +123,4 @@ Te cuento qué ver, la historia del cerco que dio lugar a un refrán, su ruta de
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta horarios y precios de la catedral, su museo y las iglesias románicas en la oficina de turismo de Zamora antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Puente_de_Piedra._Zamora.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo.001_-_Zamora.jpg" target="_blank" rel="noopener">Fernando Losada Rodríguez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Zamora_-_Catedral,_interior_del_cimborrio_3.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Ace%C3%B1as_de_Olivares_(1).JPG" target="_blank" rel="noopener">Outisnn</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Maria_la_Nueva_de_Zamora_2.jpg" target="_blank" rel="noopener">José Antonio Gil Martínez from Vigo, Spain</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Catedral_de_zamora,_desde_la_muralla_SW.jpg" target="_blank" rel="noopener">Malopez 21</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Catedral_de_Zamora_Es_retouched.jpg" target="_blank" rel="noopener">Fotografiamartincaballero</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Zamora_-_Plaza_major_(13350446334).jpg" target="_blank" rel="noopener">muffinn from Worcester, UK</a> (CC BY 2.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Consulta horarios y precios de la catedral, su museo y las iglesias románicas en la oficina de turismo de Zamora antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Puente_de_Piedra._Zamora.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo.001_-_Zamora.jpg" target="_blank" rel="noopener">Fernando Losada Rodríguez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Zamora_-_Catedral,_interior_del_cimborrio_3.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Ace%C3%B1as_de_Olivares_(1).JPG" target="_blank" rel="noopener">Outisnn</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Maria_la_Nueva_de_Zamora_2.jpg" target="_blank" rel="noopener">José Antonio Gil Martínez from Vigo, Spain</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Catedral_de_zamora,_desde_la_muralla_SW.jpg" target="_blank" rel="noopener">Malopez 21</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Catedral_de_Zamora_Es_retouched.jpg" target="_blank" rel="noopener">Fotografiamartincaballero</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Zamora_-_Plaza_major_(13350446334).jpg" target="_blank" rel="noopener">muffinn from Worcester, UK</a> (CC BY 2.0).</p>

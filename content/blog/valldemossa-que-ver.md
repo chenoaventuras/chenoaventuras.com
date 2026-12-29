@@ -3,6 +3,7 @@ title: 'Qué ver en Valldemossa: Cartuja de Chopin, coca de patata y Son Marroig
 seoTitle: 'Qué ver en Valldemossa (Mallorca): Cartuja, calles y Son Marroig'
 seoDescription: 'Qué ver en Valldemossa (Mallorca): la Real Cartuja de Chopin, las calles con macetas, la coca de patata y Son Marroig. Cómo llegar desde Palma y cuándo ir.'
 date: 2026-10-20T10:00:00.000Z
+updated: 2026-12-29
 lugar: 'Valldemossa'
 lat: 39.7106
 lng: 2.6246
@@ -40,7 +41,7 @@ Un pueblo de piedra entre montañas, una **cartuja** donde pasaron un invierno C
 
 Te cuento qué ver, en qué orden y cómo evitar las colas 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Valldemossa</strong> está a unos 20-25 minutos en coche de Palma (también hay autobús desde la Estación Intermodal). Llega a primera hora o al final de la tarde para evitar la multitud. La Cartuja, según su web oficial, cuesta 12,50 € la entrada general (menores de 10 años gratis); la celda de Chopin y George Sand se paga aparte. Confirma horarios y precios.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Valldemossa</strong> está a unos 20-25 minutos en coche de Palma (también hay autobús desde la Estación Intermodal). Llega a primera hora o al final de la tarde para evitar la multitud. La Cartuja, según su web oficial, cuesta 12,50 € la entrada general (menores de 10 años gratis); la celda de Chopin y George Sand se paga aparte.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Cartuja de Chopin</span></div><div><b>🥐</b><span>Coca de patata</span></div><div><b>🏘️</b><span>Calles</span></div><div><b>🌄</b><span>Pueblo desde arriba</span></div><div><b>🧼</b><span>Lavadero</span></div></div>
@@ -48,7 +49,7 @@ Te cuento qué ver, en qué orden y cómo evitar las colas 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Valldemossa: lo básico</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>⏰ Llega pronto</h3><p>Es uno de los pueblos más visitados de la isla. Si llegas a primera hora o al final de la tarde, lo disfrutas con menos gente.</p></div>
-<div class="guide__tip"><h3>🎹 La Cartuja</h3><p>Según la web oficial, la entrada general cuesta <strong>12,50 €</strong> (menores de 10 años gratis) y abre de lunes a viernes de 10:00 a 17:00 y sábados de 10:00 a 16:00. Incluye iglesia, claustro, farmacia y museo, y los <strong>recitales de piano</strong> de unos 15 minutos a horas fijas; la celda de Chopin y George Sand se paga aparte. <strong>Confirma horarios y precios</strong>.</p></div>
+<div class="guide__tip"><h3>🎹 La Cartuja</h3><p>Según la web oficial, la entrada general cuesta <strong>12,50 €</strong> (menores de 10 años gratis) y abre de lunes a viernes de 10:00 a 17:00 y sábados de 10:00 a 16:00. Incluye iglesia, claustro, farmacia y museo, y los <strong>recitales de piano</strong> de unos 15 minutos a horas fijas; la celda de Chopin y George Sand se paga aparte.</p></div>
 <div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>Desde Palma, en coche, son unos 20-25 minutos. También hay autobús desde la Estación Intermodal; consulta horarios antes de ir.</p></div>
 </div>
 
@@ -80,4 +81,4 @@ Te cuento qué ver, en qué orden y cómo evitar las colas 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos gratuitos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Valldemossa_view.jpg" target="_blank" rel="noopener">Abrget47j</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Valldemossa,_Iglesia_de_la_Cartuja,_fachada_principal.jpg" target="_blank" rel="noopener">Malopez 21</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Valldemossa_Cartoixa_Patio-3875.jpg" target="_blank" rel="noopener">Isiwal</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Valldemossa,_lavadero.jpg" target="_blank" rel="noopener">Malopez 21</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Calle_de_Valldemossa.jpg" target="_blank" rel="noopener">Rafael Ortega Díaz</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Possessi%C3%B3_Son_Marroig,_des_del_cam%C3%AD_de_Sa_Foradada.jpg" target="_blank" rel="noopener">Vicenç Salvador Torres Guerola</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Los precios, horarios y accesos gratuitos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Valldemossa_view.jpg" target="_blank" rel="noopener">Abrget47j</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Valldemossa,_Iglesia_de_la_Cartuja,_fachada_principal.jpg" target="_blank" rel="noopener">Malopez 21</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Valldemossa_Cartoixa_Patio-3875.jpg" target="_blank" rel="noopener">Isiwal</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Valldemossa,_lavadero.jpg" target="_blank" rel="noopener">Malopez 21</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Calle_de_Valldemossa.jpg" target="_blank" rel="noopener">Rafael Ortega Díaz</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Possessi%C3%B3_Son_Marroig,_des_del_cam%C3%AD_de_Sa_Foradada.jpg" target="_blank" rel="noopener">Vicenç Salvador Torres Guerola</a> (CC BY-SA 3.0).</p>

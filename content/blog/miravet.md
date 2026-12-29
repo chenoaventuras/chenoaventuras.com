@@ -1,7 +1,9 @@
 ---
 title: 'Miravet: el castillo templario sobre el Ebro y su barca de cable'
 seoTitle: 'Miravet: castillo templario, pas de barca y qué ver'
+seoDescription: 'Miravet (Tarragona): castillo templario por 7 €, horario, el pas de barca que cruza el Ebro sin motor, los alfareros y cómo llegar desde Barcelona.'
 date: 2026-10-10T08:00:00.000Z
+updated: 2026-12-29
 lugar: 'Miravet'
 lat: 41.0389
 lng: 0.5947
@@ -17,7 +19,7 @@ faq:
   - q: "¿Qué es el pas de barca de Miravet?"
     a: "Un transbordador tradicional que cruza el Ebro sin motor: va sujeto a un cable y lo empuja la corriente del río."
   - q: "¿Se puede visitar el castillo de Miravet?"
-    a: "Sí, con entrada. Suele abrir de martes a domingo; consulta horarios y precios actualizados antes de ir."
+    a: "Sí. La entrada cuesta 7 € y 5 € la reducida. De octubre a abril abre de martes a sábado de 10:00 a 17:30, de mayo a septiembre hasta las 19:00, y los domingos y festivos de 10:00 a 15:00. En pleno invierno puede cerrar antes: confírmalo en el 977 407 368."
   - q: "¿Quién construyó el castillo de Miravet?"
     a: "Su origen es andalusí, pero los templarios lo transformaron en una gran fortaleza a partir del siglo XII."
   - q: "¿Cómo llegar a Miravet?"
@@ -42,7 +44,7 @@ Un pueblo de casas de piedra colgado de un risco, un **castillo templario** coro
 
 Te cuento qué ver y cómo vivir este rincón de las Terres de l'Ebre 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Miravet</strong> (Tarragona) está a una hora de Tarragona y a dos de Barcelona. El <strong>castillo templario</strong> se visita con entrada (suele cerrar los lunes no festivos) y el <strong>pas de barca</strong> cruza el Ebro con un cable y la corriente: confirma que esté operativo.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Miravet</strong> (Tarragona) está a una hora de Tarragona y a dos de Barcelona. El <strong>castillo templario</strong> cuesta <strong>7 €</strong> (5 € reducida) y cierra los lunes no festivos, y el <strong>pas de barca</strong> cruza el Ebro con un cable y la corriente: confirma que esté operativo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo templario</span></div><div><b>⛵</b><span>Barca de paso</span></div><div><b>🏺</b><span>Calle de alfareros</span></div><div><b>🏞️</b><span>Río Ebro</span></div><div><b>🏘️</b><span>Pueblo</span></div></div>
@@ -50,7 +52,7 @@ Te cuento qué ver y cómo vivir este rincón de las Terres de l'Ebre 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Miravet</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la comarca de la <strong>Ribera d'Ebre</strong> (Tarragona), a una hora de Tarragona y a dos de Barcelona.</p></div>
-<div class="guide__tip"><h3>🏰 El castillo</h3><p>Se visita con entrada. Consulta horarios y precios antes de ir: suele cerrar los lunes no festivos.</p></div>
+<div class="guide__tip"><h3>🏰 El castillo</h3><p><strong>7 €</strong> (5 € reducida). De octubre a abril, de martes a sábado de <strong>10:00 a 17:30</strong>; domingos y festivos, hasta las 15:00. La taquilla cierra media hora antes, y los lunes no festivos no abre. Es el horario de <a href="https://patrimoni.gencat.cat/en/monuments/monumentos/miravet-castle" target="_blank" rel="noopener">Patrimoni de la Generalitat</a>.</p></div>
 <div class="guide__tip"><h3>⛴️ El pas de barca</h3><p>Una barca cruza el Ebro con coches y personas a bordo, impulsada por la corriente y guiada por un cable. Es un servicio tradicional: confirma que esté operativo.</p></div>
 </div>
 
@@ -88,4 +90,4 @@ Te cuento qué ver y cómo vivir este rincón de las Terres de l'Ebre 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta horarios del castillo y del pas de barca antes de ir: pueden cambiar según la época y el caudal del río. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AMiravet%2C_Ribera_d%27Ebre%2C_Tarragona.jpg" target="_blank" rel="noopener">Inaeternam</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMiravet-ribera_d%27ebre-2010.JPG" target="_blank" rel="noopener">Alberto-g-rovi</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACatalunya_Miravet_poble_vell.JPG" target="_blank" rel="noopener">Future75</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3A059_Castell_de_Miravet%2C_galeria.JPG" target="_blank" rel="noopener">Enfo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABotijo_griego_%28Miravet%2C_Tarragona%2C_Espa%C3%B1a%29.jpg" target="_blank" rel="noopener">Milartino</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:044_Castell_de_Miravet,_terrassa_sud.JPG" target="_blank" rel="noopener">Enfo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Catalunya_Miravet_esglesia_vella2.JPG" target="_blank" rel="noopener">Future75</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Consulta horarios del castillo y del pas de barca antes de ir: pueden cambiar según la época y el caudal del río. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AMiravet%2C_Ribera_d%27Ebre%2C_Tarragona.jpg" target="_blank" rel="noopener">Inaeternam</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMiravet-ribera_d%27ebre-2010.JPG" target="_blank" rel="noopener">Alberto-g-rovi</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACatalunya_Miravet_poble_vell.JPG" target="_blank" rel="noopener">Future75</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3A059_Castell_de_Miravet%2C_galeria.JPG" target="_blank" rel="noopener">Enfo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABotijo_griego_%28Miravet%2C_Tarragona%2C_Espa%C3%B1a%29.jpg" target="_blank" rel="noopener">Milartino</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:044_Castell_de_Miravet,_terrassa_sud.JPG" target="_blank" rel="noopener">Enfo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Catalunya_Miravet_esglesia_vella2.JPG" target="_blank" rel="noopener">Future75</a> (CC BY-SA 3.0).</p>

@@ -1,6 +1,7 @@
 ---
 title: 'La tirolina de Cuenca: volar sobre la Hoz del Huécar'
 date: 2025-10-28T21:00:13.000Z
+updated: 2026-12-29
 destino: cuenca
 lugar: 'Cuenca'
 lat: 40.0783
@@ -98,7 +99,7 @@ Como referencia, se suele pedir un **peso entre 35-40 y 120 kg** y una **altura 
 
 ## Precio
 
-Cuando abrió, el precio por persona rondaba los **25 €**. Consulta el precio actual al reservar; abajo tienes el enlace.
+Se reserva **desde 28 € por persona**. Abajo tienes el enlace con los días y las horas libres.
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Es lo más parecido a ser un pájaro un rato: vuelas sobre la hoz con Cuenca de fondo. Si te da algo de miedo, ve igualmente: se pasa en cuanto te lanzas.</p></div>
 

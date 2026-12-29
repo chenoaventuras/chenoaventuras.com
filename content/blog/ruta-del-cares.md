@@ -19,7 +19,7 @@ actividades:
     u: "https://www.civitatis.com/es/cangas-onis/picos-europa-cueva-queso-cabrales/"
   - t: "Excursión a los lagos de Covadonga desde Cangas de Onís"
     u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
-  - t: "Entrada al teleférico de Fuente Dé"
+  - t: "Entrada al teleférico de Fuente Dé (comprueba antes si ha reabierto)"
     u: "https://www.civitatis.com/es/fuente-de/entrada-teleferico-fuente-de/"
   - t: "Entrada al balneario de La Hermida"
     u: "https://www.civitatis.com/es/la-hermida/entrada-balneario-la-hermida/"

@@ -28,7 +28,7 @@ faq:
   - q: "¿Quién trabajó con Manrique en el mirador?"
     a: "Los técnicos Eduardo Cáceres y Jesús Soto colaboraron con él en el proyecto, que se realizó entre 1971 y 1973."
   - q: "¿Cuánto cuesta entrar al Mirador del Río?"
-    a: "Es de pago. Según la web oficial del CACT, 9 € por adulto. Confírmalo antes de ir."
+    a: "Es de pago. Según la web oficial del CACT, 9 € por adulto. Los niños de 0 a 6 años no pagan."
   - q: "¿Qué horario tiene?"
     a: "Según el CACT, abre todos los días de 10:00 a 17:00, con última entrada a las 16:40. Confirma el horario antes de ir."
   - q: "¿Qué islas se ven desde el Mirador del Río?"
@@ -39,20 +39,20 @@ faq:
     a: "En coche por la carretera LZ-202 desde el pueblo de Yé. En transporte público el acceso es limitado."
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 Una cristalera abierta en lo alto de un acantilado, dentro de la propia montaña, con **La Graciosa y los islotes del archipiélago Chinijo** a tus pies. El **Mirador del Río**, en el norte de **Lanzarote**, lo diseñó **César Manrique** y se inauguró en **1973**. Es de pago, pero es uno de los miradores más espectaculares de Canarias.
 
 Te cuento cuánto cuesta, a qué hora ir y cómo llegar 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Mirador del Río</strong> (Lanzarote) es de pago, incluso para la cafetería: unos 9 € por adulto, según guías recientes (confirma precio y compra online en la web del CACT). Según el CACT abre todos los días de 10:00 a 17:00, con última entrada a las 16:40. La terraza superior puede cerrarse con viento fuerte.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Mirador del Río</strong> (Lanzarote) es de pago, incluso para la cafetería: <strong>9 €</strong>, y gratis de 0 a 6 años. Según el CACT abre todos los días de 10:00 a 17:00, con última entrada a las 16:40. La terraza superior puede cerrarse con viento fuerte.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏝️</b><span>La Graciosa</span></div><div><b>🎨</b><span>César Manrique</span></div><div><b>🌋</b><span>Risco</span></div><div><b>🌬️</b><span>Viento</span></div><div><b>🎟️</b><span>Entrada</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Mirador del Río: lo esencial</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>🎟️ Entrada</h3><p>Es de pago, incluso si solo vas a la cafetería. Las guías recientes hablan de unos <strong>9 € por adulto</strong>, con precios reducidos para niños y residentes, pero los precios cambian: <strong>confírmalo y compra online en la web del CACT</strong> (Centros de Arte, Cultura y Turismo de Lanzarote).</p></div>
+<div class="guide__tip"><h3>🎟️ Entrada</h3><p>Es de pago, incluso si solo vas a la cafetería. Cuesta <strong>9 €</strong> y los niños de 0 a 6 años no pagan. No hay que elegir día ni hora, y se compra en la <a href="https://cactlanzarote.com/centro/mirador-del-rio/" target="_blank" rel="noopener">web oficial</a>. El 31 de diciembre cierra una hora antes.</p></div>
 <div class="guide__tip"><h3>🕙 Horario</h3><p>Según el CACT, abre todos los días <strong>de 10:00 a 17:00</strong>, con última entrada a las 16:40. Llega con margen y confirma el horario antes de ir.</p></div>
 <div class="guide__tip"><h3>🌬️ Viento</h3><p>La terraza superior puede cerrarse con viento fuerte. Lleva una <strong>chaqueta cortavientos</strong>: arriba sopla más de lo que parece.</p></div>
 </div>
@@ -85,4 +85,4 @@ Te cuento cuánto cuesta, a qué hora ir y cómo llegar 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos pueden cambiar: consúltalos en la web oficial. Fotos propias.</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Los precios, horarios y accesos pueden cambiar: consúltalos en la web oficial. Fotos propias.</p>

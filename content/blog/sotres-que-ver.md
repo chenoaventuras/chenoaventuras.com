@@ -19,7 +19,7 @@ actividades:
     u: "https://www.civitatis.com/es/gijon/picos-europa-cueva-queso-cabrales/"
   - t: "Excursión a los Picos de Europa + Cueva del Queso de Cabrales con degustación"
     u: "https://www.civitatis.com/es/oviedo/picos-europa-cueva-queso-cabrales/"
-  - t: "Entrada para el Teleférico de Fuente Dé"
+  - t: "Entrada para el Teleférico de Fuente Dé (comprueba antes si ha reabierto)"
     u: "https://www.civitatis.com/es/fuente-de/entrada-teleferico-fuente-de/"
   - t: "Paseo a caballo por los Picos de Europa"
     u: "https://www.civitatis.com/es/fuente-de/paseo-caballo-picos-europa/"

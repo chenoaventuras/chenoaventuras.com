@@ -46,7 +46,7 @@ actividades:
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
   - t: "Descenso de cañones en Potes"
     u: "https://www.civitatis.com/es/potes/descenso-canones-potes/"
-  - t: "Teleférico de Fuente Dé"
+  - t: "Teleférico de Fuente Dé (comprueba antes si ha reabierto)"
     u: "https://www.civitatis.com/es/fuente-de/entrada-teleferico-fuente-de/"
 guia: /assets/guias/guia-liebana-chenoaventuras.pdf
 guiaTitulo: 'Guía Picos de Europa en PDF'
