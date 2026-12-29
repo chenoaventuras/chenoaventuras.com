@@ -1,8 +1,9 @@
 ---
 title: 'Gran Festa de la Calçotada de Valls 2027: fecha, concurso y cómo es'
-seoTitle: 'Calçotada de Valls 2027: domingo 31 de enero, concurso y degustación'
-seoDescription: 'La 45.ª Gran Festa de la Calçotada de Valls es el domingo 31 de enero de 2027. Concurso de comer calçots, salsa, cultivadores y degustación popular.'
+seoTitle: 'Calçotada de Valls 2027: horarios, precio y entradas'
+seoDescription: 'Calçotada de Valls 2027: domingo 31 de enero desde las 10:00. El lote para comer calçots cuesta 17 € (16,50 € online desde el 8 de enero). Horarios y sitios.'
 date: 2026-12-27T12:30:00.000Z
+updated: 2026-12-29
 lugar: 'Valls'
 provincia: 'Tarragona'
 lat: 41.2861
@@ -17,7 +18,7 @@ eventoInfo:
   cp: '43800'
   region: 'Cataluña'
   organizador: 'Cambra de Comerç de Valls y Ajuntament de Valls'
-  web: 'https://www.valls.cat/'
+  web: 'https://festacalcotadavalls.cat/'
   precioMin: 0
 excerpt: 'La Gran Festa de la Calçotada de Valls 2027 es el domingo 31 de enero: el concurso de comer calçots, los de salsa y cultivadores, la degustación popular y qué ver en Valls.'
 cover: /assets/img/blog/calcotada-valls-2027/portada.webp
@@ -46,11 +47,15 @@ faq:
   - q: "¿Qué actos hay?"
     a: "Demostraciones de cocción de calçots a la brasa, el mercado de la calçotada, los concursos de cultivadores, de salsa y de comer calçots, y una degustación popular."
   - q: "¿A qué hora es el concurso de comer calçots?"
-    a: "El programa de 2027 aún no está publicado. En 2026 fue en la plaça del Pati: empezó a las 13:00 y duró 45 minutos."
+    a: "A las 13:00, en la plaça del Pati. Los premios se entregan a las 14:00."
   - q: "¿Cuál es el récord del concurso?"
     a: "310 calçots (5.825 gramos), conseguido en 2018."
   - q: "¿Cuánto cuesta comer calçots en la fiesta?"
-    a: "En 2026 el lote de degustación costaba 15 euros: 12 calçots, salsa, pan, vino, agua, fruta, carquinyolis y la entrada al Museu Casteller, entre otras cosas. El precio de 2027 aún no se ha publicado."
+    a: "17 euros el mismo día o 16,50 euros online, según la web de la fiesta. El lote trae 12 calçots con IGP, salsa, pan, una botella de vino, agua, naranja y carquinyolis, entre otras cosas."
+  - q: "¿Dónde se compran las entradas de la Calçotada de Valls?"
+    a: "Ver la fiesta es gratis. El tique para comer se vende online desde el viernes 8 de enero de 2027, en festacalcotadavalls.cat. El día 31 también se compra en Valls, desde las 10:00."
+  - q: "¿Dónde se comen los calçots?"
+    a: "En la Societat Agrícola de Valls, frente a la cooperativa. Allí se recoge el lote de 11:00 a 14:30 y hay mesas y parrillas por si quieres asar tu carne."
   - q: "¿Qué es un calçot?"
     a: "Una cebolla tierna y alargada típica de Valls. Se asa a la brasa de sarmientos, se pela con la mano y se moja en salsa de calçots, parecida al romesco."
 ---
@@ -58,27 +63,33 @@ faq:
 
 La <strong>45.ª edición</strong> será el <strong>domingo 31 de enero de 2027</strong>. Te cuento cómo es la fiesta 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Gran Festa de la Calçotada de Valls 2027</strong> es el <strong>domingo 31 de enero</strong>, en el centro de Valls. La organizan la Cambra de Comerç y el Ajuntament. <em>El programa con horarios aún no se ha publicado: consúltalo en la web del Ajuntament de Valls antes de ir.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Gran Festa de la Calçotada de Valls 2027</strong> es el <strong>domingo 31 de enero</strong>, desde las <strong>10:00</strong>. Verla es gratis. Para comer, el lote de 12 calçots cuesta <strong>17 €</strong>, o <strong>16,50 € online</strong> desde el <strong>8 de enero</strong>. El concurso de comer calçots es a las <strong>13:00</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔥</b><span>Calçots a la brasa</span></div><div><b>🏆</b><span>Concurso de comer</span></div><div><b>🥣</b><span>Concurso de salsa</span></div><div><b>🧺</b><span>Mercado</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/calcotada-valls-2027/portada.webp" alt="Calçots asándose en parrillas sobre brasas en una calle de Valls" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las brasas en la calle</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Por la mañana</span></p><p>Las <strong>demostraciones de cocción</strong>: los calçots se asan en parrillas sobre brasas de sarmientos hasta que se queman por fuera. En 2026 fueron en el aparcamiento de la calle Sant Antoni.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/calcotada-valls-2027/concurso.webp" alt="Público siguiendo el concurso de comer calçots en la plaça del Pati de Valls" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El concurso de comer calçots</h3><p class="gcard__meta"><span class="gcard__price">Gratis verlo</span><span class="gcard__age">Mediodía</span></p><p>El acto estrella, en la <strong>plaça del Pati</strong>: gana quien come más calçots en 45 minutos. El récord es de <strong>310 calçots</strong> (2018).</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/calcotada-valls-2027/portada.webp" alt="Calçots asándose en parrillas sobre brasas en una calle de Valls" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las brasas en la calle</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Por la mañana</span></p><p>Las <strong>demostraciones de cocción</strong>: los calçots se asan en parrillas sobre brasas de sarmientos hasta que se queman por fuera. Son en el aparcamiento de la calle Sant Antoni, desde las 10:00.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/calcotada-valls-2027/concurso.webp" alt="Público siguiendo el concurso de comer calçots en la plaça del Pati de Valls" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El concurso de comer calçots</h3><p class="gcard__meta"><span class="gcard__price">Gratis verlo</span><span class="gcard__age">A las 13:00</span></p><p>El acto estrella, en la <strong>plaça del Pati</strong>: gana quien come más calçots en 45 minutos. El récord es de <strong>310 calçots</strong> (2018).</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/calcotada-valls-2027/brasas.webp" alt="Preparación de los calçots en la brasa durante la fiesta de Valls" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Salsa y cultivadores</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Plaça del Blat</span></p><p>En la plaça del Blat se celebran los concursos de <strong>salsa de calçots</strong> (también uno infantil) y de <strong>cultivadores</strong>, que premia los mejores calçots de la temporada.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/calcotada-valls-2027/calcots.webp" alt="Manojo de calçots frescos de Valls" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La degustación popular</h3><p class="gcard__meta"><span class="gcard__price">15 € en 2026</span><span class="gcard__age">Con tique</span></p><p>Para comerlos tú: en 2026, el <strong>lote de degustación</strong> traía 12 calçots, salsa, pan, vino, fruta, carquinyolis y la entrada al Museu Casteller.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/calcotada-valls-2027/calcots.webp" alt="Manojo de calçots frescos de Valls" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La degustación popular</h3><p class="gcard__meta"><span class="gcard__price">17 € · 16,50 € online</span><span class="gcard__age">De 11:00 a 14:30</span></p><p>Para comerlos tú. El <strong>lote</strong> trae 12 calçots, salsa, pan, una botella de vino, agua, naranja y carquinyolis. Se recoge en la <strong>Societat Agrícola</strong>.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/calcotada-valls-2027/comer.webp" alt="Hombre con delantal comiendo un calçot mojado en salsa" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Cómo se come</h3><p class="gcard__meta"><span class="gcard__price">Con las manos</span><span class="gcard__age">Con babero</span></p><p>Se coge el calçot por las hojas, se tira de la capa quemada, se moja en la salsa y se come de arriba abajo. Mancha, así que el <strong>babero</strong> no es broma.</p></div></li>
 </ol>
 
-<div class="guide__head"><span class="eyebrow">La fiesta</span><h2>Cómo es la Gran Festa de la Calçotada</h2></div>
-<p>La fiesta se celebra en pleno centro de Valls, entre la <strong>plaça del Blat</strong>, la <strong>plaça del Pati</strong>, la Cooperativa Agrícola y la calle Sant Antoni. Para 2027 la organización ha anunciado demostraciones de cocción, mercado, los concursos de cultivadores, salsa y comer calçots, y la degustación popular.</p>
-<p>Valls es también una ciudad <strong>castellera</strong>: en 2026, al empezar el concurso de comer calçots, la <strong>Colla Joves Xiquets de Valls</strong> y la <strong>Colla Vella dels Xiquets de Valls</strong> levantaron pilares en la plaça del Pati. Si hay castells en 2027, lo dirá el programa.</p>
+<div class="guide__head"><span class="eyebrow">La fiesta</span><h2>Calçotada de Valls 2027: horarios y sitios</h2><p>Según la web oficial de la fiesta. Puede haber cambios.</p></div>
+<ol class="guide__timeline">
+<li><b>10:00</b><span>Empieza todo: brasas en la calle Sant Antoni, venta de tiques y puestos en la plaça del Pati (hasta las 14:00)</span></li>
+<li><b>Por la mañana</b><span>Concursos de cultivadores y de salsa, en la <strong>plaça del Blat</strong></span></li>
+<li><b>11:00 - 14:30</b><span>Recogida del lote y mesas para comer, en la <strong>Societat Agrícola</strong></span></li>
+<li><b>13:00</b><span>Pilares de las dos collas castelleras y <strong>concurso de comer calçots</strong>, en la <strong>plaça del Pati</strong></span></li>
+<li><b>14:00</b><span>Entrega de premios y música en directo</span></li>
+</ol>
+<p>Valls es también ciudad <strong>castellera</strong>. La <strong>Colla Joves</strong> y la <strong>Colla Vella</strong> levantan sus pilares justo antes del concurso, así que llega con tiempo.</p>
 
 <p>📅 Más planes para este mes: <a href="/blog/fiestas-enero-2027.html">todas las fiestas de enero de 2027</a>, día a día.</p>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Llega pronto</b>: el concurso de comer llena la plaça del Pati.</li><li><b>Compra el tique de degustación</b> en cuanto llegues; en 2026 se vendía en el Ajuntament, el IEV y la plaça del Pati.</li><li><b>Ropa que no te importe manchar</b>: el calçot negro y la salsa manchan.</li><li><b>Alarga el día</b> en <a href="/blog/tarragona-que-ver.html">Tarragona</a> o <a href="/blog/montblanc-que-ver.html">Montblanc</a>, a poca distancia.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Llega pronto</b>: el concurso de comer llena la plaça del Pati.</li><li><b>Compra el lote online</b> desde el 8 de enero: tienes tu calçotada asegurada.</li><li><b>Ropa que no te importe manchar</b>: el calçot negro y la salsa manchan.</li><li><b>Alarga el día</b> en <a href="/blog/tarragona-que-ver.html">Tarragona</a> o <a href="/blog/montblanc-que-ver.html">Montblanc</a>, a poca distancia.</li></ul></div>
 
 <p>Si te gustan las fiestas de invierno, mira también el <a href="/blog/carnaval-de-tarragona-2027.html">Carnaval de Tarragona</a>, que ese mismo fin de semana ya ha empezado, los <a href="/blog/carnavales-espana-2027.html">carnavales de España 2027</a> y <a href="/blog/sant-antoni-mallorca-2027.html">Sant Antoni en Mallorca</a>.</p>
 
@@ -90,4 +101,4 @@ La <strong>45.ª edición</strong> será el <strong>domingo 31 de enero de 2027<
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fecha de 2027 según <a href="https://www.diaridetarragona.com/camp/273508/gran-festa-calcotada-2027-valls-reforcara-promocio-internacional.html" target="_blank" rel="noopener">Diari de Tarragona</a> y <a href="https://www.diarimes.com/es/camp-tarragona/alt-camp/261020/45-gran-fiesta-calcotada-presenta-imagen-edicion-2027_239132.html" target="_blank" rel="noopener">Diari Més</a> (octubre de 2026). Horarios, récord y precio de 2026 según <a href="https://www.diaridetarragona.com/camp/250494/els-imprescindibles-gran-festa-calcotada-valls-2026.html" target="_blank" rel="noopener">Diari de Tarragona</a>. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cal%C3%A7otada_a_Valls_(Catalonia).jpg" target="_blank" rel="noopener">flydime</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Valls-Concurs_de_menjar_cal%C3%A7ots_2012.jpg" target="_blank" rel="noopener">Xauxa (Håkan Svensson)</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Valls-Preparing_the_cal%C3%A7ots.jpg" target="_blank" rel="noopener">Xauxa (Håkan Svensson)</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Cal%C3%A7otada-vall-2008.JPG" target="_blank" rel="noopener">Alberto-g-rovi</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Gran_Festa_de_la_Cal%C3%A7otada_de_Valls_-_Spain,_Catalonia_-_panoramio_-_flydime.jpg" target="_blank" rel="noopener">flydime</a> (CC BY 3.0).</p>
+<p class="guide__note">Horarios y precio de 2027 según la <a href="https://festacalcotadavalls.cat/la-festa-de-la-calcotada/" target="_blank" rel="noopener">web de la Gran Festa de la Calçotada</a> (consultada el 29 de diciembre de 2026). Fecha confirmada también por <a href="https://www.diaridetarragona.com/camp/273508/gran-festa-calcotada-2027-valls-reforcara-promocio-internacional.html" target="_blank" rel="noopener">Diari de Tarragona</a> y <a href="https://www.diarimes.com/es/camp-tarragona/alt-camp/261020/45-gran-fiesta-calcotada-presenta-imagen-edicion-2027_239132.html" target="_blank" rel="noopener">Diari Més</a> (octubre de 2026). Récord según <a href="https://www.diaridetarragona.com/camp/250494/els-imprescindibles-gran-festa-calcotada-valls-2026.html" target="_blank" rel="noopener">Diari de Tarragona</a>. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cal%C3%A7otada_a_Valls_(Catalonia).jpg" target="_blank" rel="noopener">flydime</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Valls-Concurs_de_menjar_cal%C3%A7ots_2012.jpg" target="_blank" rel="noopener">Xauxa (Håkan Svensson)</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Valls-Preparing_the_cal%C3%A7ots.jpg" target="_blank" rel="noopener">Xauxa (Håkan Svensson)</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Cal%C3%A7otada-vall-2008.JPG" target="_blank" rel="noopener">Alberto-g-rovi</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Gran_Festa_de_la_Cal%C3%A7otada_de_Valls_-_Spain,_Catalonia_-_panoramio_-_flydime.jpg" target="_blank" rel="noopener">flydime</a> (CC BY 3.0).</p>
