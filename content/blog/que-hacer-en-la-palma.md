@@ -97,6 +97,8 @@ Te dejo **12 planes imprescindibles**, con los accesos y reservas actualizados, 
 
 <!--actividades-->
 
+<p>🚌 ¿Vas sin coche o quieres ir con guía? Aquí comparo las <a href="/blog/excursiones-en-la-palma.html">excursiones en La Palma</a>: precio, duración y para quién es cada una.</p>
+
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse por La Palma</h2></div>
 <div class="guide__howto"><p>El aeropuerto está al este, junto a Santa Cruz. Hay vuelos directos desde varias ciudades de la península y conexiones con Tenerife. También hay ferry desde Tenerife.</p><p>Alquila coche: la isla es montañosa y cruzarla lleva tiempo. El túnel de la cumbre une el este y el oeste.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Mirador%20de%20La%20Cumbrecita%2C%20El%20Paso%2C%20La%20Palma" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Mirador de La Cumbrecita</a><a class="btn guide__mapbtn btn--ghost" href="https://www.google.com/maps/dir/?api=1&destination=Roque%20de%20los%20Muchachos%2C%20La%20Palma" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Roque de los Muchachos</a></div></div>
 

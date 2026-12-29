@@ -77,6 +77,8 @@ Te cuento cómo es, cuánto se tarda, qué llevar y cómo organizar la vuelta �
 
 <p>La logística es lo más importante: la ruta empieza en El Pilar y termina en <strong>Los Canarios</strong>, así que hay que resolver cómo volver. Lo más cómodo es contratar una excursión guiada por la Ruta de los Volcanes, que se ocupa del transporte. Si vas por tu cuenta, deja un coche al final, usa taxi o combina horarios de guagua. Lleva dos litros de agua como mínimo, comida, gorra, crema y una capa de abrigo, porque en la cumbre hace viento.</p>
 
+<p>🧭 Si te ves más cómodo con guía, compara las <a href="/blog/excursiones-en-la-palma.html">excursiones en La Palma</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Ruta de los Volcanes</h2></div>
 
 <div class="guide__howto"><p><strong>Inicio:</strong> en el <strong>Refugio de El Pilar</strong>, en el municipio de El Paso, al que se llega por la carretera que sube desde El Paso.</p><p><strong>Final:</strong> en <strong>Los Canarios</strong> (Fuencaliente), donde puedes tomar un taxi de vuelta a El Pilar. Si sigues hasta el faro, es el resto del GR 131.</p><p><strong>Antes de ir:</strong> mira la previsión (viento y niebla) y consulta si hay avisos o cierres en el Cabildo de La Palma.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Refugio%20El%20Pilar%2C%20El%20Paso%2C%20La%20Palma" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

@@ -75,6 +75,8 @@ Te cuento qué ver, cuánto se tarda y cómo combinarlo con las salinas y los fa
 
 <p>En Fuencaliente los viñedos crecen sobre ceniza volcánica, protegidos por pequeños muros de piedra. De aquí salen vinos de malvasía muy particulares. Si te interesa, hay <a href="https://www.civitatis.com/es/fuencaliente-de-la-palma/visita-bodegas-teneguia/?aid=110968" target="_blank" rel="noopener sponsored">visitas a las bodegas Teneguía</a> con cata.</p>
 
+<p>🌋 Más rutas con guía por la isla, en <a href="/blog/excursiones-en-la-palma.html">excursiones en La Palma</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a los volcanes</h2></div>
 
 <div class="guide__howto"><p><strong>En coche:</strong> desde Santa Cruz de La Palma, por la <strong>LP-2</strong> hacia el sur hasta Fuencaliente; el centro de visitantes está junto al cráter del San Antonio, a pie de carretera. Calcula alrededor de una hora desde la capital.</p><p><strong>Consejo:</strong> sigue al sur y combina la visita con las <a href="/blog/salinas-y-faros-de-fuencaliente.html">salinas y los faros</a>.</p><p><strong>Con guía:</strong> si prefieres no conducir, hay excursiones organizadas por la Ruta de los Volcanes.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Centro%20de%20Visitantes%20Volc%C3%A1n%20San%20Antonio%2C%20Fuencaliente%2C%20La%20Palma" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

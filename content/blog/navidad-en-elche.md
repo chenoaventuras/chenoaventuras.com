@@ -50,13 +50,13 @@ faq:
   - q: "¿Cómo es la Nochevieja en Elche?"
     a: "El 31 de diciembre hay celebración de Nochevieja y campanadas, según el programa del Ayuntamiento."
   - q: "¿Cuándo es la Cabalgata de Reyes de Elche?"
-    a: "El 5 de enero a las 17:30. Sale de la avenida de Novelda y pasa por Jorge Juan, Reina Victoria, la plaça de Baix, la Corredora, el puente de Ortices, Puerta de Alicante y Maestro Albéniz hasta la Diagonal del Palau. Del 3 al 5 de enero está el Campamento Real en la Torre de Vaillo."
+    a: "El 5 de enero a las 17:30, desde la avenida de Novelda. Este año no se alquilan sillas. En la Peña de las Águilas reciben a los Reyes a las 18:15, en el Centro Cívico."
 relacionados:
   - navidad-en-alicante
   - navidad-en-murcia
   - navidad-en-cartagena
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 **Elche** celebra «La Navidad de siempre» con **más de 160 actividades** hasta el 6 de enero, **más de dos millones de luces LED**, el espectáculo de las **Coronas de los Reyes Magos** en el Paseo de Jaca, un **mercado navideño**, belenes y **8 cabalgatas de Reyes** entre casco urbano y pedanías. Y, de paso, Basílica de Santa María y Palmeral.
 

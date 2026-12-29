@@ -78,6 +78,8 @@ Te cuento qué ver, en qué orden y cómo organizarlo 👇
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Castillo de Santa Catalina:</strong> a pocos minutos de los balcones, con vistas a la costa.</li><li><strong>Casa Salazar:</strong> una casa señorial con un bonito patio de balcones de madera.</li><li><strong>Mercado de Abastos (La Recova):</strong> productos locales y artesanía.</li><li><strong>Más La Palma:</strong> <a href="/blog/que-hacer-en-la-palma.html">Qué hacer en La Palma</a>, <a href="/blog/caldera-de-taburiente.html">la Caldera de Taburiente</a> y <a href="/blog/roque-de-los-muchachos.html">el Roque de los Muchachos</a>.</li></ul>
 
+<p>🚌 Desde Santa Cruz salen varias salidas de un día: míralas en <a href="/blog/excursiones-en-la-palma.html">excursiones en La Palma</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Santa Cruz de La Palma</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> la ciudad tiene aparcamientos cerca del casco. Es mejor dejar el coche y recorrerla a pie.</p><p><strong>En guagua:</strong> hay líneas desde otros puntos de la isla; consulta horarios.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Santa Cruz de La Palma" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 

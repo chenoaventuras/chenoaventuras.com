@@ -2,7 +2,7 @@
 title: 'Volcán Tajogaite: la tierra más nueva de España'
 seoTitle: 'Visitar el volcán Tajogaite: por libre, miradores y ruta'
 seoDescription: 'Cómo visitar el volcán Tajogaite de La Palma: qué miradores puedes ver por libre, la ruta guiada al cono desde Llano del Jable, precio y qué llevar.'
-updated: 2026-12-28
+updated: 2026-12-29
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Volcán Tajogaite, La Palma'
 lat: 28.6128
@@ -117,6 +117,8 @@ Te cuento qué pasó, cómo está ahora y cómo verlo con respeto 👇
 </div>
 
 <p>Para ver más volcanes de la isla, mira la <a href="/blog/ruta-de-los-volcanes-la-palma.html">Ruta de los Volcanes</a>, los <a href="/blog/volcan-san-antonio-teneguia.html">volcanes San Antonio y Teneguía</a> y, junto a la costa donde llegó la lava, <a href="/blog/tazacorte-que-ver.html">Tazacorte</a>.</p>
+
+<p>¿Dudas entre esta y otras salidas de la isla? Te comparo precio y duración de las <a href="/blog/excursiones-en-la-palma.html">excursiones en La Palma</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>La tierra más nueva de España</h2></div>
 <p>La erupción empezó el <strong>19 de septiembre de 2021</strong> y terminó el <strong>13 de diciembre</strong>: <strong>85 días</strong>, la erupción histórica más larga de La Palma. La lava cubrió más de mil hectáreas y miles de edificaciones.</p><p>Cuando la lava llegó al mar, se enfrió y fue ganando terreno: así nacieron las <strong>fajanas</strong>, nuevas tierras que antes eran océano. Están protegidas y se estudian para ver cómo la vida coloniza una tierra recién nacida.</p><div class="guide__legend"><h3>🏷️ El nombre</h3><p>Al principio se llamó «volcán de Cumbre Vieja». En 2023 el Cabildo oficializó el nombre <strong>Tajogaite</strong>, como llamaban los vecinos a esa zona de la montaña.</p></div>

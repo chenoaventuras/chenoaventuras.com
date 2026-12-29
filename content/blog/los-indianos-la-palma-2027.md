@@ -3,7 +3,7 @@ title: 'Los Indianos 2027 en La Palma: cuándo son, programa y cómo ir'
 seoTitle: 'Los Indianos 2027: lunes 8 de febrero. Programa y ferris'
 seoDescription: 'Los Indianos 2027 son el lunes 8 de febrero en Santa Cruz de La Palma, fecha oficial. Horarios, Negra Tomasa, qué ponerse, ferri especial y fechas del Carnaval.'
 date: 2026-12-19T09:00:00.000Z
-updated: 2026-12-28
+updated: 2026-12-29
 lugar: 'Santa Cruz de La Palma'
 provincia: 'Santa Cruz de Tenerife'
 lat: 28.6836
@@ -93,6 +93,8 @@ En **2027** Los Indianos es el **lunes 8 de febrero**. Te cuento cómo es, qué 
 
 <div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>De dónde viene la fiesta</h2></div>
 <p>Los Indianos parodia a los <strong>emigrantes canarios que regresaban de Cuba</strong> y América con fortuna, y presumían de riqueza en su pueblo. Sus antecedentes se remontan al siglo XIX, aunque según la Enciclopedia Guanche la fiesta tal como se conoce hoy, con el talco y la parodia del indiano, se fue juntando sobre todo en las décadas de 1960 a 1980. Una explicación sostiene que el talco recuerda rituales cubanos para blanquear la piel, pero las fuentes lo dan como probable, no como seguro.</p>
+
+<p>🌋 ¿Te quedas más días? Mira las <a href="/blog/excursiones-en-la-palma.html">excursiones en La Palma</a>, con el volcán y las estrellas.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
 <div class="guide__howto"><p><strong>A La Palma:</strong> en avión al aeropuerto de La Palma (a unos 10 minutos de Santa Cruz) o en ferri desde Tenerife. Los ferris refuerzan esos días, pero se llenan.</p><p><strong>Ferri especial de Baleària:</strong> sale el domingo 7 de febrero de <strong>Las Palmas a las 19:00</strong> y de <strong>Santa Cruz de Tenerife a las 23:30</strong>. Llega el lunes a las 6:00 y vuelve a las 20:30. Lleva DJ a bordo y desayuno, y anunciaban butaca desde 36 € ida y vuelta por persona (reserva de dos).</p><p><strong>En Santa Cruz:</strong> el casco histórico se hace a pie y ese día hay cortes de tráfico. Aparca fuera.</p></div>

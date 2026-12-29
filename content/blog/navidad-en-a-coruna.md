@@ -37,6 +37,8 @@ actividades:
     u: "https://www.civitatis.com/es/la-coruna/excursion-finisterre-costa-morte/"
 faqTitulo: "Dudas sobre la Navidad en A Coruña"
 faq:
+  - q: "¿A qué hora es la Cabalgata de Reyes de A Coruña?"
+    a: "El 5 de enero a las 17:00, desde la avenida de Xuxán. Pasa por Cuatro Caminos, la plaza de Ourense y los Cantones, y llega a María Pita hacia las 20:00."
   - q: "¿Cuándo se encienden las luces de Navidad de A Coruña en 2026?"
     a: "El 4 de diciembre de 2026. Ese día el Concello abrió también la Praza do Nadal en la plaza de María Pita, con la actuación de Chorus, un proyecto musical y educativo con cientos de escolares de A Coruña y su área metropolitana."
   - q: "¿Qué es la Praza do Nadal de María Pita?"
@@ -58,7 +60,7 @@ relacionados:
   - navidad-en-lugo
   - navidad-en-pontevedra
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-29
 ---
 **A Coruña** estrena este año una **Praza do Nadal** en la plaza de María Pita, con árbol gigante, Casa de Papá Noel, tren polar y carrusel. La Navidad arrancó el **4 de diciembre** con el encendido de las luces y sigue con **belén municipal, feria de artesanía y espectáculos** casi cada día.
 
@@ -66,7 +68,7 @@ Te cuento qué hay, dónde está cada cosa y cómo combinarlo con lo mejor de la
 
 <div class="article__callout">💡 <strong>La gran novedad de 2026:</strong> la <strong>Praza do Nadal de María Pita</strong>, un espacio temático con <strong>árbol gigante, Casa de Papá Noel, Palco da Música, tren polar, carrusel y zona gastronómica</strong>. El programa completo está en <a href="https://www.coruna.gal/nadal" target="_blank" rel="noopener">coruna.gal/nadal</a>.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>que este año sale de Xuxán</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 29 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>que este año sale de Xuxán</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>Praza do Nadal</span></div><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>🚂</b><span>Tren polar y carrusel</span></div><div><b>🎅</b><span>Casa de Papá Noel</span></div><div><b>🧺</b><span>Feira Artesá</span></div><div><b>🎪</b><span>OVO, Cirque du Soleil</span></div></div>
@@ -88,6 +90,11 @@ Te cuento qué hay, dónde está cada cosa y cómo combinarlo con lo mejor de la
 </div>
 
 <!--actividades-->
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de A Coruña 2027: hora y recorrido</h2></div>
+<p>Sale a las <strong>17:00</strong> y este año estrena punto de partida: el barrio de <strong>Xuxán</strong>. Llega a María Pita hacia las <strong>20:00</strong>, con 14 carrozas, 6 trenecitos y 8 toneladas de caramelos.</p>
+<ol class="guide__timeline"><li><b>17:00</b><span>Avenida de Xuxán con Teresa Jornet</span></li><li><b>Después</b><span>Avenida de Monelos, Alcalde Pérez Ardá y Fernández Latorre</span></li><li><b>Mitad</b><span>Cuatro Caminos, A Palloza, avenida do Porto y Linares Rivas</span></li><li><b>Centro</b><span>Plaza de Ourense, plaza de Mina, los Cantones y avenida da Mariña</span></li><li><b>20:00</b><span>Porta Real y plaza de María Pita</span></li></ol>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Zonas sin ruido:</strong> avenida de Monelos y Teatro Colón.</li><li><strong>Movilidad reducida:</strong> espacio reservado en Alcalde Pérez Ardá, junto a El Corte Inglés, y en la Autoridad Portuaria.</li><li><strong>Para ver mejor:</strong> el primer tramo, el nuevo. Los Cantones son lo que antes se llena.</li></ul>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en A Coruña</h2><ul><li><b>17:00</b>: Feira Artesá en Méndez Núñez, con la última luz del día.</li><li><b>18:30</b>: Paseo por la Marina hasta la plaza de María Pita.</li><li><b>19:30</b>: Praza do Nadal con los niños: tren polar, carrusel y Casa de Papá Noel.</li><li><b>Para cenar</b>: Zona gastronómica de la plaza o tapas por la Ciudad Vieja. Más en mi guía de <a href="/blog/coruna-que-ver.html">qué ver en A Coruña</a>.</li></ul></div>
 
