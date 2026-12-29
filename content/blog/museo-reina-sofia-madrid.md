@@ -78,6 +78,8 @@ Está en el **Museo Reina Sofía**, en **Madrid**, y hay horas en las que se ent
 
 El [Museo del Prado](/blog/museo-del-prado.html) está a diez minutos andando. Y para seguir, [qué ver en Madrid](/blog/madrid-que-ver.html) o [qué reservar en Madrid](/blog/que-reservar-en-madrid.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-thyssen-madrid.html">Museo Thyssen</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

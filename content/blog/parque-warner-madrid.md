@@ -79,7 +79,7 @@ Cómo ir, cuánto cuesta y qué hacer primero 👇
 
 ¿Con más días? Aquí tienes [qué ver en Madrid](/blog/madrid-que-ver.html), [Aranjuez](/blog/aranjuez-que-ver.html), que está muy cerca, y [qué reservar en Madrid](/blog/que-reservar-en-madrid.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/tour-bernabeu-madrid.html">Tour Bernabéu</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/tour-bernabeu-madrid.html">Tour Bernabéu</a>, <a href="/blog/zoo-aquarium-madrid.html">Zoo de Madrid</a>, <a href="/blog/faunia-madrid.html">Faunia</a> y <a href="/blog/parque-de-atracciones-madrid.html">Parque de Atracciones</a>.</p>
 
 <!--faq-->
 

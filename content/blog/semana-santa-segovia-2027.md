@@ -84,6 +84,8 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de la oficina de turismo de Segovia y de Wikipedia (consultados el 27 de diciembre de 2026). Las fechas de 2027 son las del calendario litúrgico; los horarios de 2027 no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_de_la_Oraci%C3%B3n_en_el_Huerto.jpg" target="_blank" rel="noopener">Mateo MD</a> y P10ms (<a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_de_la_Real_Cofrad%C3%ADa_de_la_Santa_y_Venerable_Esclavitud_y_del_Santo_Entierro_del_Cristo_de_los_Gascones,_Segovia.jpg" target="_blank" rel="noopener">1</a>, <a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_de_la_Cofrad%C3%ADa_de_la_Flagelaci%C3%B3n_del_Se%C3%B1or,_Segovia.jpg" target="_blank" rel="noopener">2</a>, <a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_de_la_Cofrad%C3%ADa_de_Nuestra_Se%C3%B1ora_de_la_Piedad,_Segovia.jpg" target="_blank" rel="noopener">3</a>, <a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_de_La_Soledad_Dolorosa,_Segovia_01.jpg" target="_blank" rel="noopener">4</a>), todas CC BY 4.0.</p>

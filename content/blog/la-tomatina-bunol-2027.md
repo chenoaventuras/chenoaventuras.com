@@ -89,6 +89,8 @@ En **2027**, ese día sería el **miércoles 25 de agosto**. Te cuento cómo fun
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fecha calculada como último miércoles de agosto de 2027; precio, horario y venta de entradas de 2027 sin anuncio oficial (consultado el 23 de diciembre de 2026). Los datos de 2026 son orientativos y pueden cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:LaTomatina2010.jpg" target="_blank" rel="noopener">flydime</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Arrojando_tomates_desde_un_cami%C3%B3n_-_La_Tomatina_2010.jpg" target="_blank" rel="noopener">flydime</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:La_Tomatina_(25.08.2010)_-_Spain,_Bu%C3%B1ol_25.jpg" target="_blank" rel="noopener">flydime</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Two_men_preparing_greasy_pole_for_La_Tomatina_festival.jpg" target="_blank" rel="noopener">puuikibeach</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Bu%C3%B1ol_enero_2015_07.JPG" target="_blank" rel="noopener">19Tarrestnom65</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:TOMATINA.jpg" target="_blank" rel="noopener">Rmartinsanchez</a> (CC BY-SA 4.0).</p>

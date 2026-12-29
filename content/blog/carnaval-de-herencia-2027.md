@@ -91,6 +91,8 @@ Al lado tienes [los molinos de Consuegra](/blog/consuegra-molinos.html) y [los d
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada el 28 de diciembre de 2026 en la web de la <a href="https://carnavaldeherencia.es/programacion-carnaval-de-herencia-2027/" target="_blank" rel="noopener">Asociación Carnaval de Herencia</a> (programación provisional, historia y personajes), en Herencia.net y en La Guía Go! (precios de 2026). El programa oficial aún no se ha publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Parque_Municipal_de_Herencia,_Toledo_(Entrada_Principal).jpg" target="_blank" rel="noopener">Gato Preto</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Herencia_-_007_(30621610631).jpg" target="_blank" rel="noopener">Luis Rogelio HM</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Herencia_05.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:La_Copa.jpg" target="_blank" rel="noopener">Mercedescgn</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Herencia._Castilla-La_Mancha.JPG" target="_blank" rel="noopener">Asqueladd</a> (CC BY-SA 4.0).</p>

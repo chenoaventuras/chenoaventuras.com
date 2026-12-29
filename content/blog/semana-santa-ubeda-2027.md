@@ -85,6 +85,8 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de Wikipedia (consultada el 27 de diciembre de 2026); la página tiene algunas incoherencias internas, por eso no incluyo horarios. Las fechas de 2027 son las del calendario litúrgico. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:LaColumna.JPG" target="_blank" rel="noopener">Carlos J. Gómez</a> y <a href="https://commons.wikimedia.org/wiki/File:Oraci%C3%B3n_en_el_huerto_(%C3%9Abeda).jpg" target="_blank" rel="noopener">Jome</a> (dominio público), <a href="https://commons.wikimedia.org/wiki/File:Virgen_de_Gracia_(%C3%9Abeda).jpg" target="_blank" rel="noopener">Jome</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Santa_cena_ubeda.jpg" target="_blank" rel="noopener">Frelciss</a> y <a href="https://commons.wikimedia.org/wiki/File:Nazarno_ubeda.jpg" target="_blank" rel="noopener">Frelciss</a> (CC BY-SA 4.0).</p>

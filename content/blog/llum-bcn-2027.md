@@ -100,6 +100,8 @@ Para completar el viaje: [qué ver en Barcelona en 3 días](/blog/barcelona-que-
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 28 de diciembre de 2026: web oficial de Llum BCN (fechas y artistas) y Ayuntamiento de Barcelona (Santa Eulàlia 2026). El programa de 2027 está por publicar. Fotos de otras ediciones, de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:LlumBCN2024_Being_Giants.jpg" target="_blank" rel="noopener">Clemens Schmillen</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Llum_BCN_2025_-_GenesisIA_-_the_creation.jpg" target="_blank" rel="noopener">Clemens Schmillen</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Llum_BCN_2025_-_Loop.jpg" target="_blank" rel="noopener">Clemens Schmillen</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Llum_BCN_2025_-_Flame-200.jpg" target="_blank" rel="noopener">Clemens Schmillen</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:LlumBCN2024_Lux_Domus.jpg" target="_blank" rel="noopener">Clemens Schmillen</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Llum_BCN_2025_-_Metatecture.jpg" target="_blank" rel="noopener">Clemens Schmillen</a> (CC BY-SA 4.0).</p>

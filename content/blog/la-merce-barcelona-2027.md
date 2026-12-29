@@ -78,6 +78,8 @@ Las <strong>fiestas de la Mercè</strong> son las fiestas mayores de <strong>Bar
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de 2026 según la agenda del Ayuntamiento recogida por BeteVé, Catalan News e Idealista (consultados el 24 de diciembre de 2026). Las fechas y horarios de 2027 no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Correfoc_de_la_Merc%C3%A8_2024_-_20240921_211546.jpg" target="_blank" rel="noopener">Pere López Brosa</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Correfoc_de_la_Merc%C3%A8_2024_-_20240921_213032.jpg" target="_blank" rel="noopener">Pere López Brosa</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:La_Merc%C3%A8_2024_-_Seguici_de_la_Merc%C3%A8_-_sortint_per_la_pla%C3%A7a_Sant_Miquel_-_20240924_130853.jpg" target="_blank" rel="noopener">Pere López Brosa</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Focs_a_la_Barceloneta_durant_les_festes_de_la_Merc%C3%A8.jpg" target="_blank" rel="noopener">Manel Subirats</a> (CC BY-SA 4.0).</p>

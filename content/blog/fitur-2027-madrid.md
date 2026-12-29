@@ -93,6 +93,8 @@ De miércoles a viernes es solo para quien trabaja en esto. **El fin de semana e
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: IFEMA Madrid (entradas), Madrid24horas, Sun Club Network y Pasillo Turístico. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Fitur_2016,_Madrid,_Espa%C3%B1a_05.JPG" target="_blank" rel="noopener">Benjamín Núñez González</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Colombia_the_country_of_the_beauty_in_FITUR,_Madrid,_Spain,.jpg" target="_blank" rel="noopener">DixonAcosta</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:FITUR_2016,_Madrid,_Espa%C3%B1a_08.JPG" target="_blank" rel="noopener">Benjamín Núñez González</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:FITUR_2016,_Madrid,_Espa%C3%B1a_01.JPG" target="_blank" rel="noopener">Benjamín Núñez González</a> (CC BY-SA 4.0).</p>

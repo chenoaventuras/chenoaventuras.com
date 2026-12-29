@@ -150,7 +150,7 @@ El acceso al pueblo es gratuito (solo pagas si entras al castillo o a algún mus
 
 <p>👉 Abajo, en la costa, están <a href="/blog/benidorm-que-ver.html">Benidorm</a> y <a href="/blog/denia-que-ver.html">Dénia</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/benidorm-fest-2027.html">Benidorm Fest 2027</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/benidorm-fest-2027.html">Benidorm Fest 2027</a> y <a href="/blog/terra-mitica-benidorm.html">Terra Mítica</a>.</p>
 
 <!--faq-->
 

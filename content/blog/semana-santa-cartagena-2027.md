@@ -79,6 +79,8 @@ En <strong>2027</strong>, según el calendario turístico de la Región de Murci
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información según Spain.info y el Instituto de Turismo de la Región de Murcia (consultada el 23 de diciembre de 2026). Los horarios de 2027 no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:DomingodeRamosCartagena.jpg" target="_blank" rel="noopener">Ventimiglia</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:MedinaceliMarrajos.jpg" target="_blank" rel="noopener">Ventimiglia</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:VeronicaMarrajos.jpg" target="_blank" rel="noopener">Ventimiglia</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:SanPedroCalifornio.jpg" target="_blank" rel="noopener">Ventimiglia</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Piedad.JPG" target="_blank" rel="noopener">Ventimiglia</a> (dominio público), <a href="https://commons.wikimedia.org/wiki/File:Descendimiento_Cartagena.JPG" target="_blank" rel="noopener">Rheo ct</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Trono_Magdalena_(Marrajos).jpg" target="_blank" rel="noopener">SanJuanistaMarrajo</a> (CC BY-SA 4.0).</p>

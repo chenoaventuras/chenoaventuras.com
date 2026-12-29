@@ -93,6 +93,8 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de la web de turismo del Ayuntamiento de Cádiz y de Wikipedia (consultadas el 27 de diciembre de 2026). Las fechas de 2027 son las del calendario litúrgico; los horarios aún no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Misterio_del_Sant%C3%ADsimo_Cristo_de_las_Aguas_procesion_magna_10.jpg" target="_blank" rel="noopener">Cofradía de Cádiz</a>, <a href="https://commons.wikimedia.org/wiki/File:Palio_de_la_Virgen_de_la_Trinidad_de_C%C3%A1diz.jpg" target="_blank" rel="noopener">Medinaceli Trinidad Cádiz</a>, <a href="https://commons.wikimedia.org/wiki/File:Paso_del_Cristo_de_Medinaceli_de_C%C3%A1diz.jpg" target="_blank" rel="noopener">Medinaceli Trinidad Cádiz</a> y <a href="https://commons.wikimedia.org/wiki/File:Borriquita_cadiz.jpg" target="_blank" rel="noopener">J.m.2709</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Nazarenowikijuevesanto.jpg" target="_blank" rel="noopener">Nazareno de Santa María</a> (CC BY-SA 3.0).</p>

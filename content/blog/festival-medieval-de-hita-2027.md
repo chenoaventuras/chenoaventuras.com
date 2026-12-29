@@ -80,6 +80,8 @@ En la misma escapada: la [lavanda de Brihuega](/blog/brihuega-lavanda.html), que
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: Los Pueblos más Bonitos de España (programa de 2026), spain.info (festival), mercadillos.org (fecha orientativa de 2027) y Wikipedia (pueblo). Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Hita_en_julio_de_2022_03.jpg" target="_blank" rel="noopener">Emilio J. Rodríguez Posada</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Hita_en_julio_de_2022_01.jpg" target="_blank" rel="noopener">Emilio J. Rodríguez Posada</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Hita_-_005_(33500858234).jpg" target="_blank" rel="noopener">Luis Rogelio HM</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Hita_desde_Taragudo.jpg" target="_blank" rel="noopener">Malopez 21</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Hita_en_julio_de_2022_15.jpg" target="_blank" rel="noopener">Emilio J. Rodríguez Posada</a> (CC BY-SA 4.0).</p>

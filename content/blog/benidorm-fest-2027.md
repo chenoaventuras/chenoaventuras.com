@@ -96,7 +96,11 @@ Fechas, quién canta cada noche, entradas y qué hacer si no tienes una 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Llega con tiempo</b>: hay control de acceso y colas antes de cada gala.</li><li><b>Chaqueta</b>: de día se está bien al sol, pero por la noche refresca.</li><li><b>Mira qué no dejan pasar</b>: bolsos grandes y cámaras suelen dar problemas. Lo pone en la entrada.</li><li><b>Cena antes</b>: cuando sales, muchas cocinas ya han cerrado.</li><li><b>Escucha las canciones</b>: se disfruta el doble si te sabes un par de estribillos.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/terra-mitica-benidorm.html">Terra Mítica</a>.</p>
+
 <!--faq-->
+
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

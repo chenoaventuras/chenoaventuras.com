@@ -79,6 +79,8 @@ Córdoba se ve a pie, pero Medina Azahara queda fuera de la ciudad. Esto es lo q
 
 <p>🎪 Si viajas del 22 al 29 de mayo de 2027, coincides con la <a href="/blog/feria-de-cordoba-2027.html">Feria de Córdoba</a>. Reserva hotel y Mezquita con mucha antelación.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazar-reyes-cristianos-cordoba.html">Alcázar de Córdoba</a>.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>

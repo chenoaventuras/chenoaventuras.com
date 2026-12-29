@@ -95,6 +95,8 @@ En **2027**, la Semana Santa va del **19 al 28 de marzo** (de Viernes de Dolores
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información según prensa local (Diario de León) y guías turísticas (consultadas el 23 de diciembre de 2026). Los horarios de 2027 no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Nuestro_Padre_Jes%C3%BAs_Nazareno_junto_a_la_Catedral.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Encuentro_de_Viernes_Santo.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Nuestro_Padre_Jes%C3%BAs_Nazareno.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:La_Crucifixi%C3%B3n.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Madre_Dolorosa.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:SemanaSantaLeon2014_(1).jpg" target="_blank" rel="noopener">María Teresa García Monte</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Encuentro.JPG" target="_blank" rel="noopener">dominio público</a>.</p>

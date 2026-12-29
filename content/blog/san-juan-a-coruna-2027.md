@@ -73,6 +73,8 @@ En **2027** la noche grande es el **23 de junio**, miércoles. Te cuento qué ve
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fuentes consultadas el 28 de diciembre de 2026: <a href="https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/cuisine/food-festivals-and-culinary-activities/festival/san-juan-festival-of-international-tourist-interest/contenido/1453790765996" target="_blank" rel="noopener">Concello de A Coruña</a>, <a href="https://www.spain.info/es/agenda/hogueras-san-juan-a-coruna/" target="_blank" rel="noopener">Spain.info</a> y <a href="https://www.turismo.gal/recurso/-/detalle/FI-CO-000005/fogueiras-de-san-xoan?langId=en_US" target="_blank" rel="noopener">Turismo de Galicia</a>. Las fuentes no coinciden en algunos detalles (hora de encendido, año de la declaración), por eso no los fijo. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:San_Xo%C3%A1n_no_Orz%C3%A1n.jpg" target="_blank" rel="noopener">Santamarta</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Cacharelas_San_Xo%C3%A1n,_praia_Orz%C3%A1n,_A_Coru%C3%B1a.jpg" target="_blank" rel="noopener">Carlos de Paz</a> (CC BY-SA 2.0) e <a href="https://commons.wikimedia.org/wiki/File:Cidade_en_chamas.jpg" target="_blank" rel="noopener">Ignorant Walking</a> (CC BY 2.0).</p>

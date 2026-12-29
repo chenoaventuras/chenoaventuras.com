@@ -102,6 +102,8 @@ Te cuento las fechas de 2026, qué es gratis, qué se paga y cómo verlo todo en
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Navidad de Madrid en un día</h2><ul><li><b>Mañana</b>: mercado de la Plaza Mayor y paseo por la calle Mayor hasta Sol.</li><li><b>Mediodía</b>: Cortylandia en la calle Preciados (llega 15 minutos antes del pase).</li><li><b>Tarde</b>: Mágicas Navidades de Torrejón, en Cercanías C-2 o C-7 desde Atocha.</li><li><b>O al anochecer</b>: luces de Gran Vía, Alcalá y Cibeles, a partir de las 18:00.</li><li><b>Para cerrar</b>: chocolate con churros en el centro.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-thyssen-madrid.html">Museo Thyssen</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

@@ -102,6 +102,8 @@ Aprovecha el viaje: [qué ver en Girona](/blog/girona-que-ver.html), [Besalú](/
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: web oficial de Temps de Flors y Girona Secreta (fechas y novedades de 2027), Diari Ara y Barcelona Secreta (edición de 2026) y costa-brava.com (consejos). Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Temps_de_Flors-2024_(18).jpg" target="_blank" rel="noopener">Alberto-g-rovi</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Temps_de_Flors-2024_(5).jpg" target="_blank" rel="noopener">Alberto-g-rovi</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:2019_Temps_de_Flors.jpg" target="_blank" rel="noopener">Davidpar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ba%C3%B1os_Arabes-Gerona_(1).jpg" target="_blank" rel="noopener">Alberto-g-rovi</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Claustro_de_Sant_Pere_de_Galligants_(1).jpg" target="_blank" rel="noopener">Alberto-g-rovi</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Temps_de_Flors-2024_(1).jpg" target="_blank" rel="noopener">Alberto-g-rovi</a> (CC BY 4.0).</p>

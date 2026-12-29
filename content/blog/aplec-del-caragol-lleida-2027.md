@@ -89,6 +89,8 @@ Más cosas que hacer en la zona: [qué ver en Lleida](/blog/lleida-que-ver.html)
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: FECOLL, organizadora del Aplec (fechas de 2027, historia y precios de 2026), Segre (cifras de 2026) y Turó de la Seu Vella (horario y tarifas). Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Scargol_a_la_Llauna-Camp_portel.jpg" target="_blank" rel="noopener">Tamorlan</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Castellers_a_l%27Aplec_del_Caragol.jpg" target="_blank" rel="noopener">Jeroen Sangers</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Seu_Vella_Lleida_Catalunya_Full_Viewpoint.jpg" target="_blank" rel="noopener">IM027</a> (CC BY-SA 4.0).</p>

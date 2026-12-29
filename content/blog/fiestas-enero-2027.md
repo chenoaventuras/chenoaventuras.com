@@ -78,6 +78,8 @@ Aquí tienes el <strong>calendario de enero de 2027</strong> y las que más mere
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas consultadas el 28 de diciembre de 2026 en las webs de La Vijanera, La Endiablada e IFEMA, y en las guías de cada fiesta enlazadas arriba. Las Luminarias, según Paradores (edición de 2026); Sant Sebastià, según mallorcadiario.com; Carantoñas, según Spain.info. Los créditos de las fotos están en el artículo de cada fiesta.</p>

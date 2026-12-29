@@ -84,6 +84,8 @@ Más Ibiza: [qué ver en Dalt Vila](/blog/dalt-vila-ibiza.html), [qué ver en la
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: Ibiza Spotlight (fechas previstas de 2027), spain.info, La Voz de Ibiza y Forbes Baleares (programa y datos de 2026). Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Muralla_renacentista_de_la_antigua_ciudad_de_Ibiza.jpg" target="_blank" rel="noopener">Xaviduran</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:2015-05-22_Ibiza_01.jpg" target="_blank" rel="noopener">Gareth Wyn Jones</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Interior_del_Portal_de_ses_Taules.jpg" target="_blank" rel="noopener">Mnmamare</a> (CC BY 4.0).</p>

@@ -79,6 +79,8 @@ En <strong>2027</strong>, el Corpus Christi cae en <strong>jueves 27 de mayo</st
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fecha según guía de viajes (consultada el 23 de diciembre de 2026); el programa oficial de 2027 no está publicado. Foto de portada de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Corpus_Christi_procession_in_Toledo,_Spain_02.jpg" target="_blank" rel="noopener">The Eloquent Peasant</a> (CC BY 4.0). Resto de fotos: archivo de Chenoaventuras.</p>

@@ -92,6 +92,8 @@ Para el resto del viaje: [qué ver en Granada](/blog/granada-que-ver.html), [ent
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: CorpusGRX y Viajes Santa Mona (fechas de 2027, casetas y transporte), spain.info y Wikipedia (historia). Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cabezudos_en_el_desfile_de_la_fiesta_de_la_Tarasca_(Granada).JPG" target="_blank" rel="noopener">Ilibirretano</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:TARASCA_DE_GRANADA_02.jpg" target="_blank" rel="noopener">Ana Carlota Valle</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Casetas_en_la_Feria_de_Granada_2007.jpg" target="_blank" rel="noopener">Arkangel</a> (CC BY-SA 2.0).</p>

@@ -96,6 +96,8 @@ Una **mezquita que es catedral**, un puente romano, una judería de calles estre
 
 <p>📅 <strong>En primavera:</strong> la <a href="/blog/semana-santa-cordoba-2027.html">Semana Santa de Córdoba 2027</a> (21-28 de marzo) y el <a href="/blog/festival-patios-cordoba-2027.html">Festival de los Patios</a>, en mayo.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazar-reyes-cristianos-cordoba.html">Alcázar de Córdoba</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

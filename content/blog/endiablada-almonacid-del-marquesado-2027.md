@@ -98,6 +98,8 @@ Se llama <strong>La Endiablada</strong> y en <strong>2027</strong> es <strong>de
 
 <p>🎭 Esa misma semana, también en Castilla-La Mancha, empieza el <a href="/blog/carnaval-de-herencia-2027.html">Carnaval de Herencia</a>.</p>
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Programa, trajes, leyendas y documento de 1633 según la <a href="https://www.laendiablada.com/fiestas.php" target="_blank" rel="noopener">web oficial de La Endiablada</a>; fechas de 2027 contrastadas con <a href="https://www.laguiago.com/castilla-la-mancha/cuenca/la-endiablada-2027-almonacid-del-marquesado/" target="_blank" rel="noopener">La Guía Go!</a> (consultadas el 28 de diciembre de 2026). Tiempos en coche calculados con OpenStreetMap. Fotos de 2019, en Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/Category:La_Endiablada,_Almonacid_del_Marquesado" target="_blank" rel="noopener">Emiliano García-Page Sánchez</a> (CC BY-SA 2.0).</p>

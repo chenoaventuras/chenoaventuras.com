@@ -80,6 +80,8 @@ Te cuento cuánto cuesta, cómo ahorrar, qué animales ver y cómo llegar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Compra online</b> y mira las promociones del momento.</li><li><b>Consulta la agenda</b> al entrar para no perderte los encuentros con los cuidadores.</li><li><b>Ve a primera hora</b>: los animales están más activos.</li><li><b>Haz doblete</b> con el <a href="/blog/oceanografic-valencia.html">Oceanogràfic</a> y la <a href="/blog/valencia-que-ver.html">guía de Valencia</a>.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-de-las-artes-y-las-ciencias-valencia.html">Ciudad de las Artes y las Ciencias</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

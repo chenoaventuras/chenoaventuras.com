@@ -80,6 +80,8 @@ En <strong>2027</strong>, según la agenda de Turismo Euskadi, van del <strong>4
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas según la agenda de Turismo Euskadi (consultada el 23 de diciembre de 2026). El programa de 2027 no está publicado y la hora del acto de inicio es la de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Celed%C3%B3n_habla_a_la_plaza_de_la_Virgen_Blanca.jpg" target="_blank" rel="noopener">Pixelillo</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Zeledon_jaitsiera.jpg" target="_blank" rel="noopener">Earanazmur</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Neerdalen_van_Celedon_over_het_plein_La_Virgen_Blanca.jpg" target="_blank" rel="noopener">J. van Vliet</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Chupinazo_La_Blanca_2012.jpg" target="_blank" rel="noopener">Alberto Cabello</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Celedon_arropado_por_su_escolta.jpg" target="_blank" rel="noopener">Aorivear</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2023_fiestas_de_vitoria_01.jpg" target="_blank" rel="noopener">Centenoyespelta</a> (CC BY-SA 4.0). Resto de fotos: archivo de Chenoaventuras.</p>

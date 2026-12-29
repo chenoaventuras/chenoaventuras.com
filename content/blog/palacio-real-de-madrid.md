@@ -102,7 +102,7 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué no te puedes perd
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Si vas gratis</b>, llega antes de la hora: se forman colas largas.</li><li><b>Mira si hay actos oficiales</b>: ese día puede cerrar.</li><li><b>Fotos sin flash</b> y sin palo selfie.</li><li><b>Termina en los jardines</b> de Sabatini o el Campo del Moro, que son gratis.</li><li><b>Para el atardecer</b>, sigue andando unos 10 minutos hasta el <a href="/blog/templo-de-debod.html">Templo de Debod</a>, uno de los mejores miradores de Madrid.</li><li><b>En Navidad</b>, combínalo con las luces: mira la <a href="/blog/navidad-en-madrid.html">guía de Navidad en Madrid</a>. Y más planes en <a href="/blog/madrid-que-ver.html">qué ver en Madrid</a>.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-reina-sofia-madrid.html">Museo Reina Sofía</a> y <a href="/blog/tour-bernabeu-madrid.html">Tour Bernabéu</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-reina-sofia-madrid.html">Museo Reina Sofía</a>, <a href="/blog/tour-bernabeu-madrid.html">Tour Bernabéu</a> y <a href="/blog/museo-thyssen-madrid.html">Museo Thyssen</a>.</p>
 
 <!--faq-->
 

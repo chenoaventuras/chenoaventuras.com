@@ -84,6 +84,8 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de Wikipedia (consultada el 28 de diciembre de 2026); la página tiene avisos por falta de referencias y algunas contradicciones internas, por eso no incluyo horarios ni fechas de declaraciones. Las fechas de 2027 son las del calendario litúrgico. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Los_Armaos..jpg" target="_blank" rel="noopener">Olecense</a> (3 fotos, CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Formaci%C3%B3n_Canto.jpg" target="_blank" rel="noopener">Los Cantores de La Pasión</a> (CC BY-SA 3.0).</p>

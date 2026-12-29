@@ -121,6 +121,8 @@ Para completar el viaje: [qué ver en Caravaca de la Cruz](/blog/caravaca-de-la-
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 28 de diciembre de 2026: agenda de Caravaca en Fiestas (horarios de 2027 y precios de 2026), Bando de los Caballos del Vino (reglas, tiempos y leyenda) y Turismo de Caravaca (museo). Pueden cambiar: confírmalos antes de ir. Fotos de otros años, de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Subida-castillo-caravaca-2019.jpg" target="_blank" rel="noopener">ConchiArroyo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Caballos-del-vino-2019.jpg" target="_blank" rel="noopener">ConchiArroyo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Interior_del_museo_de_los_Caballos_del_Vino_10.jpg" target="_blank" rel="noopener">Anidae</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Fachada_del_museo_de_los_Caballos_del_Vino.jpg" target="_blank" rel="noopener">Anidae</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Plaza_de_los_Caballos_del_Vino_de_Caravaca_1.jpg" target="_blank" rel="noopener">Anidae</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Caravaca_de_la_Cruz_-_Monumento_a_los_Caballos_del_Vino_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>

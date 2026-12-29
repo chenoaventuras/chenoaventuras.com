@@ -87,6 +87,8 @@ Te cuento cómo fue la de **2026**, qué esperar en **2027** y cómo planearla �
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de 2026 según la ficha del Ayuntamiento y Donostia Kultura en San Sebastián Turismoa y la prensa local (consultados el 25 de diciembre de 2026); el programa de 2027 puede cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Fuegos_artificiales_desde_la_playa_de_la_Concha_de_San_Sebasti%C3%A1n.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Concurso_de_fuegos_artificiales_en_la_bah%C3%ADa_de_la_Concha_(1_de_8)_-_Fondo_Car-Kutxa_Fototeka.jpg" target="_blank" rel="noopener">Ricardo Martín, Kutxa Fototeka</a> (dominio público), <a href="https://commons.wikimedia.org/wiki/File:GigantesDonostia.jpg" target="_blank" rel="noopener">Itzurunss</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Donostiako_erraldoiak..jpg" target="_blank" rel="noopener">Txapisotegi</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Joselontxos_txaranga.jpg" target="_blank" rel="noopener">Txapisotegi</a> (CC BY-SA 4.0).</p>

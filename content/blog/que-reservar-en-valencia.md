@@ -83,6 +83,8 @@ Valencia combina ciudad, parques y naturaleza. Esto es lo que yo reservaría. Pa
 
 <p>Más ciudades en <a href="/blog/que-reservar-en-espana.html">qué reservar en España</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-de-las-artes-y-las-ciencias-valencia.html">Ciudad de las Artes y las Ciencias</a>.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>

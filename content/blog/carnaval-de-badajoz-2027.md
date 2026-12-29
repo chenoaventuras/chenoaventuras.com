@@ -116,6 +116,8 @@ En **2027** el carnaval va del **5 al 14 de febrero**. Te cuento las fechas, qu�
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas, horas, recorrido e inscritos según la <a href="https://carnavaldebadajoz.org/programacion" target="_blank" rel="noopener">web oficial</a> del Carnaval de Badajoz (consultada el 28 de diciembre de 2026); el programa de 2027 es todavía provisional y puede cambiar. Reconocimientos según el BOE y la web del Carnaval. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Desfile-comparsas-badajoz.jpg" target="_blank" rel="noopener">https://www.flickr.com/photos/pacovila/</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Badajoz_2018.jpg" target="_blank" rel="noopener">Ansotiti</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Badajoz2_2018.jpg" target="_blank" rel="noopener">Ansotiti</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Badajoz_-_Museo_del_Carnaval_de_Badajoz_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_2009_(3309088842).jpg" target="_blank" rel="noopener">Paco from Badajoz, España</a> (CC BY-SA 2.0).</p>

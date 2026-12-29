@@ -118,7 +118,11 @@ La **Feria de Nuestra Señora de la Salud** cierra el mes de mayo cordobés, a l
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Reserva el hotel ya</b>: las fechas son oficiales y mayo es el mes más lleno.</li><li><b>Calzado cerrado y cómodo</b>: el suelo de las calles es de albero y se levanta polvo.</li><li><b>Come pronto</b>: a las 13:30 aún encuentras mesa.</li><li><b>Mira el último autobús</b>: domingo, lunes y martes terminan antes.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazar-reyes-cristianos-cordoba.html">Alcázar de Córdoba</a>.</p>
+
 <!--faq-->
+
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

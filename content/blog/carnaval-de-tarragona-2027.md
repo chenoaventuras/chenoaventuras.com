@@ -101,6 +101,8 @@ Para completar la escapada, mira [qué ver en Tarragona](/blog/tarragona-que-ver
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada el 28 de diciembre de 2026 en la <a href="https://www.tarragona.cat/cultura/festes-i-cultura-popular/carnaval" target="_blank" rel="noopener">web del Ayuntamiento de Tarragona</a> (fechas, rúas y tradiciones), La Ciutat (Disfressa d’Or), La Guía Go! (programa de 2026) y Wikipedia en catalán (historia y capitel). El programa de 2027 aún no se ha publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_de_la_Font_y_ayuntamiento,_Tarragona.jpg" target="_blank" rel="noopener">Malopez 21</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:090_Rambla_Nova,_vora_el_Balc%C3%B3_del_Mediterrani.jpg" target="_blank" rel="noopener">Enfo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Tarragona_-_Pla%C3%A7a_de_la_Font1.jpg" target="_blank" rel="noopener">Jorge Franganillo</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Coca_de_llardons.jpg" target="_blank" rel="noopener">Slastic</a> (dominio público).</p>

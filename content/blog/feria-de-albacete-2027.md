@@ -81,6 +81,8 @@ Se celebra cada año <strong>del 7 al 17 de septiembre</strong>; en 2027 el 7 ca
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de Wikipedia (consultada el 27 de diciembre de 2026). Las fechas de 2027 son las habituales de la feria; el programa oficial no está publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Espect%C3%A1culo_de_luz_sobre_la_Puerta_de_Hierros_del_Recinto_Ferial_de_Albacete._Feria_de_Albacete_2014.jpg" target="_blank" rel="noopener">JPOK</a> (dos fotos) y <a href="https://commons.wikimedia.org/wiki/File:Anillo_interior_del_Recinto_Ferial_de_Albacete._Feria_de_Albacete.jpg" target="_blank" rel="noopener">JPOK</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Chato_de_Vino_Feria_de_Albacete.jpg" target="_blank" rel="noopener">Angel Aroca Escamez</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Don_Quijote_y_Sancho_Panza_(Recinto_Ferial_de_Albacete).jpg" target="_blank" rel="noopener">Hetemacaba</a> (CC0).</p>

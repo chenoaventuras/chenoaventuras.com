@@ -88,6 +88,8 @@ Su gran seña de identidad es la rivalidad entre el <strong>Paso Blanco</strong>
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información según el Instituto de Turismo de la Región de Murcia y Festivales de España (consultada el 24 de diciembre de 2026) y <a href="https://itrem.carm.es/en/holy_week_lorca/" target="_blank" rel="noopener">Murcia Turística</a>. Fechas de los desfiles de 2027 no publicadas. Fotos de Wikimedia Commons: Awuachumele (dominio público), <a href="https://commons.wikimedia.org/wiki/File:Manto_(Paso_azul)_Semana_Santa_de_Lorca.jpg" target="_blank" rel="noopener">Mromsan</a> (CC BY-SA 4.0).</p>

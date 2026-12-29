@@ -89,6 +89,8 @@ En **2027**, Pentecostés cae el **domingo 16 de mayo**, así que la romería se
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas calculadas a partir de Pentecostés (16 de mayo de 2027); no hay programa oficial publicado aún (consultado el 23 de diciembre de 2026) y los horarios pueden variar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Romer%C3%ADa_de_El_Roc%C3%ADo_(2022).jpg" target="_blank" rel="noopener">Redrain</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carretas_romer%C3%ADa_El_Roc%C3%ADo.jpg" target="_blank" rel="noopener">CarlosVdeHabsburgo</a> (CC BY-SA 4.0).</p>

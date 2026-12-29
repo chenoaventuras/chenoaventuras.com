@@ -92,6 +92,8 @@ En **2027** el Día de San Sebastián es el **miércoles 20 de enero**. Te cuent
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas y horarios según guías y calendarios de fiestas locales de Gipuzkoa (consultados el 19 de diciembre de 2026); el programa de 2027 puede cambiar. Historia según fuentes de turismo de la ciudad y Euskal Billera. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Donostiako_danborrada_5.jpg" target="_blank" rel="noopener">Ebaki</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian-Tamborrada_Festival.jpg" target="_blank" rel="noopener">SanSe at Polish Wikipedia</a> (Public domain), <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian_Tamborrada_Infantil.jpg" target="_blank" rel="noopener">bichuas</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Conjunto_escult%C3%B3rico_a_la_Tamborrada..jpg" target="_blank" rel="noopener">Dandradem1977</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Donostiako_danborrada_4.jpg" target="_blank" rel="noopener">Ebaki</a> (CC BY-SA 4.0).</p>

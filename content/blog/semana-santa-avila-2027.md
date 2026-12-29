@@ -83,6 +83,8 @@ En <strong>2027</strong> la Pascua cae el <strong>28 de marzo</strong>, por lo q
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de la web de la Junta de Cofradías de Semana Santa de Ávila y de la oficina de turismo de Ávila (consultadas el 27 de diciembre de 2026). Los horarios son los de 2026 y pueden cambiar en 2027. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Nicol%C3%A1s_procesi%C3%B3n_del_silencio.jpg" target="_blank" rel="noopener">Xemenendura</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Mercado_Chico_semana_santa.jpeg" target="_blank" rel="noopener">Xemenendura</a> y <a href="https://commons.wikimedia.org/wiki/File:Misterio_de_Jes%C3%BAs_Redentor_%C3%81vila.jpeg" target="_blank" rel="noopener">Xemenendura</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Avila,_Semana_Santa_procession_(13227330123).jpg" target="_blank" rel="noopener">Arian Zwegers</a> y <a href="https://commons.wikimedia.org/wiki/File:Avila,_Semana_Santa_procession_(13227461774).jpg" target="_blank" rel="noopener">Arian Zwegers</a> (CC BY 2.0).</p>

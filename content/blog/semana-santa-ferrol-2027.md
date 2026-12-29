@@ -84,6 +84,8 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de Wikipedia (consultada el 27 de diciembre de 2026). Las fechas de 2027 son las del calendario litúrgico; los horarios no están publicados. Fotos de Wikimedia Commons, todas de <a href="https://commons.wikimedia.org/wiki/File:Santo_Encuentro_034.jpg" target="_blank" rel="noopener">Nexios83</a> (CC BY-SA 3.0 o 4.0): <a href="https://commons.wikimedia.org/wiki/File:Santo_Entierro_050.jpg" target="_blank" rel="noopener">Santo Entierro</a>, <a href="https://commons.wikimedia.org/wiki/File:Os_Caladi%C3%B1os_012.jpg" target="_blank" rel="noopener">Os Caladiños</a>, <a href="https://commons.wikimedia.org/wiki/File:Cristo_de_los_Navegantes_003.jpg" target="_blank" rel="noopener">Cristo de los Navegantes</a> y <a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_de_la_Penitencia_(1).JPG" target="_blank" rel="noopener">Penitencia</a>.</p>

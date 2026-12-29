@@ -80,6 +80,8 @@ En <strong>2027</strong> la Semana Santa va del <strong>21 al 28 de marzo</stron
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información según el portal de turismo del Ayuntamiento de Zaragoza y otras fuentes (consultadas el 24 de diciembre de 2026). El programa de 2027 no está publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/Category:Good_Friday_Funeral_Procession_in_Zaragoza" target="_blank" rel="noopener">Turol Jones y otros autores</a> (CC BY-SA 3.0/4.0) y <a href="https://commons.wikimedia.org/wiki/File:Secci%C3%B3n_Instrumental_de_la_Cofrad%C3%ADa_de_la_Sagrada_Eucar%C3%ADst%C3%ADa_-_Zaragoza.jpg" target="_blank" rel="noopener">Eeeduardo6</a> (CC BY-SA 4.0).</p>

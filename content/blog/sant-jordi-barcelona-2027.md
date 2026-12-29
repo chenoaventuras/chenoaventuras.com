@@ -84,6 +84,8 @@ En <strong>2027</strong>, el 23 de abril cae en **viernes**. Te cuento cómo viv
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información general sobre la tradición (consultada el 23 de diciembre de 2026). El 23 de abril de 2027 cae en viernes. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Sant_Jordi._Roses_-_51131999239.jpg" target="_blank" rel="noopener">Generalitat de Catalunya</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Pastissets_de_Sant_Jordi.jpg" target="_blank" rel="noopener">Núria</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Rosa_i_caragol.jpg" target="_blank" rel="noopener">AlbertRA</a> (CC BY-SA 4.0). Resto de fotos: archivo de Chenoaventuras.</p>

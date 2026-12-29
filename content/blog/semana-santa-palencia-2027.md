@@ -81,6 +81,8 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de Wikipedia (consultada el 27 de diciembre de 2026). Las fechas de 2027 son las del calendario litúrgico; los horarios no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_de_los_pasos.JPG" target="_blank" rel="noopener">Fmanzanal</a> y <a href="https://commons.wikimedia.org/wiki/File:Pasos03.JPG" target="_blank" rel="noopener">Fmanzanal</a> (dominio público), <a href="https://commons.wikimedia.org/wiki/File:Funci%C3%B3n_del_Descendimiento.JPG" target="_blank" rel="noopener">CParísC</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Cortejo_de_la_Estaci%C3%B3n_de_Penitencia_de_la_Sentencia.jpg" target="_blank" rel="noopener">Eduardo Sanz</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Borriquilla_saliendo_de_la_Catedral.jpg" target="_blank" rel="noopener">Víctor de los Ríos</a> (CC0).</p>

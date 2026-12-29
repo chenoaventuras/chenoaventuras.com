@@ -87,6 +87,8 @@ Te cuento los horarios de cada espectáculo y cómo verlo sin agobios 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Entre semana y al último pase</b>: mucha menos gente.</li><li><b>Combina Larios y la Catedral</b>: los pases están escalonados para ver los dos.</li><li><b>Ojo con los bolsos</b>: con tanta gente, mejor delante.</li><li><b>Cena después</b>: a las 21:00 los bares del centro están llenos.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-picasso-malaga.html">Museo Picasso Málaga</a> y <a href="/blog/castillo-de-gibralfaro-malaga.html">castillo de Gibralfaro</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

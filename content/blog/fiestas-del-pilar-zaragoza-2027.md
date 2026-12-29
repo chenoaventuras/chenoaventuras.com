@@ -87,6 +87,8 @@ En <strong>2027</strong>, el 12 de octubre cae en <strong>martes</strong>. Te cu
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información según el Ayuntamiento de Zaragoza y prensa local sobre la edición de 2026 (consultada el 23 de diciembre de 2026). Las fechas y el programa de 2027 no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:FIESTAS_DEL_PILAR_DE_ZARAGOZA_Ofrenda_de_frutos_13.jpg" target="_blank" rel="noopener">Turol Jones</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:FIESTAS_DEL_PILAR_DE_ZARAGOZA_Ofrenda_de_frutos_09.jpg" target="_blank" rel="noopener">Turol Jones</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Farol_Rosario_de_Cristal_2.jpg" target="_blank" rel="noopener">SimónK</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Farol_Rosario_de_Cristal_3.jpg" target="_blank" rel="noopener">SimónK</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Don_Quijote,_Gigantes_de_Zaragoza.jpg" target="_blank" rel="noopener">Brett Lees-Smith</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Barrio_de_la_Seo_de_Zaragoza_2012-10-15_21-48-07.jpg" target="_blank" rel="noopener">Kosturika</a> (CC BY-SA 3.0 es). Resto de fotos: archivo de Chenoaventuras.</p>

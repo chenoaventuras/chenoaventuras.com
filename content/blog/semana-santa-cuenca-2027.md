@@ -61,11 +61,11 @@ En **2027** va del **domingo 21 al domingo 28 de marzo**. Te cuento cómo es y c
 
 <div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario de la Semana Santa 2027</h2><p>Las fechas son fijas; los horarios se publican después.</p></div>
 <ol class="guide__timeline">
-<li><b>21 mar (Domingo de Ramos)</b><span>Primeras procesiones</span></li>
-<li><b>22 a 25 mar (Lunes a Jueves Santo)</b><span>Procesiones cada día</span></li>
-<li><b>26 mar (Viernes Santo)</b><span>Madrugada: las Turbas. Por la tarde, procesiones</span></li>
-<li><b>27 mar (Sábado Santo)</b><span>Recogimiento</span></li>
-<li><b>28 mar (Domingo de Resurrección)</b><span>Cierre de la Semana Santa</span></li>
+<li><b>21 mar<small>Domingo de Ramos</small></b><span>Primeras procesiones</span></li>
+<li><b>22 a 25 mar<small>Lunes a Jueves Santo</small></b><span>Procesiones cada día</span></li>
+<li><b>26 mar<small>Viernes Santo</small></b><span>Madrugada: las Turbas. Por la tarde, procesiones</span></li>
+<li><b>27 mar<small>Sábado Santo</small></b><span>Recogimiento</span></li>
+<li><b>28 mar<small>Domingo de Resurrección</small></b><span>Cierre de la Semana Santa</span></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
@@ -92,6 +92,8 @@ En **2027** va del **domingo 21 al domingo 28 de marzo**. Te cuento cómo es y c
 <!--actividades-->
 
 <!--faq-->
+
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

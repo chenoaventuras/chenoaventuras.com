@@ -94,6 +94,8 @@ Te cuento las fechas de **2027**, qué procesiones no te puedes perder y cómo p
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas según Turismo Región de Murcia; horarios y descripción de procesiones según el Cabildo Superior de Cofradías y fuentes de consulta general (consultados el 25 de diciembre de 2026); el programa de 2027 puede cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Procesion_de_los_Salzillos_(1).jpg" target="_blank" rel="noopener">Pedro J Pacheco</a>, <a href="https://commons.wikimedia.org/wiki/File:Procesion_de_los_Salzillos_(8).jpg" target="_blank" rel="noopener">Pedro J Pacheco</a>, <a href="https://commons.wikimedia.org/wiki/File:Procesion_de_los_Salzillos_(6).jpg" target="_blank" rel="noopener">Pedro J Pacheco</a>, <a href="https://commons.wikimedia.org/wiki/File:Procesion_de_los_Salzillos_(15).jpg" target="_blank" rel="noopener">Pedro J Pacheco</a>, <a href="https://commons.wikimedia.org/wiki/File:Procesion_de_los_Salzillos_(11).jpg" target="_blank" rel="noopener">Pedro J Pacheco</a> (todas CC BY-SA 4.0).</p>

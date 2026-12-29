@@ -86,6 +86,8 @@ En <strong>2027</strong>, los días 23 y 24 de junio caen en <strong>miércoles 
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de la Wikipedia en catalán sobre las fiestas (consultada el 27 de diciembre de 2026) y de Menorca.es. Las fechas de 2027 son un cálculo a partir de la tradición; el programa oficial no está publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Caballo_y_jinete.jpg" target="_blank" rel="noopener">Strykess</a>, <a href="https://commons.wikimedia.org/wiki/File:SantJoan(1).jpg" target="_blank" rel="noopener">Antoni Salvà</a> y <a href="https://commons.wikimedia.org/wiki/File:SantJoan(3).jpg" target="_blank" rel="noopener">Antoni Salvà</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:C%C3%B3rrer_s%27ensortilla.JPG" target="_blank" rel="noopener">Wmorella</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Sant_Joan_1.jpg" target="_blank" rel="noopener">Orruza1983</a> (CC BY-SA 4.0).</p>

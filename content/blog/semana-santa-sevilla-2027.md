@@ -63,12 +63,12 @@ En **2027** va del **domingo 21 al domingo 28 de marzo**, y la **Madrugá** cae 
 
 <div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario de la Semana Santa 2027</h2><p>Las fechas de la Semana Santa son fijas; los horarios de cada hermandad se publican después.</p></div>
 <ol class="guide__timeline">
-<li><b>21 mar (Domingo de Ramos)</b><span>Primer día de procesiones</span></li>
+<li><b>21 mar<small>Domingo de Ramos</small></b><span>Primer día de procesiones</span></li>
 <li><b>22, 23 y 24 mar (Lunes, Martes y Miércoles Santo)</b><span>Varias hermandades cada tarde</span></li>
-<li><b>25 mar (Jueves Santo)</b><span>Por la tarde procesiones; por la noche empieza la Madrugá</span></li>
-<li><b>26 mar (Viernes Santo)</b><span>La Madrugá sigue de madrugada; por la tarde, más procesiones</span></li>
-<li><b>27 mar (Sábado Santo)</b><span>Procesiones por la tarde, más sobrias</span></li>
-<li><b>28 mar (Domingo de Resurrección)</b><span>Cierra la semana la procesión del Resucitado</span></li>
+<li><b>25 mar<small>Jueves Santo</small></b><span>Por la tarde procesiones; por la noche empieza la Madrugá</span></li>
+<li><b>26 mar<small>Viernes Santo</small></b><span>La Madrugá sigue de madrugada; por la tarde, más procesiones</span></li>
+<li><b>27 mar<small>Sábado Santo</small></b><span>Procesiones por la tarde, más sobrias</span></li>
+<li><b>28 mar<small>Domingo de Resurrección</small></b><span>Cierra la semana la procesión del Resucitado</span></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
@@ -92,7 +92,11 @@ En **2027** va del **domingo 21 al domingo 28 de marzo**, y la **Madrugá** cae 
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>.</p>
+
 <!--faq-->
+
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

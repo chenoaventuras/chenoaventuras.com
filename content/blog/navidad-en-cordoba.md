@@ -88,6 +88,8 @@ Te cuento las fechas del programa oficial y qué no perderte 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mezquita por la mañana</b>, luces por la tarde: así lo ves todo en un día. Entradas y horarios en mi post de la <a href="/blog/mezquita-de-cordoba.html">Mezquita-Catedral</a>.</li><li><b>El puente del 7</b> es el día con más gente: drones, luces y patios a la vez.</li><li><b>Paseo de noche</b> por la Judería y la Ribera, con el Puente Romano iluminado.</li><li><b>Más ideas</b> para el día en <a href="/blog/cordoba-que-ver.html">qué ver en Córdoba</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazar-reyes-cristianos-cordoba.html">Alcázar de Córdoba</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

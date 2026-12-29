@@ -101,6 +101,8 @@ Es la **verbena de Sant Joan**, y se vive de dos maneras: en el barrio o en la a
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 28 de diciembre de 2026: Ayuntamiento de Barcelona, betevé, Barcelona Secreta y Turisme de Barcelona (ediciones de 2025 y 2026). El programa de 2027 está por publicar. Fotos de 2024, de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Foguera_i_revetlla_de_Sant_Joan_2024_a_la_Rambla_del_Raval_-_20240623_224457.jpg" target="_blank" rel="noopener">Pere López Brosa</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Foguera_i_revetlla_de_Sant_Joan_2024_a_la_Rambla_del_Raval_-_20240623_224701.jpg" target="_blank" rel="noopener">Pere López Brosa</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Revetlla_de_Sant_Joan_2024_a_la_pla%C3%A7a_Universitat_-_20240623_225842.jpg" target="_blank" rel="noopener">Pere López Brosa</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Revetlla_de_Sant_Joan_2024_al_barri_del_Farr%C3%B3_-_20240623_232602.jpg" target="_blank" rel="noopener">Pere López Brosa</a> (CC BY-SA 4.0).</p>

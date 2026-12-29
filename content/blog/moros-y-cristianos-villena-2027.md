@@ -81,6 +81,8 @@ En **2027** la fiesta va del **4 al 9 de septiembre**. Te cuento qué ver 👇
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de Wikipedia (consultada el 28 de diciembre de 2026; la página se editó por última vez en septiembre de 2025 y tiene alguna contradicción interna, por eso no incluyo horarios ni cifras de participantes). Las fechas de 2027 siguen la fiesta del 4 al 9 de septiembre; confirma el programa oficial. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Comparsa_de_Marruecos.jpg" target="_blank" rel="noopener">EpiKzo</a> y <a href="https://commons.wikimedia.org/wiki/File:Nazar%C3%ADes.jpg" target="_blank" rel="noopener">EpiKzo</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Mahoma_en_el_castillo_de_Villena.JPG" target="_blank" rel="noopener">Qoan</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Escuadra_maseros_villena.JPG" target="_blank" rel="noopener">Ribera</a> (dominio público).</p>

@@ -94,6 +94,8 @@ Estas fotos son de mi visita en noviembre de 2026. Te cuento cuánto cuesta la e
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Compra la combinada</b> si vas a subir a Gibralfaro: por 3 € más ves los dos.</li><li><b>Calzado cómodo</b>: el suelo es de piedra y hay muchas rampas.</li><li><b>Sube a la parte alta</b>: los Cuartos de Granada son lo mejor y mucha gente se da la vuelta antes.</li><li><b>Agua en verano</b>: hay poca sombra en las murallas.</li><li><b>Empieza por el teatro</b>: está en la misma calle y es gratis.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-picasso-malaga.html">Museo Picasso Málaga</a> y <a href="/blog/castillo-de-gibralfaro-malaga.html">castillo de Gibralfaro</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

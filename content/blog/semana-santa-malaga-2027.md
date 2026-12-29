@@ -63,12 +63,12 @@ En **2027** va del **domingo 21 al domingo 28 de marzo**. Te cuento cómo es y c
 
 <div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario de la Semana Santa 2027</h2><p>Las fechas son fijas; los horarios de cada hermandad se publican después.</p></div>
 <ol class="guide__timeline">
-<li><b>21 mar (Domingo de Ramos)</b><span>Primer día de procesiones</span></li>
-<li><b>22 mar (Lunes Santo)</b><span>Día de muchísima afluencia, con el Cautivo entre las hermandades más seguidas</span></li>
-<li><b>24 mar (Miércoles Santo)</b><span>Suele ser el día del indulto de un preso, con la hermandad de Jesús el Rico</span></li>
-<li><b>25 mar (Jueves Santo)</b><span>Día grande, con la Legión y mucha gente en el centro</span></li>
-<li><b>26 mar (Viernes Santo)</b><span>Procesiones más sobrias</span></li>
-<li><b>28 mar (Domingo de Resurrección)</b><span>Cierra la semana</span></li>
+<li><b>21 mar<small>Domingo de Ramos</small></b><span>Primer día de procesiones</span></li>
+<li><b>22 mar<small>Lunes Santo</small></b><span>Día de muchísima afluencia, con el Cautivo entre las hermandades más seguidas</span></li>
+<li><b>24 mar<small>Miércoles Santo</small></b><span>Suele ser el día del indulto de un preso, con la hermandad de Jesús el Rico</span></li>
+<li><b>25 mar<small>Jueves Santo</small></b><span>Día grande, con la Legión y mucha gente en el centro</span></li>
+<li><b>26 mar<small>Viernes Santo</small></b><span>Procesiones más sobrias</span></li>
+<li><b>28 mar<small>Domingo de Resurrección</small></b><span>Cierra la semana</span></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
@@ -92,7 +92,11 @@ En **2027** va del **domingo 21 al domingo 28 de marzo**. Te cuento cómo es y c
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-picasso-malaga.html">Museo Picasso Málaga</a> y <a href="/blog/castillo-de-gibralfaro-malaga.html">castillo de Gibralfaro</a>.</p>
+
 <!--faq-->
+
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

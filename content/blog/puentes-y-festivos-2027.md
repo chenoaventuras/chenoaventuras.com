@@ -46,13 +46,13 @@ El calendario laboral de **2027** ya está publicado en el BOE. Estas son las fe
 <div class="guide__head"><span class="eyebrow">Fechas</span><h2>Festivos nacionales de 2027</h2><p>Según la resolución del BOE de octubre de 2026.</p></div>
 <ol class="guide__timeline">
 <li><b>1 de enero (viernes)</b><span>Año Nuevo</span></li>
-<li><b>6 de enero (miércoles)</b><span>Epifanía del Señor (Reyes)</span></li>
+<li><b>6 de enero<small>miércoles</small></b><span>Epifanía del Señor (Reyes)</span></li>
 <li><b>26 de marzo (viernes)</b><span>Viernes Santo</span></li>
 <li><b>1 de mayo (sábado)</b><span>Fiesta del Trabajo</span></li>
 <li><b>12 de octubre (martes)</b><span>Fiesta Nacional de España</span></li>
 <li><b>1 de noviembre (lunes)</b><span>Todos los Santos</span></li>
 <li><b>6 de diciembre (lunes)</b><span>Día de la Constitución</span></li>
-<li><b>8 de diciembre (miércoles)</b><span>Inmaculada Concepción</span></li>
+<li><b>8 de diciembre<small>miércoles</small></b><span>Inmaculada Concepción</span></li>
 <li><b>25 de diciembre (sábado)</b><span>Navidad</span></li>
 </ol>
 
@@ -87,6 +87,8 @@ El calendario laboral de **2027** ya está publicado en el BOE. Estas son las fe
 <p>Para ideas de fiestas con fecha, mira <a href="/blog/carnavales-espana-2027.html">Carnavales 2027</a>, <a href="/blog/fallas-valencia-2027.html">Fallas de Valencia</a> y <a href="/blog/san-fermin-pamplona-2027.html">San Fermín</a>.</p>
 
 <!--faq-->
+
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

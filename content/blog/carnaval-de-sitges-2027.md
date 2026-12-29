@@ -89,6 +89,8 @@ En <strong>2027</strong> el Miércoles de Ceniza es el <strong>10 de febrero</st
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de la Wikipedia en catalán (consultada el 27 de diciembre de 2026). Las fechas de 2027 son un cálculo a partir del Miércoles de Ceniza (10 de febrero); el programa oficial no está publicado. Fotos de Wikimedia Commons: Pitxiquin (<a href="https://commons.wikimedia.org/wiki/File:Rua_de_l%27extermini_2025.jpg" target="_blank" rel="noopener">1</a>, <a href="https://commons.wikimedia.org/wiki/File:Rua_de_l%27extermini_2022_20.jpg" target="_blank" rel="noopener">2</a>, <a href="https://commons.wikimedia.org/wiki/File:Rua_de_l%27extermini_2022_12.jpg" target="_blank" rel="noopener">3</a>, <a href="https://commons.wikimedia.org/wiki/File:Carnaval_a_l%27ajuntament_de_Sitges.jpg" target="_blank" rel="noopener">4</a>, <a href="https://commons.wikimedia.org/wiki/File:Passeig_de_la_Ribera_durant_la_rua_de_l%27extermini_2022.jpg" target="_blank" rel="noopener">5</a>), todas CC BY-SA 4.0.</p>

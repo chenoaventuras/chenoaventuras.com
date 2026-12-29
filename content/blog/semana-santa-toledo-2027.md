@@ -82,6 +82,8 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de la web de la Junta de Cofradías y Hermandades de Toledo y de Wikipedia (consultados el 27 de diciembre de 2026). Las fechas de 2027 son las del calendario litúrgico; el programa oficial de 2027 aún no está publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Viernes_Santo_-_Toledo,_Espa%C3%B1a_-_m_-_2010.jpg" target="_blank" rel="noopener">Francisco Javier Martín Fernández</a> (CC BY 2.0) y <a href="https://commons.wikimedia.org/wiki/File:S_santa_toledo.jpg" target="_blank" rel="noopener">Txematoledo</a> (dominio público).</p>

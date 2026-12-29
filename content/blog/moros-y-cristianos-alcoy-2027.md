@@ -93,6 +93,8 @@ Te cuento cómo es la fiesta, las fechas previstas para **2027** y cómo organiz
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos según el Ayuntamiento de Alcoy, la Asociación de San Jorge y fuentes de consulta general (consultados el 25 de diciembre de 2026); el programa de 2027 puede cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:MOROS_Y_CRISTIANOS_ALCOI_(1).jpg" target="_blank" rel="noopener">Pacodonderis</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:MOROS_Y_CRISTIANOS_ALCOI_(10).jpg" target="_blank" rel="noopener">Pacodonderis</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Moros_y_Cristianos_2014_(14125670595).jpg" target="_blank" rel="noopener">Enrique Blasco</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Moros_y_Cristianos_2014_(14145723963).jpg" target="_blank" rel="noopener">Enrique Blasco</a> (CC BY 2.0).</p>

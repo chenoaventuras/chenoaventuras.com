@@ -597,7 +597,7 @@ p { margin: 0 0 1em; }
 .article__body a.guide__hoursbtn:hover { background: var(--teal); border-color: var(--teal); }
 .article__body a.guide__mapbtn.btn--ghost { color: var(--ink); }
 .article__body a.guide__mapbtn.btn--ghost:hover { color: #fff; }
-@media (max-width: 760px) { .article__body .guide__timeline { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) { .article__body .guide__timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); } .guide__timeline b { overflow-wrap: break-word; } }
 
 .guide__download { max-width: 68ch; margin: 28px auto 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 20px; background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; }
 .article__body .guide__download p { margin: 0; flex: 1 1 280px; font-size: .98rem; line-height: 1.5; }

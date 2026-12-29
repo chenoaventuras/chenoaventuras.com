@@ -110,6 +110,8 @@ Te cuento las fechas clave, qué tener en cuenta y los mejores planes 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>El día del encendido</b>, ve en metro y llega al menos una hora antes.</li><li><b>Entre semana</b> se ven las luces sin agobios; los fines de semana de diciembre, el centro se llena.</li><li><b>Consulta la app de la EMT</b> antes de coger el autobús por la tarde.</li><li><b>Escápate</b> a la <a href="/blog/albufera-valencia.html">Albufera</a> para ver el atardecer, o al <a href="/blog/bioparc-valencia.html">Bioparc</a> con niños.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-de-las-artes-y-las-ciencias-valencia.html">Ciudad de las Artes y las Ciencias</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

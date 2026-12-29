@@ -86,6 +86,8 @@ En <strong>2027</strong> van del <strong>4 al 12 de octubre</strong>, según las
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de <a href="https://www.turismo.gal/recurso/-/detalle/fi-lu-000004/festas-de-san-froilan" target="_blank" rel="noopener">Turismo de Galicia</a> y <a href="https://www.spain.info/es/agenda/fiestas-san-froilan/" target="_blank" rel="noopener">Spain.info</a> (consultados el 27 de diciembre de 2026). Las fechas de 2027 son las habituales; el programa no está publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Pasarruasfolksanfroilan.JPG" target="_blank" rel="noopener">Atobar</a> (dominio público, 3 fotos) y <a href="https://commons.wikimedia.org/wiki/File:Caseta_do_Polbo_no_San_Froil%C3%A1n.JPG" target="_blank" rel="noopener">Adorian</a> (dominio público).</p>

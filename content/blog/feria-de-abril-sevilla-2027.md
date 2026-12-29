@@ -63,7 +63,7 @@ En **2027** las fechas más habituales son del **13 al 18 de abril**, con el **a
 <ol class="guide__timeline">
 <li><b>12 abr (lunes)</b><span>Noche del pescaíto y alumbrado de la portada, a medianoche</span></li>
 <li><b>13 abr (martes)</b><span>Primer día de feria</span></li>
-<li><b>14 abr (miércoles)</b><span>Festivo local en Sevilla, según la aprobación del Pleno</span></li>
+<li><b>14 abr<small>miércoles</small></b><span>Festivo local en Sevilla, según la aprobación del Pleno</span></li>
 <li><b>18 abr (domingo)</b><span>Último día, con los fuegos artificiales de cierre</span></li>
 </ol>
 
@@ -90,7 +90,11 @@ En **2027** las fechas más habituales son del **13 al 18 de abril**, con el **a
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>.</p>
+
 <!--faq-->
+
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

@@ -107,6 +107,8 @@ Te cuento las fechas oficiales de 2026, los horarios y qué no perderte 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Evita los fines de semana y el puente de diciembre</b> en San Francisco: entre semana se ve el mapping mucho mejor.</li><li><b>Llega unos minutos antes del pase</b> y colócate de frente a la fachada del Ayuntamiento.</li><li><b>Compra dulces de convento</b> en el Alcázar del 4 al 7 de diciembre: es la forma más fácil de probarlos todos.</li><li><b>Combínalo con</b> la <a href="/blog/sevilla-que-ver.html">guía de qué ver en Sevilla</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a> y <a href="/blog/isla-magica-sevilla.html">Isla Mágica</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

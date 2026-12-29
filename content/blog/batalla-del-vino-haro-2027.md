@@ -94,6 +94,8 @@ Te cuento las fechas de **2027**, qué llevar y cómo organizar la visita 👇
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos según Haro Turismo y el Ayuntamiento de Haro (consultados el 25 de diciembre de 2026); el programa de 2027 puede cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Batalla_del_Vino_-_Haro_-_La_Rioja.jpg" target="_blank" rel="noopener">BigSus</a> (CC BY 2.5), <a href="https://commons.wikimedia.org/wiki/File:Llegando_a_la_batalla_del_vino.jpg" target="_blank" rel="noopener">BigSus</a> (CC BY 2.5), <a href="https://commons.wikimedia.org/wiki/File:Batalla_del_vino_infantil_-_Haro_(La_Rioja).jpg" target="_blank" rel="noopener">BigSus</a> (CC BY 2.5), <a href="https://commons.wikimedia.org/wiki/File:Vueltas_despu%C3%A9s_de_batalla_del_vino.jpg" target="_blank" rel="noopener">BigSus</a> (CC BY 2.5), <a href="https://commons.wikimedia.org/wiki/File:Plaza_de_Toros_de_Haro_-_Suelta_de_Vaquillas_despues_de_Batalla_del_Vino.jpg" target="_blank" rel="noopener">Bigsus</a> (dominio público).</p>

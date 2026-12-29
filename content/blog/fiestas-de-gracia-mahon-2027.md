@@ -94,6 +94,8 @@ Eso es el **jaleo**, y en Mahón pasa cada **7 y 8 de septiembre**. Las **fiesta
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: <a href="https://illesbalears.travel/en/menorca/events-la-mare-de-deu-de-gracia" target="_blank" rel="noopener">Turismo de Islas Baleares</a> (días y actos), menorca.info (edición de 2026), Spanish Express (festivos locales de 2027) y calendario de ferias del Govern balear (feria gastronómica). Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Jaleo_Mah%C3%B3n.jpg" target="_blank" rel="noopener">Susigilabert</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Jaleo_y_fiestas.jpg" target="_blank" rel="noopener">Susigilabert</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Fiestas_Jaleo.jpg" target="_blank" rel="noopener">Susigilabert</a> (CC BY-SA 4.0).</p>

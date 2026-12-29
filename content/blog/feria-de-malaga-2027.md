@@ -110,9 +110,11 @@ En <strong>2027</strong>, la feria caería previsiblemente en torno al <strong>1
 
 <p>📅 Más fiestas de 2027: <a href="/blog/feria-de-cordoba-2027.html">Feria de Córdoba</a> · <a href="/blog/feria-del-caballo-jerez-2027.html">Feria del Caballo de Jerez</a> · <a href="/blog/feria-de-albacete-2027.html">Feria de Albacete</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>, <a href="/blog/museo-picasso-malaga.html">Museo Picasso Málaga</a> y <a href="/blog/castillo-de-gibralfaro-malaga.html">castillo de Gibralfaro</a>.</p>
 
 <!--faq-->
+
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

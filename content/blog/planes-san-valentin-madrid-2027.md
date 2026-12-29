@@ -76,6 +76,8 @@ El **14 de febrero de 2027 cae en domingo**, así que muchas parejas lo celebrar
 
 <!--faq-->
 
+<p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada el 23 de diciembre de 2026. Precios, horarios y disponibilidad cambian: confírmalos en las webs oficiales antes de ir.</p>
