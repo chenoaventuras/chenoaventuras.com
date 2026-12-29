@@ -34,8 +34,8 @@ faq:
   - q: "¿Qué son las termas del castro?"
     a: "Dos construcciones que se creían hornos crematorios y que hoy se interpretan probablemente como termas."
   - q: "¿Se puede visitar?"
-    a: "Sí; consulta horarios y tarifas."
-updated: 2026-11-01
+    a: "Sí, de miércoles a domingo desde las 10:30. La entrada cuesta 3,13 € (1,62 € la reducida) y es gratis los miércoles."
+updated: 2026-12-29
 guia: /assets/guias/guia-asturias-occidente-chenoaventuras.pdf
 guiaTitulo: 'Guía Occidente de Asturias en PDF'
 ---
@@ -43,7 +43,7 @@ Un **poblado fortificado de más de 2.000 años** con calles enlosadas, cabañas
 
 Te cuento qué ver, su historia y cómo visitarlo 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Castro de Coaña</strong> (Asturias) es un poblado de la Edad del Hierro con unas 80 cabañas en el Barrio Norte, donde vivían entre 1.500 y 2.000 personas. Consulta horarios y tarifas en la web oficial u oficina de turismo: varían por época.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Castro de Coaña</strong> (Asturias) es un poblado de la Edad del Hierro con unas 80 cabañas en el Barrio Norte, donde vivían entre 1.500 y 2.000 personas. <strong>Entrada:</strong> 3,13 € (1,62 € reducida), gratis los miércoles. <strong>Horario:</strong> de miércoles a domingo desde las 10:30; en invierno cierra a media tarde. Llama antes al 985 978 401.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>80 cabañas</span></div><div><b>🧱</b><span>Muralla</span></div><div><b>🛣️</b><span>Calles enlosadas</span></div><div><b>🕰️</b><span>Edad del Hierro</span></div><div><b>🎫</b><span>Visitas</span></div></div>
@@ -53,7 +53,7 @@ Te cuento qué ver, su historia y cómo visitarlo 👇
 <div class="guide__tip"><h3>🏺 Cuándo se habitó</h3><p>Desde el siglo IV a. C. o antes (Edad del Hierro) y, posiblemente, hasta el siglo I, incluso tras la conquista romana.</p></div>
 <div class="guide__tip"><h3>🏘️ Cuánta gente vivía</h3><p>Se calcula que vivieron entre 1.500 y 2.000 personas, en unas 80 cabañas en el Barrio Norte.</p></div>
 <div class="guide__tip"><h3>🏛️ Protección</h3><p>Monumento Histórico Artístico, con un Aula Didáctica desde 1993.</p></div>
-<div class="guide__tip"><h3>🎟️ Visitas</h3><p>Consulta horarios y tarifas en la web oficial o en la oficina de turismo; pueden variar según la época.</p></div>
+<div class="guide__tip"><h3>🎟️ Visitas</h3><p><strong>3,13 €</strong> la general y 1,62 € la reducida, en efectivo; <strong>gratis los miércoles</strong>. Cierra lunes y martes. En invierno, según la fuente, cierra a las 15:30 o a las 16:30: confírmalo en el 985 978 401.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>
@@ -85,4 +85,4 @@ Te cuento qué ver, su historia y cómo visitarlo 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Castro-de-coana01.jpg" target="_blank" rel="noopener">Markus Braun</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File:Castro_Coa%C3%B1a_3.jpg" target="_blank" rel="noopener">19Tarrestnom65</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Castros_de_Coa%C3%B1a,_vue_panoramique.jpg" target="_blank" rel="noopener">Diego Martinez</a> (CC BY-SA 2.5) · <a href="https://commons.wikimedia.org/wiki/File:Castro_de_Coa%C3%B1a_(14).JPG" target="_blank" rel="noopener">Jscouso</a> (CC BY-SA 3.0 es).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Castro-de-coana01.jpg" target="_blank" rel="noopener">Markus Braun</a> (Public domain) · <a href="https://commons.wikimedia.org/wiki/File:Castro_Coa%C3%B1a_3.jpg" target="_blank" rel="noopener">19Tarrestnom65</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Castros_de_Coa%C3%B1a,_vue_panoramique.jpg" target="_blank" rel="noopener">Diego Martinez</a> (CC BY-SA 2.5) · <a href="https://commons.wikimedia.org/wiki/File:Castro_de_Coa%C3%B1a_(14).JPG" target="_blank" rel="noopener">Jscouso</a> (CC BY-SA 3.0 es).</p>

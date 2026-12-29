@@ -1,9 +1,9 @@
 ---
 title: 'Pirámides de Güímar: el misterio de las pirámides de Tenerife'
 seoTitle: 'Pirámides de Güímar (Tenerife): historia, visita y cómo llegar'
-seoDescription: 'Seis pirámides escalonadas a 25 km de Santa Cruz de Tenerife. Quién las hizo de verdad, qué decía Thor Heyerdahl, cuánto se tarda en verlas y cómo llegar.'
+seoDescription: 'Pirámides de Güímar (Tenerife): entrada de 12,50 a 26 €, abierto todos los días de 10:00 a 18:00. Quién las hizo de verdad, cuánto se tarda y cómo llegar.'
 date: 2026-10-10T09:20:00.000Z
-updated: 2026-12-15
+updated: 2026-12-29
 lugar: 'Pirámides de Güímar'
 lat: 28.3197
 lng: -16.4127
@@ -61,7 +61,7 @@ En **Tenerife** hay **pirámides**. Seis, de piedra volcánica negra y con escal
 
 Te cuento el misterio y cómo visitarlas 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Pirámides de Güímar</strong> son seis, están en el sureste de Tenerife (a unos 25 km de Santa Cruz) y forman parte de un parque etnográfico <strong>de pago</strong> (mira tarifas en su web). El parque se ve en unas 2 horas. Thor Heyerdahl las relacionó con culturas lejanas, pero los arqueólogos las explican como obra de agricultores del siglo XIX.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Pirámides de Güímar</strong> son seis, están en el sureste de Tenerife (a unos 25 km de Santa Cruz) y forman parte de un parque etnográfico <strong>de pago</strong>, con entradas <strong>desde 12,50 €</strong>. El parque se ve en unas 2 horas. Thor Heyerdahl las relacionó con culturas lejanas, pero los arqueólogos las explican como obra de agricultores del siglo XIX.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔺</b><span>Seis pirámides</span></div><div><b>🌅</b><span>Doble atardecer</span></div><div><b>🪜</b><span>Escalones</span></div><div><b>🕳️</b><span>Cueva Chacona</span></div><div><b>🧭</b><span>Misterio</span></div></div>
@@ -70,7 +70,7 @@ Te cuento el misterio y cómo visitarlas 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Güímar</strong>, en el sureste de Tenerife, a unos <strong>25 km de Santa Cruz</strong>.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El parque se ve en <strong>2 horas</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Es un <strong>parque de pago</strong> (Parque Etnográfico Pirámides de Güímar). Mira tarifas en su web.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Es un <strong>parque de pago</strong> (Parque Etnográfico Pirámides de Güímar). La entrada va de <strong>12,50 a 26 €</strong>, según lo que incluya.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">El misterio</span><h2>¿Quién construyó las pirámides de Güímar?</h2></div>
@@ -110,4 +110,4 @@ Te cuento el misterio y cómo visitarlas 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta horarios y precios en la web del Parque Etnográfico Pirámides de Güímar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3APir%C3%A1mides_de_G%C3%BC%C3%ADmar_01.jpg" target="_blank" rel="noopener">Axel Cotón Gutiérrez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APir%C3%A1mides_de_G%C3%BC%C3%ADmar_02.jpg" target="_blank" rel="noopener">Axel Cotón Gutiérrez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APir%C3%A1mides_de_G%C3%BC%C3%ADmar_04.jpg" target="_blank" rel="noopener">Axel Cotón Gutiérrez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APir%C3%A1mides_de_G%C3%BC%C3%ADmar_2.jpg" target="_blank" rel="noopener">Txo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APir%C3%A1mides_de_G%C3%BC%C3%ADmar_06.jpg" target="_blank" rel="noopener">Axel Cotón Gutiérrez</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Consulta horarios y precios en la web del Parque Etnográfico Pirámides de Güímar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3APir%C3%A1mides_de_G%C3%BC%C3%ADmar_01.jpg" target="_blank" rel="noopener">Axel Cotón Gutiérrez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APir%C3%A1mides_de_G%C3%BC%C3%ADmar_02.jpg" target="_blank" rel="noopener">Axel Cotón Gutiérrez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APir%C3%A1mides_de_G%C3%BC%C3%ADmar_04.jpg" target="_blank" rel="noopener">Axel Cotón Gutiérrez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APir%C3%A1mides_de_G%C3%BC%C3%ADmar_2.jpg" target="_blank" rel="noopener">Txo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APir%C3%A1mides_de_G%C3%BC%C3%ADmar_06.jpg" target="_blank" rel="noopener">Axel Cotón Gutiérrez</a> (CC BY-SA 4.0).</p>

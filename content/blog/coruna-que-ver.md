@@ -2,6 +2,7 @@
 title: 'Qué ver en A Coruña en un día: Torre de Hércules, Marina, María Pita y paseo marítimo'
 seoTitle: 'Qué ver en A Coruña en un día: imprescindibles, plan y consejos'
 date: 2026-10-20T10:00:00.000Z
+updated: 2026-12-29
 lugar: 'A Coruña'
 lat: 43.3713
 lng: -8.396
@@ -31,7 +32,7 @@ faq:
   - q: "¿Por qué es famosa la Torre de Hércules?"
     a: "Es el faro romano más antiguo del mundo que sigue en funcionamiento y es Patrimonio de la Humanidad."
   - q: "¿Se puede subir a la Torre de Hércules?"
-    a: "Sí, se puede subir a lo alto para ver el mar y la ciudad. Confirma horarios y entradas en la web oficial."
+    a: "Ahora no: está cerrada por dentro hasta nuevo aviso por obras (consultado el 29 de diciembre de 2026). El parque y las vistas siguen abiertos. Cuando reabra, la entrada cuesta 3 € y es gratis los lunes."
   - q: "¿Cómo se llega a A Coruña desde Santiago?"
     a: "En tren, en poco más de media hora."
   - q: "¿Es mejor ir en verano?"
@@ -50,9 +51,9 @@ Un **faro romano** que sigue en funcionamiento, un paseo marítimo que rodea cas
 <p>El tiempo en Galicia cambia rápido: aunque haya sol, lleva un cortavientos o un paraguas pequeño, sobre todo junto al mar. El centro es pequeño; la Torre de Hércules queda a un buen paseo (andando por el paseo marítimo o en bus urbano). Hay tren desde Santiago de Compostela en poco más de media hora y conexiones con Madrid y el resto de Galicia.</p>
 
 <div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Mañana</span><h2>La Torre de Hércules</h2></div>
-<p>Empieza por la <strong>Torre de Hércules</strong>, considerada el faro romano más antiguo del mundo que sigue en funcionamiento y Patrimonio de la Humanidad de la UNESCO. Se puede subir para ver el mar, la ciudad y la costa desde arriba. El recinto es un parque con esculturas y senderos junto al acantilado, ideal para pasear y ver el atardecer. Hay un <a href="https://www.civitatis.com/es/la-coruna/free-tour-torre-hercules/?aid=110968" target="_blank" rel="noopener sponsored">free tour por el Parque Escultórico de la Torre de Hércules</a>.</p>
+<p>Empieza por la <strong>Torre de Hércules</strong>, considerada el faro romano más antiguo del mundo que sigue en funcionamiento y Patrimonio de la Humanidad de la UNESCO. <strong>Ahora está cerrada por dentro</strong> por obras, hasta nuevo aviso; normalmente se puede subir para ver el mar, la ciudad y la costa desde arriba. El recinto es un parque con esculturas y senderos junto al acantilado, ideal para pasear y ver el atardecer. Hay un <a href="https://www.civitatis.com/es/la-coruna/free-tour-torre-hercules/?aid=110968" target="_blank" rel="noopener sponsored">free tour por el Parque Escultórico de la Torre de Hércules</a>.</p>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/coruna-que-ver/portada.webp" alt="Torre de Hércules" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Torre de Hércules</h3><p>Considerada el <strong>faro romano más antiguo del mundo</strong> que sigue funcionando. Patrimonio de la Humanidad; se puede subir.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/coruna-que-ver/portada.webp" alt="Torre de Hércules" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Torre de Hércules</h3><p>Considerada el <strong>faro romano más antiguo del mundo</strong> que sigue funcionando. Patrimonio de la Humanidad. Cerrada por dentro, por obras; el parque sigue abierto.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/coruna-que-ver/torre.webp" alt="Escultura junto a la Torre" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El parque de esculturas</h3><p>Alrededor de la torre: esculturas y senderos junto al acantilado, <strong>ideal al atardecer</strong>.</p></div></li>
 </ol>
 
@@ -99,4 +100,4 @@ Un **faro romano** que sigue en funcionamiento, un paseo marítimo que rodea cas
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos gratuitos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Torre_de_H%C3%A9rcules,_La_Coru%C3%B1a,_Espa%C3%B1a,_2015-09-25,_DD_35-37_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_de_H%C3%A9rcules_-_DivesGallaecia2012-62.jpg" target="_blank" rel="noopener">Luis Miguel Bugallo Sánchez (Lmbuga)</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Plaza_de_Mar%C3%ADa_Pita,_La_Coru%C3%B1a,_Espa%C3%B1a,_2015-09-25,_DD_91.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Avenida_de_La_Marina_(La_Coru%C3%B1a).jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Praias_do_Orz%C3%A1n_e_de_Riazor_separadas_pola_Coiraza.jpg" target="_blank" rel="noopener">Luis Carrera</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Domus.jpg" target="_blank" rel="noopener">Marcus</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; estado de la Torre de Hércules, el 29 de diciembre. Los precios, horarios y accesos gratuitos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Torre_de_H%C3%A9rcules,_La_Coru%C3%B1a,_Espa%C3%B1a,_2015-09-25,_DD_35-37_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_de_H%C3%A9rcules_-_DivesGallaecia2012-62.jpg" target="_blank" rel="noopener">Luis Miguel Bugallo Sánchez (Lmbuga)</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Plaza_de_Mar%C3%ADa_Pita,_La_Coru%C3%B1a,_Espa%C3%B1a,_2015-09-25,_DD_91.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Avenida_de_La_Marina_(La_Coru%C3%B1a).jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Praias_do_Orz%C3%A1n_e_de_Riazor_separadas_pola_Coiraza.jpg" target="_blank" rel="noopener">Luis Carrera</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Domus.jpg" target="_blank" rel="noopener">Marcus</a> (CC BY-SA 3.0).</p>

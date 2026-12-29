@@ -2,6 +2,7 @@
 title: 'Qué ver en Teruel: torres mudéjares, el Torico y los Amantes en un día'
 seoTitle: 'Qué ver en Teruel: torres mudéjares, Torico y Amantes'
 date: 2026-10-20T10:00:00.000Z
+updated: 2026-12-29
 lugar: 'Teruel'
 lat: 40.3456
 lng: -1.1065
@@ -41,7 +42,7 @@ guiaTitulo: 'Guía Teruel en PDF'
 ---
 Torres de ladrillo y cerámica verde, una plaza con un toro de piedra y una historia de amor trágica. **Teruel** es una de las capitales de provincia más pequeñas de España y uno de los mejores ejemplos del **arte mudéjar**, declarado Patrimonio de la Humanidad. Te lo cuento **en dos días**, con qué ver, curiosidades, dónde comer y **actividades para reservar**.
 
-<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Teruel</strong> se ve en <strong>un día</strong> (dos si sumas Albarracín): Plaza del Torico, torres mudéjares y catedral. No hay alta velocidad: lo habitual es ir en coche, autobús o tren regional desde Zaragoza o Valencia. Los monumentos tienen horarios restringidos y hay cuestas.</div>
+<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Teruel</strong> se ve en <strong>un día</strong> (dos si sumas Albarracín): Plaza del Torico, torres mudéjares y catedral. No hay alta velocidad: lo habitual es ir en coche, autobús o tren regional desde Zaragoza o Valencia. <strong>Precios:</strong> Mausoleo de los Amantes con el conjunto mudéjar, 9 €; torre de El Salvador, 3 €. Los monumentos cierran a mediodía y hay cuestas.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Torres mudéjares</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🐂</b><span>Plaza del Torico</span></div><div><b>💘</b><span>Amantes</span></div><div><b>🏘️</b><span>Casco antiguo</span></div></div>
@@ -96,4 +97,4 @@ Torres de ladrillo y cerámica verde, una plaza con un toro de piedra y una hist
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los horarios y las entradas pueden cambiar: consúltalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Plaza_del_Torico,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_72.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_mud%C3%A9jar_de_San_Mart%C3%ADn,_Teruel_(Spain).JPG" target="_blank" rel="noopener">Jome</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:Techumbre_mud%C3%A9jar,_Catedral,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_38.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Teruel_-_Mausoleo_de_los_Amantes_3.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Los horarios y las entradas pueden cambiar: consúltalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Plaza_del_Torico,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_72.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_mud%C3%A9jar_de_San_Mart%C3%ADn,_Teruel_(Spain).JPG" target="_blank" rel="noopener">Jome</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:Techumbre_mud%C3%A9jar,_Catedral,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_38.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Teruel_-_Mausoleo_de_los_Amantes_3.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>

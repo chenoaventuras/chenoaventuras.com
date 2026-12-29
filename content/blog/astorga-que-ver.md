@@ -2,6 +2,7 @@
 title: 'Qué ver en Astorga: el Palacio de Gaudí, chocolate y la Maragatería'
 seoTitle: 'Qué ver en Astorga: Palacio de Gaudí, catedral y chocolate'
 date: 2026-10-10T08:00:00.000Z
+updated: 2026-12-29
 lugar: 'Astorga'
 lat: 42.457
 lng: -6.056
@@ -58,7 +59,7 @@ Un **palacio de Gaudí** que parece un castillo de cuento, una catedral gigantes
 
 Te cuento qué ver, qué comer (spoiler: el cocido se come al revés) y qué pueblo de la Maragatería no te puedes perder 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la provincia de <strong>León</strong>, a unos <strong>45 minutos de la capital</strong> por la autovía, a las puertas de la comarca de la Maragatería. <strong>Tiempo:</strong> Un <strong>día</strong> es perfecto: palacio, catedral, murallas, chocolate y un cocido maragato para comer. <strong>Entradas:</strong> El Palacio de Gaudí, la catedral y los museos tienen entrada. Consulta horarios y precios en sus webs: cambian según la temporada.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la provincia de <strong>León</strong>, a unos <strong>45 minutos de la capital</strong> por la autovía, a las puertas de la comarca de la Maragatería. <strong>Tiempo:</strong> Un <strong>día</strong> es perfecto: palacio, catedral, murallas, chocolate y un cocido maragato para comer. <strong>Entradas:</strong> El Palacio de Gaudí, la catedral y los museos tienen entrada. El palacio, <strong>10 €</strong> (8 € reducida); de noviembre a abril abre de 10:30 a 14:00 y de 16:00 a 18:30.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio de Gaudí</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🧱</b><span>Murallas romanas</span></div><div><b>🍫</b><span>Chocolate</span></div><div><b>🥘</b><span>Cocido maragato</span></div></div>
@@ -67,7 +68,7 @@ Te cuento qué ver, qué comer (spoiler: el cocido se come al revés) y qué pue
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la provincia de <strong>León</strong>, a unos <strong>45 minutos de la capital</strong> por la autovía, a las puertas de la comarca de la Maragatería.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un <strong>día</strong> es perfecto: palacio, catedral, murallas, chocolate y un cocido maragato para comer.</p></div>
-<div class="guide__tip"><h3>🎟️ Entradas</h3><p>El Palacio de Gaudí, la catedral y los museos tienen entrada. Consulta horarios y precios en sus webs: cambian según la temporada.</p></div>
+<div class="guide__tip"><h3>🎟️ Entradas</h3><p>El Palacio de Gaudí, la catedral y los museos tienen entrada. El palacio cuesta <strong>10 €</strong> (8 € reducida) y abre de 10:30 a 14:00 y de 16:00 a 18:30 en invierno, y de 10:00 a 14:00 y de 16:00 a 20:00 de mayo a octubre. Cierra el 25 de diciembre, el 1 y el 6 de enero.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un palacio para un obispo… que nunca vivió en él</h2></div>
@@ -106,4 +107,4 @@ Te cuento qué ver, qué comer (spoiler: el cocido se come al revés) y qué pue
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta horarios y precios del Palacio de Gaudí, la catedral y los museos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AEpiscopal_Palace_of_Astorga%2C_exterior_garden%2C_Le%C3%B3n%2C_Spain.jpg" target="_blank" rel="noopener">Joselodos</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3APalacio_Episcopal_de_Astorga_%28Gaudi%29_2a.jpg" target="_blank" rel="noopener">Coralma*</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3AAstorga.jpg" target="_blank" rel="noopener">Feranza</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACatedraldeAstorga.jpg" target="_blank" rel="noopener">Mssoller</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3APlaza_de_Espa%C3%B1a%2C_Astorga.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMuseo_del_Chocolate_de_Astorga_2.jpg" target="_blank" rel="noopener">Consuelo Fernandez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACastrillo_de_los_Polvazares._Calles.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horario y precio del Palacio de Gaudí según Turismo de Astorga, el 29 de diciembre. Consulta horarios y precios del Palacio de Gaudí, la catedral y los museos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AEpiscopal_Palace_of_Astorga%2C_exterior_garden%2C_Le%C3%B3n%2C_Spain.jpg" target="_blank" rel="noopener">Joselodos</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3APalacio_Episcopal_de_Astorga_%28Gaudi%29_2a.jpg" target="_blank" rel="noopener">Coralma*</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3AAstorga.jpg" target="_blank" rel="noopener">Feranza</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACatedraldeAstorga.jpg" target="_blank" rel="noopener">Mssoller</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3APlaza_de_Espa%C3%B1a%2C_Astorga.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMuseo_del_Chocolate_de_Astorga_2.jpg" target="_blank" rel="noopener">Consuelo Fernandez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACastrillo_de_los_Polvazares._Calles.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0).</p>

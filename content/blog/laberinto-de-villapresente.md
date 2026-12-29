@@ -1,7 +1,9 @@
 ---
 title: 'Laberinto de Villapresente: el laberinto de setos más grande de España'
 seoTitle: 'Laberinto de Villapresente (Cantabria): precio, horario y trucos'
+seoDescription: 'El Laberinto de Villapresente está cerrado y reabre en Semana Santa de 2027. Precio (5 €), horario, cuánto se tarda en salir y el truco para no perderse.'
 date: 2026-10-10T09:00:00.000Z
+updated: 2026-12-29
 lugar: 'Laberinto de Villapresente'
 lat: 43.377
 lng: -4.086
@@ -28,7 +30,7 @@ faq:
   - q: "¿Dónde está?"
     a: "En Villapresente (Reocín), a unos 10 minutos de Santillana del Mar."
   - q: "¿Está abierto todo el año?"
-    a: "No siempre; algunos meses de invierno cierra. Consulta su web."
+    a: "No. Cierra desde el 12 de octubre y reabre en Semana Santa de 2027, hasta el 12 de octubre."
   - q: "¿Es buen plan el Laberinto de Villapresente con niños?"
     a: "Sí, les encanta y es un buen plan de medio día, combinado con Santillana del Mar."
 comer:
@@ -54,7 +56,7 @@ Más de **5 kilómetros** de pasillos entre muros de ciprés de **2,5 metros** d
 
 Te cuento cómo es, cuánto se tarda en salir y por qué es un plan perfecto para combinar con Santillana del Mar 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Villapresente</strong> (Reocín), a unos 10 minutos de Santillana del Mar y de Torrelavega. <strong>Tiempo:</strong> Encontrar el centro y salir lleva entre <strong>45 minutos y más de una hora</strong>, según la suerte. <strong>Precio:</strong> Entrada de pago, barata. Consulta horarios en su web: cierra algunos meses de invierno.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Villapresente</strong> (Reocín), a unos 10 minutos de Santillana del Mar y de Torrelavega. <strong>Tiempo:</strong> Encontrar el centro y salir lleva entre <strong>45 minutos y más de una hora</strong>, según la suerte. <strong>Precio:</strong> <strong>5 €</strong> desde los 13 años, 4 € de 7 a 12 y gratis hasta los 6 (tarifas de 2026). ⚠️ <strong>Está cerrado hasta la Semana Santa de 2027.</strong></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌿</b><span>Laberinto de setos</span></div><div><b>📏</b><span>5 km de pasillos</span></div><div><b>🗼</b><span>Mirador</span></div><div><b>🧭</b><span>Truco de la mano</span></div><div><b>🎟️</b><span>Precio</span></div></div>
@@ -63,7 +65,7 @@ Te cuento cómo es, cuánto se tarda en salir y por qué es un plan perfecto par
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Villapresente</strong> (Reocín), a unos 10 minutos de Santillana del Mar y de Torrelavega.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Encontrar el centro y salir lleva entre <strong>45 minutos y más de una hora</strong>, según la suerte.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Entrada de pago, barata. Consulta horarios en su web: cierra algunos meses de invierno.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>5 €</strong> desde los 13 años, 4 € de 7 a 12 y gratis hasta los 6. En 2026 abría de 10:30 a 19:30. <strong>Cerrado hasta Semana Santa de 2027.</strong></p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>Cómo es el laberinto</h2></div>
@@ -86,4 +88,4 @@ Te cuento cómo es, cuánto se tarda en salir y por qué es un plan perfecto par
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Horarios y precios pueden cambiar: consúltalos en la web oficial antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ALaberinto_De_Villapresente.jpg" target="_blank" rel="noopener">MariquillaColorinchi</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALaberinto-de-villapresente-1-1814325876.jpg" target="_blank" rel="noopener">Wikika208</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Horarios y precios pueden cambiar: consúltalos en la web oficial antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ALaberinto_De_Villapresente.jpg" target="_blank" rel="noopener">MariquillaColorinchi</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALaberinto-de-villapresente-1-1814325876.jpg" target="_blank" rel="noopener">Wikika208</a> (CC BY-SA 4.0).</p>

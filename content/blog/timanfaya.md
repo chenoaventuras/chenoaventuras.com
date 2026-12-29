@@ -1,7 +1,7 @@
 ---
 title: 'Timanfaya: las Montañas del Fuego donde la tierra quema'
 seoTitle: 'Timanfaya: entradas, horario y Ruta de los Volcanes'
-seoDescription: 'Qué incluye la entrada a Timanfaya: autobús por la Ruta de los Volcanes y géiseres del Islote de Hilario. Cómo evitar la cola, El Golfo y Los Hervideros.'
+seoDescription: 'Timanfaya cuesta 30 € y solo se compra online, con hora: abre de 9:00 a 15:45. Qué incluye la Ruta de los Volcanes, cómo evitar la cola y El Golfo.'
 date: 2026-10-11T10:40:00.000Z
 lugar: 'Timanfaya'
 lat: 29.0055
@@ -56,7 +56,7 @@ Entre 1730 y 1736, Lanzarote vivió una de las erupciones más largas de la hist
 
 Y la tierra sigue caliente: a pocos metros de profundidad hay cientos de grados. Te cuento cómo visitarlo 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el suroeste de Lanzarote, entre Yaiza y Tinajo. La entrada a las Montañas del Fuego está en la carretera LZ-67. <strong>Entrada:</strong> La entrada incluye la <strong>Ruta de los Volcanes</strong> en autobús y las demostraciones en el Islote de Hilario. Consulta precio y horario antes de ir.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el suroeste de Lanzarote, entre Yaiza y Tinajo. La entrada a las Montañas del Fuego está en la carretera LZ-67. <strong>Entrada:</strong> La entrada incluye la <strong>Ruta de los Volcanes</strong> en autobús y las demostraciones en el Islote de Hilario. Cuesta <strong>30 €</strong> (gratis de 0 a 6 años) y <strong>solo se compra online</strong>, con hora. <strong>Horario:</strong> todos los días de 9:00 a 15:45.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌋</b><span>Montañas del Fuego</span></div><div><b>🍗</b><span>Pollo cocinado con el calor</span></div><div><b>🚌</b><span>Ruta de los Volcanes</span></div><div><b>🐪</b><span>Camellos</span></div><div><b>🏜️</b><span>Paisajes</span></div></div>
@@ -64,7 +64,7 @@ Y la tierra sigue caliente: a pocos metros de profundidad hay cientos de grados.
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Timanfaya</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el suroeste de Lanzarote, entre Yaiza y Tinajo. La entrada a las Montañas del Fuego está en la carretera LZ-67.</p></div>
-<div class="guide__tip"><h3>🎟️ Entrada</h3><p>La entrada incluye la <strong>Ruta de los Volcanes</strong> en autobús y las demostraciones en el Islote de Hilario. Consulta precio y horario antes de ir.</p></div>
+<div class="guide__tip"><h3>🎟️ Entrada</h3><p>La entrada incluye la <strong>Ruta de los Volcanes</strong> en autobús y las demostraciones en el Islote de Hilario. <strong>30 €</strong>, solo online y con hora.</p></div>
 <div class="guide__tip"><h3>⏰ Mi consejo</h3><p>Llega <strong>a primera hora</strong>: a media mañana se forman colas de coches para entrar al aparcamiento.</p></div>
 </div>
 <div class="guide__howto"><h3>🎟️ Precio y horario de las Montañas del Fuego</h3><p>Según los Centros Turísticos de Lanzarote (CACT): entrada <strong>30 €</strong> por adulto (niños de 0 a 6 años, gratis), con la <strong>Ruta de los Volcanes en guagua</strong> incluida (sale cada 20 minutos, unos 35-40 minutos de recorrido con audio). Abre <strong>todos los días de 9:00 a 15:45</strong>. La <strong>reserva con hora es obligatoria</strong> y no hay venta en taquilla: llega 15 minutos antes. Para residentes hay tarifa reducida en taquilla con documentación.</p></div>
@@ -107,4 +107,4 @@ Y la tierra sigue caliente: a pocos metros de profundidad hay cientos de grados.
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Precios del restaurante El Diablo según la <a href="https://cactlanzarote.com/en/menu/restaurant-el-diablo" target="_blank" rel="noopener">carta de los Centros Turísticos de Lanzarote</a>; pueden cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cr%C3%A1ter_de_volc%C3%A1n_-_Timanfaya_-_Lanzarote_-_Illas_Canarias_-_Spain-T21.jpg" target="_blank" rel="noopener">Luis Miguel Bugallo Sánchez (Lmbuga)</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Precios del restaurante El Diablo según la <a href="https://cactlanzarote.com/en/menu/restaurant-el-diablo" target="_blank" rel="noopener">carta de los Centros Turísticos de Lanzarote</a>; pueden cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cr%C3%A1ter_de_volc%C3%A1n_-_Timanfaya_-_Lanzarote_-_Illas_Canarias_-_Spain-T21.jpg" target="_blank" rel="noopener">Luis Miguel Bugallo Sánchez (Lmbuga)</a> (CC BY-SA 3.0).</p>

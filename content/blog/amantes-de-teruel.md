@@ -2,6 +2,7 @@
 title: 'Los Amantes de Teruel: la leyenda y qué ver en la ciudad'
 seoTitle: 'Amantes de Teruel: leyenda, mausoleo y qué ver en Teruel'
 date: 2026-10-11T08:00:00.000Z
+updated: 2026-12-29
 lugar: 'Teruel'
 lat: 40.3441
 lng: -1.1069
@@ -57,7 +58,7 @@ Mucho antes de que Shakespeare escribiera *Romeo y Julieta*, Teruel ya tenía su
 
 Visitar a los **Amantes de Teruel** es la excusa perfecta para descubrir una ciudad mudéjar que mucha gente se salta 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Aragón</strong>, a unas <strong>dos horas de Valencia y de Zaragoza</strong> por la A-23. <strong>Tiempo:</strong> El mausoleo en <strong>1 hora</strong>. La ciudad, en <strong>un día</strong>. <strong>Precio:</strong> El mausoleo tiene <strong>entrada</strong>, con varias opciones según si añades la iglesia, la torre o el claustro.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Aragón</strong>, a unas <strong>dos horas de Valencia y de Zaragoza</strong> por la A-23. <strong>Tiempo:</strong> El mausoleo en <strong>1 hora</strong>. La ciudad, en <strong>un día</strong>. <strong>Precio:</strong> <strong>9 €</strong> el mausoleo con el conjunto mudéjar y <strong>10 €</strong> la visita completa (7,50 y 8,50 € la reducida; gratis hasta los 6 años). Abre todos los días de 10:00 a 14:00 y de 16:00 a 20:00.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💘</b><span>Isabel y Diego</span></div><div><b>⚰️</b><span>Mausoleo</span></div><div><b>🗼</b><span>Torres mudéjares</span></div><div><b>🪜</b><span>Escalinata</span></div><div><b>🐂</b><span>Torico</span></div></div>
@@ -66,7 +67,7 @@ Visitar a los **Amantes de Teruel** es la excusa perfecta para descubrir una ciu
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de <strong>Aragón</strong>, a unas <strong>dos horas de Valencia y de Zaragoza</strong> por la A-23.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El mausoleo en <strong>1 hora</strong>. La ciudad, en <strong>un día</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El mausoleo tiene <strong>entrada</strong>, con varias opciones según si añades la iglesia, la torre o el claustro.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>9 €</strong> el mausoleo con el conjunto mudéjar y <strong>10 €</strong> la visita completa (7,50 y 8,50 € la reducida; gratis hasta los 6 años). Abre todos los días de 10:00 a 14:00 y de 16:00 a 20:00.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Isabel y Diego</h2></div>
@@ -102,4 +103,4 @@ Visitar a los **Amantes de Teruel** es la excusa perfecta para descubrir una ciu
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta horarios y precios del Mausoleo en la web de la Fundación Amantes de Teruel antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AWLM14ES_-_PB015218_-_.jpg" target="_blank" rel="noopener">Turol Jones, un artista de cojones from Villanueva del Casca</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATorre_de_San_Pedro%2C_Teruel%2C_Espa%C3%B1a%2C_2014-01-10%2C_DD_01.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATorre_de_El_Salvador._Teruel.jpg" target="_blank" rel="noopener">Tagarino</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALa_Escalinata_%28Teruel%29.jpg" target="_blank" rel="noopener">José Luis Mieza from Manresa-Barcelona, Spain</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATeruel_-_Plaza_del_Torico_3.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3ALos_amantes_%2816715026486%29.jpg" target="_blank" rel="noopener">Ángel M. Felicísimo from Mérida, España</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Techumbre_mud%C3%A9jar,_Catedral,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_38.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Consulta horarios y precios del Mausoleo en la web de la Fundación Amantes de Teruel antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AWLM14ES_-_PB015218_-_.jpg" target="_blank" rel="noopener">Turol Jones, un artista de cojones from Villanueva del Casca</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATorre_de_San_Pedro%2C_Teruel%2C_Espa%C3%B1a%2C_2014-01-10%2C_DD_01.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATorre_de_El_Salvador._Teruel.jpg" target="_blank" rel="noopener">Tagarino</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALa_Escalinata_%28Teruel%29.jpg" target="_blank" rel="noopener">José Luis Mieza from Manresa-Barcelona, Spain</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3ATeruel_-_Plaza_del_Torico_3.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3ALos_amantes_%2816715026486%29.jpg" target="_blank" rel="noopener">Ángel M. Felicísimo from Mérida, España</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Techumbre_mud%C3%A9jar,_Catedral,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_38.JPG" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0).</p>

@@ -1,8 +1,9 @@
 ---
 title: 'Pasarelas de Alquézar: la ruta sobre el río Vero'
 seoTitle: 'Pasarelas de Alquézar: precio, horario y qué ver'
-seoDescription: 'Pasarelas de Alquézar: precio, horario y dónde comprar la entrada. La ruta circular del río Vero dura entre 1 h 30 y 2 horas; qué ver después en el pueblo.'
+seoDescription: 'Pasarelas de Alquézar: unos 5-6 €, de 8:30 a 16:30 en invierno. Son 3 km circulares y unas 2 horas por el cañón del Vero. Cómo comprar y qué ver.'
 date: 2026-10-20T08:00:00.000Z
+updated: 2026-12-29
 lugar: 'Alquézar'
 lat: 42.1716
 lng: 0.0249
@@ -14,7 +15,9 @@ tags:
 wide: true
 faq:
   - q: "¿Cuánto cuesta la ruta de las Pasarelas de Alquézar?"
-    a: "Tiene una entrada de pocos euros. Consulta el precio actualizado y compra online en la web oficial."
+    a: "Entre 5 y 6 € los adultos, según la fuente, y menos o gratis los niños. Las tarifas se actualizaron en abril de 2026: mira el precio al comprar online en la web oficial, que abre la venta con un mes de antelación."
+  - q: "¿Qué horario tienen las pasarelas de Alquézar?"
+    a: "A finales de diciembre abren a las 8:30 y el último acceso es a las 16:30. En verano se puede entrar hasta más tarde."
   - q: "¿Cuánto se tarda en hacer las Pasarelas de Alquézar?"
     a: "Entre una hora y media y dos horas, es una ruta circular de unos 3 km."
   - q: "¿Es difícil la ruta de las Pasarelas de Alquézar?"
@@ -50,7 +53,7 @@ Pasarelas metálicas colgadas de la roca, un río de aguas turquesas por debajo 
 
 Te cuento cómo hacerla y qué ver en **Alquézar** antes o después 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Alquézar</strong>, en el Somontano (Huesca), a unos <strong>25 minutos de Barbastro</strong> y 45 de Huesca. <strong>Tiempo:</strong> La ruta circular dura <strong>1 h 30-2 horas</strong>. El pueblo, otra hora. <strong>Precio:</strong> La ruta tiene <strong>entrada</strong> de pocos euros. Mejor <strong>comprarla online</strong> en temporada.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Alquézar</strong>, en el Somontano (Huesca), a unos <strong>25 minutos de Barbastro</strong> y 45 de Huesca. <strong>Tiempo:</strong> La ruta circular dura <strong>1 h 30-2 horas</strong>. El pueblo, otra hora. <strong>Precio:</strong> La ruta tiene <strong>entrada</strong>, unos <strong>5-6 €</strong> los adultos. Mejor <strong>comprarla online</strong>. <strong>Horario de invierno:</strong> de 8:30 a 16:30 (último acceso).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Pasarelas</span></div><div><b>🏞️</b><span>Río Vero</span></div><div><b>🥾</b><span>Ruta circular</span></div><div><b>⛪</b><span>Colegiata</span></div><div><b>🧗</b><span>Barranquismo</span></div></div>
@@ -59,7 +62,7 @@ Te cuento cómo hacerla y qué ver en **Alquézar** antes o después 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Alquézar</strong>, en el Somontano (Huesca), a unos <strong>25 minutos de Barbastro</strong> y 45 de Huesca.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La ruta circular dura <strong>1 h 30-2 horas</strong>. El pueblo, otra hora.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La ruta tiene <strong>entrada</strong> de pocos euros. Mejor <strong>comprarla online</strong> en temporada.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Unos <strong>5-6 €</strong> los adultos. Mejor <strong>comprarla online</strong>: la venta se abre un mes antes. Son 3 km en un solo sentido.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>La cuna del barranquismo</h2></div>
@@ -93,4 +96,4 @@ Te cuento cómo hacerla y qué ver en **Alquézar** antes o después 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta horarios, precio y compra de entradas en la web oficial de las Pasarelas de Alquézar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ACastillo_y_Colegiata_de_Santa_Mar%C3%ADa_de_Alqu%C3%A9zar_%28Huesca%2C_Arag%C3%B3n%2C_Espa%C3%B1a%29.jpg" target="_blank" rel="noopener">LSanzSal</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3ACa%C3%B1%C3%B3n_de_la_Sierra_de_Guara.jpg" target="_blank" rel="noopener">Iván Carmona Berriguete</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Consulta horarios, precio y compra de entradas en la web oficial de las Pasarelas de Alquézar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ACastillo_y_Colegiata_de_Santa_Mar%C3%ADa_de_Alqu%C3%A9zar_%28Huesca%2C_Arag%C3%B3n%2C_Espa%C3%B1a%29.jpg" target="_blank" rel="noopener">LSanzSal</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3ACa%C3%B1%C3%B3n_de_la_Sierra_de_Guara.jpg" target="_blank" rel="noopener">Iván Carmona Berriguete</a> (CC BY-SA 4.0).</p>
