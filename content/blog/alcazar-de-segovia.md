@@ -1,7 +1,7 @@
 ---
 title: 'Alcázar de Segovia: precio, horario, cuándo es gratis y qué ver dentro'
 seoTitle: 'Alcázar de Segovia: precio, horario, entrada gratis y torre'
-seoDescription: 'Alcázar de Segovia: precio de las entradas (10 € con torre, 7 € sin torre), horario, cuándo es gratis, la Torre de Juan II (152 escalones), qué ver dentro y cómo llegar desde Madrid.'
+seoDescription: 'Alcázar de Segovia: entrada 10 € con torre y 7 € sin ella, cuándo es gratis, horario, los 152 escalones de la torre y cómo llegar desde Madrid.'
 date: 2026-11-22T22:00:00.000Z
 updated: 2026-12-28
 lugar: 'Alcázar de Segovia'

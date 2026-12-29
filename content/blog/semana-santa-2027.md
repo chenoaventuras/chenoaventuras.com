@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa 2027: fechas, qué ciudades ver y cómo elegir'
 seoTitle: '¿Cuándo es la Semana Santa 2027? Del 21 al 28 de marzo y dónde ir'
-seoDescription: 'Semana Santa 2027: Domingo de Ramos el 21 de marzo, Viernes Santo el 26 y Domingo de Resurrección el 28. Ciudades de Interés Turístico Internacional (Sevilla, Málaga, Valladolid, Zamora, Cuenca...) y cuál elegir.'
+seoDescription: 'Semana Santa 2027: Domingo de Ramos el 21 de marzo, Viernes Santo el 26 y Resurrección el 28. Qué ciudad elegir: Sevilla, Málaga, Zamora, Cuenca…'
 date: 2026-12-11T20:00:00.000Z
 updated: 2026-12-28
 lugar: 'España'

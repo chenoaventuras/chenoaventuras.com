@@ -1,6 +1,6 @@
 ---
 title: 'Parque Europa de Torrejón de Ardoz: réplicas de monumentos, horarios, actividades y cómo llegar'
-seoDescription: 'Parque Europa de Torrejón de Ardoz: entrada gratuita, horario de invierno de 9:00 a 20:00 (21:00 viernes, sábados y vísperas), réplicas de la Torre Eiffel, Brandeburgo y el Atomium, y cómo llegar desde Madrid.'
+seoDescription: 'Parque Europa de Torrejón: entrada gratis, abre de 9:00 a 20:00 en invierno. Réplicas de la Torre Eiffel y Brandeburgo, y cómo llegar desde Madrid.'
 seoTitle: 'Parque Europa Torrejón: horario, precio (gratis) y cómo llegar'
 date: 2026-10-25T12:00:00.000Z
 updated: 2026-12-28

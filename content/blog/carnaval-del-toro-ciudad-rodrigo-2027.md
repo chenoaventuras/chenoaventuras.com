@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval del Toro 2027 en Ciudad Rodrigo: fechas, encierros y cómo vivirlo'
 seoTitle: 'Carnaval del Toro 2027 (Ciudad Rodrigo): fechas y guía'
-seoDescription: 'Carnaval del Toro 2027 en Ciudad Rodrigo (Salamanca): del 5 al 9 de febrero, según el Ayuntamiento. Qué es, la plaza de toros de madera en la Plaza Mayor, encierros, capeas, dónde verlo y consejos.'
+seoDescription: 'Carnaval del Toro 2027 en Ciudad Rodrigo: del 5 al 9 de febrero. Qué es, la plaza de madera en la Plaza Mayor, encierros, capeas y consejos.'
 date: 2026-12-07T18:30:00.000Z
 updated: 2026-12-28
 lugar: 'Carnaval del Toro de Ciudad Rodrigo'

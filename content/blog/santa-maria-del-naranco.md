@@ -1,7 +1,7 @@
 ---
 title: 'Santa María del Naranco y San Miguel de Lillo: el prerrománico asturiano, visitas y cómo llegar'
 seoTitle: 'Santa María del Naranco: horario, precio y cómo llegar'
-seoDescription: 'Santa María del Naranco y San Miguel de Lillo (Oviedo): horario, precio de la visita guiada (5 €), lunes gratis, cómo llegar en coche o en el bus A e historia del palacio de Ramiro I.'
+seoDescription: 'Santa María del Naranco y San Miguel de Lillo (Oviedo): visita guiada 5 €, lunes gratis, horario y cómo llegar en coche o en el bus A.'
 updated: 2026-12-28
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Santa María del Naranco'

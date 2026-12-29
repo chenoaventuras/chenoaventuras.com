@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Mogarraz: el pueblo de los retratos en las fachadas (Sierra de Francia)'
 seoTitle: 'Qué ver en Mogarraz: pueblo de los retratos, Sierra de Francia'
-seoDescription: 'Qué ver en Mogarraz (Salamanca): los retratos de los vecinos en las fachadas, la Plaza Mayor, la Casa de las Artesanías y el Camino del Agua a Monforte. Cómo llegar y plan de medio día.'
+seoDescription: 'Qué ver en Mogarraz (Salamanca): los retratos de los vecinos en las fachadas, la Plaza Mayor y el Camino del Agua a Monforte. Cómo llegar.'
 date: 2026-12-06T18:00:00.000Z
 lugar: 'Mogarraz'
 lat: 40.4919

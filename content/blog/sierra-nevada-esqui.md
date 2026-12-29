@@ -1,7 +1,7 @@
 ---
 title: 'Sierra Nevada: esquiar en la estación más al sur de Europa (y qué hacer sin esquiar)'
 seoTitle: 'Esquiar en Sierra Nevada: forfait, pistas abiertas y cómo llegar'
-seoDescription: 'Guía de la estación de esquí de Sierra Nevada (Granada) para la temporada 2026-2027: pistas abiertas, precio orientativo del forfait, cómo llegar en coche o bus, Pradollano y planes si no esquías.'
+seoDescription: 'Esquiar en Sierra Nevada 2026-2027: pistas abiertas, precio del forfait, cómo subir en coche o en bus, Pradollano y qué hacer si no esquías.'
 date: 2026-11-18T10:00:00.000Z
 updated: 2026-12-28
 lugar: 'Sierra Nevada'

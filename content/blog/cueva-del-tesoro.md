@@ -1,7 +1,7 @@
 ---
 title: 'Cueva del Tesoro (Málaga): la cueva que se formó bajo el mar'
 seoTitle: 'Cueva del Tesoro: entradas, horario y la leyenda del tesoro'
-seoDescription: 'Cueva del Tesoro en Rincón de la Victoria (Málaga): una de las tres cuevas de origen marino conocidas en el mundo. Entradas (6 €, reducida desde 2 €), dónde comprarlas, horario y cuándo es gratis.'
+seoDescription: 'Cueva del Tesoro (Rincón de la Victoria): entrada 6 €, reducida desde 2 €, cuándo es gratis, horario y por qué casi no hay cuevas marinas como esta.'
 date: 2026-11-11T13:00:00.000Z
 updated: 2026-12-29
 lugar: 'Cueva del Tesoro'

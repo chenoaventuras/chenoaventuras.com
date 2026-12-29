@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval de Badajoz 2027: fechas, desfile de comparsas y qué ver'
 seoTitle: 'Carnaval de Badajoz 2027: programa, desfile y recorrido'
-seoDescription: 'Carnaval de Badajoz 2027, del 5 al 14 de febrero: programa por días con horas, nuevo recorrido del Gran Desfile (domingo 7, 12:00), murgas y Entierro de la Sardina.'
+seoDescription: 'Carnaval de Badajoz 2027, del 5 al 14 de febrero: programa por días, nuevo recorrido del Gran Desfile (domingo 7, 12:00) y murgas.'
 date: 2026-12-17T18:00:00.000Z
 lugar: 'Carnaval de Badajoz'
 provincia: 'Badajoz'

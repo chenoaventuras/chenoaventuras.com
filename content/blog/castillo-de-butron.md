@@ -1,7 +1,7 @@
 ---
 title: 'Castillo de Butrón: el castillo de cuento escondido en Bizkaia'
 seoTitle: 'Castillo de Butrón: cómo llegar, horarios y si se puede entrar'
-seoDescription: 'El Castillo de Butrón (Gatika, Bizkaia) se ve gratis por fuera y sin horario: el interior es privado y no se visita. Cómo llegar desde Bilbao (Bizkaibus A3225), dónde aparcar y qué ver.'
+seoDescription: 'El Castillo de Butrón (Gatika) se ve gratis por fuera y a cualquier hora; por dentro no se visita. Cómo llegar desde Bilbao en bus y dónde aparcar.'
 date: 2026-10-10T10:50:00.000Z
 lugar: 'Castillo de Butrón'
 lat: 43.3596

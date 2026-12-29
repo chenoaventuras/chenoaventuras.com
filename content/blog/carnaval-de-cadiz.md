@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval de Cádiz 2027: fechas, el concurso del Falla y cómo vivirlo en la calle'
 seoTitle: 'Carnaval de Cádiz 2027: fechas, final del COAC y qué ver'
-seoDescription: 'Carnaval de Cádiz 2027: del 4 al 14 de febrero, con la Gran Final del COAC el 5 de febrero en el Gran Teatro Falla. Qué son chirigotas, comparsas y coros, dónde verlos gratis en la calle y consejos.'
+seoDescription: 'Carnaval de Cádiz 2027: del 4 al 14 de febrero, con la Gran Final del Falla el día 5. Qué son chirigotas y comparsas y dónde verlas gratis.'
 date: 2026-11-18T11:00:00.000Z
 updated: 2026-12-28
 lugar: 'Carnaval de Cádiz'

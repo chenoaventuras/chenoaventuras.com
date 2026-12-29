@@ -1,7 +1,7 @@
 ---
 title: 'Oceanogràfic de Valencia: precio de las entradas, horario y consejos'
 seoTitle: 'Oceanogràfic Valencia: precio, horario, delfines y cómo llegar'
-seoDescription: 'Oceanogràfic de Valencia: precio de las entradas según el día, entradas combinadas, horario, presentación de delfines incluida, cuánto dura la visita, parking y cómo llegar en metro.'
+seoDescription: 'Oceanogràfic de Valencia: precio según el día, entradas combinadas, horario, cuánto dura la visita, parking y cómo llegar en metro.'
 date: 2026-11-23T05:00:00.000Z
 lugar: 'Oceanogràfic de Valencia'
 lat: 39.4527

@@ -1,7 +1,7 @@
 ---
 title: 'Alcazaba de Málaga y Teatro Romano: entradas, horario y qué ver'
 seoTitle: 'Alcazaba de Málaga: entradas, horario y cuándo es gratis'
-seoDescription: 'Visita a la Alcazaba de Málaga y el Teatro Romano: precio de la entrada (7 €, 10 € con Gibralfaro, gratis los domingos desde las 14:00), horario, qué ver dentro y cómo subir.'
+seoDescription: 'Alcazaba de Málaga: entrada 7 €, 10 € con Gibralfaro y gratis los domingos desde las 14:00. Horario, qué ver, Teatro Romano y cómo subir.'
 date: 2026-11-11T12:00:00.000Z
 lugar: 'Alcazaba de Málaga'
 provincia: 'Málaga'

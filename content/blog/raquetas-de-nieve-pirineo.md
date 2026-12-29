@@ -1,7 +1,7 @@
 ---
 title: 'Raquetas de nieve en el Pirineo aragonés: 7 rutas fáciles y con guía'
 seoTitle: 'Raquetas de nieve en el Pirineo aragonés: 7 rutas y excursiones'
-seoDescription: 'Rutas con raquetas de nieve en el Pirineo de Huesca: Balneario de Panticosa, Ibón de Piedrafita, Llanos del Hospital, Gabardito, Formigal, Pineta y Canfranc. Distancias, nivel y excursiones con guía.'
+seoDescription: 'Rutas con raquetas de nieve en el Pirineo de Huesca: Panticosa, Llanos del Hospital, Gabardito, Pineta y más, con distancia, nivel y guías.'
 date: 2026-11-09T12:00:00.000Z
 updated: 2026-12-28
 lugar: 'Raquetas de nieve en el Pirineo aragonés'

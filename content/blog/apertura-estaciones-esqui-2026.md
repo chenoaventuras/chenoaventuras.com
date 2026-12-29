@@ -1,7 +1,7 @@
 ---
 title: 'Estaciones de esquí abiertas en España y Andorra: kilómetros y fechas de apertura 2026-2027'
 seoTitle: 'Estaciones de esquí abiertas en España 2026-27: km y fechas'
-seoDescription: 'Qué estaciones de esquí están abiertas en Navidad, a 29 de diciembre: Baqueira, Formigal, Cerler, Astún, Sierra Nevada y Andorra. Kilómetros, fechas y cuáles siguen cerradas.'
+seoDescription: 'Qué estaciones de esquí están abiertas a 29 de diciembre: Baqueira, Formigal, Cerler, Astún, Sierra Nevada y Andorra, con kilómetros y fechas.'
 date: 2026-11-25T10:00:00.000Z
 lugar: 'Estaciones de esquí de España y Andorra'
 lat: 42.7686

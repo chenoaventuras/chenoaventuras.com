@@ -1,7 +1,7 @@
 ---
 title: 'Teatro-Museo Dalí de Figueres: horario, precio y cómo es la visita'
 seoTitle: 'Museo Dalí de Figueres: precio, horario y cómo llegar'
-seoDescription: 'Teatro-Museo Dalí (Figueres): horario por temporadas, precio (desde 18,50 €), cuándo es gratis, cuánto dura la visita, la cúpula, la cripta y la Torre Galatea, y cómo llegar desde Barcelona.'
+seoDescription: 'Teatro-Museo Dalí de Figueres: entrada desde 18,50 €, cuándo es gratis, horario por temporadas, qué ver dentro y cómo llegar desde Barcelona.'
 date: 2026-11-23T02:00:00.000Z
 updated: 2026-12-29
 lugar: 'Teatro-Museo Dalí'

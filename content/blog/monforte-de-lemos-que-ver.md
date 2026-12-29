@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Monforte de Lemos: el Escorial gallego, El Greco y la torre de los condes'
 seoTitle: 'Qué ver en Monforte de Lemos: El Greco, Parador y Ribeira Sacra'
-seoDescription: 'Qué ver en Monforte de Lemos (Lugo), capital de la Ribeira Sacra: el Colegio de la Antigua o «Escorial gallego» con dos cuadros de El Greco (5 €), la torre del Homenaje y el Parador, la Ponte Vella y el Centro do Viño. Horarios, precios y cómo llegar.'
+seoDescription: 'Qué ver en Monforte de Lemos (Lugo): el «Escorial gallego» con dos cuadros de El Greco (5 €), la torre del Homenaje y el Parador. Cómo llegar.'
 date: 2026-11-29T21:00:00.000Z
 updated: 2026-12-28
 lugar: 'Monforte de Lemos'

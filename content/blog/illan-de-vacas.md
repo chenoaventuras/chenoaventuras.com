@@ -1,7 +1,7 @@
 ---
 title: 'Illán de Vacas: el pueblo más pequeño de España'
 seoTitle: 'Illán de Vacas: el pueblo con menos habitantes de España'
-seoDescription: 'Illán de Vacas (Toledo) es el municipio con menos habitantes de España. Cuántos vecinos tiene según el INE, por qué sigue siendo municipio, qué ver y cómo llegar desde Talavera y Madrid.'
+seoDescription: 'Illán de Vacas (Toledo) es el municipio con menos habitantes de España. Cuántos vecinos tiene, por qué sigue existiendo y cómo llegar.'
 date: 2026-10-10T08:50:00.000Z
 updated: 2026-12-15
 lugar: 'Illán de Vacas'

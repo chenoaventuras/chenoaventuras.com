@@ -1,7 +1,7 @@
 ---
 title: 'Dinópolis Teruel: el parque de dinosaurios que encanta a niños y mayores'
 seoTitle: 'Dinópolis Teruel: entradas, precio y qué ver con niños'
-seoDescription: 'Dinópolis, en Teruel: el parque de dinosaurios con museo paleontológico, réplicas a tamaño real, un T-rex animatrónico y fósiles encontrados en la provincia. Entradas, precio aproximado, temporada, cuánto tiempo dedicar y consejos.'
+seoDescription: 'Dinópolis (Teruel): entradas y precio aproximado, cuándo abre, cuánto tiempo dedicarle, el T-rex animatrónico y los fósiles de verdad.'
 date: 2026-11-20T10:00:00.000Z
 updated: 2026-12-11
 lugar: 'Dinópolis'

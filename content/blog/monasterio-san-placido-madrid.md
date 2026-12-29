@@ -1,7 +1,7 @@
 ---
 title: 'Monasterio de San Plácido: el tesoro barroco escondido en Malasaña'
 seoTitle: 'San Plácido (Madrid): horario, precio y qué ver en la iglesia'
-seoDescription: 'Qué ver en la iglesia del Monasterio de San Plácido, en Malasaña (Madrid): la Anunciación de Claudio Coello, el Cristo yacente de Gregorio Fernández y la cúpula pintada. Horario, precio (visita gratis los domingos) y cómo combinarla con San Antonio de los Alemanes.'
+seoDescription: 'San Plácido, en Malasaña (Madrid): la Anunciación de Claudio Coello y el Cristo yacente de Gregorio Fernández. Horario, precio y domingos gratis.'
 date: 2026-11-19T10:00:00.000Z
 lugar: 'Monasterio de San Plácido'
 provincia: 'Madrid'

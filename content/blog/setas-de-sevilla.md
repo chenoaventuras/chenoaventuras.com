@@ -1,7 +1,7 @@
 ---
 title: 'Setas de Sevilla: el mirador sobre la estructura de madera más grande del mundo'
 seoTitle: 'Setas de Sevilla: precio, horario y mejor hora para subir'
-seoDescription: 'Setas de Sevilla (Metropol Parasol): la entrada cuesta desde 16 € e incluye el Mirador 360º, la película Feeling Sevilla y el espectáculo de luces Aurora. Horario de invierno y verano, el Antiquarium romano y consejos.'
+seoDescription: 'Setas de Sevilla: entrada desde 16 € con el mirador, la película y el espectáculo de luces Aurora. Horario de invierno y verano y el Antiquarium.'
 date: 2026-11-18T14:00:00.000Z
 updated: 2026-12-28
 lugar: 'Setas de Sevilla'

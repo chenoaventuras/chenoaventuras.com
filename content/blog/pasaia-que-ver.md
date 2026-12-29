@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Pasaia: Pasai Donibane, la barca a San Pedro y Albaola'
 seoTitle: 'Qué ver en Pasaia: Donibane, barca a San Pedro y Albaola'
-seoDescription: 'Qué ver en Pasaia (Pasajes, Gipuzkoa): la calle única de Pasai Donibane, la barca a San Pedro, Albaola y la réplica de la nao San Juan (horario y precio), y cómo llegar desde Donostia.'
+seoDescription: 'Qué ver en Pasaia (Gipuzkoa): la calle única de Pasai Donibane, la barca a San Pedro, Albaola y su nao San Juan, y cómo llegar desde Donostia.'
 date: 2026-11-23T08:00:00.000Z
 lugar: 'Pasaia'
 lat: 43.3236

@@ -1,7 +1,7 @@
 ---
 title: 'Cueva de Nerja: horario, precio de las entradas y cómo es la visita'
 seoTitle: 'Cueva de Nerja: horario, precio, entradas y cómo llegar'
-seoDescription: 'Cueva de Nerja (Málaga): horario 2026, precio de la entrada (desde 16 € online, con audioguía y museo), cuánto dura la visita, historia del descubrimiento, parking y cómo llegar.'
+seoDescription: 'Cueva de Nerja: entrada desde 16 € online con audioguía y museo, horario, cuánto dura la visita, parking y cómo llegar.'
 date: 2026-11-22T20:30:00.000Z
 lugar: 'Cueva de Nerja'
 lat: 36.7621

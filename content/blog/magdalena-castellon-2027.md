@@ -1,7 +1,7 @@
 ---
 title: 'Fiestas de la Magdalena 2027 en Castellón: fechas, romería y gaiatas'
 seoTitle: 'Magdalena 2027: del 27 de febrero al 7 de marzo en Castellón'
-seoDescription: 'Fiestas de la Magdalena 2027 en Castellón: del 27 de febrero al 7 de marzo. Romería de les Canyes el 28 de febrero, programa día a día, gaiatas y orden de las mascletàs.'
+seoDescription: 'Magdalena 2027 en Castellón: del 27 de febrero al 7 de marzo. Romería el 28 de febrero, programa día a día, gaiatas y mascletàs.'
 date: 2026-12-19T12:00:00.000Z
 updated: 2026-12-28
 lugar: 'Castellón de la Plana'

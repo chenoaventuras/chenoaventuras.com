@@ -1,7 +1,7 @@
 ---
 title: "Ruta de los Volcanes de La Palma: de El Pilar a Fuencaliente por la cumbre, con el mar de nubes a un lado"
 seoTitle: "Ruta de los Volcanes (La Palma): distancia, duración y consejos"
-seoDescription: "Guía de la Ruta de los Volcanes de La Palma (GR 131): de El Pilar a Fuencaliente, unos 17 km por la cumbre de Cumbre Vieja. Duración, desnivel, dificultad, qué llevar y cómo volver."
+seoDescription: 'Ruta de los Volcanes de La Palma (GR 131): de El Pilar a Fuencaliente, unos 17 km. Duración, desnivel, dificultad, qué llevar y cómo volver.'
 date: 2026-11-11T12:00:00.000Z
 lugar: "Ruta de los Volcanes (La Palma)"
 provincia: Santa Cruz de Tenerife

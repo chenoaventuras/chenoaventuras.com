@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Colombres: el pueblo de los indianos, la Quinta Guadalupe y el Archivo de Indianos'
 seoTitle: 'Qué ver en Colombres: casas de indianos, museo y Pindal'
-seoDescription: 'Qué ver en Colombres (Asturias): la Quinta Guadalupe, sede del Archivo de Indianos, y las casas de indianos. Qué es un indiano, quién construyó la quinta y qué ver cerca: la Cueva del Pindal y Llanes.'
+seoDescription: 'Qué ver en Colombres (Asturias): la Quinta Guadalupe y las casas de indianos, qué era un indiano y qué hay cerca, de la Cueva del Pindal a Llanes.'
 date: 2026-10-24T10:00:00.000Z
 updated: 2026-12-15
 lugar: 'Colombres'

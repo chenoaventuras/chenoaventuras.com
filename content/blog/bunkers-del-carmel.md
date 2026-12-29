@@ -1,6 +1,6 @@
 ---
 title: 'Búnkers del Carmel: las mejores vistas de Barcelona'
-seoDescription: 'Búnkers del Carmel: gratis, de 9:00 a 17:30 en invierno y hasta las 19:30 en verano. Qué autobús te deja al lado (el 22), cómo ir desde el Park Güell y cuándo se ve el atardecer.'
+seoDescription: 'Búnkers del Carmel: gratis, de 9:00 a 17:30 en invierno y hasta las 19:30 en verano. El bus 22 te deja al lado. Cómo ir desde el Park Güell.'
 seoTitle: 'Búnkers del Carmel: cómo llegar, horario y cuándo ir (atardecer)'
 date: 2026-10-10T09:40:00.000Z
 updated: 2026-12-28

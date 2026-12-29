@@ -1,7 +1,7 @@
 ---
 title: 'Granadilla: el pueblo amurallado que vaciaron para un pantano (que nunca lo inundó)'
 seoTitle: 'Granadilla (Cáceres): horario, cómo llegar y qué ver'
-seoDescription: 'Granadilla, el pueblo abandonado y amurallado de Cáceres: horario por turnos, qué días cierra, cómo llegar desde Plasencia, Cáceres o Salamanca y qué ver. Entrada gratis.'
+seoDescription: 'Granadilla, el pueblo abandonado de Cáceres: entrada gratis, horario por turnos, qué días cierra, qué ver y cómo llegar desde Plasencia.'
 date: 2026-10-10T09:00:00.000Z
 updated: 2026-12-28
 lugar: 'Granadilla'

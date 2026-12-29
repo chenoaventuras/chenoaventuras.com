@@ -1,7 +1,7 @@
 ---
 title: 'Es Vedrà: dónde verlo ahora que el mirador está cerrado, leyendas y Cala d''Hort'
 seoTitle: 'Es Vedrà (Ibiza): mirador cerrado y dónde verlo ahora'
-seoDescription: 'El mirador de Es Vedrà y la Torre des Savinar están cerrados desde 2025. Dónde ver el islote gratis ahora, aparcamiento en Cala d''Hort, barcos al atardecer y leyendas.'
+seoDescription: 'El mirador de Es Vedrà está cerrado desde 2025. Dónde ver el islote gratis ahora, aparcamiento en Cala d''Hort, barcos al atardecer y leyendas.'
 updated: 2026-12-29
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Es Vedrà'

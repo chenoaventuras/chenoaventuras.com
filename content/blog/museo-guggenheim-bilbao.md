@@ -1,7 +1,7 @@
 ---
 title: 'Museo Guggenheim Bilbao: precio, horario y qué ver por fuera y por dentro'
 seoTitle: 'Guggenheim Bilbao: precio de la entrada, horario y qué ver'
-seoDescription: 'Museo Guggenheim Bilbao: precio (15 €, gratis menores de 18), horario y lunes de apertura, audioguía incluida, Puppy, Mamá y La materia del tiempo de Serra, y cómo llegar en metro o tranvía.'
+seoDescription: 'Museo Guggenheim Bilbao: entrada 15 €, gratis para menores de 18, horario y lunes que abre, Puppy, la araña Mamá y cómo llegar en metro o tranvía.'
 date: 2026-11-23T18:30:00.000Z
 updated: 2026-12-28
 lugar: 'Museo Guggenheim Bilbao'

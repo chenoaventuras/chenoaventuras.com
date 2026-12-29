@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Balmaseda: la villa más antigua de Bizkaia, el Puente Viejo y la putxera'
 seoTitle: 'Balmaseda: qué ver en la villa más antigua de Bizkaia'
-seoDescription: 'Balmaseda, la villa más antigua de Bizkaia (1199), está a 30-40 minutos de Bilbao en coche y a 1 hora en tren o autobús. Qué ver: el Puente Viejo, el casco histórico, San Severino y la putxera.'
+seoDescription: 'Balmaseda, la villa más antigua de Bizkaia, está a 30-40 minutos de Bilbao en coche y a 1 hora en tren. El Puente Viejo, el casco y la putxera.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Balmaseda'
 lat: 43.1944

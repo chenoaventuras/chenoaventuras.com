@@ -1,7 +1,7 @@
 ---
 title: 'Baqueira Beret: la estación de esquí más grande de España (temporada 2026-2027)'
 seoTitle: 'Baqueira Beret: forfait (71,50 €), pistas abiertas y cómo llegar'
-seoDescription: 'Baqueira Beret, en el Valle de Arán (Lleida): abierta desde el 19 de diciembre de 2026, forfait de día a 71,50 €, sus cuatro zonas (Baqueira, Beret, Bonaigua y Baciver), el nuevo aparcamiento de pago y cómo llegar.'
+seoDescription: 'Baqueira Beret (Valle de Arán): abierta desde el 19 de diciembre, forfait de día a 71,50 €, sus cuatro zonas, el parking de pago y cómo llegar.'
 date: 2026-11-19T14:00:00.000Z
 updated: 2026-12-28
 lugar: 'Baqueira Beret'

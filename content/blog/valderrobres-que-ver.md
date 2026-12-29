@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Valderrobres: puente medieval, castillo e iglesia gótica (Matarraña, Teruel)'
 seoTitle: 'Qué ver en Valderrobres (Teruel): puente, castillo e iglesia'
-seoDescription: 'Qué ver en Valderrobres (Teruel): el puente medieval sobre el Matarraña, el castillo-palacio, la iglesia de Santa María la Mayor con rosetón triangular y su casco histórico. Primer pueblo de Ferrero Rocher.'
+seoDescription: 'Qué ver en Valderrobres (Teruel): el puente medieval sobre el Matarraña, el castillo-palacio, Santa María la Mayor y su casco histórico.'
 date: 2026-12-06T18:00:00.000Z
 updated: 2026-12-28
 lugar: 'Valderrobres'

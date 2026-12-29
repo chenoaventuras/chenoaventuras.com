@@ -1,7 +1,7 @@
 ---
 title: 'Isla de los Faisanes: a quién pertenece y por qué cambia de país'
 seoTitle: 'Isla de los Faisanes: a quién pertenece, quién vive y cómo verla'
-seoDescription: '¿De quién es la Isla de los Faisanes? De España de febrero a julio y de Francia de agosto a enero. Sin habitantes y sin visitas: se ve desde Behobia (Irun). Historia y cómo llegar.'
+seoDescription: '¿De quién es la Isla de los Faisanes? De España de febrero a julio y de Francia de agosto a enero. No se visita, pero se ve desde Behobia (Irun).'
 date: 2026-10-10T10:00:00.000Z
 lugar: 'Isla de los Faisanes'
 lat: 43.3428

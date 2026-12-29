@@ -1,7 +1,7 @@
 ---
 title: 'Monasterio de El Escorial: precio, horario, cuándo es gratis y qué ver'
 seoTitle: 'Monasterio de El Escorial: tarifas, horario y cuándo es gratis'
-seoDescription: 'Monasterio de El Escorial: entrada 15 € en 2027 (reducida 8 €), horario de martes a domingo, gratis miércoles y domingos por la tarde, quién no paga nunca y cómo llegar.'
+seoDescription: 'El Escorial: entrada 15 € en 2027 (reducida 8 €), gratis las tardes de miércoles y domingo, horario de martes a domingo y cómo llegar.'
 date: 2026-11-22T23:30:00.000Z
 lugar: 'Monasterio de El Escorial'
 lat: 40.5890

@@ -1,7 +1,7 @@
 ---
 title: 'Peña de Francia: el santuario más alto de la Sierra de Francia y cómo llegar'
 seoTitle: 'Peña de Francia (Salamanca): santuario, mirador y cómo llegar'
-seoDescription: 'Qué ver en la Peña de Francia (Salamanca): el santuario dominico a unos 1.723 m, el mirador de 360 grados, el aparcamiento, los horarios y cómo llegar desde La Alberca.'
+seoDescription: 'Qué ver en la Peña de Francia (Salamanca): el santuario a 1.723 m, el mirador de 360 grados, aparcamiento, horarios y cómo llegar.'
 date: 2026-12-06T18:00:00.000Z
 lugar: 'Peña de Francia'
 lat: 40.5128

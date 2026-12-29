@@ -1,7 +1,7 @@
 ---
 title: 'Cuevas del Drach: precio, horarios, el concierto del lago y cómo llegar'
 seoTitle: 'Cuevas del Drach: precio, horarios, concierto y cómo llegar'
-seoDescription: 'Cuevas del Drach (Porto Cristo, Mallorca): precio de las entradas (18,50 € online), horarios de los pases en invierno y verano, el concierto en el lago Martel, la barca y cómo llegar.'
+seoDescription: 'Cuevas del Drach (Mallorca): entrada 18,50 € online, horario de los pases, el concierto en el lago Martel, la barca y cómo llegar.'
 date: 2026-11-23T00:30:00.000Z
 lugar: 'Cuevas del Drach'
 lat: 39.5355

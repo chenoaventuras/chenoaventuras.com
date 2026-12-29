@@ -1,7 +1,7 @@
 ---
 title: 'Bioparc Valencia: precio de las entradas, horario, animales y cómo llegar'
 seoTitle: 'Bioparc Valencia: precio, descuentos, horario y cómo llegar'
-seoDescription: 'Bioparc Valencia: precio de las entradas (desde 29,50 €, niños desde 23,50 €), descuentos online y de tarde, horario, la selva ecuatorial y Madagascar, parking (7 €) y cómo llegar en metro.'
+seoDescription: 'Bioparc Valencia: entradas desde 29,50 € (niños desde 23,50 €), descuentos online y de tarde, horario, parking a 7 € y cómo llegar en metro.'
 date: 2026-11-23T20:00:00.000Z
 updated: 2026-12-28
 lugar: 'Bioparc Valencia'

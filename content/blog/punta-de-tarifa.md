@@ -1,7 +1,7 @@
 ---
 title: 'Punta de Tarifa: el punto más al sur de la Europa continental'
 seoTitle: 'Punta de Tarifa: el extremo sur de Europa entre dos mares'
-seoDescription: 'Punta de Tarifa (Punta Marroquí): dónde está, cómo llegar andando desde el puerto en unos 10 minutos, si se puede entrar en la Isla de las Palomas y por qué es el punto más al sur de la Europa continental.'
+seoDescription: 'Punta de Tarifa, el punto más al sur de la Europa continental: cómo llegar andando desde el puerto y si se puede entrar en la Isla de las Palomas.'
 date: 2026-10-10T09:00:00.000Z
 updated: 2026-12-28
 lugar: 'Punta de Tarifa'

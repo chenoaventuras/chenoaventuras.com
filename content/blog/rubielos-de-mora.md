@@ -1,7 +1,7 @@
 ---
 title: 'Rubielos de Mora: el pueblo de piedra de Gúdar-Javalambre'
 seoTitle: 'Qué ver en Rubielos de Mora: portales, retablo gótico y museos'
-seoDescription: 'Qué ver en Rubielos de Mora (Teruel), uno de los pueblos más bonitos de España: los portales de la muralla, el ayuntamiento renacentista con su lonja, el retablo gótico de la excolegiata, el Museo Salvador Victoria y planes cerca, como la nieve de Valdelinares.'
+seoDescription: 'Qué ver en Rubielos de Mora (Teruel): los portales de la muralla, la lonja, el retablo gótico y el Museo Salvador Victoria. Y la nieve, cerca.'
 date: 2026-11-18T16:00:00.000Z
 lugar: 'Rubielos de Mora'
 provincia: 'Teruel'

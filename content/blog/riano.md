@@ -1,7 +1,7 @@
 ---
 title: 'Riaño: los «fiordos leoneses» y los pueblos que se tragó el embalse'
 seoTitle: 'Qué ver en Riaño: fiordos leoneses y miradores'
-seoDescription: 'Qué ver en Riaño (León), los «fiordos leoneses»: el embalse entre picos de la Montaña de Riaño, los miradores de Las Hazas y Valcayo, las iglesias trasladadas piedra a piedra y la historia de los 9 pueblos inundados en 1987.'
+seoDescription: 'Qué ver en Riaño (León), los «fiordos leoneses»: los miradores de Las Hazas y Valcayo, el embalse y la historia de los 9 pueblos inundados en 1987.'
 date: 2026-11-19T11:00:00.000Z
 updated: 2026-12-15
 lugar: 'Riaño'

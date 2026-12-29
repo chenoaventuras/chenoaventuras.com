@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Los Molinos: el pueblo serrano de los molinos y las villas de veraneo'
 seoTitle: 'Qué ver en Los Molinos (Madrid): pueblo de la Sierra de Guadarrama'
-seoDescription: 'Qué ver en Los Molinos (Sierra de Guadarrama, Madrid): la iglesia de la Purísima Concepción, la ermita de San José, la Casa-Museo Julio Escobar, sus molinos y villas de veraneo.'
+seoDescription: 'Qué ver en Los Molinos (Sierra de Guadarrama, Madrid): la iglesia, la ermita de San José, la Casa-Museo Julio Escobar y las villas de veraneo.'
 date: 2026-11-23T19:00:00.000Z
 lugar: 'Los Molinos'
 lat: 40.7153

@@ -1,7 +1,7 @@
 ---
 title: 'Numancia (Soria): cómo visitar el yacimiento, horario y precio'
 seoTitle: 'Numancia: horario, precio y cómo visitar el yacimiento'
-seoDescription: 'Visitar Numancia, en Garray (Soria): horario de invierno y verano (cerrado los lunes), entrada a 8 € (6 € reducida), la historia del cerco del 133 a.C. y el Museo Numantino de Soria, a 8 km, por 1 €.'
+seoDescription: 'Numancia, en Garray (Soria): entrada 8 € (6 € reducida), horario, cierra los lunes. La historia del cerco y el Museo Numantino, a 8 km, por 1 €.'
 date: 2026-11-29T21:15:00.000Z
 updated: 2026-12-15
 lugar: 'Yacimiento de Numancia'
