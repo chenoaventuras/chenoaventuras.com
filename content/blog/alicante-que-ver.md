@@ -90,6 +90,8 @@ Una **fortaleza sobre un monte** con vistas a todo el mar, un paseo con suelo on
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-santa-barbara-alicante.html">castillo de Santa Bárbara</a>, <a href="/blog/terra-natura-benidorm.html">Terra Natura, el parque de animales de Benidorm</a> y <a href="/blog/aqualandia-benidorm.html">Aqualandia, el parque acuático de Benidorm</a>.</p>
 
+<p>🤿 ¿Te apetece mirar debajo del agua? A un paso en barco tienes el <a href="/blog/snorkel-en-tabarca.html">snorkel en Tabarca</a>, gratis y sin permiso.</p>
+
 <!--faq-->
 
 <p>A finales de junio, Alicante vive las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan</a>, con mascletà y cremà.</p>

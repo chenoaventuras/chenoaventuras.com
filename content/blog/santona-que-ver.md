@@ -79,6 +79,8 @@ Todo el mundo conoce **Santoña** por dos cosas: las **anchoas** y el **Faro del
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Guarda las anchoas en frío</b>: son semiconserva. Lleva nevera si hace calor.</li><li><b>Prismáticos en invierno</b>: para las marismas. Hay observatorios junto al agua.</li><li><b>Ojo con el baño en Berria</b>: mira la bandera, que las olas engañan.</li><li><b>No bajes al faro</b>: aunque veas a alguien hacerlo. Lo que cae es la roca de arriba.</li></ul></div>
 
+<p>⛴️ Para un paseo por la bahía: <a href="/blog/faro-del-caballo-en-barco.html">barco al Faro del Caballo</a>, con precio y horarios.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

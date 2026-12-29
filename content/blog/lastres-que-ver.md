@@ -97,6 +97,8 @@ Te cuento qué ver, de qué es famoso y cómo organizar la visita 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/cangas-de-onis-que-ver.html">qué ver en Cangas de Onís</a>, <a href="/blog/la-cuevona-cuevas-del-agua.html">La Cuevona</a> y <a href="/blog/mirador-del-fitu.html">Mirador del Fitu</a>.</p>
 
+<p>🛶 Plan estrella de la zona: <a href="/blog/descenso-del-sella-en-canoa.html">bajar el Sella en canoa</a>, sin experiencia y con la vuelta incluida.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -105,6 +105,8 @@ Te cuento qué ver, su historia y qué hacer alrededor 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/la-cuevona-cuevas-del-agua.html">La Cuevona</a>, <a href="/blog/riano.html">Riaño</a> y <a href="/blog/lastres-que-ver.html">qué ver en Lastres</a>.</p>
 
+<p>🛶 Plan estrella de la zona: <a href="/blog/descenso-del-sella-en-canoa.html">bajar el Sella en canoa</a>, sin experiencia y con la vuelta incluida.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/laboral-ciudad-de-la-cultura.html">Laboral Ciudad de la Cultura en Gijón</a> y <a href="/blog/lagos-de-covadonga.html">Lagos de Covadonga</a>.</div>

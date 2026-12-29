@@ -83,6 +83,7 @@ Te cuento cómo llegar, dónde meterte al agua y qué ver en la isla 👇
 
 <div class="guide__head"><span class="eyebrow">Snorkel</span><h2>Snorkel en Tabarca: dónde y cómo</h2><p>Lo mejor de la isla está debajo del agua, y no hace falta barco ni permiso.</p></div>
 <p>Las aguas de Tabarca llevan protegidas desde 1986 y se nota: <strong>praderas de posidonia</strong>, rocas llenas de recovecos y peces que se acercan casi a la orilla. Según <strong>Alicante Turismo</strong>, el snorkel se puede hacer <strong>libremente en las aguas interiores sin pedir ningún permiso</strong>; basta con unas gafas y un tubo.</p>
+<p>👉 Precios, alquiler de equipo, rutas con guía y buceo con botella: <a href="/blog/snorkel-en-tabarca.html"><strong>snorkel y buceo en Tabarca</strong></a>.</p>
 <div class="guide__head"><span class="eyebrow">Las rutas oficiales</span><h2>Las 8 rutas de snorkel de Tabarca</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>1. La Muralla</h3><p>Bajo las murallas del pueblo, a un paso del puerto. La más cómoda para empezar.</p></div>

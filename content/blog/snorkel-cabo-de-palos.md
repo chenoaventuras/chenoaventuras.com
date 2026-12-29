@@ -124,6 +124,8 @@ Cabo de Palos es de esos sitios que demuestran que no hace falta cruzar medio mu
 
 Si te pica la curiosidad por lo que puedes encontrarte bajo el agua, tengo posts sobre la [medusa huevo frito](/blog/medusa-huevo-frito.html), los [ctenóforos](/blog/ctenoforo-arcoiris-marino.html) (ese «arcoíris marino» que no es medusa) y, por desgracia, también sobre la [basura que aparece en el mar](/blog/basura-mar-cabo-de-palos.html) de Cabo de Palos.
 
+<p>🤿 ¿Te apetece mirar debajo del agua? A un paso en barco tienes el <a href="/blog/snorkel-en-tabarca.html">snorkel en Tabarca</a>, gratis y sin permiso.</p>
+
 <!--faq-->
 
 Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para más vídeos de snorkel y buceo por la costa española, y échale un vistazo al resto del blog si estás planeando tu próxima escapada al Mediterráneo.

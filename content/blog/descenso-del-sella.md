@@ -82,6 +82,7 @@ Te cuento cuándo es, qué recorrido hace y cómo hacerlo como actividad 👇
 <!--enr-->
 <div class="guide__head"><span class="eyebrow">Hazlo tú</span><h2>Cómo bajar el Sella en canoa (sin ser deportista)</h2></div>
 <p>Fuera del día de la carrera, el Sella se convierte en el río más famoso de España para bajar en canoa por libre. Lo ofrecen decenas de empresas en <strong>Arriondas</strong>, en temporada de primavera a otoño. Funciona así: te dan la canoa (individual, doble o triple), el remo y el chaleco, una explicación de unos minutos, y bajas a tu ritmo. Al final, un autobús te devuelve al punto de salida.</p>
+<p>👉 Lo tienes con todo detalle (precios, paradas, niños, perros y qué llevar) en <a href="/blog/descenso-del-sella-en-canoa.html"><strong>bajar el Sella en canoa</strong></a>.</p>
 <ul>
 <li><strong>Ruta corta, 7 km</strong> (Arriondas – Toraño): 1-2 horas. Ideal con niños o si es tu primera vez.</li>
 <li><strong>Ruta media, 12 km</strong> (hasta Llordón): 2,5-3 horas. La más elegida.</li>

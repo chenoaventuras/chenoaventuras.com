@@ -94,6 +94,8 @@ Te cuento qué ver, qué playas y bufones no perderte y cómo organizarlo 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Llanes en un día</h2><ul><li><b>Mañana</b>: Casco antiguo, basílica y puerto.</li><li><b>Mediodía</b>: Comida de pescado y marisco.</li><li><b>Tarde</b>: Paseo de San Pedro, playas y bufones.</li><li><b>Combínalo</b>: con Gulpiyuri y Ribadesella.</li></ul></div>
 
+<p>🛶 Plan estrella de la zona: <a href="/blog/descenso-del-sella-en-canoa.html">bajar el Sella en canoa</a>, sin experiencia y con la vuelta incluida.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

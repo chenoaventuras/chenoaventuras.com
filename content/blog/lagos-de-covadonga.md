@@ -107,6 +107,8 @@ Te cuento cómo llegar (hay restricciones de tráfico en temporada alta), qué v
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/riano.html">Riaño</a>, <a href="/blog/la-cuevona-cuevas-del-agua.html">La Cuevona</a> y <a href="/blog/colombres-que-ver.html">qué ver en Colombres</a>.</p>
 
+<p>🛶 Plan estrella de la zona: <a href="/blog/descenso-del-sella-en-canoa.html">bajar el Sella en canoa</a>, sin experiencia y con la vuelta incluida.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
