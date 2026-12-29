@@ -96,7 +96,7 @@ Aquí tienes las **fechas del Carnaval 2027** en 50 sitios de España, con busca
 </ol>
 
 <p>Si te pilla más cerca el centro o el norte, mira los <a href="/blog/carnavales-castilla-y-leon-2027.html"><strong>carnavales de Castilla y León</strong></a>: La Bañeza, Toro, Cebreros y los cucurrumachos de Navalosa.</p>
-<p>Y si ya sabes la zona, aquí van con más detalle: <a href="/blog/carnavales-andalucia-2027.html"><strong>carnavales de Andalucía</strong></a>, <a href="/blog/carnavales-extremadura-2027.html"><strong>carnavales de Extremadura</strong></a> y <a href="/blog/carnavales-canarias-2027.html"><strong>carnavales de Canarias</strong></a>, isla por isla.</p>
+<p>Y si ya sabes la zona, aquí van con más detalle: <a href="/blog/carnavales-cataluna-2027.html"><strong>carnavales de Cataluña</strong></a>, <a href="/blog/carnavales-andalucia-2027.html"><strong>carnavales de Andalucía</strong></a>, <a href="/blog/carnavales-extremadura-2027.html"><strong>carnavales de Extremadura</strong></a> y <a href="/blog/carnavales-canarias-2027.html"><strong>carnavales de Canarias</strong></a>, isla por isla.</p>
 
 <p>Cerca de Barcelona, el <a href="/blog/carnaval-de-sitges-2027.html">Carnaval de Sitges 2027</a> (4-10 de febrero) llena el paseo marítimo de comparsas con trajes de plumas.</p>
 

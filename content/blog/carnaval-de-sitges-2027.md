@@ -1,7 +1,8 @@
 ---
 title: 'Carnaval de Sitges 2027: fechas, rúas y cómo ir desde Barcelona'
 seoTitle: 'Carnaval de Sitges 2027: fechas, rúas y consejos'
-seoDescription: 'Carnaval de Sitges 2027: del 4 al 10 de febrero. Rúa de la Disbauxa, Rúa de l’Extermini y el entierro de Carnestoltes. Programa habitual, historia y consejos para ir desde Barcelona.'
+seoDescription: 'Carnaval de Sitges 2027, del 4 al 10 de febrero: qué días son la Rúa de la Disbauxa y la de l’Extermini, a qué hora suelen salir y cómo ir desde Barcelona.'
+updated: 2026-12-29
 date: 2026-12-28T18:00:00.000Z
 lugar: 'Sitges'
 provincia: 'Barcelona'
@@ -17,9 +18,9 @@ eventoInfo:
   cp: '08870'
   region: 'Cataluña'
   organizador: 'Ayuntamiento de Sitges'
-  web: 'http://www.sitges.cat/carnaval/'
+  web: 'https://www.visitsitges.com/en/agenda/carnaval-de-sitges-2027/'
   precioMin: 0
-excerpt: 'El Carnaval de Sitges 2027 iría del jueves 4 al miércoles 10 de febrero: la Rúa de la Disbauxa, la Rúa de l’Extermini y el entierro de Carnestoltes. Programa habitual y consejos.'
+excerpt: 'El Carnaval de Sitges 2027 es del jueves 4 al miércoles 10 de febrero: la Rúa de la Disbauxa, la Rúa de l’Extermini y el entierro de Carnestoltes. Programa habitual y consejos.'
 cover: /assets/img/blog/carnaval-de-sitges-2027/portada.webp
 tags:
   - Actividades
@@ -38,7 +39,7 @@ actividades:
 faqTitulo: "Dudas sobre el Carnaval de Sitges"
 faq:
   - q: "¿Cuándo es el Carnaval de Sitges 2027?"
-    a: "El Miércoles de Ceniza de 2027 es el 10 de febrero, así que el Carnaval sería del Dijous Gras (jueves 4 de febrero) al miércoles 10. El programa oficial aún no está publicado."
+    a: "Del jueves 4 al miércoles 10 de febrero de 2027, fechas confirmadas por Turismo de Sitges. Las horas de las rúas aún no se han publicado."
   - q: "¿Cuál es la rúa más importante?"
     a: "La Rúa de l’Extermini, la noche del martes de Carnaval, es el acto más emblemático y el que reúne a más visitantes. La Rúa de la Disbauxa, la noche del domingo, tiene unas 50 carrozas."
   - q: "¿Qué es el Dijous Gras?"
@@ -50,9 +51,9 @@ faq:
 ---
 El <strong>Carnaval de Sitges</strong> es uno de los más vistosos de Cataluña: carrozas, comparsas y bailarines recorren el <strong>Passeig de la Ribera</strong>, frente al mar, con mucho brillo y plumas. Tiene más de cien años de historia y su lema lo resume: <em>«Per Carnaval tot s'hi val!»</em>.
 
-En <strong>2027</strong> el Miércoles de Ceniza es el <strong>10 de febrero</strong>, por lo que las fiestas irían del <strong>jueves 4 al miércoles 10 de febrero</strong>. Te cuento cómo organizarte 👇
+En <strong>2027</strong> es <strong>del jueves 4 al miércoles 10 de febrero</strong>, y viene con edición especial: el <strong>Casino Prado cumple 150 años</strong> y organiza a la vez al Carnestoltes y a la Reina. Te cuento cómo organizarte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Carnaval de Sitges 2027</strong> sería del <strong>4 al 10 de febrero</strong>. Las dos citas grandes son la <strong>Rúa de la Disbauxa</strong> (noche del domingo 7) y la <strong>Rúa de l’Extermini</strong> (noche del martes 9). <em>Es un cálculo con el programa habitual: el oficial de 2027 aún no está publicado.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Carnaval de Sitges 2027</strong> es <strong>del 4 al 10 de febrero</strong>. Las dos citas grandes son la <strong>Rúa de la Disbauxa</strong> (noche del domingo 7) y la <strong>Rúa de l’Extermini</strong> (noche del martes 9). Las fechas son oficiales; faltan las horas. En 2026 fueron a las 19:30 y a las 21:00.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Carrozas y comparsas</span></div><div><b>🌊</b><span>Passeig de la Ribera</span></div><div><b>👑</b><span>Rey Carnestoltes</span></div><div><b>🚆</b><span>Tren desde Barcelona</span></div><div><b>🆓</b><span>Rúas en la calle</span></div></div>
@@ -91,6 +92,8 @@ En <strong>2027</strong> el Miércoles de Ceniza es el <strong>10 de febrero</st
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-cataluna-2027.html">carnavales de Cataluña</a> en 2027.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de la Wikipedia en catalán (consultada el 27 de diciembre de 2026). Las fechas de 2027 son un cálculo a partir del Miércoles de Ceniza (10 de febrero); el programa oficial no está publicado. Fotos de Wikimedia Commons: Pitxiquin (<a href="https://commons.wikimedia.org/wiki/File:Rua_de_l%27extermini_2025.jpg" target="_blank" rel="noopener">1</a>, <a href="https://commons.wikimedia.org/wiki/File:Rua_de_l%27extermini_2022_20.jpg" target="_blank" rel="noopener">2</a>, <a href="https://commons.wikimedia.org/wiki/File:Rua_de_l%27extermini_2022_12.jpg" target="_blank" rel="noopener">3</a>, <a href="https://commons.wikimedia.org/wiki/File:Carnaval_a_l%27ajuntament_de_Sitges.jpg" target="_blank" rel="noopener">4</a>, <a href="https://commons.wikimedia.org/wiki/File:Passeig_de_la_Ribera_durant_la_rua_de_l%27extermini_2022.jpg" target="_blank" rel="noopener">5</a>), todas CC BY-SA 4.0.</p>
+<p class="guide__note">Datos de la Wikipedia en catalán (consultada el 27 de diciembre de 2026). Las fechas de 2027 son de <a href="https://www.visitsitges.com/en/agenda/carnaval-de-sitges-2027/" target="_blank" rel="noopener">Turismo de Sitges</a> (29 de diciembre de 2026); el viernes y el sábado, según el programa habitual. Fotos de Wikimedia Commons: Pitxiquin (<a href="https://commons.wikimedia.org/wiki/File:Rua_de_l%27extermini_2025.jpg" target="_blank" rel="noopener">1</a>, <a href="https://commons.wikimedia.org/wiki/File:Rua_de_l%27extermini_2022_20.jpg" target="_blank" rel="noopener">2</a>, <a href="https://commons.wikimedia.org/wiki/File:Rua_de_l%27extermini_2022_12.jpg" target="_blank" rel="noopener">3</a>, <a href="https://commons.wikimedia.org/wiki/File:Carnaval_a_l%27ajuntament_de_Sitges.jpg" target="_blank" rel="noopener">4</a>, <a href="https://commons.wikimedia.org/wiki/File:Passeig_de_la_Ribera_durant_la_rua_de_l%27extermini_2022.jpg" target="_blank" rel="noopener">5</a>), todas CC BY-SA 4.0.</p>

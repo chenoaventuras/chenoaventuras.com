@@ -135,6 +135,8 @@ Te cuento qué ver, la entrada conjunta para los monumentos romanos, la tradici�
 
 <p>🏖️ Para el día de playa, a 15 minutos: <a href="/blog/salou-que-ver.html">qué ver en Salou</a> y sus mejores calas.</p>
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-cataluna-2027.html">carnavales de Cataluña</a> en 2027.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>, <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a> y <a href="/blog/catedral-de-tarragona.html">la catedral de Tarragona</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

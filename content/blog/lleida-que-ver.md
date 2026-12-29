@@ -85,6 +85,8 @@ Una **catedral gótica sobre un cerro**, un castillo donde nació la Corona de A
 
 <p>⛪ <strong>En el Pirineo de Lleida:</strong> las iglesias románicas de la <a href="/blog/vall-de-boi-romanico.html">Vall de Boí</a>, Patrimonio Mundial.</p>
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-cataluna-2027.html">carnavales de Cataluña</a> en 2027.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/aplec-del-caragol-lleida-2027.html">Aplec del Caragol 2027</a> y <a href="/blog/seu-vella-lleida.html">Seu Vella de Lleida</a>.</p>
 
 <!--faq-->

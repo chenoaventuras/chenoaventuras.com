@@ -97,6 +97,8 @@ Te cuento qué ver, cuánto cuestan los museos y cómo montarte el día 👇
 
 Más escapadas cerca: [Tarragona](/blog/tarragona-que-ver.html), [Montserrat](/blog/montserrat.html), [Cardona y su montaña de sal](/blog/cardona-montana-de-sal.html) y, para la ciudad, [qué ver en Barcelona](/blog/barcelona-que-ver.html).
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-cataluna-2027.html">carnavales de Cataluña</a> en 2027.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>.</p>
 
 <!--faq-->
