@@ -1,6 +1,6 @@
 ---
 title: 'Qué ver en San Sebastián de La Gomera: Torre del Conde, Pozo de la Aguada y calle Real'
-seoTitle: 'Qué ver en San Sebastián de La Gomera: Colón, torre y casco histórico'
+seoTitle: 'Qué ver en San Sebastián de La Gomera en medio día'
 seoDescription: 'San Sebastián de La Gomera en medio día: Casa de Colón (de lunes a viernes, de 8:00 a 15:00), calle Real y Asunción. Qué está cerrado y ferry desde Tenerife.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'San Sebastián de La Gomera'

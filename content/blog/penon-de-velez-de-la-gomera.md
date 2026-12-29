@@ -1,6 +1,6 @@
 ---
 title: 'Peñón de Vélez de la Gomera: la frontera más corta del mundo'
-seoTitle: 'Peñón de Vélez de la Gomera: por qué es español y si se puede visitar'
+seoTitle: 'Peñón de Vélez de la Gomera: frontera, fotos y si se visita'
 seoDescription: 'El Peñón de Vélez de la Gomera es territorio español junto a Marruecos, con una frontera de unos 85 m. Por qué es de España, quién vive allí y si se puede visitar.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Peñón de Vélez de la Gomera'

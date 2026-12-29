@@ -1,6 +1,6 @@
 ---
 title: 'Museo del Prado: precio, horario, cuándo es gratis y qué ver'
-seoTitle: 'Museo del Prado: entradas, horario gratis y obras imprescindibles'
+seoTitle: 'Museo del Prado: entradas, precio y horario gratis'
 seoDescription: 'Museo del Prado: precio de la entrada (15 €, reducida 7,50 €), quién entra gratis, horario gratuito de las dos últimas horas, puertas de acceso, cómo llegar y las obras que no te puedes perder.'
 date: 2026-11-23T21:00:00.000Z
 lugar: 'Museo del Prado'

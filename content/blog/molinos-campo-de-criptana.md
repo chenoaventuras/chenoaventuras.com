@@ -1,6 +1,6 @@
 ---
 title: 'Qué ver en Campo de Criptana: los molinos de Don Quijote, el Albaicín y la sierra'
-seoTitle: 'Qué ver en Campo de Criptana: molinos, Albaicín y horarios'
+seoTitle: 'Molinos de Campo de Criptana: horario, visita y molienda'
 seoDescription: 'Molinos de Campo de Criptana: cuáles se visitan, horario y la molienda tradicional del primer domingo de mes (4 €). El Albaicín y cómo ir desde Madrid.'
 date: 2026-10-20T10:00:00.000Z
 updated: 2026-12-29

@@ -1,6 +1,6 @@
 ---
 title: 'Casa Museo del Ratón Pérez: el ratón tiene casa en Madrid'
-seoTitle: 'Casita Museo del Ratón Pérez (Madrid): dónde está y su historia'
+seoTitle: 'Casa del Ratón Pérez en Madrid: precio, horario y entradas'
 seoDescription: 'Casa del Ratón Pérez en Madrid: entrada 8 €, abierta todos los días en la calle del Arenal, 8. Horario, cómo comprar la entrada y qué se ve en 45 minutos.'
 date: 2026-10-10T09:00:00.000Z
 updated: 2026-12-29

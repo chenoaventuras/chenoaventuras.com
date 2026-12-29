@@ -1,6 +1,6 @@
 ---
 title: 'Qué ver en el Valle de Arán: cascadas, pueblos de piedra y montaña'
-seoTitle: 'Qué ver en el Valle de Arán: Saut deth Pish, Artiga de Lin y más'
+seoTitle: 'Qué ver en el Valle de Arán: cascadas, pueblos y nieve'
 seoDescription: 'Qué ver en el Valle de Arán: Saut deth Pish, Artiga de Lin, Vielha, Salardú y Montgarri. Qué hacer en verano y en invierno, y cómo llegar.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Valle de Arán'

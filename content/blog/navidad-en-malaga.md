@@ -71,7 +71,7 @@ Te cuento los horarios de cada espectáculo y cómo verlo sin agobios 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-malaga/calle.webp" alt="Luces de Navidad en una calle del centro de Málaga" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El resto del centro</h3><p>Hay <strong>19 calles y plazas</strong> con decoración nueva este año. Pasea por el centro histórico, la calle Granada y el entorno de la Alcazaba.</p></div></li>
 </ol>
 
-<div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario del alumbrado</h2></div>
+<div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario de las luces de calle Larios 2026</h2></div>
 <ul class="guide__prices"><li><span>Domingo a miércoles</span><b>18:30-24:00</b></li><li><span>Jueves, viernes, sábados y vísperas</span><b>18:30-2:00</b></li><li><span>24 y 31 de diciembre</span><b>Hasta las 6:00</b></li></ul>
 <div class="guide__legend"><h3>👀 Para verlo sin agobios</h3><p>El día del encendido y los sábados la calle Larios se llena hasta arriba. Si puedes, ve <strong>entre semana</strong> al pase de las <strong>22:00</strong>. Y llega con tiempo al videomapping: 10 minutos antes ya no hay buen sitio.</p></div>
 

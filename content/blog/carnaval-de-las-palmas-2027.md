@@ -1,6 +1,6 @@
 ---
 title: 'Carnaval de Las Palmas de Gran Canaria 2027: fechas, galas y qué ver'
-seoTitle: 'Carnaval de Las Palmas 2027: fechas, galas y Entierro de la Sardina'
+seoTitle: 'Carnaval de Las Palmas 2027: fechas, galas y programa'
 seoDescription: 'Carnaval de Las Palmas de Gran Canaria 2027, «La música»: del 22 de enero al 28 de febrero. Gala de la Reina el 8 de febrero, Martes de Carnaval el 9 y Entierro de la Sardina el 28. Qué ver y cómo llegar.'
 date: 2026-12-18T09:00:00.000Z
 updated: 2026-12-28

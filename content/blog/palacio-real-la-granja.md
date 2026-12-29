@@ -1,6 +1,6 @@
 ---
 title: 'Palacio Real de La Granja: precio, horario, jardines y fuentes'
-seoTitle: 'Palacio de La Granja: precio, horario, fuentes y cuándo es gratis'
+seoTitle: 'Palacio de La Granja: precio, horario y cuándo es gratis'
 seoDescription: 'Palacio Real de La Granja de San Ildefonso (Segovia): precio (12 € en 2027), horario, entrada gratis miércoles y domingos por la tarde, jardines gratis, las fuentes monumentales y cómo llegar.'
 date: 2026-11-23T11:00:00.000Z
 lugar: 'Palacio Real de La Granja'

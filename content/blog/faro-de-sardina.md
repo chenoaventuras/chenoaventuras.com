@@ -1,6 +1,6 @@
 ---
 title: 'Faro de Sardina (Gáldar): atardecer, historia y cómo llegar al faro rojo y blanco'
-seoTitle: 'Faro de Sardina (Gáldar): cómo llegar, aparcar y ver el atardecer'
+seoTitle: 'Faro de Sardina: cómo llegar, aparcar y ver el atardecer'
 seoDescription: 'Cómo llegar al Faro de Sardina o de Punta Sardina (Gáldar, Gran Canaria), dónde aparcar, mejor hora para el atardecer y qué ver en Sardina del Norte.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Faro de Sardina'

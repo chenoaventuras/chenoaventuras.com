@@ -1,6 +1,6 @@
 ---
 title: 'Laboral Ciudad de la Cultura en Gijón: la antigua Universidad Laboral, su torre y cómo visitarla'
-seoTitle: 'Universidad Laboral de Gijón: horarios, precios y subir a la torre'
+seoTitle: 'Laboral de Gijón: horarios, precio y subida a la torre'
 seoDescription: 'Universidad Laboral de Gijón: horarios y precios (visita guiada desde 6 €), cómo subir a la torre de 117 m, su historia y cómo llegar.'
 date: 2026-10-24T10:00:00.000Z
 updated: 2026-12-29

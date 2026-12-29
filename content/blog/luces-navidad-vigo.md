@@ -79,6 +79,14 @@ Te cuento la fecha del encendido, los horarios, qué ver y cómo organizarte �
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/luces-navidad-vigo/arcos.webp" alt="Arcos de luces con notas musicales en una calle de Vigo" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Cíes Market y mercadillos</h3><p class="gcard__meta"><span class="gcard__price">Entrada libre</span><span class="gcard__age">14 nov – 10 ene</span></p><p>El mercadillo navideño grande, el <strong>Cíes Market</strong>, deja la Alameda y se monta en la <strong>plaza de Vialia</strong>. También hay mercadillos en <strong>O Calvario</strong> y en la Alameda de Bouzas.</p></div></li>
 </ol>
 
+<div class="guide__head"><span class="eyebrow">Noria</span><h2>Noria de Vigo 2026: dónde está, horario, precio y cómo llegar</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Dónde está</span><b>aparcamiento exterior de Vialia</b></li>
+<li><span>Precio</span><b>6 € (4,20 € reducida)</b></li>
+<li><span>Laborables</span><b>17:00 a 22:30</b></li>
+<li><span>Fines de semana y festivos</span><b>desde las 11:00</b></li>
+</ul><p><strong>Cómo llegar a la noria:</strong> en tren es lo más fácil, porque Vialia es la propia estación de Vigo-Urzáiz. En autobús urbano, baja en la zona de Vialia o Urzáiz. En coche tienes el aparcamiento del centro comercial. Desde Porta do Sol son unos 10-15 minutos andando.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Vialia%20Vigo" target="_blank" rel="noopener">📍 Cómo llegar a la noria</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Con niños</span><h2>Pistas de hielo, trenes y más</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Pista de hielo y karting:</strong> en <strong>Samil</strong>, junto a la playa. Precios y fechas de 2026 por confirmar.</li><li><strong>Trenes navideños:</strong> tres trenes turísticos, dos por el centro y uno por la zona de Traviesas, además del <strong>Nadal Bus</strong>, un autobús de dos pisos que recorre las luces en unos 40 minutos.</li><li><strong>Atracciones en el centro y en Vialia:</strong> el tren de Papá Noel, tiovivos y castillos hinchables.</li><li><strong>Circo de Navidad:</strong> en Coia.</li><li><strong>Belén Monumental:</strong> exposición en la Casa das Artes.</li></ul>
 

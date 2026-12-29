@@ -1,6 +1,6 @@
 ---
 title: 'Timanfaya: las Montañas del Fuego donde la tierra quema'
-seoTitle: 'Parque Nacional de Timanfaya: entradas, Ruta de los Volcanes y El Golfo'
+seoTitle: 'Timanfaya: entradas, horario y Ruta de los Volcanes'
 seoDescription: 'Qué incluye la entrada a Timanfaya: autobús por la Ruta de los Volcanes y géiseres del Islote de Hilario. Cómo evitar la cola, El Golfo y Los Hervideros.'
 date: 2026-10-11T10:40:00.000Z
 lugar: 'Timanfaya'

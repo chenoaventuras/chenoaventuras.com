@@ -1,6 +1,6 @@
 ---
 title: 'Catedral de Burgos: precio, horario, cuándo es gratis y qué ver'
-seoTitle: 'Catedral de Burgos: entradas, horario, gratis los martes y qué ver'
+seoTitle: 'Catedral de Burgos: entradas, horario y martes gratis'
 seoDescription: 'Catedral de Burgos: precio de la entrada (11 €, reducidas desde 3 €), entrada gratis los martes de 9:30 a 11:25, horario de invierno y verano, visita nocturna Stella y lo que no te puedes perder: cimborrio, Escalera Dorada, Papamoscas y la tumba del Cid.'
 date: 2026-11-24T09:00:00.000Z
 lugar: 'Catedral de Burgos'

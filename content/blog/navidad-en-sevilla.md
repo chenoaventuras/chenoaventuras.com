@@ -60,7 +60,7 @@ relacionados:
   - navidad-en-huelva
   - navidad-en-cadiz
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 Más de **9 millones de luces LED** en 316 calles, un espectáculo de luz sobre el Ayuntamiento y un belén de figuras de hasta **9 metros** junto al Palacio de San Telmo. **Sevilla** enciende la Navidad el **27 de noviembre**.
 
@@ -68,7 +68,17 @@ Te cuento las fechas oficiales de 2026, los horarios y qué no perderte 👇
 
 <div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 16:00</strong>.</div>
 
-<div class="article__callout">🎆 <strong>Horario del mapping de Sevilla (plaza de San Francisco):</strong> pases a las <strong>18:30, 19:15, 20:00, 20:40, 21:30 y 22:15</strong>, todos los días. Duran unos 15 minutos y son gratis. Anunciado hasta el 5 de enero, aunque el plan de movilidad municipal lo recoge hasta el 3: si vas el 4 o el 5, confírmalo.</div>
+<div class="article__callout">🎆 <strong>Horario del mapping de Sevilla (plaza de San Francisco):</strong> pases a las <strong>18:30, 19:15, 20:00, 20:40, 21:30 y 22:15</strong>, todos los días hasta el 5 de enero. Duran unos 15 minutos y son gratis.</div>
+
+<div class="guide__head"><span class="eyebrow">Mapping 2026</span><h2>Mapping de Sevilla 2026: horario de los pases</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>1.er pase</span><b>18:30</b></li>
+<li><span>2.º pase</span><b>19:15</b></li>
+<li><span>3.er pase</span><b>20:00</b></li>
+<li><span>4.º pase</span><b>20:40</b></li>
+<li><span>5.º pase</span><b>21:30</b></li>
+<li><span>6.º pase</span><b>22:15</b></li>
+</ul><p><strong>Dónde:</strong> en la fachada del Ayuntamiento que da a la plaza de San Francisco. <strong>Hasta cuándo:</strong> el Ayuntamiento lo anunció hasta el 5 de enero, pero su plan de movilidad lo recoge hasta el 3; si vas el 4 o el 5, confírmalo. Tampoco se ha detallado si hay pases el 31 de diciembre. <strong>El menos lleno:</strong> el último, entre semana.</p></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Luces desde el 27 nov</span></div><div><b>🎆</b><span>Mapping en San Francisco</span></div><div><b>⭐</b><span>Belén gigante</span></div><div><b>🎄</b><span>Feria del Belén</span></div><div><b>⛸️</b><span>Pista de hielo</span></div></div>

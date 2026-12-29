@@ -1,6 +1,6 @@
 ---
 title: 'Playa de las Catedrales: reserva, mareas y cómo visitarla'
-seoTitle: 'Playa de las Catedrales (Ribadeo): reserva, mareas y cómo llegar'
+seoTitle: 'Playa de las Catedrales: reserva, mareas y cómo llegar'
 seoDescription: 'Playa de las Catedrales (Ribadeo): cuándo hay que reservar el acceso gratis, cómo mirar la tabla de mareas, cómo llegar, dónde aparcar y qué ver en sus arcos.'
 updated: 2026-12-15
 date: 2026-10-10T08:00:00.000Z

@@ -1,6 +1,6 @@
 ---
 title: 'Cañón del Sil: catamarán, miradores y viñedos imposibles en la Ribeira Sacra'
-seoTitle: 'Cañón del Sil: catamarán, miradores y qué ver en la Ribeira Sacra'
+seoTitle: 'Cañón del Sil: catamarán, miradores y qué ver'
 seoDescription: 'Cañón del Sil: catamarán desde unos 9 €, los mejores miradores, viñedos en terraza y monasterios. A 30-45 minutos de Ourense y Monforte de Lemos.'
 date: 2026-10-10T08:00:00.000Z
 updated: 2026-12-29
