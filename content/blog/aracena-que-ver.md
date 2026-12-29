@@ -77,7 +77,7 @@ Te cuento qué ver, qué comprar y cómo organizarlo 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Aracena en un día</h2><ul><li><b>Mañana</b>: Gruta de las Maravillas, con el turno reservado.</li><li><b>Mediodía</b>: Comida con jamón, secreto o plumas ibéricas.</li><li><b>Tarde</b>: Castillo, iglesia y plaza del Marqués.</li><li><b>Atardecer</b>: Paseo por el casco antiguo.</li><li><b>Si tienes más días</b>: Alájar, Jabugo y Fuenteheridos.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/niebla-que-ver.html">qué ver en Niebla</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/niebla-que-ver.html">qué ver en Niebla</a> y <a href="/blog/huelva-que-ver.html">qué ver en Huelva</a>.</p>
 
 <!--faq-->
 

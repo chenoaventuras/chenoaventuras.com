@@ -94,6 +94,8 @@ Te cuento qué hay, los horarios de cada cosa y cómo combinarlo con la ruta col
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Huelva</h2><ul><li><b>17:00</b>: Belén de Autómatas en la plaza de la Merced.</li><li><b>18:30</b>: Mercadillo de la plaza de las Monjas.</li><li><b>19:00</b>: Primer pase del Techo Mágico en la Gran Vía.</li><li><b>De día</b>: Muelle de las Carabelas y La Rábida, en mi guía de <a href="/blog/lugares-colombinos-huelva.html">Lugares Colombinos</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/huelva-que-ver.html">qué ver en Huelva</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

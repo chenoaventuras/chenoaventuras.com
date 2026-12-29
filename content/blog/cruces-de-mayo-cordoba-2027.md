@@ -20,7 +20,7 @@ eventoInfo:
   web: 'https://www.cordoba.es/'
   precioMin: 0
 excerpt: 'Cinco días de cruces de flores, barra y sevillanas en las plazas de Córdoba. Fechas de 2027, barrios y cómo verlas sin agobios.'
-cover: /assets/img/blog/cordoba-patios-juderia/calleja-flores.webp
+cover: /assets/img/blog/cruces-de-mayo-cordoba-2027/portada.webp
 tags:
   - Actividades
   - Andalucía
@@ -62,6 +62,7 @@ En **2027** son del **28 de abril al 2 de mayo**. Dónde verlas y cómo no agobi
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌹</b><span>Cruces de flores</span></div><div><b>🎶</b><span>Sevillanas</span></div><div><b>🍷</b><span>Barra y tapeo</span></div><div><b>🆓</b><span>Gratis</span></div><div><b>📅</b><span>5 días</span></div></div>
+<figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/cruces-de-mayo-cordoba-2027/plaza.webp" alt="Cruz de claveles rojos con macetas en una plaza de Córdoba durante las Cruces de Mayo" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Una cruz de claveles en una plaza de Córdoba.</figcaption></figure>
 
 <div class="guide__head"><span class="eyebrow">Dónde</span><h2>Las cruces y los barrios que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -79,6 +80,7 @@ En **2027** son del **28 de abril al 2 de mayo**. Dónde verlas y cómo no agobi
 <div class="guide__head"><span class="eyebrow">Horario</span><h2>A qué hora ir de cruces</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Momento</th><th>Qué pasa</th></tr></thead><tbody><tr><td><strong>12:00</strong></td><td>Abren las barras. Lo mejor para ver flores e ir con niños</td></tr><tr><td><strong>16:00-19:00</strong></td><td>Se para la música: descanso para los vecinos</td></tr><tr><td><strong>19:00-22:00</strong></td><td>El mejor rato: luces encendidas y todavía se camina</td></tr><tr><td><strong>Hasta las 2:00</strong></td><td>Fiesta. El centro, a reventar en viernes y sábado</td></tr><tr><td><strong>Domingo</strong></td><td>Acaba pronto: en 2026, a las 16:00</td></tr></tbody></table></div>
 <p>Son las horas de <strong>2026</strong>. Las de 2027 las publicará el Ayuntamiento en primavera.</p>
+<figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/cruces-de-mayo-cordoba-2027/batalla-flores.webp" alt="Carroza de flores en la Batalla de las Flores de Córdoba" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">La Batalla de las Flores, unos días antes.</figcaption></figure>
 
 <div class="guide__head"><span class="eyebrow">El mayo cordobés</span><h2>Qué más hay esos días en Córdoba</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Fecha de 2027</th><th>Fiesta</th></tr></thead><tbody><tr><td>22-25 de abril</td><td>Cata del Vino Montilla-Moriles</td></tr><tr><td>Domingo 25 de abril</td><td>Batalla de las Flores, en el paseo de la Victoria</td></tr><tr><td><strong>28 abr - 2 may</strong></td><td><strong>Cruces de Mayo</strong></td></tr><tr><td>3-16 de mayo</td><td><a href="/blog/festival-patios-cordoba-2027.html">Festival de los Patios</a></td></tr><tr><td>22-29 de mayo</td><td><a href="/blog/feria-de-cordoba-2027.html">Feria de Córdoba</a></td></tr></tbody></table></div>
@@ -100,4 +102,4 @@ En **2027** son del **28 de abril al 2 de mayo**. Dónde verlas y cómo no agobi
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas según el calendario de fiestas populares del Ayuntamiento de Córdoba (acuerdo 1215/26 de la Junta de Gobierno Local), que admite cambios puntuales. Horarios y número de cruces, de 2026. Consultado el 29 de diciembre de 2026. Fotos: archivo de Chenoaventuras.</p>
+<p class="guide__note">Fechas según el calendario de fiestas populares del Ayuntamiento de Córdoba (acuerdo 1215/26 de la Junta de Gobierno Local), que admite cambios puntuales. Horarios y número de cruces, de 2026. Consultado el 29 de diciembre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cruces_de_mayo_2007_(481702023).jpg" target="_blank" rel="noopener">pedronchi from Madrid, España</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Cruces_de_mayo_2007_(481701689).jpg" target="_blank" rel="noopener">pedronchi from Madrid, España</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Batalla_de_las_flores_02.jpg" target="_blank" rel="noopener">Edmundo Sáez</a> (CC BY-SA 4.0).</p>

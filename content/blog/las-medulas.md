@@ -13,6 +13,8 @@ tags:
   - Castilla y León
 wide: true
 faq:
+  - q: "¿Se puede ir a Las Médulas en transporte público?"
+    a: "No del todo. Hay autobús de Ponferrada a Carucedo, pero no hasta Las Médulas. Desde Carucedo quedan unos 4 km, a pie o en taxi."
   - q: "¿Cómo está Las Médulas después del incendio de 2025?"
     a: "El incendio que empezó el 9 de agosto de 2025 en Yeres quemó más de 3.800 hectáreas según la Junta, más de 2.000 de ellas dentro del Bien Patrimonio Mundial, y dañó muchos castaños. El diagnóstico técnico de 2026 concluye que los daños patrimoniales son en buena parte reversibles. El paraje se sigue visitando: consulta el estado de las sendas en el Centro de Recepción antes de ir."
   - q: "¿Desde cuándo es Patrimonio de la Humanidad Las Médulas?"
@@ -104,7 +106,7 @@ Te cuento cómo llegar, qué ruta hacer y desde dónde se ve mejor 👇
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Las Médulas</h2></div>
-<div class="guide__howto"><p>Desde <strong>Ponferrada</strong>, por la N-536 hacia Carucedo y luego el desvío a Las Médulas (unos 30 minutos). Hay aparcamiento a la entrada del pueblo.</p><p>Al <strong>Mirador de Orellán</strong> se llega en coche desde el pueblo de Orellán, y los últimos metros a pie.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Las%20M%C3%A9dulas%2C%20Le%C3%B3n" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p><strong>En coche:</strong> desde <strong>Ponferrada</strong>, por la N-536 hacia Carucedo y luego el desvío a Las Médulas (unos 30 minutos). Hay aparcamiento a la entrada del pueblo.</p><p>Al <strong>Mirador de Orellán</strong> se llega en coche desde el pueblo de Orellán, y los últimos metros a pie.</p><p><strong>Sin coche:</strong> no hay autobús hasta el pueblo de Las Médulas. Lo más cerca que llega es <strong>Carucedo</strong>, con la línea que sale de Ponferrada. Desde allí quedan unos <strong>4 km</strong>, a pie o en taxi. Si vais varios, sale a cuenta el taxi desde Ponferrada: pacta también la vuelta.</p><p><strong>Con excursión:</strong> desde León hay una <a href="https://www.civitatis.com/es/leon/excursion-medulas-ponferrada/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Las Médulas y Ponferrada</a> con el transporte incluido.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Las%20M%C3%A9dulas%2C%20Le%C3%B3n" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>👉 Ya en Galicia, la aldea de las pallozas: <a href="/blog/o-cebreiro.html">O Cebreiro</a>.</p>
 

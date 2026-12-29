@@ -24,6 +24,10 @@ actividades:
     u: "https://www.civitatis.com/es/leon/entrada-casa-botines-audioguia/"
 faqTitulo: "Dudas sobre Valporquero"
 faq:
+  - q: "¿Cómo llegar a las Cuevas de Valporquero sin coche?"
+    a: "En transporte público no se puede: no hay autobús hasta la cueva. Las opciones son un taxi o la excursión desde León, que solo sale en temporada."
+  - q: "¿Cuánto se tarda de León a Valporquero?"
+    a: "Alrededor de una hora en coche. Son unos 46 km por la LE-311 y la LE-315, con curvas al final."
   - q: "¿Cuándo se abrió la Cueva de Valporquero?"
     a: "En julio de 1966."
   - q: "¿Cuánto mide el recorrido?"
@@ -90,7 +94,7 @@ Te cuento los recorridos, los horarios (orientativos) y cómo organizar el día 
 <li><span>Desde <strong>Ponferrada</strong></span><b>unos 137 km</b></li>
 <li><span>Desde <strong>Valladolid</strong></span><b>unos 183 km</b></li>
 <li><span>Desde <strong>Madrid</strong></span><b>unos 383 km</b></li>
-</ul><p>Distancias aproximadas por carretera.</p><p><strong>En coche desde León</strong> (unos 45-50 km, alrededor de una hora): sal por la <strong>LE-311</strong> hasta <strong>Matallana de Torío</strong>, sigue por la <strong>LE-315</strong> hasta <strong>Felmín</strong> y allí toma la carretera local que sube a <strong>Valporquero de Torío</strong> y a la cueva. Hay aparcamiento junto a la entrada.</p><p><strong>En invierno:</strong> es carretera de montaña; si ha nevado o helado, consulta el estado de la carretera y llama a la cueva antes de salir.</p><p><strong>Con excursión:</strong> hay una excursión a la Cueva de Valporquero desde León con traslado, guía y entrada.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cueva de Valporquero" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+</ul><p>Distancias aproximadas por carretera.</p><p><strong>En coche desde León</strong> (unos 45-50 km, alrededor de una hora): sal por la <strong>LE-311</strong> hasta <strong>Matallana de Torío</strong>, sigue por la <strong>LE-315</strong> hasta <strong>Felmín</strong> y allí toma la carretera local que sube a <strong>Valporquero de Torío</strong> y a la cueva. Hay aparcamiento junto a la entrada.</p><p><strong>En transporte público:</strong> no se puede. Ningún autobús llega a la cueva: el más cercano se queda en Felmín y sale de León por la tarde, cuando ya está cerrada. Sin coche, las opciones son un taxi o la excursión desde León, que solo sale en temporada.</p><p><strong>En invierno:</strong> es carretera de montaña; si ha nevado o helado, consulta el estado de la carretera y llama a la cueva antes de salir.</p><p><strong>Con excursión:</strong> hay una excursión a la Cueva de Valporquero desde León con traslado, guía y entrada.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cueva de Valporquero" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Visita a Valporquero</h2><ul><li><b>Antes</b>: reserva tu turno online y elige el recorrido.</li><li><b>Mañana o tarde</b>: visita de 1 a 3 horas según el recorrido.</li><li><b>Antes o después</b>: las hoces de Vegacervera y los pueblos del valle.</li><li><b>Ropa</b>: chaqueta, calzado con agarre y nada de tacones.</li><li><b>Con niños</b>: elige el recorrido normal y vigila las escaleras.</li></ul></div>
 

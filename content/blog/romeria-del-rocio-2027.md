@@ -96,6 +96,8 @@ En **2027**, Pentecostés cae el **domingo 16 de mayo**, así que la romería es
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/huelva-que-ver.html">qué ver en Huelva</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

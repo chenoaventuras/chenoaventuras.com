@@ -87,6 +87,8 @@ El **Aplec del Caragol** de **Lleida** es una de las fiestas gastronómicas más
 
 Más cosas que hacer en la zona: [qué ver en Lleida](/blog/lleida-que-ver.html), el [congost de Mont-rebei](/blog/congost-de-mont-rebei.html) y las [iglesias de la Vall de Boí](/blog/vall-de-boi-romanico.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/seu-vella-lleida.html">Seu Vella de Lleida</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

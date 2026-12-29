@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
 actividadesTitulo: 'Actividades en Urueña y Valladolid'
 faq:
+  - q: "¿Se puede ir a Urueña sin coche?"
+    a: "Sí, pero solo algunos días. La línea de Linecar une Valladolid y Urueña los martes, los jueves y los sábados. Confirma el horario con el Ayuntamiento antes de ir. Lo más cómodo sigue siendo el coche."
   - q: "¿Por qué Urueña es la Villa del Libro?"
     a: "Porque en 2007 se convirtió en la primera Villa del Libro de España, con librerías, talleres y un centro dedicado a la lectura."
   - q: "¿Cuántas librerías hay en Urueña?"
@@ -85,7 +87,7 @@ Además, desde su muralla tienes una de las vistas más amplias de Tierra de Cam
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/toro-que-ver.html">Toro</a>:</strong> la Colegiata y su Pórtico de la Majestad (a menos de una hora en coche).</li><li><strong><a href="/blog/valladolid-que-ver.html">Valladolid</a>:</strong> la Plaza Mayor y el Colegio de San Gregorio (a poco más de una hora en coche).</li><li><strong><a href="/blog/medina-del-campo-castillo-mota.html">Medina del Campo</a>:</strong> el castillo de la Mota (a poco más de una hora en coche).</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Urueña</h2></div>
-<div class="guide__howto"><p>Desde la autovía <strong>A-6</strong> (Madrid-A Coruña) hay salida hacia Urueña. Desde Valladolid se llega en unos 50 minutos.</p><p>Aparca fuera de la muralla, en la entrada del pueblo, y recórrelo a pie. La ermita de la Anunciada está abajo, a unos minutos en coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Urueña" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p><strong>En coche:</strong> desde la autovía <strong>A-6</strong> (Madrid-A Coruña) hay salida hacia Urueña. Desde Valladolid son unos 50 minutos y desde Madrid, unas dos horas.</p><p><strong>En autobús desde Valladolid:</strong> hay una línea de <strong>Linecar</strong>, pero solo algunos días. El Ayuntamiento publica viajes los martes, los jueves y los sábados. Los sábados sale por la mañana y vuelve por la tarde, justo para pasar el día. Llama antes al Ayuntamiento (<strong>983 717 445</strong>): los horarios cambian según la época.</p><p>Aparca fuera de la muralla, en la entrada del pueblo, y recórrelo a pie. La ermita de la Anunciada está abajo, a unos minutos en coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Urueña" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>👉 En la misma Tierra de Campos: el <a href="/blog/castillo-de-ampudia.html">castillo de Ampudia</a>.</p>
 

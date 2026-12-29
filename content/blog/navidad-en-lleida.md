@@ -93,6 +93,8 @@ Te cuento qué hay, fechas y qué ver en la ciudad de la Seu Vella 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Lleida</h2><ul><li><b>Mañana</b>: Seu Vella y casco antiguo.</li><li><b>17:00</b>: Mercado de Santa Llúcia y de Nadal (32 paradas).</li><li><b>18:30</b>: Paeria con el videomapping (27 nov, 4 y 11 dic).</li><li><b>Para cenar</b>: Caracoles a la llauna o platos de la huerta leridana. Más en mi <a href="/blog/lleida-que-ver.html">guía de Lleida</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/seu-vella-lleida.html">Seu Vella de Lleida</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->
