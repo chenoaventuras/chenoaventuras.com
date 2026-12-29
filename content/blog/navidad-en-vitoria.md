@@ -95,7 +95,7 @@ Te dejo horarios, precios y qué ver 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Vitoria</h2><ul><li><b>17:30</b>: carrusel y noria en la Virgen Blanca, con la ciudad iluminada desde arriba.</li><li><b>18:30</b>: paseo bajo los soportales de la plaza de España y su árbol.</li><li><b>19:30</b>: pintxos por la calle Dato y el casco medieval. De día, todo en mi guía de <a href="/blog/vitoria-gasteiz-que-ver.html">qué ver en Vitoria-Gasteiz</a>.</li><li><b>Y en el puente</b>: a una hora tienes la <a href="/blog/navidad-en-bilbao.html">Navidad de Bilbao</a> y los drones de <a href="/blog/navidad-en-san-sebastian.html">San Sebastián</a> (4 de diciembre).</li></ul></div>
 
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/umbra-light-festival-vitoria-2027.html">Umbra Light Festival 2027</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/umbra-light-festival-vitoria-2027.html">Umbra Light Festival 2027</a> y <a href="/blog/catedral-santa-maria-vitoria.html">catedral de Santa María de Vitoria</a>.</p>
 
 <!--faq-->
 

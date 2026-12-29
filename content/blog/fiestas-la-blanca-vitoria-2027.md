@@ -76,7 +76,7 @@ En <strong>2027</strong>, según la agenda de Turismo Euskadi, van del <strong>4
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/condado-de-trevino.html">Condado de Treviño</a> y <a href="/blog/catedral-santa-maria-vitoria.html">catedral de Santa María de Vitoria</a>.</p>
 
 <!--faq-->
 

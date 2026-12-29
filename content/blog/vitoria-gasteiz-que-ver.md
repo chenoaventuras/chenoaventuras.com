@@ -121,7 +121,7 @@ Te cuento qué ver en Vitoria, cómo organizarte, dónde está el mejor ambiente
 
 <p>Si vas en agosto, mira las <a href="/blog/fiestas-la-blanca-vitoria-2027.html">fiestas de La Blanca 2027</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/umbra-light-festival-vitoria-2027.html">Umbra Light Festival 2027</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/umbra-light-festival-vitoria-2027.html">Umbra Light Festival 2027</a> y <a href="/blog/catedral-santa-maria-vitoria.html">catedral de Santa María de Vitoria</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

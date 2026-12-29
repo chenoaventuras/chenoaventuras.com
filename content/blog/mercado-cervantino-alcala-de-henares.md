@@ -109,6 +109,8 @@ Alcalá de Henares está a unos **35 km de Madrid**. Lo más cómodo es el **Cer
 
 Si te gustan estas fiestas, apunta también el [Mercado Medieval de Chinchón](/blog/mercado-medieval-chinchon.html), en febrero.
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcala-de-henares-que-ver.html">qué ver en Alcalá de Henares</a>.</p>
+
 <!--faq-->
 
 ¿Has estado alguna vez en el Mercado Cervantino? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más fiestas y escapadas, y échale un vistazo al resto del blog.

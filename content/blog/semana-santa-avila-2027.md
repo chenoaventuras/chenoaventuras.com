@@ -81,6 +81,8 @@ En <strong>2027</strong> la Pascua cae el <strong>28 de marzo</strong>, por lo q
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/muralla-de-avila.html">muralla de Ávila</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

@@ -92,6 +92,8 @@ Te dejo los horarios de cada cosa y cómo combinarlo con la muralla iluminada �
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Ávila</h2><ul><li><b>Mañana</b>: Muralla y catedral con calma.</li><li><b>17:00</b>: Mercado de Navidad y pista de hielo en Santa Teresa.</li><li><b>18:30</b>: Casetas Chicas del Chico en el Mercado Chico.</li><li><b>Para cenar</b>: Yemas de Santa Teresa y chuletón de Ávila. Todo en mi guía de <a href="/blog/avila-que-ver.html">qué ver en Ávila</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/muralla-de-avila.html">muralla de Ávila</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

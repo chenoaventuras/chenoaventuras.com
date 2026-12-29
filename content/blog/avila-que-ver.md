@@ -101,7 +101,7 @@ Te cuento qué ver en Ávila, cómo subir a la muralla (y cuándo es gratis), el
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube por la mañana</b>: menos gente que en la franja gratis del martes.</li><li><b>Atardecer en los Cuatro Postes</b>: es la foto de Ávila.</li><li><b>Abrígate</b>: Ávila es fría incluso en primavera; en invierno, mucho.</li><li><b>No te vayas sin yemas</b>: cómpralas en una pastelería tradicional.</li><li><b>Duerme intramuros</b>: de noche la ciudad es otra.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castro-de-ulaca.html">castro de Ulaca</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castro-de-ulaca.html">castro de Ulaca</a> y <a href="/blog/muralla-de-avila.html">muralla de Ávila</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

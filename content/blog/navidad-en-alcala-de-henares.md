@@ -91,6 +91,8 @@ Te dejo fechas, horarios y qué ver 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Alcalá de Henares</h2><ul><li><b>Mañana</b>: Universidad, calle Mayor y casco histórico.</li><li><b>16:30</b>: Mercado de la plaza de Cervantes y pista de hielo.</li><li><b>18:00</b>: Tren Navideño hasta el Belén Monumental de la Fábrica Gal.</li><li><b>Para cenar</b>: Tapas en la calle Mayor y la plaza de los Santos Niños.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcala-de-henares-que-ver.html">qué ver en Alcalá de Henares</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

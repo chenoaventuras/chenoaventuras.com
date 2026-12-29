@@ -103,6 +103,8 @@ Para mí es el pueblo más bonito de todo el Pirineo Aragonés, y te lo enseño 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Primavera y verano</b> — son la mejor época: buen tiempo y el embalse lleno.</li><li><b>Si puedes, en julio</b> — coincide con el festival Pirineos Sur y es un plan redondo.</li><li><b>Sube un poco</b> — las mejores vistas del pueblo con el embalse se tienen desde la carretera y los caminos de encima.</li><li><b>Combínalo</b> — con Sallent, el Ibón de Anayet y las Pasarelas de Panticosa.</li></ul><p>Pasea despacio por sus calles: cada casa de piedra que ves en pie es una historia de vecinos que no se rindieron ❤️</p></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/jaca-que-ver.html">qué ver en Jaca</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te vas al Pirineo?</h2><p>En mi guía completa tienes los pueblos, rutas, cascadas e ibones del Pirineo Aragonés, zona por zona.</p><a class="btn guide__btn" href="/blog/pirineo-aragones-que-ver.html">Ver la guía del Pirineo</a><a class="btn btn--ghost guide__dl guide__dl--cta" href="#guia-gratis">📱 Recibir la guía PDF</a><p class="guide__follow">Y si te gustan estos planes, sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>.</p></div>

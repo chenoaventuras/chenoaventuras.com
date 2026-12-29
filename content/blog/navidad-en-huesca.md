@@ -81,6 +81,8 @@ Te cuento fechas, qué ver y cómo combinarlo con la sierra de Guara y el Pirine
 
 <p>📅 Y en agosto, las <a href="/blog/fiestas-san-lorenzo-huesca-2027.html">Fiestas de San Lorenzo 2027</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/jaca-que-ver.html">qué ver en Jaca</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

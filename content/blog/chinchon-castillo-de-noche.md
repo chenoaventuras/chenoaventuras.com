@@ -121,6 +121,8 @@ Chinchón está a unos **45 km de Madrid** por la **A-3** (salida Arganda / Chin
 - **[Aranjuez](/blog/aranjuez-que-ver.html)**, con su Palacio Real y sus jardines, a 25 minutos.
 - **[Alcalá de Henares](/blog/mercado-cervantino-alcala-de-henares.html)**, la ciudad de Cervantes, a unos 40 minutos.
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcala-de-henares-que-ver.html">qué ver en Alcalá de Henares</a>.</p>
+
 <!--faq-->
 
 ¿Has visto Chinchón de noche? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más pueblos con encanto, y échale un vistazo al resto del blog para tu próxima escapada.

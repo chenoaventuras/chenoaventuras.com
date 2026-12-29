@@ -108,6 +108,8 @@ Así es la **Estación Internacional de Canfranc** en mi vídeo 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/ibon-de-anayet.html">Valle de Tena</a>, <a href="/blog/raquetas-de-nieve-pirineo.html">Raquetas de nieve en el Pirineo aragonés</a> y <a href="/blog/cascada-del-sorrosal-broto.html">Broto</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/jaca-que-ver.html">qué ver en Jaca</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te vas al Pirineo?</h2><p>En mi guía completa tienes los pueblos, rutas, cascadas e ibones del Pirineo Aragonés, zona por zona.</p><a class="btn guide__btn" href="/blog/pirineo-aragones-que-ver.html">Ver la guía del Pirineo</a><a class="btn btn--ghost guide__dl guide__dl--cta" href="#guia-gratis">📱 Recibir la guía PDF</a><p class="guide__follow">Y si te gustan estos planes, sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>.</p></div>
