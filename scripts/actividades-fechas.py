@@ -36,6 +36,10 @@ with ThreadPoolExecutor(6) as ex:
 sin = [r for r in rutas if res[r] == 0]
 raros = sum(v is None for v in res.values())
 print(f"{len(rutas)} actividades, {len(sin)} sin fechas, {raros} sin comprobar")
+# Las «sin comprobar» son páginas de categoría o actividades que Civitatis ha renombrado o retirado: cambiar el enlace
+for r in rutas:
+    if res[r] is None:
+        print("  revisar:", r)
 # Si falla media web es un problema de conexión, no de fechas: no tocar el fichero
 if raros > len(rutas) * 0.1 or len(sin) > len(rutas) * 0.3:
     raise SystemExit("Demasiados fallos: no se actualiza el fichero")
