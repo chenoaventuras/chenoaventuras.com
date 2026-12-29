@@ -88,7 +88,7 @@ Te cuento qué ver dentro, en qué orden, cuánto cuesta, quién entra gratis y 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Primera hora</b>: el Patio de las Doncellas vacío es otra experiencia.</li><li><b>Compra online</b>: la cola de la taquilla puede ser larga.</li><li><b>Sombrero y agua en verano</b>: los jardines tienen sombra, pero el calor de Sevilla no perdona.</li><li><b>Busca las muñecas</b>: en el arco del Patio de las Muñecas.</li><li><b>Cuarto Real Alto</b>: si te gusta el arte, merece la entrada extra.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a> y <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>, <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a> y <a href="/blog/palacio-de-las-duenas-sevilla.html">el palacio de las Dueñas</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

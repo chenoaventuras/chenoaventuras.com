@@ -26,6 +26,8 @@ faq:
     a: "La entrada individual de adulto cuesta 4,40 €, según su web oficial."
   - q: "¿A cuánto está Irati de Pamplona?"
     a: "A unas 1 h 30 min en coche."
+guia: /assets/guias/guia-navarra-chenoaventuras.pdf
+guiaTitulo: 'Guía Navarra en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Pamplona el <strong>free tour</strong> y el <strong>tour de los Sanfermines</strong> son lo más fácil de reservar. Si quieres naturaleza, la <strong>Selva de Irati</strong> y el <strong>valle del Baztán</strong> se hacen en excursión de un día, y en otoño conviene reservar con antelación por el color del bosque.</div>
 

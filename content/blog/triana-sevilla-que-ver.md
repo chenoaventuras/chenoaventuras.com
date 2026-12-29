@@ -85,7 +85,7 @@ Cerámica, flamenco, tapas y la mejor vista de la ciudad, en una ruta de una ma�
 
 Al otro lado te esperan la [catedral](/blog/catedral-de-sevilla.html), el [Real Alcázar](/blog/real-alcazar-sevilla.html) y [todo lo que ver en Sevilla](/blog/sevilla-que-ver.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a> y <a href="/blog/torre-del-oro-sevilla.html">la Torre del Oro</a>.</p>
 
 <!--faq-->
 

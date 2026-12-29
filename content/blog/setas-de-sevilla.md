@@ -86,7 +86,7 @@ Te cuento cuánto cuesta, a qué hora subir y lo que hay escondido debajo 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Atardecer</b>: es el mejor momento, pero también el más lleno.</li><li><b>Compra online</b>: te ahorras la cola de la taquilla.</li><li><b>En verano, ve de noche</b>: a mediodía la pasarela quema.</li><li><b>Tapea en la plaza</b>: hay bares alrededor y dentro del mercado.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>, <a href="/blog/isla-magica-sevilla.html">Isla Mágica</a> y <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>, <a href="/blog/isla-magica-sevilla.html">Isla Mágica</a>, <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a> y <a href="/blog/palacio-de-las-duenas-sevilla.html">el palacio de las Dueñas</a>.</p>
 
 <!--faq-->
 

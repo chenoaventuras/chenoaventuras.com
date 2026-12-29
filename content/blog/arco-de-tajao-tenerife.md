@@ -121,7 +121,7 @@ Agua, gorra, protector solar y calzado cerrado. Si vas al atardecer, una lintern
 - **El Médano y Montaña Roja**, a unos 15 minutos, si te apetece una playa grande y un paseo por un cono volcánico junto al mar.
 - **Más Tenerife:** el [Mirador de Chipeque](/blog/mirador-de-chipeque-tenerife.html), el [Barranco del Infierno](/blog/barranco-del-infierno-tenerife.html) o subir al [Teide](/blog/teide.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a> y <a href="/blog/acantilados-de-los-gigantes.html">los acantilados de Los Gigantes</a>.</p>
 
 <!--faq-->
 

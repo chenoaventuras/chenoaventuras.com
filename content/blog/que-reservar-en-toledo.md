@@ -24,6 +24,8 @@ faq:
     a: "Con un día ves lo principal; con una noche, además, sus rutas de leyendas."
   - q: "¿Cuánto se tarda de Madrid a Toledo?"
     a: "Unos 30-35 minutos en tren Avant desde Atocha."
+guia: /assets/guias/guia-toledo-chenoaventuras.pdf
+guiaTitulo: 'Guía Toledo en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Toledo, la <strong>Catedral Primada</strong> cuesta <strong>12 €</strong> la entrada básica según su web oficial (lunes a sábado de 10:00 a 18:30; domingos de 14:00 a 18:30). Lo demás —free tours, rutas subterráneas y nocturnas— se reserva con pocos días, y para <strong>Puy du Fou</strong> conviene comprar con antelación.</div>
 

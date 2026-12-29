@@ -89,7 +89,7 @@ Ya se sabe quién toca en <strong>2027</strong>. Aquí tienes los conciertos pla
 
 <p>Para completar la escapada: <a href="/blog/palma-de-mallorca-que-ver.html">qué ver en Palma</a>, <a href="/blog/valldemossa-que-ver.html">Valldemossa</a>, <a href="/blog/soller-que-ver.html">Sóller</a> y <a href="/blog/mallorca-que-ver.html">lo mejor de Mallorca</a>. Y si buscas más planes, mira las <a href="/blog/fiestas-enero-2027.html">fiestas de enero de 2027</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a> y <a href="/blog/castillo-de-bellver.html">el castillo de Bellver</a>.</p>
 
 <!--faq-->
 

@@ -6,7 +6,7 @@ date: 2026-11-23T19:30:00.000Z
 lugar: 'Muro'
 lat: 39.7353
 lng: 3.0556
-provincia: 'Illes Balears'
+provincia: 'Islas Baleares'
 excerpt: 'Muro: la iglesia de Sant Joan Baptista con su campanario separado, el Museo Etnológico, el Parque Natural de s''Albufera, la playa de Muro y la fiesta de Sant Antoni con sus foguerons y dimonis.'
 cover: /assets/img/blog/muro-mallorca-que-ver/portada.webp
 tags:
@@ -70,6 +70,8 @@ Te cuento qué ver y cuándo ir 👇
 <p>👉 En la misma mitad de la isla tienes las <a href="/blog/cuevas-del-drach.html">Cuevas del Drach</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva prismáticos</b> a s'Albufera.</li><li><b>Ve en enero</b> para vivir el Sant Antoni.</li><li><b>Desde el norte</b>, haz la <a href="https://www.civitatis.com/es/alcudia/excusion-soller-valldemosa/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Sóller y Valldemossa</a>.</li><li><b>Combínalo con</b> más planes en <a href="/blog/mallorca-que-ver.html">Mallorca</a>.</li></ul></div>
+
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcudia-que-ver.html">qué ver en Alcúdia</a>.</p>
 
 <!--faq-->
 

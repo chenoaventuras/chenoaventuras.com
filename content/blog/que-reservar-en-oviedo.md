@@ -26,6 +26,8 @@ faq:
     a: "El santuario se ve en 1-2 horas; con los Lagos, un día completo."
   - q: "¿Hay que reservar la Playa de las Catedrales?"
     a: "En temporada alta sí, y además hace falta marea baja para recorrerla."
+guia: /assets/guias/guia-asturias-chenoaventuras.pdf
+guiaTitulo: 'Guía Asturias en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Oviedo la ciudad se ve a pie con un <strong>free tour</strong> o una <strong>visita guiada</strong>, y lo que más compensa reservar son las <strong>excursiones</strong>: Covadonga, la costa de Llanes y Tazones o Cudillero y Luarca. Sin coche, son la forma más cómoda de verlo.</div>
 

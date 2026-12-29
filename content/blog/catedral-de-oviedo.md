@@ -35,8 +35,8 @@ faq:
     a: "Sí, con visita guiada de una hora y entrada propia. Son 184 escalones."
   - q: "¿Cuánto se tarda?"
     a: "Alrededor de una hora, sin contar la torre."
-guia: /assets/guias/guia-asturias-centro-chenoaventuras.pdf
-guiaTitulo: 'Guía Asturias centro en PDF'
+guia: /assets/guias/guia-asturias-chenoaventuras.pdf
+guiaTitulo: 'Guía Asturias en PDF'
 ---
 Hay un dicho que los asturianos llevan siglos repitiendo: *quien va a Santiago y no al Salvador, visita al criado y deja al Señor*. El Salvador es la **catedral de Oviedo**, y guarda un tesoro de reliquias tan importante que los peregrinos se desviaban para verlo.
 

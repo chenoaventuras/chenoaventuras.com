@@ -1,4 +1,8 @@
 {
+  "acantilados-de-los-gigantes": [
+    "acantilados de Los Gigantes",
+    "Los Gigantes"
+  ],
   "acuario-de-gijon": [
     "Acuario de Gijón"
   ],
@@ -57,6 +61,9 @@
     "Alcázar de los Reyes Cristianos",
     "Alcázar de Córdoba"
   ],
+  "alcudia-que-ver": [
+    "Alcúdia"
+  ],
   "alicante-que-ver": [
     "Alicante"
   ],
@@ -96,6 +103,11 @@
   ],
   "american-star-fuerteventura": [
     "American Star"
+  ],
+  "anaga-tenerife": [
+    "parque rural de Anaga",
+    "macizo de Anaga",
+    "Anaga"
   ],
   "anfiteatro-romano-de-tarragona": [
     "anfiteatro de Tarragona",
@@ -473,6 +485,9 @@
     "Castillo de Argüeso",
     "Argüeso"
   ],
+  "castillo-de-bellver": [
+    "castillo de Bellver"
+  ],
   "castillo-de-butron": [
     "Castillo de Butrón",
     "castillo de Butrón",
@@ -526,6 +541,9 @@
     "catedral de Girona",
     "Catedral de Girona"
   ],
+  "catedral-de-granada": [
+    "catedral de Granada"
+  ],
   "catedral-de-jaen": [
     "catedral de Jaén"
   ],
@@ -553,6 +571,10 @@
     "Catedral de Sevilla",
     "catedral de Sevilla",
     "Giralda"
+  ],
+  "catedral-de-valencia": [
+    "catedral de Valencia",
+    "Miguelete"
   ],
   "catedral-santa-maria-vitoria": [
     "catedral de Santa María de Vitoria"
@@ -868,6 +890,9 @@
     "Gandia",
     "Gandía"
   ],
+  "garachico-que-ver": [
+    "Garachico"
+  ],
   "garajonay": [
     "Garajonay",
     "Parque Nacional de Garajonay"
@@ -978,6 +1003,9 @@
     "ibón de Anayet",
     "Anayet"
   ],
+  "iglesia-de-san-nicolas-valencia": [
+    "iglesia de San Nicolás de Valencia"
+  ],
   "illan-de-vacas": [
     "Illán de Vacas"
   ],
@@ -1068,6 +1096,9 @@
   ],
   "la-muedra-campanario-hundido": [
     "La Muedra"
+  ],
+  "la-orotava-que-ver": [
+    "La Orotava"
   ],
   "la-restinga-el-hierro": [
     "La Restinga",
@@ -1216,6 +1247,10 @@
   "marbella-que-ver": [
     "qué ver en Marbella",
     "Puerto Banús"
+  ],
+  "masca-que-ver": [
+    "barranco de Masca",
+    "Masca"
   ],
   "meandro-del-melero": [
     "Meandro del Melero"
@@ -1544,6 +1579,9 @@
   "os-de-civis": [
     "Os de Civís"
   ],
+  "osuna-que-ver": [
+    "Osuna"
+  ],
   "ourense-que-ver": [
     "Ourense"
   ],
@@ -1557,6 +1595,9 @@
   "palacio-de-la-magdalena-santander": [
     "palacio de la Magdalena",
     "Palacio de la Magdalena"
+  ],
+  "palacio-de-las-duenas-sevilla": [
+    "palacio de las Dueñas"
   ],
   "palacio-real-de-madrid": [
     "Palacio Real de Madrid"
@@ -1578,8 +1619,10 @@
     "Cristo del Otero",
     "Bella Desconocida"
   ],
+  "palma-aquarium": [
+    "Palma Aquarium"
+  ],
   "palma-de-mallorca-que-ver": [
-    "castillo de Bellver",
     "Palma de Mallorca"
   ],
   "palomares-bombas": [
@@ -1976,6 +2019,9 @@
   "san-andres-de-teixido": [
     "San Andrés de Teixido"
   ],
+  "san-cristobal-de-la-laguna-que-ver": [
+    "San Cristóbal de La Laguna"
+  ],
   "san-juan-de-gaztelugatxe": [
     "San Juan de Gaztelugatxe",
     "Gaztelugatxe"
@@ -2245,6 +2291,9 @@
   ],
   "torre-de-hercules": [
     "Torre de Hércules"
+  ],
+  "torre-del-oro-sevilla": [
+    "Torre del Oro"
   ],
   "torre-tavira-cadiz": [
     "Torre Tavira"

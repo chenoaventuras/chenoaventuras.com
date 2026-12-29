@@ -35,8 +35,8 @@ faq:
     a: "Mucho: playa con servicios, paseo sin coches y distancias cortas."
   - q: "¿Hay ferry a Formentera desde Santa Eulària?"
     a: "Sí, en temporada, desde el puerto del pueblo."
-guia: /assets/guias/guia-ibiza-chenoaventuras.pdf
-guiaTitulo: 'Guía Ibiza en PDF'
+guia: /assets/guias/guia-ibiza-formentera-chenoaventuras.pdf
+guiaTitulo: 'Guía Ibiza y Formentera en PDF'
 ---
 Ibiza también es esto: un pueblo blanco en lo alto de un cerro, un río (sí, un río) y un paseo junto al mar donde la gente merienda sin prisa.
 

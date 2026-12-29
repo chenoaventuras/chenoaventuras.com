@@ -133,6 +133,8 @@ Te cuento sus curiosidades, qué no te puedes perder y lo que tienes que saber a
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/sevilla-que-ver.html">qué ver en Sevilla</a>, <a href="/blog/setas-de-sevilla.html">Setas de Sevilla</a> y <a href="/blog/catedral-de-sevilla.html">Catedral de Sevilla</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/torre-del-oro-sevilla.html">la Torre del Oro</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

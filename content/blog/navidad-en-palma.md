@@ -102,6 +102,8 @@ Te cuento las fechas y horarios oficiales y qué no perderte 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve al atardecer</b>: ves la catedral con luz y luego las calles iluminadas.</li><li><b>Haz la ruta de belenes</b>: Cort, la Misericòrdia y el Consell están a un paseo.</li><li><b>Para la Cabalgata</b>, coge sitio pronto en el Born.</li><li><b>Aprovecha el día</b> para <a href="/blog/palma-de-mallorca-que-ver.html">ver Palma</a>: la catedral, la Almudaina o Bellver.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-bellver.html">el castillo de Bellver</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

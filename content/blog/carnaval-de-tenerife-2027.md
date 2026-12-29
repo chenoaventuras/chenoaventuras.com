@@ -118,7 +118,7 @@ En **2027** la alegoría es **«Roma Eterna: el Imperio del Carnaval»**, y hay 
 
 <p>Si quieres comparar con otros carnavales, mira mi guía del <a href="/blog/carnaval-de-cadiz.html">Carnaval de Cádiz 2027</a> o la de <a href="/blog/carnavales-espana-2027.html">los mejores carnavales de España en 2027</a>. Y si vas unos días más, aquí tienes <a href="/blog/tenerife-que-ver.html">qué ver en Tenerife</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a>, <a href="/blog/san-cristobal-de-la-laguna-que-ver.html">qué ver en La Laguna</a> y <a href="/blog/anaga-tenerife.html">el bosque de Anaga</a>.</p>
 
 <!--faq-->
 

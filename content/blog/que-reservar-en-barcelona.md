@@ -26,6 +26,8 @@ faq:
     a: "Sí: se compra online con franja horaria y es el monumento más visitado de España, así que conviene hacerlo con antelación."
   - q: "¿El Park Güell es gratis?"
     a: "La zona monumental es de pago y se entra con hora reservada; los jardines y el bosque que la rodean son gratuitos."
+guia: /assets/guias/guia-barcelona-chenoaventuras.pdf
+guiaTitulo: 'Guía Barcelona en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Barcelona reserva antes de viajar la <strong>Sagrada Família</strong> (las entradas solo se compran online), la zona monumental del <strong>Park Güell</strong> (con hora), la <strong>Casa Batlló</strong> y <strong>La Pedrera</strong>. Las excursiones a Montserrat, Girona o Figueres se reservan con menos antelación.</div>
 

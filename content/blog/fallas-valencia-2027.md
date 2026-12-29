@@ -130,7 +130,7 @@ Las **Fallas de Valencia** son una de las fiestas más espectaculares de España
 
 <p>Si te gustan las fiestas valencianas, mira también la <a href="/blog/magdalena-castellon-2027.html">Magdalena de Castellón 2027</a> (27 de febrero al 7 de marzo), con romería, gaiatas y mascletàs.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-de-las-artes-y-las-ciencias-valencia.html">Ciudad de las Artes y las Ciencias</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-de-las-artes-y-las-ciencias-valencia.html">Ciudad de las Artes y las Ciencias</a>, <a href="/blog/iglesia-de-san-nicolas-valencia.html">la iglesia de San Nicolás</a> y <a href="/blog/catedral-de-valencia.html">la catedral de Valencia y el Miguelete</a>.</p>
 
 <p>🔥 Del 16 al 18 de abril de 2027 se planta y se quema una hoguera fuera de Alicante: <a href="/blog/hogueras-de-alicante-en-cartagena-2027.html">Hogueras de Alicante en Cartagena</a>.</p>
 

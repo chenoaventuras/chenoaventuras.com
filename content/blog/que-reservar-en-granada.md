@@ -24,6 +24,8 @@ faq:
     a: "Según el Patronato, hasta las 23:59 del día anterior a la visita."
   - q: "¿Cuánta antelación necesito para la Alhambra?"
     a: "Los Palacios Nazaríes tienen aforo limitado y franja de 30 minutos, así que lo mejor es reservar con tiempo, sobre todo en temporada alta."
+guia: /assets/guias/guia-granada-chenoaventuras.pdf
+guiaTitulo: 'Guía Granada en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Granada lo que hay que comprar antes de ir es la entrada de la <strong>Alhambra</strong>: la general cuesta <strong>22,27 €</strong> según la tabla oficial del Patronato y se puede comprar hasta las 23:59 del día anterior, aunque en temporada alta conviene hacerlo con tiempo. Para el resto, tienes free tours y excursiones fáciles de reservar.</div>
 
@@ -76,7 +78,7 @@ Granada gira alrededor de la Alhambra, pero tiene más planes buenos. Esto es lo
 
 <p>📍 Si vienes a finales de mayo, coincide con el <a href="/blog/corpus-granada-2027.html">Corpus de Granada 2027</a>, la gran fiesta de la ciudad.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a> y <a href="/blog/capilla-real-de-granada.html">Capilla Real de Granada</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a>, <a href="/blog/capilla-real-de-granada.html">Capilla Real de Granada</a> y <a href="/blog/catedral-de-granada.html">la catedral de Granada</a>.</p>
 
 <!--faq-->
 

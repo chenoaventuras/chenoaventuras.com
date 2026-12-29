@@ -26,6 +26,8 @@ faq:
     a: "Cambia según el día: la general ronda entre unos 36 y 43 €, con precio reducido para niños y mayores de 65."
   - q: "¿Cuánto se tarda en ver la Albufera?"
     a: "Con medio día basta para el paseo en barca, la comida o el atardecer."
+guia: /assets/guias/guia-valencia-chenoaventuras.pdf
+guiaTitulo: 'Guía Valencia en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Valencia compra online las entradas del <strong>Oceanogràfic</strong>, de la <strong>Ciudad de las Artes y las Ciencias</strong> y del <strong>Bioparc</strong>, sobre todo en fines de semana, puentes y vacaciones escolares. El paseo en barca por la <strong>Albufera</strong> y los free tours se reservan con menos antelación.</div>
 
@@ -83,7 +85,7 @@ Valencia combina ciudad, parques y naturaleza. Esto es lo que yo reservaría. Pa
 
 <p>Más ciudades en <a href="/blog/que-reservar-en-espana.html">qué reservar en España</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-de-las-artes-y-las-ciencias-valencia.html">Ciudad de las Artes y las Ciencias</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-de-las-artes-y-las-ciencias-valencia.html">Ciudad de las Artes y las Ciencias</a>, <a href="/blog/iglesia-de-san-nicolas-valencia.html">la iglesia de San Nicolás</a> y <a href="/blog/catedral-de-valencia.html">la catedral de Valencia y el Miguelete</a>.</p>
 
 <!--faq-->
 

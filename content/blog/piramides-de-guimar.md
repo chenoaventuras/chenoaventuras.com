@@ -103,7 +103,7 @@ Te cuento el misterio y cómo visitarlas 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/tenerife-que-ver.html">qué ver en Tenerife</a>, <a href="/blog/teide.html">Teide</a> y <a href="/blog/lago-martianez-puerto-de-la-cruz.html">Lago Martiánez</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a> y <a href="/blog/san-cristobal-de-la-laguna-que-ver.html">qué ver en La Laguna</a>.</p>
 
 <!--faq-->
 

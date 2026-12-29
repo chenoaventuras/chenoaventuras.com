@@ -76,6 +76,8 @@ Entradas, horario y cómo organizar el día 👇
 
 Más ideas en [qué ver en Tenerife](/blog/tenerife-que-ver.html), en la subida al [Teide](/blog/teide.html) y en la guía de [Siam Park](/blog/siam-park-tenerife.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/garachico-que-ver.html">qué ver en Garachico</a> y <a href="/blog/la-orotava-que-ver.html">qué ver en La Orotava</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -6,7 +6,7 @@ date: 2026-11-22T15:00:00.000Z
 lugar: 'Cala Salada'
 lat: 39.0115
 lng: 1.2945
-provincia: 'Baleares'
+provincia: 'Islas Baleares'
 excerpt: 'Cala Salada y su vecina Cala Saladeta, al norte de Sant Antoni (Ibiza): agua turquesa entre pinos, casetas de pescadores y atardeceres. Cómo llegar con el control de acceso en coche, el aparcamiento, el bus y el barco, y consejos.'
 cover: /assets/img/blog/cala-salada-ibiza/portada.webp
 tags:

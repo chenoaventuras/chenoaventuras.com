@@ -6,7 +6,7 @@ date: 2026-11-23T00:30:00.000Z
 lugar: 'Cuevas del Drach'
 lat: 39.5355
 lng: 3.3303
-provincia: 'Baleares'
+provincia: 'Islas Baleares'
 excerpt: 'Las Cuevas del Drach, en Porto Cristo (Mallorca): precios de 2026, horarios de los pases, cómo es la visita de una hora, el concierto de música clásica frente al lago Martel, el paseo en barca, su historia y cómo llegar.'
 cover: /assets/img/blog/cuevas-del-drach/portada.webp
 tags:

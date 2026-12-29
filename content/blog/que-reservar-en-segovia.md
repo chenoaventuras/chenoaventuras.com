@@ -24,6 +24,8 @@ faq:
     a: "Con un día ves lo principal; La Granja pide media jornada más."
   - q: "¿Se puede ver el Acueducto gratis?"
     a: "Sí, se ve y se rodea gratis a cualquier hora y por la noche está iluminado."
+guia: /assets/guias/guia-segovia-chenoaventuras.pdf
+guiaTitulo: 'Guía Segovia en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Segovia, el <strong>Alcázar</strong> cuesta <strong>10 €</strong> con torre y <strong>7 €</strong> sin ella, según su tarifario oficial. Para el resto —catedral, free tours y rutas de leyendas— basta reservar con unos días; y si añades el <strong>Palacio de La Granja</strong>, compra su entrada aparte.</div>
 

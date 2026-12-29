@@ -90,7 +90,7 @@ Te cuento sus curiosidades más llamativas: una torre que se sube en rampa, la t
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Entrada online</b>: ahorras la cola, que en primavera puede ser enorme.</li><li><b>Sube a la Giralda primero</b>: antes de que se llene de gente.</li><li><b>Busca el lagarto</b>: en la Puerta del Lagarto, junto al Patio de los Naranjos.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a> y <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>, <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a> y <a href="/blog/torre-del-oro-sevilla.html">la Torre del Oro</a>.</p>
 
 <!--faq-->
 

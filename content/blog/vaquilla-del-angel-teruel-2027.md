@@ -35,6 +35,8 @@ faq:
     a: "El lunes, a las 5 de la mañana, salen cuatro toros ensogados hasta la plaza del Torico, según Wikipedia, que también cita becerros para niños a las 11."
   - q: "¿Los conciertos son gratis?"
     a: "Según Wikipedia, hay más de cien propuestas musicales en 21 peñas, todas gratuitas."
+guia: /assets/guias/guia-teruel-chenoaventuras.pdf
+guiaTitulo: 'Guía Teruel en PDF'
 ---
 Cada julio, **Teruel** se llena de rojo y blanco para la **Vaquilla del Ángel**, las fiestas en honor al **Santo Ángel Custodio**. El gran momento es la **puesta del pañuelico al Torico**, el acto más conocido de la fiesta, según Wikipedia, cuando miles de personas llenan la plaza.
 

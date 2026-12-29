@@ -97,7 +97,7 @@ En **2027** es del **13 al 18 de abril**, con el **alumbrado la noche del 12**. 
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a> y <a href="/blog/palacio-de-las-duenas-sevilla.html">el palacio de las Dueñas</a>.</p>
 
 <!--faq-->
 

@@ -35,8 +35,8 @@ faq:
     a: "No, entrar a los mercadillos es gratis."
   - q: "¿Hay mercadillos hippies en Ibiza en invierno?"
     a: "Sí. Las Dalias abre los sábados también en invierno, y en Navidad y Reyes suele añadir días especiales."
-guia: /assets/guias/guia-ibiza-chenoaventuras.pdf
-guiaTitulo: 'Guía Ibiza en PDF'
+guia: /assets/guias/guia-ibiza-formentera-chenoaventuras.pdf
+guiaTitulo: 'Guía Ibiza y Formentera en PDF'
 ---
 Pulseras de plata, faldas de colores, olor a incienso y alguien tocando la guitarra. Los **mercadillos hippies de Ibiza** llevan ahí más de cincuenta años, y siguen siendo uno de los mejores planes de la isla cuando te cansas de playa.
 

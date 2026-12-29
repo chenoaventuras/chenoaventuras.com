@@ -82,6 +82,8 @@ El resto del año **La Seu** tampoco decepciona 👇
 
 Sigue por la ciudad con [qué ver en Palma](/blog/palma-de-mallorca-que-ver.html), [qué reservar en Palma](/blog/que-reservar-en-palma-de-mallorca.html) o las [cuevas del Drach](/blog/cuevas-del-drach.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-bellver.html">el castillo de Bellver</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

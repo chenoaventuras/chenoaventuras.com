@@ -77,6 +77,8 @@ Te cuento su historia y cómo disfrutar de la península de Formentor aunque no 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Madruga</b>: la playa y los miradores se llenan pronto.</li><li><b>Barco desde Port de Pollença</b>: en verano hay barcos a la playa de Formentor.</li><li><b>Faro de Formentor</b>: al final de la carretera, con vistas de infarto.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcudia-que-ver.html">qué ver en Alcúdia</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -26,6 +26,8 @@ faq:
     a: "La visita turística cuesta 15 € para adultos y 12,50 € para niños de 4 a 16 años; la espeleológica, 36 €."
   - q: "¿Se puede visitar Santillana del Mar en un día desde Santander?"
     a: "Sí, está a unos 30 km y el pueblo se ve en 2-3 horas; con la Neocueva de Altamira, el día se completa."
+guia: /assets/guias/guia-cantabria-chenoaventuras.pdf
+guiaTitulo: 'Guía Cantabria en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Santander lo que más compensa reservar son las <strong>excursiones</strong>: <strong>Cabárceno</strong>, <strong>Altamira y Santillana del Mar</strong>, la cueva de <strong>El Soplao</strong> y <strong>Picos de Europa</strong>. En la ciudad, el <strong>Palacio de la Magdalena</strong> y el <strong>paseo en barco</strong> son lo más fácil de reservar.</div>
 

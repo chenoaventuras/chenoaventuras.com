@@ -39,8 +39,8 @@ faq:
     a: "Al interior, no. Al jardín sí, atado. En la playa de La Griega los perros están prohibidos del 1 de junio al 30 de septiembre."
   - q: "¿El MUJA y Dinópolis son lo mismo?"
     a: "No. El MUJA es un museo de fósiles y réplicas en Colunga (Asturias). Dinópolis es un parque temático con sede principal en Teruel."
-guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
-guiaTitulo: 'Guía Oriente de Asturias en PDF'
+guia: /assets/guias/guia-asturias-chenoaventuras.pdf
+guiaTitulo: 'Guía Asturias en PDF'
 ---
 Desde el aire parece la **pisada de un dinosaurio** de tres dedos. Dentro hay esqueletos enormes bajo un techo que imita unas costillas. Y lo mejor está fuera: a seis minutos en coche, en la **playa de La Griega**, puedes ver pisadas de verdad de hace **150 millones de años**.
 

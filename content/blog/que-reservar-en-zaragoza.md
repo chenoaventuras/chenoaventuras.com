@@ -26,6 +26,8 @@ faq:
     a: "Unos 7 €, según el post de Zaragoza con datos oficiales."
   - q: "¿Es gratis el Pilar?"
     a: "Sí, entrar a la Basílica del Pilar es gratis."
+guia: /assets/guias/guia-zaragoza-chenoaventuras.pdf
+guiaTitulo: 'Guía Zaragoza en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Zaragoza lo más fácil de reservar es la <strong>visita guiada por la Basílica del Pilar</strong>, los <strong>free tours</strong> y el <strong>tour de tapas</strong>. Si quieres naturaleza, la <strong>excursión a Ordesa y Monte Perdido</strong> es un día largo desde Zaragoza.</div>
 

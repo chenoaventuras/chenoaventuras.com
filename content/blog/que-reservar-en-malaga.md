@@ -26,6 +26,8 @@ faq:
     a: "10 € la entrada general y 18 € la visita guiada oficial; se compra en su web y en fines de semana de primavera se agota."
   - q: "¿Cuándo es gratis la Alcazaba de Málaga?"
     a: "Los domingos desde las 14:00, según el post de la Alcazaba con datos oficiales."
+guia: /assets/guias/guia-malaga-chenoaventuras.pdf
+guiaTitulo: 'Guía Málaga en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Málaga, la <strong>Alcazaba</strong> cuesta <strong>7 €</strong> (los domingos desde las 14:00 es gratis) y lo que más conviene reservar con antelación es la excursión al <strong>Caminito del Rey</strong>. Nerja, Frigiliana, Antequera y El Torcal se hacen en excursión de un día desde la ciudad.</div>
 

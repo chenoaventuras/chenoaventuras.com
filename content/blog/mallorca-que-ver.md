@@ -82,7 +82,7 @@ La **Serra de Tramuntana** es Patrimonio de la Humanidad. Te dejo mis imprescind
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Mallorca</h2><p>De Palma a la Tramuntana y las calas del sureste.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/mallorca-que-ver/catedral.webp" alt="Catedral de Palma junto al mar" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La catedral de Palma</h3><p>La Seu, gótica y gigantesca, frente al Parc de la Mar. Entra para ver el rosetón y el baldaquino de Gaudí.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/mallorca-que-ver/bellver.webp" alt="Castillo de Bellver en Palma" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El Castillo de Bellver</h3><p>Un castillo gótico de planta circular, muy raro en Europa, sobre un bosque de pinos con vistas a toda la bahía.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/mallorca-que-ver/bellver.webp" alt="Castillo de Bellver en Palma" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El Castillo de Bellver</h3><p>Un castillo gótico de planta circular, muy raro en Europa, sobre un bosque de pinos con vistas a toda la bahía. <a href="/blog/castillo-de-bellver.html">Ver la guía</a>.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/mallorca-que-ver/valldemossa.webp" alt="Vista de Valldemossa en la Serra de Tramuntana" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Valldemossa</h3><p>Un pueblo de piedra y macetas en plena Tramuntana, con la Cartuja donde vivieron Chopin y George Sand.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/mallorca-que-ver/deia.webp" alt="Deià en la Serra de Tramuntana" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Deià</h3><p>Casas de piedra en una ladera mirando al mar. Pueblo de artistas y escritores, con una cala pequeña a sus pies.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/soller-que-ver/tren.webp" alt="Tren de Sóller" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Sóller</h3><p>El tren de madera, el tranvía al puerto y un valle de naranjos. <a href="/blog/soller-que-ver.html">Qué ver en Sóller</a>.</p></div></li>
@@ -110,7 +110,7 @@ La **Serra de Tramuntana** es Patrimonio de la Humanidad. Te dejo mis imprescind
 
 <p>🦩 En el norte de la isla tienes <a href="/blog/muro-mallorca-que-ver.html">Muro</a>, con s'Albufera y su playa, participante en el concurso de Ferrero Rocher 2026.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a> y <a href="/blog/alcudia-que-ver.html">qué ver en Alcúdia</a>.</p>
 
 <!--faq-->
 

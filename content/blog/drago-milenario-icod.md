@@ -93,7 +93,7 @@ Te cuento su edad real (no es tan «milenario» como dice el nombre), sus leyend
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube a la plaza</b>: la de la iglesia de San Marcos tiene la mejor vista sin pagar.</li><li><b>Prueba los vinos</b>: Icod es zona de bodegas, de ahí su nombre.</li><li><b>Combínalo</b>: con Garachico y la Cueva del Viento, que están muy cerca.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a>, <a href="/blog/masca-que-ver.html">Masca y su barranco</a> y <a href="/blog/garachico-que-ver.html">qué ver en Garachico</a>.</p>
 
 <!--faq-->
 

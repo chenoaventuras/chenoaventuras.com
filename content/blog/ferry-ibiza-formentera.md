@@ -35,8 +35,8 @@ faq:
     a: "De octubre a mayo, sin restricción. De junio a septiembre necesitas autorización de formentera.eco y pagar una tasa."
   - q: "¿Formentera tiene aeropuerto?"
     a: "No. Se vuela a Ibiza y desde allí se coge el barco."
-guia: /assets/guias/guia-formentera-chenoaventuras.pdf
-guiaTitulo: 'Guía Formentera en PDF'
+guia: /assets/guias/guia-ibiza-formentera-chenoaventuras.pdf
+guiaTitulo: 'Guía Ibiza y Formentera en PDF'
 ---
 **Media hora.** Eso es lo que separa Ibiza de una de las aguas más claras del Mediterráneo.
 

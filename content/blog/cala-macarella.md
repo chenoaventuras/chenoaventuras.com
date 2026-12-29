@@ -6,7 +6,7 @@ date: 2026-11-22T09:00:00.000Z
 lugar: 'Cala Macarella'
 lat: 39.9375
 lng: 3.9372
-provincia: 'Baleares'
+provincia: 'Islas Baleares'
 excerpt: 'Cala Macarella y su hermana pequeña, Macarelleta, en el sur de Menorca: cómo llegar en bus o en coche, las restricciones de verano, el paseo por el Camí de Cavalls, snorkel, kayak y consejos para disfrutarlas sin agobios.'
 cover: /assets/img/blog/cala-macarella/portada.webp
 tags:

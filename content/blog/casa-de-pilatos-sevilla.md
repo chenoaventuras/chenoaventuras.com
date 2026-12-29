@@ -76,6 +76,8 @@ Precio, horario y qué mirar 👇
 
 Sigue con [qué ver en Sevilla](/blog/sevilla-que-ver.html), [Triana](/blog/triana-sevilla-que-ver.html) y [qué reservar en Sevilla](/blog/que-reservar-en-sevilla.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-las-duenas-sevilla.html">el palacio de las Dueñas</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

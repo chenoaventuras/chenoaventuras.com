@@ -23,6 +23,8 @@ faq:
     a: "18,50 € online para adultos y 19,50 € en taquilla, según su web oficial. Incluye el concierto y el paseo en barca."
   - q: "¿Cuánto cuesta la Cartuja de Valldemossa?"
     a: "12,50 € la entrada general, según su web oficial; la celda de Chopin y George Sand se paga aparte."
+guia: /assets/guias/guia-mallorca-chenoaventuras.pdf
+guiaTitulo: 'Guía Mallorca en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Mallorca reserva con antelación las <strong>cuevas del Drach</strong> (18,50 € online para adultos, según su web oficial) y la excursión a <strong>Sóller y Valldemossa</strong> en temporada alta. La catedral de Palma, el paseo en barco y los free tours se resuelven con menos tiempo.</div>
 
@@ -76,7 +78,7 @@ Palma se ve a pie, pero lo mejor de la isla queda fuera. Esto es lo que yo reser
 
 <p>🔥 El martes 19 de enero de 2027 es la <a href="/blog/sant-sebastia-palma-2027.html">Revetla de Sant Sebastià en Palma</a>: conciertos gratis en cinco plazas, hogueras y torrada en la calle.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a>, <a href="/blog/alcudia-que-ver.html">qué ver en Alcúdia</a> y <a href="/blog/castillo-de-bellver.html">el castillo de Bellver</a>.</p>
 
 <!--faq-->
 

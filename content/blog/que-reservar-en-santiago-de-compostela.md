@@ -26,6 +26,8 @@ faq:
     a: "Sí, de 7:00 a 21:00 todos los días y sin mochilas; el museo y el Pórtico de la Gloria son de pago."
   - q: "¿Funciona el botafumeiro en 2026?"
     a: "Según la web oficial, en 2026 está parado por restauración; confirma el estado actual antes de ir."
+guia: /assets/guias/guia-a-coruna-chenoaventuras.pdf
+guiaTitulo: 'Guía A Coruña en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Santiago lo que más ayuda reservar es una <strong>visita guiada o audioguía de la catedral</strong> y, si tienes un día más, una <strong>excursión a Finisterre y Muxía</strong>, que sin coche son difíciles de hacer por libre. El free tour de la ciudad se reserva con pocos días.</div>
 

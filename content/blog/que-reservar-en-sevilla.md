@@ -26,6 +26,8 @@ faq:
     a: "13 € online y 14 € en taquilla, según su web oficial; incluye la subida a la Giralda."
   - q: "¿La Plaza de España es gratis?"
     a: "Sí, la entrada es libre y normalmente abre de 8:00 a 22:00."
+guia: /assets/guias/guia-sevilla-chenoaventuras.pdf
+guiaTitulo: 'Guía Sevilla en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Sevilla lo que más conviene reservar es una <strong>visita guiada al Real Alcázar</strong> y a la <strong>catedral</strong>, y un <strong>paseo en barco</strong> por el Guadalquivir. Itálica, Carmona y la Sierra de Aracena son buenas excursiones de medio día o de un día.</div>
 
@@ -86,7 +88,7 @@ Sevilla se ve a pie, pero algunas visitas son mejores con guía. Esto es lo que 
 
 <p>Más ciudades en <a href="/blog/que-reservar-en-espana.html">qué reservar en España</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>, <a href="/blog/isla-magica-sevilla.html">Isla Mágica</a> y <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>, <a href="/blog/isla-magica-sevilla.html">Isla Mágica</a>, <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a>, <a href="/blog/palacio-de-las-duenas-sevilla.html">el palacio de las Dueñas</a> y <a href="/blog/torre-del-oro-sevilla.html">la Torre del Oro</a>.</p>
 
 <!--faq-->
 

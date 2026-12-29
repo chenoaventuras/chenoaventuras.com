@@ -41,8 +41,8 @@ faq:
     a: "Sí. El valle empieza prácticamente a la salida de la ciudad y hay más alojamiento que en los pueblos. En la floración conviene reservar con meses."
   - q: "¿Qué día es el mercado de Plasencia?"
     a: "El martes, en la Plaza Mayor. El Martes Mayor se celebra a principios de agosto."
-guia: /assets/guias/guia-norte-de-caceres-chenoaventuras.pdf
-guiaTitulo: 'Guía Norte de Cáceres en PDF'
+guia: /assets/guias/guia-caceres-chenoaventuras.pdf
+guiaTitulo: 'Guía Cáceres en PDF'
 ---
 En **Plasencia** no hay una catedral: hay **dos, pegadas la una a la otra**. Empezaron a derribar la vieja para levantar la nueva, se acabó el dinero y así se quedaron para siempre. Solo por ver esa costura de piedra ya merece la pena parar.
 

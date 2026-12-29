@@ -26,6 +26,8 @@ faq:
     a: "Entre una hora y hora y media para lo esencial; más si subes a la torre o haces visita guiada."
   - q: "¿Medina Azahara es gratis?"
     a: "La entrada es gratuita para ciudadanos de la UE; el autobús desde Córdoba y la lanzadera sí se pagan. Cierra los lunes."
+guia: /assets/guias/guia-cordoba-chenoaventuras.pdf
+guiaTitulo: 'Guía Córdoba en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Córdoba, la entrada general de la <strong>Mezquita-Catedral</strong> cuesta <strong>15 €</strong> (12 € reducida; menores de 10 años, gratis) según su web oficial. También puedes entrar gratis de lunes a sábado de 8:30 a 9:30, salvo celebraciones. <strong>Medina Azahara</strong> merece una reserva aparte.</div>
 

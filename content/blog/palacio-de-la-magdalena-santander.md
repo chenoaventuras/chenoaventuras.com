@@ -35,8 +35,8 @@ faq:
     a: "No. Se sube a pie, unos 15 minutos, o en el tren turístico."
   - q: "¿Qué serie se grabó allí?"
     a: "«Gran Hotel». El palacio era la fachada del hotel."
-guia: /assets/guias/guia-santander-chenoaventuras.pdf
-guiaTitulo: 'Guía Santander en PDF'
+guia: /assets/guias/guia-cantabria-chenoaventuras.pdf
+guiaTitulo: 'Guía Cantabria en PDF'
 ---
 La ciudad de **Santander** le regaló un palacio a un rey para que viniera de vacaciones. Y funcionó: la familia real pasó aquí casi veinte veranos. El **palacio de la Magdalena** está en la punta de una península con playas, pinos y acantilados, y todo lo de fuera es **gratis**.
 

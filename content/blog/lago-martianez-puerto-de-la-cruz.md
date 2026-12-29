@@ -131,7 +131,7 @@ El complejo está en la avenida de Colón, en el paseo marítimo de **Puerto de 
 
 <p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Puerto de la Cruz va del 20 de enero al 14 de febrero, con el divertido Ponte Tacón el viernes 12. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a>, <a href="/blog/masca-que-ver.html">Masca y su barranco</a>, <a href="/blog/garachico-que-ver.html">qué ver en Garachico</a> y <a href="/blog/la-orotava-que-ver.html">qué ver en La Orotava</a>.</p>
 
 <!--faq-->
 

@@ -24,6 +24,8 @@ faq:
     a: "Gaztelugatxe con Guernica y Bermeo, y San Sebastián con Hondarribia y Getaria."
   - q: "¿Hay que reservar Gaztelugatxe?"
     a: "Es gratis, pero en Semana Santa, puentes, fines de semana de primavera y otoño y todos los días de verano hay que reservar en la web de la Diputación."
+guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
+guiaTitulo: 'Guía Bizkaia en PDF'
 ---
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Bilbao, la entrada del <strong>Museo Guggenheim</strong> cuesta <strong>15 €</strong> para adultos según su web oficial (menores de 18, gratis). Para <strong>San Juan de Gaztelugatxe</strong> hace falta reservar el acceso, y una excursión organizada evita complicarse con el transporte.</div>
 
