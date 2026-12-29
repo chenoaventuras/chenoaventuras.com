@@ -81,7 +81,7 @@ La gran protagonista del pueblo es la **Catedral de la Asunción**, que combina 
 
 ## ¿Cuánto cuesta entrar a la catedral de El Burgo de Osma?
 
-Según la web de Turismo de Castilla y León (consultada en noviembre de 2026), la entrada general cuesta **8 €** y la visita guiada **10 €**. Hay tarifa reducida de **7 €** para mayores de 65 años y de **5 €** para jóvenes de 12 a 18 años; los menores de 12 años y las personas con discapacidad superior al 65 % entran gratis. Además, **los miércoles no festivos por la tarde el acceso es gratuito**. Durante las celebraciones religiosas no hay visitas turísticas y el horario cambia según la temporada, así que míralo antes en la [web de la catedral](https://www.catedralburgodeosma.com).
+Según la web de Turismo de Castilla y León (consultada en noviembre de 2026), la entrada general cuesta **8 €** y la visita guiada **10 €**. Hay tarifa reducida de **7 €** para mayores de 65 años y de **5 €** para jóvenes de 12 a 18 años; los menores de 12 años y las personas con discapacidad superior al 65 % entran gratis. Además, **los miércoles no festivos por la tarde el acceso es gratuito**. En invierno abre **de martes a sábado, de 10:30 a 14:00 y de 16:00 a 18:00, y los domingos de 10:30 a 14:00**; el 31 de diciembre y el 4 de enero, solo por la mañana, y el 1 de enero cierra. La **torre está cerrada por obras**. Durante las celebraciones religiosas no hay visitas, así que míralo antes en la [web de la catedral](https://www.catedralburgodeosma.com) (consultada el 29 de diciembre).
 
 ## Una de las farmacias más antiguas de España
 

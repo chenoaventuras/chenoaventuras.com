@@ -3,6 +3,7 @@ title: 'Segura de la Sierra: el pueblo del castillo más alto de Jaén'
 seoTitle: 'Qué ver en Segura de la Sierra: castillo, baños árabes y vistas'
 seoDescription: 'Qué ver en Segura de la Sierra (Jaén), uno de los pueblos más bonitos de España: el castillo a más de 1.100 metros con vistas a la Sierra de Segura, los baños árabes, la plaza de toros junto a la muralla y el recuerdo de Jorge Manrique.'
 date: 2026-11-19T16:00:00.000Z
+updated: 2026-12-29
 lugar: 'Segura de la Sierra'
 provincia: 'Jaén'
 lat: 38.2967
@@ -25,7 +26,7 @@ faq:
   - q: "¿Qué ver en Segura de la Sierra?"
     a: "El castillo, con su torre del homenaje y vistas a la sierra; los baños árabes; la plaza de toros junto a la muralla; la iglesia de Nuestra Señora del Collado; la casa de Jorge Manrique y las calles blancas del pueblo."
   - q: "¿Cuánto cuesta entrar al castillo de Segura de la Sierra?"
-    a: "Alrededor de 4 €. Dentro hay un centro de interpretación. Los horarios cambian según la temporada: confírmalos con el Ayuntamiento antes de ir."
+    a: "Alrededor de 4 €. Dentro hay un centro de interpretación. De noviembre a abril abre de martes a domingo, de 10:00 a 14:00 y de 16:00 a 18:30; de mayo a octubre, de 10:30 a 14:00 y de 17:00 a 20:30, según Jaén Paraíso Interior."
   - q: "¿Nació Jorge Manrique en Segura de la Sierra?"
     a: "Según la tradición local sí: Segura lo considera hijo del pueblo y le dedica una estatua. Otras localidades, como Paredes de Nava (Palencia), también reclaman ser su cuna."
   - q: "¿Cómo llegar a Segura de la Sierra?"
@@ -48,7 +49,7 @@ Te cuento qué ver y cómo llegar 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el noreste de <strong>Jaén</strong>, en la Sierra de Segura, al norte del Parque Natural de Cazorla.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el pueblo y el castillo. Combínalo con otros pueblos de la sierra.</p></div>
-<div class="guide__tip"><h3>🎟️ Castillo</h3><p>Unos <strong>4 €</strong>, con centro de interpretación. Confirma el horario antes de ir.</p></div>
+<div class="guide__tip"><h3>🎟️ Castillo</h3><p>Unos <strong>4 €</strong>, con centro de interpretación. En invierno, de martes a domingo: 10:00–14:00 y 16:00–18:30.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Segura de la Sierra</h2></div>
@@ -78,4 +79,4 @@ Te cuento qué ver y cómo llegar 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en noviembre de 2026 (Jaén Paraíso Interior y Los Pueblos Más Bonitos de España). El precio y el horario del castillo pueden cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Segura_de_la_Sierra,_en_Ja%C3%A9n_(Espa%C3%B1a).jpg" target="_blank" rel="noopener">marcialsalcedo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:DSC00226-Segura_de_la_Sierra-Jaen.jpg" target="_blank" rel="noopener">Rafael Tello</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:DSC00215-Segura_de_la_Sierra-Jaen.jpg" target="_blank" rel="noopener">Rafael Tello</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:DSC00161-Segura_de_la_Sierra-Jaen.jpg" target="_blank" rel="noopener">Rafael Tello</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:DSC00233-Segura_de_la_Sierra-Jaen.jpg" target="_blank" rel="noopener">Rafael Tello</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:DSC00227-Segura_de_la_Sierra-Jaen.jpg" target="_blank" rel="noopener">Rafael Tello</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en noviembre de 2026; horarios y precios, revisados el 29 de diciembre (Jaén Paraíso Interior y Los Pueblos Más Bonitos de España). El precio y el horario del castillo pueden cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Segura_de_la_Sierra,_en_Ja%C3%A9n_(Espa%C3%B1a).jpg" target="_blank" rel="noopener">marcialsalcedo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:DSC00226-Segura_de_la_Sierra-Jaen.jpg" target="_blank" rel="noopener">Rafael Tello</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:DSC00215-Segura_de_la_Sierra-Jaen.jpg" target="_blank" rel="noopener">Rafael Tello</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:DSC00161-Segura_de_la_Sierra-Jaen.jpg" target="_blank" rel="noopener">Rafael Tello</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:DSC00233-Segura_de_la_Sierra-Jaen.jpg" target="_blank" rel="noopener">Rafael Tello</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:DSC00227-Segura_de_la_Sierra-Jaen.jpg" target="_blank" rel="noopener">Rafael Tello</a> (CC BY-SA 4.0).</p>

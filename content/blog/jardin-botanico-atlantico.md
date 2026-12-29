@@ -34,10 +34,10 @@ faq:
   - q: "¿Cuántas plantas tiene?"
     a: "Unas 30.000 plantas de unas 2.000 especies."
   - q: "¿Se puede visitar todo el año?"
-    a: "Sí; confirma horarios y precios."
+    a: "Sí. En invierno abre de martes a domingo, de 10:00 a 18:00, con última entrada a las 17:15; cierra los lunes. El precio actual, en el 985 185 130 o en la web municipal."
   - q: "¿Qué más hay cerca?"
     a: "La Laboral y el centro de Gijón."
-updated: 2026-11-01
+updated: 2026-12-29
 guia: /assets/guias/guia-asturias-centro-chenoaventuras.pdf
 guiaTitulo: 'Guía Centro de Asturias en PDF'
 ---
@@ -45,7 +45,7 @@ Un jardín en Cabueñes (Gijón) con **unas 30.000 plantas de unas 2.000 especie
 
 Te cuento qué ver y qué tener en cuenta 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Jardín Botánico Atlántico</strong> (Cabueñes, Gijón) abrió en 2003 y tiene unas 30.000 plantas de unas 2.000 especies, en unas 25 hectáreas frente a la Universidad Laboral. Los horarios y precios cambian por temporada: confírmalos en la web oficial.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Jardín Botánico Atlántico</strong> (Cabueñes, Gijón) abrió en 2003 y tiene unas 30.000 plantas de unas 2.000 especies, en unas 25 hectáreas frente a la Universidad Laboral. <strong>Horario de invierno</strong> (hasta el 14 de mayo): de martes a domingo, de 10:00 a 18:00; última entrada, 17:15.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌿</b><span>2.000 especies</span></div><div><b>🏛️</b><span>Quintana de Rionda</span></div><div><b>💧</b><span>Cascadas</span></div><div><b>🥾</b><span>Caminos</span></div><div><b>🌳</b><span>Colecciones</span></div></div>
@@ -59,7 +59,7 @@ Te cuento qué ver y qué tener en cuenta 👇
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>
-<p>El jardín incluye espacios expositivos como el <strong>edificio de recepción</strong>, la <strong>Quintana de Rionda</strong> y <strong>El Llagar</strong>. <strong>Consulta horarios y precios</strong> en la web oficial: cambian según la temporada.</p>
+<p>El jardín incluye espacios expositivos como el <strong>edificio de recepción</strong>, la <strong>Quintana de Rionda</strong> y <strong>El Llagar</strong>. Del 16 de septiembre al 14 de mayo abre de <strong>martes a domingo, de 10:00 a 18:00</strong>. Para el precio actual, llama al 985 185 130.</p>
 
 <!--enr-->
 <div class="guide__head"><span class="eyebrow">Novedad 2026</span><h2>La Isla: el jardín que se abrió por primera vez</h2></div>
@@ -87,4 +87,4 @@ Te cuento qué ver y qué tener en cuenta 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Atl%C3%A1ntico_6.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Atl%C3%A1ntico_7.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Atl%C3%A1ntico_8.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Atl%C3%A1ntico_5.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Atl%C3%A1ntico_6.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Atl%C3%A1ntico_7.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Atl%C3%A1ntico_8.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Atl%C3%A1ntico_5.jpg" target="_blank" rel="noopener">Mentxuwiki</a> (CC BY-SA 4.0).</p>

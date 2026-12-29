@@ -51,7 +51,7 @@ No es de Gaudí, y por eso mucha gente se lo salta. Error. Te cuento cómo visit
 
 <div class="guide__head"><span class="eyebrow">Entradas</span><h2>Precio y horario del Palau de la Música</h2></div>
 <ul class="guide__prices"><li><span>Por libre</span><b>20 €</b></li><li><span>Con guía</span><b>24 €</b></li><li><span>Horario</span><b>9:00-15:30</b></li><li><span>Duración</span><b>50 min</b></li></ul>
-<p>Son los datos de la <a href="https://www.palaumusica.cat/es/visitas-al-palau_1158645" target="_blank" rel="noopener">web oficial</a>. Las taquillas abren de lunes a sábado de 8:30 a 21:00 y los domingos hasta las 15:30. <strong>Reserva</strong>: los turnos guiados van por idiomas y puede haber cambios si hay ensayo o concierto.</p>
+<p>Son los datos de la <a href="https://www.palaumusica.cat/es/prepara-la-visita_1567692" target="_blank" rel="noopener">web oficial</a>. Las taquillas abren de lunes a sábado de 8:30 a 21:00 y los domingos hasta las 15:30. <strong>Reserva</strong>: los turnos guiados van por idiomas y puede haber cambios si hay ensayo o concierto.</p>
 
 <!--actividades-->
 

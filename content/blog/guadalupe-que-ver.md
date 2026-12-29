@@ -1,7 +1,9 @@
 ---
 title: 'Qué ver en Guadalupe: el monasterio con los Zurbarán y la Virgen de Extremadura'
 seoTitle: 'Qué ver en Guadalupe: Real Monasterio, Zurbarán y Geoparque'
+seoDescription: 'Qué ver en Guadalupe (Cáceres): el monasterio cuesta 7 € y abre de 9:30 a 12:50 y de 15:30 a 17:50. La plaza, el casco medieval y rutas por las Villuercas.'
 date: 2026-10-11T09:40:00.000Z
+updated: 2026-12-29
 lugar: 'Guadalupe'
 lat: 39.4523
 lng: -5.3277
@@ -17,7 +19,9 @@ faq:
   - q: "¿Qué ver en Guadalupe?"
     a: "El Real Monasterio (basílica, claustro mudéjar, sacristía con cuadros de Zurbarán, museos y camarín de la Virgen), la Plaza de Santa María y el pueblo."
   - q: "¿Cuánto dura la visita al Monasterio de Guadalupe?"
-    a: "La visita guiada dura alrededor de una hora. Consulta los horarios porque se hace por turnos."
+    a: "Entre 45 y 50 minutos. Se entra en grupo, por orden de llegada, de 9:30 a 12:50 y de 15:30 a 17:50, todos los días salvo el 1 de enero y el 25 de diciembre."
+  - q: "¿Cuánto cuesta visitar el Monasterio de Guadalupe?"
+    a: "7 € los adultos, 6 € los mayores de 65 años y 3 € los niños de 4 a 13. Los menores de 4 no pagan. Las entradas se compran en la tienda del monasterio y no se reservan."
   - q: "¿Por qué es famoso el Monasterio de Guadalupe?"
     a: "Por la Virgen de Guadalupe, patrona de Extremadura, por su relación con Colón y América y por los Zurbarán de su sacristía. Es Patrimonio de la Humanidad desde 1993."
   - q: "¿Qué es el Geoparque Villuercas-Ibores-Jara?"
@@ -55,7 +59,7 @@ Un monasterio gigantesco que parece un castillo, plantado en mitad de un pueblo 
 
 Aquí está la Virgen de Guadalupe, patrona de Extremadura, y una de las mejores colecciones de Zurbarán. Te cuento qué ver 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el este de Cáceres, en las <strong>Villuercas</strong>: a unas 2 horas de Cáceres y casi 3 de Madrid. Las carreteras son de curvas. <strong>Tiempo:</strong> Medio día para el monasterio y el pueblo. Si te gusta la naturaleza, quédate a hacer rutas por el Geoparque.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el este de Cáceres, en las <strong>Villuercas</strong>: a unas 2 horas de Cáceres y casi 3 de Madrid. Las carreteras son de curvas. <strong>Tiempo:</strong> Medio día para el monasterio y el pueblo. Si te gusta la naturaleza, quédate a hacer rutas por el Geoparque. <strong>Monasterio:</strong> <strong>7 €</strong>, de 9:30 a 12:50 y de 15:30 a 17:50.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Real Monasterio</span></div><div><b>🎨</b><span>Ocho Zurbarán</span></div><div><b>⛪</b><span>Basílica</span></div><div><b>🏘️</b><span>Plaza de Santa María</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div></div>
@@ -63,7 +67,7 @@ Aquí está la Virgen de Guadalupe, patrona de Extremadura, y una de las mejores
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Guadalupe</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el este de Cáceres, en las <strong>Villuercas</strong>: a unas 2 horas de Cáceres y casi 3 de Madrid. Las carreteras son de curvas.</p></div>
-<div class="guide__tip"><h3>🎟️ Visita</h3><p>El interior del monasterio se ve en <strong>visita guiada</strong> por turnos. Consulta horarios y precio antes de ir.</p></div>
+<div class="guide__tip"><h3>🎟️ Visita</h3><p><strong>7 €</strong> (6 € mayores de 65, 3 € de 4 a 13 años). Se entra en grupo y acompañado, de <strong>9:30 a 12:50</strong> y de <strong>15:30 a 17:50</strong>. No se reserva: la entrada se compra en la tienda.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el monasterio y el pueblo. Si te gusta la naturaleza, quédate a hacer rutas por el Geoparque.</p></div>
 </div>
 
@@ -99,4 +103,4 @@ Aquí está la Virgen de Guadalupe, patrona de Extremadura, y una de las mejores
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AReal_Monasterio_de_Santa_Mar%C3%ADa_de_Guadalupe._Fachada.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AFachada_principal_del_Monasterio_de_Santa_Mar%C3%ADa_de_Guadalupe_%28detalle%29.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3A10140_Guadalupe%2C_C%C3%A1ceres%2C_Spain_-_panoramio_%283%29.jpg" target="_blank" rel="noopener">Arild Helgeland</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AGuadalupe_-_Plaza_de_Santa_Mar%C3%ADa_05.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Retablo_mayor_del_Real_Monasterio_de_Santa_Mar%C3%ADa_de_Guadalupe.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AReal_Monasterio_de_Santa_Mar%C3%ADa_de_Guadalupe._Fachada.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AFachada_principal_del_Monasterio_de_Santa_Mar%C3%ADa_de_Guadalupe_%28detalle%29.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3A10140_Guadalupe%2C_C%C3%A1ceres%2C_Spain_-_panoramio_%283%29.jpg" target="_blank" rel="noopener">Arild Helgeland</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3AGuadalupe_-_Plaza_de_Santa_Mar%C3%ADa_05.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Retablo_mayor_del_Real_Monasterio_de_Santa_Mar%C3%ADa_de_Guadalupe.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0).</p>
