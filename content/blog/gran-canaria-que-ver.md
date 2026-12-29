@@ -122,6 +122,8 @@ Casi la mitad de la isla es **Reserva de la Biosfera**. Te dejo mis 17 imprescin
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Gran Canaria en 4 días</h2><ul><li><b>Día 1 · Las Palmas y Arucas</b>: Vegueta por la mañana, Las Canteras y, de tarde, <a href="/blog/arucas.html">Arucas</a>.</li><li><b>Día 2 · Norte</b>: Caldera de Bandama, Teror, el <a href="/blog/faro-de-sardina.html">Faro de Sardina</a> al atardecer y las <a href="/blog/piscinas-naturales-agaete.html">piscinas de Agaete</a>.</li><li><b>Día 3 · Cumbres y este</b>: Roque Nublo temprano, Tejeda, el Bentayga y Artenara; de camino al sur, el <a href="/blog/barranco-de-las-vacas.html">Barranco de las Vacas</a> y <a href="/blog/guayadeque.html">Guayadeque</a>.</li><li><b>Día 4 · Sur</b>: Barranco de Fataga, Dunas de Maspalomas, <a href="/blog/patalavaca.html">Patalavaca</a>, <a href="/blog/azulejos-de-veneguera.html">Los Azulejos de Veneguera</a> y atardecer en <a href="/blog/puerto-de-mogan.html">Puerto de Mogán</a>.</li></ul></div>
 
 
+<p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
+
 <!--faq-->
 
 <p>🎭 En marzo, el sur de la isla se disfraza: mira el <a href="/blog/carnaval-de-maspalomas-2027.html">Carnaval de Maspalomas 2027</a>.</p>

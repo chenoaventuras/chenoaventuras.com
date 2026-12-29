@@ -84,6 +84,8 @@ Tiene buen tamaño, paseo junto al mar y viento para los del windsurf. Te cuento
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>¿Costa Teguise, Puerto del Carmen o Playa Blanca?</b>: la primera, para moverte por el norte. Puerto del Carmen tiene más ambiente. Y <a href="/blog/playa-blanca-lanzarote-que-ver.html">Playa Blanca</a>, las playas de Papagayo y el ferry a Fuerteventura.</li><li><b>Trae una chaqueta</b>: de noche, con el viento, se agradece hasta en agosto.</li><li><b>Reserva Manrique por la mañana</b>: a mediodía llegan los autobuses.</li><li><b>Más ideas</b>: en la <a href="/blog/lanzarote-que-ver.html">guía de Lanzarote</a>.</li></ul></div>
 
+<p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -84,6 +84,8 @@ Muy cerca tienes [Masca](/blog/masca-que-ver.html), y para el resto de la isla, 
 
 <p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
 
+<p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
+
 <!--faq-->
 
 <p>🌊 ¿Duermes en el norte? Aquí va <a href="/blog/puerto-de-la-cruz-que-ver.html">qué ver en Puerto de la Cruz</a>, a media hora.</p>

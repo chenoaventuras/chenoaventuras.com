@@ -80,6 +80,8 @@ Te cuento cómo llegar, el sendero y lo que no debes hacer 👇
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/oasis-wildlife-fuerteventura.html">Oasis Wildlife, el zoo de La Lajita</a>.</p>
 
+<p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

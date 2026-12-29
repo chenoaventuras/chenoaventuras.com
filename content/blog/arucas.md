@@ -66,6 +66,8 @@ Te cuento qué ver y cómo organizarte 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Empieza por la iglesia</b>: y luego pasea por el casco antiguo.</li><li><b>Reserva la destilería</b>: para la visita guiada, si te interesa el ron.</li><li><b>Sube a la Montaña de Arucas</b>: con cielo despejado las vistas valen la pena.</li><li><b>Combínalo con Teror o Firgas</b>: están a pocos kilómetros.</li></ul></div>
 
+<p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

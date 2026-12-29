@@ -84,6 +84,8 @@ Te cuento cómo llegar y qué se puede (y qué no) hacer 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/playa-de-papagayo.html">Playa de Papagayo</a>, <a href="/blog/lanzarote-que-ver.html">qué ver en Lanzarote</a> y <a href="/blog/mirador-del-rio.html">Mirador del Río</a>.</p>
 
+<p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
+
 <!--faq-->
 
 <p>🏖️ A 20 minutos tienes <a href="/blog/playa-blanca-lanzarote-que-ver.html">Playa Blanca</a>, buena parada para comer y bañarse.</p>

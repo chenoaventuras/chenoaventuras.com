@@ -90,6 +90,8 @@ Tiene playas negras diseñadas por **César Manrique**, un jardín botánico del
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Antes de ir</h2><ul><li><b>Chaqueta ligera</b>: en el norte puede haber nubes mientras en el sur pega el sol.</li><li><b>Escarpines</b>: la arena negra quema y hay piedra.</li><li><b>No es el sur</b>: si buscas sol seguro y playa de toalla, duerme en Costa Adeje. Si quieres pueblo y naturaleza, aquí.</li><li><b>Los atascos</b>: la TF-5 se carga a primera hora hacia Santa Cruz.</li></ul></div>
 
+<p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

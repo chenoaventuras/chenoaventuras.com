@@ -81,6 +81,8 @@ Te cuento cómo llegar y qué esperar 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/gran-canaria-que-ver.html">qué ver en Gran Canaria</a>, <a href="/blog/puerto-de-mogan.html">Puerto de Mogán</a> y <a href="/blog/roque-nublo.html">Roque Nublo</a>.</p>
 
+<p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

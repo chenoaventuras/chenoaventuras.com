@@ -116,6 +116,8 @@ Es **Reserva de la Biosfera** y se recorre de norte a sur en unas dos horas de c
 
 <p>🎬 El sur de la isla sale en «Han Solo»: mira <a href="/blog/star-wars-en-espana.html">los lugares de Star Wars en España</a>.</p>
 
+<p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

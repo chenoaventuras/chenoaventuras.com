@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/free-tour-las-canteras/"
 faqTitulo: "Dudas sobre las piscinas naturales de Agaete"
 faq:
+  - q: "¿Están abiertas las piscinas naturales de Agaete?"
+    a: "El acceso se cortó el 11 de abril de 2026 por agua contaminada. El control del 10 de noviembre de 2026 salió apto para el baño, pero no hemos encontrado un aviso oficial de reapertura. Llama al Ayuntamiento de Agaete (928 554 382) antes de ir."
   - q: "¿Por qué se llaman Las Salinas de Agaete?"
     a: "Porque en ese punto funcionó una pequeña salina desde el siglo XVII hasta mediados del siglo XX. Las piscinas ocupan su lugar."
   - q: "¿Cuánto cuesta bañarse en las piscinas naturales de Agaete?"
@@ -44,13 +46,15 @@ faq:
     a: "Cerca de Puerto de las Nieves; hay un aparcamiento a unos 200 metros de las piscinas."
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 Tres piscinas de agua de mar encajadas en la roca volcánica, a pocos pasos del pueblo marinero de **Puerto de las Nieves**. Las **piscinas naturales de Agaete** (Las Salinas) están en el noroeste de Gran Canaria y son uno de los mejores sitios de la isla para bañarte sin olas.
 
 Te cuento cómo llegar y qué saber antes de meterte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>piscinas naturales de Agaete</strong> (Las Salinas) son <strong>tres piscinas de agua de mar gratis</strong> y sin horario en la roca volcánica de Puerto de las Nieves, en el noroeste de Gran Canaria. El mar las renueva con las mareas y cada una tiene una profundidad distinta, así que ojo con los niños. Lleva <strong>calzado de agua</strong>: el fondo es de piedras.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>piscinas naturales de Agaete</strong> (Las Salinas) son <strong>tres piscinas de agua de mar gratis</strong> y sin horario en la roca volcánica de Puerto de las Nieves, en el noroeste de Gran Canaria. El mar las renueva con las mareas y cada una tiene una profundidad distinta, así que ojo con los niños. Lleva <strong>calzado de agua</strong>: el fondo es de piedras. Mejor con <strong>marea baja o media</strong>.</div>
+
+<div class="article__callout"><strong>¿Están abiertas ahora?</strong> El <strong>11 de abril de 2026</strong> el Ayuntamiento cortó el acceso por agua contaminada. No he encontrado un aviso oficial de reapertura, pero el control sanitario del <strong>10 de noviembre de 2026</strong> salió bien y Sanidad las da como aptas para el baño. Antes de ir, llama al Ayuntamiento (928 554 382) y, si ves una valla o un cartel, no te bañes.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Excursión al Valle de Agaete. <a class="btn" href="https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-valle-agaete/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
@@ -91,7 +95,7 @@ Te cuento cómo llegar y qué saber antes de meterte 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve con marea y mar tranquilos</b>: con oleaje fuerte no es buen plan para bañarse.</li><li><b>Llega temprano en verano</b>: cuanto antes, más tranquilidad.</li><li><b>Come en Puerto de las Nieves</b>: el pescado del día en el paseo marítimo.</li><li><b>Alarga la excursión</b>: el Valle de Agaete queda a unos 10 minutos en coche.</li></ul></div>
 
-<p>Si estás por la zona, no te pierdas también: <a href="/blog/faro-de-sardina.html">Faro de Sardina</a>, <a href="/blog/gran-canaria-que-ver.html">qué ver en Gran Canaria</a> y <a href="/blog/puerto-de-mogan.html">Puerto de Mogán</a>.</p>
+<p>Si estás por la zona, no te pierdas también: <a href="/blog/faro-de-sardina.html">Faro de Sardina</a>, <a href="/blog/gran-canaria-que-ver.html">qué ver en Gran Canaria</a> y <a href="/blog/puerto-de-mogan.html">Puerto de Mogán</a>. Y si te gustan los charcos, mira <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>.</p>
 
 <!--faq-->
 

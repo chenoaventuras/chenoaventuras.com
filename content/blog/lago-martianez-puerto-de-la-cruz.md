@@ -134,6 +134,8 @@ El complejo está en la avenida de Colón, en el paseo marítimo de **Puerto de 
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a>, <a href="/blog/masca-que-ver.html">Masca y su barranco</a>, <a href="/blog/garachico-que-ver.html">qué ver en Garachico</a> y <a href="/blog/la-orotava-que-ver.html">qué ver en La Orotava</a>.</p>
 
+<p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
+
 <!--faq-->
 
 ¿Conocías el Lago Martiánez? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más rincones de Canarias, y échale un vistazo al resto del blog para tu próxima escapada.
