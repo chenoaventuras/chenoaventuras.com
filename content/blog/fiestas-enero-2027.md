@@ -76,6 +76,8 @@ Aquí tienes el <strong>calendario de enero de 2027</strong> y las que más mere
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Antes de ir</h2><ul><li><b>Reserva pronto</b>: son pueblos pequeños y hay pocas camas.</li><li><b>Mira la web del ayuntamiento</b> unos días antes: muchos programas salen a mediados de enero.</li><li><b>Llega temprano</b>: en casi todas se corta el tráfico.</li><li><b>Abrígate</b>: casi todo es en la calle, de noche o en la montaña.</li></ul></div>
 
+<p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

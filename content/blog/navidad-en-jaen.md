@@ -76,6 +76,8 @@ Te cuento qué hay, las fechas de la Cabalgata y qué ver en la ciudad del Santo
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Jaén</h2><ul><li><b>Por la mañana</b>: Catedral y casco antiguo.</li><li><b>17:30</b>: Paseo por Bernabé Soriano con las luces.</li><li><b>19:00</b>: Música y ambiente en el centro; consulta el programa del día.</li><li><b>Para cenar</b>: Tapas en el centro. Todo en mi guía de <a href="/blog/jaen-que-ver.html">qué ver en Jaén</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-jaen.html">catedral de Jaén</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

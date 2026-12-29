@@ -91,6 +91,8 @@ Para completar el viaje: el [Valle Salado de Añana](/blog/valle-salado-anana.ht
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>.</p>
 
+<p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

@@ -110,6 +110,8 @@ Te cuento qué ver, sus curiosidades y una ruta de costa salvaje a pocos minutos
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Sube al castillo a primera hora</b>: antes del calor y de los grupos.</li><li><b>Busca el Bufador un día de mar movida</b>: con el mar en calma apenas se nota.</li><li><b>Haz un tramo de la Serra d'Irta</b>: a pie o en bici por la pista que bordea la costa.</li><li><b>Ve fuera de agosto</b>: en primavera y otoño se disfruta muchísimo más.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-peniscola.html">castillo de Peñíscola</a>.</p>
+
 <!--faq-->
 
 <p>🎭 ¿Vienes en invierno? Del 23 de enero al 8 de febrero de 2027 tienes a 25 minutos el <a href="/blog/carnaval-de-vinaros-2027.html">Carnaval de Vinaròs</a>, uno de los grandes de la costa mediterránea.</p>

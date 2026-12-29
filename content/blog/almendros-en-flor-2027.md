@@ -71,6 +71,8 @@ Entre finales de enero y marzo, los campos se llenan de **flores blancas y rosad
 
 <!--actividades-->
 
+<p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
+
 <!--faq-->
 
 <p>📅 Más planes para este mes: <a href="/blog/fiestas-enero-2027.html">todas las fiestas de enero de 2027</a>, día a día.</p>

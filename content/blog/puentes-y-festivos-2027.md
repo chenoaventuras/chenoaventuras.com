@@ -86,6 +86,8 @@ El calendario laboral de **2027** ya está publicado en el BOE. Estas son las fe
 
 <p>Para ideas de fiestas con fecha, mira <a href="/blog/carnavales-espana-2027.html">Carnavales 2027</a>, <a href="/blog/fallas-valencia-2027.html">Fallas de Valencia</a> y <a href="/blog/san-fermin-pamplona-2027.html">San Fermín</a>.</p>
 
+<p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

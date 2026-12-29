@@ -99,6 +99,8 @@ Te cuento qué ver, desde el pórtico que conserva sus colores medievales hasta 
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/umbra-light-festival-vitoria-2027.html">Umbra Light Festival 2027</a>, <a href="/blog/condado-de-trevino.html">Condado de Treviño</a> y <a href="/blog/calle-laurel-logrono.html">calle Laurel de Logroño</a>.</p>
 
+<p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

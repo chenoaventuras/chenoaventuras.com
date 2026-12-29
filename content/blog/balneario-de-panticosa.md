@@ -104,6 +104,8 @@ Así se vive una tarde de termas en plena alta montaña 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve después de una ruta</b> — las termas sientan de maravilla con las piernas cansadas.</li><li><b>Lleva gorro y chanclas</b> — te ahorras comprarlos allí.</li><li><b>Da un paseo por el lago</b> — antes o después del spa: el entorno es gratis y precioso.</li><li><b>En invierno</b> — combínalo con un día de esquí en Formigal o Panticosa.</li></ul><p>Termas a más de 1.600 metros con picos alrededor: difícil encontrar un sitio mejor para desconectar 🧖</p></div>
 
+<p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te vas al Pirineo?</h2><p>En mi guía completa tienes los pueblos, rutas, cascadas e ibones del Pirineo Aragonés, zona por zona.</p><a class="btn guide__btn" href="/blog/pirineo-aragones-que-ver.html">Ver la guía del Pirineo</a><a class="btn btn--ghost guide__dl guide__dl--cta" href="#guia-gratis">📱 Recibir la guía PDF</a><p class="guide__follow">Y si te gustan estos planes, sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>.</p></div>

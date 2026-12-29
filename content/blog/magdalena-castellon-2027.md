@@ -117,6 +117,8 @@ En **2027** van del **27 de febrero al 7 de marzo**. Te cuento las fechas y qué
 
 <p>📅 Más fiestas de 2027: <a href="/blog/fallas-valencia-2027.html">Fallas de Valencia</a> · <a href="/blog/la-tomatina-bunol-2027.html">La Tomatina</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-peniscola.html">castillo de Peñíscola</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

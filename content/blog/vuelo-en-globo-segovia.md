@@ -127,6 +127,8 @@ Puedes ver la ciudad en [Google Maps](https://www.google.com/maps/search/?api=1&
 
 Te queda todo el día por delante: sube al **Alcázar**, come **cochinillo** y acércate a ver el acueducto de cerca. Te lo cuento todo en mi [guía de Segovia](/blog/acueducto-de-segovia.html). Y si te ha gustado volar, en el blog también tienes el [vuelo en globo en Marrakech](/blog/vuelo-globo-marrakech.html).
 
+<p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
+
 <!--faq-->
 
 ¿Te animarías a volar en globo sobre Segovia? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más experiencias únicas por España, y échale un vistazo al resto del blog para tu próxima aventura.

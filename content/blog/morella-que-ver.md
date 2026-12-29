@@ -91,7 +91,7 @@ Te cuento qué ver, cómo subir al castillo, la escalera imposible de su basíli
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Para en la carretera</b> al llegar: la vista de Morella sobre la roca es la mejor foto.</li><li><b>Calzado cómodo</b>: todo son cuestas.</li><li><b>Abrígate</b>: a mil metros, en invierno hace mucho frío y a veces nieva.</li><li><b>Ve en temporada de trufa</b> si te gusta comer bien.</li><li><b>Compra flaons</b> en un horno del pueblo.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/valderrobres-que-ver.html">Qué ver en Valderrobres</a>, <a href="/blog/mirambel-que-ver.html">Mirambel</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/valderrobres-que-ver.html">Qué ver en Valderrobres</a>, <a href="/blog/mirambel-que-ver.html">Mirambel</a> y <a href="/blog/castillo-de-peniscola.html">castillo de Peñíscola</a>.</p>
 
 <p>🎭 A una hora, en la costa, se celebra del 23 de enero al 8 de febrero de 2027 el <a href="/blog/carnaval-de-vinaros-2027.html">Carnaval de Vinaròs</a>.</p>
 

@@ -115,6 +115,8 @@ Y a 15 minutos tienes los **Pinares de Rodeno**: rocas rojas, pinturas rupestres
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube a la muralla al atardecer</b>: la luz sobre las casas rosadas es espectacular.</li><li><b>Duerme allí</b>: cuando se van las excursiones, el pueblo de noche es otro.</li><li><b>Haz una ruta en Rodeno</b>: las rutas de las pinturas rupestres son cortas y aptas para casi todos.</li><li><b>¿Escalas?</b>: Rodeno es uno de los grandes destinos de búlder de Europa: lleva tu crashpad.</li></ul></div>
 
+<p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

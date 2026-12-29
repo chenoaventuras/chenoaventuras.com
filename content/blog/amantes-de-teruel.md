@@ -96,6 +96,8 @@ Visitar a los **Amantes de Teruel** es la excusa perfecta para descubrir una ciu
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz la visita completa</b>: torre, claustro y ándito valen mucho la pena, no te quedes solo en el mausoleo.</li><li><b>Ven en febrero</b>: con Las Bodas de Isabel de Segura toda la ciudad se viste de época.</li><li><b>Prueba el jamón de Teruel</b>: con denominación de origen y en cualquier bar del centro.</li><li><b>Duerme y sigue a Albarracín</b>: está a 40 minutos y juntos forman una escapada de dos días perfecta.</li></ul></div>
 
+<p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

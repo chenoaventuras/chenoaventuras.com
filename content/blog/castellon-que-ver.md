@@ -116,6 +116,8 @@ Castellón tiene una torre que se llama **«el soltero»**, un refugio de la gue
 
 Para seguir por la zona: [Valencia](/blog/valencia-que-ver.html), a una hora, o [Peñíscola](/blog/peniscola-que-ver.html), con su castillo sobre el mar.
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-peniscola.html">castillo de Peñíscola</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
