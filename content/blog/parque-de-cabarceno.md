@@ -103,6 +103,8 @@ Está a solo 17 km de Santander y es, con diferencia, el plan más famoso de Can
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Entra a primera hora</b>: los animales están más activos y coincides con las comidas y las exhibiciones.</li><li><b>Compra la entrada online</b>: te ahorras la cola de la taquilla en temporada alta.</li><li><b>Lleva tu comida</b>: hay zonas de picnic y te ahorras bastante. Eso sí, está prohibido dar de comer a los animales.</li><li><b>Planifica la telecabina</b>: hazla a media mañana o media tarde: la línea 1 pasa por el triángulo de los elefantes y la 2 por los rinocerontes y los osos.</li><li><b>Puedes salir y volver</b>: con la entrada validada puedes salir a comer fuera y regresar el mismo día.</li><li><b>Desde las 17:45</b>: empiezan a recoger a algunos animales: deja lo que más te apetezca ver para antes.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-magdalena-santander.html">palacio de la Magdalena</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

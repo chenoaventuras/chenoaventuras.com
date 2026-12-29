@@ -92,6 +92,8 @@ Te cuento cuánto cuesta, el horario, qué ver gratis y cómo llegar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Rodea el edificio antes de entrar</b>: lo de fuera es gratis y es medio museo.</li><li><b>Compra en la web oficial o con Civitatis</b>: la <a href="https://www.civitatis.com/es/bilbao/entradas-museo-guggenheim/?aid=110968" target="_blank" rel="noopener sponsored">entrada con audioguía</a> o la <a href="https://www.civitatis.com/es/bilbao/tour-museo-guggenheim/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada</a>.</li><li><b>Con menores de 18</b>, entran gratis: plan perfecto en familia.</li><li><b>Combínalo con</b> <a href="/blog/bilbao-que-ver.html">qué ver en Bilbao</a> y una escapada a <a href="/blog/san-juan-de-gaztelugatxe.html">San Juan de Gaztelugatxe</a>.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-mames-bilbao.html">San Mamés por dentro</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

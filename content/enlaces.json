@@ -42,6 +42,10 @@
   "alcaraz-que-ver": [
     "Alcaraz"
   ],
+  "alcazaba-de-almeria": [
+    "Alcazaba de Almería",
+    "alcazaba de Almería"
+  ],
   "alcazaba-de-malaga": [
     "Alcazaba de Málaga",
     "teatro romano de Málaga"
@@ -61,7 +65,6 @@
     "Corral de Comedias de Almagro"
   ],
   "almeria-que-ver": [
-    "Alcazaba de Almería",
     "qué ver en Almería",
     "Cable Inglés"
   ],
@@ -196,6 +199,10 @@
     "Barrio Gótico de Barcelona",
     "Barri Gòtic"
   ],
+  "basilica-del-pilar-zaragoza": [
+    "basílica del Pilar de Zaragoza",
+    "torre del Pilar"
+  ],
   "bateria-castillitos-cartagena": [
     "Batería de Castillitos",
     "Castillitos"
@@ -303,7 +310,6 @@
   ],
   "cadiz-que-ver": [
     "playa de la Caleta",
-    "Torre Tavira",
     "qué ver en Cádiz"
   ],
   "cala-comte-ibiza": [
@@ -361,6 +367,9 @@
     "cañones del Sil",
     "Ribeira Sacra"
   ],
+  "capilla-real-de-granada": [
+    "Capilla Real de Granada"
+  ],
   "capilla-sixtina-madrilena-san-antonio-alemanes": [
     "San Antonio de los Alemanes"
   ],
@@ -400,6 +409,9 @@
   ],
   "cartagena-que-ver": [
     "Cartagena"
+  ],
+  "casa-botines-leon": [
+    "Casa Botines"
   ],
   "casa-dali-portlligat": [
     "Portlligat"
@@ -451,6 +463,10 @@
     "Castillo de Loarre",
     "castillo de Loarre",
     "Loarre"
+  ],
+  "castillo-de-santa-barbara-alicante": [
+    "castillo de Santa Bárbara de Alicante",
+    "castillo de Santa Bárbara (Alicante)"
   ],
   "castillo-de-velez-blanco": [
     "castillo de Vélez-Blanco",
@@ -1452,6 +1468,10 @@
     "palacio de la Aljafería",
     "Aljafería"
   ],
+  "palacio-de-la-magdalena-santander": [
+    "palacio de la Magdalena",
+    "Palacio de la Magdalena"
+  ],
   "palacio-real-de-madrid": [
     "Palacio Real de Madrid"
   ],
@@ -1544,6 +1564,9 @@
   ],
   "pedraza-que-ver": [
     "Pedraza"
+  ],
+  "peine-del-viento-san-sebastian": [
+    "Peine del Viento"
   ],
   "pena-de-arias-montano-alajar": [
     "Peña de Arias Montano",
@@ -1679,6 +1702,10 @@
     "Puente de Vizcaya",
     "puente de Vizcaya"
   ],
+  "puente-nuevo-ronda": [
+    "Puente Nuevo de Ronda",
+    "puente Nuevo de Ronda"
+  ],
   "puerto-de-la-puebla-sierra-del-rincon": [
     "Sierra del Rincón",
     "Puerto de la Puebla"
@@ -1811,6 +1838,10 @@
   "san-juan-de-la-pena": [
     "San Juan de la Peña"
   ],
+  "san-mames-bilbao": [
+    "San Mamés de Bilbao",
+    "estadio de San Mamés"
+  ],
   "san-martin-del-castanar-que-ver": [
     "San Martín del Castañar"
   ],
@@ -1834,7 +1865,6 @@
   ],
   "san-sebastian-que-ver": [
     "playa de la Concha",
-    "Peine del Viento",
     "qué ver en San Sebastián",
     "Donostia"
   ],
@@ -1867,7 +1897,6 @@
     "San Miguel de Lillo"
   ],
   "santander-que-ver": [
-    "Palacio de la Magdalena",
     "Sardinero",
     "qué ver en Santander"
   ],
@@ -1987,6 +2016,14 @@
   "tazones-que-ver": [
     "Tazones"
   ],
+  "teatro-romano-de-cartagena": [
+    "teatro romano de Cartagena",
+    "Teatro Romano de Cartagena"
+  ],
+  "teatro-romano-de-merida": [
+    "teatro romano de Mérida",
+    "Teatro Romano de Mérida"
+  ],
   "teguise-que-ver": [
     "Teguise"
   ],
@@ -2045,6 +2082,9 @@
   ],
   "toros-de-guisando": [
     "Toros de Guisando"
+  ],
+  "torre-tavira-cadiz": [
+    "Torre Tavira"
   ],
   "torremolinos-que-ver": [
     "Torremolinos"
@@ -2164,7 +2204,6 @@
     "Zamora"
   ],
   "zaragoza-que-ver": [
-    "basílica del Pilar",
     "qué ver en Zaragoza"
   ],
   "zoo-aquarium-madrid": [

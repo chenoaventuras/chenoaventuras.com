@@ -107,6 +107,8 @@ Te cuento qué hay cada día, por dónde pasan los desfiles y qué necesita entr
 
 Para llenar el resto del día tienes [qué ver en Cartagena](/blog/cartagena-que-ver.html), [el submarino Peral](/blog/submarino-peral.html) y [la batería de Castillitos](/blog/bateria-castillitos-cartagena.html). Si te va la fiesta, mira [el Carnaval de Águilas](/blog/carnaval-de-aguilas-2027.html), [la Semana Santa de Cartagena](/blog/semana-santa-cartagena-2027.html) o [todos los carnavales de España 2027](/blog/carnavales-espana-2027.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

@@ -115,7 +115,7 @@ Todo el mundo conoce sus rascacielos. Casi nadie sabe que también tiene **un fu
 
 Para seguir por la Costa Blanca: [los rascacielos de Benidorm](/blog/benidorm-rascacielos.html), [Altea](/blog/altea-que-ver-costa-blanca.html), [Calpe y el Peñón de Ifach](/blog/calpe-que-ver.html), [Jávea](/blog/javea-que-ver.html), [Dénia](/blog/denia-que-ver.html) y [Alicante](/blog/alicante-que-ver.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/terra-mitica-benidorm.html">Terra Mítica</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/terra-mitica-benidorm.html">Terra Mítica</a> y <a href="/blog/castillo-de-santa-barbara-alicante.html">castillo de Santa Bárbara</a>.</p>
 
 <!--faq-->
 

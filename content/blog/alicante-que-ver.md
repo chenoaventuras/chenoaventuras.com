@@ -88,6 +88,8 @@ Una **fortaleza sobre un monte** con vistas a todo el mar, un paseo con suelo on
 
 <p>🌊 En la otra punta de la costa: <a href="/blog/denia-que-ver.html">qué ver en Dénia</a>, con la Cova Tallada y los paseos en barco.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-santa-barbara-alicante.html">castillo de Santa Bárbara</a>.</p>
+
 <!--faq-->
 
 <p>A finales de junio, Alicante vive las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan</a>, con mascletà y cremà.</p>

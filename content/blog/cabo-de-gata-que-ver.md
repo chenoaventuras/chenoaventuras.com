@@ -96,6 +96,8 @@ En la playa de **Mónsul** rodaron una escena de *Indiana Jones*, y en el faro h
 
 <p>🏖️ <strong>Al norte del parque:</strong> la <a href="/blog/playa-de-los-muertos.html">Playa de los Muertos</a>, en Carboneras.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazaba-de-almeria.html">Alcazaba de Almería</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

@@ -76,7 +76,7 @@ Granada gira alrededor de la Alhambra, pero tiene más planes buenos. Esto es lo
 
 <p>📍 Si vienes a finales de mayo, coincide con el <a href="/blog/corpus-granada-2027.html">Corpus de Granada 2027</a>, la gran fiesta de la ciudad.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a> y <a href="/blog/capilla-real-de-granada.html">Capilla Real de Granada</a>.</p>
 
 <!--faq-->
 

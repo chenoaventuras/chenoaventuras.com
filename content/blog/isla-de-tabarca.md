@@ -129,6 +129,8 @@ Te cuento cómo llegar, dónde meterte al agua y qué ver en la isla 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/laguna-rosa-torrevieja.html">Laguna Rosa de Torrevieja</a> y <a href="/blog/alicante-que-ver.html">qué ver en Alicante</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-santa-barbara-alicante.html">castillo de Santa Bárbara</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

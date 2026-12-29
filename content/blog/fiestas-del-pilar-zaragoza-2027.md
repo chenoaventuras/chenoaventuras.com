@@ -83,7 +83,7 @@ En <strong>2027</strong>, el 12 de octubre cae en <strong>martes</strong>. Te cu
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a> y <a href="/blog/basilica-del-pilar-zaragoza.html">basílica del Pilar</a>.</p>
 
 <!--faq-->
 

@@ -88,6 +88,8 @@ Te dejo lo más importante, con horarios, y qué ver en el centro de Almería �
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Almería</h2><ul><li><b>17:00</b>: Mercado de la Rambla Federico García Lorca.</li><li><b>18:00</b>: Primer pase del universo de estrellas en el Paseo.</li><li><b>19:30</b>: AlmeriPark en el Puerto, con cena en el Tinglado.</li><li><b>De día</b>: Alcazaba y catedral. Todo en mi guía de <a href="/blog/almeria-que-ver.html">qué ver en Almería</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazaba-de-almeria.html">Alcazaba de Almería</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

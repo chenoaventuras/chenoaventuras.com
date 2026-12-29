@@ -79,6 +79,8 @@ Te cuento lo que ya está confirmado y lo que falta, que el Ayuntamiento aún no
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Santander</h2><ul><li><b>Mañana</b>: paseo por la península de la Magdalena y el Sardinero. Más ideas en <a href="/blog/santander-que-ver.html">qué ver en Santander</a>.</li><li><b>Mediodía</b>: mercado navideño de los Jardines de Pereda (abre hasta las 14:30).</li><li><b>Tarde</b>: pista de hielo en la Porticada y el espectáculo «Santander es Navidad» en la fachada del Ayuntamiento (normalmente a las 18:30).</li><li><b>Y si tienes un día más</b>: escapada a Santillana del Mar o a Potes, o sigue hacia <a href="/blog/navidad-en-asturias-2026.html">la Navidad de Asturias</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-magdalena-santander.html">palacio de la Magdalena</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

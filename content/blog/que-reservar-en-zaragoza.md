@@ -38,8 +38,8 @@ Zaragoza se ve a pie en un día. Esto es lo que yo reservaría. Para el itinerar
 <div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Zaragoza</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Basílica del Pilar:</strong> entrada gratis</li>
-<li><strong>Torre del Pilar:</strong> unos 4 €</li>
-<li><strong>La Seo:</strong> unos 7 €</li>
+<li><strong>Torre del Pilar:</strong> 6 €</li>
+<li><strong>La Seo:</strong> 10 € (con la torre, 12 €)</li>
 <li><strong>Aljafería:</strong> unos 7 €</li>
 <li><strong>Desde Madrid:</strong> en AVE tardas aproximadamente 1 hora y cuarto, y Zaragoza queda a mitad de camino entre Madrid y Barcelona</li>
 </ul>
@@ -76,7 +76,7 @@ Zaragoza se ve a pie en un día. Esto es lo que yo reservaría. Para el itinerar
 
 <p>👉 Una excursión que impresiona: el <a href="/blog/belchite-pueblo-viejo.html">Pueblo Viejo de Belchite</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a> y <a href="/blog/basilica-del-pilar-zaragoza.html">basílica del Pilar</a>.</p>
 
 <!--faq-->
 

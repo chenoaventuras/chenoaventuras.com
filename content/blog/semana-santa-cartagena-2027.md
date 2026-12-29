@@ -77,6 +77,8 @@ En <strong>2027</strong>, según el calendario turístico de la Región de Murci
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

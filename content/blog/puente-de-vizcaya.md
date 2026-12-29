@@ -105,6 +105,8 @@ Además, puedes cruzarlo por arriba, a 45 metros de altura. Te cuento precios y 
 <p>Según varias guías, la barquilla cruza por <strong>alrededor de 1 €</strong> y subir a la pasarela alta se paga aparte, pero los precios cambian: consulta la web oficial antes de ir.</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz las dos</b>: cruza abajo en barquilla y vuelve por arriba en la pasarela.</li><li><b>Día despejado</b>: desde la pasarela se ve hasta el mar Cantábrico.</li><li><b>Si te da vértigo</b>: el suelo de la pasarela es de rejilla: lo verás todo bajo tus pies.</li><li><b>Pintxos en Portugalete</b>: termina en el casco viejo.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-mames-bilbao.html">San Mamés por dentro</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

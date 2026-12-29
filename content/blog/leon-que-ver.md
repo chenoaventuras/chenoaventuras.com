@@ -49,7 +49,7 @@ Una catedral que parece hecha más de cristal que de piedra, un panteón de reye
 Te cuento qué ver, cuánto cuestan los monumentos (y cuándo son gratis), cómo funciona el tapeo en el Barrio Húmedo y qué ver cerca 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Horario de las luces, atracciones y el ramo leonés en mi post de <a href="/blog/navidad-en-leon.html">Navidad en León 2026</a>.</div>
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el noroeste de Castilla y León, a unos <strong>330 km de Madrid</strong> (2 horas en AVE). Es parada del Camino de Santiago. <strong>Tiempo:</strong> <strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> con museos y una escapada. <strong>Precio:</strong> Catedral unos <strong>7 €</strong>, San Isidoro unos <strong>6 €</strong>, Casa Botines unos <strong>9 €</strong>. Hay franjas gratuitas.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el noroeste de Castilla y León, a unos <strong>330 km de Madrid</strong> (2 horas en AVE). Es parada del Camino de Santiago. <strong>Tiempo:</strong> <strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> con museos y una escapada. <strong>Precio:</strong> Catedral, <strong>8 €</strong>, San Isidoro unos <strong>6 €</strong>, Casa Botines, <strong>10 €</strong>. Hay franjas gratuitas.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🌈</b><span>Vidrieras</span></div><div><b>⚰️</b><span>Panteón de los Reyes</span></div><div><b>🏛️</b><span>Casa Botines</span></div><div><b>🍢</b><span>Tapas</span></div></div>
@@ -58,7 +58,7 @@ Te cuento qué ver, cuánto cuestan los monumentos (y cuándo son gratis), cómo
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el noroeste de Castilla y León, a unos <strong>330 km de Madrid</strong> (2 horas en AVE). Es parada del Camino de Santiago.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> con museos y una escapada.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Catedral unos <strong>7 €</strong>, San Isidoro unos <strong>6 €</strong>, Casa Botines unos <strong>9 €</strong>. Hay franjas gratuitas.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Catedral, <strong>8 €</strong>, San Isidoro unos <strong>6 €</strong>, Casa Botines, <strong>10 €</strong>. Hay franjas gratuitas.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La capital de un reino</h2></div>
@@ -108,7 +108,7 @@ Te cuento qué ver, cuánto cuestan los monumentos (y cuándo son gratis), cómo
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-castilla-y-leon-2027.html">carnavales de Castilla y León</a> en 2027.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-leon.html">catedral de León</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-leon.html">catedral de León</a> y <a href="/blog/casa-botines-leon.html">Casa Botines</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

@@ -137,6 +137,8 @@ Te cuento qué ver, el origen de su curioso nombre y cómo llegar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve entre semana</b>: los fines de semana y puentes se llena de visitantes.</li><li><b>Prueba los productos locales</b>: chacinas, quesos de la sierra y aceite: los bares bajo la roca son el sitio perfecto.</li><li><b>Combínalo con Ronda</b>: están a 25 minutos y juntos hacen un día redondo.</li><li><b>Aparca fuera</b>: entrar con el coche por las calles estrechas es una aventura que no merece la pena.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/puente-nuevo-ronda.html">Puente Nuevo de Ronda</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

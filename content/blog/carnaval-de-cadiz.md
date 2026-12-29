@@ -104,6 +104,8 @@ Te cuento las fechas de 2027, cómo funciona el famoso concurso del Falla y cóm
 
 <p>¿Dudas entre carnavales? Mira las <a href="/blog/carnavales-espana-2027.html">fechas del Carnaval 2027 en toda España</a> o la guía del <a href="/blog/carnaval-de-tenerife-2027.html">Carnaval de Tenerife 2027</a>, que este año llega a finales de febrero.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/torre-tavira-cadiz.html">Torre Tavira</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

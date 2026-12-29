@@ -107,6 +107,8 @@ Aquí te cuento cómo llegar, dónde aparcar, qué ver y las fotos que no te pue
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/medusa-huevo-frito.html">Cabo de Palos</a> y <a href="/blog/cartagena-que-ver.html">qué ver en Cartagena</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos rincones?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo planes como este cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

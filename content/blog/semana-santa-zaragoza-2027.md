@@ -76,7 +76,7 @@ En <strong>2027</strong> la Semana Santa va del <strong>21 al 28 de marzo</stron
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a> y <a href="/blog/basilica-del-pilar-zaragoza.html">basílica del Pilar</a>.</p>
 
 <!--faq-->
 

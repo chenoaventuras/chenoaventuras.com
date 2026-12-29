@@ -91,7 +91,7 @@ En **2027**, la Semana Santa va del **19 al 28 de marzo** (de Viernes de Dolores
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-leon.html">catedral de León</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-leon.html">catedral de León</a> y <a href="/blog/casa-botines-leon.html">Casa Botines</a>.</p>
 
 <!--faq-->
 

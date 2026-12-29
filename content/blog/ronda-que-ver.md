@@ -69,7 +69,7 @@ Te cuento qué ver, cómo hacer la mejor foto del Puente Nuevo (desde abajo) y a
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Ronda</h2><p>Lo imprescindible, de arriba abajo del Tajo.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ronda-que-ver/puente.webp" alt="Puente Nuevo de Ronda sobre el Tajo" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El Puente Nuevo</h3><p>El símbolo de Ronda. Crúzalo, asómate desde sus balcones y luego búscale los mejores ángulos desde los miradores.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ronda-que-ver/puente.webp" alt="Puente Nuevo de Ronda sobre el Tajo" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El Puente Nuevo</h3><p>El símbolo de Ronda. Crúzalo, asómate desde sus balcones y luego búscale los mejores ángulos desde los miradores. Desde septiembre de 2026 una <a href="/blog/puente-nuevo-ronda.html">pasarela pasa por debajo</a> (12 €, con reserva).</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ronda-que-ver/fondo.webp" alt="Vista del Puente Nuevo desde el fondo del Tajo" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El Tajo desde abajo</h3><p>La foto más espectacular se hace desde abajo: baja por los caminos que salen de la plaza de María Auxiliadora hacia los antiguos molinos.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ronda-que-ver/casas.webp" alt="Casas colgadas sobre el Tajo de Ronda" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las casas al borde del Tajo</h3><p>Desde el otro lado ves las casas encaramadas al precipicio. Impresiona pensar que hay gente viviendo ahí.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ronda-que-ver/viejo.webp" alt="Puente Viejo de Ronda" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El Puente Viejo y los Baños Árabes</h3><p>Más abajo, el Puente Viejo lleva a los Baños Árabes, de los mejor conservados de la península.</p></div></li>
@@ -95,6 +95,8 @@ Te cuento qué ver, cómo hacer la mejor foto del Puente Nuevo (desde abajo) y a
 <p>🌑 El 2 de agosto de 2027 Ronda se quedará a oscuras 1 minuto y 19 segundos: <a href="/blog/eclipse-solar-2-agosto-2027.html">todo sobre el eclipse total</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Baja al fondo del Tajo</b>: la vista del puente desde abajo es la que buscan todos los fotógrafos.</li><li><b>Ve temprano o quédate a dormir</b>: a media mañana llegan las excursiones de la costa.</li><li><b>La Mina de la Casa del Rey Moro</b>: una escalera excavada en la roca que baja hasta el río: lleva calzado cómodo.</li><li><b>Combínala con Setenil</b>: el pueblo bajo la roca está a solo 20 minutos.</li></ul></div>
+
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/puente-nuevo-ronda.html">Puente Nuevo de Ronda</a>.</p>
 
 <!--faq-->
 

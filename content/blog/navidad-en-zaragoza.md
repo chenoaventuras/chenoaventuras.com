@@ -103,7 +103,7 @@ Te cuento las fechas oficiales de 2026, los horarios y qué ver 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Ve al belén entre semana y por la mañana</b>: por la tarde y en el puente de diciembre hay colas.</li><li><b>Abrígate</b>: el cierzo en la plaza del Pilar se nota mucho en diciembre.</li><li><b>Ojo con los horarios especiales</b> del belén en Nochebuena, Navidad, Nochevieja y Reyes.</li><li><b>Combínalo con</b> la <a href="/blog/zaragoza-que-ver.html">guía de qué ver en Zaragoza</a>.</li></ul></div>
 
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a> y <a href="/blog/basilica-del-pilar-zaragoza.html">basílica del Pilar</a>.</p>
 
 <!--faq-->
 

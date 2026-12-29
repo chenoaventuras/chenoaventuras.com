@@ -97,6 +97,8 @@ Te dejo el programa oficial resumido 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un día de Navidad en Mérida</h2><ul><li><b>Mañana</b>: Teatro y Anfiteatro romanos y el Museo Nacional de Arte Romano.</li><li><b>Tarde</b>: Mercado navideño del parque López de Ayala.</li><li><b>Al anochecer</b>: Gran campana de la Plaza de España y luces del centro.</li><li><b>En familia</b>: Navilandia en IFEME.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

@@ -102,6 +102,8 @@ En <strong>2027</strong> llega <strong>una semana antes</strong> que en 2026. Aq
 
 <p>Para la fiesta en la calle, mira la guía del <a href="/blog/carnaval-de-cadiz.html">Carnaval de Cádiz 2027</a>. Y para el resto del viaje, <a href="/blog/cadiz-que-ver.html">qué ver en Cádiz</a>, <a href="/blog/jerez-de-la-frontera-que-ver.html">Jerez</a> y <a href="/blog/vejer-de-la-frontera-que-ver.html">Vejer</a>. ¿Prefieres otro? Aquí tienes las <a href="/blog/carnavales-espana-2027.html">fechas de 45 carnavales</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/torre-tavira-cadiz.html">Torre Tavira</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

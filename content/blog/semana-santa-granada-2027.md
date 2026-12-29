@@ -91,7 +91,7 @@ En **2027**, la Semana Santa va del **21 al 28 de marzo** (Domingo de Ramos a Do
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a> y <a href="/blog/capilla-real-de-granada.html">Capilla Real de Granada</a>.</p>
 
 <!--faq-->
 

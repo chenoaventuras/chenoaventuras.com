@@ -78,7 +78,7 @@ Málaga se ve a pie, pero las mejores excursiones salen desde aquí. Esto es lo 
 
 <p>🌊 ¿Te quedas en la Costa del Sol? Mira <a href="/blog/marbella-que-ver.html">qué ver en Marbella</a>, con sus planes por tierra y por mar, y <a href="/blog/torremolinos-que-ver.html">qué ver en Torremolinos</a>, con excursiones que salen desde allí.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>, <a href="/blog/museo-picasso-malaga.html">Museo Picasso Málaga</a> y <a href="/blog/castillo-de-gibralfaro-malaga.html">castillo de Gibralfaro</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>, <a href="/blog/museo-picasso-malaga.html">Museo Picasso Málaga</a>, <a href="/blog/castillo-de-gibralfaro-malaga.html">castillo de Gibralfaro</a> y <a href="/blog/puente-nuevo-ronda.html">Puente Nuevo de Ronda</a>.</p>
 
 <!--faq-->
 

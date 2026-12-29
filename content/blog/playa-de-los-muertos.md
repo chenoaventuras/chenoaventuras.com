@@ -74,6 +74,8 @@ Te cuento cómo llegar, la bajada, qué llevar y qué ver cerca 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Llega pronto en verano</b>: el aparcamiento se llena a media mañana.</li><li><b>Escarpines</b>: la grava fina quema y se clava.</li><li><b>No dejes nada a la vista en el coche</b>.</li><li><b>Sube al atardecer a la Mesa de Roldán</b> antes de volver.</li><li><b>Más Cabo de Gata:</b> la <a href="/blog/cabo-de-gata-que-ver.html">guía de Cabo de Gata</a> y <a href="/blog/mojacar-que-ver.html">Mojácar</a>, a media hora.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazaba-de-almeria.html">Alcazaba de Almería</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/geoda-de-pulpi.html">Geoda de Pulpí</a>.</div>

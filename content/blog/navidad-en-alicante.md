@@ -87,6 +87,8 @@ Te cuento qué ver, fechas y lo que aún falta por confirmar 👇
 </div>
 <p class="guide__note">Datos del programa «Una Navidad a la altura de tu imaginación» (Patronato de Turismo de Alicante) y prensa local. Pueden cambiar: confírmalo en la web del Ayuntamiento.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-santa-barbara-alicante.html">castillo de Santa Bárbara</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

@@ -112,6 +112,8 @@ Una catedral que guarda el **corazón de un rey**. Un casino con un patio que pa
 
 Para seguir por la región: [Caravaca de la Cruz](/blog/caravaca-de-la-cruz.html), [Cehegín](/blog/cehegin-que-ver.html), [Cala Reona y Cabo de Palos](/blog/cala-reona-cabo-de-palos.html) y, en febrero, el [Carnaval de Águilas](/blog/carnaval-de-aguilas-2027.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

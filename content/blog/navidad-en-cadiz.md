@@ -93,6 +93,8 @@ Te cuento fechas y horarios 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Cádiz</h2><ul><li><b>17:30</b>: atardecer en la Caleta y paseo por el barrio de la Viña.</li><li><b>19:00</b>: pase de luces en San Juan de Dios.</li><li><b>19:30</b>: calle Ancha, el Belén Municipal y la plaza de San Antonio.</li><li><b>Para cenar</b>: pescaíto frito por el centro. De día, todo en mi guía de <a href="/blog/cadiz-que-ver.html">qué ver en Cádiz</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/torre-tavira-cadiz.html">Torre Tavira</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

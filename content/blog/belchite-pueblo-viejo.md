@@ -80,6 +80,8 @@ Es uno de los lugares más impactantes de España, con fama de **pueblo fantasma
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz la visita nocturna</b>: es la que tiene más ambiente, pero se agota rápido.</li><li><b>Ve con respeto</b>: es un lugar de memoria donde murieron muchas personas.</li><li><b>Lleva agua y gorra en verano</b>: el sol de la estepa aprieta y apenas hay sombra.</li><li><b>Combínalo con la presa romana de Almonacid de la Cuba</b>: hay entrada conjunta y está muy cerca.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/basilica-del-pilar-zaragoza.html">basílica del Pilar</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

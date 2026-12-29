@@ -97,6 +97,8 @@ Te cuento el programa del encendido, dónde patinar sobre hielo y cuándo abre e
 <div class="guide__howto"><p><strong>Cómo llegar:</strong> en tren, la <strong>estación de Abando</strong> te deja en la misma Gran Vía, donde cada Navidad ponen un árbol junto a su gran vidriera. En coche, mejor aparcamientos subterráneos del centro y luego a pie o en metro (paradas de Abando y Moyua).</p><img src="/assets/img/blog/navidad-en-bilbao/abando.webp" alt="Árbol de Navidad en el vestíbulo de la estación de Abando de Bilbao, con su vidriera" loading="lazy" decoding="async" /></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-mames-bilbao.html">San Mamés por dentro</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

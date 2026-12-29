@@ -90,7 +90,7 @@ El teatro romano, con su escena de columnas, es de esos sitios que te dejan sin 
 </ol>
 
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/medellin-badajoz-que-ver.html">Medellín</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/medellin-badajoz-que-ver.html">Medellín</a> y <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a>.</p>
 
 <!--actividades-->
 

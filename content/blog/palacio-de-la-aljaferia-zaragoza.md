@@ -73,6 +73,8 @@ La **Aljafería** tiene casi mil años y sigue en activo: es la sede del parlame
 
 Sigue con [qué ver en Zaragoza](/blog/zaragoza-que-ver.html) y [qué reservar en Zaragoza](/blog/que-reservar-en-zaragoza.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/basilica-del-pilar-zaragoza.html">basílica del Pilar</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

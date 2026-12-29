@@ -117,7 +117,7 @@ Te cuento qué ver, cuándo entrar gratis en la Alcazaba, cómo subir a las cubi
 
 <p>Si vas en agosto, mira la <a href="/blog/feria-de-malaga-2027.html">Feria de Málaga 2027</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-picasso-malaga.html">Museo Picasso Málaga</a> y <a href="/blog/castillo-de-gibralfaro-malaga.html">castillo de Gibralfaro</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-picasso-malaga.html">Museo Picasso Málaga</a>, <a href="/blog/castillo-de-gibralfaro-malaga.html">castillo de Gibralfaro</a> y <a href="/blog/puente-nuevo-ronda.html">Puente Nuevo de Ronda</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

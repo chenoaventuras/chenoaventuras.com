@@ -92,7 +92,7 @@ Un **teatro romano** que apareció bajo las casas, una **muralla púnica** que h
 
 <p>🏛️ La capital está a 40 minutos: aquí tienes <a href="/blog/murcia-que-ver.html">qué ver en Murcia</a>, con la catedral, el Casino y el Museo Salzillo.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cala-reona-cabo-de-palos.html">Cala Reona</a>, <a href="/blog/basura-mar-cabo-de-palos.html">La basura del mar en Cabo de Palos</a>, <a href="/blog/naufragio-del-sirio.html">El naufragio del Sirio</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cala-reona-cabo-de-palos.html">Cala Reona</a>, <a href="/blog/basura-mar-cabo-de-palos.html">La basura del mar en Cabo de Palos</a>, <a href="/blog/naufragio-del-sirio.html">El naufragio del Sirio</a> y <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a>.</p>
 
 <!--actividades-->
 

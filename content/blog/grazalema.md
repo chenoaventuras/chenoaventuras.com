@@ -104,6 +104,8 @@ Te cuento por qué llueve tanto, el bosque «de la época del hielo» que escond
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva chubasquero</b>: aunque estés en Cádiz.</li><li><b>Pide el permiso</b>: para el Pinsapar y la Garganta Verde, que tienen cupo.</li><li><b>Pueblos blancos</b>: combina con Zahara de la Sierra y Setenil.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/puente-nuevo-ronda.html">Puente Nuevo de Ronda</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

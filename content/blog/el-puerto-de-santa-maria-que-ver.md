@@ -117,6 +117,8 @@ Desde Cádiz se llega **en barco, en media hora y por 2,90 €**. Al bajar, hay 
 
 Para seguir por la zona: [Cádiz](/blog/cadiz-que-ver.html), [Jerez](/blog/jerez-de-la-frontera-que-ver.html), [Vejer de la Frontera](/blog/vejer-de-la-frontera-que-ver.html) y el [faro de Chipiona](/blog/faro-de-chipiona.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/torre-tavira-cadiz.html">Torre Tavira</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

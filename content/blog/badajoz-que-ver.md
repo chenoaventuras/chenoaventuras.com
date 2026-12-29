@@ -91,6 +91,8 @@ Una **alcazaba almohade** con una torre albarrana, una plaza con casas pintadas 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Badajoz en un día</h2><ul><li><b>Mañana</b>: Alcazaba y Torre de Espantaperros.</li><li><b>Mediodía</b>: Comida en la Plaza Alta.</li><li><b>Tarde</b>: Catedral, Plaza de España y museos.</li><li><b>Atardecer</b>: Puerta y Puente de Palmas.</li><li><b>Si tienes más días</b>: Mérida, Olivenza y Zafra.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

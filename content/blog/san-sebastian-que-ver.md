@@ -105,6 +105,8 @@ Te cuento qué ver, los mejores miradores, cómo ir de pintxos sin agobiarte, su
 
 <p>⛵ <strong>A un paso:</strong> <a href="/blog/pasaia-que-ver.html">Pasaia</a>, con Donibane, la barca y Albaola.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/peine-del-viento-san-sebastian.html">Peine del Viento</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Consulta horarios del funicular de Igueldo y de los museos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian_Peine_del_Viento-Haizearen_Orrazia_1190518.jpg" target="_blank" rel="noopener">Ermell</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian_at_night_from_Monte_Urgull.jpg" target="_blank" rel="noopener">Phillip Maiwald (Nikopol)</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Parte_Vieja_de_Donostia-San_Sebasti%C3%A1n.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Donostia_Plaza_Constitucion.jpg" target="_blank" rel="noopener">Cruccone</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian_Kursaal_Palace_1190314.jpg" target="_blank" rel="noopener">Ermell</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Vista_-_Ayuntamiento_-_San_Sebastian_03.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0).</p>

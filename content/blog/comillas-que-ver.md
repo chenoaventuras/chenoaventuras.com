@@ -106,6 +106,8 @@ Te cuento qué ver, cuánto cuesta El Capricho y algunas curiosidades 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz la visita guiada</b>: te enseñan los trucos de la casa, como las ventanas musicales.</li><li><b>Sube al cementerio al atardecer</b>: el ángel a contraluz es una foto espectacular.</li><li><b>Baja a la playa</b>: la playa de Comillas y el puerto están a cinco minutos del centro.</li><li><b>Combínalo con la costa</b>: San Vicente de la Barquera y Santillana del Mar están muy cerca.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-magdalena-santander.html">palacio de la Magdalena</a> y <a href="/blog/casa-botines-leon.html">Casa Botines</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

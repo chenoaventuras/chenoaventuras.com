@@ -33,7 +33,7 @@ faq:
   - q: "¿Cuándo se fundó Zaragoza?"
     a: "Hacia el año 14 a. C., con el nombre de Caesaraugusta."
   - q: "¿Se puede subir a la torre del Pilar?"
-    a: "Sí, a la torre de San Francisco de Borja. Un ascensor sube hasta 62 metros y se puede seguir por escalera hasta los 82. La entrada cuesta unos 4 €."
+    a: "Sí, a la torre de San Francisco de Borja. Un ascensor sube hasta 62 metros y se puede seguir por escalera hasta los 82. La entrada cuesta 6 €."
   - q: "¿Cuánto cuesta entrar a la Aljafería?"
     a: "La entrada general ronda los 7 €. Desde octubre de 2026 es gratis el primer y tercer domingo y el primer y tercer lunes de cada mes."
   - q: "¿Es gratis la basílica del Pilar?"
@@ -55,7 +55,7 @@ Las cúpulas de colores del Pilar reflejadas en el Ebro, un palacio musulmán de
 
 Te cuento qué ver, cuánto cuesta (y cuándo es gratis), dónde ir de tapas y cómo son las Fiestas del Pilar 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A orillas del <strong>Ebro</strong>, a mitad de camino entre Madrid y Barcelona: <strong>1 hora y cuarto en AVE</strong> desde Madrid. <strong>Tiempo:</strong> <strong>Un día</strong> para lo esencial. <strong>Dos</strong> para la Zaragoza romana y los museos. <strong>Precio:</strong> El Pilar es <strong>gratis</strong>. Torre unos 4 €, La Seo unos 7 €, Aljafería unos 7 €.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A orillas del <strong>Ebro</strong>, a mitad de camino entre Madrid y Barcelona: <strong>1 hora y cuarto en AVE</strong> desde Madrid. <strong>Tiempo:</strong> <strong>Un día</strong> para lo esencial. <strong>Dos</strong> para la Zaragoza romana y los museos. <strong>Precio:</strong> El Pilar es <strong>gratis</strong>. Torre, 6 €, La Seo, 10 € (las dos, 12 €), Aljafería unos 7 €.</div>
 
 <p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-zaragoza.html">qué reservar en Zaragoza</a> antes de ir.</p>
 
@@ -66,7 +66,7 @@ Te cuento qué ver, cuánto cuesta (y cuándo es gratis), dónde ir de tapas y c
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>A orillas del <strong>Ebro</strong>, a mitad de camino entre Madrid y Barcelona: <strong>1 hora y cuarto en AVE</strong> desde Madrid.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo esencial. <strong>Dos</strong> para la Zaragoza romana y los museos.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El Pilar es <strong>gratis</strong>. Torre unos 4 €, La Seo unos 7 €, Aljafería unos 7 €.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>El Pilar es <strong>gratis</strong>. Torre, 6 €, La Seo, 10 € (las dos, 12 €), Aljafería unos 7 €.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La joya</span><h2>La basílica del Pilar</h2></div>
@@ -75,14 +75,14 @@ Te cuento qué ver, cuánto cuesta (y cuándo es gratis), dónde ir de tapas y c
 <ul>
 <li><strong>Los frescos de Goya</strong>: el joven Goya pintó la cúpula <strong>Regina Martyrum</strong> y la bóveda del Coreto. Fue polémico en su época por su estilo suelto.</li>
 <li><strong>Las bombas</strong>: en 1936 cayeron sobre la basílica dos bombas que no explotaron. Se exponen colgadas en una de las columnas.</li>
-<li><strong>El mirador de la torre</strong>: un ascensor sube a la torre de San Francisco de Borja hasta 62 metros, y luego una escalera de caracol hasta los 82. Entrada unos 4 €. Las vistas del Ebro y de la ciudad son las mejores.</li>
+<li><strong>El mirador de la torre</strong>: un ascensor sube a la torre de San Francisco de Borja hasta 62 metros, y luego una escalera de caracol hasta los 82. Entrada, 6 €. Las vistas del Ebro y de la ciudad son las mejores.</li>
 </ul>
 <p><img src="/assets/img/blog/zaragoza-que-ver/goya.webp" alt="Bóveda Regina Martyrum pintada por Goya en el Pilar" loading="lazy" decoding="async" /></p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Zaragoza</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zaragoza-que-ver/plaza-pilar.webp" alt="Plaza del Pilar con la basílica y la fuente" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La plaza del Pilar</h3><p>Una de las plazas peatonales más grandes de Europa, con la basílica, el ayuntamiento, la Lonja renacentista y la fuente de la Hispanidad.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zaragoza-que-ver/la-seo.webp" alt="Muro mudéjar de La Seo de Zaragoza" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La Seo</h3><p>La catedral del Salvador, en el extremo de la plaza, mezcla románico, gótico, mudéjar y barroco. Su <strong>muro mudéjar</strong> de ladrillo y cerámica es Patrimonio de la Humanidad, y dentro tiene un <strong>museo de tapices</strong> espectacular. Entrada unos 7 €.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zaragoza-que-ver/la-seo.webp" alt="Muro mudéjar de La Seo de Zaragoza" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La Seo</h3><p>La catedral del Salvador, en el extremo de la plaza, mezcla románico, gótico, mudéjar y barroco. Su <strong>muro mudéjar</strong> de ladrillo y cerámica es Patrimonio de la Humanidad, y dentro tiene un <strong>museo de tapices</strong> espectacular. Entrada, 10 €, con el Museo Pilarista incluido.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zaragoza-que-ver/aljaferia.webp" alt="Palacio de la Aljafería de Zaragoza con sus torres" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Aljafería</h3><p>Un palacio construido en el siglo XI por los reyes musulmanes de la taifa de Zaragoza, luego palacio de los reyes de Aragón y hoy sede de las Cortes de Aragón. Entrada unos 7 €.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zaragoza-que-ver/aljaferia-arcos.webp" alt="Arcos de yesería del palacio de la Aljafería" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Los arcos de la Aljafería</h3><p>Su patio de Santa Isabel y sus salones tienen arcos entrecruzados de yesería que recuerdan a la Alhambra, aunque son anteriores. Busca también la Torre del Trovador.</p></div></li>
 </ol>
@@ -124,7 +124,7 @@ Te cuento qué ver, cuánto cuesta (y cuándo es gratis), dónde ir de tapas y c
 
 <p>Si vas en marzo, mira la <a href="/blog/semana-santa-zaragoza-2027.html">Semana Santa de Zaragoza 2027</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">palacio de la Aljafería</a> y <a href="/blog/basilica-del-pilar-zaragoza.html">basílica del Pilar</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

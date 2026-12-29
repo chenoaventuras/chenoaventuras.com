@@ -75,6 +75,8 @@ Son **737 vidrieras**. Así se visitan 👇
 
 Completa el día con [qué ver en León](/blog/leon-que-ver.html), y al siguiente vete a la [cueva de Valporquero](/blog/valporquero-que-ver.html) o a [Las Médulas](/blog/las-medulas.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/casa-botines-leon.html">Casa Botines</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

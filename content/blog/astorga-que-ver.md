@@ -100,6 +100,8 @@ Te cuento qué ver, qué comer (spoiler: el cocido se come al revés) y qué pue
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira el reloj de la plaza a en punto</b>: los maragatos del Ayuntamiento tocan la campana.</li><li><b>Come cocido maragato</b>: en Astorga o en Castrillo de los Polvazares; ve con hambre.</li><li><b>Compra chocolate y mantecadas</b>: son los dulces típicos de la ciudad.</li><li><b>Haz un tramo del Camino</b>: si te gusta caminar, la ruta hacia la Maragatería es preciosa.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/casa-botines-leon.html">Casa Botines</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
