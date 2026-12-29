@@ -13,10 +13,12 @@ tags:
   - Spots
   - Castilla-La Mancha
 wide: true
-actividadesTitulo: 'Actividades en Sigüenza'
+actividadesTitulo: 'Actividades cerca'
 actividades:
   - t: "🏰 Tour privado por Sigüenza"
     u: "https://www.civitatis.com/es/siguenza/tour-privado-siguenza/"
+  - t: "🌸 Visita guiada por Brihuega"
+    u: "https://www.civitatis.com/es/brihuega/visita-guiada-brihuega/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto dura la ruta de la Hoz de Pelegrina?"

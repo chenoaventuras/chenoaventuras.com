@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/playa-de-santiago/alquiler-kayak-playa-santiago/"
   - t: "🏡 Parque etnográfico de La Gomera"
     u: "https://www.civitatis.com/es/hermigua/tour-parque-etnografico-gomera/"
+  - t: "⛴️ Excursión a La Gomera desde Tenerife"
+    u: "https://www.civitatis.com/es/los-cristianos/excursion-la-gomera/"
+  - t: "👥 Excursión a La Gomera en grupo reducido"
+    u: "https://www.civitatis.com/es/los-cristianos/excursion-gomera-grupo-reducido/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Se pueden ver Los Órganos desde tierra?"

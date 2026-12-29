@@ -15,6 +15,8 @@ actividadesTitulo: 'Actividades cerca de Sierra del Rincón'
 actividades:
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
+  - t: "Visita guiada por Buitrago del Lozoya"
+    u: "https://www.civitatis.com/es/buitrago-lozoya/visita-guiada-buitrago-lozoya/"
 faqTitulo: "Dudas sobre la Sierra del Rincón"
 faq:
   - q: "¿Dónde está la Sierra del Rincón?"

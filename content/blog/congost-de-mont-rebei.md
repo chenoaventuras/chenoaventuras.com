@@ -14,6 +14,8 @@ wide: true
 actividades:
   - t: "Alquiler de kayak en el Congost de Mont-rebei"
     u: "https://www.getyourguide.es/barcelona-l45/barcelona-kayak-rental-in-the-mont-rebei-gorge-t1017662/"
+  - t: "Visita guiada por Lleida"
+    u: "https://www.civitatis.com/es/lerida/visita-guiada-lerida/"
 guia: /assets/guias/guia-lleida-chenoaventuras.pdf
 guiaTitulo: 'Guía Lleida en PDF'
 ---

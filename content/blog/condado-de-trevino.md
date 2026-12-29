@@ -19,7 +19,7 @@ actividades:
     u: "https://www.civitatis.com/es/vitoria/tour-pinchos-vitoria/"
   - t: "Excursión a Vitoria y la Rioja Alavesa desde Bilbao"
     u: "https://www.civitatis.com/es/bilbao/excursion-vitoria-rioja-alavesa/"
-  - t: "Visita guiada por la catedral de Vitoria"
+  - t: "Visita guiada por la Catedral Nueva de Vitoria"
     u: "https://www.civitatis.com/es/vitoria/visita-guiada-catedral-vitoria/"
 actividadesTitulo: 'Actividades en Vitoria'
 faqTitulo: "Dudas sobre el Condado de Treviño"

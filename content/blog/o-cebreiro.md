@@ -17,6 +17,8 @@ wide: true
 actividades:
   - t: "Free tour por Lugo"
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
+  - t: "Visita guiada por Lugo"
+    u: "https://www.civitatis.com/es/lugo/visita-guiada-lugo/"
 actividadesTitulo: 'Actividades en Lugo'
 faqTitulo: "Dudas sobre O Cebreiro"
 faq:

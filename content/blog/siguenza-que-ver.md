@@ -29,6 +29,8 @@ faq:
 actividades:
   - t: "Tour privado por Sigüenza"
     u: "https://www.civitatis.com/es/siguenza/tour-privado-siguenza/"
+  - t: "Visita guiada por Brihuega"
+    u: "https://www.civitatis.com/es/brihuega/visita-guiada-brihuega/"
 comer:
   - n: "Nöla Restaurante"
     r: 4.7
