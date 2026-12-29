@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
   - t: "Excursión a Santander y Cantabria"
     u: "https://www.civitatis.com/es/santander/excursion-costa-occidental-cantabria/"
+  - t: "Visita guiada por Buitrago del Lozoya"
+    u: "https://www.civitatis.com/es/buitrago-lozoya/visita-guiada-buitrago-lozoya/"
+  - t: "Barranquismo en el río Duratón"
+    u: "https://www.civitatis.com/es/somosierra/barranquismo-rio-duraton/"
 faqTitulo: "Dudas sobre la Chorrera de los Litueros"
 faq:
   - q: "¿Dónde está la Chorrera de los Litueros?"

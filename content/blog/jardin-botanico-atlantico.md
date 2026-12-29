@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/gijon/free-tour-gijon/"
   - t: "Visita guiada por Gijón"
     u: "https://www.civitatis.com/es/gijon/visita-guiada-gijon/"
+  - t: "Excursión a los lagos de Covadonga, Cangas de Onís y Lastres"
+    u: "https://www.civitatis.com/es/gijon/excursion-covadonga-cangas-lastres/"
+  - t: "Excursión a Llanes, Ribadesella y Tazones + Mirador del Fitu"
+    u: "https://www.civitatis.com/es/gijon/excursion-llanes-ribadesella-santillana-mar/"
 faqTitulo: "Dudas sobre el Jardín Botánico"
 faq:
   - q: "¿Qué es la finca de La Isla del Botánico de Gijón?"

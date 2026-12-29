@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-playa-catedrales-tapia-ribadeo/"
   - t: "Excursión a Avilés, Cudillero y Luarca"
     u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
+  - t: "Paseo en lancha por la playa de Las Catedrales y Rinlo"
+    u: "https://www.civitatis.com/es/foz/paseo-lancha-playa-catedrales-rinlo/"
 faqTitulo: "Dudas sobre Frexulfe"
 faq:
   - q: "¿Dónde está Frexulfe?"

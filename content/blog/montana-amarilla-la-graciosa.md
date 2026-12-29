@@ -35,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/la-graciosa/alquiler-bicicleta-la-graciosa/"
   - t: "Tour en 4x4 por la isla de La Graciosa"
     u: "https://www.civitatis.com/es/la-graciosa/tour-4x4-graciosa/"
+  - t: "Excursión a La Graciosa + Paseo en velero"
+    u: "https://www.civitatis.com/es/orzola/excursion-isla-graciosa/"
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
 ---

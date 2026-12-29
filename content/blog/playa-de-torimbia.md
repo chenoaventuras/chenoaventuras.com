@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
   - t: "Excursión a Covadonga y Cangas de Onís"
     u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
+  - t: "Excursión a los lagos de Covadonga"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
+  - t: "Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
 faqTitulo: "Dudas sobre Torimbia"
 faq:
   - q: "¿Es Torimbia una playa nudista?"

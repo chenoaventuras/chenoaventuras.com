@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/lugo/visita-guiada-lugo/"
   - t: "🚶 Free tour por Lugo"
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
+  - t: "Excursión a la playa de Las Catedrales"
+    u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
+  - t: "Excursión al Castro de Viladonga"
+    u: "https://www.civitatis.com/es/lugo/excursion-castro-viladonga/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Se paga por subir a la muralla de Lugo?"

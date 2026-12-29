@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/poblenou-del-delta/avistamiento-flamencos-delta-ebro-atardecer/"
   - t: "Visita guiada por Peñíscola y el Castillo del Papa Luna"
     u: "https://www.civitatis.com/es/peniscola/visita-guiada-peniscola/"
+  - t: "Visita a los olivos milenarios del Arión + Cata de aceite"
+    u: "https://www.civitatis.com/es/ulldecona/visita-olivos-arion-cata-aceite/"
+  - t: "Free tour por Peñíscola"
+    u: "https://www.civitatis.com/es/peniscola/free-tour-peniscola/"
 faqTitulo: "Dudas sobre la Farga de l'Arion"
 faq:
   - q: "¿Dónde está el olivo más antiguo de España?"

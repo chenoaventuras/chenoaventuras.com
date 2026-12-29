@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/banos-encina/visita-guiada-banos-encina/"
   - t: "Visita guiada por el castillo de Baños de la Encina"
     u: "https://www.civitatis.com/es/banos-encina/visita-guiada-castillo-banos-encina/"
+  - t: "Free tour por Linares"
+    u: "https://www.civitatis.com/es/linares/free-tour-linares/"
+  - t: "Visita a la ermita de Jesús del Llano y Camarín Barroco"
+    u: "https://www.civitatis.com/es/banos-encina/visita-ermita-jesus-llano-camarin-barroco/"
 actividadesTitulo: 'Visitas guiadas en Baños de la Encina'
 faqTitulo: "Dudas sobre Baños de la Encina"
 faq:

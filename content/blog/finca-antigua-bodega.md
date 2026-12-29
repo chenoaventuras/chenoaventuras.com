@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/belmonte/entrada-castillo-belmonte/"
   - t: "Visita guiada por Consuegra"
     u: "https://www.civitatis.com/es/consuegra/visita-guiada-consuegra/"
+  - t: "Visita a la bodega Finca Antigua"
+    u: "https://www.civitatis.com/es/los-hinojosos/visita-bodega-finca-antigua/"
+  - t: "Visita a la bodega Mont Reaga"
+    u: "https://www.civitatis.com/es/monreal-del-llano/visita-bodega-mont-reaga/"
 ---
 Llegamos a **Finca Antigua** y qué gusto cuando alguien te recibe con alma. Fui con mi amigo <a href="https://www.instagram.com/conbuenvino/" target="_blank" rel="noopener">@conbuenvino</a>, que de vino sabe un rato, y nos guio **Rosa**. Rosa no solo trabaja allí: **Rosa es parte de la bodega**. Te habla de los vinos como quien te habla de sus hijos, con ese brillo en los ojos que solo tienen los que aman lo que hacen.
 

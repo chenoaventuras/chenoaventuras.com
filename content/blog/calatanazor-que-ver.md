@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/soria/tour-soria-completo/"
   - t: "Free tour por Soria"
     u: "https://www.civitatis.com/es/soria/free-tour-soria/"
+  - t: "Entrada al balneario Castilla Termal Burgo de Osma"
+    u: "https://www.civitatis.com/es/el-burgo-de-osma/entrada-castilla-termal-burgo-osma/"
 actividadesTitulo: 'Actividades en Soria'
 faqTitulo: "Dudas sobre Calatañazor"
 faq:

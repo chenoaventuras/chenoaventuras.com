@@ -16,6 +16,10 @@ actividades:
     u: "https://www.civitatis.com/es/huesca/free-tour-huesca/"
   - t: "Excursión al Parque Nacional de Ordesa y Monte Perdido desde Huesca"
     u: "https://www.civitatis.com/es/huesca/excursion-ordesa-monte-perdido/"
+  - t: "Visita guiada por Jaca"
+    u: "https://www.civitatis.com/es/jaca/visita-guiada-jaca/"
+  - t: "Free tour por Jaca"
+    u: "https://www.civitatis.com/es/jaca/free-tour-jaca/"
 actividadesTitulo: 'Actividades en Huesca'
 faqTitulo: "Dudas sobre Loarre"
 faq:

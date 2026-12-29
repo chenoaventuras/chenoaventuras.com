@@ -32,6 +32,10 @@ actividades:
     u: "https://www.civitatis.com/es/zumaia/paseo-barco-flysch-zumaia/"
   - t: "Paseo en barco por el Flysch de Zumaia, Motrico y Deva"
     u: "https://www.civitatis.com/es/zumaia/barco-flysch-zumaia-motrico-deva/"
+  - t: "Visita guiada por el santuario y la Santa Casa de Loyola"
+    u: "https://www.civitatis.com/es/azpeitia/visita-guiada-santuario-basilica-loyola/"
+  - t: "Free tour por San Sebastián"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/"
 comer:
   - n: "Muina Taberna"
     r: 4.7

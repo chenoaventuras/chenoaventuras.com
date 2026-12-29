@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
   - t: "Visita guiada por Oviedo"
     u: "https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/"
+  - t: "Excursión a los lagos de Covadonga, Cangas de Onís y Lastres"
+    u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
+  - t: "Free tour por Avilés"
+    u: "https://www.civitatis.com/es/aviles/free-tour-aviles/"
 faqTitulo: "Dudas sobre Teverga"
 faq:
   - q: "¿Qué ver en Teverga?"

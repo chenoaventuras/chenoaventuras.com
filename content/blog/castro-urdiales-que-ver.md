@@ -41,6 +41,10 @@ actividades:
     u: "https://www.civitatis.com/es/castro-urdiales/visita-guiada-castro-urdiales/"
   - t: "Visita a una fábrica de anchoas con degustación (Santoña)"
     u: "https://www.civitatis.com/es/santona/visita-fabrica-anchoas-degustacion/"
+  - t: "Visita a una fábrica conservera + Marismas de Santoña"
+    u: "https://www.civitatis.com/es/santona/visita-fabrica-conservera-marismas-santona/"
+  - t: "Santoñuco, tren turístico de la anchoa de Santoña"
+    u: "https://www.civitatis.com/es/santona/tren-turistico-anchoa/"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 ---

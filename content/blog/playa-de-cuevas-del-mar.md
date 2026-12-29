@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
   - t: "Excursión a los lagos de Covadonga y Cangas de Onís desde Llanes"
     u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
+  - t: "Excursión a los lagos de Covadonga"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
+  - t: "Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
 faqTitulo: "Dudas sobre Cuevas del Mar"
 faq:
   - q: "¿Por qué se llama Cuevas del Mar?"

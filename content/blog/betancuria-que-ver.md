@@ -16,6 +16,10 @@ actividades:
     u: "https://www.civitatis.com/es/corralejo/excursion-la-oliva-betancuria-corralejo/"
   - t: "Cuevas de Ajuy y Betancuria con museo del queso"
     u: "https://www.civitatis.com/es/corralejo/cuevas-ajuy-betancuria-museo-queso/"
+  - t: "Ferry a la isla de Lobos desde Corralejo"
+    u: "https://www.civitatis.com/es/corralejo/ferry-isla-lobos/"
+  - t: "Tour en buggy por Fuerteventura"
+    u: "https://www.civitatis.com/es/corralejo/tour-buggy-fuerteventura/"
 faqTitulo: "Dudas sobre Betancuria"
 faq:
   - q: "¿Quién fundó Betancuria?"

@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/santander/excursion-cabarceno/"
   - t: "Excursión a Altamira y Santillana del Mar"
     u: "https://www.civitatis.com/es/santander/excursion-altamira-santillana-del-mar/"
+  - t: "Visita guiada por la Neocueva y Museo de Altamira"
+    u: "https://www.civitatis.com/es/santillana-del-mar/visita-guiada-altamira/"
+  - t: "Free tour por Comillas"
+    u: "https://www.civitatis.com/es/comillas/free-tour-comillas/"
 actividadesTitulo: 'Actividades en Cantabria'
 faqTitulo: "Dudas sobre el Partenón de Las Fraguas"
 faq:

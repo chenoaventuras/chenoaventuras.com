@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/cuenca/excursion-ciudad-encantada-rio-jucar/"
   - t: "Visita guiada por la Ciudad Encantada"
     u: "https://www.civitatis.com/es/cuenca/visita-guiada-ciudad-encantada/"
+  - t: "Free tour por el centro histórico de Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/free-tour-cuenca/"
 guia: /assets/guias/guia-cuenca-chenoaventuras.pdf
 guiaTitulo: 'Guía de Cuenca en PDF'
 wide: true

@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/cenicero/visita-bodegas-marques-caceres/"
   - t: "Free tour por Logroño"
     u: "https://www.civitatis.com/es/logrono/free-tour-logrono/"
+  - t: "Free tour por Laguardia"
+    u: "https://www.civitatis.com/es/laguardia/tour-casco-medieval-laguardia/"
+  - t: "Visita a las bodegas Franco-Españolas"
+    u: "https://www.civitatis.com/es/logrono/tour-bodegas-franco-espanolas/"
 actividadesTitulo: 'Bodegas y visitas en La Rioja'
 faqTitulo: "Dudas sobre Santo Domingo de la Calzada"
 faq:

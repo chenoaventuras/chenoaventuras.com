@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/barcelona/excursion-gerona-figueras-cadaques/"
   - t: "Tour de Dalí por Cadaqués, Figueras y Portlligat en grupo reducido"
     u: "https://www.civitatis.com/es/barcelona/tour-dali-cadaques-figueras-portlligat/"
+  - t: "Snorkel en las islas Medas"
+    u: "https://www.civitatis.com/es/estartit/snorkel-islas-medas/"
 faqTitulo: "Dudas sobre Cadaqués"
 faq:
   - q: "¿Qué ver en Cadaqués?"

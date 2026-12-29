@@ -16,6 +16,8 @@ actividades:
     u: "https://www.civitatis.com/es/ruidera/visita-guiada-lagunas-ruidera/"
   - t: "Tour del Quijote por Ciudad Real"
     u: "https://www.civitatis.com/es/ciudad-real/tour-quijote-ciudad-real/"
+  - t: "Tour por Villanueva de los Infantes al completo"
+    u: "https://www.civitatis.com/es/villanueva-de-los-infantes/visita-guiada-villanueva-infantes/"
 actividadesTitulo: 'Actividades en las Lagunas de Ruidera'
 faqTitulo: "Dudas sobre las Lagunas de Ruidera"
 faq:

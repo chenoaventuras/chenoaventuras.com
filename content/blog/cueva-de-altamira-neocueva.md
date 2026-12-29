@@ -43,6 +43,10 @@ actividades:
     u: "https://www.civitatis.com/es/santillana-del-mar/visita-guiada-altamira/"
   - t: "Excursión a Altamira y Santillana del Mar desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-altamira-santillana-del-mar/"
+  - t: "Free tour por Comillas"
+    u: "https://www.civitatis.com/es/comillas/free-tour-comillas/"
+  - t: "Visita guiada por el Capricho de Gaudí"
+    u: "https://www.civitatis.com/es/comillas/visita-guiada-capricho-gaudi/"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 ---

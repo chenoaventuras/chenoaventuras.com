@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/"
   - t: "Free tour por Ourense termal"
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
+  - t: "Tour por el Conjunto Monumental de San Vicente do Pino"
+    u: "https://www.civitatis.com/es/monforte-de-lemos/tour-conjunto-monumental-san-vicente/"
+  - t: "Visita a la bodega Regina Viarum"
+    u: "https://www.civitatis.com/es/doade/visita-bodega-regina-viarum/"
 actividadesTitulo: 'Actividades en Castro Caldelas y la Ribeira Sacra'
 faqTitulo: "Dudas sobre Castro Caldelas"
 faq:

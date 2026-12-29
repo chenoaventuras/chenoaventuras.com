@@ -30,6 +30,10 @@ actividades:
     u: "https://www.getyourguide.es/madrid-l46/entrada-combinada-a-san-antonio-de-los-alemanes-y-monasterio-de-san-placido-t1103055/"
   - t: "Free tour por Chueca y Malasaña (incluye San Antonio de los Alemanes)"
     u: "https://www.civitatis.com/es/madrid/free-tour-chueca-malasana/"
+  - t: "Excursión a Toledo y Segovia"
+    u: "https://www.civitatis.com/es/madrid/excursion-toledo-segovia/"
+  - t: "Free tour por el Barrio de las Letras"
+    u: "https://www.civitatis.com/es/madrid/tour-siglo-oro-madrid/"
 guia: /assets/guias/guia-madrid-curioso-chenoaventuras.pdf
 guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:

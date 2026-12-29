@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/tarragona/visita-guiada-tarragona-romana/"
   - t: "🗺️ Free tour por Tarragona"
     u: "https://www.civitatis.com/es/tarragona/free-tour-tarragona/"
+  - t: "Free tour por Reus"
+    u: "https://www.civitatis.com/es/reus/free-tour-reus/"
+  - t: "Entrada a PortAventura Park"
+    u: "https://www.civitatis.com/es/tarragona/entrada-portaventura/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta el anfiteatro de Tarragona?"

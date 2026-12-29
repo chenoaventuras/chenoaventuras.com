@@ -35,6 +35,10 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/excursion-albufera/"
   - t: "Tour de Valencia al completo"
     u: "https://www.civitatis.com/es/valencia/tour-valencia-completo/"
+  - t: "Free tour por Valencia"
+    u: "https://www.civitatis.com/es/valencia/free-tour-valencia/"
+  - t: "Autobús turístico de Valencia"
+    u: "https://www.civitatis.com/es/valencia/autobus-turistico-valencia/"
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
 ---

@@ -29,6 +29,10 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/tour-toledo-misterioso/"
   - t: "Tour de las leyendas de Toledo + Cuevas del Alcaná"
     u: "https://www.civitatis.com/es/toledo/tour-leyendas-toledo/"
+  - t: "Free tour por Toledo"
+    u: "https://www.civitatis.com/es/toledo/free-tour-toledo/"
+  - t: "Tour por los subterráneos de Toledo"
+    u: "https://www.civitatis.com/es/toledo/ruta-subterranea-toledo/"
 comer:
   - n: "Restaurante La Manuela Toledo"
     r: 4.8

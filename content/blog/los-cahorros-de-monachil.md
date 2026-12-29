@@ -34,6 +34,10 @@ actividades:
     u: "https://www.civitatis.com/es/granada/senderismo-cahorros-monachil/"
   - t: "Free tour por el Albaicín"
     u: "https://www.civitatis.com/es/granada/free-tour-albaicin/"
+  - t: "Visita guiada por la Alhambra y los Palacios Nazaríes con entradas"
+    u: "https://www.civitatis.com/es/granada/tour-alhambra-palacios-nazaries/"
+  - t: "Entradas a la Alhambra con audioguía"
+    u: "https://www.civitatis.com/es/granada/entrada-alhambra-audioguia/"
 comer:
   - n: "Merendero Sangarrito"
     r: 4.5

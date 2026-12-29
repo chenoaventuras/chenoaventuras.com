@@ -29,6 +29,10 @@ actividades:
     u: "https://www.civitatis.com/es/ronda/free-tour-ronda/"
   - t: "Visita guiada por Ronda"
     u: "https://www.civitatis.com/es/ronda/visita-guiada-ronda/"
+  - t: "Free tour por Setenil de las Bodegas"
+    u: "https://www.civitatis.com/es/setenil-bodegas/free-tour-setenil-bodegas/"
+  - t: "Visita a la bodega Huerto de la Condesa"
+    u: "https://www.civitatis.com/es/ronda/visita-bodega-huerto-condesa/"
 comer:
   - n: "Restaurante Las Tablas"
     r: 4.9

@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
   - t: "Visita guiada por la Universidad de Salamanca"
     u: "https://www.civitatis.com/es/salamanca/visita-guiada-universidad-salamanca/"
+  - t: "Free tour por Hervás"
+    u: "https://www.civitatis.com/es/hervas/free-tour-hervas/"
+  - t: "Tour en 4x4 por Los Pilones y cascadas del Jerte"
+    u: "https://www.civitatis.com/es/jerte/tour-valle-jerte/"
 faqTitulo: "Dudas sobre Candelario"
 faq:
   - q: "¿Qué ver en Candelario?"

@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
   - t: "Free tour por Oviedo"
     u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
+  - t: "Free tour por Lastres"
+    u: "https://www.civitatis.com/es/lastres/free-tour-lastres/"
+  - t: "Free tour por Gijón"
+    u: "https://www.civitatis.com/es/gijon/free-tour-gijon/"
 faqTitulo: "Dudas sobre Tazones"
 faq:
   - q: "¿Qué ver en Tazones?"

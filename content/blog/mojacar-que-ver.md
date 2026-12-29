@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/mojacar/visita-guiada-mojacar/"
   - t: "Excursión al Cabo de Gata y Mojácar desde Almería"
     u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata-mojacar/"
+  - t: "Paseo en catamarán por Cabo de Gata"
+    u: "https://www.civitatis.com/es/carboneras/paseo-catamaran-cabo-de-gata/"
 actividadesTitulo: 'Actividades en Mojácar'
 faqTitulo: "Dudas sobre Mojácar"
 faq:

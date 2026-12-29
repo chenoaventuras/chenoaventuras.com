@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/aldea-del-rey/visita-guiada-castillo-calatrava-nueva/"
   - t: "🚶 Free tour por Ciudad Real"
     u: "https://www.civitatis.com/es/ciudad-real/free-tour-ciudad-real/"
+  - t: "Visita guiada por Almagro"
+    u: "https://www.civitatis.com/es/almagro/visita-guiada-almagro/"
+  - t: "Visita a una fábrica de queso con degustación y taller"
+    u: "https://www.civitatis.com/es/bolanos-de-calatrava/visita-fabrica-queso-degustacion-taller/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta entrar a Calatrava la Nueva?"

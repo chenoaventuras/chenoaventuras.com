@@ -42,6 +42,10 @@ actividades:
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/visita-guiada-cueva-soplao/"
   - t: "Excursión a El Soplao desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-cueva-soplao/"
+  - t: "Visita guiada por la Neocueva y Museo de Altamira"
+    u: "https://www.civitatis.com/es/santillana-del-mar/visita-guiada-altamira/"
+  - t: "Free tour por Comillas"
+    u: "https://www.civitatis.com/es/comillas/free-tour-comillas/"
 guia: /assets/guias/guia-cantabria-occidental-chenoaventuras.pdf
 guiaTitulo: 'Guía Comillas, San Vicente y El Soplao en PDF'
 ---

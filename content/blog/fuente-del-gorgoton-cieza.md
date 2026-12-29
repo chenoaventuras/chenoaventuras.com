@@ -33,6 +33,8 @@ actividades:
     u: "https://www.getyourguide.es/murcia-l3484/murcia-almadenes-canyon-rafting-with-monigotes-cave-visit-t385327/"
   - t: "Rafting en el cañón de Almadenes"
     u: "https://www.civitatis.com/es/calasparra/rafting-canon-almadenes/"
+  - t: "Visita guiada por Cehegín"
+    u: "https://www.civitatis.com/es/cehegin/visita-guiada-cehegin/"
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
 guiaTitulo: 'Guía Región de Murcia en PDF'
 comer:

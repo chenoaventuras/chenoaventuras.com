@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
   - t: "Visita guiada por Miranda del Castañar"
     u: "https://www.civitatis.com/es/miranda-del-castanar/visita-guiada-miranda-castanar/"
+  - t: "Visita guiada por San Martín del Castañar"
+    u: "https://www.civitatis.com/es/san-martin-del-castanar/visita-guiada-san-martin-castanar/"
 faqTitulo: "Dudas sobre Peña de Francia"
 faq:
   - q: "¿Qué altura tiene la Peña de Francia?"

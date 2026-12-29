@@ -33,6 +33,8 @@ actividades:
     u: "https://www.civitatis.com/es/alcala-de-henares/visita-guiada-alcala-de-henares/"
   - t: "Free tour de Miguel de Cervantes en Alcalá de Henares"
     u: "https://www.civitatis.com/es/alcala-de-henares/ruta-cervantes/"
+  - t: "Free tour por la Alcalá de Henares desconocida"
+    u: "https://www.civitatis.com/es/alcala-de-henares/free-tour-alcala-henares-desconocida/"
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:

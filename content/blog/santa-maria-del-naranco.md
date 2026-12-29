@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/"
   - t: "Free tour por Oviedo"
     u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
+  - t: "Excursión a los lagos de Covadonga, Cangas de Onís y Lastres"
+    u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
+  - t: "Free tour por Avilés"
+    u: "https://www.civitatis.com/es/aviles/free-tour-aviles/"
 faqTitulo: "Dudas sobre el Naranco"
 faq:
   - q: "¿Quién mandó construir Santa María del Naranco?"

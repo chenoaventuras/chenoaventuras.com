@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/barcelona/vic-besalu-santa-pau-castellfollit-roca/"
   - t: "Excursión a Gerona, Figueras y Cadaqués"
     u: "https://www.civitatis.com/es/barcelona/excursion-gerona-figueras-cadaques/"
+  - t: "Free tour por Girona"
+    u: "https://www.civitatis.com/es/gerona/free-tour-gerona/"
+  - t: "Free tour por la Girona de Juego de Tronos"
+    u: "https://www.civitatis.com/es/gerona/tour-gerona-juego-de-tronos/"
 faqTitulo: 'Dudas sobre Rupit'
 faq:
   - q: "¿Cuánto cuesta aparcar en Rupit?"

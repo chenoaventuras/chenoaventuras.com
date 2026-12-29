@@ -2,6 +2,7 @@
 title: 'La Graciosa: la isla sin carreteras asfaltadas de Canarias'
 seoTitle: 'La Graciosa: cómo llegar, Playa de las Conchas y qué ver'
 date: 2026-10-11T10:30:00.000Z
+updated: 2026-12-29
 lugar: 'La Graciosa'
 lat: 29.2465
 lng: -13.5063
@@ -12,6 +13,8 @@ tags:
   - Canarias
 wide: true
 faq:
+  - q: "¿Cuánto cuesta el ferry a La Graciosa?"
+    a: "Unos 29 € ida y vuelta los adultos y 15 € los niños de 3 a 11 años. Los residentes canarios pagan 7,25 €."
   - q: "¿Cómo llegar a La Graciosa?"
     a: "En ferry desde Órzola, en el norte de Lanzarote. El trayecto dura unos 25 minutos."
   - q: "¿Se puede llevar coche a La Graciosa?"
@@ -54,7 +57,7 @@ Calles de arena, casas blancas, ni un semáforo y playas de agua turquesa casi v
 
 Se llega en un ferry de unos 25 minutos y se recorre en bici o andando. Te cuento cómo organizarte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>La Graciosa</strong>: ferry desde Órzola (Lanzarote), unos <strong>25 minutos</strong>. En la isla te mueves en bici (se alquilan en el puerto), andando o en taxi 4x4. Fuera de Caleta de Sebo no hay sombra ni tiendas: lleva agua, comida, gorra y protector.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>La Graciosa</strong>: ferry desde Órzola (Lanzarote), unos <strong>25 minutos</strong> y <strong>29 €</strong> ida y vuelta. En la isla te mueves en bici (se alquilan en el puerto), andando o en taxi 4x4. Fuera de Caleta de Sebo no hay sombra ni tiendas: lleva agua, comida, gorra y protector.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛴️</b><span>Ferry desde Órzola</span></div><div><b>🏖️</b><span>Playa de las Conchas</span></div><div><b>🌋</b><span>Montaña Amarilla</span></div><div><b>🏘️</b><span>Caleta de Sebo</span></div><div><b>🚲</b><span>Sin asfalto</span></div></div>
@@ -86,7 +89,12 @@ Se llega en un ferry de unos 25 minutos y se recorre en bici o andando. Te cuent
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a La Graciosa</h2></div>
-<div class="guide__howto"><p>Ve en coche hasta <strong>Órzola</strong> (norte de Lanzarote) y coge el ferry: hay varias navieras con salidas a lo largo del día.</p><p>En La Graciosa no se puede llevar coche: alquila una bici en Caleta de Sebo o contrata un taxi 4x4.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Puerto+de+Órzola" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al puerto de Órzola</a></div></div>
+<div class="guide__howto"><p>Ve en coche hasta <strong>Órzola</strong> (norte de Lanzarote) y coge el ferry. Lo hacen dos navieras, <strong>Biosfera Express</strong> y <strong>Líneas Romero</strong>, y entre las dos hay salidas casi cada hora. Sin coche, reserva una excursión que ya incluya el traslado.</p><p>En La Graciosa no se puede llevar coche: alquila una bici en Caleta de Sebo o contrata un taxi 4x4.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Puerto+de+Órzola" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al puerto de Órzola</a></div></div>
+
+<div class="guide__head"><span class="eyebrow">El ferry</span><h2>Precio y horarios del ferry a La Graciosa</h2></div>
+<table><thead><tr><th>Billete</th><th>Ida</th><th>Ida y vuelta</th></tr></thead><tbody><tr><td>Adulto</td><td>16 €</td><td>29 €</td></tr><tr><td>Niño (3 a 11 años)</td><td>8 €</td><td>15 €</td></tr><tr><td>Residente canario, adulto</td><td>4 €</td><td>7,25 €</td></tr><tr><td>Residente canario, niño</td><td>2 €</td><td>3,75 €</td></tr></tbody></table>
+<p>Son las tarifas de <strong>Biosfera Express</strong>, consultadas en diciembre de 2026. Sus salidas desde <strong>Órzola</strong>: 8:00, 9:00, 10:30, 11:30, 13:00, 16:30, 17:30 y 18:30. El primer barco desde La Graciosa sale a las 7:00.</p>
+<p>Al comprar, <strong>mira la hora del último barco de vuelta</strong>: cambia según la época. Y si hay temporal, el mar del canal se pone bravo y pueden suspender salidas. Las familias numerosas tienen un <strong>20 % o un 50 % de descuento</strong>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Coge el primer ferry</b>: para tener el día entero y las playas casi vacías.</li><li><b>Ruta en bici</b>: Caleta de Sebo → Playa Francesa → Montaña Amarilla y Playa de la Cocina → vuelta por el pueblo para comer.</li><li><b>Por la tarde</b>: Playa de las Conchas y subida a Montaña Bermeja (lleva agua).</li><li><b>Quédate a dormir</b>: cuando se van las excursiones, la isla es todavía más tranquila.</li></ul></div>
 

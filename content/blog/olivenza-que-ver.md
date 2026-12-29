@@ -31,6 +31,10 @@ actividades:
     u: "https://www.civitatis.com/es/olivenza/visita-guiada-olivenza/"
   - t: "Tour del toro en 4x4 por los Llanos de Olivenza"
     u: "https://www.civitatis.com/es/olivenza/tour-toro-4x4-llanos-olivenza/"
+  - t: "Tour de los misterios y leyendas de Badajoz"
+    u: "https://www.civitatis.com/es/badajoz/tour-misterios-leyendas-badajoz/"
+  - t: "Free tour por Badajoz"
+    u: "https://www.civitatis.com/es/badajoz/free-tour-badajoz/"
 comer:
   - n: "Restaurante La rala"
     r: 4.6

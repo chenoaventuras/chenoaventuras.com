@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/tarragona/visita-guiada-tarragona-romana/"
   - t: "Free tour por Tarragona"
     u: "https://www.civitatis.com/es/tarragona/free-tour-tarragona/"
+  - t: "Free tour por Reus"
+    u: "https://www.civitatis.com/es/reus/free-tour-reus/"
 actividadesTitulo: 'Actividades en Tarragona'
 updated: 2026-11-23
 faq:

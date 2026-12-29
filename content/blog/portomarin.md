@@ -50,6 +50,10 @@ actividades:
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
   - t: "Paseo en barco por los cañones del Sil (Castro Caldelas)"
     u: "https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/"
+  - t: "Visita guiada por Lugo"
+    u: "https://www.civitatis.com/es/lugo/visita-guiada-lugo/"
+  - t: "Excursión a la playa de Las Catedrales"
+    u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
 ---
 Imagina desmontar una **iglesia románica** piedra a piedra, **numerar cada piedra** y volver a montarla en lo alto de un monte. Es lo que se hizo en **Portomarín** (Lugo) cuando el embalse de Belesar iba a inundar el pueblo.
 

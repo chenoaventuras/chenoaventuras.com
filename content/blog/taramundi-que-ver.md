@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-playa-catedrales-tapia-ribadeo/"
   - t: "Excursión a la playa de Las Catedrales desde Lugo"
     u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
+  - t: "Paseo en lancha por la playa de Las Catedrales y Rinlo"
+    u: "https://www.civitatis.com/es/foz/paseo-lancha-playa-catedrales-rinlo/"
 faqTitulo: "Dudas sobre Taramundi"
 faq:
   - q: "¿Qué es la Ruta de los Ferreiros de Taramundi?"

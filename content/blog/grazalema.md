@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/grazalema/paseo-caballo-sierra-grazalema/"
   - t: "Observación de estrellas en la Sierra de Grazalema"
     u: "https://www.civitatis.com/es/grazalema/observacion-estrellas-sierra-grazalema/"
+  - t: "Visita guiada por Ronda"
+    u: "https://www.civitatis.com/es/ronda/visita-guiada-ronda/"
+  - t: "Free tour de los misterios y leyendas de Ronda"
+    u: "https://www.civitatis.com/es/ronda/free-tour-misterios-leyendas/"
 faq:
   - q: "¿Cuándo es parque natural Grazalema?"
     a: "Desde 1984, el primero de Andalucía."

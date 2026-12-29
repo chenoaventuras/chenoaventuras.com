@@ -16,6 +16,10 @@ actividades:
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/free-tour-santa-cruz-palma/"
   - t: "Excursión al volcán Tajogaite"
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-volcan-tajogaite/"
+  - t: "Espeleología en la Cueva de Las Palomas"
+    u: "https://www.civitatis.com/es/los-llanos-de-aridane/espeleologia-cueva-palomas/"
+  - t: "Paseo en yate desde Tazacorte"
+    u: "https://www.civitatis.com/es/tazacorte/paseo-yate-palma/"
 faqTitulo: "Dudas sobre Santa Cruz de La Palma"
 faq:
   - q: "¿Qué ver en Santa Cruz de La Palma?"

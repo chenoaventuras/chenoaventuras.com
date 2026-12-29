@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/avila/visita-guiada-avila/"
   - t: "🚶 Free tour por Ávila"
     u: "https://www.civitatis.com/es/avila/free-tour-avila/"
+  - t: "Taller de yemas de Santa Teresa"
+    u: "https://www.civitatis.com/es/avila/taller-yemas-santa-teresa/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta subir a la muralla de Ávila?"

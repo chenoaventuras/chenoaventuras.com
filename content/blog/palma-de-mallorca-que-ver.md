@@ -38,6 +38,10 @@ actividades:
     u: "https://www.civitatis.com/es/palma-mallorca/entradas-catedral-palma-museo-arte-sacro/"
   - t: "Free tour por Palma"
     u: "https://www.civitatis.com/es/palma-mallorca/free-tour-palma-mallorca/"
+  - t: "Free tour de los misterios y leyendas de Palma"
+    u: "https://www.civitatis.com/es/palma-mallorca/tour-misterios-leyendas-palma/"
+  - t: "Entrada a Palma Aquarium"
+    u: "https://www.civitatis.com/es/palma-mallorca/entrada-palma-aquarium/"
 guia: /assets/guias/guia-mallorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Mallorca en PDF'
 ---

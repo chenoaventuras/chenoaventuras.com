@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/corralejo/ferry-isla-lobos/"
   - t: "Excursión a La Oliva, Betancuria y dunas de Corralejo"
     u: "https://www.civitatis.com/es/corralejo/excursion-la-oliva-betancuria-corralejo/"
+  - t: "Paseo en velero con avistamiento de cetáceos desde Morro Jable"
+    u: "https://www.civitatis.com/es/morro-jable/velero-avistamiento-cetaceos-morro-jable/"
+  - t: "Tour en 4x4 por la península de Jandía desde el sur de Fuerteventura"
+    u: "https://www.civitatis.com/es/jandia/tour-4x4-peninsula-jandia/"
 faqTitulo: "Dudas sobre Cofete"
 faq:
   - q: "¿Cómo llegar a la playa de Cofete?"

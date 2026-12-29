@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/visita-guiada-barrio-vegueta/"
   - t: "Free tour por Las Palmas de Gran Canaria"
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/free-tour-las-palmas/"
+  - t: "Excursión a Teror, el Roque Nublo y la caldera de Bandama"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-teror-roque-nublo-bandama/"
+  - t: "Visita a la destilería Arehucas"
+    u: "https://www.civitatis.com/es/arucas/visita-destileria-arehucas/"
 faqTitulo: "Dudas sobre Las Palmas de Gran Canaria"
 faq:
   - q: "¿Qué ver en Las Palmas de Gran Canaria en un día?"

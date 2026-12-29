@@ -35,6 +35,10 @@ actividades:
     u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
   - t: "Tour de los misterios y leyendas de Segovia"
     u: "https://www.civitatis.com/es/segovia/tour-misterios-leyendas-segovia/"
+  - t: "Viaje en globo por Segovia"
+    u: "https://www.civitatis.com/es/segovia/paseo-globo-segovia/"
+  - t: "Entrada a la Catedral de Segovia y el Palacio Episcopal"
+    u: "https://www.civitatis.com/es/segovia/entrada-catedral-palacio-episcopal/"
 comer:
   - n: "Asador Maribel"
     r: 4.7

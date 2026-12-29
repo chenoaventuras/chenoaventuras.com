@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/aviles/free-tour-aviles/"
   - t: "Free tour por Gijón"
     u: "https://www.civitatis.com/es/gijon/free-tour-gijon/"
+  - t: "Excursión a los lagos de Covadonga, Cangas de Onís y Lastres"
+    u: "https://www.civitatis.com/es/gijon/excursion-covadonga-cangas-lastres/"
+  - t: "Excursión a Llanes, Ribadesella y Tazones + Mirador del Fitu"
+    u: "https://www.civitatis.com/es/gijon/excursion-llanes-ribadesella-santillana-mar/"
 faqTitulo: "Dudas sobre Cabo Peñas"
 faq:
   - q: "¿Cuándo se encendió el faro de Cabo Peñas?"

@@ -31,6 +31,10 @@ actividades:
     u: "https://www.civitatis.com/es/cabo-de-palos/free-tour-cabo-palos/"
   - t: "Kayak y snorkel en Cabo de Palos"
     u: "https://www.civitatis.com/es/cabo-de-palos/kayak-snorkel-cabo-palos/"
+  - t: "Tour en kayak transparente por Cabo de Palos"
+    u: "https://www.civitatis.com/es/cabo-de-palos/tour-kayak-cabo-palos/"
+  - t: "Free tour por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
 ---
 Iba metiendo la GoPro entre las rocas de [Cabo de Palos](/blog/snorkel-cabo-de-palos.html) buscando pulpos y peces de colores, y en vez de eso me encontré con algo que no debería sorprenderme tanto a estas alturas: bolsas, restos de plástico y trozos de basura enredados entre la posidonia. El mar no es un cubo donde tirar lo que sobra, aunque a veces lo parezca. Puedes ver el [vídeo completo en Instagram](https://www.instagram.com/reel/Ddo7BVURiEb/).
 

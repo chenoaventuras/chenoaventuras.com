@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/siguenza/tour-privado-siguenza/"
   - t: "🌸 Visita guiada por Brihuega"
     u: "https://www.civitatis.com/es/brihuega/visita-guiada-brihuega/"
+  - t: "Paseo en globo por los campos de lavanda de Brihuega"
+    u: "https://www.civitatis.com/es/brihuega/paseo-globo-campos-lavanda-brihuega/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuándo es el Festival Medieval de Hita 2027?"

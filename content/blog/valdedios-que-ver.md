@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
   - t: "Free tour por Oviedo"
     u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
+  - t: "Excursión a los lagos de Covadonga"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
+  - t: "Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
 faqTitulo: "Dudas sobre Valdediós"
 faq:
   - q: "¿Cuándo se construyó El Conventín de Valdediós?"

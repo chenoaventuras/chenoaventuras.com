@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/san-antonio-abad/barco-cala-salada-saladeta/"
   - t: "Paseo en barco al atardecer por Sant Antoni"
     u: "https://www.civitatis.com/es/san-antonio-abad/paseo-barco-atardecer/"
+  - t: "Free tour por Ibiza Ciudad"
+    u: "https://www.civitatis.com/es/ibiza-ciudad/free-tour-ibiza/"
+  - t: "Paseo en barco por las calas de Ibiza"
+    u: "https://www.civitatis.com/es/san-antonio-abad/paseo-calas-ibiza/"
 faqTitulo: "Dudas sobre Cala Salada"
 faq:
   - q: "¿Cómo llegar a Cala Salada?"

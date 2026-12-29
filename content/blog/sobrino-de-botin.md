@@ -34,6 +34,10 @@ actividades:
     u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
   - t: "Madrid: tapas, tabernas e historia"
     u: "https://www.getyourguide.es/madrid-l46/madrid-tapas-taverns-history-tour-t288860/"
+  - t: "Excursión a Toledo y Segovia"
+    u: "https://www.civitatis.com/es/madrid/excursion-toledo-segovia/"
+  - t: "Free tour por el Barrio de las Letras"
+    u: "https://www.civitatis.com/es/madrid/tour-siglo-oro-madrid/"
 guia: /assets/guias/guia-madrid-curioso-chenoaventuras.pdf
 guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:

@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/vigo/free-tour-vigo/"
   - t: "Free tour de las luces de Navidad de Vigo"
     u: "https://www.civitatis.com/es/vigo/free-tour-navidad-vigo/"
+  - t: "Ferry a las Islas Cíes"
+    u: "https://www.civitatis.com/es/vigo/barco-islas-cies/"
+  - t: "Free tour por Tui"
+    u: "https://www.civitatis.com/es/tui/free-tour-tui/"
 actividadesTitulo: 'Actividades en Vigo'
 faqTitulo: "Dudas sobre Baiona"
 faq:

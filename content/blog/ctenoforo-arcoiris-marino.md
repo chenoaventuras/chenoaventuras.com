@@ -33,6 +33,10 @@ actividades:
     u: "https://www.civitatis.com/es/cabo-de-palos/free-tour-cabo-palos/"
   - t: "Kayak y snorkel en Cabo de Palos"
     u: "https://www.civitatis.com/es/cabo-de-palos/kayak-snorkel-cabo-palos/"
+  - t: "Tour en kayak transparente por Cabo de Palos"
+    u: "https://www.civitatis.com/es/cabo-de-palos/tour-kayak-cabo-palos/"
+  - t: "Free tour por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
 ---
 Grabando bajo el agua me crucé con un bicho transparente que, al moverse, dejaba una especie de estela de luces de colores recorriéndole el cuerpo, como si llevara un cable de neón por dentro. Lo subí a chenoaventuras preguntando "¿es una medusa o una salpa?" y, como imaginaba, la respuesta sorprende a casi todo el mundo: no es ninguna de las dos cosas. Es un ctenóforo, y puedes ver el [vídeo en Instagram](https://www.instagram.com/reel/DdPNSojxUaT/).
 

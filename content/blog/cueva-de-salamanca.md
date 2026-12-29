@@ -30,6 +30,8 @@ actividades:
     u: "https://www.civitatis.com/es/salamanca/free-tour-misterios-leyendas/"
   - t: "Tour nocturno por Salamanca"
     u: "https://www.civitatis.com/es/salamanca/tour-nocturno-salamanca/"
+  - t: "Entrada al Palacio de Monterrey con audioguía"
+    u: "https://www.civitatis.com/es/salamanca/entrada-palacio-monterrey/"
 comer:
   - n: "Restaurante Isidro"
     r: 4.7

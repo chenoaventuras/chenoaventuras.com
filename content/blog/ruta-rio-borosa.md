@@ -34,6 +34,8 @@ actividades:
     u: "https://www.civitatis.com/es/cazorla/tour-sierras-cazorla/"
   - t: "Visita guiada por Cazorla + cata de aceite"
     u: "https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/"
+  - t: "Visita a un olivar y una almazara + Cata de aceites"
+    u: "https://www.civitatis.com/es/cazorla/visita-olivar-almazara-cata-aceites/"
 comer:
   - n: "Chiringuito Jabalí"
     r: 4.4

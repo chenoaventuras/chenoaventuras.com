@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/"
   - t: "Excursión a Llanes, Ribadesella y Tazones + Mirador del Fitu"
     u: "https://www.civitatis.com/es/gijon/excursion-llanes-ribadesella-santillana-mar/"
+  - t: "Excursión a los lagos de Covadonga"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
+  - t: "Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
 faqTitulo: "Dudas sobre el Fitu"
 faq:
   - q: "¿Cómo se llega al Mirador del Fitu?"

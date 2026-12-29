@@ -26,6 +26,10 @@ actividades:
     u: "https://www.civitatis.com/es/madrid/tour-fantasmas-madrid/"
   - t: "Tour de misterios y leyendas de Madrid"
     u: "https://www.civitatis.com/es/madrid/tour-misterios-leyendas-madrid/"
+  - t: "Excursión a Toledo y Segovia"
+    u: "https://www.civitatis.com/es/madrid/excursion-toledo-segovia/"
+  - t: "Excursión a Segovia y Ávila"
+    u: "https://www.civitatis.com/es/madrid/excursion-avila-segovia/"
 guia: /assets/guias/guia-madrid-curioso-chenoaventuras.pdf
 guiaTitulo: 'Guía Madrid curioso en PDF'
 comer:

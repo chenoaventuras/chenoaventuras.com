@@ -28,6 +28,10 @@ actividades:
     u: "https://www.civitatis.com/es/la-coruna/free-tour-torre-hercules/"
   - t: "Free tour por La Coruña"
     u: "https://www.civitatis.com/es/la-coruna/free-tour-coruna/"
+  - t: "Tour por A Coruña + Comida gallega"
+    u: "https://www.civitatis.com/es/la-coruna/tour-coruna-comida-gallega/"
+  - t: "Free tour por Betanzos"
+    u: "https://www.civitatis.com/es/betanzos/free-tour-betanzos/"
 comer:
   - n: "O Rueiro"
     r: 4.7

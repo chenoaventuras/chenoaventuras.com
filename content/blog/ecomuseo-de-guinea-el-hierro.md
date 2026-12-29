@@ -54,7 +54,7 @@ Es la visita que mejor explica la isla, y solo se hace con guía 👇
 <ul class="checklist">
 <li><strong>Pases guiados:</strong> 9:30, 10:30, 11:30, 12:30 y 15:30. Cambian con facilidad si hay grupos, así que <strong>confirma por teléfono</strong>.</li>
 <li><strong>Última admisión:</strong> hacia las 16:00.</li>
-<li>Si vas a ver más centros, mira el <strong>Pasaporte Turístico de El Hierro</strong>, que incluye este y varios más, como el <a href="/blog/faro-de-orchilla-el-hierro.html">entorno de Orchilla</a> o el Geoparque.</li>
+<li>Si vas a ver más centros, mira el <strong>Pasaporte Turístico de El Hierro</strong>, por 17,95 €. Incluye este y varios más, como el <a href="/blog/arbol-garoe-el-hierro.html">árbol Garoé</a>, El Julan o el Geoparque.</li>
 <li>Tarifas vigentes desde el 1 de octubre de 2026, en la web de <strong>Meridiano</strong>, la empresa del Cabildo que lo gestiona.</li>
 </ul>
 

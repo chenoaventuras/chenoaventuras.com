@@ -31,6 +31,10 @@ actividades:
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
   - t: "Free tour por Madrid"
     u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
+  - t: "Visita guiada por Buitrago del Lozoya"
+    u: "https://www.civitatis.com/es/buitrago-lozoya/visita-guiada-buitrago-lozoya/"
+  - t: "Barranquismo en el río Duratón"
+    u: "https://www.civitatis.com/es/somosierra/barranquismo-rio-duraton/"
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:

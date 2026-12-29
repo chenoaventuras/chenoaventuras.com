@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/alcaniz/visita-guiada-alcaniz/"
   - t: "Tour privado por Alcañiz"
     u: "https://www.civitatis.com/es/alcaniz/tour-privado-alcaniz/"
+  - t: "Visita guiada por Valderrobres"
+    u: "https://www.civitatis.com/es/valderrobres/visita-guiada-valderrobres/"
+  - t: "Visita guiada por la Cueva del Agua"
+    u: "https://www.civitatis.com/es/fuentespalda/visita-guiada-cueva-agua/"
 actividadesTitulo: 'Visitas guiadas en Alcañiz'
 faqTitulo: "Dudas sobre Alcañiz"
 faq:

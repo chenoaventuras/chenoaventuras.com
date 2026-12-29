@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/free-tour-llanes/"
   - t: "Excursión a los lagos de Covadonga y Cangas de Onís desde Llanes"
     u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
+  - t: "Excursión a los lagos de Covadonga"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
+  - t: "Free tour por Comillas"
+    u: "https://www.civitatis.com/es/comillas/free-tour-comillas/"
 faqTitulo: "Dudas sobre Llanes"
 faq:
   - q: "¿Qué hacer en Llanes y alrededores?"

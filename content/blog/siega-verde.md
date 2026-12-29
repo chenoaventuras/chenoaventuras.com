@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
   - t: "Visita guiada por la Universidad de Salamanca"
     u: "https://www.civitatis.com/es/salamanca/visita-guiada-universidad-salamanca/"
+  - t: "Visita guiada por Ciudad Rodrigo"
+    u: "https://www.civitatis.com/es/ciudad-rodrigo/visita-guiada-ciudad-rodrigo/"
 faqTitulo: "Dudas sobre Siega Verde"
 faq:
   - q: "¿Qué es Siega Verde?"

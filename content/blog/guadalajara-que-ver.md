@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/guadalajara-espana/entrada-castilla-termal-brihuega/"
   - t: "🚶 Visita privada por Sigüenza"
     u: "https://www.civitatis.com/es/siguenza/tour-privado-siguenza/"
+  - t: "Visita guiada por Alcalá de Henares"
+    u: "https://www.civitatis.com/es/alcala-de-henares/visita-guiada-alcala-de-henares/"
+  - t: "Free tour por la Alcalá de Henares desconocida"
+    u: "https://www.civitatis.com/es/alcala-de-henares/free-tour-alcala-henares-desconocida/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Qué día es mejor para ver Guadalajara?"

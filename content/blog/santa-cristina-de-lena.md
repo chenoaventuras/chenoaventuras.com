@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/visita-guiada-catedral-oviedo/"
   - t: "Visita guiada por Oviedo"
     u: "https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/"
+  - t: "Free tour por Oviedo"
+    u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
+  - t: "Excursión a los lagos de Covadonga, Cangas de Onís y Lastres"
+    u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
 faqTitulo: "Dudas sobre Santa Cristina de Lena"
 faq:
   - q: "¿Cuánto cuesta entrar en Santa Cristina de Lena?"

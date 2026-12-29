@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
   - t: "Free tour por Lugo"
     u: "https://www.civitatis.com/es/lugo/free-tour-lugo/"
+  - t: "Paseo en lancha por la playa de Las Catedrales y Rinlo"
+    u: "https://www.civitatis.com/es/foz/paseo-lancha-playa-catedrales-rinlo/"
 actividadesTitulo: 'Actividades en la provincia de Lugo'
 faqTitulo: "Dudas sobre Mondoñedo"
 faq:

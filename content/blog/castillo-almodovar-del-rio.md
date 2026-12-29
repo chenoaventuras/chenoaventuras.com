@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/almodovar-del-rio/entrada-castillo-almodovar-rio/"
   - t: "Visita guiada a Medina Azahara"
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-medina-azahara/"
+  - t: "Free tour por Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-cordoba/"
+  - t: "Espectáculo ecuestre en las Caballerizas Reales"
+    u: "https://www.civitatis.com/es/cordoba/espectaculo-ecuestre-caballerizas-reales/"
 faqTitulo: "Dudas sobre el castillo de Almodóvar del Río"
 faq:
   - q: "¿Qué horario tiene el castillo de Almodóvar del Río?"

@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/villanueva-de-los-infantes/visita-guiada-villanueva-infantes/"
   - t: "Tour del Quijote por Ciudad Real"
     u: "https://www.civitatis.com/es/ciudad-real/tour-quijote-ciudad-real/"
+  - t: "Visita guiada por las Lagunas de Ruidera"
+    u: "https://www.civitatis.com/es/ruidera/visita-guiada-lagunas-ruidera/"
 actividadesTitulo: 'Actividades en Villanueva de los Infantes y cerca'
 faqTitulo: "Dudas sobre Villanueva de los Infantes"
 faq:

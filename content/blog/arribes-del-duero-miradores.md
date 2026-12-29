@@ -18,6 +18,8 @@ actividades:
     u: "https://www.civitatis.com/es/zamora/visita-guiada-zamora/"
   - t: "Free tour por Zamora"
     u: "https://www.civitatis.com/es/zamora/free-tour-zamora/"
+  - t: "Paseo en barco por el Parque Natural del Duero Internacional"
+    u: "https://www.civitatis.com/es/bemposta/paseo-barco-duero-internacional/"
 faqTitulo: "Dudas sobre los Arribes"
 faq:
   - q: "¿Cuándo es parque natural Arribes del Duero?"

@@ -28,6 +28,10 @@ actividades:
     u: "https://www.civitatis.com/es/haro/visita-bodegas-bilbainas/"
   - t: "Visita guiada por Haro"
     u: "https://www.civitatis.com/es/haro/visita-guiada-haro/"
+  - t: "Free tour por Laguardia"
+    u: "https://www.civitatis.com/es/laguardia/tour-casco-medieval-laguardia/"
+  - t: "Visita a las bodegas Franco-Españolas"
+    u: "https://www.civitatis.com/es/logrono/tour-bodegas-franco-espanolas/"
 comer:
   - n: "Lumbre Restaurante"
     r: 4.8

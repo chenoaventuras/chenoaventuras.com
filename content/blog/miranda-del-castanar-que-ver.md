@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/miranda-del-castanar/visita-guiada-miranda-castanar/"
   - t: "Visita guiada por San Martín del Castañar"
     u: "https://www.civitatis.com/es/san-martin-del-castanar/visita-guiada-san-martin-castanar/"
+  - t: "Free tour por Salamanca"
+    u: "https://www.civitatis.com/es/salamanca/free-tour-salamanca/"
 faqTitulo: "Dudas sobre Miranda del Castañar"
 faq:
   - q: "¿Qué ver en Miranda del Castañar?"

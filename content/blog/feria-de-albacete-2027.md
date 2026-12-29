@@ -32,6 +32,8 @@ actividades:
     u: "https://www.civitatis.com/es/albacete/free-tour-albacete/"
   - t: "Visita guiada por Albacete"
     u: "https://www.civitatis.com/es/albacete/visita-guiada-albacete/"
+  - t: "Visita guiada por Chinchilla de Montearagón"
+    u: "https://www.civitatis.com/es/chinchilla-de-montearagon/visita-guiada-chinchilla-montearagon/"
 faqTitulo: "Dudas sobre la Feria de Albacete"
 faq:
   - q: "¿Cuándo es la Feria de Albacete 2027?"

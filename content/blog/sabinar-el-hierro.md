@@ -37,6 +37,8 @@ actividades:
     u: "https://www.civitatis.com/es/la-restinga/paseo-barco-snorkel/"
   - t: "Bautismo de buceo en La Restinga"
     u: "https://www.civitatis.com/es/la-restinga/bautismo-buceo-hierro/"
+  - t: "Avistamiento de cetáceos en La Restinga"
+    u: "https://www.civitatis.com/es/la-restinga/avistamiento-cetaceos-restinga/"
 ---
 Árboles doblados hasta casi tocar el suelo, con troncos blanquecinos retorcidos como si fueran de goma, en una ladera pelada mirando al Atlántico. **El Sabinar** es el paisaje más famoso de **El Hierro**, y su sabina retorcida es el símbolo de la isla: la verás en logotipos, postales y recuerdos.
 

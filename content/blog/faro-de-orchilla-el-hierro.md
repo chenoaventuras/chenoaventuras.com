@@ -16,6 +16,8 @@ actividades:
     u: "https://www.civitatis.com/es/la-restinga/avistamiento-cetaceos-restinga/"
   - t: "Paseo en barco con snorkel desde La Restinga"
     u: "https://www.civitatis.com/es/la-restinga/paseo-barco-snorkel/"
+  - t: "Bautismo de buceo en La Restinga"
+    u: "https://www.civitatis.com/es/la-restinga/bautismo-buceo-hierro/"
 actividadesTitulo: 'Actividades en El Hierro'
 faqTitulo: "Dudas sobre el Faro de Orchilla"
 faq:

@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/free-tour-toledo/"
   - t: "Visita guiada por la catedral de Toledo"
     u: "https://www.civitatis.com/es/toledo/visita-guiada-catedral-toledo/"
+  - t: "Tour por los subterráneos de Toledo"
+    u: "https://www.civitatis.com/es/toledo/ruta-subterranea-toledo/"
+  - t: "Autobús turístico de Toledo, Big Bus"
+    u: "https://www.civitatis.com/es/toledo/autobus-turistico-toledo/"
 actividadesTitulo: 'Actividades en Toledo'
 faqTitulo: "Dudas sobre las Barrancas de Burujón"
 faq:

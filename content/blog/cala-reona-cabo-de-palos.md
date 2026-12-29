@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/cabo-de-palos/kayak-snorkel-cabo-palos/"
   - t: "Free tour por Cabo de Palos"
     u: "https://www.civitatis.com/es/cabo-de-palos/free-tour-cabo-palos/"
+  - t: "Tour en kayak transparente por Cabo de Palos"
+    u: "https://www.civitatis.com/es/cabo-de-palos/tour-kayak-cabo-palos/"
+  - t: "Free tour por Cartagena"
+    u: "https://www.civitatis.com/es/cartagena/free-tour-cartagena/"
 actividadesTitulo: 'Actividades en Cabo de Palos'
 faqTitulo: "Dudas sobre Cala Reona"
 faq:

@@ -32,6 +32,10 @@ actividades:
     u: "https://www.civitatis.com/es/chinchon/free-tour-chinchon/"
   - t: "Visita a la Bodega del Nero"
     u: "https://www.civitatis.com/es/chinchon/visita-bodega-nero/"
+  - t: "Visita guiada por el Palacio Real de Aranjuez"
+    u: "https://www.civitatis.com/es/aranjuez/visita-guiada-palacio-aranjuez/"
+  - t: "Tren turístico de Aranjuez"
+    u: "https://www.civitatis.com/es/aranjuez/tren-turistico-aranjuez/"
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:

@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/peniscola/visita-guiada-peniscola/"
   - t: "🚶 Free tour por Peñíscola"
     u: "https://www.civitatis.com/es/peniscola/free-tour-peniscola/"
+  - t: "Excursión al Delta del Ebro + Paseo en barco"
+    u: "https://www.civitatis.com/es/peniscola/excursion-delta-ebro-paseo-catamaran/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta el castillo de Peñíscola?"

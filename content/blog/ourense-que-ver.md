@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
   - t: "Visita guiada por Ribadavia"
     u: "https://www.civitatis.com/es/ribadavia/visita-guiada-ribadavia/"
+  - t: "Free tour de los misterios y leyendas de Ourense"
+    u: "https://www.civitatis.com/es/orense/free-tour-misterios-leyendas-orense/"
+  - t: "Paseo en barco por los cañones del Sil"
+    u: "https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/"
 actividadesTitulo: 'Actividades en Ourense'
 faqTitulo: "Dudas sobre Ourense"
 faq:

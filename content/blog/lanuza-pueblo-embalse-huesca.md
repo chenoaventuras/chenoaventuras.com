@@ -33,6 +33,10 @@ actividades:
     u: "https://www.getyourguide.es/senegue-espana-l290115/raquetas-de-nieve-en-el-valle-de-tena-t1148839/"
   - t: "Vuelo en parapente biplaza en el Pirineo"
     u: "https://www.getyourguide.es/panticosa-l188186/vuelo-en-parapente-biplaza-en-el-pirineo-t1398071/"
+  - t: "Visita guiada por la estación de tren de Canfranc"
+    u: "https://www.civitatis.com/es/canfranc-estacion/visita-guiada-estacion-canfranc/"
+  - t: "Visita guiada por Jaca"
+    u: "https://www.civitatis.com/es/jaca/visita-guiada-jaca/"
 comer:
   - n: "Gran Pic restaurante"
     r: 4.8

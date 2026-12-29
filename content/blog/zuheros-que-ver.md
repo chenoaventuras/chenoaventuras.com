@@ -18,6 +18,10 @@ actividades:
     u: "https://www.civitatis.com/es/zuheros/tour-privado-zuheros/"
   - t: "Visita guiada por Cabra"
     u: "https://www.civitatis.com/es/cabra/visita-guiada-cabra/"
+  - t: "Visita guiada por Priego de Córdoba"
+    u: "https://www.civitatis.com/es/priego-de-cordoba/visita-guiada-priego-cordoba/"
+  - t: "Visita guiada por Lucena"
+    u: "https://www.civitatis.com/es/lucena/visita-guiada-lucena/"
 actividadesTitulo: 'Actividades en Zuheros'
 faqTitulo: "Dudas sobre Zuheros"
 faq:

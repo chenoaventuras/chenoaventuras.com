@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
   - t: "Visita guiada por Buitrago del Lozoya"
     u: "https://www.civitatis.com/es/buitrago-lozoya/visita-guiada-buitrago-lozoya/"
+  - t: "Barranquismo en el río Duratón"
+    u: "https://www.civitatis.com/es/somosierra/barranquismo-rio-duraton/"
+  - t: "Free tour por Patones de Arriba"
+    u: "https://www.civitatis.com/es/patones-de-arriba/free-tour-patones-arriba/"
 faqTitulo: "Dudas sobre la Sierra del Rincón"
 faq:
   - q: "¿Dónde está la Sierra del Rincón?"

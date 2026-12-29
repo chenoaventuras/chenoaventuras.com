@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
   - t: "Excursión a los Lagos de Covadonga desde Cangas de Onís"
     u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
+  - t: "Excursión a los lagos de Covadonga + Mirador de La Reina"
+    u: "https://www.civitatis.com/es/cangas-onis/excursion-lagos-covadonga/"
+  - t: "Excursión a los Picos de Europa + Cueva del Queso de Cabrales con degustación"
+    u: "https://www.civitatis.com/es/cangas-onis/picos-europa-cueva-queso-cabrales/"
 actividadesTitulo: 'Planes cerca de Ponga'
 faqTitulo: "Dudas sobre Ponga"
 faq:

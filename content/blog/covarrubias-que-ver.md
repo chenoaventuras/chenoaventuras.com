@@ -17,6 +17,10 @@ actividades:
     u: "https://www.civitatis.com/es/burgos/visita-guiada-catedral-burgos/"
   - t: "Free tour por Burgos"
     u: "https://www.civitatis.com/es/burgos/free-tour-burgos/"
+  - t: "Visita guiada por el Monasterio de Lerma"
+    u: "https://www.civitatis.com/es/lerma/visita-guiada-monasterio-lerma/"
+  - t: "Entrada a Territorio Artlanza"
+    u: "https://www.civitatis.com/es/quintanilla-del-agua/entrada-territorio-artlanza/"
 actividadesTitulo: 'Actividades en Burgos'
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'

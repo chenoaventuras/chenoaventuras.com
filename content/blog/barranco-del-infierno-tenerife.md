@@ -32,6 +32,10 @@ actividades:
     u: "https://www.civitatis.com/es/costa-adeje/excursion-masca-gigantes/"
   - t: "Excursión a Candelaria, La Orotava, Garachico y Masca"
     u: "https://www.civitatis.com/es/costa-adeje/tour-tenerife/"
+  - t: "Entradas al Loro Parque y Siam Park: Twin Ticket"
+    u: "https://www.civitatis.com/es/costa-adeje/loro-parque-siam-park/"
+  - t: "Paseo en goleta con avistamiento de delfines y ballenas"
+    u: "https://www.civitatis.com/es/costa-adeje/paseo-goleta-avistamiento-cetaceos/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

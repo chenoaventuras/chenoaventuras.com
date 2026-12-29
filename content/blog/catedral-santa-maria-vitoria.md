@@ -19,6 +19,10 @@ actividades:
     u: "https://www.civitatis.com/es/vitoria/free-tour-vitoria/"
   - t: "⛪ Visita guiada por la Catedral Nueva"
     u: "https://www.civitatis.com/es/vitoria/visita-guiada-catedral-vitoria/"
+  - t: "Cata de vinos Eguren Ugarte"
+    u: "https://www.civitatis.com/es/vitoria/cata-vinos-eguren-ugarte/"
+  - t: "Visita guiada por la Torre de Murga"
+    u: "https://www.civitatis.com/es/murga/visita-guiada-torre-murga/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta la catedral de Santa María de Vitoria?"
