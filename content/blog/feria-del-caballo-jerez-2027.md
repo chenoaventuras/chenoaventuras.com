@@ -1,8 +1,9 @@
 ---
 title: 'Feria del Caballo de Jerez 2027: fechas, qué ver y cómo disfrutarla'
 seoTitle: 'Feria del Caballo de Jerez 2027: fechas, casetas y qué ver'
-seoDescription: 'Feria del Caballo de Jerez 2027: del 24 de abril al 1 de mayo según el acuerdo de la Mesa del Turismo. Qué ver, las casetas públicas, qué comer y cómo llegar.'
+seoDescription: 'La Feria del Caballo de Jerez 2027 es del 24 de abril al 1 de mayo, la edición del 60 aniversario. Casetas públicas, qué ver, qué comer y cómo llegar.'
 date: 2026-12-19T12:00:00.000Z
+updated: 2026-12-29
 lugar: 'Feria del Caballo de Jerez'
 provincia: 'Cádiz'
 lat: 36.6900
@@ -19,7 +20,7 @@ eventoInfo:
   organizador: 'Ayuntamiento de Jerez de la Frontera'
   web: 'https://www.jerez.es/'
   precioMin: 0
-excerpt: 'La Feria del Caballo de Jerez 2027 sería del 24 de abril al 1 de mayo, según el acuerdo de la Mesa del Turismo. Qué ver, casetas públicas, comida y cómo llegar.'
+excerpt: 'La Feria del Caballo de Jerez 2027 es del 24 de abril al 1 de mayo, y cumple 60 años. Qué ver, casetas públicas, comida y cómo llegar.'
 cover: /assets/img/blog/feria-del-caballo-jerez-2027/portada.webp
 tags:
   - Actividades
@@ -40,7 +41,9 @@ actividades:
 faqTitulo: "Dudas sobre la Feria del Caballo de Jerez"
 faq:
   - q: "¿Cuándo es la Feria del Caballo de Jerez 2027?"
-    a: "Según el acuerdo de la Mesa del Turismo de Jerez, del 24 de abril al 1 de mayo de 2027, adelantándola respecto a 2026 (que fue del 9 al 16 de mayo). No he encontrado una confirmación posterior, así que conviene verificarla en la web del Ayuntamiento."
+    a: "Del sábado 24 de abril al sábado 1 de mayo de 2027. Se adelanta quince días respecto a 2026. El Ayuntamiento ya ha abierto con esas fechas el plazo para pedir caseta."
+  - q: "¿Por qué es especial la Feria del Caballo 2027?"
+    a: "Porque se cumple el 60 aniversario de la feria con este nombre. El recinto estrenará albero nuevo."
   - q: "¿Dónde se celebra?"
     a: "En el parque González Hontoria, en Jerez de la Frontera, el recinto ferial."
   - q: "¿Hay que tener invitación para entrar en las casetas?"
@@ -58,12 +61,12 @@ La **Feria del Caballo de Jerez** es una de las grandes ferias de Andalucía, co
 
 En **2027** la Mesa del Turismo de Jerez acordó celebrarla del **24 de abril al 1 de mayo**. Te cuento qué ver y cómo organizarte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Feria del Caballo de Jerez 2027</strong> sería del <strong>24 de abril al 1 de mayo</strong>, en el <strong>parque González Hontoria</strong>, según el acuerdo de la Mesa del Turismo. <em>No he encontrado confirmación posterior: verifica la fecha en la web del Ayuntamiento antes de reservar.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Feria del Caballo de Jerez 2027</strong> es del <strong>sábado 24 de abril al sábado 1 de mayo</strong>, en el <strong>parque González Hontoria</strong>. Es quince días antes que en 2026 y cumple <strong>60 años</strong>. Las casetas son públicas: entras sin invitación.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐴</b><span>Caballos y enganches</span></div><div><b>💃</b><span>Trajes de flamenca</span></div><div><b>🍷</b><span>Fino y manzanilla</span></div><div><b>🎪</b><span>Casetas públicas</span></div><div><b>🆓</b><span>Entrada libre</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario orientativo</h2><p>Sin programa oficial publicado: es la fecha acordada y el esquema habitual.</p></div>
+<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Feria del Caballo 2027: calendario</h2><p>Las fechas son oficiales. El programa con horas sale más cerca de la feria.</p></div>
 <ol class="guide__timeline">
 <li><b>Sábado 24 abr</b><span>Inicio de la feria y encendido del alumbrado (según el esquema habitual)</span></li>
 <li><b>25 abr - 30 abr</b><span>Feria de día y de noche: casetas, paseo de caballos y actividades ecuestres</span></li>
@@ -107,4 +110,4 @@ En **2027** la Mesa del Turismo de Jerez acordó celebrarla del **24 de abril al
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fecha según el acuerdo de la Mesa del Turismo de Jerez recogido en una nota del Ayuntamiento (consultado el 19 de diciembre de 2026); no hay confirmación posterior y puede cambiar. Datos generales de guías turísticas. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:JINETES_EN_LA_FERIA_DE_JEREZ.jpg" target="_blank" rel="noopener">PEPE GADEIRAS</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Feria_del_Caballo_-_Jerez_Horse_Fair_-_3349127582.jpg" target="_blank" rel="noopener">Dominic Alves</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:MontandoCasetas.jpg" target="_blank" rel="noopener">El Pantera</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:FarolillosJerez.jpg" target="_blank" rel="noopener">El Pantera</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:AjoCaliente-FeriaJerez.jpg" target="_blank" rel="noopener">El Pantera</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Caballo_blanco_en_el_real.jpg" target="_blank" rel="noopener">PEPE GADEIRAS</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Camino_de_la_feria.jpg" target="_blank" rel="noopener">PEPE GADEIRAS</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Fechas según el Ayuntamiento de Jerez, que ha abierto con ellas la <a href="https://www.elmira.es/articulo/jerez/jerez-abre-plazo-pedir-caseta-feria-caballo-2027-que-empieza-quince-dias-antes/20261214135717635129.html" target="_blank" rel="noopener">solicitud de casetas</a> (consultado el 29 de diciembre de 2026). Datos generales de guías turísticas. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:JINETES_EN_LA_FERIA_DE_JEREZ.jpg" target="_blank" rel="noopener">PEPE GADEIRAS</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Feria_del_Caballo_-_Jerez_Horse_Fair_-_3349127582.jpg" target="_blank" rel="noopener">Dominic Alves</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:MontandoCasetas.jpg" target="_blank" rel="noopener">El Pantera</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:FarolillosJerez.jpg" target="_blank" rel="noopener">El Pantera</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:AjoCaliente-FeriaJerez.jpg" target="_blank" rel="noopener">El Pantera</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Caballo_blanco_en_el_real.jpg" target="_blank" rel="noopener">PEPE GADEIRAS</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Camino_de_la_feria.jpg" target="_blank" rel="noopener">PEPE GADEIRAS</a> (CC BY-SA 4.0).</p>

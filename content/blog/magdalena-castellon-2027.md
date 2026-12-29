@@ -93,7 +93,7 @@ En **2027** van del **27 de febrero al 7 de marzo**. Te cuento las fechas y qué
 <li>🍔 <strong>Food trucks</strong>, en la plaza Islas Columbretes.</li>
 <li>🧺 <strong>Mercado artesanal</strong>, en el antiguo recinto de ferias.</li>
 </ul>
-<p>Abren, en general, de 11:00 a medianoche.</p>
+<p>Horario máximo de 2027, igual para todos: el <strong>sábado 27 de febrero</strong>, de 12:30 a 23:59; del <strong>28 de febrero al 6 de marzo</strong>, de 11:00 a 23:59; y el <strong>domingo 7</strong>, de 11:00 a 22:30.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
