@@ -1,5 +1,6 @@
 ---
 title: 'La máquina expendedora de leche recién ordeñada de Reinosa'
+seoDescription: 'En Reinosa (Cantabria) hay una máquina que vende leche del día como si fuera una fuente: un litro cuesta alrededor de 1 €. Dónde está y cómo funciona.'
 date: 2026-03-19T18:17:55.000Z
 lugar: 'Reinosa'
 provincia: Cantabria

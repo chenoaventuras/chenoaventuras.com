@@ -1,6 +1,7 @@
 ---
 title: 'Hoces del Duratón: buitres, la ermita de San Frutos y kayak'
 seoTitle: 'Hoces del Duratón: San Frutos, buitres y cómo llegar'
+seoDescription: 'Hoces del Duratón (Segovia): la ermita de San Frutos y sus buitres, a hora y media de Madrid. Cómo llegar, cuánto se anda, kayak y qué ver en Sepúlveda.'
 updated: 2026-12-15
 date: 2026-10-20T08:00:00.000Z
 lugar: 'Hoces del Duratón'

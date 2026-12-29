@@ -1,6 +1,7 @@
 ---
 title: 'Playa de Torimbia: cómo llegar a pie desde Niembro, mareas y consejos de esta playa nudista de Llanes'
 seoTitle: 'Playa de Torimbia: cómo llegar, mareas y consejos'
+seoDescription: 'Playa de Torimbia (Llanes): solo se llega a pie, con 2 km de camino. Cómo ir, cuánto cambia con la marea, normas de la playa nudista y qué ver cerca.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Playa de Torimbia'
 lat: 43.4427

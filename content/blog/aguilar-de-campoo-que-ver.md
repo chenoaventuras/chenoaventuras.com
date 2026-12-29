@@ -4,6 +4,7 @@ date: 2026-04-02T18:30:47.000Z
 lugar: 'Aguilar de Campoo'
 provincia: Palencia
 seoTitle: 'Aguilar de Campoo: qué ver en el pueblo de las galletas'
+seoDescription: 'Qué ver en Aguilar de Campoo además de las galletas: monasterio de Santa María la Real (7 €), colegiata, castillo y embalse. Ideas para pasar un día.'
 lat: 42.7956
 lng: -4.3037
 excerpt: 'Qué ver en Aguilar de Campoo: la Colegiata, el Monasterio de Santa María la Real, el castillo y por qué es más que el pueblo de las galletas.'

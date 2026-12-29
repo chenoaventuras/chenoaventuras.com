@@ -1,6 +1,7 @@
 ---
 title: 'Murallas Reales de Ceuta: el foso de agua de mar, la Puerta Califal y mil años de historia'
 seoTitle: 'Murallas Reales de Ceuta: historia, visita, museo y kayak'
+seoDescription: 'Las Murallas Reales de Ceuta y su foso navegable: qué ver, el museo gratuito, la Puerta Califal con inscripción y el paseo en kayak. Historia y consejos.'
 date: 2026-10-12T15:30:00.000Z
 lugar: 'Murallas Reales de Ceuta'
 provincia: Ceuta

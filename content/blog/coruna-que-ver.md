@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en A Coruña en un día: Torre de Hércules, Marina, María Pita y paseo marítimo'
 seoTitle: 'Qué ver en A Coruña en un día: imprescindibles, plan y consejos'
+seoDescription: 'Qué ver en A Coruña en un día: plaza de María Pita, galerías de La Marina, playas y paseo marítimo. Con la Torre de Hércules cerrada por obras: qué hacer.'
 date: 2026-10-20T10:00:00.000Z
 updated: 2026-12-29
 lugar: 'A Coruña'

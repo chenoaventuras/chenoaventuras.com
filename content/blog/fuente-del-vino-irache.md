@@ -1,6 +1,7 @@
 ---
 title: 'Fuente del vino de Irache: vino gratis en el Camino de Santiago'
 seoTitle: 'Fuente del vino de Irache: horario, webcam y cómo llegar'
+seoDescription: 'El grifo de vino gratis del Camino de Santiago, en Irache (Navarra): horario, webcam, normas, por qué a veces se acaba y cómo llegar desde Estella.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Fuente del vino de Irache'
 lat: 42.6506

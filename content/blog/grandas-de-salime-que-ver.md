@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Grandas de Salime: el embalse, el Museo Etnográfico y el Camino Primitivo'
 seoTitle: 'Qué ver en Grandas de Salime: embalse, museo y Camino'
+seoDescription: 'Qué ver en Grandas de Salime: el Museo Etnográfico (1,50 €) con más de 8.000 piezas, el embalse, el Camino Primitivo y las fiestas. Cómo llegar y consejos.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Grandas de Salime'
 lat: 43.2169

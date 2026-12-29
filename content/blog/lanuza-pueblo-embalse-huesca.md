@@ -5,6 +5,7 @@ updated: 2026-10-09T10:00:00.000Z
 destino: pirineo-aragones
 lugar: 'Lanuza'
 seoTitle: 'Lanuza (Huesca): el pueblo que resucitó bajo un embalse'
+seoDescription: 'Lanuza se vació en 1976 por un embalse y sus vecinos lo levantaron de nuevo. Su historia, qué ver, el festival Pirineos Sur en julio y cómo llegar.'
 lat: 42.7562
 lng: -0.3155
 excerpt: 'Lanuza, en Huesca, quedó despoblado en 1976 al construirse su embalse y volvió a habitarse en los años 90. Historia, festival Pirineos Sur y cómo llegar.'

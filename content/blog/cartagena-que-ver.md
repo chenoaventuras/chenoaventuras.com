@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Cartagena en un día: Teatro Romano, Muralla Púnica y Castillo de la Concepción'
 seoTitle: 'Qué ver en Cartagena en un día: monumentos, entradas y consejos'
+seoDescription: 'Qué ver en Cartagena en un día: Teatro Romano (7 €, gratis los martes a última hora), Muralla Púnica, Foro y castillo. Entrada combinada, horarios y plan.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Cartagena'
 lat: 37.6

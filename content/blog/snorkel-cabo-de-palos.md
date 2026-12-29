@@ -1,5 +1,6 @@
 ---
 title: 'Snorkel en Cabo de Palos e Islas Hormigas: calas y fauna'
+seoDescription: 'Dónde hacer snorkel en Cabo de Palos: mejores calas, qué peces se ven, normas de la reserva de Islas Hormigas y consejos para ir con seguridad.'
 date: 2026-09-28T07:00:00.000Z
 destino: cabo-de-palos
 updated: 2026-12-15

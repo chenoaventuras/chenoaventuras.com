@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Villaviciosa: la capital de la sidra, la ría, la playa de Rodiles y Santa María de la Oliva'
 seoTitle: 'Qué ver en Villaviciosa: sidra, ría, Rodiles y Valdediós'
+seoDescription: 'Qué ver en Villaviciosa, la capital de la sidra: la ría, la playa de Rodiles, Valdediós, Tazones y la iglesia de la Oliva. Ideas para un día y fiestas.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Villaviciosa'
 lat: 43.4808

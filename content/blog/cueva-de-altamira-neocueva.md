@@ -1,6 +1,7 @@
 ---
 title: 'Cueva de Altamira: cómo visitar la Neocueva y el museo'
 seoTitle: 'Altamira: Neocueva, precios, días gratis y cómo visitarla'
+seoDescription: 'Altamira: la Neocueva cuesta 3 € y hay días gratis. Qué se ve, cuánto se tarda, si se puede entrar en la cueva original y qué ver en Santillana.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Altamira'
 provincia: Cantabria

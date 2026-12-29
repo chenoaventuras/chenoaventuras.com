@@ -1,6 +1,7 @@
 ---
 title: 'Los Amantes de Teruel: la leyenda y qué ver en la ciudad'
 seoTitle: 'Amantes de Teruel: leyenda, mausoleo y qué ver en Teruel'
+seoDescription: 'La leyenda de Isabel y Diego y la visita al mausoleo: entrada (9 o 10 €), horario de mañana y tarde, cuánto se tarda y qué más ver en Teruel en un día.'
 date: 2026-10-11T08:00:00.000Z
 updated: 2026-12-29
 lugar: 'Teruel'

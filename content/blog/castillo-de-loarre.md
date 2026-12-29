@@ -1,6 +1,7 @@
 ---
 title: 'Castillo de Loarre: el castillo de El reino de los cielos'
 seoTitle: 'Castillo de Loarre (Huesca): historia, visita y precios'
+seoDescription: 'Castillo de Loarre (Huesca), el románico donde Ridley Scott rodó El reino de los cielos: qué ver, precios, cuánto se tarda y cómo llegar desde Huesca.'
 date: 2026-10-11T08:00:00.000Z
 lugar: 'Castillo de Loarre'
 lat: 42.3255

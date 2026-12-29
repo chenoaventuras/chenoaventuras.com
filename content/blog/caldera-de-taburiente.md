@@ -1,6 +1,7 @@
 ---
 title: 'Caldera de Taburiente: la ruta de Los Brecitos, la Cascada de Colores y La Cumbrecita'
 seoTitle: 'Caldera de Taburiente: ruta, Cascada de Colores y miradores'
+seoDescription: 'Caldera de Taburiente (La Palma): ruta de Los Brecitos con taxi, Cascada de Colores, La Cumbrecita con reserva y Roque de los Muchachos. Cómo organizarla.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Caldera de Taburiente'
 provincia: Santa Cruz de Tenerife

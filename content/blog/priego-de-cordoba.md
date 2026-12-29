@@ -1,6 +1,7 @@
 ---
 title: 'Priego de Córdoba: la Fuente del Rey y sus 139 caños, el Barrio de la Villa y el balcón del Adarve'
 seoTitle: 'Qué ver en Priego de Córdoba: Fuente del Rey y la Villa'
+seoDescription: 'Qué ver en Priego de Córdoba en un día: la Fuente del Rey con sus 139 caños, el barrio de la Villa lleno de flores, el Adarve, el castillo y las iglesias.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Priego de Córdoba'
 provincia: Córdoba

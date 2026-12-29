@@ -1,6 +1,7 @@
 ---
 title: 'La Fuentona de Muriel: la poza turquesa de Soria junto a Calatañazor'
 seoTitle: 'La Fuentona de Muriel (Soria): ruta, cómo llegar y qué ver cerca'
+seoDescription: 'La Fuentona (Soria): la poza turquesa donde nace el río Abión. Gratis, paseo fácil de 3,2 km, por qué no te puedes bañar y qué ver al lado, en Calatañazor.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'La Fuentona'
 lat: 41.7347

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Taramundi: el pueblo de las navajas, los molinos de Mazonovo y Os Teixois'
 seoTitle: 'Qué ver en Taramundi: navajas, molinos y turismo rural'
+seoDescription: 'Qué ver en Taramundi: talleres de navajas, los molinos de Mazonovo, Os Teixois y el primer hotel rural de España. Cómo llegar y plan para un fin de semana.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Taramundi'
 lat: 43.3592

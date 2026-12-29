@@ -1,6 +1,7 @@
 ---
 title: 'Cabo de Creus: el punto más al este de la península'
-seoTitle: 'Cap de Creus: el punto más oriental de España y sus paisajes de Dalí'
+seoTitle: 'Cap de Creus: cómo llegar, faro, rutas y calas'
+seoDescription: 'Cabo de Creus: el faro donde antes amanece en la península, las rocas que inspiraron a Dalí, calas y rutas. Cómo llegar desde Cadaqués en coche o a pie.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Cabo de Creus'
 lat: 42.3192

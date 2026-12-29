@@ -1,6 +1,7 @@
 ---
 title: 'Portomarín: el pueblo que se mudó piedra a piedra'
 seoTitle: 'Portomarín: el pueblo trasladado por un embalse en el Camino de Santiago'
+seoDescription: 'Portomarín se mudó a un monte para no quedar bajo el embalse, con su iglesia piedra a piedra. La historia y qué ver en una o dos horas en el Camino Francés.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Portomarín'
 lat: 42.8072

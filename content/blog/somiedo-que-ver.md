@@ -1,6 +1,7 @@
 ---
 title: 'Parque Natural de Somiedo: los lagos de Saliencia, los teitos y las rutas del oso pardo'
 seoTitle: 'Parque Natural de Somiedo: rutas, lagos y qué ver'
+seoDescription: 'Qué ver en Somiedo: lagos de Saliencia, Valle del Lago, teitos y osos pardos. Qué ruta elegir según tu nivel y consejos para organizar la visita.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Somiedo'
 lat: 43.0934

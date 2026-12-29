@@ -1,6 +1,7 @@
 ---
 title: 'Liérganes y la leyenda del Hombre Pez'
 seoTitle: 'Liérganes: la leyenda del Hombre Pez y qué ver'
+seoDescription: 'Desapareció nadando en 1674 y apareció años después en Cádiz: la leyenda del Hombre Pez y qué ver en Liérganes, a 25 km de Santander, en un par de horas.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Liérganes'
 provincia: Cantabria

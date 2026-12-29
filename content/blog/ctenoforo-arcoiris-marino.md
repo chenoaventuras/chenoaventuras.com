@@ -1,5 +1,6 @@
 ---
 title: "Ctenóforo: el arcoíris marino que no es medusa ni salpa"
+seoDescription: 'Transparente, con luces de colores que recorren su cuerpo y no pica: qué es un ctenóforo, en qué se diferencia de una medusa y de una salpa y dónde verlo.'
 date: 2026-09-13T18:31:16.000Z
 destino: cabo-de-palos
 lugar: 'Cabo de Palos'

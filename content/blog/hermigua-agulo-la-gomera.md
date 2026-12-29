@@ -1,6 +1,7 @@
 ---
 title: 'Hermigua y Agulo: el norte verde de La Gomera, el mirador de cristal de Abrante y el Teide al otro lado del mar'
 seoTitle: 'Hermigua y Agulo (La Gomera): qué ver y Mirador de Abrante'
+seoDescription: 'El norte de La Gomera: plataneras y piscina natural en Hermigua, las calles de Agulo y el mirador de Abrante, con suelo de cristal. Plan y rutas a pie.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Hermigua y Agulo (La Gomera)'
 provincia: Santa Cruz de Tenerife

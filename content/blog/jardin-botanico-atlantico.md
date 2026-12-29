@@ -1,6 +1,7 @@
 ---
 title: 'Jardín Botánico Atlántico de Gijón: horarios orientativos, qué ver y cómo llegar'
 seoTitle: 'Jardín Botánico Atlántico (Gijón): qué ver y cómo llegar'
+seoDescription: 'Jardín Botánico Atlántico de Gijón: horario de invierno (10:00 a 18:00, lunes cerrado), qué ver en sus 25 hectáreas, consejos y cómo llegar.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Jardín Botánico Atlántico'
 lat: 43.5167

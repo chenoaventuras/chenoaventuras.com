@@ -1,6 +1,7 @@
 ---
 title: 'Palomares: el día que cayeron cuatro bombas atómicas en Almería'
 seoTitle: 'Accidente de Palomares (1966): las bombas, el baño de Fraga y hoy'
+seoDescription: 'En 1966 cayeron cuatro bombas nucleares en Palomares (Almería). Qué pasó, el baño de Fraga en la playa y cómo está hoy la zona, con terrenos aún vallados.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Palomares'
 lat: 37.2492

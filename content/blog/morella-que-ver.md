@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Morella: el pueblo amurallado coronado por un castillo en lo alto de una roca'
 seoTitle: 'Qué ver en Morella: castillo, murallas y basílica'
+seoDescription: 'Qué ver en Morella en un día: castillo sobre la roca, murallas, basílica y calles porticadas. Cómo llegar desde Castellón y qué hacer si te quedas dos días.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Morella'
 provincia: Castellón

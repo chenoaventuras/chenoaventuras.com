@@ -1,5 +1,6 @@
 ---
 title: 'Fuente del Gorgotón: el manantial de acceso libre en Cieza'
+seoDescription: 'El Gorgotón: agua que brota desde 200 metros de profundidad, en Cieza (Murcia). Gratis y a 10 minutos a pie del aparcamiento. Cómo llegar y qué ver cerca.'
 date: 2025-08-13T14:46:00.000Z
 lugar: 'Cieza'
 lat: 38.24

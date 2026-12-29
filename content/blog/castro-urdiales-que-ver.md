@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Castro Urdiales: la iglesia gótica sobre el mar'
 seoTitle: 'Qué ver en Castro Urdiales: Santa María, castillo-faro y puerto'
+seoDescription: 'Qué ver en Castro Urdiales en medio día: Santa María, el castillo-faro, el puente medieval y el puerto. A 30 km de Bilbao: cómo llegar y dónde comer.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Castro Urdiales'
 provincia: Cantabria

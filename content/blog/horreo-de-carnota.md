@@ -1,6 +1,7 @@
 ---
 title: 'Hórreo de Carnota: el gigante de piedra de la Costa da Morte'
 seoTitle: 'Hórreo de Carnota: uno de los hórreos más largos de Galicia'
+seoDescription: 'El hórreo de Carnota mide unos 35 metros y se ve gratis en media hora. ¿Es el más largo de Galicia? Su rivalidad con el de Lira, dónde está y qué ver cerca.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Hórreo de Carnota'
 lat: 42.8236

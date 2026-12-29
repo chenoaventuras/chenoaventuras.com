@@ -3,6 +3,7 @@ title: 'Charco Verde y el tobogán natural del Río Pelayo: pozas secretas en Gr
 date: 2026-07-09T19:02:36.000Z
 lugar: 'Arenas de San Pedro'
 seoTitle: 'Charco Verde y tobogán del Río Pelayo: pozas de Gredos'
+seoDescription: 'Charco Verde y el tobogán natural del río Pelayo, en Gredos: gratis y a 10 minutos andando. Cómo llegar, cuándo ir y con cuál no confundirlo.'
 lat: 40.2107
 lng: -5.0869
 excerpt: 'Charco Verde y el tobogán natural del Río Pelayo (Arenas de San Pedro, Ávila): cómo llegar, cuándo ir y qué saber para bañarte en estas pozas de Gredos.'

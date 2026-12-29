@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en La Alberca: el pueblo de entramado, la Plaza Mayor y el Marrano de San Antón'
 seoTitle: 'Qué ver en La Alberca (Salamanca): plaza, casas y tradiciones'
+seoDescription: 'Qué ver en La Alberca en medio día: plaza Mayor, casas de entramado y el Marrano de San Antón, que se sortea el 17 de enero. Dónde aparcar y cómo llegar.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'La Alberca'
 lat: 40.4896

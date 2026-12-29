@@ -1,6 +1,7 @@
 ---
 title: 'Piscinas naturales de El Hierro: Charco Azul, La Maceta, Pozo de las Calcosas y más'
 seoTitle: 'Piscinas naturales de El Hierro: las mejores y consejos'
+seoDescription: 'Las mejores piscinas naturales de El Hierro: Charco Azul, La Maceta, Pozo de las Calcosas o Tamaduste. Todas gratis: cuál elegir y cuándo está el mar bien.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Charco Azul (El Hierro)'
 provincia: Santa Cruz de Tenerife

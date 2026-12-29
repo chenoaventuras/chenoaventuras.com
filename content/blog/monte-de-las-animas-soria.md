@@ -1,6 +1,7 @@
 ---
 title: 'El Monte de las Ánimas: la leyenda de Bécquer en Soria'
 seoTitle: 'Monte de las Ánimas (Soria): leyenda de Bécquer y ruta'
+seoDescription: 'El Monte de las Ánimas de Bécquer existe y está en Soria: la leyenda, el paseo gratis de San Juan de Duero a San Saturio y el Festival de las Ánimas.'
 date: 2026-10-11T09:00:00.000Z
 lugar: 'Monte de las Ánimas'
 lat: 41.7667

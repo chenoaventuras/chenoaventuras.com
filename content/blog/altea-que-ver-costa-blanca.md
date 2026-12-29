@@ -1,5 +1,6 @@
 ---
 title: 'Altea: qué ver en el pueblo de las cúpulas azules'
+seoDescription: 'Qué ver en Altea: el casco antiguo blanco, la iglesia de las cúpulas azules, miradores y playas de piedra. Qué comer y consejos para aprovechar el día.'
 date: 2026-08-23T19:05:06.000Z
 lugar: 'Altea'
 lat: 38.599

@@ -1,6 +1,7 @@
 ---
 title: 'Casa de Dalí en Portlligat: huevos gigantes en el tejado'
 seoTitle: 'Casa Museo Dalí en Portlligat: entradas, reserva y curiosidades'
+seoDescription: 'Casa de Dalí en Portlligat: entrada 15,50 € (18,50 € en verano), solo con reserva y hora. Con cuánto tiempo comprarla, horario por meses y qué se ve.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Casa-Museo Salvador Dalí, Portlligat'
 lat: 42.2931

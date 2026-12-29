@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Ribadesella: la cueva de Tito Bustillo, la playa de Santa Marina y el Descenso del Sella'
 seoTitle: 'Qué ver en Ribadesella: Tito Bustillo, playa y paseo'
+seoDescription: 'Qué ver en Ribadesella: Tito Bustillo (4,14 €, de marzo a octubre y con reserva), playa de Santa Marina, el paseo de la Grúa y el Descenso del Sella.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Ribadesella'
 lat: 43.4639
