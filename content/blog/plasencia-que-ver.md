@@ -102,6 +102,8 @@ Pero la ciudad tiene mucho más: una muralla que se recorre gratis, una plaza ll
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-extremadura-2027.html">carnavales de Extremadura</a> en 2027.</p>
 
+<p>👹 En enero, cerca de aquí, salen las fieras: <a href="/blog/carantonas-acehuche-2027.html">Las Carantoñas de Acehúche</a>, el 20 y 21 de enero.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -84,6 +84,8 @@ Te cuento qué ver 👇
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-romano-merida.html">el Museo Nacional de Arte Romano</a>.</p>
 
+<p>🐎 El 16 de enero, por la zona: <a href="/blog/encamisa-navalvillar-de-pela-2027.html">La Encamisá de Navalvillar de Pela</a>, mil caballos entre hogueras.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

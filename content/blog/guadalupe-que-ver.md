@@ -99,6 +99,8 @@ Aquí está la Virgen de Guadalupe, patrona de Extremadura, y una de las mejores
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz la visita guiada</b>: es la única forma de ver la sacristía de Zurbarán y el claustro.</li><li><b>Duerme en la hospedería del monasterio</b>: o en el Parador, junto a la plaza.</li><li><b>Explora el Geoparque Villuercas-Ibores-Jara</b>: con rutas, miradores y cuevas.</li><li><b>Prueba las migas y los dulces</b>: y el queso de los Ibores, de la comarca.</li></ul></div>
 
+<p>🐎 El 16 de enero, a menos de una hora: <a href="/blog/encamisa-navalvillar-de-pela-2027.html">La Encamisá de Navalvillar de Pela</a>, mil caballos entre hogueras.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

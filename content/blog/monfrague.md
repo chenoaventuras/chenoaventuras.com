@@ -91,6 +91,8 @@ Se visita gratis y en coche llegas a casi todos los miradores. Te cuento cómo a
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla, el pueblo abandonado</a>.</p>
 
+<p>👹 En enero puedes juntarlo con <a href="/blog/carantonas-acehuche-2027.html">Las Carantoñas de Acehúche</a>, el 20 y 21.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

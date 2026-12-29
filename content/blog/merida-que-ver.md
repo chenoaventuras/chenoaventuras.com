@@ -104,6 +104,8 @@ El teatro romano, con su escena de columnas, es de esos sitios que te dejan sin 
 
 <p>🏛️ Si te gusta la historia, no te pierdas la <a href="/blog/tarragona-romana.html">Tarragona romana</a>: circo, murallas y un museo recién reabierto.</p>
 
+<p>🐎 A una hora larga, el 16 de enero: <a href="/blog/encamisa-navalvillar-de-pela-2027.html">La Encamisá de Navalvillar de Pela</a>, mil caballos entre hogueras.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
