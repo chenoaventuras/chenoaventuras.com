@@ -98,6 +98,8 @@ Te cuento qué ver, su historia, dónde tapear y cómo combinarla con Cabo de Ga
 <!--te-puede-interesar-->
 <div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/palomares-bombas.html">Palomares: el día que cayeron cuatro bombas atómicas</a></div>
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-andalucia-2027.html">carnavales de Andalucía</a> en 2027.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cuevas-de-sorbas.html">Cuevas de Sorbas</a>, <a href="/blog/castillo-de-velez-blanco.html">Castillo de Vélez-Blanco</a>, <a href="/blog/alcazaba-de-almeria.html">Alcazaba de Almería</a> y <a href="/blog/oasys-minihollywood.html">Oasys MiniHollywood: calendario y precios</a>.</p>

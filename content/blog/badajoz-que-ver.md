@@ -93,6 +93,8 @@ Una **alcazaba almohade** con una torre albarrana, una plaza con casas pintadas 
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a> y <a href="/blog/museo-romano-merida.html">el Museo Nacional de Arte Romano</a>.</p>
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-extremadura-2027.html">carnavales de Extremadura</a> en 2027.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

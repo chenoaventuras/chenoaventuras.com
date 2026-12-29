@@ -103,6 +103,8 @@ En **2027** Los Indianos es el **lunes 8 de febrero**. Te cuento cómo es, qué 
 
 <!--actividades-->
 
+<p>🎭 ¿Vienes entre enero y marzo? Mira las fechas de los <a href="/blog/carnavales-canarias-2027.html">carnavales de Canarias</a> en 2027, isla por isla.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

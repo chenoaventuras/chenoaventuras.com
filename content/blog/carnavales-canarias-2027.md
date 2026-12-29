@@ -1,0 +1,74 @@
+---
+title: 'Carnavales de Canarias 2027: fechas isla por isla'
+seoTitle: 'Carnavales de Canarias 2027: fechas isla por isla'
+seoDescription: 'Carnaval 2027 en Canarias: fechas de Tenerife, Las Palmas, Los Indianos, Lanzarote, Puerto de la Cruz y Maspalomas. Día fuerte de cada uno y cómo ver dos.'
+date: 2026-12-28T21:20:00.000Z
+lugar: 'Carnavales de Canarias'
+lat: 28.4682
+lng: -16.2546
+evento: true
+excerpt: 'De enero a marzo, isla por isla. Ojo, que Santa Cruz de Tenerife cambia de fechas este año.'
+cover: /assets/img/blog/carnavales-canarias-2027/portada.webp
+tags:
+  - Actividades
+  - Canarias
+wide: true
+actividadesTitulo: 'Para aprovechar el viaje'
+actividades:
+  - t: "🚶 Free tour por Santa Cruz de Tenerife"
+    u: "https://www.civitatis.com/es/santa-cruz-de-tenerife/free-tour-santa-cruz-tenerife/"
+  - t: "🚌 Autobús turístico de Santa Cruz"
+    u: "https://www.civitatis.com/es/santa-cruz-de-tenerife/autobus-turistico-santa-cruz-tenerife/"
+  - t: "🚶 Free tour por Santa Cruz de La Palma"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/free-tour-santa-cruz-palma/"
+faqTitulo: 'Dudas frecuentes'
+faq:
+  - q: "¿Cuándo es el Carnaval de Canarias en 2027?"
+    a: "Depende de la isla. El martes de Carnaval es el 9 de febrero, pero Las Palmas y Santa Cruz de Tenerife lo alargan hasta el 28 de febrero y Maspalomas lo celebra en marzo."
+  - q: "¿Por qué el Carnaval de Tenerife es más tarde en 2027?"
+    a: "Porque el recinto ferial donde se monta el escenario está ocupado hasta el 6 de enero, y el Ayuntamiento retrasó todo dos semanas."
+  - q: "¿Cuándo son Los Indianos 2027?"
+    a: "El lunes 8 de febrero, en Santa Cruz de La Palma."
+  - q: "¿Cuándo es el Carnaval de Lanzarote 2027?"
+    a: "En Arrecife, del 29 de enero al 10 de febrero. En Puerto del Carmen, del 11 al 14. En Playa Blanca, del 4 al 7 de marzo."
+  - q: "¿Se pueden ver Las Palmas y Tenerife en el mismo viaje?"
+    a: "Sí. La cabalgata de Las Palmas es el sábado 20 de febrero y el Coso de Santa Cruz, el martes 23."
+guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
+guiaTitulo: 'Guía Tenerife en PDF'
+---
+En Canarias el Carnaval **no cabe en una semana**. Empieza en enero, sigue en febrero y hay pueblos que lo celebran en marzo, o incluso después de Semana Santa.
+
+En **2027**, además, Santa Cruz de Tenerife ha movido sus fechas. Para que no reserves la semana que no es, aquí va el calendario **isla por isla** 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> en 2027, <strong>Las Palmas</strong> celebra su Carnaval del 22 de enero al 28 de febrero, con la cabalgata el <strong>sábado 20 de febrero</strong>. <strong>Santa Cruz de Tenerife</strong> sale a la calle del <strong>19 al 28 de febrero</strong>, con el Coso el martes 23. <strong>Los Indianos</strong> de La Palma son el <strong>lunes 8</strong>. <strong>Arrecife</strong>, del 29 de enero al 10 de febrero. <strong>Maspalomas</strong>, del 2 al 14 de marzo.</div>
+
+<div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
+<div class="etiles"><div><b>👑</b><span>Galas de la Reina</span></div><div><b>👠</b><span>Drag Queens</span></div><div><b>🤍</b><span>Los Indianos</span></div><div><b>🎺</b><span>Carnaval de día</span></div><div><b>📅</b><span>De enero a marzo</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario del Carnaval en Canarias</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Carnaval</th><th>Fechas</th><th>Día fuerte</th></tr></thead><tbody><tr><td><strong>Puerto de la Cruz</strong> (Tenerife)</td><td>20 ene-14 feb</td><td>Coso: sáb 13 feb</td></tr><tr><td><strong>Las Palmas</strong> (Gran Canaria)</td><td>22 ene-28 feb</td><td>Cabalgata: sáb 20 feb</td></tr><tr><td><strong>Santa Cruz</strong> (Tenerife)</td><td>22 ene-28 feb</td><td>Coso: mar 23 feb</td></tr><tr><td><strong>Arrecife</strong> (Lanzarote)</td><td>29 ene-10 feb</td><td>Coso: lun 8 feb (previsto)</td></tr><tr><td><strong>Gáldar</strong> (Gran Canaria)</td><td>29 ene-13 feb</td><td>Cabalgata: sáb 6 feb</td></tr><tr><td><strong>Los Indianos</strong> (La Palma)</td><td>8 feb</td><td>Lunes de Carnaval</td></tr><tr><td><strong>Puerto del Carmen</strong> (Lanzarote)</td><td>11-14 feb</td><td>Fin de semana</td></tr><tr><td><strong>Costa Teguise</strong> (Lanzarote)</td><td>15-21 feb</td><td>Programa por publicar</td></tr><tr><td><strong>Haría</strong> (Lanzarote)</td><td>27 feb</td><td>Coso</td></tr><tr><td><strong>Maspalomas</strong> (Gran Canaria)</td><td>2-14 mar</td><td>Cabalgata: sáb 13 mar</td></tr><tr><td><strong>Playa Blanca</strong> (Lanzarote)</td><td>4-7 mar</td><td>Coso: sáb 6 mar</td></tr><tr><td><strong>La Graciosa</strong></td><td>4-7 mar</td><td>Programa por publicar</td></tr></tbody></table></div>
+<p><strong>Fuerteventura, La Gomera y El Hierro</strong> aún no han publicado fechas. Otros años, Puerto del Rosario lo celebra en febrero y Corralejo, en marzo.</p>
+<div class="article__callout">⚠️ <strong>El error más típico:</strong> reservar la semana del 9 de febrero para ver el carnaval de Santa Cruz de Tenerife. Ese martes la calle todavía no ha empezado: en 2027 es <strong>dos semanas más tarde</strong> que el calendario normal.</div>
+
+<div class="guide__head"><span class="eyebrow">Cuál elegir</span><h2>Los carnavales canarios, uno a uno</h2></div>
+<div class="guide__tips"><div class="guide__tip"><h3>Santa Cruz de Tenerife</h3><p>El gigante. Gala de la Reina el <strong>17 de febrero</strong>, noches de baile en la calle y <strong>carnaval de día</strong> el 21 y el 27. <a href="/blog/carnaval-de-tenerife-2027.html">Programa</a>.</p></div><div class="guide__tip"><h3>Las Palmas de Gran Canaria</h3><p>La <strong>Gala Drag</strong> es suya: viernes 19 de febrero. Al día siguiente, la cabalgata. <a href="/blog/carnaval-de-las-palmas-2027.html">Programa</a>.</p></div><div class="guide__tip"><h3>Los Indianos, en La Palma</h3><p>Todo el mundo de blanco y una guerra de <strong>polvos de talco</strong>. Dura un día y no se parece a nada. <a href="/blog/los-indianos-la-palma-2027.html">Cómo ir</a>.</p></div><div class="guide__tip"><h3>Maspalomas</h3><p>En <strong>marzo</strong>, con playa de verdad y mucho ambiente internacional. <a href="/blog/carnaval-de-maspalomas-2027.html">Fechas</a>.</p></div><div class="guide__tip"><h3>Puerto de la Cruz</h3><p>La carrera de tacones <strong>Mascarita Ponte Tacón</strong>, el viernes 12 de febrero, es para verla.</p></div><div class="guide__tip"><h3>Lanzarote</h3><p>Cada pueblo tiene el suyo y van seguidos. Busca a <strong>Los Buches</strong>, marineros que golpean con vejigas de pescado infladas.</p></div></div>
+<figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/los-indianos-la-palma-2027/aerea.webp" alt="Multitud vestida de blanco en Los Indianos, vista desde lo alto, en Santa Cruz de La Palma" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Los Indianos, en Santa Cruz de La Palma. Todo lo blanco es gente.</figcaption></figure>
+
+<!--actividades-->
+
+<div class="guide__head"><span class="eyebrow">Dos en un viaje</span><h2>Cómo encadenar dos carnavales canarios</h2></div>
+<ol class="guide__timeline"><li><b>6 al 9 feb</b><span><strong>Arrecife o Gáldar</strong> el fin de semana y <strong>Los Indianos</strong> el lunes 8. Reserva el vuelo entre islas ya.</span></li><li><b>19 al 23 feb</b><span>El mejor plan: <strong>Gala Drag y cabalgata</strong> en Las Palmas el 19 y el 20, y salto a Tenerife para el <strong>Coso del martes 23</strong>.</span></li><li><b>4 al 14 mar</b><span><strong>Playa Blanca</strong> y después <strong>Maspalomas</strong>. Con bañador.</span></li></ol>
+<p>Entre Gran Canaria y Tenerife hay <strong>vuelos de media hora</strong> y ferris todo el día.</p>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo moverte entre islas en Carnaval</h2></div>
+<div class="guide__howto"><p><strong>Desde la península:</strong> hay vuelos directos a Tenerife, Gran Canaria, Lanzarote y Fuerteventura. <strong>Entre islas:</strong> avión o ferri. Para <strong>La Palma</strong>, el lunes 8 es el día más demandado del año. <strong>En las ciudades:</strong> el centro se corta al tráfico, así que duerme cerca o usa guagua y tranvía.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Santa+Cruz+de+Tenerife" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Las galas son de pago, la calle es gratis</b>: y lo mejor está en la calle.</li><li><b>Carnaval de día con niños</b>: mismo ambiente, sin trasnochar.</li><li><b>El disfraz no es opcional</b>: en Santa Cruz el raro eres tú, vestido de calle.</li><li><b>El 9 de febrero es festivo</b> en muchos municipios canarios. Cuenta con tiendas cerradas.</li></ul></div>
+
+<p>📅 Todas las fechas, en los <a href="/blog/carnavales-espana-2027.html">carnavales de España 2027</a> y en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
+<!--faq-->
+
+<div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
+
+<p class="guide__note">Fechas según los programas oficiales de Santa Cruz de Tenerife y Las Palmas, Living Lanzarote y Visit Lanzarote (ayuntamientos de la isla), Nest Hostels (Gran Canaria), Tenerife Pulse y programacioncarnaval.com. Consultado el 29 de diciembre de 2026. Los programas pueden cambiar: míralos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Santa_Cruz_de_Tenerife_17Feb2023.jpg" target="_blank" rel="noopener">Joergsam</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Los_Indianos-10.jpg" target="_blank" rel="noopener">Walter Stumreich</a> (CC BY-SA 3.0).</p>

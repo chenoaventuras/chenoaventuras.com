@@ -109,6 +109,8 @@ El programa de 2027 ya tiene días y horas. Aquí lo tienes ordenado 👇
 
 Para completar el viaje, mira [qué ver en Málaga](/blog/malaga-que-ver.html), [la Alcazaba](/blog/alcazaba-de-malaga.html) y [qué conviene reservar en Málaga](/blog/que-reservar-en-malaga.html). Y si te va la fiesta, aquí tienes [todos los carnavales de España 2027](/blog/carnavales-espana-2027.html) y [el Carnaval de Cádiz](/blog/carnaval-de-cadiz.html).
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-andalucia-2027.html">carnavales de Andalucía</a> en 2027.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

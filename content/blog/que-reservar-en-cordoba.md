@@ -83,6 +83,8 @@ Córdoba se ve a pie, pero Medina Azahara queda fuera de la ciudad. Esto es lo q
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazar-reyes-cristianos-cordoba.html">Alcázar de Córdoba</a>.</p>
 
+<p>🎭 ¿Vienes en invierno? El <a href="/blog/carnaval-de-cordoba-2027.html">Carnaval de Córdoba</a> llena el Puente Romano de coplas el 7 de febrero.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>

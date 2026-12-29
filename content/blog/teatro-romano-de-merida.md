@@ -82,6 +82,8 @@ Sigue con [qué ver en Mérida](/blog/merida-que-ver.html).
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a>, <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a> y <a href="/blog/museo-romano-merida.html">el Museo Nacional de Arte Romano</a>.</p>
 
+<p>🎭 ¿Vienes en febrero? Del 5 al 9 se celebra el <a href="/blog/carnaval-romano-merida-2027.html">Carnaval Romano de Mérida</a>, con coplas ante el Templo de Diana.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

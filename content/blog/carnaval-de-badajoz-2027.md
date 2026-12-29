@@ -114,6 +114,8 @@ En **2027** el carnaval va del **5 al 14 de febrero**. Te cuento las fechas, qu�
 
 <!--actividades-->
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-extremadura-2027.html">carnavales de Extremadura</a> en 2027.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

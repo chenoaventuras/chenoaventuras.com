@@ -106,6 +106,8 @@ Te cuento las fechas de 2027, cómo funciona el famoso concurso del Falla y cóm
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/torre-tavira-cadiz.html">Torre Tavira</a>.</p>
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-andalucia-2027.html">carnavales de Andalucía</a> en 2027.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

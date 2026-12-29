@@ -91,6 +91,8 @@ Es una de las fiestas más raras de España y está declarada de <strong>Interé
 
 <!--actividades-->
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-extremadura-2027.html">carnavales de Extremadura</a> en 2027.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

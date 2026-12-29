@@ -99,6 +99,8 @@ El teatro romano, con su escena de columnas, es de esos sitios que te dejan sin 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Empieza temprano por el teatro</b>: con menos gente y menos calor.</li><li><b>Compra la entrada conjunta</b>: si vas a ver varios monumentos.</li><li><b>Ve al Festival de Teatro Clásico</b>: en verano: una obra en el teatro romano no se olvida.</li><li><b>Cruza el puente al atardecer</b>: y termina en el Acueducto de los Milagros.</li></ul></div>
 
+<p>🎭 ¿Vienes en febrero? Del 5 al 9 se celebra el <a href="/blog/carnaval-romano-merida-2027.html">Carnaval Romano de Mérida</a>, con coplas ante el Templo de Diana.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

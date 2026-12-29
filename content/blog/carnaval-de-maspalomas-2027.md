@@ -93,6 +93,8 @@ Si te quedaste con ganas de carnaval, es tu segunda oportunidad. Te cuento qué 
 
 <p>De paso, no te pierdas las <a href="/blog/dunas-de-maspalomas.html">dunas de Maspalomas</a>, <a href="/blog/puerto-de-mogan.html">Puerto de Mogán</a> y el <a href="/blog/guayadeque.html">barranco de Guayadeque</a>. Tienes la isla entera en <a href="/blog/gran-canaria-que-ver.html">qué ver en Gran Canaria</a>. Y si vienes antes, mira el <a href="/blog/carnaval-de-las-palmas-2027.html">Carnaval de Las Palmas</a> o <a href="/blog/carnavales-espana-2027.html">todos los carnavales de 2027</a>.</p>
 
+<p>🎭 ¿Vienes entre enero y marzo? Mira las fechas de los <a href="/blog/carnavales-canarias-2027.html">carnavales de Canarias</a> en 2027, isla por isla.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

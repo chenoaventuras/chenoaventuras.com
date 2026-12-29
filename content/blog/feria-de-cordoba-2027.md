@@ -122,6 +122,8 @@ La **Feria de Nuestra Señora de la Salud** cierra el mes de mayo cordobés, a l
 
 <p>🌹 Justo antes o después: las <a href="/blog/cruces-de-mayo-cordoba-2027.html">Cruces de Mayo de Córdoba</a> (28 de abril al 2 de mayo de 2027).</p>
 
+<p>🎭 ¿Vienes en invierno? El <a href="/blog/carnaval-de-cordoba-2027.html">Carnaval de Córdoba</a> llena el Puente Romano de coplas el 7 de febrero.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

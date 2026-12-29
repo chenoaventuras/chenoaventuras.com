@@ -122,6 +122,8 @@ En **2027** va del **22 de enero al 28 de febrero** y su tema es **«La música�
 
 <!--actividades-->
 
+<p>🎭 ¿Vienes entre enero y marzo? Mira las fechas de los <a href="/blog/carnavales-canarias-2027.html">carnavales de Canarias</a> en 2027, isla por isla.</p>
+
 <!--faq-->
 
 <p>🎭 ¿Te quedas con ganas de más? En el sur de la isla el <a href="/blog/carnaval-de-maspalomas-2027.html">Carnaval de Maspalomas</a> es del 2 al 14 de marzo de 2027.</p>

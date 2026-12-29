@@ -100,6 +100,8 @@ Pero la ciudad tiene mucho más: una muralla que se recorre gratis, una plaza ll
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>No vayas en lunes</b>, que lo principal está cerrado.</li><li><b>Empieza por la oficina de turismo</b>, en el antiguo convento de las Claras.</li><li><b>Mira el coro con calma</b>: cada asiento cuenta algo.</li><li><b>Espera a una hora en punto</b> en la Plaza Mayor para ver al Abuelo Mayorga.</li><li><b>En época de cerezos, reserva con mucho tiempo</b>: Plasencia se llena.</li></ul></div>
 
+<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-extremadura-2027.html">carnavales de Extremadura</a> en 2027.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

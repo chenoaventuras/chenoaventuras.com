@@ -122,6 +122,8 @@ En **2027** la alegoría es **«Roma Eterna: el Imperio del Carnaval»**, y hay 
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a>, <a href="/blog/san-cristobal-de-la-laguna-que-ver.html">qué ver en La Laguna</a>, <a href="/blog/anaga-tenerife.html">el bosque de Anaga</a> y <a href="/blog/palmetum-santa-cruz-de-tenerife.html">el Palmetum, un jardín sobre un vertedero</a>.</p>
 
+<p>🎭 ¿Vienes entre enero y marzo? Mira las fechas de los <a href="/blog/carnavales-canarias-2027.html">carnavales de Canarias</a> en 2027, isla por isla.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

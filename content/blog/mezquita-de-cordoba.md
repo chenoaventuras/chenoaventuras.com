@@ -113,6 +113,8 @@ Te cuento cuánto cuesta, cómo entrar gratis y las curiosidades que no te puede
 
 <p>🌹 Si vas en primavera: las <a href="/blog/cruces-de-mayo-cordoba-2027.html">Cruces de Mayo de Córdoba</a> (28 de abril al 2 de mayo de 2027).</p>
 
+<p>🎭 ¿Vienes en invierno? El <a href="/blog/carnaval-de-cordoba-2027.html">Carnaval de Córdoba</a> llena el Puente Romano de coplas el 7 de febrero.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
