@@ -93,6 +93,8 @@ Una **fortaleza sobre un monte** con vistas a todo el mar, un paseo con suelo on
 
 <p>🤿 ¿Te apetece mirar debajo del agua? A un paso en barco tienes el <a href="/blog/snorkel-en-tabarca.html">snorkel en Tabarca</a>, gratis y sin permiso.</p>
 
+<p>🌴 <strong>A media hora:</strong> <a href="/blog/elche-que-ver.html">Elche</a>, con su palmeral Patrimonio de la Humanidad y el Huerto del Cura.</p>
+
 <!--faq-->
 
 <p>A finales de junio, Alicante vive las <a href="/blog/hogueras-san-juan-alicante-2027.html">Hogueras de San Juan</a>, con mascletà y cremà.</p>

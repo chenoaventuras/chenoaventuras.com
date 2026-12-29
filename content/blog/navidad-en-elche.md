@@ -100,6 +100,8 @@ Te dejo lo más importante con las fechas oficiales 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un día de Navidad en Elche</h2><ul><li><b>Mañana</b>: Basílica de Santa María y su torre.</li><li><b>Mediodía</b>: Paseo por el Palmeral.</li><li><b>Tarde</b>: Mercado navideño y Plaza de la Navidad.</li><li><b>19:00 o 21:00</b>: Coronas de los Reyes Magos en el Paseo de Jaca.</li></ul></div>
 
 
+<p>🌴 ¿Pasas el día en la ciudad? Mira <a href="/blog/elche-que-ver.html">qué ver en Elche</a>: Palmeral, Huerto del Cura y torre de la basílica.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

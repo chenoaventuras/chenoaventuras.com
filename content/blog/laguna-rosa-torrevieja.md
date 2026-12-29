@@ -111,6 +111,8 @@ Lo primero que todo el mundo pregunta es si se puede bañar. Te lo cuento 👇
 
 <p>🤿 ¿Te apetece mirar debajo del agua? A un paso en barco tienes el <a href="/blog/snorkel-en-tabarca.html">snorkel en Tabarca</a>, gratis y sin permiso.</p>
 
+<p>🌴 A unos 40 minutos tienes <a href="/blog/elche-que-ver.html">Elche y el palmeral más grande de Europa</a>.</p>
+
 <!--faq-->
 
 <p>🚢 ¿Pasas el día? Aquí tienes <a href="/blog/torrevieja-que-ver.html">qué ver en Torrevieja</a>: un submarino por 2 € y un paseo mar adentro.</p>
