@@ -107,6 +107,8 @@ Pero ojo: al **Peñón de Ifach** solo entran **300 personas al día** y mucha g
 
 Para seguir por la Costa Blanca: [Altea](/blog/altea-que-ver-costa-blanca.html), [Benidorm](/blog/benidorm-que-ver.html), [Jávea](/blog/javea-que-ver.html), la [Cala Granadella](/blog/cala-granadella.html), [Dénia](/blog/denia-que-ver.html) y [Guadalest](/blog/guadalest-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/benidorm-fest-2027.html">Benidorm Fest 2027</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

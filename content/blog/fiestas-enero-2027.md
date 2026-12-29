@@ -61,7 +61,8 @@ Aquí tienes el <strong>calendario de enero de 2027</strong> y las que más mere
 <li><strong>San Antón en Madrid, domingo 17:</strong> bendición de mascotas en la iglesia de la calle Hortaleza, 63, y panecillos del santo. Los horarios de 2027 no estaban publicados.</li>
 <li><strong><a href="/blog/sant-sebastia-palma-2027.html">Sant Sebastià en Palma</a>, martes 19:</strong> conciertos gratis en cinco plazas del centro. El 20 es festivo en la ciudad.</li>
 <li><strong>Las Carantoñas de Acehúche (Cáceres), desde el miércoles 20:</strong> vecinos vestidos con pieles y máscaras acompañan a San Sebastián. Es Fiesta de Interés Turístico Nacional. Confirma los horarios en el Ayuntamiento.</li>
-<li><strong>FITUR (Madrid), 23 y 24:</strong> la feria del turismo abre al público solo ese fin de semana: sábado de 10:00 a 20:00 y domingo de 10:00 a 18:00.</li>
+<li><strong><a href="/blog/fitur-2027-madrid.html">FITUR (Madrid)</a>, 23 y 24:</strong> la feria del turismo abre al público solo ese fin de semana: sábado de 10:00 a 20:00 y domingo de 10:00 a 18:00.</li>
+<li><strong><a href="/blog/benidorm-fest-2027.html">Benidorm Fest</a>, 26, 28 y 30:</strong> dos semifinales y la final, con 18 canciones. Entradas a 40 y 75 €.</li>
 <li><strong>Almendros en flor:</strong> los primeros salen a finales de mes en Gran Canaria. <a href="/blog/almendros-en-flor-2027.html">Dónde y cuándo verlos →</a></li>
 </ul>
 
@@ -69,7 +70,7 @@ Aquí tienes el <strong>calendario de enero de 2027</strong> y las que más mere
 
 <!--actividades-->
 
-<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas.</p>
+<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas. Y el sábado 6 empieza el <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino, que Madrid celebra en Usera</a>.</p>
 
 <p>🎤 El concurso del Carnaval de Cádiz empieza el 8 de enero: mira el <a href="/blog/final-falla-coac-2027.html">calendario del COAC y la final del Falla 2027</a> (viernes 5 de febrero).</p>
 

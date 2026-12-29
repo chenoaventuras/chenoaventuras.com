@@ -110,6 +110,8 @@ Te cuento su historia y cómo visitarlo (también por dentro) 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/palacio-real-de-madrid.html">Palacio Real de Madrid</a>, <a href="/blog/torre-de-cristal-madrid.html">Torre de Cristal</a> y <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino en Madrid</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

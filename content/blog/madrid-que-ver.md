@@ -94,7 +94,7 @@ Un **palacio real**, un **templo egipcio** de más de dos mil años, la mayor co
 
 <p>🖼️ Si vas al Prado, aquí tienes <a href="/blog/museo-del-prado.html">precios, horario gratis y obras imprescindibles del Museo del Prado</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/capilla-sixtina-madrilena-san-antonio-alemanes.html">La "Capilla Sixtina madrileña"</a>, <a href="/blog/catedral-de-justo.html">Catedral de Justo</a>, <a href="/blog/sobrino-de-botin.html">Sobrino de Botín</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/capilla-sixtina-madrilena-san-antonio-alemanes.html">La "Capilla Sixtina madrileña"</a>, <a href="/blog/catedral-de-justo.html">Catedral de Justo</a>, <a href="/blog/sobrino-de-botin.html">Sobrino de Botín</a>, <a href="/blog/fitur-2027-madrid.html">FITUR 2027</a> y <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino en Madrid</a>.</p>
 
 <p>🎸 Curiosidad: <a href="/blog/beatles-las-ventas.html">el día que los Beatles tocaron en Las Ventas</a>.</p>
 

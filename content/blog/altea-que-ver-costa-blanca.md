@@ -121,6 +121,8 @@ Y si te sobra media mañana, a media hora en coche tienes [Guadalest](/blog/guad
 
 <p>👉 Justo al lado, el contraste total: <a href="/blog/benidorm-que-ver.html">Benidorm y sus rascacielos</a>. Y hacia el norte, <a href="/blog/denia-que-ver.html">Dénia</a>, a la que llegas en el mismo TRAM.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/benidorm-fest-2027.html">Benidorm Fest 2027</a>.</p>
+
 <!--faq-->
 
 Guarda este artículo para cuando toque planear la próxima escapada, y sígueme en [@chenoaventuras](https://www.instagram.com/chenoaventuras/) en Instagram — ahí suelo ir soltando los sitios antes de que lleguen aquí al blog.
