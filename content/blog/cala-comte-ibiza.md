@@ -86,6 +86,8 @@ Te cuento cómo es, cómo llegar, cuándo ir para evitar el agobio y qué ver al
 <!--te-puede-interesar-->
 <div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/cala-salada-ibiza.html">Cala Salada y Cala Saladeta</a></div>
 
+<p>🌅 A 15 minutos está <a href="/blog/sant-antoni-de-portmany-ibiza-que-ver.html">Sant Antoni de Portmany</a>, con barcos a las calas y otro gran atardecer.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026. Consulta los horarios de autobús y barcos de temporada y la regulación del aparcamiento antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Sunset_Cala_Comte.JPG" target="_blank" rel="noopener">AinaCE</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cala_Conta_Ibiza_17_May_2011_(3).JPG" target="_blank" rel="noopener">stavros1</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Cala_Conta_Ibiza_17_May_2011_(1).JPG" target="_blank" rel="noopener">stavros1</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Cala_Conta_17_May_2011.JPG" target="_blank" rel="noopener">stavros1</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Cala_Conta,.jpg" target="_blank" rel="noopener">M.carmens</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cala_Bassa_-_panoramio.jpg" target="_blank" rel="noopener">Daria</a> (CC BY 3.0).</p>

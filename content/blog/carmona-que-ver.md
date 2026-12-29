@@ -86,6 +86,8 @@ Te cuento qué ver, su larguísima historia, la visita a la necrópolis romana y
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Empieza en la Puerta de Sevilla</b>: la oficina de turismo te da un plano.</li><li><b>Lleva el DNI</b> para la necrópolis.</li><li><b>Atardecer en el Parador</b>.</li><li><b>Evita el mediodía en verano</b>: Carmona es de las zonas más calurosas de España.</li><li><b>Prueba las tortas inglesas</b>.</li></ul></div>
 
+<p>🔔 Si sigues por la A-4 hacia Córdoba, para en <a href="/blog/ecija-que-ver.html">Écija, la ciudad de las torres</a>.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/osuna-que-ver.html">qué ver en Osuna</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

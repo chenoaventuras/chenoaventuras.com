@@ -78,6 +78,8 @@ Otras buenas escapadas desde Sevilla son [Carmona](/blog/carmona-que-ver.html) e
 
 <!--faq-->
 
+<p>🔔 A media hora tienes <a href="/blog/ecija-que-ver.html">Écija</a>: once torres barrocas y la Amazona herida.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: el Coto de las Canteras y guías locales de 2026. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Colegiata_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_(Osuna)._Cabecera.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Coto_de_las_Canteras_09.jpg" target="_blank" rel="noopener">CarlosVdeHabsburgo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Colegiata_de_Osuna._Pante%C3%B3n_Ducal.jpg" target="_blank" rel="noopener">Jose Luis Filpo Cabana</a> (CC BY 3.0).</p>

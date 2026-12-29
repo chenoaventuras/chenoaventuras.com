@@ -81,6 +81,8 @@ Es la **playa de Sotavento**, en el sur de Fuerteventura. La foto que has visto 
 
 Más Fuerteventura: [qué ver en la isla](/blog/fuerteventura-que-ver.html), [El Cotillo](/blog/el-cotillo-fuerteventura.html), [cuevas de Ajuy](/blog/cuevas-de-ajuy.html) y [Betancuria](/blog/betancuria-que-ver.html).
 
+<p>🌊 Un poco más al sur están <a href="/blog/morro-jable-jandia-que-ver.html">Morro Jable y la pista de Cofete</a>.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/oasis-wildlife-fuerteventura.html">Oasis Wildlife, el zoo de La Lajita</a>.</p>
 
 <!--faq-->

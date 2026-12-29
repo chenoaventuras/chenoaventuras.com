@@ -88,6 +88,8 @@ Cerca: [Pals](/blog/pals-que-ver.html), [Girona](/blog/girona-que-ver.html), el 
 
 <!--faq-->
 
+<p>🏛️ Al norte de la bahía está <a href="/blog/roses-que-ver.html">Roses</a>, con una ciudad griega dentro de una fortaleza.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: Viquipèdia y Wikipedia (historia, geografía y protección), Costa Brava Girona, YachtWay (normas de fondeo) y Civitatis (duración de las actividades). Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Illes_Medes_06.JPG" target="_blank" rel="noopener">Paulaarbeloa</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Els_Tascons_i_el_Carall_Bernat_-_17072008_133236_31932_-_WLE_Spain_2015.jpg" target="_blank" rel="noopener">Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Dusky_grouper_(Epinephelus_marginatus),_Tasco_Petit,_Medes_Islands,_Spain.jpg" target="_blank" rel="noopener">Jouni Kuisma, DiveCodex.com</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:L%27Estartit_and_Medes_islands.jpg" target="_blank" rel="noopener">Alan Mattingly</a> (CC0).</p>

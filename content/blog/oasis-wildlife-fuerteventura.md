@@ -72,6 +72,8 @@ Qué cuesta, a qué hora son las exhibiciones y cómo ir sin coche 👇
 
 Sigue por el sur con [la playa de Cofete](/blog/playa-de-cofete.html), o mira todo lo que hay en [Fuerteventura](/blog/fuerteventura-que-ver.html).
 
+<p>🌊 A media hora hacia el sur, <a href="/blog/morro-jable-jandia-que-ver.html">Morro Jable y Jandía</a>: cuatro kilómetros de playa y Cofete.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/terra-natura-benidorm.html">Terra Natura, el parque de animales de Benidorm</a>.</p>
 
 <!--faq-->

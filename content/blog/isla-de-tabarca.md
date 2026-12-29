@@ -58,7 +58,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 Una isla pequeñita, plana, con un pueblo amurallado, un faro y unas aguas tan claras que fue la **primera reserva marina de España**. **Tabarca** es la única isla habitada de la Comunidad Valenciana y uno de los mejores sitios del Mediterráneo para hacer **snorkel** sin necesidad de barco propio.
 
@@ -129,6 +129,8 @@ Te cuento cómo llegar, dónde meterte al agua y qué ver en la isla 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Coge el primer barco</b>: a media mañana llegan muchos visitantes y la isla se llena.</li><li><b>Gafas, tubo y escarpines</b>: el fondo es rocoso y la vida marina, increíble.</li><li><b>Prueba el caldero tabarquino</b>: el plato típico de la isla, con arroz y pescado de roca.</li><li><b>Quédate a dormir</b>: cuando se va el último barco, la isla es otra.</li><li><b>Respeta la reserva</b>: no se puede pescar ni coger nada del fondo.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/laguna-rosa-torrevieja.html">Laguna Rosa de Torrevieja</a> y <a href="/blog/alicante-que-ver.html">qué ver en Alicante</a>.</p>
+
+<p>🚢 A media hora de Santa Pola está <a href="/blog/torrevieja-que-ver.html">Torrevieja</a>, con su submarino y la laguna rosa.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-santa-barbara-alicante.html">castillo de Santa Bárbara</a>.</p>
 

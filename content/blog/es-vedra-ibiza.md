@@ -117,6 +117,8 @@ Ojo, que muchas guías no lo cuentan: **el mirador de siempre está cerrado**. A
 <!--te-puede-interesar-->
 <div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/cala-salada-ibiza.html">Cala Salada y Cala Saladeta</a></div>
 
+<p>⛵ Muchos barcos a Es Vedrà salen de <a href="/blog/sant-antoni-de-portmany-ibiza-que-ver.html">Sant Antoni de Portmany</a>. Aprovecha para ver el pueblo.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ferry-ibiza-formentera.html">ferry de Ibiza a Formentera</a>.</p>
 
 <p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>

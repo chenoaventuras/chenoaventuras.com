@@ -70,6 +70,8 @@ Te cuento qué ver, cómo llegar y cómo visitar la casa de Dalí 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva la Casa de Dalí</b> antes de ir: no se puede entrar sin hora.</li><li><b>Deja el coche</b> en el aparcamiento de la entrada y baja andando.</li><li><b>Calzado cómodo</b>: el suelo de pizarra resbala y todo son cuestas.</li><li><b>Ve al Cap de Creus</b> al atardecer.</li><li><b>Completa el triángulo daliniano</b> con el <a href="/blog/teatro-museo-dali-figueres.html">Teatro-Museo Dalí de Figueres</a>, y sigue por <a href="/blog/girona-que-ver.html">Girona</a> o <a href="/blog/besalu-que-ver.html">Besalú</a>.</li></ul></div>
 
+<p>⛵ ¿Sin ganas de curvas? Hay barco desde <a href="/blog/roses-que-ver.html">Roses</a>, que también merece una parada.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/islas-medas-estartit.html">islas Medas</a> y <a href="/blog/pals-que-ver.html">qué ver en Pals</a>.</p>
 
 <p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>

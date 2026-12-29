@@ -79,6 +79,8 @@ Te cuento cómo llegar (ojo con el coche en verano), cómo pasar a Saladeta y cu
 
 <!--faq-->
 
+<p>🌅 El pueblo más cercano es <a href="/blog/sant-antoni-de-portmany-ibiza-que-ver.html">Sant Antoni de Portmany</a>: barcos, calas y el atardecer de Ses Variades.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en noviembre de 2026 (control de acceso: Ayuntamiento de Sant Antoni, según la prensa local). Las condiciones cambian cada temporada: confírmalas antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ibiza_Spain_(2663965500).jpg" target="_blank" rel="noopener">Philip Larson</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Eivissa_-_Cala_Salada.jpg" target="_blank" rel="noopener">Enrique Ayesta Perojo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cala_Salada,_near_Sant_Antoni.jpg" target="_blank" rel="noopener">Coniferous</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Eivissa_-_Cala_Saladeta.jpg" target="_blank" rel="noopener">Enrique Ayesta Perojo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cala_salada.JPG" target="_blank" rel="noopener">Kelly.ibiza</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Puesta_de_Sol_en_Cala_Salada.jpg" target="_blank" rel="noopener">Aabrilru</a> (CC BY-SA 4.0).</p>

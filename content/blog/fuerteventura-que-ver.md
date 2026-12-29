@@ -100,6 +100,8 @@ Es **Reserva de la Biosfera** y se recorre de norte a sur en unas dos horas de c
 
 <p>🏜️ ¿Te alojas en el norte? Mira <a href="/blog/corralejo-que-ver.html">qué ver en Corralejo</a> y cómo repartir los días.</p>
 
+<p>🌊 ¿Te alojas en el sur? Mira <a href="/blog/morro-jable-jandia-que-ver.html">qué ver en Morro Jable y cómo ir a Cofete</a>.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/el-cotillo-fuerteventura.html">El Cotillo, sus lagos y su faro</a>, <a href="/blog/betancuria-que-ver.html">Qué ver en Betancuria</a>, <a href="/blog/playa-de-cofete.html">Playa de Cofete</a>, <a href="/blog/oasis-wildlife-fuerteventura.html">Oasis Wildlife, el zoo de La Lajita</a> y <a href="/blog/calderon-hondo.html">la ruta al volcán Calderón Hondo</a>.</p>
 
 <!--actividades-->

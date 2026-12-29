@@ -42,7 +42,7 @@ faq:
     a: "En coche por el suroeste de la isla, aparcando en las afueras, o en barco con excursiones desde Puerto Rico."
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
-updated: 2026-12-09
+updated: 2026-12-29
 ---
 Casas blancas con balcones de colores, buganvillas en cascada, canales con puentes y barcas de pesca mezcladas con yates. **Puerto de Mogán**, en el suroeste de Gran Canaria, es conocido como la **«pequeña Venecia» de Canarias** y es uno de los pueblos más fotogénicos de la isla.
 
@@ -95,6 +95,8 @@ Te cuento qué ver y cuándo ir 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve temprano o al atardecer</b>: el pueblo se llena a mediodía.</li><li><b>Si coincide, ve el viernes</b>: por el mercadillo.</li><li><b>Pasea sin prisa</b>: lo mejor está en las calles pequeñas y los puentes.</li><li><b>Prueba el pescado</b>: en una terraza del puerto, con vistas a las barcas.</li></ul></div>
 
 <!--faq-->
+
+<p>🏖️ A media hora, <a href="/blog/maspalomas-playa-del-ingles-que-ver.html">Maspalomas y Playa del Inglés</a>: dunas, faro y barcos para ver delfines.</p>
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/piscinas-naturales-agaete.html">Piscinas naturales de Agaete (Las Salinas)</a>.</div>
 
