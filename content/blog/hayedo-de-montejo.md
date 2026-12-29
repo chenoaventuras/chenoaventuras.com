@@ -1,6 +1,8 @@
 ---
 title: 'Hayedo de Montejo: el bosque de Madrid que es Patrimonio'
-seoTitle: 'Hayedo de Montejo: reservas, rutas y mejor época'
+seoTitle: 'Hayedo de Montejo: cómo reservar gratis y mejor época'
+seoDescription: 'Hayedo de Montejo: la visita es gratis, pero con reserva. Cómo funciona el sorteo de los días 1 y 16, plazas en el mismo día, qué días cierra y cuándo ir.'
+updated: 2026-12-29
 date: 2026-10-20T08:00:00.000Z
 lugar: 'Hayedo de Montejo'
 lat: 41.1033
@@ -22,7 +24,7 @@ actividades:
 faqTitulo: "Dudas sobre el Hayedo de Montejo"
 faq:
   - q: "¿Hay que reservar para entrar al Hayedo de Montejo?"
-    a: "Sí, las rutas por el interior del hayedo funcionan con reserva previa, sobre todo en otoño."
+    a: "Sí. La visita es gratis pero siempre guiada. La mitad de las plazas se piden por internet: el formulario se abre los días 1 y 16 de cada mes y se reparten por sorteo. La otra mitad se da en persona el mismo día."
   - q: "¿Cuándo es mejor ir al Hayedo de Montejo?"
     a: "De mediados de octubre a principios de noviembre, cuando las hayas cambian de color."
   - q: "¿Por qué el Hayedo de Montejo es Patrimonio de la Humanidad?"
@@ -30,7 +32,11 @@ faq:
   - q: "¿A qué distancia está el Hayedo de Montejo de Madrid?"
     a: "A unos 100 km, algo más de una hora en coche por la A-1."
   - q: "¿Se puede visitar el Hayedo de Montejo sin reserva?"
-    a: "Las rutas por el interior del hayedo funcionan con reserva previa. En otoño las plazas se agotan rápido, así que resérvalas con tiempo."
+    a: "Sí, si quedan plazas ese día. Se piden en el Centro de Información de Montejo de la Sierra, desde las 9:30. En otoño hay cola; en invierno es mucho más fácil."
+  - q: "¿Qué días cierra el Hayedo de Montejo?"
+    a: "Los lunes, y el 24, 25 y 31 de diciembre y el 1 y 6 de enero."
+  - q: "¿Cuánto cuesta entrar al Hayedo de Montejo?"
+    a: "Nada, la visita guiada es gratis."
   - q: "¿Cómo llegar al Hayedo de Montejo?"
     a: "En coche hasta Montejo de la Sierra, en la Sierra del Rincón, a unos 100 km de Madrid por la A-1."
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
@@ -57,17 +63,21 @@ A una hora y poco de Madrid hay un bosque de hayas que es **Patrimonio de la Hum
 
 Eso sí: no se entra por libre. Te cuento cómo reservar y qué hacer por la zona 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Montejo de la Sierra</strong>, en la Sierra del Rincón, a unos <strong>100 km de Madrid</strong> por la A-1. <strong>Tiempo:</strong> Las rutas guiadas duran <strong>entre 1 y 3 horas</strong>. <strong>Precio:</strong> Las rutas por el interior del hayedo funcionan con <strong>reserva previa</strong>. En otoño las plazas vuelan.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Montejo de la Sierra</strong>, en la Sierra del Rincón, a unos <strong>100 km de Madrid</strong> por la A-1. <strong>Tiempo:</strong> Las rutas guiadas duran <strong>entre 1 y 3 horas</strong>. <strong>Precio:</strong> <strong>Gratis</strong>, pero solo con visita guiada. La mitad de las plazas se sortean por internet y la otra mitad se dan en persona el mismo día.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍂</b><span>Hayedo</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>🌳</b><span>Árboles centenarios</span></div><div><b>🏞️</b><span>Río Jarama</span></div><div><b>🏘️</b><span>Montejo de la Sierra</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de el Hayedo de Montejo</h2></div>
+<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Hayedo de Montejo</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Montejo de la Sierra</strong>, en la Sierra del Rincón, a unos <strong>100 km de Madrid</strong> por la A-1.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Las rutas guiadas duran <strong>entre 1 y 3 horas</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Las rutas por el interior del hayedo funcionan con <strong>reserva previa</strong>. En otoño las plazas vuelan.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>, pero solo con visita guiada. La mitad de las plazas se sortean por internet y la otra mitad se dan en persona el mismo día.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Paso a paso</span><h2>Cómo reservar en el Hayedo de Montejo</h2></div>
+<ul class="checklist"><li><strong>Por internet:</strong> el formulario se abre los días <strong>1 y 16 de cada mes</strong> en la <a href="https://www.sierradelrincon.org/visitas-hayedo-de-montejo/" target="_blank" rel="noopener">web de la Sierra del Rincón</a>. Da igual ser el primero: se reparten por <strong>sorteo</strong>.</li><li><strong>En persona:</strong> el mismo día, desde las 9:30, en el Centro de Información de Montejo de la Sierra (calle Real, 64).</li><li><strong>Lleva el DNI:</strong> las plazas son nominativas.</li><li><strong>Cierra</strong> los lunes, y también el 24, 25 y 31 de diciembre y el 1 y 6 de enero.</li></ul>
+<p>Los turnos cambian según la época. Para confirmarlos, el teléfono es el 91 869 70 58.</p>
 
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Un bosque que no debería estar aquí</h2></div>
 <p>Las hayas necesitan humedad y frío, y en el centro de la península casi no las hay. El de Montejo sobrevive gracias a la <strong>orientación de la ladera</strong> y al río Jarama, que crean un pequeño microclima. Es uno de los hayedos <strong>más meridionales de Europa</strong>, y por eso en 2017 entró en la lista de Patrimonio de la Humanidad junto a otros hayedos primarios europeos.</p><div class="guide__legend"><h3>🌳 Árboles centenarios</h3><p>Algunas hayas y robles del bosque tienen <strong>varios siglos</strong>. Se conservaron porque los vecinos de Montejo protegieron el bosque durante generaciones, y las rutas llevan hoy los nombres de esos vecinos.</p></div>

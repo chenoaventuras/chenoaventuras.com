@@ -56,7 +56,7 @@ En la punta de Chipiona, donde el Guadalquivir se junta con el Atlántico, hay u
 
 Te cuento por qué está aquí, su curiosa conexión con los romanos y qué hacer en Chipiona 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Punta del Perro</strong>, en Chipiona (Cádiz), a unos 30 minutos de Jerez y 15 de Sanlúcar. <strong>Precio:</strong> Verlo desde fuera es <strong>gratis</strong>. Las visitas guiadas tienen un precio reducido.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Punta del Perro</strong>, en Chipiona (Cádiz), a unos 30 minutos de Jerez y 15 de Sanlúcar. <strong>Precio:</strong> Verlo desde fuera es <strong>gratis</strong>. Las visitas guiadas rondan los <strong>5 €</strong> y se reservan en la oficina de turismo (956 92 90 65).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>62 metros</span></div><div><b>🏛️</b><span>Torre romana</span></div><div><b>🏖️</b><span>Playa de Regla</span></div><div><b>🪜</b><span>Subida</span></div><div><b>🌊</b><span>Costa de Cádiz</span></div></div>
@@ -65,7 +65,7 @@ Te cuento por qué está aquí, su curiosa conexión con los romanos y qué hace
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Punta del Perro</strong>, en Chipiona (Cádiz), a unos 30 minutos de Jerez y 15 de Sanlúcar.</p></div>
 <div class="guide__tip"><h3>🧗 ¿Se puede subir?</h3><p>El Ayuntamiento organiza <strong>visitas guiadas</strong> en algunas épocas. Pregunta en la oficina de turismo: suben cientos de escalones.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Verlo desde fuera es <strong>gratis</strong>. Las visitas guiadas tienen un precio reducido.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Verlo desde fuera es <strong>gratis</strong>. Las visitas guiadas rondan los <strong>5 €</strong> y se reservan en la oficina de turismo (956 92 90 65).</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>El faro más alto de España</h2></div>
