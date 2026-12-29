@@ -19,6 +19,7 @@ eventoInfo:
   organizador: 'Fundación Bodas de Isabel'
   web: 'https://www.bodasdeisabel.com/'
 excerpt: 'Las Bodas de Isabel de Segura 2027 en Teruel recrean la leyenda de los Amantes del 18 al 21 de febrero: boda, mercado medieval y toro nupcial. Qué ver cada día.'
+updated: 2026-12-29
 cover: /assets/img/blog/bodas-isabel-segura-teruel-2027/portada.webp
 tags:
   - Actividades
@@ -47,7 +48,7 @@ faq:
   - q: "¿Es de Interés Turístico?"
     a: "Sí. Fue declarada Fiesta de Interés Turístico Nacional en 2016, y la web oficial la presenta ya como de Interés Turístico Internacional."
   - q: "¿Desde cuándo se celebra?"
-    a: "Desde 1997, según Wikipedia."
+    a: "Desde 1997."
   - q: "¿Qué es el toro nupcial?"
     a: "Un festejo taurino presente desde la primera edición, con un toro coronado de flores y la capa de Isabel, que conduce la Asociación Amigos de la Soga y la Baga."
 ---

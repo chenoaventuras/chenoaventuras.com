@@ -20,6 +20,7 @@ eventoInfo:
   web: 'https://semanasantasalamanca.es/'
   precioMin: 0
 excerpt: 'La Semana Santa de Salamanca 2027 va del 21 al 28 de marzo: 18 cofradías, procesiones por la Plaza Mayor y una tradición que viene del siglo XVII. Qué ver y cómo organizarlo.'
+updated: 2026-12-29
 cover: /assets/img/blog/semana-santa-salamanca-2027/portada.webp
 tags:
   - Actividades
@@ -40,7 +41,7 @@ faq:
   - q: "¿Cuándo es la Semana Santa de Salamanca 2027?"
     a: "Va del Domingo de Ramos, el 21 de marzo, al Domingo de Resurrección, el 28 de marzo de 2027. Los horarios de cada procesión los publica la Junta Pro Semana Santa cerca de la fecha."
   - q: "¿Es de Interés Turístico Internacional?"
-    a: "Sí. Según Wikipedia fue declarada Fiesta de Interés Turístico Internacional en 2003, y la Junta la presenta como tal."
+    a: "Sí, es Fiesta de Interés Turístico Internacional desde 2003."
   - q: "¿Cuántas cofradías hay?"
     a: "Dieciocho cofradías, congregaciones y hermandades, según la Junta, que organizan unas veinticuatro procesiones y actos."
   - q: "¿Desde cuándo se celebran el Santo Entierro y el Encuentro?"
@@ -68,8 +69,8 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Lo que hace especial a Salamanca</h2></div>
 <ul>
-<li><b>Hermandad Universitaria</b>: el Martes Santo procesiona y, según Wikipedia, un representante del rector asiste a la promesa de silencio.</li>
-<li><b>Mujeres cofrades</b>: Wikipedia señala a Salamanca como pionera en incluir mujeres en las cofradías, también en los turnos de carga de los pasos.</li>
+<li><b>Hermandad Universitaria</b>: el Martes Santo procesiona y un representante del rector asiste a la promesa de silencio.</li>
+<li><b>Mujeres cofrades</b>: Salamanca fue pionera en incluir mujeres en las cofradías, también en los turnos de carga de los pasos.</li>
 <li><b>Vera Cruz</b>: la cofradía más antigua, fundada en 1506, organizaba antiguamente los desfiles de miércoles a domingo de Pascua.</li>
 <li><b>Vía Crucis de Cuaresma</b>: tiene lugar el primer sábado de Cuaresma en la Catedral Vieja.</li>
 </ul>

@@ -17,9 +17,10 @@ eventoInfo:
   cp: '02400'
   region: 'Castilla-La Mancha'
   organizador: 'Cofradías y Hermandades de Hellín'
-  web: 'https://es.wikipedia.org/wiki/Semana_Santa_en_Hell%C3%ADn'
+  web: 'http://www.tamborada.com/'
   precioMin: 0
 excerpt: 'La Semana Santa de Hellín 2027 va del 21 al 28 de marzo: las tamboradas de la Ciudad del Tambor, la subida al Calvario y el Encuentro del Domingo de Resurrección.'
+updated: 2026-12-29
 cover: /assets/img/blog/semana-santa-hellin-2027/portada.webp
 tags:
   - Actividades
@@ -36,15 +37,15 @@ faq:
   - q: "¿Cuándo es la Semana Santa de Hellín 2027?"
     a: "Va del Domingo de Ramos, el 21 de marzo, al Domingo de Resurrección, el 28 de marzo de 2027. Los horarios de 2027 aún no están publicados."
   - q: "¿Qué es una tamborada?"
-    a: "Es un rito multitudinario en el que miles de personas tocan el tambor por las calles. Wikipedia habla de cerca de 25.000 tamborileros, una cifra que no cita fuente."
+    a: "Es un rito en el que miles de personas tocan el tambor a la vez por las calles. En Hellín se juntan hasta 20.000 tambores."
   - q: "¿Cuándo tocan los tambores?"
-    a: "Según Wikipedia, el Miércoles Santo hacia las 15:00, la madrugada del Jueves Santo hasta el amanecer, las primeras horas del Viernes Santo con la subida al Calvario y el Domingo de Resurrección tras el Encuentro. Confirma los horarios de 2027."
+    a: "La tarde del Miércoles Santo, la noche del Jueves al Viernes Santo (la más importante, desde medianoche hasta la subida al Calvario) y desde la noche del Sábado Santo hasta la tarde del Domingo de Resurrección."
   - q: "¿Es de Interés Turístico Internacional?"
-    a: "Sí, así figura en Wikipedia. La misma página menciona que las tamboradas son Patrimonio Inmaterial de la Humanidad según la UNESCO (2018), sin citar fuente: conviene confirmarlo en la web oficial."
+    a: "Sí, es Fiesta de Interés Turístico Internacional. Además, las tamboradas son Patrimonio Cultural Inmaterial de la Humanidad de la UNESCO desde 2018."
   - q: "¿Cuál es la procesión más larga?"
-    a: "La Procesión al Calvario del Viernes Santo, con diecisiete cofradías según Wikipedia."
+    a: "La Procesión al Calvario del Viernes Santo, con diecisiete cofradías."
 ---
-Hellín se hace llamar <strong>«La Ciudad del Tambor»</strong>. Su <strong>Semana Santa</strong> es famosa por las <strong>tamboradas</strong>, un rito en el que, según Wikipedia, <em>«impera la participación, la convivencia y la hospitalidad»</em>. La web la recoge como <strong>Fiesta de Interés Turístico Internacional</strong>.
+Hellín se hace llamar <strong>«La Ciudad del Tambor»</strong>. Su <strong>Semana Santa</strong> es famosa por las <strong>tamboradas</strong>, con hasta <strong>20.000 tambores</strong> sonando a la vez. Es <strong>Fiesta de Interés Turístico Internacional</strong> y las tamboradas son <strong>Patrimonio Inmaterial de la UNESCO</strong> desde 2018.
 
 En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> y la Pascua el <strong>28 de marzo</strong>. Te cuento qué ver 👇
 
@@ -66,10 +67,11 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-hellin-2027/portada.webp" alt="Multitud de tamborileros vestidos de negro y rojo en una calle de Hellín" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las tamboradas</h3><p>Calles llenas de tambores del Miércoles al Viernes Santo. Wikipedia habla de cerca de 25.000 tamborileros.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-hellin-2027/portada.webp" alt="Multitud de tamborileros vestidos de negro y rojo en una calle de Hellín" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las tamboradas</h3><p>Hasta 20.000 tambores a la vez. La grande empieza a <strong>medianoche del Jueves Santo</strong> y no para hasta el Calvario.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-hellin-2027/resurreccion.webp" alt="Multitud en la plaza durante el Domingo de Resurrección en Hellín" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El Encuentro del Domingo de Resurrección</h3><p>Primero reina el silencio y después estalla el «racataplás» y llega la Despedida del Tambor.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-hellin-2027/dolor.webp" alt="Rostro de Nuestra Señora del Dolor de Hellín" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Procesión del Silencio</h3><p>Nuestra Señora del Dolor es, según Wikipedia, la única imagen que desfila bajo palio.</p></div></li>
-<li class="gcard reveal"><div class="gcard__body"><h3>La Procesión al Calvario</h3><p>La más larga, con diecisiete cofradías según Wikipedia.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-hellin-2027/dolor.webp" alt="Rostro de Nuestra Señora del Dolor de Hellín" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Procesión del Silencio</h3><p>Sale el Jueves Santo con Nuestra Señora del Dolor, la única imagen que desfila bajo palio.</p></div></li>
+<li class="gcard reveal"><div class="gcard__body"><h3>La Procesión al Calvario</h3><p>La más larga, con diecisiete cofradías.</p></div></li>
+<li class="gcard reveal"><div class="gcard__body"><h3>El Santo Entierro</h3><p>El Viernes Santo por la noche callan los tambores. Desfila el <strong>Cristo Yacente</strong> de Mariano Benlliure.</p></div></li>
 </ol>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Prepárate para el ruido</b>: si vas con niños o eres sensible, lleva tapones.</li><li><b>Reserva alojamiento pronto</b>: Hellín es pequeña y esos días se llena; puedes alojarte en Albacete.</li><li><b>Confirma los horarios</b> con las cofradías: no están publicados para 2027.</li></ul></div>
@@ -86,4 +88,4 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de Wikipedia (consultada el 28 de diciembre de 2026); la página no cita fuentes para cifras ni historia, por eso no incluyo horarios ni años de declaraciones. Las fechas de 2027 son las del calendario litúrgico. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Tamborada_de_la_Semana_Santa_en_Hell%C3%ADn,_2011.jpg" target="_blank" rel="noopener">Begoma</a>, <a href="https://commons.wikimedia.org/wiki/File:Domingo_de_Resurrecci%C3%B3n_Hell%C3%ADn.JPG" target="_blank" rel="noopener">FOTOS ORTEGA</a> y <a href="https://commons.wikimedia.org/wiki/File:Nuestra_Se%C3%B1ora_del_Dolor.JPG" target="_blank" rel="noopener">JoseValReol</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Datos de <a href="https://www.spain.info/es/agenda/tamborada/" target="_blank" rel="noopener">Turespaña</a> y Wikipedia, revisados el 29 de diciembre de 2026. Las fechas de 2027 son las del calendario litúrgico. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Tamborada_de_la_Semana_Santa_en_Hell%C3%ADn,_2011.jpg" target="_blank" rel="noopener">Begoma</a>, <a href="https://commons.wikimedia.org/wiki/File:Domingo_de_Resurrecci%C3%B3n_Hell%C3%ADn.JPG" target="_blank" rel="noopener">FOTOS ORTEGA</a> y <a href="https://commons.wikimedia.org/wiki/File:Nuestra_Se%C3%B1ora_del_Dolor.JPG" target="_blank" rel="noopener">JoseValReol</a> (CC BY-SA 3.0).</p>

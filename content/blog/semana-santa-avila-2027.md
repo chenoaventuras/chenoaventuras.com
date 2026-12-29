@@ -20,6 +20,7 @@ eventoInfo:
   web: 'https://www.juntasemanasanta-avila.com/'
   precioMin: 0
 excerpt: 'La Semana Santa de Ávila 2027 va del 19 al 28 de marzo: procesiones entre la muralla y la Catedral, el Silencio del Miércoles Santo y el Vía Crucis de madrugada. Fechas, qué ver y consejos.'
+updated: 2026-12-29
 cover: /assets/img/blog/semana-santa-avila-2027/portada.webp
 tags:
   - Actividades
@@ -40,7 +41,7 @@ faq:
   - q: "¿Es de Interés Turístico Internacional?"
     a: "Sí, así lo indican la Junta de Cofradías y la oficina de turismo de Ávila."
   - q: "¿Cuántas cofradías hay?"
-    a: "La Junta habla de 15 cofradías históricas; Wikipedia cuenta 14 hermandades y 15 procesiones. Es una cifra que varía según la fuente."
+    a: "Quince, según la Junta de Cofradías."
   - q: "¿Qué es el Silencio?"
     a: "Es la procesión del Miércoles Santo que sale de la plaza de San Nicolás. Se hace con un silencio que la Junta define como sobrecogedor."
   - q: "¿Qué consejos da la Junta a los espectadores?"

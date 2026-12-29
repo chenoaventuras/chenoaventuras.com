@@ -20,6 +20,7 @@ eventoInfo:
   web: 'https://santatecla.tarragona.cat/'
   precioMin: 0
 excerpt: 'Las fiestas de Santa Tecla de Tarragona 2027 giran en torno al 23 de septiembre: castells, Seguici Popular con Àliga, Lleó y gigantes, fuegos y Correfoc. Qué ver y consejos.'
+updated: 2026-12-29
 cover: /assets/img/blog/fiestas-santa-tecla-tarragona-2027/portada.webp
 tags:
   - Actividades
@@ -40,13 +41,13 @@ faq:
   - q: "¿Cuándo son las Fiestas de Santa Tecla 2027?"
     a: "Giran en torno al 23 de septiembre, día de Santa Tecla, y terminan el 24 con La Merced. Las fechas de inicio varían según la fuente (entre el 12 y el 14 de septiembre). El programa de 2027 aún no está publicado."
   - q: "¿Qué es el Seguici Popular?"
-    a: "Es el cortejo festivo con gigantes, bestiario (Àliga, Lleó, Mulassa, Víbria…) y bailes parlados. Según Wikipedia, tiene raíces en el siglo XIV."
+    a: "Es el cortejo festivo con gigantes, bestiario (Àliga, Lleó, Mulassa, Víbria…) y bailes parlados. Sus raíces están en el siglo XIV."
   - q: "¿Cuándo son los castells?"
-    a: "Según Wikipedia, hay una jornada castellera el primer domingo, otra el 23 con las cuatro collas de la ciudad (hasta diez pisos) y castells de cuatro pisos el 24 en la escalinata de la Catedral."
+    a: "Hay una jornada castellera el primer domingo, otra el 23 con las cuatro collas de la ciudad (hasta diez pisos) y castells de cuatro pisos el 24 en la escalinata de la Catedral."
   - q: "¿Qué pasa el día 23?"
     a: "El Seguici va a la Catedral, hay castells, se procesiona el brazo de Santa Tecla y por la noche hay fuegos pirotécnicos del concurso internacional."
   - q: "¿Son fiestas de Interés Turístico?"
-    a: "Sí. Wikipedia las recoge como Fiesta de Interés Turístico Nacional y, en la versión catalana, como Fiesta Patrimonial de Interés Nacional de Cataluña. El año de la declaración varía según la fuente."
+    a: "Sí. Son Fiesta de Interés Turístico Nacional desde 2002 y Fiesta Patrimonial de Interés Nacional de Cataluña desde 2010, según el Ayuntamiento."
 ---
 Las <strong>Fiestas de Santa Tecla</strong> son las patronales de <strong>Tarragona</strong>: más de diez días de <strong>castells</strong>, cortejos con gigantes y bestias festivas, pregón, fuegos y <strong>Correfoc</strong>. Giran en torno al <strong>23 de septiembre</strong>, día de la patrona, y son de las más ricas de Cataluña.
 
@@ -70,14 +71,14 @@ En <strong>2027</strong> el 23 de septiembre cae en <strong>jueves</strong>. Te 
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fiestas-santa-tecla-tarragona-2027/portada.webp" alt="Moixiganga en una plaza de Tarragona durante las fiestas de Santa Tecla" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El Seguici Popular</h3><p>Un cortejo con gigantes, bestiario (Àliga, Lleó, Mulassa, Víbria…), bailes parlados y moixigangues, que Wikipedia califica de uno de los más ricos de los Países Catalanes.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fiestas-santa-tecla-tarragona-2027/portada.webp" alt="Moixiganga en una plaza de Tarragona durante las fiestas de Santa Tecla" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El Seguici Popular</h3><p>Un cortejo con gigantes, bestiario (Àliga, Lleó, Mulassa, Víbria…), bailes parlados y moixigangues. Es el corazón de la fiesta.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fiestas-santa-tecla-tarragona-2027/castells.webp" alt="Castell de los Xiquets de Tarragona levantándose entre el público" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Los castells</h3><p>El día 23 actúan las cuatro collas de la ciudad, con castells de hasta diez pisos. Los castells son tradición local desde el último tercio del siglo XVIII.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fiestas-santa-tecla-tarragona-2027/balls.webp" alt="Balls parlats con personajes históricos ante el público en Tarragona" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Balls parlats y entremeses</h3><p>Piezas teatrales populares como La Mojiganga o El Retablo, que se representa en la Catedral el día 20.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fiestas-santa-tecla-tarragona-2027/ayuntamiento.webp" alt="Ayuntamiento de Tarragona engalanado para las fiestas de Santa Tecla" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La Crida desde el Ayuntamiento</h3><p>El arranque oficial se hace desde el balcón del Ayuntamiento, con música y la primera tronada.</p></div></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>De una reliquia a una fiesta</h2></div>
-<p>Según Wikipedia, en 1321 llegó a Tarragona la reliquia del brazo de Santa Tecla y en 1370 las Ordenaciones del arzobispo Pere Clasquerí fijaron el ritual de los días 22 y 23. Las fuentes discrepan sobre cómo llegó la reliquia, así que no entro en ese detalle.</p>
+<p>En 1321 llegó a Tarragona la reliquia del brazo de Santa Tecla y en 1370 las Ordenaciones del arzobispo Pere Clasquerí fijaron el ritual de los días 22 y 23. Las fuentes discrepan sobre cómo llegó la reliquia, así que no entro en ese detalle.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva alojamiento con tiempo</b>: la semana del 23 se llena.</li><li><b>Llega pronto a los castells</b> para ver bien la escalinata de la Catedral.</li><li><b>Combínalo con Tarragona romana</b>: <a href="/blog/tarragona-que-ver.html">qué ver en Tarragona</a>.</li><li><b>Mira el programa</b> en santatecla.tarragona.cat cuando se publique.</li></ul></div>
 
@@ -95,4 +96,4 @@ En <strong>2027</strong> el 23 de septiembre cae en <strong>jueves</strong>. Te 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de Wikipedia en español y en catalán (consultadas el 27 de diciembre de 2026); ambas difieren en fechas de inicio, año de la declaración y algunos actos. Programa de 2027 sin publicar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Moixigangatarragonaovp.JPG" target="_blank" rel="noopener">Pritaneon Oriol Ventura Pedrol</a> (2 fotos, CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:DamesIVells.SantaTecla2007.jpg" target="_blank" rel="noopener">Gpatgn</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Festa_major.jpg" target="_blank" rel="noopener">Jacordoba100</a> (CC BY 3.0).</p>
+<p class="guide__note">Datos del protocolo del Seguici Popular del Ayuntamiento de Tarragona, <a href="https://www.spain.info/es/agenda/fiestas-santa-tecla" target="_blank" rel="noopener">Turespaña</a> y Wikipedia, revisados el 29 de diciembre de 2026. Programa de 2027 sin publicar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Moixigangatarragonaovp.JPG" target="_blank" rel="noopener">Pritaneon Oriol Ventura Pedrol</a> (2 fotos, CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:DamesIVells.SantaTecla2007.jpg" target="_blank" rel="noopener">Gpatgn</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Festa_major.jpg" target="_blank" rel="noopener">Jacordoba100</a> (CC BY 3.0).</p>

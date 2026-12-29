@@ -17,9 +17,10 @@ eventoInfo:
   cp: '34001'
   region: 'Castilla y León'
   organizador: 'Cofradías de Semana Santa de Palencia'
-  web: 'https://es.wikipedia.org/wiki/Semana_Santa_en_Palencia'
+  web: 'https://semanasantapalencia.com/'
   precioMin: 0
 excerpt: 'La Semana Santa de Palencia 2027 va del 21 al 28 de marzo: nueve cofradías, Interés Turístico Internacional, Función del Descendimiento y Santo Entierro. Guía y tradiciones.'
+updated: 2026-12-29
 cover: /assets/img/blog/semana-santa-palencia-2027/portada.webp
 tags:
   - Actividades
@@ -38,15 +39,15 @@ faq:
   - q: "¿Cuándo es la Semana Santa de Palencia 2027?"
     a: "Va del Domingo de Ramos, el 21 de marzo, al Domingo de Resurrección, el 28 de marzo de 2027. Los horarios de 2027 aún no están publicados."
   - q: "¿Es de Interés Turístico Internacional?"
-    a: "Según Wikipedia, fue declarada de Interés Turístico Regional en 1998, Nacional en 2005 e Internacional en 2012."
+    a: "Sí, desde 2012. Antes fue de Interés Turístico Regional (1998) y Nacional (2005)."
   - q: "¿Cuántas cofradías hay?"
-    a: "Nueve cofradías y hermandades, con más de 5.500 cofrades y 37 imágenes, según Wikipedia."
+    a: "Nueve cofradías y hermandades, con más de 5.500 cofrades y 37 imágenes."
   - q: "¿Qué es el tararú?"
     a: "Es la corneta larga del trompetero, que se oye en las procesiones; desde 1995 hay también corneta heráldica."
   - q: "¿Qué se come el Domingo de Resurrección?"
     a: "La colación: rosco de pan de anís y almendras garrapiñadas, con sopas de ajo y limonada."
 ---
-La <strong>Semana Santa de Palencia</strong> es de las más completas de Castilla y León: nueve cofradías que desfilan juntas en cada procesión oficial y un ciclo de casi veinte procesiones. Según Wikipedia está declarada de <strong>Interés Turístico Internacional</strong> (Regional en 1998, Nacional en 2005 e Internacional en 2012).
+La <strong>Semana Santa de Palencia</strong> es de las más completas de Castilla y León: nueve cofradías que desfilan juntas en cada procesión oficial y un ciclo de casi veinte procesiones. Es de <strong>Interés Turístico Internacional</strong> desde 2012.
 
 En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> y la Pascua el <strong>28 de marzo</strong>. Te cuento qué ver 👇
 
@@ -85,4 +86,4 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de Wikipedia (consultada el 27 de diciembre de 2026). Las fechas de 2027 son las del calendario litúrgico; los horarios no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_de_los_pasos.JPG" target="_blank" rel="noopener">Fmanzanal</a> y <a href="https://commons.wikimedia.org/wiki/File:Pasos03.JPG" target="_blank" rel="noopener">Fmanzanal</a> (dominio público), <a href="https://commons.wikimedia.org/wiki/File:Funci%C3%B3n_del_Descendimiento.JPG" target="_blank" rel="noopener">CParísC</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Cortejo_de_la_Estaci%C3%B3n_de_Penitencia_de_la_Sentencia.jpg" target="_blank" rel="noopener">Eduardo Sanz</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Borriquilla_saliendo_de_la_Catedral.jpg" target="_blank" rel="noopener">Víctor de los Ríos</a> (CC0).</p>
+<p class="guide__note">Datos de la <a href="https://semanasantapalencia.com/" target="_blank" rel="noopener">Hermandad de Cofradías de Palencia</a>, <a href="https://www.turismocastillayleon.com/es/patrimonio-cultura/semana-santa-palencia" target="_blank" rel="noopener">Turismo de Castilla y León</a> y Wikipedia, revisados el 29 de diciembre de 2026. Las fechas de 2027 son las del calendario litúrgico; los horarios no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_de_los_pasos.JPG" target="_blank" rel="noopener">Fmanzanal</a> y <a href="https://commons.wikimedia.org/wiki/File:Pasos03.JPG" target="_blank" rel="noopener">Fmanzanal</a> (dominio público), <a href="https://commons.wikimedia.org/wiki/File:Funci%C3%B3n_del_Descendimiento.JPG" target="_blank" rel="noopener">CParísC</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Cortejo_de_la_Estaci%C3%B3n_de_Penitencia_de_la_Sentencia.jpg" target="_blank" rel="noopener">Eduardo Sanz</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Borriquilla_saliendo_de_la_Catedral.jpg" target="_blank" rel="noopener">Víctor de los Ríos</a> (CC0).</p>

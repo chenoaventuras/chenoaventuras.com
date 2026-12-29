@@ -17,9 +17,10 @@ eventoInfo:
   cp: '09003'
   region: 'Castilla y León'
   organizador: 'Junta de Semana Santa de Burgos'
-  web: 'https://es.wikipedia.org/wiki/Semana_Santa_en_Burgos'
+  web: 'https://www.semanasantaburgos.com/'
   precioMin: 0
 excerpt: 'La Semana Santa de Burgos 2027 va del 21 al 28 de marzo: Siete Palabras, el Encuentro del Jueves Santo, el Desenclavo y el Santo Entierro con 18 pasos. Guía y consejos.'
+updated: 2026-12-29
 cover: /assets/img/blog/semana-santa-burgos-2027/portada.webp
 tags:
   - Actividades
@@ -38,15 +39,15 @@ faq:
   - q: "¿Cuándo es la Semana Santa de Burgos 2027?"
     a: "Va del Domingo de Ramos, el 21 de marzo, al Domingo de Resurrección, el 28 de marzo de 2027. El programa de 2027 aún no está publicado."
   - q: "¿Cuántas cofradías hay?"
-    a: "Según Wikipedia, dieciséis, organizadas por la Junta de Semana Santa de Burgos."
+    a: "Dieciséis, coordinadas por la Junta de Semana Santa de Burgos."
   - q: "¿Es de Interés Turístico?"
-    a: "Sí, figura como Fiesta de Interés Turístico Nacional según Wikipedia."
+    a: "Sí, es Fiesta de Interés Turístico Nacional desde 2013."
   - q: "¿Cuál es la procesión más importante?"
     a: "El Santo Entierro del Viernes Santo, una procesión general con dieciocho pasos que, según el programa de 2026, sale de la Catedral. El Encuentro del Jueves Santo es también muy seguido."
   - q: "¿Qué es el Desenclavo?"
     a: "Es el acto del Viernes Santo en la plaza de Santa María, organizado por el Cabildo Metropolitano y la Cofradía de las Siete Palabras, hacia las 13:00 según el programa de 2026."
 ---
-La <strong>Semana Santa de Burgos</strong> mezcla pasos de escultores del siglo XX, la <strong>Catedral</strong> como escenario y el <strong>Arco de Santa María</strong> junto al río. Está declarada de <strong>Interés Turístico Nacional</strong> y la organizan <strong>dieciséis cofradías</strong>, según Wikipedia.
+La <strong>Semana Santa de Burgos</strong> mezcla pasos de escultores del siglo XX, la <strong>Catedral</strong> como escenario y el <strong>Arco de Santa María</strong> junto al río. Está declarada de <strong>Interés Turístico Nacional</strong> y la organizan <strong>dieciséis cofradías</strong>.
 
 En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> y la Pascua el <strong>28 de marzo</strong>. Te cuento qué ver 👇
 
@@ -89,4 +90,4 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de Wikipedia (consultada el 27 de diciembre de 2026); horarios del programa de 2026. Las fechas de 2027 son las del calendario litúrgico. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Burgos,_Oraci%C3%B3n_en_el_huerto.jpg" target="_blank" rel="noopener">Macarrones</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_del_Encuentro_Burgos.jpg" target="_blank" rel="noopener">SaiderX</a> (CC BY-SA 4.0) y Jesús Serna (CC BY 3.0): <a href="https://commons.wikimedia.org/wiki/File:BorriquillA_arco.jpg" target="_blank" rel="noopener">1</a>, <a href="https://commons.wikimedia.org/wiki/File:Jesus_atado_columna_02698.jpg" target="_blank" rel="noopener">2</a>, <a href="https://commons.wikimedia.org/wiki/File:Cristo_san_cosme_arco02523_(2).jpg" target="_blank" rel="noopener">3</a>.</p>
+<p class="guide__note">Datos de la <a href="https://www.semanasantaburgos.com/" target="_blank" rel="noopener">Junta de Semana Santa de Burgos</a> y Wikipedia, revisados el 29 de diciembre de 2026; horarios del programa de 2026. Las fechas de 2027 son las del calendario litúrgico. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Burgos,_Oraci%C3%B3n_en_el_huerto.jpg" target="_blank" rel="noopener">Macarrones</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_del_Encuentro_Burgos.jpg" target="_blank" rel="noopener">SaiderX</a> (CC BY-SA 4.0) y Jesús Serna (CC BY 3.0): <a href="https://commons.wikimedia.org/wiki/File:BorriquillA_arco.jpg" target="_blank" rel="noopener">1</a>, <a href="https://commons.wikimedia.org/wiki/File:Jesus_atado_columna_02698.jpg" target="_blank" rel="noopener">2</a>, <a href="https://commons.wikimedia.org/wiki/File:Cristo_san_cosme_arco02523_(2).jpg" target="_blank" rel="noopener">3</a>.</p>

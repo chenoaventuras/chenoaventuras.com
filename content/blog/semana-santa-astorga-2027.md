@@ -17,9 +17,10 @@ eventoInfo:
   cp: '24700'
   region: 'Castilla y León'
   organizador: 'Junta Profomento de Semana Santa de Astorga'
-  web: 'https://es.wikipedia.org/wiki/Semana_Santa_en_Astorga'
+  web: 'https://www.turismocastillayleon.com/es/patrimonio-cultura/semana-santa-astorga'
   precioMin: 0
 excerpt: 'La Semana Santa de Astorga 2027 va del 21 al 28 de marzo: Interés Turístico Nacional, ocho cofradías, el Encuentro del Viernes Santo y el Desenclavo en la Plaza Mayor. Guía.'
+updated: 2026-12-29
 cover: /assets/img/blog/semana-santa-astorga-2027/portada.webp
 tags:
   - Actividades
@@ -38,15 +39,15 @@ faq:
   - q: "¿Cuándo es la Semana Santa de Astorga 2027?"
     a: "Va del Domingo de Ramos, el 21 de marzo, al Domingo de Resurrección, el 28 de marzo de 2027. Los horarios de 2027 aún no están publicados."
   - q: "¿Es de Interés Turístico?"
-    a: "Sí. Según Wikipedia, fue declarada de Interés Turístico Regional en 1997 y de Interés Turístico Nacional en 2011."
+    a: "Sí. Fue declarada de Interés Turístico Regional en 1997 y de Interés Turístico Nacional en 2011."
   - q: "¿Cuántas cofradías hay?"
-    a: "Ocho cofradías y hermandades, además de la Junta Profomento, según Wikipedia. La más antigua con documento es la Vera Cruz, de 1475."
+    a: "Ocho cofradías y hermandades, además de la Junta Profomento. La más antigua con documento es la Vera Cruz, de 1475."
   - q: "¿Qué es el Desenclavo?"
-    a: "Es un acto del Santo Entierro en la Plaza Mayor, practicado desde principios del siglo XVII y recuperado en 1989, según Wikipedia."
+    a: "Es un acto del Santo Entierro en la Plaza Mayor, practicado desde principios del siglo XVII y recuperado en 1989. Se hace con un Cristo articulado."
   - q: "¿Cómo es el Pregón?"
     a: "Lo organiza la Junta y se hace a caballo el Jueves Santo; el pregonero se elige cada año, alternando seglar y religioso."
 ---
-La <strong>Semana Santa de Astorga</strong> tiene un escenario de lujo: el <strong>Ayuntamiento</strong>, la <strong>Catedral</strong> y el <strong>Palacio de Gaudí</strong>. Según Wikipedia está declarada de <strong>Interés Turístico Nacional</strong> desde 2011 y la organizan <strong>ocho cofradías</strong>, con raíces que llegan al siglo XV.
+La <strong>Semana Santa de Astorga</strong> tiene un escenario de lujo: el <strong>Ayuntamiento</strong>, la <strong>Catedral</strong> y el <strong>Palacio de Gaudí</strong>. Está declarada de <strong>Interés Turístico Nacional</strong> desde 2011 y la organizan <strong>ocho cofradías</strong>, con raíces que llegan al siglo XV.
 
 En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> y la Pascua el <strong>28 de marzo</strong>. Te cuento qué ver 👇
 
@@ -87,4 +88,4 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de Wikipedia (consultada el 27 de diciembre de 2026). Las fechas de 2027 son las del calendario litúrgico; los horarios no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Camino_del_Calvario,_Jes%C3%BAs_Nazareno2.jpg" target="_blank" rel="noopener">Rodelar</a>, <a href="https://commons.wikimedia.org/wiki/File:Desenclavo2.jpg" target="_blank" rel="noopener">Rodelar</a>, <a href="https://commons.wikimedia.org/wiki/File:Nazareno,_Silencio.jpg" target="_blank" rel="noopener">Rodelar</a> y <a href="https://commons.wikimedia.org/wiki/File:Virgen_de_los_Dolores1.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0), y <a href="https://commons.wikimedia.org/wiki/File:Domingo_de_ramos_astorga.jpg" target="_blank" rel="noopener">Domingo de Ramos</a> (dominio público).</p>
+<p class="guide__note">Datos de <a href="https://www.turismocastillayleon.com/es/patrimonio-cultura/semana-santa-astorga" target="_blank" rel="noopener">Turismo de Castilla y León</a>, <a href="https://www.spain.info/es/agenda/semana-santa-astorga/" target="_blank" rel="noopener">Turespaña</a> y Wikipedia, revisados el 29 de diciembre de 2026. Las fechas de 2027 son las del calendario litúrgico; los horarios no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Camino_del_Calvario,_Jes%C3%BAs_Nazareno2.jpg" target="_blank" rel="noopener">Rodelar</a>, <a href="https://commons.wikimedia.org/wiki/File:Desenclavo2.jpg" target="_blank" rel="noopener">Rodelar</a>, <a href="https://commons.wikimedia.org/wiki/File:Nazareno,_Silencio.jpg" target="_blank" rel="noopener">Rodelar</a> y <a href="https://commons.wikimedia.org/wiki/File:Virgen_de_los_Dolores1.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0), y <a href="https://commons.wikimedia.org/wiki/File:Domingo_de_ramos_astorga.jpg" target="_blank" rel="noopener">Domingo de Ramos</a> (dominio público).</p>

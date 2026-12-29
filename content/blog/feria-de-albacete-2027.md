@@ -20,6 +20,7 @@ eventoInfo:
   web: 'https://www.feriadealbacete.es/'
   precioMin: 0
 excerpt: 'La Feria de Albacete 2027 se celebraría del 7 al 17 de septiembre: pregón, cabalgata con carrozas, Batalla de Flores y un recinto ferial con siglos de historia. Qué ver y consejos.'
+updated: 2026-12-29
 cover: /assets/img/blog/feria-de-albacete-2027/portada.webp
 tags:
   - Actividades
@@ -36,7 +37,7 @@ faq:
   - q: "¿Cuándo es la Feria de Albacete 2027?"
     a: "Se celebra cada año del 7 al 17 de septiembre, 11 días. En 2027 el programa oficial aún no está publicado."
   - q: "¿Es de Interés Turístico?"
-    a: "Sí, Wikipedia la recoge como Fiesta de Interés Turístico Internacional."
+    a: "Sí. Es Fiesta de Interés Turístico Internacional desde 2008."
   - q: "¿Cuándo es la cabalgata?"
     a: "La cabalgata inaugura la feria por la noche: lleva la imagen de la Virgen de los Llanos al recinto y desfilan en torno a un centenar de carrozas. Al día siguiente se celebra la Batalla de Flores con las mismas carrozas."
   - q: "¿Qué es el pregón?"
@@ -44,7 +45,7 @@ faq:
   - q: "¿Desde cuándo existe la feria?"
     a: "En 1375 Albacete recibió el derecho a una feria anual, y hay documentación de 1325. En 1710 Felipe V concedió un privilegio de feria franca de cuatro días, que después creció hasta los 11 actuales."
 ---
-La <strong>Feria de Albacete</strong> es una de las ferias más grandes de España: <strong>11 días</strong> de septiembre con una cabalgata de carrozas, una Batalla de Flores y un <strong>recinto ferial</strong> lleno de casetas, atracciones y gente hasta la madrugada. Según Wikipedia, está declarada Fiesta de <strong>Interés Turístico Internacional</strong>.
+La <strong>Feria de Albacete</strong> es una de las ferias más grandes de España: <strong>11 días</strong> de septiembre con una cabalgata de carrozas, una Batalla de Flores y un <strong>recinto ferial</strong> lleno de casetas, atracciones y gente hasta la madrugada. Es Fiesta de <strong>Interés Turístico Internacional</strong> desde 2008.
 
 Se celebra cada año <strong>del 7 al 17 de septiembre</strong>; en 2027 el 7 cae en <strong>martes</strong>. Te cuento cómo vivirla 👇
 
@@ -67,7 +68,7 @@ Se celebra cada año <strong>del 7 al 17 de septiembre</strong>; en 2027 el 7 ca
 <ul>
 <li><b>Ofrenda de flores</b> el primer domingo, organizada por la peña Templete desde 1989.</li>
 <li><b>Misa Pontifical</b> en la Catedral antes de la Batalla de Flores.</li>
-<li><b>Feria taurina</b>, una de las más conocidas de España según Wikipedia.</li>
+<li><b>Feria taurina</b>, dentro del programa de esos días.</li>
 <li><b>Misa final</b> el 17 de septiembre en el paseo central del recinto.</li>
 </ul>
 
@@ -87,4 +88,4 @@ Se celebra cada año <strong>del 7 al 17 de septiembre</strong>; en 2027 el 7 ca
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de Wikipedia (consultada el 27 de diciembre de 2026). Las fechas de 2027 son las habituales de la feria; el programa oficial no está publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Espect%C3%A1culo_de_luz_sobre_la_Puerta_de_Hierros_del_Recinto_Ferial_de_Albacete._Feria_de_Albacete_2014.jpg" target="_blank" rel="noopener">JPOK</a> (dos fotos) y <a href="https://commons.wikimedia.org/wiki/File:Anillo_interior_del_Recinto_Ferial_de_Albacete._Feria_de_Albacete.jpg" target="_blank" rel="noopener">JPOK</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Chato_de_Vino_Feria_de_Albacete.jpg" target="_blank" rel="noopener">Angel Aroca Escamez</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Don_Quijote_y_Sancho_Panza_(Recinto_Ferial_de_Albacete).jpg" target="_blank" rel="noopener">Hetemacaba</a> (CC0).</p>
+<p class="guide__note">Datos de <a href="https://www.spain.info/es/agenda/feria-albacete/" target="_blank" rel="noopener">Turespaña</a> y Wikipedia, revisados el 29 de diciembre de 2026. Las fechas de 2027 son las habituales de la feria; el programa oficial no está publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Espect%C3%A1culo_de_luz_sobre_la_Puerta_de_Hierros_del_Recinto_Ferial_de_Albacete._Feria_de_Albacete_2014.jpg" target="_blank" rel="noopener">JPOK</a> (dos fotos) y <a href="https://commons.wikimedia.org/wiki/File:Anillo_interior_del_Recinto_Ferial_de_Albacete._Feria_de_Albacete.jpg" target="_blank" rel="noopener">JPOK</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Chato_de_Vino_Feria_de_Albacete.jpg" target="_blank" rel="noopener">Angel Aroca Escamez</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Don_Quijote_y_Sancho_Panza_(Recinto_Ferial_de_Albacete).jpg" target="_blank" rel="noopener">Hetemacaba</a> (CC0).</p>

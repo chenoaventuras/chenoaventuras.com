@@ -7,6 +7,7 @@ lugar: 'Escapadas de los puentes de 2027'
 lat: 40.4065
 lng: -1.4442
 excerpt: 'Calendario de puentes y festivos de 2027 según el BOE: los cuatro fines de semana de tres días y escapadas para cada puente del año.'
+updated: 2026-12-29
 cover: /assets/img/blog/albarracin-que-ver/portada.webp
 tags:
   - Actividades
@@ -74,7 +75,7 @@ El calendario laboral de **2027** ya está publicado en el BOE. Estas son las fe
 
 <p>📅 Del 4 al 9 de septiembre: <a href="/blog/moros-y-cristianos-villena-2027.html">Moros y Cristianos de Villena</a>.</p>
 
-<p>📅 Fin de semana cercano al 10 de julio: <a href="/blog/vaquilla-del-angel-teruel-2027.html">Vaquilla del Ángel (Teruel)</a>.</p>
+<p>📅 Del 10 al 12 de julio: <a href="/blog/vaquilla-del-angel-teruel-2027.html">Vaquilla del Ángel (Teruel)</a>.</p>
 
 <!--actividades-->
 

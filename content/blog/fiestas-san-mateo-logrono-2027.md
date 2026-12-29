@@ -20,6 +20,7 @@ eventoInfo:
   web: 'https://www.logrono.es/'
   precioMin: 0
 excerpt: 'Las fiestas de San Mateo de Logroño 2027 se celebrarían del 18 al 25 de septiembre: cohete, pisado de la uva, desfile de carrozas y quema de la cuba. Qué ver y cómo organizarlo.'
+updated: 2026-12-29
 cover: /assets/img/blog/fiestas-san-mateo-logrono-2027/portada.webp
 tags:
   - Actividades
@@ -38,9 +39,9 @@ actividades:
 faqTitulo: "Dudas sobre San Mateo de Logroño"
 faq:
   - q: "¿Cuándo son las fiestas de San Mateo 2027?"
-    a: "Según la regla recogida en Wikipedia, empiezan el sábado anterior al 21 de septiembre con el disparo del cohete y terminan el sábado posterior con la quema de la cuba. En 2027 serían del 18 al 25 de septiembre. El programa oficial aún no está publicado."
+    a: "Empiezan el sábado anterior al 21 de septiembre con el disparo del cohete y terminan el sábado posterior con la quema de la cuba. En 2027 serían del 18 al 25 de septiembre. El programa oficial aún no está publicado."
   - q: "¿Es de Interés Turístico?"
-    a: "Según Wikipedia, fue declarada Fiesta de Interés Turístico Nacional en 1980."
+    a: "Sí, es Fiesta de Interés Turístico Nacional."
   - q: "¿Qué es el pisado de la uva?"
     a: "Es la ofrenda del primer mosto a la Virgen de Valvanera, el 21 de septiembre. Niños de las comarcas riojanas llenan una cuba con uvas."
   - q: "¿Qué es el desfile de carrozas?"
@@ -50,7 +51,7 @@ faq:
   - q: "¿Hay que reservar alojamiento?"
     a: "Sí, durante las fiestas Logroño se llena. Reserva con tiempo o alójate en pueblos cercanos de La Rioja."
 ---
-Las <strong>fiestas de San Mateo</strong> son las fiestas de la <strong>vendimia</strong> de Logroño: una semana de cohete, mosto, gigantes y cabezudos, conciertos y fuegos artificiales, con el <strong>21 de septiembre</strong> como día señalado. Según Wikipedia, están declaradas de <strong>Interés Turístico Nacional</strong> desde 1980.
+Las <strong>fiestas de San Mateo</strong> son las fiestas de la <strong>vendimia</strong> de Logroño: una semana de cohete, mosto, gigantes y cabezudos, conciertos y fuegos artificiales, con el <strong>21 de septiembre</strong> como día señalado. Están declaradas de <strong>Interés Turístico Nacional</strong>.
 
 En <strong>2027</strong> el 21 de septiembre cae en <strong>martes</strong>, así que las fiestas serían del <strong>sábado 18 al sábado 25 de septiembre</strong>. Te lo cuento 👇
 
@@ -93,4 +94,4 @@ En <strong>2027</strong> el 21 de septiembre cae en <strong>martes</strong>, as�
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de Wikipedia (consultada el 27 de diciembre de 2026). Las fechas de 2027 son un cálculo a partir de la regla de la fiesta; el programa oficial no está publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:San_Mateo_Festival,_Logro%C3%B1o_(2024)_4.jpg" target="_blank" rel="noopener">Artistosteles</a> (CC BY 4.0) y <a href="https://commons.wikimedia.org/wiki/File:La_La_Love_You_en_las_fiestas_de_San_Mateo_en_Logro%C3%B1o_(2024)._21.jpg" target="_blank" rel="noopener">Artistosteles</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Datos de <a href="https://www.spain.info/es/agenda/fiestas-vendimia-riojana/" target="_blank" rel="noopener">Turespaña</a> y Wikipedia, revisados el 29 de diciembre de 2026. Las fechas de 2027 son un cálculo a partir de la regla de la fiesta; el programa oficial no está publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:San_Mateo_Festival,_Logro%C3%B1o_(2024)_4.jpg" target="_blank" rel="noopener">Artistosteles</a> (CC BY 4.0) y <a href="https://commons.wikimedia.org/wiki/File:La_La_Love_You_en_las_fiestas_de_San_Mateo_en_Logro%C3%B1o_(2024)._21.jpg" target="_blank" rel="noopener">Artistosteles</a> (CC BY-SA 4.0).</p>

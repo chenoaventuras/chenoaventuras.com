@@ -17,9 +17,10 @@ eventoInfo:
   cp: '47800'
   region: 'Castilla y León'
   organizador: 'Junta Local de Semana Santa de Medina de Rioseco'
-  web: 'https://es.wikipedia.org/wiki/Semana_Santa_en_Medina_de_Rioseco'
+  web: 'https://semanasantaenrioseco.com/'
   precioMin: 0
 excerpt: 'La Semana Santa de Medina de Rioseco 2027 va del 21 al 28 de marzo: Interés Turístico Internacional, Desfile de Gremios y los Pasos Grandes del Viernes Santo. Guía y tradiciones.'
+updated: 2026-12-29
 cover: /assets/img/blog/semana-santa-medina-de-rioseco-2027/portada.webp
 tags:
   - Actividades
@@ -38,15 +39,15 @@ faq:
   - q: "¿Cuándo es la Semana Santa de Medina de Rioseco 2027?"
     a: "Va del Domingo de Ramos, el 21 de marzo, al Domingo de Resurrección, el 28 de marzo de 2027. Los horarios de 2027 aún no están publicados."
   - q: "¿Es de Interés Turístico?"
-    a: "Sí. Según Wikipedia, es Fiesta de Interés Turístico Nacional desde 1985 e Internacional desde 2009."
+    a: "Sí. Es Fiesta de Interés Turístico Nacional desde 1985 e Internacional desde 2009."
   - q: "¿Qué son los Pasos Grandes?"
     a: "Son los pasos de mayor tamaño de la Procesión de la Soledad del Viernes Santo, como La Lanzada (unos 1.400 kg) y El Descendimiento (La Escalera)."
   - q: "¿Qué es el Desfile de Gremios?"
-    a: "Es un desfile de los gremios o cofradías, que Wikipedia sitúa los días de Jueves Santo, Viernes Santo y Domingo de Resurrección, desde la sede de la Junta hasta el Ayuntamiento."
+    a: "Es un desfile de los gremios o cofradías, que se hace antes de las procesiones de Jueves Santo, Viernes Santo y Domingo de Resurrección, desde la sede de la Junta hasta el Ayuntamiento."
   - q: "¿Cuántas cofradías hay?"
-    a: "Wikipedia habla de 16 y de 17 en distintos apartados, con más de 3.000 hermanos."
+    a: "Diecisiete hermandades. Nacieron de las tres grandes cofradías históricas: la Vera Cruz, la Quinta Angustia y Soledad, y la Pasión."
 ---
-La <strong>Semana Santa de Medina de Rioseco</strong> es una de las mayores de Castilla y León para un pueblo de su tamaño: procesiones ininterrumpidas desde el siglo XVI, <strong>pasos del siglo XVII</strong> y un <strong>Desfile de Gremios</strong> único. Según Wikipedia está declarada de <strong>Interés Turístico Internacional</strong> (Nacional desde 1985 e Internacional desde 2009).
+La <strong>Semana Santa de Medina de Rioseco</strong> es una de las mayores de Castilla y León para un pueblo de su tamaño: procesiones ininterrumpidas desde el siglo XVI, <strong>pasos del siglo XVII</strong> y un <strong>Desfile de Gremios</strong> único. Es de <strong>Interés Turístico Internacional</strong> desde 2009 y <strong>Bien de Interés Cultural</strong> inmaterial desde 2019.
 
 En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> y la Pascua el <strong>28 de marzo</strong>. Te cuento qué ver 👇
 
@@ -95,4 +96,4 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de Wikipedia (consultada el 27 de diciembre de 2026). Las fechas de 2027 son las del calendario litúrgico; los horarios no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Desfile_de_Gremios_por_la_calle_Mayor.jpg" target="_blank" rel="noopener">JesusBall</a> y <a href="https://commons.wikimedia.org/wiki/File:El_Descendimiento_(Medina_de_Rioseco).png" target="_blank" rel="noopener">JesusBall</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Dolorosa_de_Medina_de_Rioseco.jpg" target="_blank" rel="noopener">Medinaderioseco</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Crucifixi%C3%B3n_del_Se%C3%B1or.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Medina_de_Rioseco_-_Iglesia_de_Santa_Cruz-Museo_de_Semana_Santa_05.JPG" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>
+<p class="guide__note">Datos de la <a href="https://semanasantaenrioseco.com/" target="_blank" rel="noopener">Junta de Semana Santa de Medina de Rioseco</a>, Turismo de Castilla y León y Wikipedia, revisados el 29 de diciembre de 2026. Las fechas de 2027 son las del calendario litúrgico; los horarios no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Desfile_de_Gremios_por_la_calle_Mayor.jpg" target="_blank" rel="noopener">JesusBall</a> y <a href="https://commons.wikimedia.org/wiki/File:El_Descendimiento_(Medina_de_Rioseco).png" target="_blank" rel="noopener">JesusBall</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Dolorosa_de_Medina_de_Rioseco.jpg" target="_blank" rel="noopener">Medinaderioseco</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Crucifixi%C3%B3n_del_Se%C3%B1or.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0) y <a href="https://commons.wikimedia.org/wiki/File:Medina_de_Rioseco_-_Iglesia_de_Santa_Cruz-Museo_de_Semana_Santa_05.JPG" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>

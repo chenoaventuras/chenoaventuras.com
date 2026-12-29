@@ -20,6 +20,7 @@ eventoInfo:
   web: 'https://www.turismodesegovia.com/es/turismo-religioso/fiestas-y-tradiciones'
   precioMin: 0
 excerpt: 'La Semana Santa de Segovia 2027 va del 21 al 28 de marzo: la Procesión de los Pasos del Viernes Santo, el Santo Entierro con antorchas y procesiones junto al Acueducto. Fechas y consejos.'
+updated: 2026-12-29
 cover: /assets/img/blog/semana-santa-segovia-2027/portada.webp
 tags:
   - Actividades
@@ -42,7 +43,7 @@ faq:
   - q: "¿A qué hora es la Procesión de los Pasos?"
     a: "Según la oficina de turismo de Segovia, el Viernes Santo a las nueve de la noche, con estricta puntualidad, desde la Catedral. Confirma la hora para 2027."
   - q: "¿Es de Interés Turístico?"
-    a: "Sí. La oficina de turismo de Segovia la presenta como Fiesta de Interés Turístico Nacional; Wikipedia indica que fue declarada en 2017."
+    a: "Sí. La oficina de turismo de Segovia la presenta como Fiesta de Interés Turístico Nacional. Lo es desde 2017."
   - q: "¿Cómo es el Santo Entierro?"
     a: "El Viernes Santo por la noche, tras la Procesión de los Pasos, sale con antorchas y velas, acompañado por caballeros de la Orden de Malta, desde Zamarramala hasta la iglesia de la Vera Cruz."
   - q: "¿Hay música en las procesiones?"
@@ -72,7 +73,7 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-segovia-2027/portada.webp" alt="Procesión de nazarenos junto al Acueducto de Segovia de noche" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Procesiones junto al Acueducto</h3><p>Algunas procesiones pasan cerca del Acueducto, iluminado de noche: una de las imágenes más fotografiadas de la Semana Santa segoviana.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-segovia-2027/santoentierro.webp" alt="Urna con el Cristo yacente del Santo Entierro de Segovia con velas y flores" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El Santo Entierro</h3><p>El Viernes Santo por la noche sale solo con antorchas y velas, con caballeros de la Orden de Malta y el canto «Canto Eterno al Padre».</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-segovia-2027/catedral.webp" alt="Procesión por una calle de Segovia con la Catedral al fondo" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Procesión de los Pasos</h3><p>Sale de la Catedral el Viernes Santo. Cada cofradía desfila en el orden de los textos evangélicos, y el Cristo Yacente de Gregorio Fernández (siglo XVII) forma parte del cortejo.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-segovia-2027/ninos.webp" alt="Niños nazarenos con túnica morada en una procesión de Segovia" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Las cofradías</h3><p>Wikipedia cuenta 12 cofradías y 29 pasos. Cada una va con su banda de cornetas y tambores o dulzainas castellanas.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-segovia-2027/ninos.webp" alt="Niños nazarenos con túnica morada en una procesión de Segovia" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Las cofradías</h3><p>Son 12 cofradías y 29 pasos. Cada una va con su banda de cornetas y tambores o dulzainas castellanas.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/semana-santa-segovia-2027/noche.webp" alt="Procesión nocturna por una calle iluminada de Segovia" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Las calles de noche</h3><p>Las procesiones de noche, con faroles y el casco antiguo iluminado, son lo más atmosférico.</p></div></li>
 </ol>
 

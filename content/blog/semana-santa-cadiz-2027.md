@@ -20,6 +20,7 @@ eventoInfo:
   web: 'https://turismo.cadiz.es/cultura/semana-santa'
   precioMin: 0
 excerpt: 'La Semana Santa de Cádiz 2027 va del 21 al 28 de marzo: 30 hermandades, pasos a hombro por calles estrechas y la Carrera Oficial por la Catedral. Qué sale cada día y consejos.'
+updated: 2026-12-29
 cover: /assets/img/blog/semana-santa-cadiz-2027/portada.webp
 tags:
   - Actividades
@@ -40,9 +41,9 @@ faq:
   - q: "¿Cuándo es la Semana Santa de Cádiz 2027?"
     a: "Va del Domingo de Ramos, el 21 de marzo, al Domingo de Resurrección, el 28 de marzo de 2027. Los horarios de cada hermandad los publica la Unión de Hermandades cerca de la fecha."
   - q: "¿Cuántas hermandades procesionan?"
-    a: "Según Wikipedia, 30 hermandades hacen estación de penitencia oficial en Cádiz."
+    a: "Unas 30 hermandades, con 52 pasos y más de 10.000 personas, según Turespaña."
   - q: "¿Es de Interés Turístico?"
-    a: "Wikipedia indica que fue declarada de Interés Turístico Nacional en 2022."
+    a: "Sí, es Fiesta de Interés Turístico Nacional desde junio de 2022."
   - q: "¿Cómo se llevan los pasos en Cádiz?"
     a: "A hombro, con un ritmo más pausado que en otras localidades andaluzas. Los manigueteros, entre 4 y 8, marcan el compás con una horquilla."
   - q: "¿Qué es el silencio de la Buena Muerte?"
@@ -79,7 +80,7 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Carrera Oficial</span><h2>Por dónde pasan las hermandades</h2></div>
-<p>Según Wikipedia, el recorrido actual de la Carrera Oficial (modificado en 2018, cuando antes terminaba en la calle Ancha) pasa por la <strong>calle Nueva</strong>, la <strong>plaza de San Juan de Dios</strong>, la <strong>plaza de la Catedral</strong>, el túnel de Santiago de la calle Compañía y la <strong>plaza del Palillero</strong>. Puede haber cambios en 2027, así que confírmalo con el programa oficial.</p>
+<p>El recorrido actual de la Carrera Oficial (modificado en 2018, cuando antes terminaba en la calle Ancha) pasa por la <strong>calle Nueva</strong>, la <strong>plaza de San Juan de Dios</strong>, la <strong>plaza de la Catedral</strong>, el túnel de Santiago de la calle Compañía y la <strong>plaza del Palillero</strong>. Puede haber cambios en 2027, así que confírmalo con el programa oficial.</p>
 
 <p>🍷 Si te quedas varios días, mira <a href="/blog/jerez-de-la-frontera-que-ver.html">qué ver en Jerez de la Frontera</a>: Alcázar, catedral y bodegas.</p>
 
@@ -99,4 +100,4 @@ En <strong>2027</strong> el Domingo de Ramos es el <strong>21 de marzo</strong> 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos de la web de turismo del Ayuntamiento de Cádiz y de Wikipedia (consultadas el 27 de diciembre de 2026). Las fechas de 2027 son las del calendario litúrgico; los horarios aún no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Misterio_del_Sant%C3%ADsimo_Cristo_de_las_Aguas_procesion_magna_10.jpg" target="_blank" rel="noopener">Cofradía de Cádiz</a>, <a href="https://commons.wikimedia.org/wiki/File:Palio_de_la_Virgen_de_la_Trinidad_de_C%C3%A1diz.jpg" target="_blank" rel="noopener">Medinaceli Trinidad Cádiz</a>, <a href="https://commons.wikimedia.org/wiki/File:Paso_del_Cristo_de_Medinaceli_de_C%C3%A1diz.jpg" target="_blank" rel="noopener">Medinaceli Trinidad Cádiz</a> y <a href="https://commons.wikimedia.org/wiki/File:Borriquita_cadiz.jpg" target="_blank" rel="noopener">J.m.2709</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Nazarenowikijuevesanto.jpg" target="_blank" rel="noopener">Nazareno de Santa María</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Datos de la web de turismo del Ayuntamiento de Cádiz, <a href="https://www.spain.info/es/agenda/semana-santa-cadiz/" target="_blank" rel="noopener">Turespaña</a> y Wikipedia, revisados el 29 de diciembre de 2026. Las fechas de 2027 son las del calendario litúrgico; los horarios aún no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Misterio_del_Sant%C3%ADsimo_Cristo_de_las_Aguas_procesion_magna_10.jpg" target="_blank" rel="noopener">Cofradía de Cádiz</a>, <a href="https://commons.wikimedia.org/wiki/File:Palio_de_la_Virgen_de_la_Trinidad_de_C%C3%A1diz.jpg" target="_blank" rel="noopener">Medinaceli Trinidad Cádiz</a>, <a href="https://commons.wikimedia.org/wiki/File:Paso_del_Cristo_de_Medinaceli_de_C%C3%A1diz.jpg" target="_blank" rel="noopener">Medinaceli Trinidad Cádiz</a> y <a href="https://commons.wikimedia.org/wiki/File:Borriquita_cadiz.jpg" target="_blank" rel="noopener">J.m.2709</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Nazarenowikijuevesanto.jpg" target="_blank" rel="noopener">Nazareno de Santa María</a> (CC BY-SA 3.0).</p>
