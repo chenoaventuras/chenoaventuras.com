@@ -86,6 +86,8 @@ Muy cerca tienes [Masca](/blog/masca-que-ver.html), y para el resto de la isla, 
 
 <!--faq-->
 
+<p>🌊 ¿Duermes en el norte? Aquí va <a href="/blog/puerto-de-la-cruz-que-ver.html">qué ver en Puerto de la Cruz</a>, a media hora.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: el Ayuntamiento de Garachico y Turismo de Tenerife. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Vista_de_Garachico_y_su_roque,_Tenerife,_Espa%C3%B1a,_2022-01-07,_DD_51.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Garachico_-_Calet%C3%B3n.jpg" target="_blank" rel="noopener">Xavigivax</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Garachico_vista_parcial.jpg" target="_blank" rel="noopener">Txo</a> (CC BY-SA 4.0).</p>

@@ -2,7 +2,7 @@
 title: 'Castillo de Colomares: el castillo «loco» dedicado a Colón'
 seoTitle: 'Castillo de Colomares: entradas, horario y cómo llegar'
 date: 2026-10-10T11:10:00.000Z
-updated: 2026-12-28
+updated: 2026-12-29
 lugar: 'Castillo de Colomares'
 lat: 36.5932
 lng: -4.5507
@@ -100,6 +100,8 @@ Te cuento su historia y cómo visitarlo 👇
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>, <a href="/blog/caminito-del-rey.html">Caminito del Rey</a> y <a href="/blog/alcazaba-de-malaga.html">Alcazaba de Málaga</a>.</p>
 
 <!--faq-->
+
+<p>🏘️ Combínalo con <a href="/blog/mijas-que-ver.html">Mijas Pueblo</a>: ermita en la roca y calles blancas, a unos 20 minutos.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

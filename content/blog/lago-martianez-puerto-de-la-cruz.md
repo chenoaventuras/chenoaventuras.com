@@ -1,7 +1,7 @@
 ---
 title: 'Lago Martiánez: las piscinas de César Manrique frente al Atlántico'
 date: 2025-02-23T19:49:25.000Z
-updated: 2026-12-15
+updated: 2026-12-29
 destino: tenerife
 lugar: 'Lago Martiánez'
 seoTitle: 'Lago Martiánez: piscinas de César Manrique en Tenerife'
@@ -130,6 +130,8 @@ El complejo está en la avenida de Colón, en el paseo marítimo de **Puerto de 
 <p>👉 Un poco más al oeste está el <a href="/blog/drago-milenario-icod.html">Drago Milenario de Icod</a>.</p>
 
 <p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Puerto de la Cruz va del 20 de enero al 14 de febrero, con el divertido Ponte Tacón el viernes 12. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+
+<p>🌴 El Lago está a un paso de la plaza del Charco y del muelle. Aquí tienes <a href="/blog/puerto-de-la-cruz-que-ver.html">qué ver en Puerto de la Cruz</a> en un día.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a>, <a href="/blog/masca-que-ver.html">Masca y su barranco</a>, <a href="/blog/garachico-que-ver.html">qué ver en Garachico</a> y <a href="/blog/la-orotava-que-ver.html">qué ver en La Orotava</a>.</p>
 

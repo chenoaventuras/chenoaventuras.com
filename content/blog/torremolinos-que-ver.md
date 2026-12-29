@@ -104,6 +104,8 @@ Aquí tienes qué ver, cuándo abre cada cosa y a dónde escaparte sin coche �
 
 Para seguir cerca: [Málaga](/blog/malaga-que-ver.html), [Marbella](/blog/marbella-que-ver.html), la [cueva de Nerja](/blog/cueva-de-nerja.html), [Frigiliana](/blog/frigiliana-que-ver.html) y [Ronda](/blog/ronda-que-ver.html).
 
+<p>🏘️ Para una mañana de pueblo blanco, sube a <a href="/blog/mijas-que-ver.html">Mijas Pueblo</a>.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>.</p>
 
 <!--faq-->

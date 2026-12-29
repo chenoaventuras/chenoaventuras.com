@@ -117,6 +117,8 @@ Te cuento qué ver, cuándo entrar gratis en la Alcazaba, cómo subir a las cubi
 
 <p>Si vas en agosto, mira la <a href="/blog/feria-de-malaga-2027.html">Feria de Málaga 2027</a>.</p>
 
+<p>🚗 Para salir de la ciudad: <a href="/blog/mijas-que-ver.html">Mijas Pueblo</a> por la mañana o <a href="/blog/estepona-que-ver.html">Estepona</a> un día entero.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-picasso-malaga.html">Museo Picasso Málaga</a>, <a href="/blog/castillo-de-gibralfaro-malaga.html">castillo de Gibralfaro</a> y <a href="/blog/puente-nuevo-ronda.html">Puente Nuevo de Ronda</a>.</p>
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-andalucia-2027.html">carnavales de Andalucía</a> en 2027.</p>

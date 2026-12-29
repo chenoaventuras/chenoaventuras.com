@@ -50,7 +50,7 @@ actividades:
     u: "https://www.civitatis.com/es/las-canadas-del-teide/senderismo-nocturno-teide/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 Con sus **3.715 metros**, el **Teide** es el pico más alto de España y uno de los volcanes más impresionantes del mundo. Subir hasta arriba, con el olor a azufre de las fumarolas y un mar de nubes bajo tus pies, es una de esas experiencias que hay que vivir al menos una vez.
 
@@ -117,6 +117,8 @@ Pero llegar al cráter no es tan simple como coger el teleférico: hace falta un
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva con semanas de antelación</b>: tanto el permiso al pico como el teleférico se agotan.</li><li><b>Sube sin prisas</b>: a más de 3.500 metros falta el aire: camina despacio y bebe agua.</li><li><b>Abrigo aunque sea verano</b>: arriba puede hacer frío y viento, y en invierno hay nieve.</li><li><b>Para en los Roques de García</b>: el mirador más famoso del parque, con el Teide detrás.</li><li><b>Si tienes problemas de corazón o respiratorios</b>: consulta antes: la altura no perdona.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/tenerife-que-ver.html">qué ver en Tenerife</a>, <a href="/blog/piramides-de-guimar.html">Pirámides de Güímar</a> y <a href="/blog/lago-martianez-puerto-de-la-cruz.html">Lago Martiánez</a>.</p>
+
+<p>🐋 Y para otro día, el mar: <a href="/blog/ver-ballenas-en-tenerife.html">dónde ver ballenas en Tenerife</a> y cuánto cuesta.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a>, <a href="/blog/siam-park-tenerife.html">Siam Park</a>, <a href="/blog/anaga-tenerife.html">el bosque de Anaga</a> y <a href="/blog/la-orotava-que-ver.html">qué ver en La Orotava</a>.</p>
 

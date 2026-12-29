@@ -53,7 +53,7 @@ comer:
     o: 1376
     d: "C. Adelantado, 16 (La Laguna)"
 comerFecha: "diciembre de 2026"
-updated: 2026-12-15
+updated: 2026-12-29
 relacionados:
   - navidad-en-santa-cruz-de-tenerife
   - la-gomera-que-ver
@@ -98,7 +98,7 @@ El **norte** es verde y fresco; el **sur**, seco y soleado. Te dejo mis impresci
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tenerife-que-ver/roque-garachico.webp" alt="Roque de Garachico frente a la costa" loading="lazy" decoding="async" /><span class="gcard__n">13</span></div><div class="gcard__body"><h3>Garachico</h3><p>El antiguo gran puerto de la isla, arrasado por una erupción en 1706. Hoy tiene piscinas naturales de lava y un casco precioso. <a href="/blog/garachico-que-ver.html">Ver la guía</a>.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/drago-milenario-icod/drago.webp" alt="Drago Milenario de Icod" loading="lazy" decoding="async" /><span class="gcard__n">14</span></div><div class="gcard__body"><h3>El Drago Milenario</h3><p>El drago más famoso de Canarias, en Icod de los Vinos. <a href="/blog/drago-milenario-icod.html">Su historia</a>.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tenerife-que-ver/orotava.webp" alt="Casa de los Balcones de La Orotava" loading="lazy" decoding="async" /><span class="gcard__n">15</span></div><div class="gcard__body"><h3>La Orotava</h3><p>Un casco histórico de casonas señoriales con balcones de madera tallada, como la famosa Casa de los Balcones. <a href="/blog/la-orotava-que-ver.html">Ver la guía</a>.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/instagram/17940651440967325.webp" alt="Lago Martiánez en Puerto de la Cruz" loading="lazy" decoding="async" /><span class="gcard__n">16</span></div><div class="gcard__body"><h3>Puerto de la Cruz y Lago Martiánez</h3><p>Las piscinas de agua de mar diseñadas por César Manrique. <a href="/blog/lago-martianez-puerto-de-la-cruz.html">Horarios y precios</a>.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/instagram/17940651440967325.webp" alt="Lago Martiánez en Puerto de la Cruz" loading="lazy" decoding="async" /><span class="gcard__n">16</span></div><div class="gcard__body"><h3>Puerto de la Cruz y Lago Martiánez</h3><p>Las piscinas de agua de mar diseñadas por César Manrique. <a href="/blog/lago-martianez-puerto-de-la-cruz.html">Horarios y precios</a> y <a href="/blog/puerto-de-la-cruz-que-ver.html">qué ver en el pueblo</a>.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/instagram/18075135229685841.webp" alt="Mirador de Chipeque" loading="lazy" decoding="async" /><span class="gcard__n">17</span></div><div class="gcard__body"><h3>El Mirador de Chipeque</h3><p>Vistas al Teide sobre el mar de nubes y uno de los mejores cielos estrellados. <a href="/blog/mirador-de-chipeque-tenerife.html">Cuándo ir</a>.</p></div></li>
 </ol>
 
@@ -110,6 +110,8 @@ El **norte** es verde y fresco; el **sur**, seco y soleado. Te dejo mis impresci
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Tenerife en 4 días</h2><ul><li><b>Día 1 · Teide</b>: Teleférico o ruta por la mañana, Roques de García y atardecer en el Mirador de Chipeque.</li><li><b>Día 2 · Noreste</b>: La Laguna, Anaga y atardecer sobre Benijo, desde la carretera.</li><li><b>Día 3 · Norte y oeste</b>: La Orotava, Puerto de la Cruz, el Drago de Icod, Garachico y Masca.</li><li><b>Día 4 · Sur</b>: Los Gigantes en barco y tarde en Siam Park (o el Barranco del Infierno con reserva), y Candelaria y Güímar de vuelta.</li></ul></div>
 
+
+<p>🐋 <strong>¿Te apetece ver ballenas?</strong> En el sur viven calderones todo el año. Mira <a href="/blog/ver-ballenas-en-tenerife.html">qué barco elegir en Tenerife</a>, desde 27 €.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a>, <a href="/blog/siam-park-tenerife.html">Siam Park</a> y <a href="/blog/palmetum-santa-cruz-de-tenerife.html">el Palmetum, un jardín sobre un vertedero</a>.</p>
 

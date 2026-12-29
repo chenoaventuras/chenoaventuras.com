@@ -3,7 +3,7 @@ title: 'Carnaval de Tenerife 2027: fechas, «Roma Eterna» y qué días ir'
 seoTitle: 'Carnaval de Tenerife 2027: programa con horas y Quevedo'
 seoDescription: 'Carnaval de Santa Cruz de Tenerife 2027 («Roma Eterna»): Gala de la Reina el 17 de febrero a las 21:30, cabalgata el 19, Quevedo gratis el 22 y Coso el 23.'
 date: 2026-12-07T18:00:00.000Z
-updated: 2026-12-28
+updated: 2026-12-29
 lugar: 'Carnaval de Santa Cruz de Tenerife'
 provincia: 'Santa Cruz de Tenerife'
 lat: 28.4682
@@ -119,6 +119,8 @@ En **2027** la alegoría es **«Roma Eterna: el Imperio del Carnaval»**, y hay 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva ya el alojamiento</b>: en 2027 coincide con el final de febrero y la ciudad se llena.</li><li><b>Lleva disfraz</b>: aquí va disfrazado casi todo el mundo, también los turistas. Este año, de romano aciertas seguro.</li><li><b>Haz un plan de día</b>: entre noche y noche, sube al <a href="/blog/teide.html">Teide</a> o baja a la playa de Las Teresitas, a 10 minutos.</li><li><b>Cuidado con el sol</b>: los carnavales de día son al aire libre y en febrero el sol de Canarias pega.</li></ul></div>
 
 <p>Si quieres comparar con otros carnavales, mira mi guía del <a href="/blog/carnaval-de-cadiz.html">Carnaval de Cádiz 2027</a> o la de <a href="/blog/carnavales-espana-2027.html">los mejores carnavales de España en 2027</a>. Y si vas unos días más, aquí tienes <a href="/blog/tenerife-que-ver.html">qué ver en Tenerife</a>.</p>
+
+<p>🌴 ¿Te quedas unos días? En el norte, <a href="/blog/puerto-de-la-cruz-que-ver.html">Puerto de la Cruz</a>; en el sur, <a href="/blog/ver-ballenas-en-tenerife.html">los barcos para ver ballenas</a>.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a>, <a href="/blog/san-cristobal-de-la-laguna-que-ver.html">qué ver en La Laguna</a>, <a href="/blog/anaga-tenerife.html">el bosque de Anaga</a> y <a href="/blog/palmetum-santa-cruz-de-tenerife.html">el Palmetum, un jardín sobre un vertedero</a>.</p>
 

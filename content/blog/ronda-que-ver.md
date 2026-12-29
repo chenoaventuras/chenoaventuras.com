@@ -100,6 +100,8 @@ Te cuento qué ver, cómo hacer la mejor foto del Puente Nuevo (desde abajo) y a
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Baja al fondo del Tajo</b>: la vista del puente desde abajo es la que buscan todos los fotógrafos.</li><li><b>Ve temprano o quédate a dormir</b>: a media mañana llegan las excursiones de la costa.</li><li><b>La Mina de la Casa del Rey Moro</b>: una escalera excavada en la roca que baja hasta el río: lleva calzado cómodo.</li><li><b>Combínala con Setenil</b>: el pueblo bajo la roca está a solo 20 minutos.</li></ul></div>
 
+<p>🌊 ¿Bajas a la costa? La carretera de Ronda sale cerca de <a href="/blog/estepona-que-ver.html">Estepona</a>, con sus murales y su Orquidario.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/puente-nuevo-ronda.html">Puente Nuevo de Ronda</a>.</p>
 
 <p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>

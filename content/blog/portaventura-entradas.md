@@ -81,6 +81,8 @@ Fechas de 2027, entradas, alturas y cómo organizar el día 👇
 
 Cerca tienes [Tarragona](/blog/tarragona-que-ver.html) y su anfiteatro junto al mar, el [monasterio de Poblet](/blog/poblet-que-ver.html) y el [Delta del Ebro](/blog/delta-del-ebro-que-ver.html).
 
+<p>🏖️ ¿Te alojas al lado? Antes o después del parque, aquí tienes <a href="/blog/salou-que-ver.html">qué ver en Salou</a>: calas, faro y camino de ronda.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a> y <a href="/blog/catedral-de-tarragona.html">la catedral de Tarragona</a>.</p>
 
 <!--faq-->

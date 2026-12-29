@@ -96,6 +96,8 @@ En sus paredes, unos azulejos cuentan la batalla en la que los moriscos se hicie
 
 <p>🦇 <strong>A 15 minutos:</strong> la <a href="/blog/cueva-de-nerja.html">Cueva de Nerja</a>, con horario y precios.</p>
 
+<p>🏘️ ¿Te gustan los pueblos blancos con vistas al mar? Mira <a href="/blog/mijas-que-ver.html">qué ver en Mijas</a>.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/salobrena-que-ver.html">qué ver en Salobreña</a> y <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>.</p>
 
 <!--faq-->

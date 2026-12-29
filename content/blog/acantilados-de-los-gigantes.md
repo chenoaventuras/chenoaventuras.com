@@ -89,6 +89,8 @@ Los **acantilados de Los Gigantes** se ven gratis desde tierra. Pero donde impre
 
 <!--faq-->
 
+<p>🐋 También salen barcos de Costa Adeje y Los Cristianos. Los comparo, con precios, en <a href="/blog/ver-ballenas-en-tenerife.html">ver ballenas en Tenerife</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: Turismo de Tenerife y la normativa canaria de observación de cetáceos. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Los_Gigantes,_Tenerife,_Espa%C3%B1a,_2012-12-16,_DD_05.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Santiago_del_Teide_(Tenerife,_Spain),_Los_Gigantes_--_2026_--_5555.jpg" target="_blank" rel="noopener">Dietmar Rabich</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Los_Gigantes,_Tenerife,_Espa%C3%B1a,_2012-12-16,_DD_07.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0).</p>

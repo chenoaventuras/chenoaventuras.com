@@ -20,7 +20,7 @@ actividades:
   - t: "Free tour por Reus"
     u: "https://www.civitatis.com/es/reus/free-tour-reus/"
 actividadesTitulo: 'Actividades en Tarragona'
-updated: 2026-11-23
+updated: 2026-12-29
 faq:
   - q: "¿Por qué se dice que Sant Jordi mató al dragón en Montblanc?"
     a: "Porque el folclorista Joan Amades situó la leyenda delante de sus murallas, y uno de sus portales se llama Portal de Sant Jordi."
@@ -96,6 +96,8 @@ Una muralla medieval casi intacta, torres, portales y un casco antiguo que parec
 <div class="guide__howto"><p>Desde <strong>Tarragona</strong>, por la A-27 en unos 40 minutos. Desde <strong>Barcelona</strong>, por la AP-2 en algo más de una hora. También hay tren.</p><p>Aparca fuera de las murallas: el casco antiguo es pequeño y se recorre a pie.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Portal%20de%20Sant%20Jordi%2C%20Montblanc" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ven a la Semana Medieval</b>: en abril, en torno a Sant Jordi: mercado, torneos y la leyenda representada sobre la muralla.</li><li><b>Sube al mirador de Santa Maria</b>: tendrás toda la muralla y la Conca de Barberà a tus pies.</li><li><b>Combínalo con Poblet</b>: está a 10 minutos y es imprescindible.</li><li><b>Prueba los vinos de la zona</b>: la Conca de Barberà tiene su propia denominación de origen.</li></ul></div>
+
+<p>🏖️ Si duermes en la costa, mira <a href="/blog/salou-que-ver.html">qué ver en Salou</a> además de PortAventura.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>.</p>
 

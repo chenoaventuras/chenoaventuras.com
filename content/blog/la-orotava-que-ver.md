@@ -80,6 +80,8 @@ Sigue por el norte con [Garachico](/blog/garachico-que-ver.html) y [La Laguna](/
 
 <!--faq-->
 
+<p>🌊 A 10 minutos en coche tienes el mar: esto es lo que hay que <a href="/blog/puerto-de-la-cruz-que-ver.html">ver en Puerto de la Cruz</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: el Ayuntamiento de La Orotava y Turismo de Tenerife. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Casa_de_los_Balcones_(La_Orotava)_(Tenerife)_02.jpg" target="_blank" rel="noopener">Axel Cotón Gutiérrez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Vistas_de_La_Orotava,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_01.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:At_La_Orotava,_Tenerife_2019_142.jpg" target="_blank" rel="noopener">Photograph by Mike Peel (www.mikepeel.net).</a> (CC BY-SA 4.0).</p>

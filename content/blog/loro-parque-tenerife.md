@@ -76,6 +76,8 @@ Entradas, horario y cómo organizar el día 👇
 
 Más ideas en [qué ver en Tenerife](/blog/tenerife-que-ver.html), en la subida al [Teide](/blog/teide.html) y en la guía de [Siam Park](/blog/siam-park-tenerife.html).
 
+<p>🌴 ¿Te sobra la tarde? Mira <a href="/blog/puerto-de-la-cruz-que-ver.html">qué ver en Puerto de la Cruz</a>, a un paseo del parque.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/garachico-que-ver.html">qué ver en Garachico</a>, <a href="/blog/la-orotava-que-ver.html">qué ver en La Orotava</a> y <a href="/blog/palmetum-santa-cruz-de-tenerife.html">el Palmetum, un jardín sobre un vertedero</a>.</p>
 
 <!--faq-->
