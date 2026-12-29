@@ -76,6 +76,8 @@ El **14 de febrero de 2027 cae en domingo**, así que muchas parejas lo celebrar
 
 <p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
 
+<p>🌸 Otro plan bonito y gratis: los <a href="/blog/almendros-en-flor-2027.html">almendros de la Quinta de los Molinos</a>, que suelen empezar a florecer entre mediados y finales de febrero.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

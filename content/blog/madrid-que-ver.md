@@ -103,6 +103,8 @@ Un **palacio real**, un **templo egipcio** de más de dos mil años, la mayor co
 
 <p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
 
+<p>🌸 ¿Vienes entre finales de febrero y mediados de marzo? La <a href="/blog/almendros-en-flor-2027.html">Quinta de los Molinos</a> se llena de almendros en flor. Es gratis.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

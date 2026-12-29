@@ -108,6 +108,8 @@ Desde 2025 subir tiene sus normas: hay **reserva obligatoria** en horario de dí
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/gran-canaria-que-ver.html">qué ver en Gran Canaria</a>, <a href="/blog/puerto-de-mogan.html">Puerto de Mogán</a> y <a href="/blog/faro-de-sardina.html">Faro de Sardina</a>.</p>
 
+<p>🌸 Si vas a finales de enero o en febrero, verás los <a href="/blog/almendros-en-flor-2027.html">almendros en flor de Tejeda</a>. Su fiesta de 2027 es del 5 al 7 de febrero.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/piscinas-naturales-agaete.html">Piscinas naturales de Agaete (Las Salinas)</a>.</div>

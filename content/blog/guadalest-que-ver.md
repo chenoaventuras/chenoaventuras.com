@@ -152,6 +152,8 @@ El acceso al pueblo es gratuito (solo pagas si entras al castillo o a algún mus
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/benidorm-fest-2027.html">Benidorm Fest 2027</a> y <a href="/blog/terra-mitica-benidorm.html">Terra Mítica</a>.</p>
 
+<p>🌸 En febrero y primeros de marzo el valle se llena de <a href="/blog/almendros-en-flor-2027.html">almendros en flor</a>.</p>
+
 <!--faq-->
 
 <p class="guide__note">Horarios de <a href="https://www.guadalest.es/turismo/museos/" target="_blank" rel="noopener">museos</a> y cómo llegar, del Ayuntamiento de El Castell de Guadalest; autobús, de <a href="https://alicante.avanzagrupo.com/es/lineas-y-horarios/todas-las-lineas/016-cala-finestrat-bali-perez-devesa-jaime-i-a-puchades-bnd-centro-mediterraneo-rincon-loix-s-ochoa-la-nucia-polop-guadalest" target="_blank" rel="noopener">Avanza-Llorente Bus</a> y de la oficina de turismo de Benidorm. Consultado en diciembre de 2026: confírmalos antes de ir, sobre todo en festivos.</p>
