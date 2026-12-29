@@ -1,11 +1,13 @@
 ---
 title: 'San Juan de la Peña: el monasterio bajo la roca y el Grial'
-seoTitle: 'San Juan de la Peña: monasterio, leyenda del Grial y visita'
+seoTitle: 'San Juan de la Peña: abierto, horario y entradas 2027'
+seoDescription: 'San Juan de la Peña ha reabierto tras el incendio: entrada de 12 €, horario de invierno y de Navidad, qué ver en los dos monasterios y cómo llegar desde Jaca.'
 date: 2026-10-11T08:00:00.000Z
+updated: 2026-12-29
 lugar: 'San Juan de la Peña'
 lat: 42.5078
 lng: -0.6732
-excerpt: 'San Juan de la Peña (Huesca): el monasterio construido bajo una roca, la leyenda del Santo Grial y del ciervo de Voto, el panteón de los reyes de Aragón y cómo está tras el incendio de 2026.'
+excerpt: 'San Juan de la Peña (Huesca): el monasterio construido bajo una roca, la leyenda del Santo Grial y del ciervo de Voto, el panteón de los reyes de Aragón horario, entradas y cómo llegar.'
 cover: /assets/img/blog/san-juan-de-la-pena/portada.webp
 tags:
   - Spots
@@ -19,13 +21,17 @@ actividades:
 actividadesTitulo: 'Planes cerca: Jaca'
 faq:
   - q: "¿Está abierto San Juan de la Peña?"
-    a: "Tras el incendio de Las Peñas de Riglos de agosto de 2026, el conjunto y la carretera de acceso se cerraron hasta nuevo aviso. Comprueba si ha reabierto en la web de Turismo de Aragón antes de ir."
+    a: "Sí. Reabrió el 31 de octubre de 2026, tras casi tres meses cerrado por el incendio de Las Peñas de Riglos. Se visitan los dos monasterios y Santa María de Santa Cruz de la Serós."
+  - q: "¿Cuánto cuesta la entrada a San Juan de la Peña?"
+    a: "12 € la general y 7,50 € la reducida (de 6 a 14 años, mayores de 65, Carné Joven, peregrinos…). Gratis hasta los 5 años. Una sola entrada vale para el Monasterio Viejo, el Nuevo y la iglesia de Santa María."
+  - q: "¿Qué horario tiene San Juan de la Peña?"
+    a: "Hasta el 28 de febrero, de 10:00 a 14:00, y los sábados hasta las 17:00. En Navidad abre de 10:00 a 17:00 del 26 al 30 de diciembre y del 2 al 5 de enero; el 31 de diciembre y el 6 de enero, hasta las 14:00; el 1 de enero cierra. En primavera y verano también abre por la tarde."
   - q: "¿Está el Santo Grial en San Juan de la Peña?"
     a: "No. Según la tradición se guardó allí durante la Edad Media, pero desde el siglo XV está en la catedral de Valencia. En el monasterio hay una réplica."
   - q: "¿Qué diferencia hay entre el Monasterio Viejo y el Nuevo?"
     a: "El Viejo es el románico construido bajo la roca. El Nuevo es barroco, del siglo XVII, y está en la pradera de arriba, a 1,5 km."
   - q: "¿Qué reyes están enterrados en San Juan de la Peña?"
-    a: "En su Panteón Real reposaban los primeros reyes de Aragón, como Ramiro I, Sancho Ramírez y Pedro I. En agosto de 2026 los restos se trasladaron al Museo de Huesca como precaución por el incendio."
+    a: "En su Panteón Real reposaban los primeros reyes de Aragón, como Ramiro I, Sancho Ramírez y Pedro I. Los restos se sacaron en agosto de 2026 por el incendio y volvieron al monasterio a finales de octubre."
 comer:
   - n: "Espantabrujas Restaurante"
     r: 4.5
@@ -42,9 +48,9 @@ Imagina un monasterio románico metido debajo de una roca gigante, como si la mo
 
 Pocos sitios de España juntan tanta leyenda en tan poco espacio 👇
 
-<div class="guide__legend"><h3>⚠️ Antes de ir</h3><p>En agosto de 2026 el <strong>incendio de Las Peñas de Riglos</strong> llegó hasta el entorno del monasterio. El conjunto y la carretera de acceso (A-1603) se cerraron hasta nuevo aviso y los restos de los reyes se trasladaron al Museo de Huesca como precaución. <strong>Comprueba que ha reabierto antes de ir</strong> en la web de Turismo de Aragón.</p></div>
+<div class="article__callout">✅ <strong>Está abierto.</strong> El monasterio cerró por el <strong>incendio de Las Peñas de Riglos</strong> de agosto de 2026 y <a href="https://www.pirinews.es/san-juan-de-la-pena-reabre-sus-monasterios-tras-casi-tres-meses-cerrados-por-el-incendio/" target="_blank" rel="noopener">reabrió el 31 de octubre</a>. Ojo con la carretera A-1603: tiene <a href="https://www.aragondigital.es/articulo/huesca/carretera-acceso-san-juan-pena-afronta-nuevos-cortes-finales-noviembre/202611181809381022788.html" target="_blank" rel="noopener">obras previstas en febrero y marzo de 2027</a>. Sube por la N-240 y Santa Cruz de la Serós, y no te salgas de los caminos en la zona quemada.</div>
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la sierra de San Juan de la Peña, a unos <strong>25 km de Jaca</strong>, por Santa Cruz de la Serós. <strong>Tiempo:</strong> Monasterio Viejo y Monasterio Nuevo en <strong>2-3 horas</strong>. Suma Santa Cruz de la Serós y Jaca para un día completo. <strong>Precio:</strong> Hay <strong>entrada</strong> conjunta para los dos monasterios, que se puede comprar online.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la sierra de San Juan de la Peña, a unos <strong>25 km de Jaca</strong>, por Santa Cruz de la Serós. <strong>Tiempo:</strong> Monasterio Viejo y Monasterio Nuevo en <strong>2-3 horas</strong>. Suma Santa Cruz de la Serós y Jaca para un día completo. <strong>Precio:</strong> <strong>12 €</strong> (7,50 € reducida) los dos monasterios y Santa María. <strong>Horario de invierno:</strong> de 10:00 a 14:00; sábados, hasta las 17:00.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Monasterio bajo la roca</span></div><div><b>🍷</b><span>Santo Grial</span></div><div><b>⛪</b><span>Monasterio Viejo</span></div><div><b>👑</b><span>Panteón Real</span></div><div><b>🏞️</b><span>Claustro</span></div></div>
@@ -53,7 +59,7 @@ Pocos sitios de España juntan tanta leyenda en tan poco espacio 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la sierra de San Juan de la Peña, a unos <strong>25 km de Jaca</strong>, por Santa Cruz de la Serós.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Monasterio Viejo y Monasterio Nuevo en <strong>2-3 horas</strong>. Suma Santa Cruz de la Serós y Jaca para un día completo.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Hay <strong>entrada</strong> conjunta para los dos monasterios, que se puede comprar online.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>12 €</strong>, y 7,50 € la reducida. Incluye los dos monasterios y la iglesia de Santa María. La visita guiada al Viejo es gratis con la entrada.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>El ciervo de Voto y el Santo Grial</h2></div>
@@ -69,10 +75,23 @@ Pocos sitios de España juntan tanta leyenda en tan poco espacio 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/san-juan-de-la-pena/seros.webp" alt="Iglesia de Santa María en Santa Cruz de la Serós" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Santa Cruz de la Serós</h3><p>El pueblo de abajo, con la iglesia románica de Santa María, de un antiguo monasterio femenino. Parada obligada en la subida.</p></div></li>
 </ol>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a San Juan de la Peña</h2></div>
-<div class="guide__howto"><p>Desde <strong>Jaca</strong>, toma la N-240 hacia Pamplona y desvíate hacia <strong>Santa Cruz de la Serós</strong>. Desde allí la A-1603 sube por la sierra hasta los monasterios.</p><p>Normalmente se aparca en la pradera del <strong>Monasterio Nuevo</strong> y un autobús o un sendero baja al Monasterio Viejo. También se puede subir andando desde Santa Cruz de la Serós por el antiguo camino de los monjes (1 hora, con bastante desnivel).</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Monasterio%20de%20San%20Juan%20de%20la%20Pe%C3%B1a" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__head"><span class="eyebrow">Horario y precio</span><h2>Horario y entradas de San Juan de la Peña</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>26-30 dic y 2-5 ene</span><b>10:00–17:00</b></li>
+<li><span>31 dic y 6 ene</span><b>10:00–14:00</b></li>
+<li><span>1 de enero</span><b>cerrado</b></li>
+<li><span>Hasta el 28 feb, de domingo a viernes</span><b>10:00–14:00</b></li>
+<li><span>Hasta el 28 feb, sábados</span><b>10:00–17:00</b></li>
+<li><span>1-15 de marzo</span><b>10:00–17:00</b></li>
+<li><span>16 mar – 31 may (Monasterio Viejo)</span><b>10:00–14:00 y 15:30–19:00</b></li>
+<li><span>Jun – ago (Monasterio Viejo)</span><b>10:00–14:00 y 15:00–20:00</b></li>
+<li><span>Entrada general / reducida</span><b>12 € / 7,50 €</b></li>
+</ul><p>Si quieres la visita guiada, llega <strong>30 minutos antes</strong>. No se admiten mascotas en los monumentos ni en el autobús.</p></div>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Comprueba que está abierto</b>: tras el incendio de 2026, mira la web de Turismo de Aragón o llama antes de ir.</li><li><b>Sube andando desde Santa Cruz de la Serós</b>: el camino de los monjes es la forma más bonita de llegar.</li><li><b>Combínalo con Jaca y Canfranc</b>: en un solo día ves la ciudadela, la estación y el monasterio.</li><li><b>Fíjate en los capiteles</b>: cada uno cuenta una historia: Adán y Eva, la Última Cena…</li></ul></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a San Juan de la Peña</h2></div>
+<div class="guide__howto"><p>Desde <strong>Jaca</strong>, toma la N-240 hacia Pamplona y desvíate hacia <strong>Santa Cruz de la Serós</strong>. Desde allí la A-1603 sube por la sierra hasta los monasterios.</p><p>En los días de más gente se aparca en la pradera del <strong>Monasterio Nuevo</strong> y un <strong>autobús gratuito</strong> baja al Viejo, a 1,5 km. En temporada baja puedes aparcar junto al Monasterio Viejo. También se puede subir andando desde Santa Cruz de la Serós por el antiguo camino de los monjes (1 hora, con bastante desnivel).</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Monasterio%20de%20San%20Juan%20de%20la%20Pe%C3%B1a" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira la carretera la víspera</b>: hay cortes por obras anunciados para febrero y marzo de 2027.</li><li><b>Sube andando desde Santa Cruz de la Serós</b>: el camino de los monjes es la forma más bonita de llegar.</li><li><b>Combínalo con Jaca y Canfranc</b>: en un solo día ves la ciudadela, la estación y el monasterio.</li><li><b>Fíjate en los capiteles</b>: cada uno cuenta una historia: Adán y Eva, la Última Cena…</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/jaca-que-ver.html">qué ver en Jaca</a>.</p>
 
@@ -80,4 +99,4 @@ Pocos sitios de España juntan tanta leyenda en tan poco espacio 👇
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. El monasterio estaba cerrado tras el incendio de agosto de 2026: comprueba su estado, horarios y precios en Turismo de Aragón antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AReal_Monasterio_de_San_Juan_de_la_Pe%C3%B1a%2C_Huesca%2C_Espa%C3%B1a%2C_2023-01-05%2C_DD_63-65_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASan_Juan_de_la_Pe%C3%B1a_-_Monasterio_Viejo_06.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3APante%C3%B3n_de_Reyes._Monasterio_de_San_Juan_de_la_Pe%C3%B1a.jpg" target="_blank" rel="noopener">Kent Wang</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Real_Monasterio_de_San_Juan_de_la_Pe%C3%B1a,_Huesca,_Espa%C3%B1a,_2023-01-05,_DD_57-59_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Monasterio_nuevo_de_San_Juan_de_la_Pe%C3%B1a,_Huesca,_Espa%C3%B1a,_2023-01-05,_DD_18.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa,_Santa_Cruz_de_la_Ser%C3%B3s,_Huesca,_Espa%C3%B1a,_2023-01-05,_DD_75.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026. Horarios y precios de la <a href="https://www.monasteriosanjuan.com/la-visita/" target="_blank" rel="noopener">web oficial</a>. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AReal_Monasterio_de_San_Juan_de_la_Pe%C3%B1a%2C_Huesca%2C_Espa%C3%B1a%2C_2023-01-05%2C_DD_63-65_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASan_Juan_de_la_Pe%C3%B1a_-_Monasterio_Viejo_06.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3APante%C3%B3n_de_Reyes._Monasterio_de_San_Juan_de_la_Pe%C3%B1a.jpg" target="_blank" rel="noopener">Kent Wang</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Real_Monasterio_de_San_Juan_de_la_Pe%C3%B1a,_Huesca,_Espa%C3%B1a,_2023-01-05,_DD_57-59_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Monasterio_nuevo_de_San_Juan_de_la_Pe%C3%B1a,_Huesca,_Espa%C3%B1a,_2023-01-05,_DD_18.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa,_Santa_Cruz_de_la_Ser%C3%B3s,_Huesca,_Espa%C3%B1a,_2023-01-05,_DD_75.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0).</p>

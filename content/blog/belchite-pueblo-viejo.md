@@ -1,8 +1,9 @@
 ---
 title: 'Pueblo Viejo de Belchite: el pueblo fantasma de la Guerra Civil'
 seoTitle: 'Pueblo Viejo de Belchite: visitas, historia y misterio'
-seoDescription: 'Al Pueblo Viejo de Belchite solo se entra con visita guiada, de día o de noche. Dónde comprar la entrada, cuánto dura, su historia y cómo llegar.'
+seoDescription: 'Pueblo Viejo de Belchite: solo con visita guiada de 90 minutos. Horarios de día y de noche en diciembre y enero, dónde comprar la entrada y cómo llegar.'
 date: 2026-10-11T08:00:00.000Z
+updated: 2026-12-29
 lugar: 'Belchite'
 lat: 41.3048
 lng: -0.7528
@@ -24,7 +25,9 @@ faq:
   - q: "¿Cómo llegar a Belchite desde Zaragoza?"
     a: "En coche, unos 45 km y unos 40 minutos."
   - q: "¿Cuánto dura la visita a Belchite?"
-    a: "La visita guiada dura alrededor de una hora. Las entradas se compran en belchite.es."
+    a: "Unos 90 minutos, tanto la histórica como la de leyenda. Las entradas se compran en belchite.es."
+  - q: "¿Qué horario tienen las visitas a Belchite?"
+    a: "En diciembre y enero, la histórica sale de lunes a viernes a las 12:00 y a las 16:00, y los fines de semana a las 11:00, 12:00, 13:00 y 16:00. La de leyenda es los viernes y sábados a las 20:00."
 comer:
   - n: "Restaurante Aguas Vivas"
     r: 4.3
@@ -50,7 +53,7 @@ Iglesias sin techo, calles llenas de escombros y fachadas agujereadas por las ba
 
 Es uno de los lugares más impactantes de España, con fama de **pueblo fantasma** y visitas nocturnas que ponen la piel de gallina 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos <strong>45 km de Zaragoza</strong>, unos 40 minutos en coche. <strong>Tiempo:</strong> La visita guiada dura <strong>alrededor de una hora</strong>. <strong>Precio:</strong> Solo se entra con <strong>visita guiada</strong> (de día o de noche). Las entradas se compran en <strong>belchite.es</strong>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos <strong>45 km de Zaragoza</strong>, unos 40 minutos en coche. <strong>Tiempo:</strong> La visita guiada dura unos <strong>90 minutos</strong>. <strong>Precio:</strong> Solo se entra con <strong>visita guiada</strong> (de día o de noche). Las entradas se compran en <strong>belchite.es</strong>. <strong>Pases en diciembre y enero:</strong> de lunes a viernes, 12:00 y 16:00; fines de semana, 11:00, 12:00, 13:00 y 16:00; de leyenda, viernes y sábados a las 20:00.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏚️</b><span>Ruinas de 1937</span></div><div><b>👻</b><span>Leyendas</span></div><div><b>🎬</b><span>Plató de cine</span></div><div><b>🧭</b><span>Visita guiada</span></div><div><b>⛪</b><span>San Agustín</span></div></div>
@@ -58,7 +61,7 @@ Es uno de los lugares más impactantes de España, con fama de **pueblo fantasma
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Belchite</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>A unos <strong>45 km de Zaragoza</strong>, unos 40 minutos en coche.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita guiada dura <strong>alrededor de una hora</strong>.</p></div>
+<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita guiada dura unos <strong>90 minutos</strong>.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>Solo se entra con <strong>visita guiada</strong> (de día o de noche). Las entradas se compran en <strong>belchite.es</strong>.</p></div>
 </div>
 
@@ -87,4 +90,4 @@ Es uno de los lugares más impactantes de España, con fama de **pueblo fantasma
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta horarios, precios y fechas de las visitas nocturnas en belchite.es. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3APueblo_viejo_de_Belchite%2C_Zaragoza%2C_Espa%C3%B1a%2C_2017-01-04%2C_DD_109-111_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AArco_de_la_Villa_de_Belchite.JPG" target="_blank" rel="noopener">Joanbanjo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABelchite_-_Iglesia_de_San_Marin_-_Fachada01.JPG" target="_blank" rel="noopener">ecelan</a> (CC BY 2.5) · <a href="https://commons.wikimedia.org/wiki/File%3AIglesia_de_San_Agust%C3%ADn%2C_Belchite%2C_Arag%C3%B3n_%28Espa%C3%B1a%29.jpg" target="_blank" rel="noopener">MaGrc</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABelchite._Pueblo_viejo_%2821159379590%29.jpg" target="_blank" rel="noopener">Fernando</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABelchite_by_night%2C_Zaragoza%2C_Spain%2C_2016_06.jpg" target="_blank" rel="noopener">Benjamín Núñez González</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Consulta horarios, precios y fechas de las visitas nocturnas en belchite.es. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3APueblo_viejo_de_Belchite%2C_Zaragoza%2C_Espa%C3%B1a%2C_2017-01-04%2C_DD_109-111_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AArco_de_la_Villa_de_Belchite.JPG" target="_blank" rel="noopener">Joanbanjo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABelchite_-_Iglesia_de_San_Marin_-_Fachada01.JPG" target="_blank" rel="noopener">ecelan</a> (CC BY 2.5) · <a href="https://commons.wikimedia.org/wiki/File%3AIglesia_de_San_Agust%C3%ADn%2C_Belchite%2C_Arag%C3%B3n_%28Espa%C3%B1a%29.jpg" target="_blank" rel="noopener">MaGrc</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABelchite._Pueblo_viejo_%2821159379590%29.jpg" target="_blank" rel="noopener">Fernando</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABelchite_by_night%2C_Zaragoza%2C_Spain%2C_2016_06.jpg" target="_blank" rel="noopener">Benjamín Núñez González</a> (CC BY-SA 4.0).</p>

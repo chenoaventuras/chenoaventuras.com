@@ -1,8 +1,9 @@
 ---
 title: 'Castillo de Almodóvar del Río: el Altojardín de Juego de Tronos, en Córdoba'
 seoTitle: 'Castillo de Almodóvar del Río: horario, entradas y Juego de Tronos'
-seoDescription: 'Castillo de Almodóvar del Río (Córdoba): horario por temporadas, entradas y visita guiada, qué ver (torres, patio de armas, mazmorras), Juego de Tronos y cómo llegar desde Córdoba.'
+seoDescription: 'Castillo de Almodóvar del Río (Córdoba): entrada 11 €, horario por temporadas, visita guiada, qué ver, Juego de Tronos y cómo llegar desde Córdoba.'
 date: 2026-11-22T19:00:00.000Z
+updated: 2026-12-29
 lugar: 'Castillo de Almodóvar del Río'
 lat: 37.8098
 lng: -5.0218
@@ -27,6 +28,8 @@ faqTitulo: "Dudas sobre el castillo de Almodóvar del Río"
 faq:
   - q: "¿Qué horario tiene el castillo de Almodóvar del Río?"
     a: "De enero a marzo y de octubre a diciembre, de lunes a viernes de 11:00 a 14:30 y de 16:00 a 19:00, y fines de semana y festivos de 11:00 a 19:00. En abril, mayo y septiembre cierra a las 20:00, y en verano cambia el horario de mañana. La última entrada es una hora antes del cierre."
+  - q: "¿Cuánto cuesta la entrada al castillo de Almodóvar del Río?"
+    a: "11 € los adultos, 6 € de 5 a 13 años y 8,50 € estudiantes y mayores de 65. La visita guiada cuesta 16 € los adultos y 11 € los niños."
   - q: "¿Qué parte de Juego de Tronos se rodó en Almodóvar del Río?"
     a: "Las escenas de Altojardín, el castillo de la familia Tyrell. También se rodaron aquí escenas de «Camelot» y de otras producciones."
   - q: "¿Cuánto dura la visita al castillo?"
@@ -44,7 +47,7 @@ Un castillo con almenas y torres que parece sacado de un cuento, en lo alto de u
 
 Te cuento sus horarios, qué ver dentro y cómo llegar 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el cerro de <strong>El Redondo</strong>, sobre el pueblo de Almodóvar del Río, a unos <strong>25 km de Córdoba</strong>. <strong>Horario de invierno:</strong> De octubre a marzo: de lunes a viernes, <strong>11:00-14:30 y 16:00-19:00</strong>; fines de semana y festivos, <strong>11:00-19:00</strong>. Última entrada, una hora antes. <strong>Entradas:</strong> Se compran en taquilla o con la <a href="https://www.civitatis.com/es/almodovar-del-rio/entrada-castillo-almodovar-rio/?aid=110968" target="_blank" rel="noopener sponsored">entrada online</a>, que incluye todas las estancias y los jardines.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el cerro de <strong>El Redondo</strong>, sobre el pueblo de Almodóvar del Río, a unos <strong>25 km de Córdoba</strong>. <strong>Horario de invierno:</strong> De octubre a marzo: de lunes a viernes, <strong>11:00-14:30 y 16:00-19:00</strong>; fines de semana y festivos, <strong>11:00-19:00</strong>. Última entrada, una hora antes. <strong>Entradas:</strong> <strong>11 €</strong> (6 € de 5 a 13 años). Se compran en taquilla o con la <a href="https://www.civitatis.com/es/almodovar-del-rio/entrada-castillo-almodovar-rio/?aid=110968" target="_blank" rel="noopener sponsored">entrada online</a>, que incluye todas las estancias y los jardines.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del siglo VIII</span></div><div><b>🐉</b><span>Juego de Tronos</span></div><div><b>🗼</b><span>Torres y almenas</span></div><div><b>⛓️</b><span>Mazmorras</span></div><div><b>🌄</b><span>Vistas al Guadalquivir</span></div></div>
@@ -53,7 +56,7 @@ Te cuento sus horarios, qué ver dentro y cómo llegar 👇
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el cerro de <strong>El Redondo</strong>, sobre el pueblo de Almodóvar del Río, a unos <strong>25 km de Córdoba</strong>.</p></div>
 <div class="guide__tip"><h3>🕚 Horario de invierno</h3><p>De octubre a marzo: de lunes a viernes, <strong>11:00-14:30 y 16:00-19:00</strong>; fines de semana y festivos, <strong>11:00-19:00</strong>. Última entrada, una hora antes.</p></div>
-<div class="guide__tip"><h3>🎟️ Entradas</h3><p>Se compran en taquilla o con la <a href="https://www.civitatis.com/es/almodovar-del-rio/entrada-castillo-almodovar-rio/?aid=110968" target="_blank" rel="noopener sponsored">entrada online</a>, que incluye todas las estancias y los jardines.</p></div>
+<div class="guide__tip"><h3>🎟️ Entradas</h3><p><strong>11 €</strong> los adultos, 6 € de 5 a 13 años y 8,50 € la reducida. Con guía, 16 €. Se compran en taquilla o con la <a href="https://www.civitatis.com/es/almodovar-del-rio/entrada-castillo-almodovar-rio/?aid=110968" target="_blank" rel="noopener sponsored">entrada online</a>, que incluye todas las estancias y los jardines.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Entre una hora y hora y media por libre. La <strong>visita guiada</strong> dura hora y media.</p></div>
 </div>
 
@@ -89,4 +92,4 @@ Te cuento sus horarios, qué ver dentro y cómo llegar 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en noviembre de 2026 (horarios y contenido de la visita: fichas de la entrada y la visita guiada del castillo en Civitatis). Confirma horarios antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Almodovar_del_Rio_Castle.jpg" target="_blank" rel="noopener">Phillip Capper</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Castle_of_Almod%C3%B3var_del_R%C3%ADo_kz01.jpg" target="_blank" rel="noopener">Krzysztof Ziarnek, Kenraiz</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_Almod%C3%B3var_del_R%C3%ADo,_vista_superior_02.png" target="_blank" rel="noopener">Javi.cavi</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_Almodovar_del_Rio_2.jpg" target="_blank" rel="noopener">kallerna</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_Almod%C3%B3var_del_R%C3%ADo,_plaza_interior.png" target="_blank" rel="noopener">Javi.cavi</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_Almod%C3%B3var_del_R%C3%ADo_2009.jpg" target="_blank" rel="noopener">Rabe!</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Almod%C3%B3var_del_R%C3%ADo_(C%C3%B3rdoba)._(27370808025).jpg" target="_blank" rel="noopener">Daniel GB</a> (CC BY 2.0).</p>
+<p class="guide__note">Información consultada en noviembre de 2026; horarios y precios, revisados el 29 de diciembre (horarios y contenido de la visita: fichas de la entrada y la visita guiada del castillo en Civitatis). Confirma horarios antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Almodovar_del_Rio_Castle.jpg" target="_blank" rel="noopener">Phillip Capper</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Castle_of_Almod%C3%B3var_del_R%C3%ADo_kz01.jpg" target="_blank" rel="noopener">Krzysztof Ziarnek, Kenraiz</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_Almod%C3%B3var_del_R%C3%ADo,_vista_superior_02.png" target="_blank" rel="noopener">Javi.cavi</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_Almodovar_del_Rio_2.jpg" target="_blank" rel="noopener">kallerna</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_Almod%C3%B3var_del_R%C3%ADo,_plaza_interior.png" target="_blank" rel="noopener">Javi.cavi</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_Almod%C3%B3var_del_R%C3%ADo_2009.jpg" target="_blank" rel="noopener">Rabe!</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Almod%C3%B3var_del_R%C3%ADo_(C%C3%B3rdoba)._(27370808025).jpg" target="_blank" rel="noopener">Daniel GB</a> (CC BY 2.0).</p>

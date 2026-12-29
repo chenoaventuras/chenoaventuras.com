@@ -3,6 +3,7 @@ title: 'Castillo de Argüeso: la fortaleza medieval de Campoo, en Cantabria'
 seoTitle: 'Castillo de Argüeso (Cantabria): qué ver y planes cerca'
 seoDescription: 'El Castillo de Argüeso, en la Hermandad de Campoo de Suso (Cantabria): una fortaleza medieval sobre un cerro a 979 metros, con el Poblado Cántabro al lado y la estación de Alto Campoo muy cerca. Qué ver, cómo llegar y qué combinar.'
 date: 2026-11-19T11:00:00.000Z
+updated: 2026-12-29
 lugar: 'Argüeso'
 provincia: 'Cantabria'
 lat: 43.0105
@@ -29,7 +30,9 @@ faq:
   - q: "¿De qué época es el castillo?"
     a: "Es una fortaleza medieval; las fuentes no coinciden en las fechas exactas, pero lo que se ve hoy (torres y murallas) es en buena parte de los siglos XIII al XV. Perteneció a la familia Mendoza."
   - q: "¿Se puede visitar por dentro?"
-    a: "Sí, en determinadas fechas y con visitas organizadas, incluso teatralizadas. Los horarios cambian según la temporada: consúltalos con el Ayuntamiento de la Hermandad de Campoo de Suso antes de ir."
+    a: "Sí, abre todo el año salvo el 24, 25 y 31 de diciembre y el 1 y 6 de enero. De noviembre a febrero, de lunes a viernes y domingos de 9:30 a 15:00, y sábados de 9:30 a 14:00 y de 16:00 a 18:00. De marzo a octubre, de lunes a sábado también por la tarde, hasta las 19:30."
+  - q: "¿Cuánto cuesta entrar al castillo de Argüeso?"
+    a: "3 € por persona, y gratis hasta los 3 años."
   - q: "¿Qué es el Poblado Cántabro de Argüeso?"
     a: "Una reconstrucción de un poblado de los antiguos cántabros, junto al castillo, que se visita con guía."
 guia: /assets/guias/guia-cantabria-chenoaventuras.pdf
@@ -39,7 +42,7 @@ En el sur de Cantabria, donde los valles verdes ya se parecen a Castilla, un **c
 
 Te cuento qué ver 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Hermandad de Campoo de Suso</strong>, a unos 20 minutos de Reinosa. <strong>Tiempo:</strong> Entre <strong>1 y 1,5 horas</strong> para el castillo y su entorno. Medio día si sumas el poblado.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Hermandad de Campoo de Suso</strong>, a unos 20 minutos de Reinosa. <strong>Tiempo:</strong> Entre <strong>1 y 1,5 horas</strong> para el castillo y su entorno. Medio día si sumas el poblado. <strong>Precio:</strong> <strong>3 €</strong>. En invierno abre de 9:30 a 15:00 y los sábados también por la tarde.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo medieval</span></div><div><b>🛖</b><span>Poblado cántabro</span></div><div><b>🐴</b><span>Caballos sueltos</span></div><div><b>⛷️</b><span>Alto Campoo cerca</span></div><div><b>🏞️</b><span>Valle de Campoo</span></div></div>
@@ -48,7 +51,7 @@ Te cuento qué ver 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Hermandad de Campoo de Suso</strong>, a unos 20 minutos de Reinosa.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Entre <strong>1 y 1,5 horas</strong> para el castillo y su entorno. Medio día si sumas el poblado.</p></div>
-<div class="guide__tip"><h3>🎟️ Visitas</h3><p>El interior abre en fechas concretas, a veces con <strong>visitas teatralizadas</strong>. Confirma antes de ir.</p></div>
+<div class="guide__tip"><h3>🎟️ Visitas</h3><p><strong>3 €</strong>. Abre todo el año, a veces con <strong>visitas teatralizadas</strong>. En invierno, de 9:30 a 15:00 (sábados, también de 16:00 a 18:00). Es el <a href="https://www.castillodeargueso.com/horario" target="_blank" rel="noopener">horario oficial</a>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Argüeso</h2></div>
@@ -77,4 +80,4 @@ Te cuento qué ver 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en noviembre de 2026. Los horarios de visita del castillo cambian según la temporada. Fotos: Chenoaventuras.</p>
+<p class="guide__note">Información consultada en noviembre de 2026; horarios y precios, revisados el 29 de diciembre. Los horarios de visita del castillo cambian según la temporada. Fotos: Chenoaventuras.</p>
