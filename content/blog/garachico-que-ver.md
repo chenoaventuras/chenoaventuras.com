@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/garachico/tour-isla-baja/"
   - t: "🥾 Ruta por el volcán Chinyero"
     u: "https://www.civitatis.com/es/garachico/senderismo-volcan-chinyero/"
+  - t: "Entrada al Drago Milenario"
+    u: "https://www.civitatis.com/es/icod-de-los-vinos/entrada-drago-milenario/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuestan las piscinas naturales de Garachico?"

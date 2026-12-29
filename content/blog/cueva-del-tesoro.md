@@ -1,9 +1,9 @@
 ---
 title: 'Cueva del Tesoro (Málaga): la cueva que se formó bajo el mar'
 seoTitle: 'Cueva del Tesoro: entradas, horario y la leyenda del tesoro'
-seoDescription: 'Cueva del Tesoro en Rincón de la Victoria (Málaga): una de las tres cuevas de origen marino conocidas en el mundo. Precio (6 €), horario, reserva obligatoria y la leyenda del tesoro almorávide.'
+seoDescription: 'Cueva del Tesoro en Rincón de la Victoria (Málaga): una de las tres cuevas de origen marino conocidas en el mundo. Entradas (6 €, reducida desde 2 €), dónde comprarlas, horario y cuándo es gratis.'
 date: 2026-11-11T13:00:00.000Z
-updated: 2026-12-15
+updated: 2026-12-29
 lugar: 'Cueva del Tesoro'
 provincia: 'Málaga'
 lat: 36.7198
@@ -27,9 +27,11 @@ actividadesTitulo: 'Entradas y planes cerca'
 faqTitulo: "Dudas sobre la Cueva del Tesoro"
 faq:
   - q: "¿Cuánto cuesta la entrada a la Cueva del Tesoro?"
-    a: "6 € para adultos y 4 € para niños de 4 a 14 años. Los menores de 4 años entran gratis."
+    a: "6 € la entrada de adulto y 4 € la de niños de 4 a 14 años, jubilados, estudiantes, carné joven y personas con discapacidad. Las personas en paro y las familias numerosas pagan 2 €, los empadronados en Rincón de la Victoria, 3 €, y los menores de 4 años entran gratis."
+  - q: "¿Dónde se compran las entradas de la Cueva del Tesoro?"
+    a: "En la tienda oficial de Turismo de Rincón de la Victoria, entradas.turismoenrincon.es, o por teléfono en el 952 40 61 62. En la propia cueva solo venden si queda aforo. No devuelven el dinero, pero sí permiten cambios."
   - q: "¿Hay que reservar para ver la Cueva del Tesoro?"
-    a: "Sí. La reserva previa es obligatoria por seguridad, en la web de turismo de Rincón de la Victoria o por teléfono (952 40 61 62)."
+    a: "Sí: por seguridad piden sacar la entrada con antelación, por internet o por teléfono. Si vas sin ella, solo podrás entrar si queda aforo."
   - q: "¿Qué horario tiene la Cueva del Tesoro?"
     a: "Del 1 de octubre al 30 de abril, de 10:00 a 14:00 y de 15:00 a 18:00 (últimos pases a las 13:00 y a las 17:00). Del 1 de mayo al 30 de septiembre, de 10:30 a 14:00 y de 16:30 a 20:00 (últimos pases a las 13:00 y a las 19:00). Cierra el 24, 25 y 31 de diciembre y el 1 y 6 de enero."
   - q: "¿Se puede visitar gratis?"
@@ -61,6 +63,10 @@ Está en **Rincón de la Victoria**, a 15 minutos de Málaga. Te cuento cómo es
 <div class="guide__tip"><h3>🆓 Gratis</h3><p>De lunes a viernes en la <strong>primera hora</strong> de apertura (con reserva, hasta 25 personas) y el 28 de febrero, el 6 de junio y el 27 de septiembre.</p></div>
 </div>
 
+<div class="guide__head"><span class="eyebrow">Entradas</span><h2>Entradas para la Cueva del Tesoro: precios y dónde comprarlas</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Quién</th><th>Precio</th></tr></thead><tbody><tr><td><b>Adultos</b> (15 a 64 años)</td><td>6 €</td></tr><tr><td><b>Niños</b> (4 a 14 años)</td><td>4 €</td></tr><tr><td><b>Jubilados, estudiantes, carné joven y personas con discapacidad</b></td><td>4 €</td></tr><tr><td><b>Empadronados en Rincón de la Victoria</b></td><td>3 €</td></tr><tr><td><b>Personas en paro y familias numerosas</b></td><td>2 €</td></tr><tr><td><b>Menores de 4 años</b></td><td>Gratis</td></tr></tbody></table></div>
+<p>Se compran en la <a href="https://entradas.turismoenrincon.es/" target="_blank" rel="noopener">tienda oficial de Turismo de Rincón de la Victoria</a>. Ahí eliges el tipo de visita: la <strong>general</strong>, la <strong>gratuita</strong> de primera hora (10:00 en invierno, 10:30 en verano, de lunes a viernes) o la <strong>teatralizada</strong>. No devuelven el dinero, pero sí dejan cambiar la entrada.</p>
+
 <div class="guide__head"><span class="eyebrow">La visita</span><h2>Qué vas a ver dentro</h2><p>La visita es por libre, con una audioguía gratis que escuchas en tu móvil. Lleva auriculares.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-del-tesoro/entrada.webp" alt="Entrada y letrero de la Cueva del Tesoro, Rincón de la Victoria" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La entrada</h3><p>Un edificio con escalones de azulejos en la urbanización del Cantal, en La Cala del Moral. Aquí recoges la entrada.</p></div></li>
@@ -87,7 +93,7 @@ Está en **Rincón de la Victoria**, a 15 minutos de Málaga. Te cuento cómo es
 
 <p>Combínala en el mismo día con <a href="/blog/malaga-que-ver.html">Málaga</a> y su <a href="/blog/alcazaba-de-malaga.html">Alcazaba</a>, o sigue por la costa hacia <a href="/blog/frigiliana-que-ver.html">Frigiliana</a>.</p>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva antes</b>: sin reserva no entras.</li><li><b>Auriculares</b>: la audioguía va en tu móvil.</li><li><b>Calzado cerrado</b>: hay escaleras y el suelo puede estar húmedo.</li><li><b>Ve entre semana a primera hora</b>: es gratis si reservas esa franja.</li><li><b>Mira hacia arriba</b>: las formas del techo son las más raras.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva antes</b>: en la puerta solo venden si queda aforo.</li><li><b>Auriculares</b>: la audioguía va en tu móvil.</li><li><b>Calzado cerrado</b>: hay escaleras y el suelo puede estar húmedo.</li><li><b>Ve entre semana a primera hora</b>: es gratis si reservas esa franja.</li><li><b>Mira hacia arriba</b>: las formas del techo son las más raras.</li></ul></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/castillo-de-colomares.html">Castillo de Colomares</a>, <a href="/blog/cueva-de-nerja.html">Cueva de Nerja</a> y <a href="/blog/torcal-de-antequera.html">Torcal de Antequera</a>.</p>
 
@@ -95,4 +101,4 @@ Está en **Rincón de la Victoria**, a 15 minutos de Málaga. Te cuento cómo es
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Precios, horarios y datos de la cueva consultados en noviembre de 2026 en la web de turismo de Rincón de la Victoria; la leyenda y la historia de Laza y De la Nari, en Andalucía.org y Directo al Paladar. Pueden cambiar, así que confírmalos antes de ir. Fotos de @chenoaventuras (noviembre de 2026).</p>
+<p class="guide__note">Precios, horarios y datos de la cueva consultados en noviembre de 2026 y revisados el 29 de diciembre en la <a href="https://turismoenrincon.es/cuevas/cueva-del-tesoro" target="_blank" rel="noopener">web de turismo de Rincón de la Victoria</a>; la leyenda y la historia de Laza y De la Nari, en Andalucía.org y Directo al Paladar. Pueden cambiar, así que confírmalos antes de ir. Fotos de @chenoaventuras (noviembre de 2026).</p>

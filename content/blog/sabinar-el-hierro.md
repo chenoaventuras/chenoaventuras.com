@@ -84,7 +84,7 @@ Te cuento por qué las sabinas tienen esas formas, cómo llegar, qué más ver e
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve con sol</b>: mira la previsión, porque la niebla puede cubrirlo todo.</li><li><b>Atardecer en Orchilla</b> después de El Sabinar.</li><li><b>Chaqueta</b>: arriba sopla el viento y refresca.</li><li><b>Respeta los cordones</b>: las sabinas tardan siglos en crecer.</li><li><b>Depósito lleno</b>: esta zona está lejos de todo.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ecomuseo-de-guinea-el-hierro.html">el Ecomuseo de Guinea y sus lagartos gigantes</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ecomuseo-de-guinea-el-hierro.html">el Ecomuseo de Guinea y sus lagartos gigantes</a> y <a href="/blog/arbol-garoe-el-hierro.html">el Garoé, el árbol que daba agua</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

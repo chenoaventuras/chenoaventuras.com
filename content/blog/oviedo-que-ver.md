@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
   - t: "Excursión a Avilés, Cudillero y Luarca"
     u: "https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/"
+  - t: "Entrada al Museo de Fernando Alonso"
+    u: "https://www.civitatis.com/es/oviedo/entrada-museo-fernando-alonso/"
 faqTitulo: "Dudas sobre Oviedo"
 faq:
   - q: "¿Qué ver en Oviedo en un día?"

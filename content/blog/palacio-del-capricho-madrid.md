@@ -89,6 +89,8 @@ Está dentro de uno de los jardines más bonitos y menos conocidos de la ciudad.
 
 <p>Más planes cerca: <a href="/blog/madrid-que-ver.html">qué ver en Madrid</a>, <a href="/blog/museo-del-prado.html">el Museo del Prado</a> para seguir con Goya, <a href="/blog/palacio-real-de-madrid.html">el Palacio Real</a> y <a href="/blog/miradores-de-madrid.html">los mejores miradores de Madrid</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/parque-del-retiro.html">el Parque del Retiro y sus barcas</a> y <a href="/blog/tour-metropolitano-madrid.html">el tour del estadio Metropolitano</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

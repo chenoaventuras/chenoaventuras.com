@@ -38,6 +38,8 @@ actividades:
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-teror-roque-nublo-bandama/"
   - t: "Free tour del Carnaval de Las Palmas de Gran Canaria"
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/free-tour-carnaval-las-palmas-gran-canaria/"
+  - t: "Entrada al acuario Poema del Mar"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/entrada-acuario-poema-mar/"
 faqTitulo: "Dudas sobre el Carnaval de Las Palmas"
 faq:
   - q: "¿Cuándo es el Carnaval de Las Palmas de Gran Canaria 2027?"

@@ -94,7 +94,7 @@ Madrid tiene mucho que ver y no todo hace falta reservarlo. Esto es lo que yo co
 
 <p>🏛️ Novedad: el <a href="/blog/palacio-del-capricho-madrid.html">Palacio del Capricho</a> abrió por primera vez el 4 de diciembre de 2026. Es gratis y, hasta principios de abril de 2027, tiene dos cuadros de Goya.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/fitur-2027-madrid.html">FITUR 2027</a>, <a href="/blog/museo-reina-sofia-madrid.html">Museo Reina Sofía</a>, <a href="/blog/tour-bernabeu-madrid.html">Tour Bernabéu</a>, <a href="/blog/parque-warner-madrid.html">Parque Warner</a>, <a href="/blog/museo-thyssen-madrid.html">Museo Thyssen</a>, <a href="/blog/zoo-aquarium-madrid.html">Zoo de Madrid</a>, <a href="/blog/faunia-madrid.html">Faunia</a> y <a href="/blog/parque-de-atracciones-madrid.html">Parque de Atracciones</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/fitur-2027-madrid.html">FITUR 2027</a>, <a href="/blog/museo-reina-sofia-madrid.html">Museo Reina Sofía</a>, <a href="/blog/tour-bernabeu-madrid.html">Tour Bernabéu</a>, <a href="/blog/parque-warner-madrid.html">Parque Warner</a>, <a href="/blog/museo-thyssen-madrid.html">Museo Thyssen</a>, <a href="/blog/zoo-aquarium-madrid.html">Zoo de Madrid</a>, <a href="/blog/faunia-madrid.html">Faunia</a>, <a href="/blog/parque-de-atracciones-madrid.html">Parque de Atracciones</a>, <a href="/blog/parque-del-retiro.html">el Parque del Retiro y sus barcas</a> y <a href="/blog/tour-metropolitano-madrid.html">el tour del estadio Metropolitano</a>.</p>
 
 <!--faq-->
 

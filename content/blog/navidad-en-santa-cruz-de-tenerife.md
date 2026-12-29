@@ -31,6 +31,8 @@ actividades:
     u: "https://www.civitatis.com/es/santa-cruz-de-tenerife/free-tour-santa-cruz-tenerife/"
   - t: "Teleférico del Teide + senderismo al pico"
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/entrada-teleferico-teide-senderismo-pico/"
+  - t: "Entrada al Palmetum de Santa Cruz"
+    u: "https://www.civitatis.com/es/santa-cruz-de-tenerife/entrada-palmetum/"
 faqTitulo: "Dudas sobre la Navidad en Santa Cruz de Tenerife"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad en Santa Cruz de Tenerife en 2026?"

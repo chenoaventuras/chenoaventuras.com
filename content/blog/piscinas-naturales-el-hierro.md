@@ -87,7 +87,7 @@ Te cuento cuáles son las mejores, cómo llegar a cada una, qué servicios tiene
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Escarpines siempre</b>: la lava corta y las algas resbalan.</li><li><b>Mira el mar antes de salir</b>: si hay mar de fondo en el norte, vete al sur.</li><li><b>Lleva comida y agua</b>: muchas piscinas no tienen nada cerca.</li><li><b>Atardecer en El Golfo</b>: La Maceta y Las Puntas son de los mejores de Canarias.</li><li><b>Respeta el entorno</b>: El Hierro es Reserva de la Biosfera; no dejes nada.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ecomuseo-de-guinea-el-hierro.html">el Ecomuseo de Guinea y sus lagartos gigantes</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ecomuseo-de-guinea-el-hierro.html">el Ecomuseo de Guinea y sus lagartos gigantes</a> y <a href="/blog/arbol-garoe-el-hierro.html">el Garoé, el árbol que daba agua</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

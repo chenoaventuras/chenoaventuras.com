@@ -49,6 +49,8 @@ actividades:
     u: "https://www.civitatis.com/es/ardales/visita-guiada-caminito-rey/"
   - t: "Caminito del Rey: tour guiado con guías oficiales y entrada"
     u: "https://www.getyourguide.es/el-chorro-l143817/caminito-del-rey-tour-guiado-con-guias-oficiales-y-entrada-t569659/"
+  - t: "Tour por el Caminito del Rey"
+    u: "https://www.civitatis.com/es/alora/tour-caminito-rey/"
 comer:
   - n: "La Garganta Hotel y Restaurante"
     r: 4.4

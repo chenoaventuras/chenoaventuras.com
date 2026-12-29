@@ -86,6 +86,8 @@ Su gran seña de identidad es la rivalidad entre el <strong>Paso Blanco</strong>
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/lorca-que-ver.html">qué ver en Lorca y su castillo</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

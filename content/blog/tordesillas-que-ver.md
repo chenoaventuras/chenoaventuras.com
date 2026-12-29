@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/tordesillas/visita-guiada-tordesillas/"
   - t: "Visita a la bodega Muelas"
     u: "https://www.civitatis.com/es/tordesillas/visita-bodega-muelas/"
+  - t: "Visita a la bodega Yllera, El Hilo de Ariadna (Rueda)"
+    u: "https://www.civitatis.com/es/rueda/bodega-yllera-hilo-ariadna/"
 actividadesTitulo: 'Actividades en Tordesillas'
 faqTitulo: "Dudas sobre Tordesillas"
 faq:

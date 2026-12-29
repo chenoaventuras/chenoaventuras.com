@@ -83,6 +83,8 @@ Te dejo horarios y qué ver en la ciudad 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Ciudad Real</h2><ul><li><b>Mañana</b>: Belenes: Museo López-Villaseñor, Antiguo Casino y Ayuntamiento.</li><li><b>17:00</b>: Mercado navideño y carrusel en la Plaza Mayor.</li><li><b>Tarde</b>: Tren navideño en la plaza de la Constitución.</li><li><b>Para cenar</b>: Migas, pisto manchego y queso manchego.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-real-que-ver.html">qué ver en Ciudad Real</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

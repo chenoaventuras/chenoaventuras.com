@@ -75,6 +75,8 @@ Te cuento qué ver, qué molinos se visitan y cuándo ir 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Criptana en medio día</h2><ul><li><b>Mañana</b>: Oficina de turismo (molino Poyatos) y visita a los molinos abiertos.</li><li><b>Mediodía</b>: Comida manchega: gachas, pisto o migas.</li><li><b>Tarde</b>: Albaicín y Pósito Real.</li><li><b>Atardecer</b>: Subida a la sierra para ver los molinos con luz dorada.</li><li><b>Con dron</b>: respeta las normas de vuelo en zonas habitadas.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-real-que-ver.html">qué ver en Ciudad Real</a>.</p>
+
 <!--faq-->
 
 <p>🎭 Si vienes en febrero, aprovecha para ver el <a href="/blog/carnaval-de-herencia-2027.html">Carnaval de Herencia</a>: el gran desfile es el martes 9 de febrero de 2027.</p>

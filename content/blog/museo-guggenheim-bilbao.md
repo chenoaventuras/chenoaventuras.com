@@ -24,6 +24,8 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/"
   - t: "Excursión a San Juan de Gaztelugatxe, Guernica y Bermeo"
     u: "https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe/"
+  - t: "Free tour de las leyendas de Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/tour-misterios-leyendas-bilbao/"
 faqTitulo: "Dudas sobre el Museo Guggenheim Bilbao"
 faq:
   - q: "¿Cuánto cuesta la entrada al Guggenheim Bilbao?"

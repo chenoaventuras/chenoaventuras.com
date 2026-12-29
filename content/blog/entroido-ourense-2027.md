@@ -102,6 +102,8 @@ En **2027** el Martes de Carnaval es el **9 de febrero**. Te cuento qué hay en 
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/monasterio-de-oseira.html">el monasterio de Oseira</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

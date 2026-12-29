@@ -92,7 +92,7 @@ Te cuento las fechas de **2027**, qué procesiones no te puedes perder y cómo p
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/real-casino-de-murcia.html">Real Casino de Murcia</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/real-casino-de-murcia.html">Real Casino de Murcia</a> y <a href="/blog/lorca-que-ver.html">qué ver en Lorca y su castillo</a>.</p>
 
 <!--faq-->
 

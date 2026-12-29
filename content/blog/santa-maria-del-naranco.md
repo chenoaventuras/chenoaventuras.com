@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
   - t: "Free tour por Avilés"
     u: "https://www.civitatis.com/es/aviles/free-tour-aviles/"
+  - t: "Entrada al Museo de Fernando Alonso"
+    u: "https://www.civitatis.com/es/oviedo/entrada-museo-fernando-alonso/"
 faqTitulo: "Dudas sobre el Naranco"
 faq:
   - q: "¿Quién mandó construir Santa María del Naranco?"

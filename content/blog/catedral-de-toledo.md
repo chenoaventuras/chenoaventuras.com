@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/tour-toledo-tres-culturas-monumentos/"
   - t: "Free tour por Toledo"
     u: "https://www.civitatis.com/es/toledo/free-tour-toledo/"
+  - t: "Tour nocturno por el Toledo imperial"
+    u: "https://www.civitatis.com/es/toledo/tour-nocturno-toledo-imperial/"
 faqTitulo: "Dudas sobre la Catedral de Toledo"
 faq:
   - q: "¿Cuánto cuesta entrar a la Catedral de Toledo?"

@@ -64,7 +64,7 @@ Guárdate la lista para tu próxima escapada 👇
 
 <p>¿Buscas plan en pareja? Mira los <a href="/blog/planes-san-valentin-madrid-2027.html">planes de San Valentín en Madrid 2027</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/tour-bernabeu-madrid.html">Tour Bernabéu</a> y <a href="/blog/zoo-aquarium-madrid.html">Zoo de Madrid</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/tour-bernabeu-madrid.html">Tour Bernabéu</a>, <a href="/blog/zoo-aquarium-madrid.html">Zoo de Madrid</a> y <a href="/blog/parque-del-retiro.html">el Parque del Retiro y sus barcas</a>.</p>
 
 <p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
 

@@ -76,7 +76,7 @@ Además, en la Navidad de 2024 fue el **pueblo ganador de Ferrero Rocher**. Te c
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a> y <a href="/blog/monasterio-de-oseira.html">el monasterio de Oseira</a>.</p>
 
 <!--faq-->
 

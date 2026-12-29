@@ -30,6 +30,10 @@ actividades:
     u: "https://www.civitatis.com/es/marrakech/excursion-cascadas-ouzoud/"
   - t: "Excursión a Essaouira"
     u: "https://www.civitatis.com/es/marrakech/excursion-essaouira/"
+  - t: "Noche en el desierto de Agafay"
+    u: "https://www.civitatis.com/es/marrakech/noche-desierto-agafay/"
+  - t: "Paseo en camello por el desierto con cena y espectáculo"
+    u: "https://www.civitatis.com/es/marrakech/paseo-camello-desierto-cena/"
 guia: /assets/guias/guia-marrakech-chenoaventuras.pdf
 guiaTitulo: 'Guía Marrakech y alrededores en PDF'
 comer:

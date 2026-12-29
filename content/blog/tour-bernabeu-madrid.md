@@ -75,7 +75,7 @@ Así es el **Tour Bernabéu** 👇
 
 A quince minutos en metro está el centro: [qué ver en Madrid](/blog/madrid-que-ver.html), el [Palacio Real](/blog/palacio-real-de-madrid.html) y [qué reservar en Madrid](/blog/que-reservar-en-madrid.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/parque-warner-madrid.html">Parque Warner</a>, <a href="/blog/zoo-aquarium-madrid.html">Zoo de Madrid</a> y <a href="/blog/parque-de-atracciones-madrid.html">Parque de Atracciones</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/parque-warner-madrid.html">Parque Warner</a>, <a href="/blog/zoo-aquarium-madrid.html">Zoo de Madrid</a>, <a href="/blog/parque-de-atracciones-madrid.html">Parque de Atracciones</a>, <a href="/blog/tour-metropolitano-madrid.html">el tour del estadio Metropolitano</a> y <a href="/blog/final-champions-2027-madrid.html">la final de la Champions 2027 en Madrid</a>.</p>
 
 <!--faq-->
 

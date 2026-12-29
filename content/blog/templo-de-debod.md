@@ -110,7 +110,7 @@ Te cuento su historia y cómo visitarlo (también por dentro) 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/palacio-real-de-madrid.html">Palacio Real de Madrid</a>, <a href="/blog/torre-de-cristal-madrid.html">Torre de Cristal</a> y <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino en Madrid</a> y <a href="/blog/museo-reina-sofia-madrid.html">Museo Reina Sofía</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino en Madrid</a>, <a href="/blog/museo-reina-sofia-madrid.html">Museo Reina Sofía</a> y <a href="/blog/parque-del-retiro.html">el Parque del Retiro y sus barcas</a>.</p>
 
 <p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
 

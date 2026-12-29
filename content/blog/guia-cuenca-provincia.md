@@ -17,6 +17,8 @@ actividades:
     u: "https://www.civitatis.com/es/cuenca/excursion-ciudad-encantada/"
   - t: "Excursión al río Cuervo y los Callejones de las Majadas"
     u: "https://www.civitatis.com/es/cuenca/excursion-rio-cuervo-callejones-majadas/"
+  - t: "Tren turístico de Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/tren-turistico-cuenca/"
 guia: /assets/guias/guia-cuenca-provincia-chenoaventuras.pdf
 guiaTitulo: 'Guía Cuenca completa en PDF'
 faqTitulo: "Dudas sobre la guía"

@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/avila/catedral-avila-basilica-san-vicente/"
   - t: "Tour de leyendas por la Ávila iluminada"
     u: "https://www.civitatis.com/es/avila/tour-avila-iluminada/"
+  - t: "Tour en tuk tuk por Ávila"
+    u: "https://www.civitatis.com/es/avila/tour-tuk-tuk-avila/"
 faqTitulo: "Dudas sobre Ávila"
 faq:
   - q: "¿Cuánto cuesta subir a la muralla de Ávila?"

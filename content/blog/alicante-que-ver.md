@@ -88,7 +88,7 @@ Una **fortaleza sobre un monte** con vistas a todo el mar, un paseo con suelo on
 
 <p>🌊 En la otra punta de la costa: <a href="/blog/denia-que-ver.html">qué ver en Dénia</a>, con la Cova Tallada y los paseos en barco.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-santa-barbara-alicante.html">castillo de Santa Bárbara</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-santa-barbara-alicante.html">castillo de Santa Bárbara</a>, <a href="/blog/terra-natura-benidorm.html">Terra Natura, el parque de animales de Benidorm</a> y <a href="/blog/aqualandia-benidorm.html">Aqualandia, el parque acuático de Benidorm</a>.</p>
 
 <!--faq-->
 

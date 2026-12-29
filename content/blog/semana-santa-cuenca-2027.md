@@ -35,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/cuenca/excursion-ciudad-encantada-rio-jucar/"
   - t: "Tour de misterios y leyendas de Cuenca"
     u: "https://www.civitatis.com/es/cuenca/tour-misterios-leyendas/"
+  - t: "Tren turístico de Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/tren-turistico-cuenca/"
 faqTitulo: "Dudas sobre la Semana Santa de Cuenca"
 faq:
   - q: "¿Cuándo es la Semana Santa de Cuenca 2027?"

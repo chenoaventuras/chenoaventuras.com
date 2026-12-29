@@ -72,7 +72,7 @@ El **14 de febrero de 2027 cae en domingo**, así que muchas parejas lo celebrar
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino en Madrid</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino en Madrid</a> y <a href="/blog/parque-del-retiro.html">el Parque del Retiro y sus barcas</a>.</p>
 
 <p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
 

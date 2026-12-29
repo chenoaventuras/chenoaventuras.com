@@ -95,6 +95,8 @@ En **2027**, según la información publicada, las fiestas van del **5 al 16 de 
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/final-champions-2027-madrid.html">la final de la Champions 2027 en Madrid</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

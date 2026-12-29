@@ -79,6 +79,8 @@ Cerca tienes [Almagro](/blog/almagro-que-ver.html), las [Tablas de Daimiel](/blo
 
 <p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-real-que-ver.html">qué ver en Ciudad Real</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

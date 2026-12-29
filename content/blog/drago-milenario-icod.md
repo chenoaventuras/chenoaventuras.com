@@ -34,6 +34,8 @@ actividades:
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/excursion-teide-icod-garachico-norte/"
   - t: "Tour por la Isla Baja"
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/tour-isla-baja/"
+  - t: "Entrada al Drago Milenario"
+    u: "https://www.civitatis.com/es/icod-de-los-vinos/entrada-drago-milenario/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

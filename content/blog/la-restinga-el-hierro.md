@@ -98,7 +98,7 @@ Te cuento su historia (incluida la erupción submarina de 2011), por qué el mar
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva el buceo con antelación</b>, sobre todo en otoño y puentes.</li><li><b>Para en las lavas cordadas</b> de camino: cinco minutos que valen mucho.</li><li><b>Snorkel en Tacorón</b> por la mañana, con el mar en calma.</li><li><b>Come pescado del día</b> en el puerto.</li><li><b>Respeta la reserva</b>: no toques, no alimentes a los peces y no te lleves nada.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ecomuseo-de-guinea-el-hierro.html">el Ecomuseo de Guinea y sus lagartos gigantes</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ecomuseo-de-guinea-el-hierro.html">el Ecomuseo de Guinea y sus lagartos gigantes</a> y <a href="/blog/arbol-garoe-el-hierro.html">el Garoé, el árbol que daba agua</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

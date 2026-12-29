@@ -41,6 +41,8 @@ actividades:
     u: "https://www.civitatis.com/es/leon/excursion-cueva-valporquero/"
   - t: "Excursión a Las Médulas y Ponferrada"
     u: "https://www.civitatis.com/es/leon/excursion-medulas-ponferrada/"
+  - t: "Tour de los misterios y leyendas de León"
+    u: "https://www.civitatis.com/es/leon/tour-misterios-leyendas-leon/"
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
 ---

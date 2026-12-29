@@ -102,6 +102,8 @@ Te cuento qué ver y cuándo ir 👇
 
 <p>🛡️ A un paso tienes <a href="/blog/cehegin-que-ver.html">Cehegín</a>, con su casco de los cien escudos y participante en el concurso de Ferrero Rocher 2026.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/lorca-que-ver.html">qué ver en Lorca y su castillo</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -78,6 +78,8 @@ Te cuento fechas, horarios y qué ver en la ciudad de las termas 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Ourense</h2><ul><li><b>Mañana</b>: Catedral y casco histórico.</li><li><b>17:00</b>: Mercado del parque de San Lázaro.</li><li><b>19:00</b>: Poblado de Navidad y carrusel de la plaza Mayor (desde mediados de diciembre).</li><li><b>Para cenar</b>: Pulpo y empanada. Más en mi guía de <a href="/blog/ourense-que-ver.html">qué ver en Ourense</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/monasterio-de-oseira.html">el monasterio de Oseira</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

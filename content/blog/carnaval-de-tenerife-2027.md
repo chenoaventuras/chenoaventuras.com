@@ -34,6 +34,8 @@ actividades:
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/entrada-teleferico-teide-senderismo-pico/"
   - t: "Teide: tour de medio día con billete de teleférico"
     u: "https://www.getyourguide.es/tenerife-l350/volcan-del-teide-tour-de-medio-dia-y-billete-de-teleferico-t351351/"
+  - t: "Entrada al Palmetum de Santa Cruz"
+    u: "https://www.civitatis.com/es/santa-cruz-de-tenerife/entrada-palmetum/"
 faqTitulo: "Dudas sobre el Carnaval de Tenerife"
 faq:
   - q: "¿Cuándo es el Carnaval de Tenerife 2027?"

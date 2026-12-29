@@ -46,6 +46,8 @@ actividades:
     u: "https://www.civitatis.com/es/costa-adeje/excursion-teide/"
   - t: "Tour astronómico por el Teide desde el sur de Tenerife"
     u: "https://www.civitatis.com/es/costa-adeje/tour-astronomico-teide/"
+  - t: "Senderismo nocturno por el Teide con observación de estrellas"
+    u: "https://www.civitatis.com/es/las-canadas-del-teide/senderismo-nocturno-teide/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 updated: 2026-12-15

@@ -31,6 +31,8 @@ actividades:
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/visita-guiada-barrio-vegueta/"
   - t: "Free tour por Las Palmas de Gran Canaria"
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/free-tour-las-palmas/"
+  - t: "Entrada al acuario Poema del Mar"
+    u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/entrada-acuario-poema-mar/"
 faqTitulo: "Dudas sobre la Navidad en Las Palmas de Gran Canaria"
 faq:
   - q: "¿Cuándo se encienden las luces de Navidad en Las Palmas de Gran Canaria en 2026?"

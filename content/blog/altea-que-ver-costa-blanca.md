@@ -121,7 +121,7 @@ Y si te sobra media mañana, a media hora en coche tienes [Guadalest](/blog/guad
 
 <p>👉 Justo al lado, el contraste total: <a href="/blog/benidorm-que-ver.html">Benidorm y sus rascacielos</a>. Y hacia el norte, <a href="/blog/denia-que-ver.html">Dénia</a>, a la que llegas en el mismo TRAM.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/benidorm-fest-2027.html">Benidorm Fest 2027</a> y <a href="/blog/terra-mitica-benidorm.html">Terra Mítica</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/benidorm-fest-2027.html">Benidorm Fest 2027</a>, <a href="/blog/terra-mitica-benidorm.html">Terra Mítica</a> y <a href="/blog/aqualandia-benidorm.html">Aqualandia, el parque acuático de Benidorm</a>.</p>
 
 <!--faq-->
 

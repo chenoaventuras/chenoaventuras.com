@@ -90,6 +90,8 @@ Te cuento dónde bañarte, qué actividades hacer y qué rincones no te puedes p
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlas al máximo</h2><ul><li><b>Fuera de agosto, mejor</b>: en pleno verano hay mucha gente; en junio o septiembre se disfruta más.</li><li><b>Báñate solo en zonas autorizadas</b>: el parque está muy protegido y la normativa se vigila.</li><li><b>Visita la Cueva de Montesinos</b>: el guiño quijotesco perfecto para completar la escapada.</li><li><b>Acércate a <a href="/blog/villanueva-de-los-infantes.html">Villanueva de los Infantes</a></b>: a unos 40 minutos, con una de las plazas mayores más bonitas de La Mancha.</li><li><b>Llévate tu basura</b>: y respeta la vegetación de las orillas.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-real-que-ver.html">qué ver en Ciudad Real</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

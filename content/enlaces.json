@@ -123,11 +123,18 @@
   "aplec-del-caragol-lleida-2027": [
     "Aplec del Caragol"
   ],
+  "aqualandia-benidorm": [
+    "Aqualandia"
+  ],
   "aquarium-de-san-sebastian": [
     "Aquarium de San Sebastián"
   ],
   "aranjuez-que-ver": [
     "Aranjuez"
+  ],
+  "arbol-garoe-el-hierro": [
+    "árbol Garoé",
+    "Garoé"
   ],
   "arco-de-tajao-tenerife": [
     "Arco de Tajao"
@@ -637,6 +644,9 @@
   ],
   "ciudad-encantada-cuenca": [
     "Ciudad Encantada"
+  ],
+  "ciudad-real-que-ver": [
+    "Ciudad Real capital"
   ],
   "ciudad-rodrigo-pueblo-ferrero-rocher-2026": [
     "Ciudad Rodrigo, pueblo ganador de Ferrero Rocher"
@@ -1224,6 +1234,9 @@
   "logrono-que-ver": [
     "Logroño"
   ],
+  "lorca-que-ver": [
+    "castillo de Lorca"
+  ],
   "loro-parque-tenerife": [
     "Loro Parque"
   ],
@@ -1395,6 +1408,9 @@
   "monasterio-de-el-escorial": [
     "Monasterio de El Escorial",
     "Real Monasterio de El Escorial"
+  ],
+  "monasterio-de-oseira": [
+    "monasterio de Oseira"
   ],
   "monasterio-de-piedra": [
     "Monasterio de Piedra"
@@ -1699,6 +1715,10 @@
   "parque-de-cabarceno": [
     "Parque de la Naturaleza de Cabárceno",
     "Cabárceno"
+  ],
+  "parque-del-retiro": [
+    "Parque del Retiro",
+    "El Retiro"
   ],
   "parque-europa-torrejon": [
     "Parque Europa"
@@ -2309,6 +2329,9 @@
   "terra-mitica-benidorm": [
     "Terra Mítica"
   ],
+  "terra-natura-benidorm": [
+    "Terra Natura"
+  ],
   "territorio-artlanza-burgos": [
     "Artlanza",
     "Territorio Artlanza"
@@ -2367,6 +2390,10 @@
   "tour-bernabeu-madrid": [
     "Santiago Bernabéu",
     "Tour Bernabéu"
+  ],
+  "tour-metropolitano-madrid": [
+    "estadio Metropolitano",
+    "Tour del Metropolitano"
   ],
   "trasmoz-pueblo-maldito": [
     "Trasmoz"

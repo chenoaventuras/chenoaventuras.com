@@ -92,7 +92,7 @@ Un **puente romano** con cinco arcos, una catedral con un pórtico que recuerda 
 
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/ourense-que-ver/catedral2.webp" alt="Capiteles de la Catedral" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Capiteles de la Catedral</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/ourense-que-ver/puente.webp" alt="Puente Romano" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Puente Romano</figcaption></figure></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a> y <a href="/blog/monasterio-de-oseira.html">el monasterio de Oseira</a>.</p>
 
 <!--faq-->
 

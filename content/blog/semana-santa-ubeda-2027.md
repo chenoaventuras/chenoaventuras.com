@@ -36,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/ubeda/free-tour-ubeda/"
   - t: "Free tour por Baeza"
     u: "https://www.civitatis.com/es/baeza/free-tour-baeza/"
+  - t: "Baeza y Úbeda al completo con entradas"
+    u: "https://www.civitatis.com/es/baeza/oferta-ubeda-baeza-completo/"
 faqTitulo: "Dudas sobre la Semana Santa de Úbeda"
 faq:
   - q: "¿Cuándo es la Semana Santa de Úbeda 2027?"

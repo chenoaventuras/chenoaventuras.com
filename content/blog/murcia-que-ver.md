@@ -112,7 +112,7 @@ Una catedral que guarda el **corazón de un rey**. Un casino con un patio que pa
 
 Para seguir por la región: [Caravaca de la Cruz](/blog/caravaca-de-la-cruz.html), [Cehegín](/blog/cehegin-que-ver.html), [Cala Reona y Cabo de Palos](/blog/cala-reona-cabo-de-palos.html) y, en febrero, el [Carnaval de Águilas](/blog/carnaval-de-aguilas-2027.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a> y <a href="/blog/real-casino-de-murcia.html">Real Casino de Murcia</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a>, <a href="/blog/real-casino-de-murcia.html">Real Casino de Murcia</a> y <a href="/blog/lorca-que-ver.html">qué ver en Lorca y su castillo</a>.</p>
 
 <!--faq-->
 
