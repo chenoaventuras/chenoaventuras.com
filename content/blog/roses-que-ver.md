@@ -80,6 +80,8 @@ Y en una de ellas, el restaurante que cambió la cocina: **elBulli**, hoy museo.
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>La tramontana</b>: cuando sopla, la playa no se aguanta. Es buen día para museos.</li><li><b>Une a Dalí</b>: el <a href="/blog/teatro-museo-dali-figueres.html">museo de Figueres</a> está a 20 minutos.</li><li><b>Pájaros</b>: los Aiguamolls de l’Empordà quedan al lado, con flamencos y cigüeñas.</li><li><b>Más costa</b>: hacia el sur, <a href="/blog/islas-medas-estartit.html">las islas Medes</a>.</li></ul></div>
 
+<p>🏖️ Siguiendo la costa hacia el sur, para en <a href="/blog/begur-que-ver.html">Begur</a>: castillo y ocho calas.</p>
+
 <!--faq-->
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-cataluna-2027.html">carnavales de Cataluña</a> en 2027.</p>

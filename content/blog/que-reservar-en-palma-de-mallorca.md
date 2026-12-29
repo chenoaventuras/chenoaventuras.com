@@ -3,7 +3,7 @@ title: 'Qué reservar en Palma de Mallorca: catedral, Drach, Sóller y barco'
 seoTitle: 'Qué reservar en Palma: catedral, Drach, Sóller y barco'
 seoDescription: 'Qué reservar en Palma de Mallorca antes de ir: catedral, paseo en barco por la bahía, cuevas del Drach, excursión a Sóller y Valldemossa, y tour de tapas.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2026-12-11
+updated: 2026-12-29
 lugar: 'Palma de Mallorca'
 lat: 39.5675
 lng: 2.648
@@ -77,6 +77,8 @@ Palma se ve a pie, pero lo mejor de la isla queda fuera. Esto es lo que yo reser
 </ul>
 
 <p>🔥 El martes 19 de enero de 2027 es la <a href="/blog/sant-sebastia-palma-2027.html">Revetla de Sant Sebastià en Palma</a>: conciertos gratis en cinco plazas, hogueras y torrada en la calle.</p>
+
+<p>🏖️ ¿Te alojas en el este? Mira <a href="/blog/cala-millor-que-ver.html">qué ver en Cala Millor</a>.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a>, <a href="/blog/alcudia-que-ver.html">qué ver en Alcúdia</a>, <a href="/blog/castillo-de-bellver.html">el castillo de Bellver</a> y <a href="/blog/palma-aquarium.html">el Palma Aquarium</a>.</p>
 

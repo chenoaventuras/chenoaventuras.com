@@ -85,6 +85,8 @@ Un pueblo de piedra dorada en lo alto de una colina. Abajo, **campos de arroz**.
 
 Para completar la ruta: [islas Medas](/blog/islas-medas-estartit.html), [Girona](/blog/girona-que-ver.html), [Besalú](/blog/besalu-que-ver.html) y [Tossa de Mar](/blog/tossa-de-mar-ava-gardner.html).
 
+<p>🏖️ A un paso tienes <a href="/blog/begur-que-ver.html">Begur</a>, con castillo, casas indianas y ocho calas.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

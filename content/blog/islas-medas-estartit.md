@@ -86,6 +86,8 @@ Las **islas Medas**, frente a **L’Estartit**, llevan protegidas **desde 1983**
 
 Cerca: [Pals](/blog/pals-que-ver.html), [Girona](/blog/girona-que-ver.html), el [cabo de Creus](/blog/cabo-de-creus.html) y [Cadaqués](/blog/cadaques-que-ver.html).
 
+<p>🏖️ Más costa cerca: <a href="/blog/begur-que-ver.html">Begur y sus calas</a>. Las Medas se ven desde su castillo.</p>
+
 <!--faq-->
 
 <p>🏛️ Al norte de la bahía está <a href="/blog/roses-que-ver.html">Roses</a>, con una ciudad griega dentro de una fortaleza.</p>

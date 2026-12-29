@@ -3,7 +3,7 @@ title: 'Qué ver en Palma de Mallorca: la catedral junto al mar, el «ocho de lu
 seoTitle: 'Qué ver en Palma de Mallorca: catedral, Bellver y casco'
 seoDescription: 'Qué ver en Palma en 1 o 2 días: catedral, Almudaina (10 €), Bellver (gratis los domingos), baños árabes y casco antiguo. Precios y recorrido a pie.'
 date: 2026-10-12T13:00:00.000Z
-updated: 2026-12-28
+updated: 2026-12-29
 lugar: 'Palma de Mallorca'
 provincia: Islas Baleares
 lat: 39.5675
@@ -103,6 +103,8 @@ Te cuento qué ver, el famoso «ocho de luz» de la catedral, el castillo de Bel
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Foto en el Parc de la Mar</b>: la catedral reflejada al atardecer.</li><li><b>Bellver el domingo</b>: gratis y con las mejores vistas.</li><li><b>Mira el calendario</b>: si vas un 2 de febrero o 11 de noviembre, no te pierdas el «ocho».</li><li><b>Asómate a los portones</b>: los patios del casco antiguo son un tesoro escondido.</li><li><b>Ensaimada para llevar</b>: en su caja octogonal.</li><li><b>En Navidad</b>: mercados, belenes y Cabalgata en <a href="/blog/navidad-en-palma.html">la Navidad en Palma</a>.</li></ul></div>
 
 <p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>
+
+<p>🏖️ Al otro lado de la isla, <a href="/blog/cala-millor-que-ver.html">Cala Millor</a>: autobús directo todo el año.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a> y <a href="/blog/palma-aquarium.html">el Palma Aquarium</a>.</p>
 
