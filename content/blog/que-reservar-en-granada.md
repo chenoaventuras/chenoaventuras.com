@@ -3,7 +3,7 @@ title: 'Qué reservar en Granada: Alhambra, Albaicín y excursiones'
 seoTitle: 'Qué reservar en Granada: Alhambra, tours y excursiones'
 seoDescription: 'Qué reservar en Granada antes de ir: Alhambra y Palacios Nazaríes, free tour del Albaicín y Sacromonte, Cahorros de Monachil y Sierra Nevada.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2026-12-11
+updated: 2026-12-29
 lugar: 'Granada'
 provincia: 'Granada'
 lat: 37.1773
@@ -77,6 +77,8 @@ Granada gira alrededor de la Alhambra, pero tiene más planes buenos. Esto es lo
 <p>Más ciudades en <a href="/blog/que-reservar-en-espana.html">qué reservar en España</a>.</p>
 
 <p>📍 Si vienes a finales de mayo, coincide con el <a href="/blog/corpus-granada-2027.html">Corpus de Granada 2027</a>, la gran fiesta de la ciudad.</p>
+
+<p>♨️ Y sin reservar nada: las pozas termales de <a href="/blog/alhama-de-granada-que-ver.html">Alhama de Granada</a>.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a>, <a href="/blog/capilla-real-de-granada.html">Capilla Real de Granada</a> y <a href="/blog/catedral-de-granada.html">la catedral de Granada</a>.</p>
 

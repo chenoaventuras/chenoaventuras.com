@@ -132,6 +132,8 @@ En este post te cuento todo lo que necesitas: cómo conseguir entradas para la A
 
 <p>🏖️ ¿Te apetece mar? En una hora estás en <a href="/blog/almunecar-que-ver.html">Almuñécar</a>, la Costa Tropical.</p>
 
+<p>♨️ A una hora está <a href="/blog/alhama-de-granada-que-ver.html">Alhama de Granada</a>, al borde de un cañón y con pozas de agua caliente gratis.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/corpus-granada-2027.html">Corpus de Granada 2027</a>, <a href="/blog/salobrena-que-ver.html">qué ver en Salobreña</a>, <a href="/blog/albaicin-sacromonte-granada.html">Albaicín y Sacromonte</a> y <a href="/blog/capilla-real-de-granada.html">Capilla Real de Granada</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

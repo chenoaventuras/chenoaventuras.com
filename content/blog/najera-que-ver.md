@@ -77,6 +77,8 @@ Porque este pueblo de La Rioja fue **capital de un reino** 👇
 
 Sigue la ruta con [qué ver en Logroño](/blog/logrono-que-ver.html).
 
+<p>♨️ Otra escapada en La Rioja: <a href="/blog/arnedillo-que-ver.html">Arnedillo</a>, con aguas termales junto al río.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

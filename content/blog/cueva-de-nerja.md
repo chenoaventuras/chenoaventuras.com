@@ -87,6 +87,8 @@ Te cuento el horario de 2026, cuánto cuesta, cómo es la visita y cómo llegar 
 
 <p>🏖️ Sigue por la costa hasta <a href="/blog/almunecar-que-ver.html">Almuñécar y La Herradura</a>, a 20 minutos.</p>
 
+<p>♨️ Hacia el interior, por Ventas de Zafarraya, llegas a <a href="/blog/alhama-de-granada-que-ver.html">Alhama de Granada</a> y sus pozas termales.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/salobrena-que-ver.html">qué ver en Salobreña</a> y <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>.</p>
 
 <!--faq-->

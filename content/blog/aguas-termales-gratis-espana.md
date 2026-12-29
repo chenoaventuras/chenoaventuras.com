@@ -82,6 +82,8 @@ He mirado una por una **cuáles abren este invierno**, a qué temperatura están
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para acertar</h2><ul><li><b>Ve temprano y entre semana</b>: son pequeñas y no hay turnos.</li><li><b>Mira el río y la lluvia</b>: si ha llovido mucho, casi todas las de la orilla quedan fuera de juego.</li><li><b>Ten un plan B de pago cerca</b>: Outariz, La Hermida o el balneario de Alhama.</li><li><b>No hay socorrista</b>: con niños o si vas a solas, mucho cuidado.</li></ul></div>
 
+<p>♨️ Las dos que no fallan, con todos los detalles: <a href="/blog/arnedillo-que-ver.html">Arnedillo</a> y <a href="/blog/alhama-de-granada-que-ver.html">Alhama de Granada</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

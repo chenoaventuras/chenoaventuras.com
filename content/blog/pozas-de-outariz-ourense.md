@@ -80,6 +80,8 @@ Te cuento cómo llegar, cuándo ir y cómo evitar sorpresas 👇
 
 <p>♨️ ¿Buscas más sitios así? Mira las <a href="/blog/aguas-termales-gratis-espana.html">aguas termales gratis de España</a> que abren en invierno.</p>
 
+<p>♨️ Si buscas pozas gratis que abran todo el año, mira <a href="/blog/arnedillo-que-ver.html">Arnedillo</a>, en La Rioja, o <a href="/blog/alhama-de-granada-que-ver.html">Alhama de Granada</a>.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a>, <a href="/blog/monforte-de-lemos-que-ver.html">qué ver en Monforte de Lemos</a> y <a href="/blog/monasterio-de-oseira.html">el monasterio de Oseira</a>.</p>
 
 <!--faq-->

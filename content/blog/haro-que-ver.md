@@ -97,6 +97,8 @@ Te cuento qué ver, cómo visitar sus bodegas y alguna curiosidad que no conoce 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva las bodegas</b>: las visitas tienen plazas limitadas, sobre todo en fin de semana.</li><li><b>No conduzcas después de catar</b>: ve en tren o con alguien que no beba.</li><li><b>Tapea por la Herradura</b>: la zona de bares del casco histórico es perfecta para picar algo.</li><li><b>Combínalo con la Rioja Alavesa</b>: Laguardia está a media hora.</li></ul></div>
 
+<p>♨️ ¿Un baño caliente después de tanta bodega? En <a href="/blog/arnedillo-que-ver.html">Arnedillo</a> hay pozas termales gratis.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/condado-de-trevino.html">Condado de Treviño</a> y <a href="/blog/najera-que-ver.html">qué ver en Nájera</a>.</p>
 
 <!--faq-->

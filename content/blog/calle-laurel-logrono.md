@@ -72,6 +72,8 @@ Qué pedir en cada bar, a qué hora ir y cómo no acabar a cuatro patas 👇
 
 Antes de los pinchos, pásate por [qué ver en Logroño](/blog/logrono-que-ver.html).
 
+<p>♨️ Para el día siguiente: las pozas termales de <a href="/blog/arnedillo-que-ver.html">Arnedillo</a>, a menos de una hora.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/najera-que-ver.html">qué ver en Nájera</a>.</p>
 
 <!--faq-->
