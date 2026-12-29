@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Pamplona: el recorrido del encierro, las murallas, la Ciudadela y los pintxos del Casco Viejo'
 seoTitle: 'Qué ver en Pamplona: encierro, murallas y pintxos'
+seoDescription: 'Qué ver en Pamplona en un día: la calle Estafeta y el recorrido del encierro, la Plaza del Castillo, las murallas y la Ciudadela. Fuera de San Fermín.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Pamplona'
 provincia: Navarra

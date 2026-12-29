@@ -1,6 +1,7 @@
 ---
 title: 'Real Alcázar de Sevilla: qué ver, cómo entrar gratis y los rincones de Juego de Tronos'
 seoTitle: 'Real Alcázar de Sevilla: entradas, qué ver y trucos'
+seoDescription: 'Real Alcázar de Sevilla: entrada 15,50 €, quién entra gratis, qué ver dentro y cuánto tardas (2-3 horas). Con los rincones de Juego de Tronos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Real Alcázar de Sevilla'
 provincia: Sevilla

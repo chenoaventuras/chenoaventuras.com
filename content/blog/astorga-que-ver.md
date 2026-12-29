@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Astorga: el Palacio de Gaudí, chocolate y la Maragatería'
 seoTitle: 'Qué ver en Astorga: Palacio de Gaudí, catedral y chocolate'
+seoDescription: 'Qué ver en Astorga en un día: el palacio de Gaudí (10 €), la catedral, las murallas, el Museo del Chocolate y un buen cocido maragato.'
 date: 2026-10-10T08:00:00.000Z
 updated: 2026-12-29
 lugar: 'Astorga'

@@ -1,5 +1,6 @@
 ---
 title: "Medusas en el Mediterráneo: ¿son realmente peligrosas?"
+seoDescription: '¿Son peligrosas las medusas del Mediterráneo? Casi nunca. Cuáles pican de verdad, qué hacer si te rozan y qué remedios es mejor evitar.'
 date: 2026-09-09T18:40:33.000Z
 excerpt: Te cuento por qué casi nunca las medusas del Mediterráneo son un
   peligro real, cuáles sí lo son y qué hacer si te pica una en la playa.

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Málaga: la Alcazaba, Gibralfaro, la «Manquita», Picasso y espetos en la Malagueta'
 seoTitle: 'Qué ver en Málaga: Alcazaba, Gibralfaro y catedral'
+seoDescription: 'Qué ver en Málaga en 1, 2 o 3 días: Alcazaba y Gibralfaro (gratis los domingos por la tarde), catedral, Museo Picasso y Atarazanas. Precios.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Málaga'
 provincia: Málaga

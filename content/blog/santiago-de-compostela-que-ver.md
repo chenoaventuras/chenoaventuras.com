@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Santiago de Compostela: la catedral, el Pórtico de la Gloria, el botafumeiro y el Obradoiro'
 seoTitle: 'Qué ver en Santiago de Compostela: catedral y casco'
+seoDescription: 'Qué ver en Santiago en uno o dos días: la catedral y el Pórtico de la Gloria, cuándo vuela el botafumeiro, las cubiertas y el Mercado de Abastos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Santiago de Compostela'
 provincia: A Coruña

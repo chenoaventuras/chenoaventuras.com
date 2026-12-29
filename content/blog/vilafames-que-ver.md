@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Vilafamés: la Roca Grossa, el castillo y el MACVAC'
 seoTitle: 'Qué ver en Vilafamés (Castellón): Roca Grossa, castillo y museo'
+seoDescription: 'Qué ver en Vilafamés (Castellón): la Roca Grossa, una piedra gigante en plena calle, el castillo y un museo en un palacio gótico. Dónde aparcar.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Vilafamés'
 lat: 40.1088

@@ -1,5 +1,6 @@
 ---
 title: 'El secreto que esconde la puerta del baño del avión'
+seoDescription: '¿Se puede abrir desde fuera el baño de un avión aunque eches el pestillo? Sí. Por qué existe ese mecanismo y cuándo lo usa la tripulación.'
 date: 2026-05-17T17:30:37.000Z
 excerpt: 'Aunque eches el pestillo, la tripulación puede abrir la puerta del baño del avión desde fuera. Por qué existe este mecanismo y para qué se usa realmente.'
 cover: /assets/img/instagram/18107652725482001.webp

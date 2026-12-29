@@ -1,6 +1,7 @@
 ---
 title: 'Hotel Formentor: el hotel de Mallorca por el que pasaron Chaplin y Grace Kelly'
 seoTitle: 'Hotel Formentor (Mallorca): historia, famosos y la playa de Formentor'
+seoDescription: 'Chaplin, Churchill y Grace Kelly durmieron aquí. La historia del Hotel Formentor (1929), su playa, que es pública, y cómo llegar al faro en verano.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Platja de Formentor'
 lat: 39.9294

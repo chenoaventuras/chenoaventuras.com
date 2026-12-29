@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Lleida en un día: Seu Vella, La Suda, Paeria y vistas del Segre'
 seoTitle: 'Qué ver en Lleida: Seu Vella, castillo de la Suda y casco antiguo'
+seoDescription: 'Qué ver en Lleida: la Seu Vella (7 €, gratis el primer martes de mes), el castillo y el casco antiguo. A una hora de Barcelona en AVE.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Lleida'
 lat: 41.6176

@@ -1,6 +1,7 @@
 ---
 title: 'Barranco del Infierno (Tenerife): ruta, reserva y precio'
 seoTitle: 'Barranco del Infierno, Tenerife: ruta, reserva y precio'
+seoDescription: 'Barranco del Infierno (Adeje): reserva obligatoria, unos 15 €, 6,5 km en unas 3 horas hasta la cascada. Horarios, requisitos y cómo llegar.'
 date: 2026-10-11T08:00:00.000Z
 lugar: 'Barranco del Infierno'
 lat: 28.1278

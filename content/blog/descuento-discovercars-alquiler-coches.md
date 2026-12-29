@@ -1,5 +1,6 @@
 ---
 title: 'DiscoverCars: cómo comparo y alquilo coche para mis rutas'
+seoDescription: 'Cómo comparar y alquilar coche con DiscoverCars: precio total desde el principio y cancelación gratuita. En qué fijarte antes de reservar.'
 date: 2020-01-01T09:00:00.000Z
 excerpt: 'Por qué DiscoverCars es, para mí, la mejor forma de comparar y alquilar coche para tus rutas: precios transparentes y cancelación gratuita.'
 cover: /assets/descuentos/discovercars.webp

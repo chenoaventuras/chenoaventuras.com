@@ -1,6 +1,7 @@
 ---
 title: 'Castillo de Almonacid de Toledo: ruinas, historia y vistas de 360 grados'
 seoTitle: 'Castillo de Almonacid de Toledo: historia, cómo llegar y estado actual'
+seoDescription: 'El castillo de Almonacid, a 20 km de Toledo, perdió una torre en 2025. Cómo está hoy, si se puede subir, su historia y la batalla de 1809.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Almonacid de Toledo'
 lat: 39.7167

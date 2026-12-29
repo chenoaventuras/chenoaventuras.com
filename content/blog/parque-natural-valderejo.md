@@ -1,6 +1,7 @@
 ---
 title: 'Parque Natural de Valderejo: buitres, el desfiladero del Purón y pueblos abandonados en el rincón más salvaje de Álava'
 seoTitle: 'Parque Natural de Valderejo: rutas y qué ver'
+seoDescription: 'Valderejo (Álava): buitres leonados, el desfiladero del Purón y Ribera, un pueblo abandonado. Ruta gratis desde Lalastra, cómo llegar y consejos.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Valderejo'
 provincia: Álava

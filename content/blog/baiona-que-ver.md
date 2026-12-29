@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Baiona: Fortaleza de Monterreal, La Pinta y el paseo de Monte Boi'
 seoTitle: 'Qué ver en Baiona (Pontevedra): fortaleza, La Pinta y paseo'
+seoDescription: 'Qué ver en Baiona: la fortaleza de Monterreal, la réplica de La Pinta, la Virgen de la Roca y Cabo Silleiro. A 25 km de Vigo y todo a pie.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Baiona'
 lat: 42.1176

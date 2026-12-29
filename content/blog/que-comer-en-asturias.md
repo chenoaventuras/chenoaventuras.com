@@ -1,6 +1,7 @@
 ---
 title: 'Qué comer en Asturias: fabada, cachopo, sidra, quesos y dulces típicos (guía para no equivocarte)'
 seoTitle: 'Qué comer en Asturias: platos típicos, quesos y sidra'
+seoDescription: 'Qué comer en Asturias: fabada, cachopo, pote, cinco quesos con DOP, sidra y dulces como los carbayones. Qué es cada plato y cómo pedirlo.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Gastronomía de Asturias'
 lat: 43.3614

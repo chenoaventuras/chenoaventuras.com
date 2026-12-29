@@ -1,5 +1,6 @@
 ---
 title: 'Insta360: la marca de cámaras con la que grabo mis viajes'
+seoDescription: 'Código de descuento para el Insta360 Flow 2 Pro y por qué es el gimbal que uso para grabar mis viajes. Qué hace bien y para quién es.'
 date: 2020-01-01T09:00:00.000Z
 excerpt: 'Por qué Insta360 es, para mí, la mejor marca para grabar tus viajes: su gama de cámaras y gimbals, y el código de descuento para el Flow 2 Pro.'
 cover: /assets/descuentos/insta360.webp

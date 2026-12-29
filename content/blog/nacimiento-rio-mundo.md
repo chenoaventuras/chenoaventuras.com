@@ -1,6 +1,7 @@
 ---
 title: 'Nacimiento del río Mundo: la cascada que brota de una pared en Riópar y el misterioso «reventón»'
 seoTitle: 'Nacimiento del río Mundo (Riópar): ruta, reventón y consejos'
+seoDescription: 'Nacimiento del río Mundo (Riópar): cómo es la ruta a los Chorros, cuándo ocurre el reventón, qué época elegir y qué ver en Riópar Viejo.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Nacimiento del río Mundo'
 provincia: Albacete

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Zaragoza: el Pilar y su torre, la Aljafería, La Seo, el Tubo y la Zaragoza romana'
 seoTitle: 'Qué ver en Zaragoza: Pilar, Aljafería y La Seo'
+seoDescription: 'Qué ver en Zaragoza en un día: el Pilar (gratis) y su torre (6 €), la Aljafería, La Seo, la ciudad romana y tapas en el Tubo. Precios y plan.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Zaragoza'
 provincia: Zaragoza

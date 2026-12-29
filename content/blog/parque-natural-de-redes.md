@@ -1,6 +1,7 @@
 ---
 title: 'Parque Natural de Redes: la Ruta del Alba, Campo de Caso y los embalses del Nalón'
 seoTitle: 'Parque Natural de Redes: Ruta del Alba, rutas y qué ver'
+seoDescription: 'Parque Natural de Redes (Asturias): la Ruta del Alba, Brañagallones, Tanes y pueblos de montaña. Qué ruta elegir de las 42 que tiene.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Parque Natural de Redes'
 lat: 43.1747

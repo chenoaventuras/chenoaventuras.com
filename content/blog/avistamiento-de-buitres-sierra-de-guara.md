@@ -5,6 +5,7 @@ updated: 2026-10-09T10:00:00.000Z
 destino: pirineo-aragones
 lugar: 'Sierra de Guara'
 seoTitle: 'Avistamiento de buitres en la Sierra de Guara (Huesca)'
+seoDescription: 'Buitres y quebrantahuesos a pocos metros, en libertad, en la Sierra de Guara. Donativo de 10 €, unas 2 horas y con reserva. Cómo es la experiencia.'
 lat: 42.21
 lng: -0.19
 excerpt: 'En Santa Cilia de Panzano, Sierra de Guara, se puede observar en libertad a buitres leonados y quebrantahuesos. La única actividad de este tipo en España.'

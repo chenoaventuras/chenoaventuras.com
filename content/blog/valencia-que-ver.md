@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Valencia: Ciudad de las Artes, el casco antiguo, la Albufera y la paella de verdad'
 seoTitle: 'Qué ver en Valencia: imprescindibles, Albufera y paella'
+seoDescription: 'Qué ver en Valencia en 2 o 3 días: Ciudad de las Artes, la Lonja, el Miguelete, el Mercado Central y la Albufera al atardecer. Y dónde comer paella.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Valencia'
 provincia: Valencia

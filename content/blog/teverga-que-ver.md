@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Teverga: la Colegiata de San Pedro, el Parque de la Prehistoria y la Cueva Huerta'
 seoTitle: 'Qué ver en Teverga: colegiata, Prehistoria y Cueva Huerta'
+seoDescription: 'Qué ver en Teverga: el Parque de la Prehistoria, la colegiata de San Pedro, Cueva Huerta y la Senda del Oso. Plan para un día en Asturias.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Teverga'
 lat: 43.15

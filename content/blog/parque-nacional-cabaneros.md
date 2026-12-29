@@ -1,6 +1,7 @@
 ---
 title: 'Parque Nacional de Cabañeros: ciervos en la raña, la berrea, el Boquerón del Estena y rutas por el bosque mediterráneo'
 seoTitle: 'Parque Nacional de Cabañeros: rutas, berrea y qué ver'
+seoDescription: 'Cabañeros: la berrea en otoño, rutas gratis como el Boquerón del Estena y visitas en 4x4. Qué hacer, cuándo ir y cómo reservar.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Parque Nacional de Cabañeros'
 provincia: Ciudad Real

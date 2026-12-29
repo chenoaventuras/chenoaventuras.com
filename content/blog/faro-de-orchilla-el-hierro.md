@@ -1,6 +1,7 @@
 ---
 title: 'Faro de Orchilla (El Hierro): el antiguo meridiano cero y los miradores del Golfo'
 seoTitle: 'Faro de Orchilla (El Hierro): cómo llegar, meridiano cero y miradores'
+seoDescription: 'Faro de Orchilla (El Hierro), donde acababa el mundo: cómo llegar por carretera, el sendero al meridiano cero y los miradores de La Peña y Jinama.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Faro de Orchilla'
 lat: 27.7569

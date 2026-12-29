@@ -4,6 +4,7 @@ date: 2025-04-02T19:18:49.000Z
 destino: tenerife
 lugar: 'Arco de Tajao'
 seoTitle: 'Arco de Tajao (Tenerife): la roca más fotogénica del sur'
+seoDescription: 'Arco de Tajao: un arco volcánico de 30 metros en el sur de Tenerife, gratis y poco conocido. Cómo llegar, a qué hora ir y dónde comer pescado.'
 lat: 28.1157
 lng: -16.4729
 excerpt: 'El Arco de Tajao, en el sur de Tenerife, es un arco volcánico de 30 metros tallado por la erosión. Cómo llegar y cuándo ir para las mejores fotos.'

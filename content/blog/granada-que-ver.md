@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Granada: la Alhambra, el Albaicín, el Sacromonte y sus mejores miradores'
 seoTitle: 'Qué ver en Granada: Alhambra, Albaicín y miradores'
+seoDescription: 'Qué ver en Granada en dos días: Alhambra (21 €) y cómo conseguir entrada, Albaicín, San Nicolás, Sacromonte y dónde ir de tapas.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Granada'
 provincia: Granada

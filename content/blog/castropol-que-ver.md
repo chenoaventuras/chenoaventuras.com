@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Castropol: la villa de la ría del Eo, su casco histórico y la playa de Peñarronda'
 seoTitle: 'Qué ver en Castropol: ría del Eo, casco y playas'
+seoDescription: 'Qué ver en Castropol (Asturias): el casco histórico sobre la ría del Eo, la playa de Peñarronda y sus fiestas. Cómo llegar, justo enfrente de Ribadeo.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Castropol'
 lat: 43.5128

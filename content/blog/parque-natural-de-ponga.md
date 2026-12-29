@@ -1,6 +1,7 @@
 ---
 title: 'Parque Natural de Ponga: hayedo de Peloño, San Juan de Beleño y las mejores rutas'
 seoTitle: 'Parque Natural de Ponga: rutas, Peloño y qué ver'
+seoDescription: 'Parque Natural de Ponga (Asturias): el hayedo de Peloño, rutas fáciles y exigentes, fauna y San Juan de Beleño. Cómo llegar y cuándo ir.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Parque Natural de Ponga'
 lat: 43.1744

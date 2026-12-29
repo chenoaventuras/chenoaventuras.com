@@ -1,6 +1,7 @@
 ---
 title: 'Faro de Favàritx y s''Albufera des Grau: el paisaje lunar y el corazón salvaje del norte de Menorca'
 seoTitle: 'Faro de Favàritx y s''Albufera des Grau (Menorca)'
+seoDescription: 'Faro de Favàritx (Menorca): pizarra negra que parece la Luna. Cómo llegar en verano, cuando limitan el coche, Cala Presili y la Albufera des Grau.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Favàritx (Menorca)'
 provincia: Islas Baleares

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Tazones: el puerto pesquero donde desembarcó Carlos V, la Casa de las Conchas y el faro'
 seoTitle: 'Qué ver en Tazones: puerto, Casa de las Conchas y faro'
+seoDescription: 'Qué ver en Tazones: el puerto, la Casa de las Conchas, el faro y el lugar donde desembarcó Carlos I en 1517. Cómo llegar desde Villaviciosa, a 11 km.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Tazones'
 lat: 43.5428

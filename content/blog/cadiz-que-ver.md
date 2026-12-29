@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Cádiz: la Caleta, la catedral sobre el mar, la Torre Tavira y el barrio de la Viña'
 seoTitle: 'Qué ver en Cádiz: Caleta, catedral y Torre Tavira'
+seoDescription: 'Qué ver en Cádiz en uno o dos días: La Caleta, la catedral, la Torre Tavira, el barrio de la Viña y el mercado. Plan, precios y cómo llegar.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Cádiz'
 provincia: Cádiz

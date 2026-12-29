@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Formentera: el Caribe del Mediterráneo'
 seoTitle: 'Qué ver en Formentera: Ses Illetes, Far de la Mola y Cap de Barbaria'
+seoDescription: 'Qué ver en Formentera: Ses Illetes, Llevant, Cala Saona, los faros de La Mola y Barbaria. Ferry desde Ibiza (30-60 min), cuándo ir y cómo moverte.'
 date: 2026-10-11T11:20:00.000Z
 lugar: 'Formentera'
 lat: 38.7047

@@ -1,5 +1,6 @@
 ---
 title: 'Holafly: la eSIM que uso para tener internet en cada viaje'
+seoDescription: 'Holafly con 5 % de descuento: datos para viajar a más de 190 países sin cambiar de SIM. Cómo funciona la eSIM, cuándo compensa y cómo activarla.'
 date: 2020-01-01T09:00:00.000Z
 excerpt: 'Datos ilimitados en más de 190 países sin roaming ni SIM física: por qué Holafly es la eSIM que recomiendo para viajar, con 5% de descuento.'
 cover: /assets/descuentos/holafly.webp

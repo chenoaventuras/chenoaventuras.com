@@ -1,6 +1,7 @@
 ---
 title: 'Montaña Amarilla y Playa Francesa: la ruta del sur de La Graciosa, paso a paso'
 seoTitle: 'Montaña Amarilla y Playa Francesa (La Graciosa): ruta'
+seoDescription: 'Montaña Amarilla (La Graciosa): ruta de unos 4 km desde Caleta de Sebo por Playa Francesa y La Cocina. Distancias, dificultad y qué llevar.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'La Graciosa'
 provincia: Las Palmas

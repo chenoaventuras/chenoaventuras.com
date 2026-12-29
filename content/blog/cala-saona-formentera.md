@@ -1,6 +1,7 @@
 ---
 title: 'Cala Saona: la playa de Formentera para ver el atardecer (y cómo llegar sin agobios)'
 seoTitle: 'Cala Saona (Formentera): cómo llegar, aparcar y atardecer'
+seoDescription: 'Cala Saona (Formentera): arena blanca entre acantilados rojos y un gran atardecer. Cómo llegar, dónde aparcar, snorkel y paseo a Punta Rasa.'
 date: 2026-10-12T15:40:00.000Z
 lugar: 'Cala Saona'
 provincia: Islas Baleares

@@ -2,6 +2,7 @@
 coche: true
 title: 'Guía de Huesca en PDF: 15 lugares y ruta'
 seoTitle: 'Guía de Huesca gratis en PDF: Pirineo, Loarre y Alquézar'
+seoDescription: 'Guía de Huesca gratis en PDF: Ordesa, Aínsa, Canfranc, Panticosa, Loarre, San Juan de la Peña y Alquézar. Qué ver y cómo organizar el viaje.'
 date: 2026-10-18T10:10:00.000Z
 lugar: 'Huesca'
 excerpt: 'Mi guía de Huesca gratis en PDF: el Pirineo aragonés con Ordesa, Aínsa, Canfranc y Panticosa, y el prepirineo con Loarre, San Juan de la Peña y Alquézar.'

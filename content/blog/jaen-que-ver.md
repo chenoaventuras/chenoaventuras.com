@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Jaén: la catedral de Vandelvira, el castillo de Santa Catalina y los mayores baños árabes de España'
 seoTitle: 'Qué ver en Jaén: catedral, castillo y baños árabes'
+seoDescription: 'Qué ver en Jaén en un día: la catedral de Vandelvira (10 €), el castillo y su cruz con vistas, y los baños árabes. Plan, precios y dónde tapear.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Jaén'
 provincia: Jaén

@@ -4,6 +4,7 @@ date: 2025-11-02T20:31:17.000Z
 destino: cuenca
 lugar: 'Ventano del Diablo'
 seoTitle: 'Vía Ferrata del Ventano del Diablo: Hoz del Júcar'
+seoDescription: 'Vía ferrata del Ventano del Diablo (Cuenca): 2-3 horas sobre la Hoz del Júcar, entre 45 y 70 €. Nivel, requisitos y cómo reservar sin experiencia.'
 lat: 40.2356
 lng: -2.0893
 excerpt: 'La Vía Ferrata del Ventano del Diablo, en Cuenca, discurre sobre la Hoz del Júcar con puentes colgantes y pasos aéreos. Nivel, duración y cómo reservar.'

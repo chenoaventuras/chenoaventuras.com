@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Tapia de Casariego: playas, islas Pantorgas y Peñarronda en el occidente de Asturias'
 seoTitle: 'Qué ver en Tapia de Casariego: playas y fiestas'
+seoDescription: 'Qué ver en Tapia de Casariego: siete playas, las dunas de Peñarronda, el puerto y las fiestas de San Blas y el FID’O. Cómo llegar y consejos.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Tapia de Casariego'
 lat: 43.5706

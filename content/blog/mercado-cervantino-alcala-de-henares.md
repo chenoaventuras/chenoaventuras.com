@@ -4,6 +4,7 @@ date: 2025-10-14T09:02:48.000Z
 evento: true
 lugar: 'Alcalá de Henares'
 seoTitle: 'Mercado Cervantino de Alcalá de Henares: fechas y torneo'
+seoDescription: 'Mercado Cervantino de Alcalá de Henares, en octubre: entrada gratis y torneo de justas (unos 12 €). Fechas, qué ver y consejos para aparcar.'
 lat: 40.4821
 lng: -3.3639
 excerpt: 'El Mercado Cervantino de Alcalá de Henares recrea el siglo XVI con puestos gratuitos y un torneo de justas. Fechas y precio de la entrada.'

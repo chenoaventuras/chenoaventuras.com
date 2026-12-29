@@ -1,6 +1,7 @@
 ---
 title: 'Sagrada Familia: ya es la iglesia más alta del mundo'
 seoTitle: 'Sagrada Familia: precio de entradas, horario, torres y curiosidades'
+seoDescription: 'Sagrada Família: entrada desde 26 €, siempre online y con antelación. Qué no perderte dentro, cuánto se tarda, las torres y curiosidades.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Sagrada Familia, Barcelona'
 lat: 41.4037

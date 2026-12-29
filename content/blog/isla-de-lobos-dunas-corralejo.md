@@ -1,6 +1,7 @@
 ---
 title: 'Isla de Lobos y las Dunas de Corralejo: el norte salvaje de Fuerteventura'
 seoTitle: 'Isla de Lobos: permiso, ferry y Dunas de Corralejo'
+seoDescription: 'Isla de Lobos: cómo pedir el permiso gratis, ferry de 15 minutos desde Corralejo y qué ver en medio día. Con las dunas de Corralejo.'
 date: 2026-10-11T10:50:00.000Z
 lugar: 'Isla de Lobos'
 lat: 28.746

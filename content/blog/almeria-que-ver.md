@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Almería: la Alcazaba, la catedral-fortaleza, los refugios de la Guerra Civil y el Cable Inglés'
 seoTitle: 'Qué ver en Almería: Alcazaba, refugios y catedral'
+seoDescription: 'Qué ver en Almería en un día: la Alcazaba, la catedral-fortaleza, los refugios de la Guerra Civil y el Cable Inglés. Con ideas para Cabo de Gata.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Almería'
 provincia: Almería

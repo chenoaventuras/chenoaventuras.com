@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Santa Cruz de La Palma: balcones, Plaza de España y el Barco de la Virgen'
 seoTitle: 'Qué ver en Santa Cruz de La Palma: balcones, plaza y museo naval'
+seoDescription: 'Qué ver en Santa Cruz de La Palma en un día: los balcones de la Avenida Marítima, la calle Real y el Barco de la Virgen. Todo a pie: plan y consejos.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Santa Cruz de La Palma'
 lat: 28.6835

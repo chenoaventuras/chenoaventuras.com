@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Gijón en un día: Cimadevilla, Elogio del Horizonte, playa de San Lorenzo y la Laboral'
 seoTitle: 'Qué ver en Gijón en un día: imprescindibles, plan y consejos'
+seoDescription: 'Qué ver en Gijón en un día: Cimadevilla, el Elogio del Horizonte, San Lorenzo y la Laboral. Todo a pie, con qué comer y cómo llegar.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Gijón'
 lat: 43.5453

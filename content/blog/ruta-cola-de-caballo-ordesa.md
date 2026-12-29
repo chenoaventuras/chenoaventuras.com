@@ -1,6 +1,7 @@
 ---
 title: 'Ruta a la Cola de Caballo (Ordesa): distancia, desnivel y cómo llegar'
 seoTitle: 'Ruta a la Cola de Caballo en Ordesa: guía completa'
+seoDescription: 'Cola de Caballo (Ordesa): 17,5 km ida y vuelta, casi 6 horas andando y 500 m de desnivel. Autobús desde Torla (6 €), cascadas y consejos.'
 date: 2026-10-08T18:00:00.000Z
 destino: pirineo-aragones
 lugar: 'Ordesa'

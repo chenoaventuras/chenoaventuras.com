@@ -1,6 +1,7 @@
 ---
 title: 'Jerez de los Caballeros: la ciudad templaria de las torres barrocas, cuna de Vasco Núñez de Balboa'
 seoTitle: 'Qué ver en Jerez de los Caballeros (Badajoz)'
+seoDescription: 'Qué ver en Jerez de los Caballeros (Badajoz): la fortaleza templaria, la Torre Sangrienta, sus torres barrocas y la casa de Núñez de Balboa.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Jerez de los Caballeros'
 provincia: Badajoz

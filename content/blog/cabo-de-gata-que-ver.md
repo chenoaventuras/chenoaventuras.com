@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Cabo de Gata: Mónsul, Genoveses y calas salvajes'
 seoTitle: 'Qué ver en Cabo de Gata: playas, faro y acceso a Mónsul'
+seoDescription: 'Qué ver en Cabo de Gata en 1-3 días: Mónsul, Los Genoveses, el Arrecife de las Sirenas y San José. Cómo entrar en verano, con el coche limitado.'
 date: 2026-10-20T08:00:00.000Z
 lugar: 'Cabo de Gata'
 lat: 36.7219

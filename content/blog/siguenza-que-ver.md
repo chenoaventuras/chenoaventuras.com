@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Sigüenza: el Doncel, el castillo-parador y el Barranco del río Dulce'
 seoTitle: 'Qué ver en Sigüenza: catedral, Doncel, castillo y río Dulce'
+seoDescription: 'Qué ver en Sigüenza en un día: la catedral y el Doncel, el castillo-parador, la Plaza Mayor y el Tren Medieval. A menos de dos horas de Madrid.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Sigüenza'
 lat: 41.0687

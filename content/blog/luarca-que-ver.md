@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Luarca: la Villa Blanca de la Costa Verde, su puerto, el faro y la ermita de la Blanca'
 seoTitle: 'Qué ver en Luarca: puerto, faro, ermita y cómo llegar'
+seoDescription: 'Qué ver en Luarca: el puerto, el faro y la ermita de la Blanca, sobre el mar, y el casco junto al río Negro. A 90 km de Oviedo: cómo llegar.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Luarca'
 lat: 43.5438

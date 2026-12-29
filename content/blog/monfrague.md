@@ -1,6 +1,7 @@
 ---
 title: 'Monfragüe: el parque nacional de los buitres y el Salto del Gitano'
 seoTitle: 'Parque Nacional de Monfragüe: Salto del Gitano, castillo y rutas'
+seoDescription: 'Monfragüe (Cáceres): el Salto del Gitano, el castillo y los mejores miradores para ver buitres y águilas. Gratis: rutas, cuándo ir y cómo llegar.'
 date: 2026-10-11T09:30:00.000Z
 lugar: 'Monfragüe'
 lat: 39.8483

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Peñíscola: el castillo del Papa Luna, Juego de Tronos y la Serra d''Irta'
 seoTitle: 'Qué ver en Peñíscola: castillo, casco antiguo y el Bufador'
+seoDescription: 'Qué ver en Peñíscola: el castillo del Papa Luna (unos 5 €), el casco que salió en Juego de Tronos, el Bufador y la Serra d’Irta. Dónde aparcar.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Peñíscola'
 lat: 40.3594

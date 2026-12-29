@@ -4,6 +4,7 @@ date: 2026-01-28T20:10:11.000Z
 destino: marruecos
 lugar: 'Essaouira'
 seoTitle: 'Mercado de pescado de Essaouira: subastas en el muelle'
+seoDescription: 'Mercado de pescado de Essaouira: sardinas a la brasa por 5-8 €, a qué hora llegan las barcas y cómo pedir para que no te cobren de más.'
 lat: 31.5125
 lng: -9.77
 excerpt: 'El mercado de pescado del puerto de Essaouira (Marruecos): subastas a pie de muelle, sardinas recién llegadas y pescado que comes al momento.'

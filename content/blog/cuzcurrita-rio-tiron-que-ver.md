@@ -4,6 +4,7 @@ date: 2026-05-03T17:30:00.000Z
 lugar: 'Cuzcurrita de Río Tirón'
 provincia: La Rioja
 seoTitle: 'Cuzcurrita de Río Tirón: qué ver en La Rioja Alta'
+seoDescription: 'Qué ver en Cuzcurrita de Río Tirón (La Rioja): un castillo convertido en bodega, el puente medieval, el Mirador del Bolo y sus ermitas.'
 lat: 42.5405
 lng: -2.9636
 excerpt: 'Qué ver en Cuzcurrita de Río Tirón: el castillo de los Velasco hecho bodega, el puente medieval, el Mirador del Bolo y las ermitas de este pueblo riojano.'

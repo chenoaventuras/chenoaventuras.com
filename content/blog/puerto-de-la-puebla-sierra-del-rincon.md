@@ -3,6 +3,7 @@ title: 'Puerto de la Puebla: la ruta en coche que conecta tres pueblos con encan
 date: 2026-02-10T20:04:43.000Z
 lugar: 'Sierra del Rincón'
 seoTitle: 'Puerto de la Puebla: ruta en coche por la Sierra del Rincón'
+seoDescription: 'Puerto de la Puebla: ruta en coche por la Sierra del Rincón, a 110 km de Madrid. Qué ver en Montejo, Prádena y La Puebla, con el hayedo al lado.'
 lat: 41.03
 lng: -3.5
 excerpt: 'El Puerto de la Puebla conecta Montejo de la Sierra, Prádena del Rincón y La Puebla de la Sierra, en la Sierra del Rincón. Qué ver en cada uno de ellos.'

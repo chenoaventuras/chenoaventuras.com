@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Cáceres: la ciudad medieval donde se rodó Juego de Tronos'
 seoTitle: 'Qué ver en Cáceres: Ciudad Monumental, torres y Juego de Tronos'
+seoDescription: 'Qué ver en Cáceres en un día: la Ciudad Monumental, la Torre de Bujaco, el aljibe árabe y los rincones de Juego de Tronos. Y por qué dormir allí.'
 date: 2026-10-11T09:00:00.000Z
 lugar: 'Cáceres'
 lat: 39.4741

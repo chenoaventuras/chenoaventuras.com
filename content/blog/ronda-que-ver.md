@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Ronda: el Puente Nuevo, el Tajo y sus rincones'
 seoTitle: 'Qué ver en Ronda: Puente Nuevo, el Tajo y curiosidades'
+seoDescription: 'Qué ver en Ronda en un día: el Puente Nuevo desde arriba y desde abajo (pasarela, 12 €), los Baños Árabes y la Casa del Rey Moro. Plan y precios.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Ronda'
 lat: 36.7408

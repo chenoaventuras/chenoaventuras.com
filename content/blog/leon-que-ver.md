@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en León: la catedral de luz, el Panteón de los Reyes, Gaudí y tapas gratis en el Barrio Húmedo'
 seoTitle: 'Qué ver en León: catedral, San Isidoro y Barrio Húmedo'
+seoDescription: 'Qué ver en León en uno o dos días: la catedral y sus vidrieras (8 €), San Isidoro, la Casa Botines y el Barrio Húmedo, con tapa gratis.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'León'
 provincia: León

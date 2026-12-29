@@ -2,6 +2,7 @@
 title: 'GetYourGuide: dónde reservo tours y entradas con 5% de descuento'
 date: 2020-01-01T09:00:00.000Z
 seoTitle: 'GetYourGuide: reservar tours con 5% de descuento'
+seoDescription: 'GetYourGuide con 5 % de descuento: cómo usarlo para reservar entradas, tours y aventura, con cancelación gratuita. Mi experiencia y consejos.'
 excerpt: 'Por qué GetYourGuide es mi plataforma de referencia para reservar tours, entradas y actividades de aventura, con cancelación gratuita y 5% de descuento.'
 cover: /assets/descuentos/getyourguide.webp
 tags:

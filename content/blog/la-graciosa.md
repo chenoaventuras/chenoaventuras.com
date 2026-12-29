@@ -1,6 +1,7 @@
 ---
 title: 'La Graciosa: la isla sin carreteras asfaltadas de Canarias'
 seoTitle: 'La Graciosa: cómo llegar, Playa de las Conchas y qué ver'
+seoDescription: 'La Graciosa: ferry desde Órzola en 25 minutos (29 € ida y vuelta), Playa de las Conchas, Montaña Amarilla y cómo moverte en bici o 4x4 por la isla.'
 date: 2026-10-11T10:30:00.000Z
 updated: 2026-12-29
 lugar: 'La Graciosa'

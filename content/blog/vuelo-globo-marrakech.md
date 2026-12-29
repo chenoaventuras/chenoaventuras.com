@@ -4,6 +4,7 @@ date: 2025-12-07T10:43:00.000Z
 destino: marruecos
 lugar: 'Marrakech'
 seoTitle: 'Vuelo en globo en Marrakech: amanecer frente al Atlas'
+seoDescription: 'Volar en globo al amanecer cerca de Marrakech, con el Atlas de fondo: unos 90 €, 40-50 minutos en el aire. Qué incluye, requisitos y si merece la pena.'
 lat: 31.6295
 lng: -7.9811
 excerpt: 'Cómo es la experiencia de volar en globo aerostático al amanecer sobre Marrakech, con la cordillera del Atlas de fondo: qué incluye, precio y requisitos.'

@@ -4,6 +4,7 @@ date: 2025-03-10T19:57:48.000Z
 destino: tenerife
 lugar: 'Mirador de Chipeque'
 seoTitle: 'Mirador de Chipeque: el secreto mejor guardado de Tenerife'
+seoDescription: 'Mirador de Chipeque (Tenerife): el Teide sobre un mar de nubes, gratis y sin reserva. Cómo llegar por la TF-24, cuándo ir y ver las estrellas.'
 lat: 28.374
 lng: -16.4639
 excerpt: 'El Mirador de Chipeque, a más de 1.800 metros en Tenerife, ofrece vistas al Teide, mar de nubes y cielos estrellados. Cómo llegar y cuándo ir.'

@@ -1,5 +1,6 @@
 ---
 title: 'Guía de Cuenca: qué ver, aventura y la Serranía'
+seoDescription: 'Qué ver en Cuenca y su Serranía: Casas Colgadas, Ciudad Encantada (5 €), Uña y el río Cuervo. Con tirolina, vía ferrata, quads y barranquismo.'
 date: 2026-10-08T10:00:00.000Z
 destino: cuenca
 lugar: 'Cuenca'

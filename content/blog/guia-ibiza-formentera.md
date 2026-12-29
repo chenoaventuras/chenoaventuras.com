@@ -1,6 +1,7 @@
 ---
 title: 'Guía de Ibiza y Formentera en PDF: 9 lugares y ruta'
 seoTitle: 'Guía de Ibiza y Formentera gratis en PDF: qué ver'
+seoDescription: 'Guía de Ibiza y Formentera gratis en PDF: Dalt Vila, Es Vedrà, Cala Comte, Ses Illetes, Cap de Barbaria y Cala Saona, con la ruta para verlo todo.'
 date: 2026-10-18T10:00:00.000Z
 lugar: 'Ibiza y Formentera'
 excerpt: 'Mi guía de Ibiza y Formentera gratis en PDF: Dalt Vila, Es Vedrà, Cala Comte, Ses Illetes, el faro de Cap de Barbaria y Cala Saona, con ruta.'

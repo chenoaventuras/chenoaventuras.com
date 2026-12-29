@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Santo Domingo de la Calzada: la catedral del gallo y la gallina y el Camino'
 seoTitle: 'Qué ver en Santo Domingo de la Calzada: catedral, leyenda y consejos'
+seoDescription: 'Hay un gallo y una gallina vivos dentro de la catedral. Entrada (7 €), horario, la leyenda y qué ver en Santo Domingo de la Calzada en el Camino.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Santo Domingo de la Calzada'
 lat: 42.4416

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Betancuria: la antigua capital de Fuerteventura y el mirador de Morro Velosa'
 seoTitle: 'Qué ver en Betancuria (Fuerteventura): iglesia, museo y Morro Velosa'
+seoDescription: 'Qué ver en Betancuria (Fuerteventura) en medio día: Santa María, el museo gratis, el mirador de Morro Velosa y Vega de Río Palmas. Cómo llegar.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Betancuria'
 lat: 28.4259

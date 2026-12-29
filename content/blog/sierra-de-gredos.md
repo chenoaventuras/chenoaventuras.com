@@ -1,6 +1,7 @@
 ---
 title: 'Laguna Grande de Gredos: la ruta al corazón de la Sierra de Gredos'
 seoTitle: 'Laguna Grande de Gredos: ruta desde la Plataforma'
+seoDescription: 'Laguna Grande de Gredos desde la Plataforma: 13 km ida y vuelta, unas 4 horas y 700 m de desnivel. Aparcamiento (3 €), refugio Elola y consejos.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Laguna Grande de Gredos'
 lat: 40.258

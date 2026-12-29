@@ -1,6 +1,7 @@
 ---
 title: 'Los pueblos más bonitos de Asturias: 12 pueblos marineros y de montaña que no te puedes perder'
 seoTitle: 'Pueblos más bonitos de Asturias: 12 imprescindibles'
+seoDescription: 'Los pueblos más bonitos de Asturias: Lastres, Tazones, Luarca, Bulnes, Castropol, Taramundi… Qué ver en cada uno y cómo juntarlos en una ruta.'
 date: 2026-10-24T12:00:00.000Z
 lugar: 'Pueblos de Asturias'
 lat: 43.36

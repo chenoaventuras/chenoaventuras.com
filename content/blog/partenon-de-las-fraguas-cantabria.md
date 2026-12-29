@@ -4,6 +4,7 @@ date: 2026-05-13T17:23:11.000Z
 lugar: 'Las Fraguas'
 provincia: Cantabria
 seoTitle: 'El Partenón cántabro: la iglesia de Las Fraguas'
+seoDescription: 'Un Partenón en un pueblo de Cantabria: la iglesia de San Jorge, en Las Fraguas. Su historia, si se puede entrar y cómo llegar desde Santander.'
 lat: 43.1932
 lng: -4.0542
 excerpt: 'La iglesia de San Jorge, en Las Fraguas (Cantabria), es un templo neoclásico con 40 columnas corintias que recuerda al Partenón. Historia y visita.'

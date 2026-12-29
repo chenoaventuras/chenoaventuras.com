@@ -1,6 +1,7 @@
 ---
 title: 'Cuevas del Águila y Arenas de San Pedro: la cueva que descubrieron cinco niños y el castillo de la Triste Condesa'
 seoTitle: 'Cuevas del Águila y Arenas de San Pedro: qué ver'
+seoDescription: 'Cuevas del Águila (Ávila): las encontraron cinco chavales en 1963. Precio, cómo es la visita y qué ver en Arenas de San Pedro en un día.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Arenas de San Pedro'
 provincia: Ávila

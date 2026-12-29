@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Alicante en un día: Castillo de Santa Bárbara, Explanada, Santa Cruz y Postiguet'
 seoTitle: 'Qué ver en Alicante en un día: imprescindibles, plan y consejos'
+seoDescription: 'Qué ver en Alicante en un día: castillo de Santa Bárbara (gratis; ascensor, 2,70 €), Santa Cruz, la Explanada y el Postiguet. Plan a pie y consejos.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Alicante'
 lat: 38.3452

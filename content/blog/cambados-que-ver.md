@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Cambados: la capital del Albariño, las ruinas de Santa Mariña y la torre de San Sadurniño'
 seoTitle: 'Qué ver en Cambados: Albariño, Santa Mariña y Fefiñáns'
+seoDescription: 'Qué ver en Cambados, capital del albariño: Pazo de Fefiñáns, las ruinas de Santa Mariña, San Tomé y dónde visitar una bodega. Plan de un día.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Cambados'
 provincia: Pontevedra

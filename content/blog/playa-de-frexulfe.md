@@ -1,6 +1,7 @@
 ---
 title: 'Playa de Frexulfe: la playa salvaje de Navia, monumento natural, cómo llegar y consejos'
 seoTitle: 'Playa de Frexulfe: cómo llegar y consejos (Navia)'
+seoDescription: 'Playa de Frexulfe (Navia): 800 metros de arena fina entre acantilados y buen oleaje, a 5 km del pueblo. Cómo llegar, normas y precauciones.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Playa de Frexulfe'
 lat: 43.5597

@@ -1,6 +1,7 @@
 ---
 title: 'Ruta del Alba (Redes): recorrido, dificultad y consejos de una de las mejores rutas de Asturias'
 seoTitle: 'Ruta del Alba: recorrido y consejos (Parque de Redes)'
+seoDescription: 'Ruta del Alba (Redes, Asturias): unos 7 km fáciles por las Foces de Llaímo desde Soto de Agües. Dónde aparcar, mejor época y consejos.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Ruta del Alba'
 lat: 43.2019

@@ -4,6 +4,7 @@ date: 2025-11-24T19:59:22.000Z
 destino: cuenca
 lugar: 'Villalba de la Sierra'
 seoTitle: 'Ruta en quad por la Serranía de Cuenca: entre pinares'
+seoDescription: 'Ruta en quad por la Serranía de Cuenca: 30 minutos o 1 hora, siempre con guía. Carnet de coche para conducir y acompañantes desde 7 años.'
 lat: 40.2356
 lng: -2.0893
 excerpt: 'La ruta en quad por la Serranía de Cuenca combina pistas forestales, miradores naturales y desniveles entre pinares. Duración, precio y requisitos.'

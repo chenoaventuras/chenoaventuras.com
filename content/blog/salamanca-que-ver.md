@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Salamanca: la Plaza Mayor, la rana de la Universidad, las dos catedrales y las mejores vistas'
 seoTitle: 'Qué ver en Salamanca: Plaza Mayor, rana y catedrales'
+seoDescription: 'Qué ver en Salamanca en uno o dos días: Plaza Mayor, la rana de la Universidad, las catedrales y sus torres, y la Casa Lis. Precios y plan.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Salamanca'
 provincia: Salamanca

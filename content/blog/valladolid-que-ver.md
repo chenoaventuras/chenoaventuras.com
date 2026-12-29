@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Valladolid: la plaza mayor que copiaron todas, San Gregorio, Colón, Cervantes y tapas de concurso'
 seoTitle: 'Qué ver en Valladolid: imprescindibles y tapas'
+seoDescription: 'Qué ver en Valladolid en un día: Plaza Mayor, San Pablo, Museo de Escultura y Campo Grande, con ruta de pinchos. A una hora de Madrid en AVE.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Valladolid'
 provincia: Valladolid

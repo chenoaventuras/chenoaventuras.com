@@ -1,5 +1,6 @@
 ---
 title: 'Basura en el mar: snorkel en Cabo de Palos'
+seoDescription: 'Lo que me encontré en el fondo haciendo snorkel en Cabo de Palos, y por qué la basura marina sigue siendo un problema de verdad en el Mediterráneo.'
 date: 2026-09-28T07:00:00.000Z
 destino: cabo-de-palos
 lugar: 'Cabo de Palos'

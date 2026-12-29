@@ -1,6 +1,7 @@
 ---
 title: 'Guía de Cantabria en PDF: 20 lugares y una ruta de 5 días'
 seoTitle: 'Guía de Cantabria gratis en PDF: qué ver y ruta de 5 días'
+seoDescription: 'Guía de Cantabria gratis en PDF: ruta de 5 días por Santander, Cabárceno, Altamira, El Soplao, Costa Quebrada y los Picos de Europa.'
 date: 2026-10-17T10:00:00.000Z
 updated: 2026-12-29
 lugar: 'Cantabria'

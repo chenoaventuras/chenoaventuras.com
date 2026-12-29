@@ -1,6 +1,7 @@
 ---
 title: 'Catedral de Sevilla: la catedral gótica más grande del mundo'
 seoTitle: 'Catedral de Sevilla: curiosidades, Giralda y tumba de Colón'
+seoDescription: 'Catedral de Sevilla: 13 € online con la Giralda incluida, visita de 1,5-2 horas. La tumba de Colón, el lagarto de la puerta y consejos sin colas.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Catedral de Sevilla'
 lat: 37.3857

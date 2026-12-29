@@ -1,6 +1,7 @@
 ---
 title: 'Las mejores playas de Asturias: 10 playas increíbles, cómo llegar y cuándo ir'
 seoTitle: 'Mejores playas de Asturias: 10 imprescindibles y cómo llegar'
+seoDescription: 'Las mejores playas de Asturias: Silencio, Torimbia, Rodiles, Barayo y más. Cuál elegir, cómo llegar y cuáles desaparecen con la marea alta.'
 date: 2026-10-24T12:00:00.000Z
 lugar: 'Playas de Asturias'
 lat: 43.45

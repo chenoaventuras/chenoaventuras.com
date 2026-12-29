@@ -1,6 +1,7 @@
 ---
 title: 'Finca Antigua: la bodega de La Mancha donde el vino se cuenta con alma'
 seoTitle: 'Finca Antigua (Los Hinojosos): visita a la bodega y cata'
+seoDescription: 'Visita a Finca Antigua (Los Hinojosos, Cuenca): 2 horas entre viñedos y cata de viura, crianza y moscatel. Cómo es y cómo reservar.'
 date: 2026-10-10T18:00:00.000Z
 lugar: 'Finca Antigua'
 lat: 39.6058

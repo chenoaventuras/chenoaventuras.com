@@ -1,5 +1,6 @@
 ---
 title: 'Barranquismo en Cuenca: descenso de cañones en el río Júcar'
+seoDescription: 'Barranquismo en el cañón del Júcar, a 20 minutos de Cuenca: unas 3 horas, alrededor de 40 €. Qué incluye, requisitos y cómo reservar. Lo probé.'
 date: 2026-07-05T08:00:47.000Z
 destino: cuenca
 lugar: 'Cuenca'

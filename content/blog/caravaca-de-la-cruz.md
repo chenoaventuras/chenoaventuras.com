@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Caravaca de la Cruz: la Vera Cruz y los Caballos del Vino'
 seoTitle: 'Qué ver en Caravaca de la Cruz: Vera Cruz, castillo y fiestas'
+seoDescription: 'Qué ver en Caravaca de la Cruz en un día: la Vera Cruz dentro del castillo, los Caballos del Vino y las Fuentes del Marqués. A una hora de Murcia.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Caravaca de la Cruz'
 lat: 38.106
