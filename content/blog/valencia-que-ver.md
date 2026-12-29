@@ -136,6 +136,8 @@ Te cuento qué ver en Valencia, cómo organizarte, dónde comer una **paella de 
 
 <p>🎬 La Ciudad de las Artes es Coruscant en la serie «Andor»: mira <a href="/blog/star-wars-en-espana.html">los lugares de Star Wars en España</a>.</p>
 
+<p>🏰 A 35 minutos en Cercanías: <a href="/blog/cullera-que-ver.html">Cullera</a>, con castillo, playa y arroces.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-de-las-artes-y-las-ciencias-valencia.html">Ciudad de las Artes y las Ciencias</a> y <a href="/blog/iglesia-de-san-nicolas-valencia.html">la iglesia de San Nicolás</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -86,6 +86,8 @@ Te cuento qué ver en el Muelle de las Carabelas, La Rábida, Palos de la Fronte
 
 <p>🐟 En la costa de Huelva, no te pierdas la subasta de la lonja: <a href="/blog/isla-cristina-que-ver.html">qué ver en Isla Cristina</a>.</p>
 
+<p>🏖️ ¿Buscas playa cerca? <a href="/blog/punta-umbria-que-ver.html">Punta Umbría</a>, a media hora: 13 kilómetros de arena y pinar.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/niebla-que-ver.html">qué ver en Niebla</a>, <a href="/blog/ayamonte-que-ver.html">qué ver en Ayamonte</a>, <a href="/blog/huelva-que-ver.html">qué ver en Huelva</a> y <a href="/blog/muelle-de-las-carabelas.html">el Muelle de las Carabelas</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

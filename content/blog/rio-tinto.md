@@ -103,6 +103,8 @@ Te cuento por qué es así y cómo verlo de cerca 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/gruta-de-las-maravillas-aracena.html">Gruta de las Maravillas</a>, <a href="/blog/aracena-que-ver.html">qué ver en Aracena</a> y <a href="/blog/pena-de-arias-montano-alajar.html">Alájar</a>.</p>
 
+<p>🇬🇧 Los ingleses de la mina veraneaban en <a href="/blog/punta-umbria-que-ver.html">Punta Umbría</a>: aún se puede ver cómo eran sus casas.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/muelle-de-las-carabelas.html">el Muelle de las Carabelas</a>.</p>
 
 <!--faq-->

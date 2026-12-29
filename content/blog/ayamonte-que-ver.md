@@ -79,6 +79,8 @@ Pueblo de pescadores, plazas de azulejos, marismas y kilómetros de playa. Lo ti
 
 Más de la zona: [qué ver en Huelva colombina](/blog/lugares-colombinos-huelva.html), [Niebla](/blog/niebla-que-ver.html) y [El Rocío](/blog/el-rocio-donana.html).
 
+<p>🏖️ Siguiendo la costa hacia Huelva, no te pierdas <a href="/blog/punta-umbria-que-ver.html">Punta Umbría</a> y sus Enebrales.</p>
+
 <!--faq-->
 
 <p>🐟 En la costa de Huelva, no te pierdas la subasta de la lonja: <a href="/blog/isla-cristina-que-ver.html">qué ver en Isla Cristina</a>.</p>

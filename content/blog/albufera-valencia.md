@@ -87,6 +87,8 @@ Te cuento cómo hacer el paseo en barca, dónde ver el atardecer, qué comer en 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Barca al atardecer</b>: la experiencia más bonita.</li><li><b>Llega pronto</b> a la Gola de Pujol para aparcar.</li><li><b>Repelente de mosquitos</b> en verano.</li><li><b>Paella a mediodía</b>: en Valencia, el arroz es para comer, no para cenar.</li><li><b>Invierno para aves</b>, verano para playa.</li></ul></div>
 
+<p>🏰 Si sigues hacia el sur, los arrozales acaban en <a href="/blog/cullera-que-ver.html">Cullera</a> y su castillo.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-de-las-artes-y-las-ciencias-valencia.html">Ciudad de las Artes y las Ciencias</a> y <a href="/blog/catedral-de-valencia.html">la catedral de Valencia y el Miguelete</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

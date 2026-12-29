@@ -76,7 +76,7 @@ Qué ver en un día, dónde comer choco y qué hay cerca 👇
 
 <p>🐟 En la costa de Huelva, no te pierdas la subasta de la lonja: <a href="/blog/isla-cristina-que-ver.html">qué ver en Isla Cristina</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/muelle-de-las-carabelas.html">el Muelle de las Carabelas</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/punta-umbria-que-ver.html">qué ver en Punta Umbría</a> y <a href="/blog/muelle-de-las-carabelas.html">el Muelle de las Carabelas</a>.</p>
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-andalucia-2027.html">carnavales de Andalucía</a> en 2027.</p>
 

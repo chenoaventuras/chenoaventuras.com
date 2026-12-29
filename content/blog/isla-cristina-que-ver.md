@@ -77,6 +77,8 @@ Te cuento qué ver, a qué hora entrar en la lonja y qué paseo en barco elegir 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Ven entre semana</b>: en sábado y domingo no hay subasta.</li><li><b>Pregunta el precio de la gamba</b>: va por kilos y según el tamaño. Que te lo digan antes.</li><li><b>Lleva repelente</b>: al anochecer, en las marismas hay mosquitos.</li><li><b>Ayamonte y Portugal</b>: <a href="/blog/ayamonte-que-ver.html">Ayamonte</a> está a 20 minutos, y de allí sale el barco al Algarve.</li><li><b>En febrero, Carnaval</b>: es de los más antiguos de Andalucía. Aquí, <a href="/blog/carnaval-de-isla-cristina-2027.html">las fechas de 2027</a>.</li></ul></div>
 
+<p>🏖️ Siguiendo la costa hacia Huelva, no te pierdas <a href="/blog/punta-umbria-que-ver.html">Punta Umbría</a> y sus Enebrales.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
