@@ -84,6 +84,8 @@ En <strong>2027</strong> van del <strong>4 al 12 de octubre</strong>, según las
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/muralla-romana-de-lugo.html">muralla romana de Lugo</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

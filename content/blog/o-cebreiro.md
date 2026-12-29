@@ -75,7 +75,7 @@ Te cuento qué ver, cuándo ir y cómo llegar 👇
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/monforte-de-lemos-que-ver.html">qué ver en Monforte de Lemos</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/monforte-de-lemos-que-ver.html">qué ver en Monforte de Lemos</a> y <a href="/blog/muralla-romana-de-lugo.html">muralla romana de Lugo</a>.</p>
 
 <!--faq-->
 

@@ -79,6 +79,8 @@ La **isla de San Simón**, al fondo de la **ría de Vigo**, es preciosa por fuer
 
 Sigue por la zona: [qué ver en Vigo](/blog/vigo-que-ver.html), las [islas Cíes](/blog/islas-cies.html) y [Combarro](/blog/combarro-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/isla-de-ons.html">isla de Ons</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

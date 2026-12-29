@@ -106,7 +106,7 @@ Te cuento qué ver, cuándo ir para tener las mejores fotos (la marea importa, y
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira la tabla de mareas</b>: es lo que más cambia la visita.</li><li><b>Ve temprano o al atardecer</b>: a mediodía en verano es un hormiguero.</li><li><b>Calzado que agarre</b>: el granito mojado resbala mucho.</li><li><b>Combina con Poio y Pontevedra</b>: en un mismo día te da tiempo a las tres cosas.</li><li><b>Prueba antes de comprar licor</b>: en todas las tiendas te dejan.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/isla-de-san-simon.html">isla de San Simón</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/isla-de-san-simon.html">isla de San Simón</a> y <a href="/blog/isla-de-ons.html">isla de Ons</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

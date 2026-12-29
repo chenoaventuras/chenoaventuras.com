@@ -98,7 +98,7 @@ Te cuento qué ver, el porqué de su fama de ciudad sin coches, la historia del 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Aparca fuera y olvídate del coche</b>: la ciudad está hecha para caminar.</li><li><b>Tapea en la Verdura</b>: al caer la tarde se llena de ambiente.</li><li><b>Entra al museo</b>: es gratis y muy completo.</li><li><b>Lleva paraguas</b>: en las Rías Baixas llueve con frecuencia.</li><li><b>Ve en septiembre</b>: Feira Franca, buen tiempo y menos gente.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/isla-de-san-simon.html">isla de San Simón</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/isla-de-san-simon.html">isla de San Simón</a> y <a href="/blog/isla-de-ons.html">isla de Ons</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

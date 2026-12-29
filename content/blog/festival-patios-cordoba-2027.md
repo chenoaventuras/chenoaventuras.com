@@ -1,8 +1,9 @@
 ---
 title: 'Festival de los Patios de Córdoba 2027: fechas, horario y cómo recorrerlos'
-seoTitle: 'Patios de Córdoba 2027: fechas, horario y mapa del festival'
-seoDescription: 'Festival de los Patios de Córdoba 2027: del 3 al 16 de mayo según las guías. Entrada gratuita, barrios clave, consejos y qué ver cerca.'
+seoTitle: 'Patios de Córdoba 2027: fechas oficiales, horario y rutas'
+seoDescription: 'Patios de Córdoba 2027: del 3 al 16 de mayo, fechas ya aprobadas por el Ayuntamiento. Horario, entrada gratis, las cinco rutas y qué días hay menos colas.'
 date: 2026-12-24T10:00:00.000Z
+updated: 2026-12-29
 lugar: 'Córdoba'
 provincia: 'Córdoba'
 lat: 37.8789
@@ -19,7 +20,7 @@ eventoInfo:
   organizador: 'Ayuntamiento de Córdoba'
   web: 'https://www.cordoba.es/'
   precioMin: 0
-excerpt: 'El Festival de los Patios de Córdoba 2027 sería del 3 al 16 de mayo. Entrada gratuita, barrios clave y consejos para recorrerlos.'
+excerpt: 'El Festival de los Patios de Córdoba 2027 es del 3 al 16 de mayo. Entrada gratuita, barrios clave y consejos para recorrerlos sin colas.'
 cover: /assets/img/blog/cordoba-patios-juderia/patio.webp
 tags:
   - Actividades
@@ -38,7 +39,7 @@ actividades:
 faqTitulo: "Dudas sobre el Festival de los Patios"
 faq:
   - q: "¿Cuándo es el Festival de los Patios de Córdoba 2027?"
-    a: "Según las guías, del 3 al 16 de mayo de 2027. Aún no es oficial; siempre cae en la primera quincena de mayo."
+    a: "Del lunes 3 al domingo 16 de mayo de 2027. Son las fechas del calendario de fiestas que aprobó el Ayuntamiento de Córdoba en octubre de 2026."
   - q: "¿Se paga por entrar en los patios?"
     a: "Los patios del concurso se visitan gratis. Otros, como los del Palacio de Viana, tienen entrada."
   - q: "¿Qué horario tienen los patios?"
@@ -52,9 +53,9 @@ faq:
 ---
 El **Festival de los Patios de Córdoba** es una de las citas más bonitas de la primavera en España. Durante unos días de **mayo**, decenas de patios privados abren sus puertas para que cualquiera los visite. Desde 2012 es **Patrimonio Cultural Inmaterial de la Humanidad** por la UNESCO.
 
-En **2027**, según las fechas que dan las guías, sería del **lunes 3 al domingo 16 de mayo**. Te cuento cómo es y cómo organizarte 👇
+En **2027** es del **lunes 3 al domingo 16 de mayo**. Te cuento cómo es y cómo organizarte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Festival de los Patios de Córdoba 2027</strong> se celebraría del <strong>3 al 16 de mayo</strong>. Las visitas a los patios del concurso son <strong>gratuitas</strong>; en 2026 el horario fue de 11:00 a 14:00 y de 18:00 a 22:00. <em>Las fechas de 2027 aún no son oficiales; siempre caen en la primera quincena de mayo. Confírmalas en el Ayuntamiento de Córdoba.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el Festival de los Patios de Córdoba 2027 es del <strong>3 al 16 de mayo</strong>, según el calendario aprobado por el Ayuntamiento. <strong>Entrar es gratis</strong>. En 2026 abrieron 53 patios en cinco rutas, de <strong>11:00 a 14:00 y de 18:00 a 22:00</strong>; el horario de 2027 sale en primavera. Ve entre semana: un solo sábado de 2026 sumó 95.000 visitas.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌸</b><span>Patios con flores</span></div><div><b>🏆</b><span>Concurso</span></div><div><b>🆓</b><span>Entrada gratuita</span></div><div><b>🏘️</b><span>Judería</span></div><div><b>🕌</b><span>Mezquita</span></div></div>
@@ -68,7 +69,7 @@ En **2027**, según las fechas que dan las guías, sería del **lunes 3 al domin
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Cómo organizarte</span><h2>Consejos para recorrer los patios</h2></div>
-<div class="guide__howto"><ul><li><b>Descarga el mapa oficial</b> en la web del Ayuntamiento: los patios están agrupados por barrios.</li><li><b>Barrios clave:</b> San Basilio (el más famoso y concurrido), Santa Marina y San Lorenzo (más tranquilos), y la judería.</li><li><b>Ve entre semana</b> y a primera hora de la mañana o de la tarde: los fines de semana hay colas.</li><li><b>Mayo cordobés:</b> el festival coincide con las Cruces de Mayo (a principios de mes) y precede a la <a href="/blog/feria-de-cordoba-2027.html">Feria de Córdoba</a> (del 22 al 29 de mayo).</li></ul></div>
+<div class="guide__howto"><ul><li><b>Descarga el mapa oficial</b> en la web del Ayuntamiento: los patios están agrupados por barrios.</li><li><b>Barrios clave:</b> San Basilio (el más famoso y concurrido), Santa Marina y San Lorenzo (más tranquilos), y la judería.</li><li><b>Ve entre semana</b> y a primera hora de la mañana o de la tarde: los fines de semana hay colas.</li><li><strong>Mayo cordobés:</strong> justo antes son las <a href="/blog/cruces-de-mayo-cordoba-2027.html">Cruces de Mayo</a> (28 de abril al 2 de mayo) y después, la <a href="/blog/feria-de-cordoba-2027.html">Feria de Córdoba</a> (22 al 29 de mayo).</li></ul></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva alojamiento pronto</b>: Córdoba se llena en mayo.</li><li><b>Calzado cómodo</b>: se anda mucho por callejuelas empedradas.</li><li><b>Respeta a los vecinos</b>: son patios de casas particulares.</li><li><b>Combina con la ciudad</b>: <a href="/blog/cordoba-patios-juderia.html">patios y judería de Córdoba</a>, la <a href="/blog/mezquita-de-cordoba.html">Mezquita</a> y <a href="/blog/feria-de-abril-sevilla-2027.html">la Feria de Abril de Sevilla</a>, un mes antes.</li></ul></div>
 
@@ -82,4 +83,4 @@ En **2027**, según las fechas que dan las guías, sería del **lunes 3 al domin
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas según guías de calendario de fiestas (consultadas el 23 de diciembre de 2026); el programa oficial de 2027 no está publicado y puede cambiar. El horario citado es el de 2026. Fotos: archivo de Chenoaventuras.</p>
+<p class="guide__note">Fechas según el calendario de fiestas populares aprobado por la Junta de Gobierno Local del Ayuntamiento de Córdoba (acuerdo 1215/26, octubre de 2026), que admite cambios puntuales. Horario y cifras, de 2026. Consultado el 29 de diciembre de 2026. Fotos: archivo de Chenoaventuras.</p>

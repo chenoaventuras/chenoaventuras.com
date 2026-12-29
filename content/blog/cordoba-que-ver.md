@@ -98,6 +98,8 @@ Una **mezquita que es catedral**, un puente romano, una judería de calles estre
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazar-reyes-cristianos-cordoba.html">Alcázar de Córdoba</a>.</p>
 
+<p>🌹 Si vas en primavera: las <a href="/blog/cruces-de-mayo-cordoba-2027.html">Cruces de Mayo de Córdoba</a> (28 de abril al 2 de mayo de 2027).</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

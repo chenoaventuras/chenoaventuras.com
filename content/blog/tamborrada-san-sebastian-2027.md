@@ -1,8 +1,9 @@
 ---
 title: 'Tamborrada de San Sebastián 2027: fecha, horarios y cómo vivirla'
-seoTitle: 'Tamborrada de San Sebastián 2027: fecha, horarios e izado de bandera'
+seoTitle: 'Tamborrada de San Sebastián 2027: horarios y programa'
 seoDescription: 'Tamborrada de San Sebastián 2027: miércoles 20 de enero. Izado de la bandera a medianoche en la plaza de la Constitución, 24 horas de tambores y Tamborrada infantil. Cómo vivirla.'
 date: 2026-12-19T15:00:00.000Z
+updated: 2026-12-29
 lugar: 'San Sebastián'
 provincia: 'Gipuzkoa'
 lat: 43.3183
@@ -43,8 +44,12 @@ faq:
     a: "En la plaza de la Constitución, en el casco viejo de San Sebastián, con el izado de la bandera a medianoche."
   - q: "¿Cuánto dura?"
     a: "24 horas: del izado de la bandera a medianoche hasta el arriado, a las 24:00 del día 20, según los horarios habituales."
-  - q: "¿Qué es la Tamborrada infantil?"
-    a: "El desfile de las compañías infantiles de los colegios de la ciudad, el día 20 por la mañana. Confirma la hora exacta en el programa."
+  - q: "¿A qué hora es la Tamborrada infantil 2027?"
+    a: "A las 12:00 del 20 de enero, como en 2026, cuando desfilaron 45 compañías y más de 4.600 niños y niñas. Confirma la hora en el programa, que sale en enero."
+  - q: "¿Quién recibe el Tambor de Oro 2027?"
+    a: "La actriz donostiarra Ane Gabarain. Se entrega el 20 de enero en el Ayuntamiento."
+  - q: "¿Dónde ver la izada sin tanto agobio?"
+    a: "En las dos últimas ediciones hubo una pantalla gigante en el muelle para seguir la izada y la arriada. Falta que confirmen la de 2027."
   - q: "¿De dónde viene la Tamborrada?"
     a: "Muchas fuentes la sitúan en 1836, como una comparsa de carnaval. Hay otra versión que la liga a la ocupación napoleónica, que los historiadores no confirman."
   - q: "¿Es gratis?"
@@ -60,12 +65,8 @@ En **2027** el Día de San Sebastián es el **miércoles 20 de enero**. Te cuent
 <div class="etiles"><div><b>🥁</b><span>24 horas de tambores</span></div><div><b>👨‍🍳</b><span>Cocineros y soldados</span></div><div><b>🚩</b><span>Izado de bandera</span></div><div><b>👧</b><span>Tamborrada infantil</span></div><div><b>🍴</b><span>Pintxos</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Cuándo es la Tamborrada 2027</h2><p>Los horarios son los habituales de otros años; el programa de 2027 aún no está publicado.</p></div>
-<ol class="guide__timeline">
-<li><b>19-20 ene, 00:00</b><span>Izado de la bandera en la plaza de la Constitución</span></li>
-<li><b>20 ene, mañana</b><span>Tamborrada infantil (según las guías, a lo largo de la mañana o al mediodía)</span></li>
-<li><b>20 ene, todo el día</b><span>Desfiles de las compañías por la ciudad</span></li>
-<li><b>20 ene, 24:00</b><span>Arriado de la bandera: fin de fiesta</span></li>
-</ol>
+<ol class="guide__timeline"><li><b>00:00</b><span><strong>Izada</strong> de la bandera en la plaza de la Constitución, con la sociedad Gaztelubide</span></li><li><b>Desde las 00:00</b><span>Salen las primeras tamborradas de adultos, cada una por su barrio</span></li><li><b>12:00</b><span><strong>Tamborrada infantil</strong> por el centro (hora de 2026)</span></li><li><b>Durante el día</b><span>Entrega del <strong>Tambor de Oro</strong> a la actriz Ane Gabarain, en el Ayuntamiento</span></li><li><b>18:00-20:30</b><span>Tamborradas infantiles de las sociedades en la Parte Vieja y el Boulevard (horas de 2026)</span></li><li><b>24:00</b><span><strong>Arriada</strong> con la Unión Artesana: fin de fiesta</span></li></ol>
+<p>En 2026 desfilaron <strong>166 tamborradas</strong> de adultos. Los horarios y recorridos de cada una se publican en <strong>enero</strong>, pocos días antes.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -77,7 +78,7 @@ En **2027** el Día de San Sebastián es el **miércoles 20 de enero**. Te cuent
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>De dónde viene la Tamborrada</h2></div>
-<p>Muchas fuentes sitúan su origen en <strong>1836</strong>, como una comparsa de carnaval, aunque una versión popular la ata a la ocupación napoleónica (1808-1813) y los historiadores no se ponen de acuerdo. La <strong>Marcha de San Sebastián</strong>, la melodía que se toca, la compuso <strong>Raimundo Sarriegui</strong> hacia 1860-1861 (según la fuente), con letra de Serafín Zubiri. La primera tamborrada oficial se considera la de la sociedad <strong>Gaztelubide</strong> en <strong>1924</strong>.</p>
+<p>Muchas fuentes sitúan su origen en <strong>1836</strong>, como una comparsa de carnaval, aunque una versión popular la ata a la ocupación napoleónica (1808-1813) y los historiadores no se ponen de acuerdo. La <strong>Marcha de San Sebastián</strong>, la melodía que se toca, la compuso <strong>Raimundo Sarriegui</strong> hacia 1860-1861 (según la fuente), con letra de Serafín Baroja, el padre del escritor Pío Baroja. La primera tamborrada oficial se considera la de la sociedad <strong>Gaztelubide</strong> en <strong>1924</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
 <div class="guide__howto"><p><strong>En tren o autobús:</strong> San Sebastián tiene buena conexión con Bilbao, Pamplona y Madrid. Reserva con antelación, porque ese día la ciudad se llena.</p><p><strong>Por la ciudad:</strong> el casco viejo es peatonal y se hace a pie. En 2027 el 20 de enero vuelve a ser fiesta local, y el tráfico está muy limitado.</p></div>

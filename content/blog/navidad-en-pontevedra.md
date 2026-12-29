@@ -88,6 +88,8 @@ Te cuento horarios, novedades y qué ver en el casco histórico 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Pontevedra</h2><ul><li><b>17:00</b>: Poboado de Nadal en la Praza da Ferrería.</li><li><b>18:00</b>: Las luces se encienden: paseo por el casco histórico.</li><li><b>19:00</b>: Praza de España con el árbol, la pista de hielo y el tren.</li><li><b>Para cenar</b>: Zona vieja, con marisco o tapas. Más en mi guía de <a href="/blog/pontevedra-que-ver.html">qué ver en Pontevedra</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/isla-de-ons.html">isla de Ons</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

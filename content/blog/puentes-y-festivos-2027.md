@@ -88,6 +88,8 @@ El calendario laboral de **2027** ya está publicado en el BOE. Estas son las fe
 
 <p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
 
+<p>🌹 Para el puente de mayo: las <a href="/blog/cruces-de-mayo-cordoba-2027.html">Cruces de Mayo de Córdoba</a> (28 de abril al 2 de mayo de 2027).</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

@@ -82,6 +82,8 @@ Qué se puede ver, cuánto cuesta y si te compensa 👇
 
 Completa el día con [qué ver en Córdoba](/blog/cordoba-que-ver.html), [Medina Azahara](/blog/medina-azahara.html) o [qué reservar en Córdoba](/blog/que-reservar-en-cordoba.html).
 
+<p>🌹 Si vas en primavera: las <a href="/blog/cruces-de-mayo-cordoba-2027.html">Cruces de Mayo de Córdoba</a> (28 de abril al 2 de mayo de 2027).</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

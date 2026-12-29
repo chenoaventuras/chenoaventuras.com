@@ -82,6 +82,8 @@ Te cuento qué hay, fechas y cómo combinarlo con la muralla 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Lugo</h2><ul><li><b>Mañana</b>: Muralla y catedral.</li><li><b>17:00</b>: Mercado de Nadal de la Praza Maior.</li><li><b>18:30</b>: Las luces se encienden: paseo por el casco histórico.</li><li><b>Para cenar</b>: Tapas y pulpo á feira. Más en mi guía de <a href="/blog/lugo-que-ver.html">qué ver en Lugo</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/muralla-romana-de-lugo.html">muralla romana de Lugo</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

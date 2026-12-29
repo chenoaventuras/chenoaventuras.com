@@ -3,6 +3,7 @@ title: 'Jarramplas de Piornal 2027: el diablo al que lanzan nabos'
 seoTitle: 'Jarramplas 2027 en Piornal: 19 y 20 de enero, qué es y cómo verlo'
 seoDescription: 'Jarramplas 2027: el 19 y 20 de enero en Piornal (Cáceres), un hombre vestido de diablo recorre el pueblo bajo una lluvia de nabos. Qué es, cómo verlo y consejos.'
 date: 2026-12-27T13:00:00.000Z
+updated: 2026-12-29
 lugar: 'Piornal'
 provincia: 'Cáceres'
 lat: 40.1171
@@ -50,7 +51,7 @@ faq:
   - q: "¿Se puede ver el traje fuera de la fiesta?"
     a: "Sí: Piornal tiene un museo dedicado al Jarramplas, con trajes y máscaras de distintas épocas."
   - q: "¿A qué hora sale el Jarramplas?"
-    a: "El Ayuntamiento de Piornal aún no ha publicado el programa de 2027. La noche del 19 al 20, con las doce campanadas, se celebra uno de los momentos más esperados."
+    a: "En 2026 salió el día 19 a las 11:00 y a las 16:00, y el 20 a las 10:30, a las 13:00 y a las 16:00. El programa de 2027 aún no está publicado, así que tómalo como referencia."
 ---
 En <strong>Piornal</strong>, el pueblo más alto de Extremadura, cada enero sale a la calle un <strong>diablo</strong>: el <strong>Jarramplas</strong>. Va vestido con cientos de cintas de colores, una máscara con cuernos y un tamboril, y recorre el pueblo bajo una <strong>lluvia de nabos</strong> que le lanzan los vecinos.
 
@@ -69,6 +70,10 @@ Es una de las fiestas más raras de España y está declarada de <strong>Interé
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/jarramplas-piornal-2027/museo.webp" alt="Traje del Jarramplas expuesto en el museo de Piornal" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El museo del Jarramplas</h3><p class="gcard__meta"><span class="gcard__price">Consulta horario</span><span class="gcard__age">Todo el año</span></p><p>Si no puedes ir en enero, Piornal tiene un <strong>museo</strong> con trajes y máscaras de distintas épocas.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/jarramplas-piornal-2027/mascaras.webp" alt="El Jarramplas de Piornal junto a las Carantoñas de Acehúche en un desfile de máscaras" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Una máscara ibérica</h3><p class="gcard__meta"><span class="gcard__price">Tradición</span><span class="gcard__age">Extremadura</span></p><p>El Jarramplas es una de las grandes <strong>mascaradas</strong> de invierno de Extremadura, como las Carantoñas de Acehúche, y viaja a desfiles de máscaras tradicionales.</p></div></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">Horarios</span><h2>A qué hora sale el Jarramplas</h2></div>
+<p>Son las horas de <strong>2026</strong>. Suelen repetirse, pero confírmalas en el Ayuntamiento cuando salga el programa de 2027.</p>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Hora</th><th>Qué hay</th></tr></thead><tbody><tr><td><strong>Martes 19</strong></td><td>11:00</td><td>Primera salida</td></tr><tr><td></td><td>16:00</td><td>Nueva salida y vestida del santo</td></tr><tr><td></td><td>19:00</td><td>El Regocijo</td></tr><tr><td><strong>Miércoles 20</strong></td><td>10:30</td><td>Salida del Jarramplas</td></tr><tr><td></td><td>11:00</td><td>Misa, procesión y la Rosca</td></tr><tr><td></td><td>13:00</td><td>Ronda por las calles</td></tr><tr><td></td><td>16:00</td><td>Última salida, tras el rosario</td></tr></tbody></table></div>
 
 <div class="guide__head"><span class="eyebrow">La fiesta</span><h2>De dónde viene el Jarramplas</h2></div>
 <p>Su origen <strong>no está claro</strong>. Hay varias teorías, y la fiesta se asocia a <strong>San Sebastián</strong>, cuyo día es el 20 de enero.</p>
