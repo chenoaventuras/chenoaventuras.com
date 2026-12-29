@@ -1,15 +1,26 @@
 ---
-title: 'Fallas de Valencia 2027: fechas, programa, mascletàs, ofrenda y cremà'
-seoTitle: 'Fallas de Valencia 2027: fechas y programa (15-19 marzo)'
-seoDescription: 'Fallas de Valencia 2027: semana grande del 15 al 19 de marzo. Crida el 28 de febrero, plantà el 15 y 16, ofrenda el 17 y 18 y cremà el 19. Qué ver, cómo organizarte y qué reservar.'
+title: 'Fallas de Valencia 2027: programa oficial con fechas y horarios'
+seoTitle: 'Fallas 2027: programa oficial, fechas y horarios'
+seoDescription: 'Programa oficial de las Fallas de Valencia 2027: Crida el 28 de febrero, mascletàs desde el 1 de marzo, ofrenda 17 y 18, Nit del Foc y cremà, con horas.'
 date: 2026-12-11T22:00:00.000Z
-updated: 2026-12-11
+updated: 2026-12-29
 lugar: 'Valencia'
 provincia: 'Valencia'
 lat: 39.4699
 lng: -0.3763
 evento: true
-excerpt: 'Fallas de Valencia 2027: semana grande del 15 al 19 de marzo, con la Crida el 28 de febrero, la plantà, la ofrenda y la cremà. Fechas, qué ver y cómo organizarte.'
+eventoInfo:
+  nombre: 'Fallas de Valencia 2027'
+  inicio: '2027-03-15'
+  fin: '2027-03-19'
+  lugar: 'Plaza del Ayuntamiento y calles de València'
+  localidad: 'València'
+  cp: '46002'
+  region: 'Comunidad Valenciana'
+  organizador: 'Junta Central Fallera'
+  web: 'https://www.fallas.com/'
+  precioMin: 0
+excerpt: 'El programa oficial de las Fallas 2027 ya está aprobado. Crida, mascletàs, ofrenda, castillos y cremà, con sus horas y consejos para organizarte.'
 cover: /assets/img/blog/valencia-que-ver/portada.webp
 tags:
   - Actividades
@@ -18,25 +29,31 @@ wide: true
 faqTitulo: "Dudas sobre las Fallas 2027"
 faq:
   - q: "¿Cuándo son las Fallas de Valencia 2027?"
-    a: "La semana grande va del 15 al 19 de marzo de 2027, aunque los actos previos empiezan antes: la Crida, el último domingo de febrero (28 de febrero), y las mascletàs diarias, que suelen arrancar el 1 de marzo."
-  - q: "¿Cuándo se quema la falla grande de Valencia?"
-    a: "La cremà es la noche del 19 de marzo, al final de la semana grande. Los horarios exactos se publican en el programa oficial, que aún no está disponible."
-  - q: "¿Cuándo es la ofrenda de flores a la Virgen de los Desamparados en 2027?"
-    a: "El 17 y el 18 de marzo. Es un desfile larguísimo: el segundo día puede acabar de madrugada, pasadas las 3:00."
-  - q: "¿Cuándo es la plantà de las fallas?"
-    a: "Según las primeras informaciones, la plantà de las fallas infantiles es el 15 de marzo y la de las fallas grandes, el 16. Confirma las horas en el programa oficial cuando salga."
-  - q: "¿Qué es la Nit del Foc?"
-    a: "Es el espectáculo de fuegos artificiales de la noche del 18 al 19 de marzo, antes de la cremà. Las guías la dan para esas fechas, pero confírmala en el programa oficial."
-  - q: "¿Hay que reservar para las Fallas?"
-    a: "Sí: el alojamiento en Valencia se agota con meses de antelación y los precios suben. Si vas a ir, reserva cuanto antes."
+    a: "La semana grande va del lunes 15 al viernes 19 de marzo de 2027. Antes, la Crida es el domingo 28 de febrero y las mascletàs empiezan el lunes 1 de marzo."
+  - q: "¿Cuándo es la Crida de las Fallas 2027?"
+    a: "El domingo 28 de febrero, a las 19:30, en las Torres de Serranos. Ese mismo día hay mascletà a las 14:00."
+  - q: "¿A qué hora es la mascletà y qué días hay?"
+    a: "A las 14:00, todos los días del 1 al 19 de marzo, en la plaza del Ayuntamiento. También el 28 de febrero. Es gratis."
+  - q: "¿Cuándo es la ofrenda de flores de las Fallas 2027?"
+    a: "El miércoles 17 y el jueves 18 de marzo, desde las 15:30. El primer día acaba hacia la 1:45 y el segundo, hacia las 3:00 de la madrugada."
+  - q: "¿Cuándo es la Nit del Foc 2027?"
+    a: "El jueves 18 de marzo a las 23:59, en el puente de Monteolivete."
+  - q: "¿A qué hora se queman las fallas?"
+    a: "El 19 de marzo: las infantiles a las 20:00, las grandes a las 22:00 y la del Ayuntamiento, la última, a las 23:00."
+  - q: "¿Cuándo es la plantà?"
+    a: "Las fallas infantiles, el lunes 15 de marzo a las 9:00. Las grandes, el martes 16 a las 8:00."
+  - q: "¿Cuál es el mejor fin de semana para ir a las Fallas 2027?"
+    a: "El 13 y 14 de marzo si quieres fin de semana: ya hay muchos monumentos en la calle y mascletà. Pero la ofrenda, la Nit del Foc y la cremà caen de miércoles a viernes."
   - q: "¿Qué es el ninot indultat?"
     a: "Es la figura que se salva del fuego. Cada año el público elige dos en la Exposición del Ninot, uno de falla grande y otro de infantil, y pasan al Museo Fallero."
-  - q: "¿A qué hora es la mascletà?"
-    a: "A las 14:00, del 1 al 19 de marzo, en la plaza del Ayuntamiento. Es gratis; conviene llegar con mucho tiempo."
-  - q: "¿A qué hora se quema la falla del Ayuntamiento?"
-    a: "En 2026 fue a las 23:00 del 19 de marzo. Las infantiles empezaron a arder a las 20:00. El horario de 2027 se publicará con el programa oficial."
+  - q: "¿Hay que reservar para las Fallas?"
+    a: "El alojamiento, sí, y cuanto antes: se agota con meses de antelación. Los actos en la calle son gratis."
 actividadesTitulo: 'Planes en Valencia para combinar con las Fallas'
 actividades:
+  - t: "🎨 Taller fallero: haz tu propio ninot"
+    u: "https://www.civitatis.com/es/valencia/taller-fallero-valencia/"
+  - t: "🔥 Tour guiado por las Fallas"
+    u: "https://www.civitatis.com/es/valencia/tour-fallas-valencia/"
   - t: "Free tour por Valencia"
     u: "https://www.civitatis.com/es/valencia/free-tour-valencia/"
   - t: "Entrada al Oceanogràfic"
@@ -44,25 +61,30 @@ actividades:
   - t: "Excursión a la Albufera con paseo en barca"
     u: "https://www.civitatis.com/es/valencia/excursion-albufera/"
 ---
-Las **Fallas de Valencia** son una de las fiestas más espectaculares de España: monumentos de cartón y madera por toda la ciudad, mascletàs a las dos de la tarde, ofrenda de flores y, al final, **fuego**. En 2027 la semana grande es del **15 al 19 de marzo**. Te cuento las fechas y cómo organizarte 👇
+Las **Fallas de Valencia** son una de las fiestas más espectaculares de España: monumentos de cartón y madera por toda la ciudad, mascletàs a las dos de la tarde, ofrenda de flores y, al final, **fuego**. En 2027 la semana grande es del **15 al 19 de marzo**. El **programa oficial** ya está aprobado: aquí lo tienes con sus horas 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Fallas 2027</strong>: semana grande del <strong>15 al 19 de marzo</strong>. <strong>Crida</strong> el domingo 28 de febrero, <strong>plantà</strong> el 15 (infantiles) y el 16 (grandes), <strong>ofrenda</strong> el 17 y 18, <strong>Nit del Foc</strong> la noche del 18 al 19 y <strong>cremà</strong> el 19. El programa oficial con horas aún no está publicado: confírmalo en el Ayuntamiento de València.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> las Fallas 2027 son del <strong>lunes 15 al viernes 19 de marzo</strong>. La <strong>Crida</strong>, el domingo 28 de febrero a las 19:30. <strong>Mascletà</strong> cada día a las 14:00 desde el 1 de marzo. <strong>Ofrenda</strong>, el 17 y el 18 desde las 15:30. <strong>Nit del Foc</strong>, el 18 a las 23:59. Y la <strong>cremà</strong>, el viernes 19, de 20:00 a 23:00. El programa se aprobó el 22 de diciembre de 2026.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔥</b><span>Cremà</span></div><div><b>💥</b><span>Mascletàs</span></div><div><b>💐</b><span>Ofrenda</span></div><div><b>🎆</b><span>Nit del Foc</span></div><div><b>📅</b><span>15-19 marzo</span></div></div>
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/lonja.webp" alt="La Lonja de la Seda" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">La Lonja de la Seda</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/miguelete.webp" alt="El Miguelete" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">El Miguelete</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/serranos.webp" alt="Torres de Serranos" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Torres de Serranos</figcaption></figure></div>
 
-<div class="guide__head"><span class="eyebrow">Calendario</span><h2>Fallas 2027: fechas de un vistazo</h2></div>
+<div class="guide__head"><span class="eyebrow">Programa oficial</span><h2>Fallas 2027: semana grande, día a día</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Hora</th><th>Qué hay</th></tr></thead><tbody><tr><td><strong>Lun 15</strong></td><td>9:00</td><td>Plantà de las fallas infantiles</td></tr><tr><td></td><td>17:30</td><td>Se anuncia el ninot indultat</td></tr><tr><td></td><td>23:59</td><td>L’Alba de les Falles, con fuegos en la plaza del Ayuntamiento</td></tr><tr><td><strong>Mar 16</strong></td><td>8:00</td><td>Plantà de todas las fallas</td></tr><tr><td></td><td>23:59</td><td>Castillo en el puente de Monteolivete</td></tr><tr><td><strong>Mié 17</strong></td><td>9:00</td><td>Entrega de premios</td></tr><tr><td></td><td>15:30</td><td>Ofrenda de flores (primer día)</td></tr><tr><td><strong>Jue 18</strong></td><td>15:30</td><td>Ofrenda de flores (segundo día)</td></tr><tr><td></td><td>23:59</td><td><strong>Nit del Foc</strong>, en el puente de Monteolivete</td></tr><tr><td><strong>Vie 19</strong></td><td>11:00</td><td>Ofrenda a San José</td></tr><tr><td></td><td>19:00</td><td>Cabalgata del Fuego: de la calle de la Paz a la Porta de la Mar</td></tr><tr><td></td><td>20:00-23:00</td><td><strong>Cremà</strong></td></tr></tbody></table></div>
+<p>Y todos los días, <strong>mascletà a las 14:00</strong>.</p>
+
+<div class="guide__head"><span class="eyebrow">Antes de la semana grande</span><h2>Fallas 2027 en enero, febrero y marzo</h2></div>
 <ol class="guide__timeline">
-<li><b>5 feb</b><span>Abre la Exposición del Ninot (según las primeras informaciones, a las 19:00 en el Museu de les Ciències)</span></li>
-<li><b>28 feb</b><span>La Crida, el último domingo de febrero</span></li>
-<li><b>1 mar</b><span>Suelen empezar las mascletàs diarias en la plaza del Ayuntamiento</span></li>
-<li><b>15 mar</b><span>Plantà de las fallas infantiles · empieza la semana grande</span></li>
-<li><b>16 mar</b><span>Plantà de las fallas grandes</span></li>
-<li><b>17-18 mar</b><span>Ofrenda de flores a la Virgen de los Desamparados (el segundo día puede acabar de madrugada)</span></li>
-<li><b>18-19 mar</b><span>Nit del Foc, según las guías</span></li>
-<li><b>19 mar</b><span>Cremà: se queman las fallas</span></li>
+<li><b>23 ene</b><span><strong>Gala de la Pirotecnia</strong>: ese día se conoce qué pirotécnico dispara cada mascletà. A las 14:00, disparo en el cauce del Turia.</span></li>
+<li><b>29 y 30 ene</b><span>Exaltación de las Falleras Mayores, en el Palau de la Música (22:00 y 17:30).</span></li>
+<li><b>5 feb</b><span>Abre la <strong>Exposición del Ninot</strong> en el Museu de les Ciències, a las 19:00. Hasta el 14 de marzo (infantil) y el 15 (grandes).</span></li>
+<li><b>28 feb</b><span>Macrodespertà a las 7:30, mascletà a las 14:00 y <strong>Crida</strong> a las 19:30 en las Torres de Serranos.</span></li>
+<li><b>1 mar</b><span>Empiezan las mascletàs diarias.</span></li>
+<li><b>5 mar</b><span>Castillo de fuegos a las 23:59 en la plaza del Ayuntamiento.</span></li>
+<li><b>6 mar</b><span><strong>Cabalgata del Ninot</strong> a las 17:30: de la Glorieta a la calle Xàtiva.</span></li>
+<li><b>7 mar</b><span>Fuegos a las 20:00 en la plaza del Ayuntamiento.</span></li>
+<li><b>12 mar</b><span>Fuegos de la plantà a las 20:00, también en la plaza.</span></li>
 </ol>
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/albufera-valencia/portada.webp" alt="La Albufera" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">La Albufera</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/oceanografic-valencia/edificio.webp" alt="L'Oceanogràfic" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">L'Oceanogràfic</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/mercado.webp" alt="Mercado Central" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Mercado Central</figcaption></figure></div>
@@ -71,9 +93,19 @@ Las **Fallas de Valencia** son una de las fiestas más espectaculares de España
 <p>Las Fallas son <strong>monumentos efímeros</strong> de cartón, madera y corcho que cada comisión fallera planta en su barrio. Los hay grandes, de varios pisos, y <strong>infantiles</strong>, más pequeños. Están llenos de <strong>ninots</strong>, figuras que hacen sátira de la actualidad, y todo se quema la noche del 19 de marzo, día de San José. En 2016 la UNESCO declaró las Fallas <strong>Patrimonio Cultural Inmaterial de la Humanidad</strong>.</p>
 <p>Solo se salvan del fuego dos figuras al año: los <strong>ninots indultats</strong>, uno de falla grande y otro de infantil, que elige el público en la <strong>Exposición del Ninot</strong>. Pasan al <strong>Museo Fallero</strong>, donde se pueden ver los indultados de muchas décadas.</p>
 
+<div class="guide__head"><span class="eyebrow">17 y 18 de marzo</span><h2>La ofrenda: a qué hora y por dónde</h2></div>
+<p>Miles de personas vestidas de fallera y fallero llevan flores a la <strong>Mare de Déu dels Desamparats</strong>. Con los ramos se va formando, ramo a ramo, el manto gigante de la Virgen en su plaza.</p>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Dos recorridos a la vez</strong>: por la calle de la Paz y por la calle San Vicente.</li><li><strong>Empieza a las 15:30</strong> los dos días.</li><li><strong>Final del 17</strong>: la Fallera Mayor Infantil pasa hacia la <strong>1:45</strong>.</li><li><strong>Final del 18</strong>: la Fallera Mayor de Valencia, hacia las <strong>2:55</strong>. Es el momento más emotivo.</li></ul>
+<p>¿Y para ver el manto sin prisas? Acércate a la plaza de la Virgen el <strong>19 por la mañana</strong>, con todo terminado.</p>
+
+<div class="guide__head"><span class="eyebrow">La Sección Especial</span><h2>Qué fallas ver sí o sí en 2027</h2></div>
+<p>Hay cientos de monumentos y es imposible verlos todos. Las nueve de la <strong>Sección Especial</strong> son las más espectaculares. Agrúpalas por zonas:</p>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Ruzafa</strong>: Cuba-Literato Azorín y Sueca-Literato Azorín, famosas también por sus calles iluminadas.</li><li><strong>Junto a la estación del Norte</strong>: Convento Jerusalén-Matemático Marzal.</li><li><strong>Ensanche</strong>: Almirante Cadarso-Conde Altea y Reino de Valencia-Duque de Calabria.</li><li><strong>Centro histórico</strong>: Plaza del Pilar y Na Jordana.</li><li><strong>Más lejos</strong>: L’Antiga de Campanar y Exposición-Micer Mascó. Para estas, metro o autobús.</li></ul>
+<p>Las dos con más presupuesto declarado son <strong>Convento Jerusalén</strong> y <strong>L’Antiga de Campanar</strong>, con 250.000 € cada una. Y la municipal, en la plaza del Ayuntamiento, homenajea a <strong>Nino Bravo</strong> con una figura de unos 20 metros y el lema «Vuelvo a mi tierra».</p>
+
 <div class="guide__head"><span class="eyebrow">El 19 de marzo</span><h2>La noche de la cremà: a qué hora se queman</h2></div>
-<p>El programa de 2027 aún no tiene horas. Como referencia, en <strong>2026</strong> el orden fue este:</p>
-<ul class="checklist" style="margin:0 0 1rem;"><li><strong>20:00</strong>: empiezan a quemarse las fallas infantiles en toda la ciudad.</li><li><strong>20:30</strong>: arde la falla infantil ganadora de la Sección Especial.</li><li><strong>21:00</strong>: la falla infantil de la plaza del Ayuntamiento.</li><li>Después, las <strong>fallas grandes</strong> de cada barrio.</li><li><strong>23:00</strong>: cierra la noche la <strong>falla municipal</strong> de la plaza del Ayuntamiento.</li></ul>
+<p>Es el orden oficial del <strong>viernes 19 de marzo de 2027</strong>:</p>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>20:00</strong>: todas las fallas infantiles.</li><li><strong>20:30</strong>: la infantil ganadora de la Sección Especial.</li><li><strong>21:00</strong>: la infantil de la plaza del Ayuntamiento.</li><li><strong>22:00</strong>: todas las fallas grandes.</li><li><strong>22:30</strong>: la ganadora de la Sección Especial.</li><li><strong>23:00</strong>: la falla de la plaza del Ayuntamiento.</li></ul>
 <p>Para ver una cremà sin tanto agobio, elige una falla grande de tu barrio en vez de la del Ayuntamiento: la de la plaza es la más multitudinaria. Los bomberos controlan cada cremà y hay que respetar las vallas.</p>
 
 <div class="guide__head"><span class="eyebrow">Cada día</span><h2>La mascletà de las 14:00</h2></div>
@@ -84,7 +116,8 @@ Las **Fallas de Valencia** son una de las fiestas más espectaculares de España
 <li><strong>Alojamiento:</strong> reserva ya. En Fallas Valencia se llena y los precios suben.</li>
 <li><strong>Moverte:</strong> el centro se cierra al tráfico en los días fuertes y hay muchísima gente: ve andando o en transporte público.</li>
 <li><strong>Mascletà:</strong> llega con tiempo a la plaza del Ayuntamiento, porque se llena mucho antes de las 14:00.</li>
-<li><strong>Horarios:</strong> los horarios de 2027 (mascletàs, cremà, fuegos) no están publicados todavía: los actualizaré cuando salga el programa oficial.</li>
+<li><strong>¿Qué días ir?</strong> En 2027 los días grandes caen <strong>entre semana</strong>. Si solo puedes en fin de semana, el 13 y 14 de marzo. Si puedes pedir días, del 17 al 19.</li>
+<li><strong>Llévate tapones</strong> para los petardos, sobre todo si vas con peques. Y calzado cómodo: andarás muchísimo.</li>
 <li><strong>Qué más ver:</strong> mira <a href="/blog/valencia-que-ver.html">qué ver en Valencia</a>, el <a href="/blog/oceanografic-valencia.html">Oceanogràfic</a> y la <a href="/blog/albufera-valencia.html">Albufera</a> para repartir los días.</li>
 </ul>
 
@@ -102,4 +135,4 @@ Las **Fallas de Valencia** son una de las fiestas más espectaculares de España
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Horarios de 2026 según el <a href="https://www.valencia.es/cas/actualidad/-/content/día-sant-josep" target="_blank" rel="noopener">Ayuntamiento de València</a> y <a href="https://www.visitvalencia.com/agenda-valencia/la-crema-de-las-fallas" target="_blank" rel="noopener">Visit València</a>. Fechas de 2027 según las primeras informaciones publicadas en diciembre de 2026 y el calendario habitual de las Fallas. El programa oficial con horas lo publica el Ayuntamiento de València: confírmalo antes de viajar.</p>
+<p class="guide__note">Programa de 2027 según <a href="https://www.actualidadfallera.es/es/fallasdevalencia/noticias/8565-asi-es-el-programa-de-festejos-provisional-de-las-fallas-2027" target="_blank" rel="noopener">Actualidad Fallera</a>, aprobado por la Asamblea de la <a href="https://www.fallas.com/la-asamblea-aprueba-el-programa-de-festejos-de-las-fallas-2027/" target="_blank" rel="noopener">Junta Central Fallera</a> el 22 de diciembre de 2026. Presupuestos y bocetos, según Valencia Extra. Consultado el 29 de diciembre de 2026: puede haber cambios por la lluvia o el viento, así que confírmalo el mismo día.</p>
