@@ -101,7 +101,7 @@ Te cuento qué ver, su papel en la historia de Castilla, la curiosa mosca de un 
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-castilla-y-leon-2027.html">carnavales de Castilla y León</a> en 2027.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-la-nave.html">San Pedro de la Nave</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-la-nave.html">San Pedro de la Nave</a> y <a href="/blog/catedral-de-zamora.html">la catedral de Zamora</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

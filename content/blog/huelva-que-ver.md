@@ -74,6 +74,8 @@ Qué ver en un día, dónde comer choco y qué hay cerca 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>En verano</b>: deja el paseo para última hora. A mediodía aprieta.</li><li><b>Museo</b>: abre de martes a sábado de 9:00 a 21:00 y el domingo hasta las 15:00. Es gratis para ciudadanos de la Unión Europea.</li><li><b>Para la foto</b>: desde los Jardines del Muelle se ve la estructura de lado, con el sol detrás.</li><li><b>Coche</b>: en la ciudad no lo necesitas. Para las playas y La Rábida, viene bien.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/muelle-de-las-carabelas.html">el Muelle de las Carabelas</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

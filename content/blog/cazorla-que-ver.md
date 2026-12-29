@@ -80,7 +80,7 @@ Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía d
 
 <p>Cazorla llegó a la final del concurso de Navidad de Ferrero Rocher 2026, pero el pueblo ganador fue Ciudad Rodrigo: <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher 2026</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-jaen.html">catedral de Jaén</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-jaen.html">catedral de Jaén</a> y <a href="/blog/banos-arabes-de-jaen.html">los Baños Árabes de Jaén</a>.</p>
 
 <!--faq-->
 

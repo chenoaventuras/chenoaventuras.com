@@ -87,6 +87,8 @@ En **2027** va del **domingo 21 al domingo 28 de marzo**. Te cuento cómo es y c
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-zamora.html">la catedral de Zamora</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

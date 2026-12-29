@@ -74,6 +74,8 @@ Te cuento qué ver, horarios (orientativos) y consejos 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Visita a la Mota</h2><ul><li><b>Mañana</b>: Visita guiada o con audioguía a la fortaleza.</li><li><b>Mediodía</b>: Comida en el pueblo (Alcalá la Real).</li><li><b>Tarde</b>: Torre del Homenaje y alcazaba con la luz del atardecer.</li><li><b>Verano</b>: ve a primera hora o por la tarde para evitar el calor.</li><li><b>Agosto</b>: consulta las noches especiales de «Veladas en la Frontera».</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-santa-catalina-jaen.html">el castillo de Santa Catalina</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

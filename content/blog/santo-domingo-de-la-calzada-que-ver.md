@@ -68,6 +68,8 @@ Te cuento qué ver, la historia del gallo y la gallina y cómo organizarlo 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Santo Domingo en medio día</h2><ul><li><b>Mañana</b>: Catedral, gallinero y claustro.</li><li><b>Mediodía</b>: Comida riojana: patatas con chorizo, chuletillas o verduras de la huerta.</li><li><b>Tarde</b>: Torre y paseo por el casco antiguo.</li><li><b>Si vas en el Camino</b>: Descansa en un albergue y sigue hacia Belorado.</li><li><b>Evita</b>: ir en Semana Santa o fiestas del santo (mayo) sin reservar: hay mucha gente.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/najera-que-ver.html">qué ver en Nájera</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

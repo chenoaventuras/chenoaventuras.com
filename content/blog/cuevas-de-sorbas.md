@@ -82,7 +82,7 @@ Las **cuevas de Sorbas** están en Almería, entre el desierto de Tabernas y Moj
 
 Más Almería: [Mojácar](/blog/mojacar-que-ver.html), la [playa de los Muertos](/blog/playa-de-los-muertos.html) y el [castillo de Vélez-Blanco](/blog/castillo-de-velez-blanco.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazaba-de-almeria.html">Alcazaba de Almería</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/alcazaba-de-almeria.html">Alcazaba de Almería</a> y <a href="/blog/oasys-minihollywood.html">Oasys MiniHollywood: calendario y precios</a>.</p>
 
 <!--faq-->
 

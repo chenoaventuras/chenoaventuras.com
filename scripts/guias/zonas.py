@@ -543,7 +543,7 @@ ZONAS = {
            "santillana-del-mar-que-ver", "cueva-de-altamira-neocueva", "faro-del-caballo-santona", "castro-urdiales-que-ver"],
   sub="Santander, Cabárceno, Liérganes, la Costa Quebrada, las cuevas de Puente Viesgo y Altamira, Santillana del Mar, Santoña y Castro Urdiales.",
   titulo_intro="4 días<br>desde Santander",
-  intro=["Si vas a dormir en **Santander**, todo esto lo tienes a menos de una hora en coche: los elefantes de **Cabárceno**, el pueblo del hombre pez de **Liérganes**, los acantilados de la **Costa Quebrada**, las cuevas de **Puente Viesgo** y **Altamira**, **Santillana del Mar**, los escalones del **Faro del Caballo** en Santoña y **Castro Urdiales**.",
+  intro=["Si vas a dormir en **Santander**, todo esto lo tienes a menos de una hora en coche: los elefantes de **Cabárceno**, el pueblo del hombre pez de **Liérganes**, los acantilados de la **Costa Quebrada**, las cuevas de **Puente Viesgo** y **Altamira**, **Santillana del Mar**, el **Faro del Caballo** en Santoña, que ahora se ve desde el mar, y **Castro Urdiales**.",
          "Es una guía corta para una escapada de 4 días. Al final tienes el enlace a la guía completa de Cantabria."],
   tips=[("🚗 Cómo moverte", "En **coche**: desde Santander todo está a menos de una hora."),
         ("🌧️ Cuándo ir", "De **mayo a octubre**, con chubasquero siempre a mano."),

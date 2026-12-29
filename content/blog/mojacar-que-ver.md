@@ -74,7 +74,7 @@ Te cuento qué ver, de dónde viene el famoso **indalo** y cómo organizar la vi
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: todo son cuestas y escaleras.</li><li><b>Sube al mirador al atardecer</b>: la luz sobre las casas blancas es preciosa.</li><li><b>Ven en invierno</b>: buen tiempo, sin colas y sin calor.</li><li><b>Busca indalos</b> en las puertas: es un juego estupendo con niños.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/playa-de-los-muertos.html">Playa de los Muertos</a>, <a href="/blog/cuevas-de-sorbas.html">Cuevas de Sorbas</a> y <a href="/blog/alcazaba-de-almeria.html">Alcazaba de Almería</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/playa-de-los-muertos.html">Playa de los Muertos</a>, <a href="/blog/cuevas-de-sorbas.html">Cuevas de Sorbas</a>, <a href="/blog/alcazaba-de-almeria.html">Alcazaba de Almería</a> y <a href="/blog/oasys-minihollywood.html">Oasys MiniHollywood: calendario y precios</a>.</p>
 
 <!--actividades-->
 

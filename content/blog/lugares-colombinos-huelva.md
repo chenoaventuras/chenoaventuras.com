@@ -83,7 +83,7 @@ Te cuento qué ver en el Muelle de las Carabelas, La Rábida, Palos de la Fronte
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Empieza en La Rábida</b> para entender la historia antes de ver los barcos.</li><li><b>No vayas en lunes</b>: el muelle cierra.</li><li><b>Lleva tarjeta</b>: en la taquilla del muelle no siempre se acepta efectivo.</li><li><b>Fresas de Moguer y Palos</b> si vas en primavera.</li><li><b>Acaba en la playa</b> de Mazagón, a pocos kilómetros.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/niebla-que-ver.html">qué ver en Niebla</a>, <a href="/blog/ayamonte-que-ver.html">qué ver en Ayamonte</a> y <a href="/blog/huelva-que-ver.html">qué ver en Huelva</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/niebla-que-ver.html">qué ver en Niebla</a>, <a href="/blog/ayamonte-que-ver.html">qué ver en Ayamonte</a>, <a href="/blog/huelva-que-ver.html">qué ver en Huelva</a> y <a href="/blog/muelle-de-las-carabelas.html">el Muelle de las Carabelas</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

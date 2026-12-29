@@ -77,6 +77,8 @@ Cuánto cuesta, qué se ve y el tubo secreto que escondía san Jorge 👇
 
 Sigue con la [catedral de León](/blog/catedral-de-leon.html), [qué ver en León](/blog/leon-que-ver.html) y otro Gaudí del norte, [El Capricho, en Comillas](/blog/comillas-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-isidoro-de-leon.html">San Isidoro y el Panteón de los Reyes</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

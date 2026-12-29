@@ -72,6 +72,8 @@ Qué ver, cuánto cuesta y qué excursiones hacer 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Lleva abrigo todo el año</b>: Jaca está a 818 metros y por la noche refresca hasta en agosto.</li><li><b>Con peques</b>: la Ciudadela tiene un juego de pistas para familias por 2 €.</li><li><b>De dulce</b>: los lazos de Jaca y las coronitas de Santa Orosia.</li><li><b>En puentes</b>: reserva cama y mesa. Con nieve se llena.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-javier.html">el castillo de Javier y las Javieradas 2027</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

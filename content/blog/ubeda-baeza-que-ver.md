@@ -144,7 +144,7 @@ Plazas de piedra dorada, palacios con escudos, iglesias que parecen sacadas de F
 
 <p>📅 En marzo, la <a href="/blog/semana-santa-ubeda-2027.html">Semana Santa de Úbeda 2027</a>, con 19 cofradías entre palacios renacentistas.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-jaen.html">catedral de Jaén</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-jaen.html">catedral de Jaén</a> y <a href="/blog/castillo-de-santa-catalina-jaen.html">el castillo de Santa Catalina</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

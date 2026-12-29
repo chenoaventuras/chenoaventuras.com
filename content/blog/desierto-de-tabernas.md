@@ -28,7 +28,7 @@ faq:
   - q: "¿Cuál es la mejor época para ir?"
     a: "De otoño a primavera. En verano las temperaturas son muy altas y conviene ir a primera hora o al atardecer."
   - q: "¿Cómo llegar al Desierto de Tabernas?"
-    a: "En coche: rodea el pueblo de Tabernas, a unos 30 km de Almería capital, por la A-92."
+    a: "En coche, desde Almería por la A-92 y después la N-340a hacia Tabernas: unos 30 km, media hora. Los poblados del Oeste están junto a esa carretera."
   - q: "¿Qué se puede ver gratis en el Desierto de Tabernas?"
     a: "Recorrer el paraje, sus ramblas y miradores es gratis. Los poblados del oeste tienen entrada."
 actividades:
@@ -70,7 +70,7 @@ Te cuento qué tiene de especial, qué ver y cómo exprimir una escapada al «sa
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el interior de <strong>Almería</strong>, alrededor del pueblo de Tabernas, a unos <strong>30 km de la capital</strong>.</p></div>
 <div class="guide__tip"><h3>☀️ Cuándo ir</h3><p><strong>Otoño, invierno y primavera</strong>. En verano el calor es extremo: si vas, evita las horas centrales y lleva mucha agua.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Recorrer el paraje es <strong>gratis</strong>. Los poblados del oeste son parques privados con entrada: mira precios y horarios en su web antes de ir.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Recorrer el paraje es <strong>gratis</strong>. Los poblados se pagan: <strong>Fort Bravo</strong>, 22,90 €; <strong>Oasys MiniHollywood</strong>, 30 € (precios de finales de 2026).</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>¿Es de verdad el único desierto de Europa?</h2></div>
@@ -91,6 +91,8 @@ Te cuento qué tiene de especial, qué ver y cómo exprimir una escapada al «sa
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/desierto-de-tabernas/atardecer.webp" alt="Atardecer en el Desierto de Tabernas" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El atardecer</h3><p>Cuando baja el sol, las rocas se vuelven doradas. El mejor momento para hacer fotos.</p></div></li>
 </ol>
 
+
+<p>🚧 <strong>¿Vas en enero o febrero?</strong> Según su calendario oficial, Oasys MiniHollywood cierra del 31 de diciembre de 2026 al 26 de febrero de 2027. Tienes todos los días de apertura en <a href="/blog/oasys-minihollywood.html">nuestra guía del parque</a>.</p>
 
 <!--actividades-->
 

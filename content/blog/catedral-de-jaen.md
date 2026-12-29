@@ -68,6 +68,8 @@ Precio, horario y a qué hora se ve el Santo Rostro 👇
 
 Sigue con [qué ver en Jaén](/blog/jaen-que-ver.html) y con [Úbeda y Baeza](/blog/ubeda-baeza-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-santa-catalina-jaen.html">el castillo de Santa Catalina</a> y <a href="/blog/banos-arabes-de-jaen.html">los Baños Árabes de Jaén</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

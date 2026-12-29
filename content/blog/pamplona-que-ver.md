@@ -111,7 +111,7 @@ Te cuento qué ver, cómo recorrer el camino del encierro (con o sin toros), tod
 
 <p>Si vas en julio, mira la guía de <a href="/blog/san-fermin-pamplona-2027.html">San Fermín 2027</a>: fechas, encierro y consejos.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/recorrido-del-encierro-pamplona.html">recorrido del encierro a pie</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/recorrido-del-encierro-pamplona.html">recorrido del encierro a pie</a> y <a href="/blog/castillo-de-javier.html">el castillo de Javier y las Javieradas 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

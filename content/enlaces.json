@@ -193,6 +193,10 @@
   "bando-de-la-huerta-murcia-2027": [
     "Bando de la Huerta"
   ],
+  "banos-arabes-de-jaen": [
+    "Baños Árabes de Jaén",
+    "baños árabes de Jaén"
+  ],
   "baqueira-beret": [
     "Baqueira Beret",
     "Baqueira"
@@ -501,6 +505,11 @@
     "castillo de Gibralfaro",
     "Gibralfaro"
   ],
+  "castillo-de-javier": [
+    "castillo de Javier",
+    "Castillo de Javier",
+    "Javieradas"
+  ],
   "castillo-de-loarre": [
     "Castillo de Loarre",
     "castillo de Loarre",
@@ -512,6 +521,9 @@
   "castillo-de-santa-barbara-alicante": [
     "castillo de Santa Bárbara de Alicante",
     "castillo de Santa Bárbara (Alicante)"
+  ],
+  "castillo-de-santa-catalina-jaen": [
+    "castillo de Santa Catalina de Jaén"
   ],
   "castillo-de-velez-blanco": [
     "castillo de Vélez-Blanco",
@@ -572,9 +584,17 @@
     "catedral de Sevilla",
     "Giralda"
   ],
+  "catedral-de-tarragona": [
+    "catedral de Tarragona",
+    "Catedral de Tarragona"
+  ],
   "catedral-de-valencia": [
     "catedral de Valencia",
     "Miguelete"
+  ],
+  "catedral-de-zamora": [
+    "catedral de Zamora",
+    "Catedral de Zamora"
   ],
   "catedral-santa-maria-vitoria": [
     "catedral de Santa María de Vitoria"
@@ -1404,6 +1424,9 @@
   "morella-que-ver": [
     "Morella"
   ],
+  "muelle-de-las-carabelas": [
+    "Muelle de las Carabelas"
+  ],
   "mumi-museo-de-la-mineria": [
     "MUMI",
     "Museo de la Minería"
@@ -1449,6 +1472,9 @@
     "Museo Reina Sofía",
     "Reina Sofía"
   ],
+  "museo-romano-merida": [
+    "Museo Nacional de Arte Romano"
+  ],
   "museo-thyssen-madrid": [
     "Museo Thyssen",
     "Thyssen-Bornemisza"
@@ -1465,6 +1491,9 @@
   "nacimiento-rio-mundo": [
     "Nacimiento del río Mundo",
     "Riópar"
+  ],
+  "najera-que-ver": [
+    "Nájera"
   ],
   "naranjo-de-bulnes": [
     "Naranjo de Bulnes"
@@ -1559,6 +1588,10 @@
   ],
   "o-cebreiro": [
     "O Cebreiro"
+  ],
+  "oasys-minihollywood": [
+    "Oasys MiniHollywood",
+    "MiniHollywood"
   ],
   "ochate-pueblo-maldito": [
     "Ochate"
@@ -2021,6 +2054,10 @@
   ],
   "san-cristobal-de-la-laguna-que-ver": [
     "San Cristóbal de La Laguna"
+  ],
+  "san-isidoro-de-leon": [
+    "San Isidoro de León",
+    "Panteón de los Reyes"
   ],
   "san-juan-de-gaztelugatxe": [
     "San Juan de Gaztelugatxe",

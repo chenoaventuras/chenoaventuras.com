@@ -81,6 +81,8 @@ Te cuento cómo llegar, qué rutas hacer y cómo evitar las colas de coches 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Madruga en otoño</b>: los fines de semana de octubre los aparcamientos se llenan pronto.</li><li><b>Ve entre semana si puedes</b>: el bosque está mucho más tranquilo.</li><li><b>Lleva calzado impermeable</b>: con las hojas y la humedad, los caminos resbalan.</li><li><b>Duerme en Ochagavía</b>: así puedes entrar al bosque a primera hora.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-javier.html">el castillo de Javier y las Javieradas 2027</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

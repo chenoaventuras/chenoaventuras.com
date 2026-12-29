@@ -90,6 +90,8 @@ Te cuento qué hay, dónde y qué ver en el casco antiguo 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Badajoz</h2><ul><li><b>17:30</b>: Mercado del paseo de San Francisco, con los niños.</li><li><b>18:30</b>: Plaza de España con el árbol y las luces.</li><li><b>19:30</b>: Plaza Alta, zambombas y conciertos.</li><li><b>De día</b>: Alcazaba y casco antiguo en mi guía de <a href="/blog/badajoz-que-ver.html">qué ver en Badajoz</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-romano-merida.html">el Museo Nacional de Arte Romano</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

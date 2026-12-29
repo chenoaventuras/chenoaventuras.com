@@ -103,7 +103,7 @@ Te cuento qué ver y cómo organizar la visita 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/bardenas-reales.html">Bardenas Reales</a>, <a href="/blog/sos-del-rey-catolico.html">Sos del Rey Católico</a> y <a href="/blog/estella-lizarra-que-ver.html">qué ver en Estella-Lizarra</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/recorrido-del-encierro-pamplona.html">recorrido del encierro a pie</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/recorrido-del-encierro-pamplona.html">recorrido del encierro a pie</a> y <a href="/blog/castillo-de-javier.html">el castillo de Javier y las Javieradas 2027</a>.</p>
 
 <!--faq-->
 

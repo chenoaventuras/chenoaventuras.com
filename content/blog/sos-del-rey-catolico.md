@@ -74,6 +74,8 @@ Te cuento qué ver y cómo organizar la visita 👇
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-javier.html">el castillo de Javier y las Javieradas 2027</a>.</p>
+
 <!--faq-->
 
 <p>🗺️ A 20 km está Petilla de Aragón, un pueblo de Navarra rodeado por Zaragoza, donde nació Ramón y Cajal. Es uno de los <a href="/blog/enclaves-de-espana.html">enclaves de España</a>.</p>

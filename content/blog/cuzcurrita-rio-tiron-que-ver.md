@@ -88,6 +88,8 @@ Para verlo con calma —castillo, puente, mirador, ermitas y un rato de vino— 
 
 Forma parte, además, de la red de Pueblos Mágicos de España, así que si te gustan este tipo de escapadas, seguro que no es el único que te va a gustar.
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/najera-que-ver.html">qué ver en Nájera</a>.</p>
+
 <!--faq-->
 
 

@@ -85,6 +85,8 @@ Te cuento los horarios, qué ver y cómo combinar la Navidad con el románico de
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Zamora</h2><ul><li><b>Mañana</b>: Catedral, castillo y románico por el casco histórico.</li><li><b>17:00</b>: Paseo por la calle Santa Clara con las escenas selfie.</li><li><b>19:00</b>: Primer pase del espectáculo de luces en la Plaza Mayor.</li><li><b>Para cenar</b>: Zona de los pinchos (calle Alfonso de Castro). Más en mi guía de <a href="/blog/zamora-que-ver.html">qué ver en Zamora</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-zamora.html">la catedral de Zamora</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

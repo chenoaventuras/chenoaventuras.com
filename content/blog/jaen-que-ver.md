@@ -88,7 +88,7 @@ Te cuento qué ver, la historia de la ciudad, sus leyendas y cómo combinarla co
 
 <p>📅 A unos 55 km, la <a href="/blog/semana-santa-ubeda-2027.html">Semana Santa de Úbeda 2027</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-jaen.html">catedral de Jaén</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-jaen.html">catedral de Jaén</a>, <a href="/blog/castillo-de-santa-catalina-jaen.html">el castillo de Santa Catalina</a> y <a href="/blog/banos-arabes-de-jaen.html">los Baños Árabes de Jaén</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

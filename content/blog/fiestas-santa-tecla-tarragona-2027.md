@@ -87,7 +87,7 @@ En <strong>2027</strong> el 23 de septiembre cae en <strong>jueves</strong>. Te 
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a> y <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>, <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a> y <a href="/blog/catedral-de-tarragona.html">la catedral de Tarragona</a>.</p>
 
 <!--faq-->
 
