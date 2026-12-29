@@ -40,8 +40,6 @@ faq:
     a: "Por el museo, ubicado en el Palacio de Riquelme, junto a la plaza del Ayuntamiento."
   - q: "¿Hay entrada combinada?"
     a: "Sí, hay entradas que incluyen el Teatro Romano, la Muralla Púnica y el Foro Romano. Consulta los precios en la web oficial."
-  - q: "¿Cuándo se descubrió el Teatro Romano?"
-    a: "En 1988, según las guías, por el arqueólogo Sebastián Ramallo."
   - q: "¿Se puede ver Cartagena a pie?"
     a: "Sí, el casco histórico es pequeño y se recorre andando, aunque tiene alguna cuesta hacia el castillo."
 guia: /assets/guias/guia-murcia-chenoaventuras.pdf
@@ -99,6 +97,8 @@ Un **teatro romano** que apareció bajo las casas, una **muralla púnica** que h
 <p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Cartagena es del 29 de enero al 9 de febrero, con el Gran Pasacalles el sábado 6. Mira el <a href="/blog/carnaval-de-cartagena-2027.html">programa del Carnaval de Cartagena</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cartagena en un día</h2><ul><li><b>Mañana</b>: Teatro Romano y Muralla Púnica con la entrada combinada.</li><li><b>Mediodía</b>: Museo del Foro Romano Molinete y comida en el centro.</li><li><b>Tarde</b>: Parque de la Cornisa y Castillo de la Concepción.</li><li><b>Atardecer</b>: Paseo por el puerto.</li><li><b>Si tienes más tiempo</b>: ARQVA y la Batería de Castillitos.</li></ul></div>
+
+<p>🔥 Del 16 al 18 de abril de 2027 se planta y se quema una hoguera en la ciudad: <a href="/blog/hogueras-de-alicante-en-cartagena-2027.html">Hogueras de Alicante en Cartagena</a>.</p>
 
 <!--faq-->
 

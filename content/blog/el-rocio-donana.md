@@ -2,6 +2,7 @@
 title: 'El Rocío y Doñana: la aldea de arena, la marisma de los flamencos y cómo visitar el parque nacional'
 seoTitle: 'El Rocío y Doñana: qué ver y cómo visitar el parque'
 date: 2026-10-12T13:00:00.000Z
+updated: 2026-12-29
 lugar: 'El Rocío'
 provincia: Huelva
 lat: 37.1309
@@ -14,6 +15,8 @@ tags:
 wide: true
 faqTitulo: "Dudas sobre El Rocío y Doñana"
 faq:
+  - q: "¿Dónde está la Virgen del Rocío ahora?"
+    a: "En Almonte, en la parroquia de la Asunción, desde el 20 de agosto de 2026. Cada siete años se traslada allí. Vuelve a la aldea antes de la romería de mayo de 2027; la fecha exacta aún no es oficial."
   - q: "¿Se puede entrar por libre en el Parque Nacional de Doñana?"
     a: "El interior del Parque Nacional solo se visita con las rutas guiadas autorizadas (en 4x4 desde El Acebuche o combinando barco desde Sanlúcar). Por libre puedes recorrer los senderos de los centros de visitantes y el entorno de El Rocío."
   - q: "¿Cuánto cuesta la visita en 4x4 por Doñana?"
@@ -47,6 +50,8 @@ Un pueblo blanco donde las calles no tienen asfalto sino arena, donde los caball
 Te cuento qué ver en la aldea, cómo visitar el Parque Nacional (que no se puede recorrer por libre), cuándo ir para ver aves y qué más hacer por la zona 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el término de <strong>Almonte (Huelva)</strong>, a unos 65 km de Sevilla y 15 km de la playa de Matalascañas. <strong>Tiempo:</strong> <strong>Medio día</strong> para la aldea y la marisma. <strong>Un día</strong> con la ruta en 4x4 por el Parque Nacional. <strong>Precio:</strong> La aldea y los senderos son <strong>gratis</strong>. Las rutas guiadas por el interior del parque se pagan.</div>
+
+<div class="article__callout"><strong>⚠️ Ojo si vas antes de mayo de 2027:</strong> la <strong>Virgen del Rocío no está en la aldea</strong>. Desde el 20 de agosto de 2026 está en <strong>Almonte</strong>, en la parroquia de la Asunción, a unos 15 km. Se puede visitar todos los días, más o menos de 7:30 a 21:30. Vuelve antes de la romería; el día aún no es oficial, pero las dos últimas veces fue el domingo anterior a Pentecostés, que en 2027 sería el 9 de mayo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Ermita del Rocío</span></div><div><b>🏜️</b><span>Calles de arena</span></div><div><b>🦆</b><span>Marisma</span></div><div><b>🐎</b><span>Romería</span></div><div><b>🌿</b><span>Doñana</span></div></div>

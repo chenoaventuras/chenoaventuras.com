@@ -3,6 +3,7 @@ title: 'Romería del Rocío 2027: fechas, salto de la reja y cómo vivirla'
 seoTitle: 'Romería del Rocío 2027: fechas, programa y consejos'
 seoDescription: 'Romería del Rocío 2027: Pentecostés es el 16 de mayo. Presentación de hermandades, salto de la reja, procesión de la Virgen y cómo organizarte.'
 date: 2026-12-23T20:00:00.000Z
+updated: 2026-12-29
 lugar: 'El Rocío'
 provincia: 'Huelva'
 lat: 37.1309
@@ -38,7 +39,11 @@ actividades:
 faqTitulo: "Dudas sobre la Romería del Rocío"
 faq:
   - q: "¿Cuándo es la Romería del Rocío 2027?"
-    a: "En Pentecostés, el domingo 16 de mayo de 2027. La presentación de hermandades es el sábado 15 y la procesión de la Virgen el lunes 17."
+    a: "Del viernes 14 al lunes 17 de mayo de 2027. El domingo de Pentecostés es el 16 y la Virgen sale en la madrugada del lunes 17."
+  - q: "¿Dónde está ahora la Virgen del Rocío?"
+    a: "En Almonte, en la parroquia de la Asunción, desde el 20 de agosto de 2026. Volverá a la aldea antes de la romería. La Hermandad Matriz aún no ha dado la fecha; por lo que pasó otras veces, sería hacia el 9 de mayo de 2027."
+  - q: "¿A qué hora es el salto de la reja?"
+    a: "No tiene hora fija. Es en la madrugada del domingo al lunes, cuando el simpecado de Almonte llega al santuario tras el rosario."
   - q: "¿Qué es el salto de la reja?"
     a: "Es el momento de madrugada en que los almonteños entran en la ermita para sacar a la Virgen, que luego recorre la aldea en procesión."
   - q: "¿Cuántas hermandades van a El Rocío?"
@@ -52,18 +57,22 @@ faq:
 ---
 La **Romería del Rocío** es una de las fiestas más multitudinarias de España: cada año, en Pentecostés, cientos de miles de personas llegan a la aldea de **El Rocío (Almonte, Huelva)** para visitar a la Virgen, a caballo, en carreta o a pie.
 
-En **2027**, Pentecostés cae el **domingo 16 de mayo**, así que la romería se celebraría entre el **15 y el 17 de mayo**. Te cuento cómo es y qué debes saber 👇
+En **2027**, Pentecostés cae el **domingo 16 de mayo**, así que la romería es del **14 al 17 de mayo**. Te cuento cómo es y qué debes saber 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Romería del Rocío 2027</strong> se celebra en <strong>Pentecostés, el domingo 16 de mayo</strong>. La <strong>presentación de las hermandades</strong> ante el santuario es el <strong>sábado 15</strong>, y la <strong>procesión de la Virgen</strong> es el <strong>lunes 17</strong>, tras el «salto de la reja» de madrugada. <em>Es un cálculo a partir de la fecha de Pentecostés; la Hermandad Matriz de Almonte aún no ha publicado el programa de 2027, así que confírmalo.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Romería del Rocío 2027</strong> es del <strong>viernes 14 al lunes 17 de mayo</strong>, ocho días antes que en 2026. Las hermandades se presentan entre el viernes y el sábado; el domingo 16 hay misa por la mañana y rosario a medianoche; y en la <strong>madrugada del lunes 17</strong> llega el <strong>salto de la reja</strong>, sin hora fija. El programa con horas sale en primavera.</div>
+
+<div class="article__callout"><strong>⚠️ Ojo si vas antes de mayo de 2027:</strong> la <strong>Virgen del Rocío no está en la aldea</strong>. Desde el 20 de agosto de 2026 está en <strong>Almonte</strong>, en la parroquia de la Asunción, a unos 15 km. Se puede visitar todos los días, más o menos de 7:30 a 21:30. Vuelve antes de la romería; el día aún no es oficial, pero las dos últimas veces fue el domingo anterior a Pentecostés, que en 2027 sería el 9 de mayo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐎</b><span>Caballos y romeros</span></div><div><b>🛞</b><span>Carretas</span></div><div><b>⛪</b><span>Ermita del Rocío</span></div><div><b>🎶</b><span>Cantes y rezos</span></div><div><b>🏜️</b><span>Calles de arena</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario de la romería 2027</h2><p>Según la fecha de Pentecostés; falta el programa oficial.</p></div>
 <ol class="guide__timeline">
-<li><b>15 may (sábado)</b><span>Presentación de las hermandades ante el santuario, por orden de antigüedad</span></li>
-<li><b>Madrugada del 16 al 17 may</b><span>El salto de la reja: los almonteños entran a por la Virgen (según algunas fuentes, en la madrugada del domingo al lunes)</span></li>
-<li><b>17 may (lunes)</b><span>Procesión de la Virgen del Rocío por la aldea</span></li>
+<li><b>Hacia el 9 may</b><span>Vuelta de la Virgen desde Almonte a la aldea (estimación, sin fecha oficial)</span></li>
+<li><b>14 may (viernes)</b><span>Llegan las hermandades y empiezan las presentaciones</span></li>
+<li><b>15 may (sábado)</b><span>Presentación de hermandades ante el santuario, por antigüedad (en 2026, desde las 12:00)</span></li>
+<li><b>16 may (domingo)</b><span>Misa Pontifical (en 2026, a las 10:00) y rosario de las hermandades a medianoche</span></li>
+<li><b>17 may (lunes)</b><span>De madrugada, el <strong>salto de la reja</strong>. La Virgen recorre la aldea hasta mediodía, más o menos</span></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
@@ -93,4 +102,4 @@ En **2027**, Pentecostés cae el **domingo 16 de mayo**, así que la romería se
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas calculadas a partir de Pentecostés (16 de mayo de 2027); no hay programa oficial publicado aún (consultado el 23 de diciembre de 2026) y los horarios pueden variar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Romer%C3%ADa_de_El_Roc%C3%ADo_(2022).jpg" target="_blank" rel="noopener">Redrain</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carretas_romer%C3%ADa_El_Roc%C3%ADo.jpg" target="_blank" rel="noopener">CarlosVdeHabsburgo</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Fechas a partir de Pentecostés y situación de la Virgen según <a href="https://www.rocio.com/rocio-2027" target="_blank" rel="noopener">Rocío.com</a> y Turespaña (consultado el 29 de diciembre de 2026). El programa oficial lo publica la Hermandad Matriz en primavera; las horas son las de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Romer%C3%ADa_de_El_Roc%C3%ADo_(2022).jpg" target="_blank" rel="noopener">Redrain</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carretas_romer%C3%ADa_El_Roc%C3%ADo.jpg" target="_blank" rel="noopener">CarlosVdeHabsburgo</a> (CC BY-SA 4.0).</p>

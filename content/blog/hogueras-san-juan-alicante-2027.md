@@ -1,8 +1,9 @@
 ---
 title: 'Hogueras de San Juan de Alicante 2027: fechas, mascletà y cremà'
-seoTitle: 'Hogueras de Alicante 2027: fechas, mascletà, cremà y qué ver'
-seoDescription: 'Hogueras de San Juan de Alicante 2027: fechas aproximadas del 20 al 24 de junio, mascletà en Luceros, plantà, cremà y consejos para vivirlas.'
+seoTitle: 'Hogueras de Alicante 2027: calendario oficial y fechas'
+seoDescription: 'Hogueras de Alicante 2027: calendario oficial. Pregón el 4 de junio, desfile el 12, ofrenda 21 y 22 y cremà el 24 a medianoche. Qué ver y dónde dormir.'
 date: 2026-12-20T12:00:00.000Z
+updated: 2026-12-29
 lugar: 'Hogueras de San Juan de Alicante'
 provincia: 'Alicante'
 lat: 38.3452
@@ -38,7 +39,7 @@ actividades:
 faqTitulo: "Dudas sobre las Hogueras de Alicante"
 faq:
   - q: "¿Cuándo son las Hogueras de Alicante 2027?"
-    a: "Habitualmente del 20 al 24 de junio, con la Nit de la Cremà el 24. Aún no hay programa oficial de 2027, así que las fechas de cada acto son orientativas; confírmalas en la web de las Hogueras o en Alicante Turismo."
+    a: "Los días grandes son del 20 al 24 de junio de 2027. La cremà es a las 00:00 de la noche del jueves 24, según el calendario de la Federació de Fogueres. Antes hay pregón (4 de junio), desfile del ninot (5) y entrada de bandas (12)."
   - q: "¿Qué es la plantà?"
     a: "El momento en que cada hoguera se planta en su calle o plaza para ser vista. En 2026 las hogueras infantiles se plantaron a medianoche del 19 de junio."
   - q: "¿Dónde es la mascletà?"
@@ -54,20 +55,27 @@ faq:
 ---
 Las **Hogueras de San Juan** son la gran fiesta de **Alicante**: monumentos de cartón y madera por todos los barrios, **mascletàs** a mediodía y la **Nit de la Cremà**, cuando arde todo. Están declaradas **Fiesta de Interés Turístico Internacional**.
 
-En **2027** se celebrarían, como cada año, **a finales de junio**, con la cremà la noche del **24**. Te cuento qué ver 👇
+En **2027** los días grandes son del **20 al 24 de junio**, y la Federació de Fogueres ya ha publicado su **calendario de actos**. Aquí lo tienes, y qué ver 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Hogueras de Alicante 2027</strong> serían <strong>del 20 al 24 de junio</strong>, con la <strong>mascletà diaria</strong> en la plaza de los Luceros y la <strong>Nit de la Cremà</strong> el <strong>24</strong>. <em>No hay programa oficial de 2027 todavía: las fechas son orientativas.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Hogueras de Alicante 2027</strong> son del <strong>20 al 24 de junio</strong>. El <strong>pregón</strong> es el viernes 4 de junio a las 21:00; la <strong>ofrenda de flores</strong>, el 21 y el 22 a las 18:00; y la <strong>cremà</strong>, el <strong>jueves 24 a medianoche</strong>, tras la palmera del Benacantil. Las horas de la mascletà de Luceros salen más adelante: en 2026 fue a las 14:00.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔥</b><span>Cremà del 24</span></div><div><b>💥</b><span>Mascletà diaria</span></div><div><b>🎨</b><span>Hogueras por barrios</span></div><div><b>🎆</b><span>Fuegos artificiales</span></div><div><b>🆓</b><span>Calle gratis</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario orientativo</h2><p>Sin programa oficial publicado: es el esquema habitual.</p></div>
+<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Hogueras 2027: calendario oficial</h2><p>Publicado por la Federació de Fogueres. Puede haber cambios.</p></div>
 <ol class="guide__timeline">
-<li><b>Hacia el 19-20 jun</b><span>Plantà: se montan las hogueras y empieza la fiesta (en 2026, las infantiles se plantaron a medianoche del 19)</span></li>
-<li><b>20-24 jun</b><span>Mascletà diaria en Luceros y paseo por las hogueras</span></li>
-<li><b>24 jun</b><span>Nit de la Cremà: palmera pirotécnica desde el Benacantil y cremà de los monumentos</span></li>
-<li><b>25-29 jun</b><span>Fuegos artificiales en la playa del Postiguet (como en 2026)</span></li>
+<li><b>1 may</b><span>Elección de la <strong>Bellea del Foc</strong>, en la plaza de toros (la infantil, el 30 de abril)</span></li>
+<li><b>21 may - 13 jun</b><span><strong>Exposición del Ninot</strong>, en la Antigua Lonja del Pescado</span></li>
+<li><b>4 jun</b><span>Desfile a las 19:30 y <strong>pregón</strong> a las 21:00, en la plaza del Ayuntamiento</span></li>
+<li><b>5 jun</b><span>Desfile del Ninot, a las 19:00</span></li>
+<li><b>12 jun</b><span>Mascletà en la Gran Vía a las 14:00 y entrada de bandas a las 19:00</span></li>
+<li><b>Hacia el 20 jun</b><span><strong>Plantà</strong> de los monumentos (en 2026, las infantiles, a medianoche del 19)</span></li>
+<li><b>21 y 22 jun</b><span>Ofrenda de flores a la Virgen del Remedio, a las 18:00</span></li>
+<li><b>23 jun</b><span>Desfile Folklórico Internacional, a las 19:00</span></li>
+<li><b>24 jun</b><span><strong>Nit de la Cremà</strong>: a las 00:00, palmera desde el Benacantil y cremà en la plaza del Ayuntamiento</span></li>
+<li><b>27 jun</b><span>Coso Multicolor en la Gran Vía, a las 20:00</span></li>
 </ol>
+<p>¿No puedes en junio? Del <strong>16 al 18 de abril</strong> plantan y queman una hoguera fuera de casa: mira las <a href="/blog/hogueras-de-alicante-en-cartagena-2027.html">Hogueras de Alicante en Cartagena</a>. Y en 2028 cumplen <strong>cien años</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -105,4 +113,4 @@ En **2027** se celebrarían, como cada año, **a finales de junio**, con la crem
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas orientativas: aún no hay programa oficial de 2027 (consultado el 20 de diciembre de 2026). Los datos de horarios y cifras son de la edición de 2026, según la prensa y las webs oficiales de Alicante. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Hoguera_Benal%C3%BAa_2026,_Alicante_01.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Crem%C3%A1-florida-portazgo.jpg" target="_blank" rel="noopener">ConchiArroyo</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Mascletaluceros.jpg" target="_blank" rel="noopener">Zarkos</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Hoguera_Barrio_Jos%C3%A9_Antonio_2026,_Alicante_02.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Hoguera_Ciudad_de_As%C3%ADs_2026,_Alicante_01.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Hoguera_Calder%C3%B3n_de_la_Barca_de_2026.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Fuegos_artificiales_hogueras_4.jpg" target="_blank" rel="noopener">Bruno Zaragoza</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Coca_de_San_Juan_(Alicante).jpg" target="_blank" rel="noopener">Tamorlan</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Fechas de 2027 según el calendario de la Federació de Fogueres publicado por <a href="https://www.todoalicante.es/alicante-ciudad/hogueras-alicante-calendario-actos-oficiales-2027-fechas-20260828152129-nt.html" target="_blank" rel="noopener">TodoAlicante</a> (consultado el 29 de diciembre de 2026). Las horas de mascletàs y las cifras son de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Hoguera_Benal%C3%BAa_2026,_Alicante_01.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Crem%C3%A1-florida-portazgo.jpg" target="_blank" rel="noopener">ConchiArroyo</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Mascletaluceros.jpg" target="_blank" rel="noopener">Zarkos</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Hoguera_Barrio_Jos%C3%A9_Antonio_2026,_Alicante_02.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Hoguera_Ciudad_de_As%C3%ADs_2026,_Alicante_01.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Hoguera_Calder%C3%B3n_de_la_Barca_de_2026.jpg" target="_blank" rel="noopener">Varondán</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Fuegos_artificiales_hogueras_4.jpg" target="_blank" rel="noopener">Bruno Zaragoza</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Coca_de_San_Juan_(Alicante).jpg" target="_blank" rel="noopener">Tamorlan</a> (CC BY-SA 3.0).</p>

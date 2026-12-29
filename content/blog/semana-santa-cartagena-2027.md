@@ -79,6 +79,8 @@ En <strong>2027</strong>, según el calendario turístico de la Región de Murci
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a>.</p>
 
+<p>🔥 Del 16 al 18 de abril de 2027 se planta y se quema una hoguera en la ciudad: <a href="/blog/hogueras-de-alicante-en-cartagena-2027.html">Hogueras de Alicante en Cartagena</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
