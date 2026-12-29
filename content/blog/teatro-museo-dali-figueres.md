@@ -3,6 +3,7 @@ title: 'Teatro-Museo Dalí de Figueres: horario, precio y cómo es la visita'
 seoTitle: 'Museo Dalí de Figueres: horario, precio de entradas y cómo llegar'
 seoDescription: 'Teatro-Museo Dalí (Figueres): horario por temporadas, precio (desde 18,50 €), cuándo es gratis, cuánto dura la visita, la cúpula, la cripta y la Torre Galatea, y cómo llegar desde Barcelona.'
 date: 2026-11-23T02:00:00.000Z
+updated: 2026-12-29
 lugar: 'Teatro-Museo Dalí'
 lat: 42.2679
 lng: 2.9593
@@ -28,7 +29,7 @@ faq:
   - q: "¿Cierra los lunes el Museo Dalí?"
     a: "Sí, salvo en julio y agosto y algunos lunes festivos con apertura excepcional (como el 7 de diciembre de 2026)."
   - q: "¿Cuánto cuesta la entrada al Museo Dalí?"
-    a: "La entrada general cuesta desde 18,50 € y la reducida desde 15 €. Con visita guiada, 26,50 € (23 € reducida). Los menores de 9 años entran gratis."
+    a: "La general cuesta desde 18,50 € y la reducida (9 a 17 años, estudiantes, mayores de 65), desde 15 €. Con visita guiada son 26,50 € y 23 €. Los menores de 9 años entran gratis."
   - q: "¿Hay algún día gratis en el Museo Dalí?"
     a: "Sí: el 6 de enero, Día de Reyes, la entrada es gratuita para todo el mundo, según la Fundación."
   - q: "¿Cuánto se tarda en ver el Museo Dalí?"
@@ -57,6 +58,12 @@ Te cuento el horario, cuánto cuesta, cuándo es gratis y cómo llegar 👇
 <div class="guide__tip"><h3>⏱️ Duración</h3><p><strong>1 h 30 - 2 h</strong>. Visita libre, sin audioguía y sin cafetería dentro.</p></div>
 </div>
 
+<div class="guide__head"><span class="eyebrow">Entradas</span><h2>Precio de las entradas del Museo Dalí de Figueres</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Entrada</th><th>Precio</th></tr></thead><tbody><tr><td>General</td><td>Desde <strong>18,50 €</strong></td></tr><tr><td>Reducida</td><td>Desde <strong>15 €</strong></td></tr><tr><td>General con visita guiada</td><td>26,50 €</td></tr><tr><td>Reducida con visita guiada</td><td>23 €</td></tr><tr><td>Menores de 9 años</td><td><strong>Gratis</strong></td></tr><tr><td>Grupos de 25 o más</td><td>14 € por internet, 16 € en taquilla</td></tr></tbody></table></div>
+<p><strong>¿Quién paga la reducida?</strong> Niños de 9 a 17 años, estudiantes desde 18, Carnet Jove, mayores de 65, familias numerosas o monoparentales y personas con una discapacidad del 33 % (y su acompañante). Lleva el justificante. Con una discapacidad del 50 %, la entrada es gratis para ti y para quien te acompaña.</p>
+<p>El <strong>6 de enero</strong> entra gratis todo el mundo. También hay una <strong>entrada combinada con La Pedrera</strong> de Barcelona. Se compran en la <a href="https://tickets.salvador-dali.org/es" target="_blank" rel="noopener">web oficial de la Fundación</a>.</p>
+<p><strong>Si vienes desde Barcelona</strong> y no quieres organizar tren y entradas, la <a href="https://www.civitatis.com/es/barcelona/excursion-museo-dali-figueres/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Girona, Figueres y el Museo Dalí</a> lo junta todo en un día.</p>
+
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en el Teatro-Museo Dalí</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/teatro-museo-dali-figueres/fachada.webp" alt="Fachada del antiguo teatro convertido en Teatro-Museo Dalí en Figueres" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El antiguo teatro</h3><p>Dalí convirtió en museo el <strong>Teatro Municipal de Figueres</strong>, que se había quemado. Se inauguró en <strong>1974</strong> y reúne más de <strong>1.500 piezas</strong>.</p></div></li>
@@ -74,7 +81,7 @@ Te cuento el horario, cuánto cuesta, cuándo es gratis y cómo llegar 👇
 <div class="guide__tip"><h3>❄️ 1 enero - 22 marzo</h3><p>Martes a domingo, 10:30-18:00.</p></div>
 <div class="guide__tip"><h3>🌸 23 marzo - 31 mayo</h3><p>Martes a domingo, 9:30-18:00.</p></div>
 <div class="guide__tip"><h3>☀️ Junio y septiembre</h3><p>Junio, 10:30-18:00; septiembre, 9:30-18:00. Martes a domingo.</p></div>
-<div class="guide__tip"><h3>🍂 1 octubre - 31 diciembre</h3><p>Martes a domingo, 10:30-18:00. Abre excepcionalmente el lunes 7 de diciembre.</p></div>
+<div class="guide__tip"><h3>🍂 1 octubre - 31 diciembre</h3><p>Martes a domingo, 10:30-18:00. Abre también algún lunes festivo.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Museo Dalí</h2></div>
@@ -95,4 +102,4 @@ Te cuento el horario, cuánto cuesta, cuándo es gratis y cómo llegar 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en noviembre de 2026 en la web de la Fundació Gala-Salvador Dalí. Fotos de Wikimedia Commons (exterior del edificio): <a href="https://commons.wikimedia.org/wiki/File:Figueres_-_Teatro-Museo_Dal%C3%AD_y_Torre_Galatea_17.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Teatre-Museu_Dal%C3%AD_(Figueres)_01.jpg" target="_blank" rel="noopener">Maksim Sokolov</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Dali_Theatre_and_Museum_in_Figueres_(1).jpg" target="_blank" rel="noopener">Krzysztof Golik</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_Galatea,_Figueres_(novembre_2012)_-_panoramio.jpg" target="_blank" rel="noopener">EliziR</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Figueres_-_Teatre-Museu_Dal%C3%AD_0104.JPG" target="_blank" rel="noopener">Phyrexian</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Detail_of_the_wall_decoration_of_Torre_Gorgot_02.jpg" target="_blank" rel="noopener">Kritzolina</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cupola_of_the_Teatre-Museu_Dal%C3%AD_in_Figueres_01.jpg" target="_blank" rel="noopener">Kritzolina</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en noviembre y el 29 de diciembre de 2026 en la web de la Fundació Gala-Salvador Dalí. Fotos de Wikimedia Commons (exterior del edificio): <a href="https://commons.wikimedia.org/wiki/File:Figueres_-_Teatro-Museo_Dal%C3%AD_y_Torre_Galatea_17.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Teatre-Museu_Dal%C3%AD_(Figueres)_01.jpg" target="_blank" rel="noopener">Maksim Sokolov</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Dali_Theatre_and_Museum_in_Figueres_(1).jpg" target="_blank" rel="noopener">Krzysztof Golik</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_Galatea,_Figueres_(novembre_2012)_-_panoramio.jpg" target="_blank" rel="noopener">EliziR</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Figueres_-_Teatre-Museu_Dal%C3%AD_0104.JPG" target="_blank" rel="noopener">Phyrexian</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Detail_of_the_wall_decoration_of_Torre_Gorgot_02.jpg" target="_blank" rel="noopener">Kritzolina</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cupola_of_the_Teatre-Museu_Dal%C3%AD_in_Figueres_01.jpg" target="_blank" rel="noopener">Kritzolina</a> (CC BY-SA 4.0).</p>

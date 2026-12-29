@@ -75,7 +75,7 @@ guiaTitulo: 'Guía Huelva en PDF'
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Evita el mediodía en verano</b>: la muralla no da sombra.</li><li><b>Junta el dolmen de Soto</b>, en Trigueros, a un cuarto de hora. Se visita con reserva.</li><li><b>Come aquí</b>: vino del Condado, guisos y precios de pueblo.</li><li><b>Sigue el río</b>: su nacimiento, en las minas, parece Marte.</li></ul></div>
 
-Cerca: los [lugares colombinos](/blog/lugares-colombinos-huelva.html), [El Rocío y Doñana](/blog/el-rocio-donana.html) y [Ayamonte](/blog/ayamonte-que-ver.html).
+Cerca: los [lugares colombinos](/blog/lugares-colombinos-huelva.html), [El Rocío](/blog/el-rocio-donana.html), las [visitas a Doñana](/blog/visitar-donana.html) y [Ayamonte](/blog/ayamonte-que-ver.html).
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/huelva-que-ver.html">qué ver en Huelva</a>.</p>
 

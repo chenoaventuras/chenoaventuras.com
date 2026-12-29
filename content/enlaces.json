@@ -443,6 +443,9 @@
   "carnaval-de-cadiz": [
     "Carnaval de Cádiz"
   ],
+  "carnaval-de-cordoba-2027": [
+    "Carnaval de Córdoba"
+  ],
   "carnaval-de-madrid-2027": [
     "Carnaval de Madrid"
   ],
@@ -455,6 +458,10 @@
   ],
   "carnaval-del-toro-ciudad-rodrigo-2027": [
     "Carnaval del Toro"
+  ],
+  "carnaval-romano-merida-2027": [
+    "Carnaval Romano",
+    "Carnaval de Mérida"
   ],
   "carrion-de-los-condes-que-ver": [
     "Carrión de los Condes"
@@ -561,6 +568,10 @@
   ],
   "castropol-que-ver": [
     "Castropol"
+  ],
+  "catamaran-canones-del-sil": [
+    "catamarán por el Sil",
+    "catamarán por los Cañones del Sil"
   ],
   "catedral-de-girona": [
     "catedral de Girona",
@@ -775,6 +786,10 @@
   "descenso-del-sella": [
     "Descenso del Sella"
   ],
+  "descenso-del-sella-en-canoa": [
+    "Sella en canoa",
+    "descenso en canoa por el Sella"
+  ],
   "desfiladero-de-la-hermida": [
     "Desfiladero de La Hermida",
     "desfiladero de La Hermida"
@@ -862,6 +877,9 @@
   ],
   "faro-de-sardina": [
     "Faro de Sardina"
+  ],
+  "faro-del-caballo-en-barco": [
+    "barco al Faro del Caballo"
   ],
   "faro-del-caballo-santona": [
     "Faro del Caballo"
@@ -1390,6 +1408,11 @@
   ],
   "mirador-ventano-del-diablo": [
     "Ventano del Diablo"
+  ],
+  "miradores-del-sil": [
+    "miradores del Sil",
+    "miradores del Cañón del Sil",
+    "Balcones de Madrid"
   ],
   "mirambel-que-ver": [
     "Mirambel"
@@ -2267,6 +2290,9 @@
     "Islas Hormigas",
     "Cabo de Palos"
   ],
+  "snorkel-en-tabarca": [
+    "snorkel en Tabarca"
+  ],
   "sobrino-de-botin": [
     "Sobrino de Botín",
     "Botín"
@@ -2307,6 +2333,10 @@
     "Tarraco",
     "qué ver en Tarragona",
     "Tarragona"
+  ],
+  "tarragona-romana": [
+    "Tarragona romana",
+    "Tarraco romana"
   ],
   "tazones-que-ver": [
     "Tazones"
@@ -2483,6 +2513,11 @@
   "villaviciosa-que-ver": [
     "Villaviciosa"
   ],
+  "visitar-donana": [
+    "visitar Doñana",
+    "visita a Doñana",
+    "Parque Nacional de Doñana"
+  ],
   "vitoria-gasteiz-que-ver": [
     "Vitoria-Gasteiz",
     "Vitoria"
@@ -2523,35 +2558,5 @@
   ],
   "zumaia-juego-de-tronos": [
     "Zumaia"
-  ],
-  "carnaval-de-cordoba-2027": [
-    "Carnaval de Córdoba"
-  ],
-  "carnaval-romano-merida-2027": [
-    "Carnaval Romano",
-    "Carnaval de Mérida"
-  ],
-  "catamaran-canones-del-sil": [
-    "catamarán por el Sil",
-    "catamarán por los Cañones del Sil"
-  ],
-  "descenso-del-sella-en-canoa": [
-    "Sella en canoa",
-    "descenso en canoa por el Sella"
-  ],
-  "snorkel-en-tabarca": [
-    "snorkel en Tabarca"
-  ],
-  "faro-del-caballo-en-barco": [
-    "barco al Faro del Caballo"
-  ],
-  "tarragona-romana": [
-    "Tarragona romana",
-    "Tarraco romana"
-  ],
-  "miradores-del-sil": [
-    "miradores del Sil",
-    "miradores del Cañón del Sil",
-    "Balcones de Madrid"
   ]
 }
