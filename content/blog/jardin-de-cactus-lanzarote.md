@@ -82,6 +82,8 @@ Más Lanzarote: [qué ver en la isla](/blog/lanzarote-que-ver.html), [Timanfaya]
 
 <!--faq-->
 
+<p>🏖️ ¿Dónde alojarte para moverte por el norte de la isla? <a href="/blog/costa-teguise-que-ver.html">Costa Teguise: playas, mercadillo y excursiones</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 28 de diciembre de 2026: web oficial CACT Lanzarote (precio, horario y servicios) y Wikipedia (historia). Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_de_cactus_7049.jpg" target="_blank" rel="noopener">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:At_Jardin_de_Cactus_2022_018.jpg" target="_blank" rel="noopener">Photograph by Mike Peel (www.mikepeel.net).</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_de_Cactus_-_Guatiza_-_Lanzarote_02.JPG" target="_blank" rel="noopener">H. Zell</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:At_Jardin_de_Cactus_2022_017.jpg" target="_blank" rel="noopener">Photograph by Mike Peel (www.mikepeel.net).</a> (CC BY-SA 4.0).</p>

@@ -72,6 +72,8 @@ Te cuento qué ver, cómo llegar y cómo visitar la casa de Dalí 👇
 
 <p>⛵ ¿Sin ganas de curvas? Hay barco desde <a href="/blog/roses-que-ver.html">Roses</a>, que también merece una parada.</p>
 
+<p>🌿 ¿Sigues por la Costa Brava? Mira <a href="/blog/lloret-de-mar-que-ver.html">qué ver en Lloret de Mar</a>: jardines sobre el mar y calas de pinos.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/islas-medas-estartit.html">islas Medas</a> y <a href="/blog/pals-que-ver.html">qué ver en Pals</a>.</p>
 
 <p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>

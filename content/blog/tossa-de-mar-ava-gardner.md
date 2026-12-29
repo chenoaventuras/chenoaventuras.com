@@ -59,7 +59,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-girona-chenoaventuras.pdf
 guiaTitulo: 'Guía Girona en PDF'
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 En **1950** llegó a un pequeño pueblo de la Costa Brava la actriz más famosa del momento: **Ava Gardner**. Venía a rodar *Pandora y el holandés errante* con James Mason. Desde entonces, **Tossa de Mar** tiene una **estatua** suya mirando al mar.
 
@@ -107,6 +107,8 @@ Te cuento la historia y qué ver en su espectacular **Vila Vella** amurallada �
 <p>La <strong>Vila Vella</strong> es un recinto amurallado de origen medieval, levantado entre los siglos XII y XIV para defenderse de los piratas. La torre más conocida es la <strong>Torre d'en Jonàs</strong>, y arriba del todo está el faro, con un pequeño museo sobre señales marítimas.</p>
 <p>Las fuentes no coinciden en el año del rodaje de <em>Pandora y el holandés errante</em> (1950 o 1951), así que no lo fijo. Lo que sí está en la Vila Vella es la <strong>estatua de Ava Gardner</strong> en un mirador, un buen sitio para la foto.</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve temprano</b>: en verano la Vila Vella se llena.</li><li><b>Camino de ronda</b>: senderos costeros a calas escondidas.</li><li><b>Barco</b>: hay excursiones en barco a otras calas de la Costa Brava.</li></ul></div>
+
+<p>🌿 ¿Sigues por la Costa Brava? Mira <a href="/blog/lloret-de-mar-que-ver.html">qué ver en Lloret de Mar</a>: jardines sobre el mar y calas de pinos.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/islas-medas-estartit.html">islas Medas</a> y <a href="/blog/pals-que-ver.html">qué ver en Pals</a>.</p>
 

@@ -110,6 +110,8 @@ Te cuento qué ver en la aldea, cómo visitar el Parque Nacional (que no se pued
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva prismáticos</b>: la diferencia para ver aves es enorme.</li><li><b>Reserva el 4x4</b>: las plazas son limitadas y es la única forma de entrar al corazón del parque.</li><li><b>Atardecer en la marisma</b>: con la ermita iluminada detrás.</li><li><b>Repelente de mosquitos</b>: junto a la marisma, imprescindible en primavera y otoño.</li><li><b>Evita la romería si buscas calma</b>: el resto del año la aldea es tranquilísima.</li></ul></div>
 
+<p>🐟 En la costa de Huelva, no te pierdas la subasta de la lonja: <a href="/blog/isla-cristina-que-ver.html">qué ver en Isla Cristina</a>.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/niebla-que-ver.html">qué ver en Niebla</a>, <a href="/blog/ayamonte-que-ver.html">qué ver en Ayamonte</a>, <a href="/blog/huelva-que-ver.html">qué ver en Huelva</a> y <a href="/blog/muelle-de-las-carabelas.html">el Muelle de las Carabelas</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

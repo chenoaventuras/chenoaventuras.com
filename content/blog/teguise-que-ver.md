@@ -72,6 +72,8 @@ Te cuento qué ver y cómo organizarte un domingo en Teguise 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve el domingo</b>: por el mercadillo, pero llega antes de las 10.</li><li><b>Sube al castillo</b>: tiene unas vistas muy buenas del pueblo y la isla.</li><li><b>Si prefieres tranquilidad</b>: ve entre semana: no hay mercadillo, pero el pueblo es más calmado.</li><li><b>Compra artesanía</b>: cerámica, tejidos o productos de aloe son recuerdos con sentido.</li><li><b>Ojo con la misa</b>: el domingo cierra el entorno de la iglesia durante la misa.</li></ul></div>
 
+<p>🏖️ ¿Dónde alojarte para moverte por el norte de la isla? <a href="/blog/costa-teguise-que-ver.html">Costa Teguise: playas, mercadillo y excursiones</a>.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/mirador-del-rio.html">Mirador del Río</a>, <a href="/blog/montana-amarilla-la-graciosa.html">Montaña Amarilla y Playa Francesa</a>.</p>
 
 <!--faq-->

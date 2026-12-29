@@ -86,6 +86,8 @@ Casas de colores colgadas sobre un río, un **barrio judío medieval**, una cate
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-cataluna-2027.html">carnavales de Cataluña</a> en 2027.</p>
 
+<p>🌿 ¿Sigues por la Costa Brava? Mira <a href="/blog/lloret-de-mar-que-ver.html">qué ver en Lloret de Mar</a>: jardines sobre el mar y calas de pinos.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/tossa-de-mar-ava-gardner.html">Tossa de Mar</a>, <a href="/blog/temps-de-flors-girona-2027.html">Temps de Flors 2027</a>, <a href="/blog/fageda-den-jorda.html">La Fageda d’en Jordà</a>, <a href="/blog/islas-medas-estartit.html">islas Medas</a>, <a href="/blog/pals-que-ver.html">qué ver en Pals</a> y <a href="/blog/catedral-de-girona.html">catedral de Girona</a>.</p>
 
 <!--faq-->

@@ -3,7 +3,7 @@ title: 'Barco Telamon: el barco fantasma de Lanzarote'
 seoTitle: 'Barco Telamon (Temple Hall): el barco encallado de Lanzarote'
 seoDescription: 'El Telamon, el barco encallado de Lanzarote desde 1981: su historia (antes Temple Hall), dónde está en Las Caletas, cómo verlo y por qué sigue allí en 2026.'
 date: 2026-10-10T09:00:00.000Z
-updated: 2026-12-15
+updated: 2026-12-29
 lugar: 'Barco Telamon, Costa Teguise'
 lat: 28.9758
 lng: -13.5226
@@ -100,6 +100,8 @@ Te cuento su historia y dónde hacer la mejor foto del «barco fantasma» 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Atardecer</b>: el óxido se pone naranja y el cielo hace el resto.</li><li><b>No te subas</b>: el barco es inestable y la zona tiene corrientes.</li><li><b>Jameos del Agua</b>: combínalo con la obra de César Manrique en el norte de la isla.</li></ul></div>
 
 <!--faq-->
+
+<p>🏖️ ¿Dónde alojarte para moverte por el norte de la isla? <a href="/blog/costa-teguise-que-ver.html">Costa Teguise: playas, mercadillo y excursiones</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

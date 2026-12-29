@@ -13,7 +13,7 @@ tags:
   - Canarias
 wide: true
 faqTitulo: "Dudas sobre los Jameos del Agua y la Cueva de los Verdes"
-updated: 2026-11-23
+updated: 2026-12-29
 faq:
   - q: "¿Cuánto cuestan los Jameos del Agua y la Cueva de los Verdes?"
     a: "Según el CACT, 17 € cada uno por adulto; los niños de 0 a 6 años entran gratis. La Cueva de los Verdes se compra solo online con fecha y hora."
@@ -104,6 +104,8 @@ Están a 1 km uno del otro, así que mejor verlos juntos 👇
 <p>👉 Al lado tienes otra obra de César Manrique: el <a href="/blog/mirador-del-rio.html">Mirador del Río</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Compra online</b>: la Cueva de los Verdes solo se vende con fecha y hora.</li><li><b>Ve temprano</b>: a media mañana llegan las excursiones en autobús.</li><li><b>No tires monedas</b>: en el lago de los Jameos matarías a los cangrejos.</li><li><b>Vuelve de noche</b>: algunos días los Jameos abren por la noche y la iluminación es mágica.</li></ul></div>
+
+<p>🏖️ ¿Dónde alojarte para moverte por el norte de la isla? <a href="/blog/costa-teguise-que-ver.html">Costa Teguise: playas, mercadillo y excursiones</a>.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/parque-maritimo-ceuta.html">el Parque Marítimo del Mediterráneo</a>.</p>
 

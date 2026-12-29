@@ -83,6 +83,8 @@ Es la zona más tranquila y resguardada del viento. Te cuento qué ver, qué pla
 
 <!--faq-->
 
+<p>🏖️ ¿Dónde alojarte para moverte por el norte de la isla? <a href="/blog/costa-teguise-que-ver.html">Costa Teguise: playas, mercadillo y excursiones</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de Turismo Lanzarote y las navieras. Precios «desde» de las fichas de cada actividad. Consultado el 29 de diciembre de 2026; puede cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Playa_Blanca,_the_Playa_Dorada-1.JPG" target="_blank" rel="noopener">Dguendel</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Lanzarote_Castillo_de_las_Coloradas_R05.jpg" target="_blank" rel="noopener">Marc Ryckaert</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Lanzarote_Faro_de_Pechiguera_R03.jpg" target="_blank" rel="noopener">Marc Ryckaert (MJJR)</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Playa_Blanca_-_Playa_Dorada_-_panoramio.jpg" target="_blank" rel="noopener">giggel</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Papagayo-Str%C3%A4nde,_Luftbild.JPG" target="_blank" rel="noopener">Wiki05</a> (CC0).</p>

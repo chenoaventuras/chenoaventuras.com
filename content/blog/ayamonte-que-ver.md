@@ -81,6 +81,8 @@ Más de la zona: [qué ver en Huelva colombina](/blog/lugares-colombinos-huelva.
 
 <!--faq-->
 
+<p>🐟 En la costa de Huelva, no te pierdas la subasta de la lonja: <a href="/blog/isla-cristina-que-ver.html">qué ver en Isla Cristina</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: Turismo de Ayamonte, España Fascinante, Where is my Kiwi, Civitatis y Postal do Algarve (barco). Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Atardecer_en_Ayamonte.jpg" target="_blank" rel="noopener">Francisco Javier Toledo Ravelo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Azulejo_del_cuadro_Ayamonte_de_Sorolla-Plaza_de_la_Laguna.jpg" target="_blank" rel="noopener">Gpedro</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Ayamonte_R03.jpg" target="_blank" rel="noopener">Marc Ryckaert</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ayamonte_-_Vila_Real_de_Santo_Ant%C3%B3nio_ferry_(53297776344).jpg" target="_blank" rel="noopener">Jon Worth from Germany</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Playa_de_Isla_Canela,_vista_panor%C3%A1mica.jpg" target="_blank" rel="noopener">Mike Finn</a> (CC BY 2.0).</p>
