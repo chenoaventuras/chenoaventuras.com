@@ -54,6 +54,8 @@ Aquí tienes todos los sitios agrupados por zonas, y la **guía completa en PDF*
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Ibiza y Formentera en 4 días</h2><ul><li><b>Día 1</b>: Dalt Vila y la ciudad de Ibiza.</li><li><b>Día 2</b>: Cala Comte y atardecer frente a Es Vedrà.</li><li><b>Día 3</b>: Formentera: Ses Illetes.</li><li><b>Día 4</b>: Formentera: Cala Saona y el faro de Cap de Barbaria.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ferry-ibiza-formentera.html">ferry de Ibiza a Formentera</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

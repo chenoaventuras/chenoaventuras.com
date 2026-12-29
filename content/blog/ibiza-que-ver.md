@@ -105,7 +105,7 @@ Parte de la isla es **Patrimonio de la Humanidad** por su historia y por las pra
 
 <p>🏖️ <strong>Otra cala imprescindible:</strong> <a href="/blog/cala-salada-ibiza.html">Cala Salada y Saladeta</a>, cerca de Sant Antoni.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/es-vedra-ibiza.html">Es Vedrà</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/es-vedra-ibiza.html">Es Vedrà</a> y <a href="/blog/ferry-ibiza-formentera.html">ferry de Ibiza a Formentera</a>.</p>
 
 <!--faq-->
 

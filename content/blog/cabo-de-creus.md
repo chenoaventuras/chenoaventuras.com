@@ -105,6 +105,8 @@ Te cuento qué ver, cómo llegar desde Cadaqués y el truco para ver el amanecer
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ojo con la tramontana</b>: con viento fuerte, cuidado al borde de los acantilados.</li><li><b>Kayak</b>: la forma más bonita de ver las calas.</li><li><b>Casa de Dalí</b>: combínalo con Portlligat, a 10 minutos.</li><li><b>Al lado</b>, el pueblo de <a href="/blog/cadaques-que-ver.html">Cadaqués</a>.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/islas-medas-estartit.html">islas Medas</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

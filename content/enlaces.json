@@ -697,6 +697,9 @@
   "fermoselle-que-ver": [
     "Fermoselle"
   ],
+  "ferry-ibiza-formentera": [
+    "ferry a Formentera"
+  ],
   "fervenza-do-ezaro": [
     "Fervenza do Ézaro",
     "Ézaro"
@@ -870,6 +873,10 @@
     "Isla de los Faisanes",
     "isla de los Faisanes"
   ],
+  "isla-de-san-simon": [
+    "isla de San Simón",
+    "San Simón"
+  ],
   "isla-de-tabarca": [
     "Isla de Tabarca",
     "isla de Tabarca",
@@ -879,6 +886,11 @@
     "Islas Cíes",
     "islas Cíes",
     "Cíes"
+  ],
+  "islas-medas-estartit": [
+    "islas Medas",
+    "Islas Medas",
+    "L’Estartit"
   ],
   "italica": [
     "Itálica"
@@ -1030,6 +1042,9 @@
   ],
   "los-hervideros-el-golfo": [
     "Los Hervideros"
+  ],
+  "los-organos-la-gomera": [
+    "Los Órganos"
   ],
   "los-pilones-jerte": [
     "Los Pilones",
@@ -1404,6 +1419,9 @@
   ],
   "palomares-bombas": [
     "Palomares"
+  ],
+  "pals-que-ver": [
+    "Pals"
   ],
   "pamplona-que-ver": [
     "Pamplona",

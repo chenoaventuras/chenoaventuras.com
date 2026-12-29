@@ -108,6 +108,8 @@ Te cuento la historia y qué ver en su espectacular **Vila Vella** amurallada �
 <p>Las fuentes no coinciden en el año del rodaje de <em>Pandora y el holandés errante</em> (1950 o 1951), así que no lo fijo. Lo que sí está en la Vila Vella es la <strong>estatua de Ava Gardner</strong> en un mirador, un buen sitio para la foto.</p>
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve temprano</b>: en verano la Vila Vella se llena.</li><li><b>Camino de ronda</b>: senderos costeros a calas escondidas.</li><li><b>Barco</b>: hay excursiones en barco a otras calas de la Costa Brava.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/islas-medas-estartit.html">islas Medas</a> y <a href="/blog/pals-que-ver.html">qué ver en Pals</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

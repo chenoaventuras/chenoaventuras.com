@@ -90,6 +90,8 @@ Para ir hay que coger un barco y, en temporada alta, **pedir una autorización**
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlas al máximo</h2><ul><li><b>Pide la autorización con tiempo</b>: en verano los cupos vuelan.</li><li><b>Compra la vuelta con margen</b>: el último barco no espera, y perderlo significa quedarte sin forma de volver.</li><li><b>Coge el primer barco</b>: tendrás las playas y las rutas casi para ti.</li><li><b>Lleva comida, agua y bolsa de basura</b>: hay un restaurante y una tienda, pero son caros y se llenan.</li><li><b>Haz la ruta del faro</b>: son unas dos horas ida y vuelta y merecen muchísimo la pena.</li><li><b>Un forro polar en la mochila</b>: en el Atlántico el tiempo cambia rápido.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/isla-de-san-simon.html">isla de San Simón</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

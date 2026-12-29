@@ -73,6 +73,8 @@ Te cuento cómo llegar, qué ver y cuándo ir 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Faro de la Mola en medio día</h2><ul><li><b>Amanecer</b>: llega temprano para ver salir el sol.</li><li><b>Mañana</b>: faro, museo y monumento a Julio Verne.</li><li><b>Mediodía</b>: comida en El Pilar de la Mola.</li><li><b>Tarde</b>: Molí Vell y mercadillo (en verano).</li><li><b>Si tienes más días</b>: playas del norte y Cap de Barbaria.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ferry-ibiza-formentera.html">ferry de Ibiza a Formentera</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

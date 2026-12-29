@@ -78,6 +78,8 @@ Te cuento qué ver y la historia de Colón en la isla 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>San Sebastián en medio día</h2><ul><li><b>Mañana</b>: Torre del Conde, Pozo de la Aguada y calle Real.</li><li><b>Mediodía</b>: Comida canaria: potaje de berros, almogrote y queso.</li><li><b>Tarde</b>: Iglesia de la Asunción y Casa de Colón.</li><li><b>Atardecer</b>: Parador y vistas.</li><li><b>Si tienes más días</b>: Garajonay y Valle Gran Rey.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/los-organos-la-gomera.html">Los Órganos</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

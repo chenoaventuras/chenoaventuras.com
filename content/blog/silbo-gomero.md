@@ -72,6 +72,8 @@ Se llama **silbo gomero**, es **Patrimonio de la Humanidad** y lo estudian los n
 
 Más isla: [qué ver en La Gomera](/blog/la-gomera-que-ver.html), [Hermigua y Agulo](/blog/hermigua-agulo-la-gomera.html), el [Garajonay](/blog/garajonay.html) y [San Sebastián](/blog/san-sebastian-de-la-gomera-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/los-organos-la-gomera.html">Los Órganos</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
