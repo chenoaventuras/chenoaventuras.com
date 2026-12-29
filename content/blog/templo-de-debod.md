@@ -112,6 +112,8 @@ Te cuento su historia y cómo visitarlo (también por dentro) 👇
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino en Madrid</a> y <a href="/blog/museo-reina-sofia-madrid.html">Museo Reina Sofía</a>.</p>
 
+<p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

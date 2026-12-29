@@ -79,6 +79,8 @@ Lo mejor: si eres ciudadano de la Unión Europea, **entras gratis**. Te cuento q
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva el DNI</b>: es lo que te da la entrada gratis.</li><li><b>Agua y gorra</b>: casi no hay sombra.</li><li><b>Empieza por el anfiteatro</b> y luego baja por las calles hacia los mosaicos.</li><li><b>Vuelve por el pueblo</b> para ver el teatro romano.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/osuna-que-ver.html">qué ver en Osuna</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

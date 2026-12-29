@@ -84,6 +84,8 @@ Completa el día con [qué ver en Córdoba](/blog/cordoba-que-ver.html), [Medina
 
 <p>🌹 Si vas en primavera: las <a href="/blog/cruces-de-mayo-cordoba-2027.html">Cruces de Mayo de Córdoba</a> (28 de abril al 2 de mayo de 2027).</p>
 
+<p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -100,6 +100,8 @@ Un **palacio real**, un **templo egipcio** de más de dos mil años, la mayor co
 
 <p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>
 
+<p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

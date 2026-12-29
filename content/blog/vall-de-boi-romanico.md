@@ -80,6 +80,8 @@ Te cuento cuáles son, cuánto cuestan, sus horarios y un aviso importante para 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Plan de Cheno</span><h2>La Vall de Boí en un día</h2><ul><li><b>Mañana:</b> Centre del Romànic y Santa Eulàlia en Erill la Vall, y después Sant Joan de Boí.</li><li><b>Mediodía:</b> sube a Taüll y visita Santa Maria (gratis) y, cuando reabra, Sant Climent.</li><li><b>Tarde:</b> Durro y el paseo a la ermita de Sant Quirc para ver el valle desde arriba.</li><li><b>Si tienes otro día:</b> el <a href="/blog/aiguestortes.html">Parque Nacional de Aigüestortes</a> está al lado, y el <a href="/blog/valle-de-aran.html">Valle de Arán</a>, a una hora.</li></ul></div>
 
+<p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

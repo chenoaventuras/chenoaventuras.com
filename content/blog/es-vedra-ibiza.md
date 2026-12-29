@@ -119,6 +119,8 @@ Ojo, que muchas guías no lo cuentan: **el mirador de siempre está cerrado**. A
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ferry-ibiza-formentera.html">ferry de Ibiza a Formentera</a>.</p>
 
+<p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información revisada en diciembre de 2026 con Noudiari, Periódico de Ibiza y La Voz de Ibiza. Los accesos han cambiado varias veces: confírmalo en el Ayuntamiento de Sant Josep antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Es_Vedr%C3%A0_At_Sunset_(118261255).jpeg" target="_blank" rel="noopener">Alex Kulikov</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Cala_d%27Hort,_Ibiza.jpg" target="_blank" rel="noopener">Gerda Arendt</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_del_Pirata_o_des_Savinar.JPG" target="_blank" rel="noopener">LetoIbz</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:View_to_Torre_des_Savinar,_Ibiza.jpg" target="_blank" rel="noopener">Gerda Arendt</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Isla_de_Es_Vedr%C3%A1_(Ibiza)_(Spain)_-_50602030848.jpg" target="_blank" rel="noopener">Jose A.</a> (CC BY 2.0).</p>

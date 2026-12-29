@@ -110,7 +110,7 @@ La **Serra de Tramuntana** es Patrimonio de la Humanidad. Te dejo mis imprescind
 
 <p>🦩 En el norte de la isla tienes <a href="/blog/muro-mallorca-que-ver.html">Muro</a>, con s'Albufera y su playa, participante en el concurso de Ferrero Rocher 2026.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a> y <a href="/blog/alcudia-que-ver.html">qué ver en Alcúdia</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a>, <a href="/blog/alcudia-que-ver.html">qué ver en Alcúdia</a> y <a href="/blog/palma-aquarium.html">el Palma Aquarium</a>.</p>
 
 <!--faq-->
 

@@ -75,6 +75,8 @@ Te cuento qué ver, su historia, el dulce que no puedes dejar de probar y cuánd
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>As San Lucas</h2></div>
 <p>En torno al <strong>18 de octubre</strong>, Mondoñedo celebra <strong>As San Lucas</strong>, una de las ferias más antiguas de Galicia, con origen en la Edad Media. Durante varios días hay feria de caballos y ganado, exposiciones, concursos, música y casetas de pulpo, y el pueblo se llena de gente. Es Fiesta de Interés Turístico de Galicia y la mejor ocasión para ver Mondoñedo en plena ebullición.</p>
 
+<p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
+
 <!--cerca-->
 <div class="guide__head"><span class="eyebrow">Qué ver cerca</span><h2>Para completar la escapada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/playa-de-las-catedrales.html">Playa de las Catedrales</a>:</strong> arcos de roca con la marea baja (a menos de una hora en coche).</li><li><strong><a href="/blog/ribadeo-que-ver.html">Ribadeo</a>:</strong> la Torre de los Moreno y el cargadero (a menos de una hora en coche).</li><li><strong><a href="/blog/taramundi-que-ver.html">Taramundi</a>:</strong> navajas y molinos (a menos de una hora en coche).</li><li><strong><a href="/blog/castropol-que-ver.html">Castropol</a>:</strong> villa sobre la ría del Eo (a menos de una hora en coche).</li></ul>

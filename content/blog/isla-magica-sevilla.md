@@ -79,6 +79,8 @@ Fechas de 2027, entradas y cómo sobrevivir al calor 👇
 
 Completa el viaje con [Triana](/blog/triana-sevilla-que-ver.html), las [Setas](/blog/setas-de-sevilla.html) y [qué ver en Sevilla](/blog/sevilla-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/osuna-que-ver.html">qué ver en Osuna</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -84,7 +84,7 @@ Te cuento cuánto cuestan, los horarios, cómo es el concierto y cómo llegar �
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlas al máximo</h2><ul><li><b>Compra online</b>: ahorras 1 € por entrada y puedes elegir pase hasta 30 días antes.</li><li><b>No grabes el concierto</b>: está prohibido y te lo recordarán.</li><li><b>Coge la barca</b>: es corto, pero es lo más bonito de la visita.</li><li><b>Más Mallorca:</b> <a href="/blog/valldemossa-que-ver.html">Valldemossa</a>, <a href="/blog/sa-calobra.html">Sa Calobra</a> y la <a href="/blog/mallorca-que-ver.html">guía de Mallorca</a>.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-palma-mallorca.html">catedral de Palma</a> y <a href="/blog/palma-aquarium.html">el Palma Aquarium</a>.</p>
 
 <!--faq-->
 

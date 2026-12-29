@@ -14,13 +14,13 @@ tags:
 wide: true
 faq:
   - q: "¿Qué ver en Tenerife en 4 días?"
-    a: "El Teide, Anaga, la Playa de Benijo, La Laguna, La Orotava, Puerto de la Cruz, el Drago de Icod, Garachico, Masca, los Acantilados de Los Gigantes, Candelaria y las Pirámides de Güímar."
+    a: "El Teide, Anaga, La Laguna, La Orotava, Puerto de la Cruz, el Drago de Icod, Garachico, Masca, los Acantilados de Los Gigantes, Candelaria y las Pirámides de Güímar."
   - q: "¿Es mejor alojarse en el norte o en el sur de Tenerife?"
     a: "En el sur si buscas sol y playa casi garantizados; en el norte (Puerto de la Cruz, La Orotava) si prefieres naturaleza, pueblos y menos turismo de masas."
   - q: "¿Hace falta coche en Tenerife?"
     a: "Para recorrer la isla, sí: el Teide, Anaga, Masca y muchos miradores no tienen buen transporte público. La excepción es Cruz del Carmen, en Anaga: para sus cuatro senderos hay que ir en guagua, con reserva gratis."
   - q: "¿Cuál es la playa más bonita de Tenerife?"
-    a: "Benijo por lo salvaje, Las Teresitas por su arena dorada y las calas de Los Gigantes y Masca, a las que se llega en barco."
+    a: "Las Teresitas por su arena dorada y las calas de Los Gigantes y Masca, a las que se llega en barco. Benijo es la más salvaje, pero está cerrada desde julio de 2024 por desprendimientos y solo se ve desde arriba."
   - q: "¿Se puede bajar el Barranco de Masca?"
     a: "El sendero tiene acceso regulado y a veces está cerrado. Consulta las condiciones y la reserva en la web oficial antes de ir."
 actividades:
@@ -85,7 +85,7 @@ El **norte** es verde y fresco; el **sur**, seco y soleado. Te dejo mis impresci
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/teide/portada.webp" alt="Parque Nacional del Teide" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El Teide</h3><p>El techo de España, con teleférico y rutas entre coladas de lava. <a href="/blog/teide.html">Permiso, teleférico y rutas</a>.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tenerife-que-ver/anaga-montanas.webp" alt="Montañas y caseríos del macizo de Anaga" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Anaga</h3><p>Montañas cubiertas de laurisilva, caseríos colgados y miradores sobre el mar en el extremo noreste. Reserva de la Biosfera. <a href="/blog/anaga-tenerife.html">Ver la guía</a>.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tenerife-que-ver/benijo-roques.webp" alt="Playa de Benijo con los roques de Anaga" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Playa de Benijo</h3><p>Arena negra, roques en el agua y atardeceres de película. Una de las playas más salvajes de la isla. <a href="/blog/anaga-tenerife.html">Ver la guía</a>.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tenerife-que-ver/benijo-roques.webp" alt="Playa de Benijo con los roques de Anaga" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Playa de Benijo</h3><p>Arena negra, roques en el agua y atardeceres de película. <strong>No se puede bajar</strong>: está cerrada desde julio de 2024 por desprendimientos. Disfrútala desde la carretera. <a href="/blog/anaga-tenerife.html">Ver la guía</a>.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tenerife-que-ver/laguna-torre.webp" alt="Torre de la iglesia de la Concepción en San Cristóbal de La Laguna" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>San Cristóbal de La Laguna</h3><p>Calles rectas de casonas de colores y balcones de madera. Patrimonio de la Humanidad y con mucho ambiente universitario. <a href="/blog/san-cristobal-de-la-laguna-que-ver.html">Ver la guía</a>.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tenerife-que-ver/teresitas-atardecer.webp" alt="Playa de Las Teresitas al atardecer" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Las Teresitas</h3><p>La playa de arena dorada de Santa Cruz, con aguas tranquilas protegidas por un dique y el pueblo de San Andrés al lado.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tenerife-que-ver/candelaria.webp" alt="Basílica de Candelaria en Tenerife" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Candelaria</h3><p>La basílica de la patrona de Canarias y, frente al mar, las estatuas de los menceyes guanches.</p></div></li>
@@ -108,10 +108,12 @@ El **norte** es verde y fresco; el **sur**, seco y soleado. Te dejo mis impresci
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Tenerife</h2></div>
 <div class="guide__howto"><p>En <strong>avión</strong> a Tenerife Sur (cerca de Los Cristianos y Adeje) o Tenerife Norte (junto a La Laguna). Hay ferris a las demás islas desde Los Cristianos y Santa Cruz.</p><p>Con coche, de norte a sur por la autopista hay alrededor de una hora.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tenerife" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Tenerife en Google Maps</a></div></div>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Tenerife en 4 días</h2><ul><li><b>Día 1 · Teide</b>: Teleférico o ruta por la mañana, Roques de García y atardecer en el Mirador de Chipeque.</li><li><b>Día 2 · Noreste</b>: La Laguna, Anaga y atardecer en la Playa de Benijo.</li><li><b>Día 3 · Norte y oeste</b>: La Orotava, Puerto de la Cruz, el Drago de Icod, Garachico y Masca.</li><li><b>Día 4 · Sur</b>: Los Gigantes en barco y tarde en Siam Park (o el Barranco del Infierno con reserva), y Candelaria y Güímar de vuelta.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Tenerife en 4 días</h2><ul><li><b>Día 1 · Teide</b>: Teleférico o ruta por la mañana, Roques de García y atardecer en el Mirador de Chipeque.</li><li><b>Día 2 · Noreste</b>: La Laguna, Anaga y atardecer sobre Benijo, desde la carretera.</li><li><b>Día 3 · Norte y oeste</b>: La Orotava, Puerto de la Cruz, el Drago de Icod, Garachico y Masca.</li><li><b>Día 4 · Sur</b>: Los Gigantes en barco y tarde en Siam Park (o el Barranco del Infierno con reserva), y Candelaria y Güímar de vuelta.</li></ul></div>
 
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a> y <a href="/blog/siam-park-tenerife.html">Siam Park</a>.</p>
+
+<p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
 
 <!--faq-->
 

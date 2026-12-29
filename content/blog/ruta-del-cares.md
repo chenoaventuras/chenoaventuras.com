@@ -1,6 +1,8 @@
 ---
 title: 'Ruta del Cares: la garganta divina de los Picos de Europa'
-seoTitle: 'Ruta del Cares: Poncebos-Caín, distancia y consejos'
+seoTitle: 'Ruta del Cares: ¿está abierta? Distancia y cómo volver'
+seoDescription: 'La Ruta del Cares está abierta entera desde el 30 de octubre de 2026, con una pasarela nueva. Distancia, dificultad, cómo volver desde Caín, perros y riesgos.'
+updated: 2026-12-29
 date: 2026-10-20T08:00:00.000Z
 lugar: 'Ruta del Cares'
 lat: 43.2583
@@ -23,6 +25,10 @@ actividades:
     u: "https://www.civitatis.com/es/la-hermida/entrada-balneario-la-hermida/"
 faqTitulo: "Dudas sobre la Ruta del Cares"
 faq:
+  - q: "¿Está abierta la Ruta del Cares?"
+    a: "Sí. Se cortó a mediados de octubre de 2026 por un hundimiento cerca del puente de los Rebecos y reabrió entera el 30 de octubre, con una pasarela metálica de nueve metros. Con mal tiempo puede haber cortes: mira los avisos del Parque Nacional el mismo día."
+  - q: "¿Se puede ir con perro?"
+    a: "Sí, siempre atado y con una correa fija de 1,20 metros como máximo. Las extensibles no se admiten en esta ruta. Las bicicletas tampoco."
   - q: "¿Cuántos kilómetros tiene la Ruta del Cares?"
     a: "Unos 12 km por sentido entre Poncebos y Caín, unos 24 km si haces ida y vuelta."
   - q: "¿Es difícil la Ruta del Cares?"
@@ -67,6 +73,16 @@ Te cuento cómo hacerla sin morir en el intento (y cómo volver, que es la gran 
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Solo pagas el aparcamiento o el transporte de vuelta si haces solo ida.</p></div>
 </div>
 
+<div class="guide__head"><span class="eyebrow">Estado actual</span><h2>¿Está abierta la Ruta del Cares?</h2></div>
+<p><strong>Sí, entera y en los dos sentidos.</strong> A mediados de octubre de 2026 se hundió un trozo del camino junto al <strong>puente de los Rebecos</strong>, en el lado leonés, y la ruta se cortó. Se arregló con una <strong>pasarela metálica de nueve metros</strong> y reabrió el <strong>30 de octubre</strong>.</p>
+<ul class="checklist">
+<li><strong>Caen piedras.</strong> El Parque avisa de que el riesgo sube con lluvia o viento, y también <strong>los días de después</strong>.</li>
+<li><strong>No hay barandilla</strong> en buena parte del camino, y en algún tramo la altura es seria.</li>
+<li><strong>Perros atados</strong>, con correa fija de 1,20 m como máximo. Las extensibles no valen.</li>
+<li><strong>Bicis, no.</strong></li>
+<li>Antes de salir, mira los avisos en la <a href="https://parquenacionalpicoseuropa.es/" target="_blank" rel="noopener">web del Parque Nacional</a>.</li>
+</ul>
+
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Un camino para un canal</h2></div>
 <p>El camino no se hizo para senderistas. A principios del siglo XX se construyó un <strong>canal</strong> que lleva agua del río Cares a la central eléctrica de Camarmeña, junto a Poncebos, y hacía falta una senda para mantenerlo. Se excavó a golpe de barreno en la roca, con túneles y puentes, y años después se amplió hasta convertirse en el camino que recorremos hoy.</p><div class="guide__legend"><h3>🏔️ La garganta divina</h3><p>El río ha excavado entre los macizos Central y Occidental de los Picos un desfiladero de <strong>más de mil metros</strong> de desnivel. Desde el camino verás el canal corriendo a tu lado, a veces por dentro de la roca.</p></div>
 
@@ -85,15 +101,17 @@ Te cuento cómo hacerla sin morir en el intento (y cómo volver, que es la gran 
 
 <!--cuando-->
 <div class="guide__head"><span class="eyebrow">Cuándo ir</span><h2>Mejor época y qué llevar</h2></div>
-<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Época:</strong> de mayo a octubre; con lluvia o nieve el camino puede ser peligroso.</li><li><strong>Qué llevar:</strong> calzado cómodo, agua, comida y chubasquero; la ruta es larga.</li><li><strong>Ojo:</strong> hay tramos junto a un precipicio: no hagas fotos andando y vigila a los niños.</li></ul>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Época:</strong> de mayo a octubre. En invierno se puede hacer con buen tiempo, pero hay sombra, hielo y pocas horas de luz; con lluvia o nieve el camino puede ser peligroso.</li><li><strong>Qué llevar:</strong> calzado cómodo, agua, comida y chubasquero; la ruta es larga.</li><li><strong>Ojo:</strong> hay tramos junto a un precipicio: no hagas fotos andando y vigila a los niños.</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Ruta del Cares</h2></div>
-<div class="guide__howto"><p>La mayoría empieza en <strong>Poncebos</strong>, a unos 30 minutos de Arenas de Cabrales. El primer tramo desde allí es el más duro: unos 2 km de subida fuerte.</p><p>Como es una ruta lineal, piensa antes cómo volver: hacer <strong>ida y vuelta</strong> (24 km), o solo ida y volver en <strong>taxi o transfer</strong>. Por carretera, Caín y Poncebos están a más de 2 horas.</p><p><strong>Para completar el día:</strong> hay una <a href="https://www.civitatis.com/es/cangas-onis/picos-europa-cueva-queso-cabrales/?aid=110968" target="_blank" rel="noopener sponsored">excursión por los Picos de Europa con visita a una cueva de queso de Cabrales</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Poncebos%2C%20Asturias" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p>La mayoría empieza en <strong>Poncebos</strong>, a unos 30 minutos de Arenas de Cabrales. El primer tramo desde allí es el más duro: unos 2 km de subida fuerte.</p><p>Como es una ruta lineal, piensa antes cómo volver: hacer <strong>ida y vuelta</strong> (24 km), o solo ida y volver en <strong>taxi o transfer</strong>. Por carretera, Caín y Poncebos están a más de 2 horas.</p><p><strong>En verano</strong> no subas el coche hasta Poncebos: se satura. En 2026 hubo autobús desde <strong>Arenas de Cabrales</strong> por 1,55 € el trayecto.</p><p><strong>Para completar el día:</strong> hay una <a href="https://www.civitatis.com/es/cangas-onis/picos-europa-cueva-queso-cabrales/?aid=110968" target="_blank" rel="noopener sponsored">excursión por los Picos de Europa con visita a una cueva de queso de Cabrales</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Poncebos%2C%20Asturias" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Empieza temprano</b>: en verano hace calor y a media mañana hay mucha gente.</li><li><b>Lleva agua y comida</b>: no hay fuentes fiables en el camino.</li><li><b>No te acerques al borde</b>: en muchos tramos no hay barandilla.</li><li><b>Si no quieres hacerla entera</b>: desde Poncebos, el tramo hasta los Collados ya merece la pena.</li></ul></div>
+
+<p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
 
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta el estado del camino y las opciones de transporte de vuelta en el Parque Nacional de los Picos de Europa. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ARuta_del_cares_%2814072443456%29.jpg" target="_blank" rel="noopener">Javier Mendia García from leioa</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3AS00_060_Garganta_de_Cares.jpg" target="_blank" rel="noopener">Falk2</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AFunicular_de_Bulnes_Ago_2020.jpeg" target="_blank" rel="noopener">Robot8A</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ruta_del_Cares_(14087728861).jpg" target="_blank" rel="noopener">Javier Mendia García from leioa</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Ruta_del_Cares_(14111030633).jpg" target="_blank" rel="noopener">Javier Mendia García from leioa</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Ruta_del_Cares_(13904341627).jpg" target="_blank" rel="noopener">Javier Mendia García from leioa</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:S00_078_Ca%C3%ADn_de_Valde%C3%B3n.jpg" target="_blank" rel="noopener">Falk2</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información revisada en diciembre de 2026 con los avisos del Parque Nacional y la prensa local. Consulta el estado del camino y las opciones de transporte de vuelta en el Parque Nacional de los Picos de Europa. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ARuta_del_cares_%2814072443456%29.jpg" target="_blank" rel="noopener">Javier Mendia García from leioa</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3AS00_060_Garganta_de_Cares.jpg" target="_blank" rel="noopener">Falk2</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AFunicular_de_Bulnes_Ago_2020.jpeg" target="_blank" rel="noopener">Robot8A</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ruta_del_Cares_(14087728861).jpg" target="_blank" rel="noopener">Javier Mendia García from leioa</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Ruta_del_Cares_(14111030633).jpg" target="_blank" rel="noopener">Javier Mendia García from leioa</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Ruta_del_Cares_(13904341627).jpg" target="_blank" rel="noopener">Javier Mendia García from leioa</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:S00_078_Ca%C3%ADn_de_Valde%C3%B3n.jpg" target="_blank" rel="noopener">Falk2</a> (CC BY-SA 4.0).</p>

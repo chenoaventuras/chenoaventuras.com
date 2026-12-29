@@ -70,8 +70,8 @@ Qué ver, cuándo bañarse y cómo montarte el día por el noroeste 👇
 <figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/garachico-que-ver/castillo.webp" alt="Costa de Garachico con la lava, las pasarelas y el castillo de San Miguel" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Las pasarelas sobre la colada y, al fondo, el castillo de San Miguel.</figcaption></figure>
 
 <div class="guide__head"><span class="eyebrow">Itinerario</span><h2>El noroeste de Tenerife en un día</h2></div>
-<ol class="guide__timeline"><li><b>9:30</b><span><strong>Baño en El Caletón</strong>, con sitio de sobra.</span></li><li><b>11:30</b><span>Castillo, Puerta de Tierra y plaza.</span></li><li><b>13:30</b><span>Pescado con papas y mojo frente al mar.</span></li><li><b>16:00</b><span><a href="/blog/drago-milenario-icod.html">Drago Milenario de Icod</a>, a 6 km.</span></li><li><b>Al atardecer</b><span><strong>Punta de Teno</strong> o el mirador que hay sobre el pueblo, bajando desde El Tanque.</span></li></ol>
-<p>Punta de Teno tiene el acceso en coche <strong>regulado</strong> en muchas franjas y se va en guagua desde Buenavista. Míralo antes.</p>
+<ol class="guide__timeline"><li><b>9:30</b><span><strong>Baño en El Caletón</strong>, con sitio de sobra.</span></li><li><b>11:30</b><span>Castillo, Puerta de Tierra y plaza.</span></li><li><b>13:30</b><span>Pescado con papas y mojo frente al mar.</span></li><li><b>16:00</b><span><a href="/blog/drago-milenario-icod.html">Drago Milenario de Icod</a>, a 6 km.</span></li><li><b>Al atardecer</b><span>Los miradores que hay sobre el pueblo, subiendo hacia El Tanque.</span></li></ol>
+<p>¿Y <strong>Punta de Teno</strong>? A finales de 2026 está <strong>cerrada</strong>: la carretera TF-445 sufrió desprendimientos y la guagua 369 no circula. No hay fecha de reapertura. Míralo en <a href="https://www.buenavistadelnorte.es/acceso-a-punta-de-teno/" target="_blank" rel="noopener">la web del Ayuntamiento de Buenavista</a> antes de contar con ella.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Garachico</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Puerto de la Cruz, unos 30 km (35 o 40 minutos) por la TF-5 hasta Icod y luego la <strong>TF-42</strong>. Desde Santa Cruz, unos 60 km. Aparca a la entrada: junto a las piscinas hay muy poco sitio. <strong>En guagua:</strong> la <strong>363</strong> de Titsa va directa desde Puerto de la Cruz, cada media hora entre semana y cada hora los fines de semana.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Piscinas+naturales+El+Caleton+Garachico" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
@@ -79,6 +79,8 @@ Qué ver, cuándo bañarse y cómo montarte el día por el noroeste 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Mete la toalla</b>: aunque no pienses bañarte. Vas a querer.</li><li><b>16 de agosto</b>: romería de San Roque, enorme. Precioso, pero imposible aparcar.</li><li><b>Con peques</b>: hay charcos poco profundos, siempre con calzado de agua y mar en calma.</li><li><b>La mejor foto</b>: desde arriba, bajando por la carretera de El Tanque.</li></ul></div>
 
 Muy cerca tienes [Masca](/blog/masca-que-ver.html), y para el resto de la isla, [qué ver en Tenerife](/blog/tenerife-que-ver.html).
+
+<p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>
 
 <!--faq-->
 

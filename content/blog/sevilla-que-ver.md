@@ -94,7 +94,7 @@ Una **catedral gótica con un antiguo minarete**, un **palacio mudéjar** todav�
 
 <p>Si vas a Sevilla en Semana Santa, mira la <a href="/blog/semana-santa-sevilla-2027.html">Semana Santa de Sevilla 2027</a>. En primavera, mira también la <a href="/blog/feria-de-abril-sevilla-2027.html">Feria de Abril 2027</a>, dos semanas después de la Semana Santa.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/italica.html">Itálica</a>, <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>, <a href="/blog/isla-magica-sevilla.html">Isla Mágica</a>, <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a> y <a href="/blog/palacio-de-las-duenas-sevilla.html">el palacio de las Dueñas</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/italica.html">Itálica</a>, <a href="/blog/triana-sevilla-que-ver.html">barrio de Triana</a>, <a href="/blog/isla-magica-sevilla.html">Isla Mágica</a>, <a href="/blog/casa-de-pilatos-sevilla.html">Casa de Pilatos</a>, <a href="/blog/palacio-de-las-duenas-sevilla.html">el palacio de las Dueñas</a> y <a href="/blog/osuna-que-ver.html">qué ver en Osuna</a>.</p>
 
 <p>🎬 ¿Te gusta el cine? Mira <a href="/blog/star-wars-en-espana.html">los lugares de Star Wars en España</a>, con la Plaza de España a la cabeza.</p>
 
