@@ -3,6 +3,7 @@ title: 'Qué ver en Córdoba en un día: Mezquita-Catedral, Judería, Alcázar y
 seoTitle: 'Qué ver en Córdoba en un día: Mezquita, Judería y Alcázar'
 seoDescription: 'Córdoba en un día: Mezquita (15 €, gratis de 8:30 a 9:30 de lunes a sábado), Judería, Alcázar y Puente Romano. Orden de visita y qué reservar.'
 date: 2026-10-20T10:00:00.000Z
+updated: 2026-12-29
 lugar: 'Córdoba'
 lat: 37.8882
 lng: -4.7794
@@ -65,7 +66,7 @@ Una **mezquita que es catedral**, un puente romano, una judería de calles estre
 <div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Tarde</span><h2>El Alcázar de los Reyes Cristianos</h2></div>
 <p>El <strong>Alcázar de los Reyes Cristianos</strong> es una fortaleza con torres, patios y unos jardines muy bonitos, con estanques, fuentes y naranjos; también guarda mosaicos romanos. Reserva el <a href="https://www.civitatis.com/es/cordoba/free-tour-cordoba/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Córdoba</a> para conocer los rincones del casco, o una visita temática por la ciudad.</p>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cordoba-que-ver/alcazar.webp" alt="Jardines del Alcázar de los Reyes Cristianos" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Alcázar de los Reyes Cristianos</h3><p>Fortaleza con torres, patios y <strong>jardines con estanques</strong>, fuentes y naranjos. También guarda mosaicos romanos.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cordoba-que-ver/alcazar.webp" alt="Jardines del Alcázar de los Reyes Cristianos" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Alcázar de los Reyes Cristianos</h3><p>Fortaleza con torres, patios y <strong>jardines con estanques</strong>, fuentes y naranjos. <strong>Ahora solo abren los jardines</strong>: el interior y las torres están en obras, sin fecha.</p></div></li>
 </ol>
 
 <div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Atardecer</span><h2>El Puente Romano y la Torre de la Calahorra</h2></div>
