@@ -32,8 +32,6 @@ faq:
     a: "Porque va cargada de carbonato cálcico disuelto de la roca caliza. Al salir y moverse, ese carbonato se deposita y forma la toba, una roca porosa que crea las pozas y escalones; el fondo claro y la cal en el agua le dan ese color."
   - q: "¿Cuándo tiene más agua la cascada de Orbaneja del Castillo?"
     a: "En primavera, en otoño y después de días de lluvia. En verano el caudal suele bajar bastante."
-  - q: "¿De dónde sale el agua de la cascada?"
-    a: "De la Cueva del Agua, la salida natural de un gran acuífero que hay bajo el páramo de Bricia."
   - q: "¿Cuánto tiempo se necesita para ver Orbaneja?"
     a: "Con un par de horas recorres el pueblo y la cascada. Si haces la senda hasta las rocas, cuenta medio día."
   - q: "¿Hay que pagar para ver la cascada?"
@@ -67,7 +65,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 Un pueblo de piedra encajado bajo unas peñas gigantes, en pleno cañón del Ebro… y una **cascada que nace en una cueva y baja atravesando el pueblo** hasta el río. **Orbaneja del Castillo** parece sacado de un cuento, y es uno de los pueblos más fotografiados de Burgos.
 

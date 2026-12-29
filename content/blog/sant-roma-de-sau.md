@@ -21,8 +21,6 @@ faq:
     a: "Solo cuando el embalse está muy bajo, en épocas de sequía. Aun así, no entres en el edificio: la estructura es inestable."
   - q: "¿Qué es la iglesia del pantano de Sau?"
     a: "La iglesia románica de Sant Romà de Sau, del siglo XI, que quedó bajo el agua al construirse el embalse en los años 60."
-  - q: "¿Cuándo se ve la iglesia?"
-    a: "El campanario asoma casi siempre; la iglesia entera solo con el pantano bajo."
   - q: "¿Se puede entrar?"
     a: "No es recomendable: el edificio está muy deteriorado."
   - q: "¿Dónde está?"
@@ -32,7 +30,7 @@ faq:
   - q: "¿Cuándo se construyó la iglesia de Sant Romà de Sau?"
     a: "Es del siglo XI; las fuentes dan 1061 como año de consagración."
   - q: "¿Cuándo se ve la iglesia fuera del agua?"
-    a: "Cuando el nivel del pantano de Sau baja mucho por la sequía. Consulta el nivel en la Agència Catalana de l'Aigua antes de ir."
+    a: "El campanario asoma casi siempre. La iglesia entera, solo cuando el pantano baja mucho por la sequía. Consulta el nivel en la Agència Catalana de l'Aigua antes de ir."
 comer:
   - n: "Restaurant Fussimanya"
     r: 4.6
@@ -50,7 +48,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-barcelona-chenoaventuras.pdf
 guiaTitulo: 'Guía Barcelona en PDF'
-updated: 2026-10-31
+updated: 2026-12-29
 actividadesTitulo: 'Actividades cerca de Sant Romà de Sau'
 actividades:
   - t: "Vuelo en globo sobre los volcanes de la Garrotxa"

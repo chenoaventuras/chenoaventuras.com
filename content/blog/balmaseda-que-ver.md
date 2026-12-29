@@ -31,17 +31,13 @@ faq:
     a: "En Semana Santa, sobre todo la noche del Jueves Santo y la mañana del Viernes Santo, con cientos de vecinos representando la Pasión por las calles del casco histórico. En 2027 el Jueves Santo es el 25 de marzo y el Viernes Santo el 26, pero el programa de 2027 aún no está publicado: en 2026 la Última Cena fue a las 21:30 del Jueves Santo y el juicio ante Pilato a las 9:30 del Viernes. El aforo es limitado y hay que comprar entrada (Enkartur, taquilla del Klaret Antzokia o viacrucisbalmaseda.com, según la prensa)."
   - q: "¿Qué ver en Balmaseda?"
     a: "El Puente Viejo con su torreón, el casco histórico, la iglesia gótica de San Severino, los palacios de Urrutia y Horcasitas y el museo Boinas La Encartada."
-  - q: "¿Por qué Balmaseda es la villa más antigua de Bizkaia?"
-    a: "Según Turismo Euskadi, se fundó en 1199, la fundación urbana documentada más antigua del territorio."
   - q: "¿Qué es la putxera?"
     a: "Un cocido de alubias típico de Balmaseda. En las fiestas de San Severino hay un concurso internacional de putxeras."
-  - q: "¿Cómo se llega desde Bilbao?"
+  - q: "¿Cómo llegar a Balmaseda desde Bilbao?"
     a: "En coche, en unos 30-40 minutos. En tren (línea C-4 desde Bilbao-Concordia) o en el Bizkaibus A0651, que sale cada 20 minutos en laborables, se tarda alrededor de 1 hora."
-  - q: "¿Qué es la Pasión Viviente?"
-    a: "La representación de la Pasión de Cristo con vecinos de Balmaseda en Semana Santa. La edición de 2026 fue la 52ª."
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 La **villa más antigua de Bizkaia**, con puente medieval con torreón, un casco histórico de calles de piedra y balcones de madera, y la **putxera**, su famoso cocido de alubias. **Balmaseda** está en las Encartaciones, a media hora de Bilbao, y es una escapada perfecta de medio día.
 

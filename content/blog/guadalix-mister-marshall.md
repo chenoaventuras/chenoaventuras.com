@@ -26,8 +26,6 @@ faq:
     a: "Luis García Berlanga, en 1952; se estrenó en 1953."
   - q: "¿Cómo se llama el pueblo en la película?"
     a: "Villar del Río."
-  - q: "¿Quién dirigió la película?"
-    a: "Luis García Berlanga. Se estrenó en 1953."
   - q: "¿Hay algo de la película en Guadalix?"
     a: "Sí, una escultura homenaje con el cartel de bienvenida y una placa dedicada a Berlanga."
   - q: "¿Cómo llegar a Guadalix de la Sierra desde Madrid?"

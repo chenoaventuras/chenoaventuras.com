@@ -23,9 +23,7 @@ actividades:
 faqTitulo: "Dudas sobre la Fervenza do Ézaro"
 faq:
   - q: "¿Es verdad que es la única cascada que cae al mar en Europa?"
-    a: "Es lo que repiten las guías sobre el río Xallas; la caída principal mide unos 40 metros."
-  - q: "¿Es la Fervenza do Ézaro la única cascada de Europa que cae al mar?"
-    a: "Así se la conoce: el río Xallas desemboca directamente en el mar en forma de cascada."
+    a: "Es lo que repiten casi todas las guías. Lo seguro es que el río Xallas termina en el mar en forma de cascada, y que la caída principal mide unos 40 metros."
   - q: "¿Cuándo tiene más agua la cascada de Ézaro?"
     a: "En invierno y tras épocas de lluvia. El caudal está regulado, pero hay agua todo el año."
   - q: "¿Hay que pagar para ver la cascada de Ézaro?"

@@ -23,23 +23,17 @@ actividades:
 faqTitulo: "Dudas sobre Puerto de Mogán"
 faq:
   - q: "¿Cómo llegar a Puerto de Mogán en guagua?"
-    a: "Desde el aeropuerto y Las Palmas, con la línea 91 de Global (6,80 euros y una hora desde el aeropuerto). Desde Maspalomas y Playa del Inglés, con la 32 de lunes a viernes y la 33 los sábados y festivos, por 4,15 euros."
+    a: "Desde el aeropuerto y Las Palmas, con la línea 91 de Global (6,80 euros y una hora desde el aeropuerto). Desde Maspalomas y Playa del Inglés, con la 32 de lunes a viernes y la 33 los sábados y festivos, por 4,15 euros. Desde Puerto Rico, 1,55 euros."
   - q: "¿Se puede ir a Puerto de Mogán en barco?"
     a: "Sí, desde Puerto Rico. Hay ferris más o menos cada media hora. La ida cuesta 8 euros y la ida y vuelta, 14."
   - q: "¿Dónde está el Puerto de Mogán?"
     a: "En el suroeste de Gran Canaria, en el municipio de Mogán, a unos 55 km del aeropuerto (30-45 minutos en coche por la GC-1)."
   - q: "¿Por qué llaman al Puerto de Mogán la pequeña Venecia?"
     a: "Por los canales y puentecillos que unen el puerto deportivo con el pesquero entre casas blancas con flores. Es un apodo popular, no oficial."
-  - q: "¿Cómo se llega al Puerto de Mogán en guagua?"
-    a: "Con las guaguas Global: las líneas 1 y 91 vienen desde Las Palmas de Gran Canaria, y las 32 y 33 desde Playa del Inglés. Consulta horarios en la web o la app de Global."
-  - q: "¿Por qué Puerto de Mogán se llama la «pequeña Venecia» de Canarias?"
-    a: "Por los pequeños canales y puentes que enlazan el puerto deportivo con el pesquero. Es un apodo no oficial."
   - q: "¿Qué ver en Puerto de Mogán?"
     a: "El puerto, los canales y puentes, las calles con casas blancas y buganvillas, las terrazas y el mercadillo de los viernes."
   - q: "¿Cuándo es el mercadillo?"
     a: "Los viernes por la mañana, más o menos de 9:00 a 14:00. Ve temprano: aparcar se complica pronto."
-  - q: "¿Cómo se llega?"
-    a: "En coche por el suroeste de la isla, aparcando en las afueras, o en barco con excursiones desde Puerto Rico."
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
 updated: 2026-12-29

@@ -36,9 +36,7 @@ faq:
     a: "Bisontes, caballos, ciervos y un mamut, entre otras."
   - q: "¿Se puede visitar toda?"
     a: "Solo se abre al público el sector oriental."
-  - q: "¿Hay que reservar?"
-    a: "Consúltalo en la web oficial o la oficina de turismo."
-updated: 2026-11-01
+updated: 2026-12-29
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---

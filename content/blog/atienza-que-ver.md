@@ -16,11 +16,9 @@ wide: true
 faqTitulo: "Dudas sobre Atienza"
 faq:
   - q: "¿Qué se celebra en La Caballada de Atienza?"
-    a: "El rescate, en 1162, del niño rey Alfonso VIII por los arrieros de Atienza; es el Domingo de Pentecostés."
+    a: "El rescate, en 1162, del niño rey Alfonso VIII por los arrieros de Atienza; es el Domingo de Pentecostés y está declarada de Interés Turístico Nacional."
   - q: "¿Qué ver en Atienza?"
     a: "El castillo, la Plaza del Trigo, el arco de Arrebatacapas, las iglesias románicas y la Casa del Cordón."
-  - q: "¿Qué es La Caballada de Atienza?"
-    a: "Una fiesta medieval de Interés Turístico Nacional que se celebra el Domingo de Pentecostés."
   - q: "¿Se puede visitar el castillo?"
     a: "Según las guías, el acceso es libre y la torre del homenaje es visitable. Confirma el estado antes de ir."
   - q: "¿Cuánto tiempo hace falta?"

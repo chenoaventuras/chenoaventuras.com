@@ -26,8 +26,6 @@ faq:
     a: "El artista canario César Manrique, que mezcló piscinas de agua salada, jardines, cascadas y esculturas volcánicas."
   - q: "¿Qué zonas tiene el Lago Martiánez?"
     a: "Tres: El Lago (la piscina grande con islas), Los Alisios (más tranquila) y las Piscinas de San Telmo (más pequeñas y resguardadas)."
-  - q: "¿Cuánto cuesta la entrada al Lago Martiánez?"
-    a: "Desde enero de 2025, 7 euros adultos y 4 euros niños, con descuentos para residentes. Incluye tumbona."
   - q: "¿Es el agua del Lago Martiánez de mar?"
     a: "Sí, son piscinas de agua de mar, sin el oleaje del Atlántico."
   - q: "¿Se puede ir con niños al Lago Martiánez?"

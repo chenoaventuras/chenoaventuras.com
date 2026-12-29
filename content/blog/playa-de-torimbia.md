@@ -25,15 +25,13 @@ actividades:
 faqTitulo: "Dudas sobre Torimbia"
 faq:
   - q: "¿Es Torimbia una playa nudista?"
-    a: "Sí, es una playa de uso naturista, aunque cada persona puede bañarse con o sin ropa."
+    a: "Sí, y de las más conocidas del Cantábrico. Aun así, cada persona se baña con o sin ropa."
   - q: "¿Dónde está Torimbia?"
     a: "En Niembro, concejo de Llanes."
   - q: "¿Cuánto mide?"
     a: "Unos 500 metros."
   - q: "¿Se puede llegar en coche?"
     a: "No hasta la playa: los últimos 2 km son un camino peatonal."
-  - q: "¿Es nudista?"
-    a: "Es una de las playas nudistas más emblemáticas del Cantábrico."
   - q: "¿Qué otras playas hay cerca?"
     a: "Portacos y Peñadrada, accesibles con marea baja."
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf

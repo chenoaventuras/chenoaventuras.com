@@ -28,8 +28,6 @@ faq:
     a: "En 1950."
   - q: "¿Qué es Cabo Vidío?"
     a: "Un cabo con faro y acantilados de más de 100 m en Cudillero, según el Ayuntamiento."
-  - q: "¿Cuándo se inauguró el faro?"
-    a: "En 1950."
   - q: "¿Qué alcance tiene?"
     a: "25 millas náuticas."
   - q: "¿Dónde está?"

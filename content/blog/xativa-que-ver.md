@@ -15,8 +15,6 @@ wide: true
 faq:
   - q: "¿Es lo mismo Xàtiva que Játiva?"
     a: "Sí. Xàtiva es el nombre oficial, en valenciano, y Játiva su forma tradicional en castellano. Su castillo es uno de los más visitados de la Comunitat Valenciana."
-  - q: "¿Por qué el retrato de Felipe V está del revés en Xàtiva?"
-    a: "Como recuerdo de la quema de la ciudad en 1707, en la guerra de Sucesión."
   - q: "¿Cuánto cuesta entrar al castillo de Xàtiva?"
     a: "La entrada general cuesta unos 6 €, con reducida para jubilados y titulares del Carnet Jove. Conviene comprarla online porque hay aforo limitado."
   - q: "¿Por qué el retrato de Felipe V está boca abajo en Xàtiva?"

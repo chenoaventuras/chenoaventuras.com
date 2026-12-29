@@ -15,8 +15,6 @@ tags:
 wide: true
 faqTitulo: "Dudas sobre la Sierra de Cazorla"
 faq:
-  - q: "¿Es el mayor parque natural de España?"
-    a: "Sí, con más de 200.000 hectáreas es el mayor espacio protegido del país."
   - q: "¿Qué ríos nacen en Cazorla?"
     a: "El Guadalquivir y el Segura."
   - q: "¿Qué ver en la Sierra de Cazorla en un fin de semana?"

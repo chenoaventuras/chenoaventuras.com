@@ -19,8 +19,6 @@ faq:
     a: "Normalmente a principios o mediados de octubre, coincidiendo con las fiestas en honor a Cervantes. Las fechas cambian un poco cada año."
   - q: "¿Cuánto cuesta el Mercado Cervantino?"
     a: "Pasear por el mercado es gratis. El torneo de justas cuesta unos 12 € por persona y suele agotarse."
-  - q: "¿Cómo llegar a Alcalá de Henares desde Madrid?"
-    a: "En tren de Cercanías desde Madrid, o en coche por la A-2."
   - q: "¿Cuál es la mejor hora para ver el Mercado Cervantino?"
     a: "Por la mañana, cuando hay menos gente. Para el torneo, ve con tiempo si quieres buen sitio."
   - q: "¿Cuándo es el Mercado Cervantino 2026?"
@@ -57,7 +55,7 @@ comer:
     t: "Restaurante"
     d: "C. Mayor, 75"
 comerFecha: "diciembre de 2026"
-updated: 2026-11-02
+updated: 2026-12-29
 ---
 Una vez al año, el casco histórico de **Alcalá de Henares** viaja al siglo XVI: puestos ambientados, oficios de época, pasacalles y, como colofón, un **torneo de justas** con caballeros a caballo. Es el **Mercado Cervantino**, el mercado de época más grande de Europa según sus organizadores, y en 2026 la **Semana Cervantina** ha sido declarada **Fiesta de Interés Turístico Internacional**.
 
