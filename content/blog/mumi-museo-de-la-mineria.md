@@ -1,7 +1,9 @@
 ---
 title: 'MUMI, el Museo de la Minería de Asturias: baja a una mina de verdad en El Entrego'
 seoTitle: 'MUMI: Museo de la Minería de Asturias (El Entrego)'
+seoDescription: 'El MUMI de El Entrego: bajada simulada a la mina con mineros como guías. Horario de invierno y verano, precio orientativo, cómo reservar y cómo llegar desde Oviedo.'
 date: 2026-10-24T10:00:00.000Z
+updated: 2026-12-29
 lugar: 'MUMI Museo de la Minería'
 lat: 43.2872
 lng: -5.6447
@@ -29,6 +31,10 @@ faq:
     a: "Se visita una reproducción realista, con jaula y guías mineros."
   - q: "¿Cuándo se inauguró?"
     a: "En 1994."
+  - q: "¿Qué horario tiene el MUMI?"
+    a: "Abre de martes a domingo y cierra los lunes. De octubre a junio, de 10:00 a 14:00 y de 16:00 a 19:00; en verano, de 10:00 a 20:00. Los domingos de invierno puede abrir solo por la mañana: confírmalo en el 985 66 31 33."
+  - q: "¿Cuánto cuesta la entrada al MUMI?"
+    a: "Como referencia, unos 9,50 € los adultos y 6 € los niños de 4 a 12 años. Confirma el precio con el museo antes de ir."
   - q: "¿Hay que reservar?"
     a: "Se recomienda; para grupos, mínimo 15 personas."
   - q: "¿Dónde está?"
@@ -40,7 +46,7 @@ Un museo donde **bajas a una mina** (reproducida con gran realismo) de la mano d
 
 Te cuento qué incluye la visita, cómo reservar y qué ver cerca 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>MUMI</strong> (El Entrego, Asturias) simula el descenso a una mina con <strong>mineros profesionales</strong> como guías. Se recomienda <strong>reservar con antelación</strong> (grupos, mínimo 15 personas). Consulta horarios y tarifas en mumi.es.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>MUMI</strong> (El Entrego, Asturias) simula el descenso a una mina con <strong>mineros profesionales</strong> como guías. Se recomienda <strong>reservar con antelación</strong> (grupos, mínimo 15 personas). <strong>Horario:</strong> de martes a domingo, de 10:00 a 14:00 y de 16:00 a 19:00 (en verano, de 10:00 a 20:00). <strong>Entrada:</strong> unos 9,50 €. Confírmalo antes en el 985 66 31 33.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛏️</b><span>Mina</span></div><div><b>🚇</b><span>Bajada</span></div><div><b>🏛️</b><span>Museo</span></div><div><b>🧑‍🏫</b><span>Guías</span></div><div><b>🎟️</b><span>Reservas</span></div></div>
@@ -76,4 +82,4 @@ Te cuento qué incluye la visita, cómo reservar y qué ver cerca 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:El_Entrego_(San_Mart%C3%ADn_del_Rey_Aurelio)_-_Museo_de_la_Miner%C3%ADa_y_la_Industria_(MUMI)_13.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:El_Entrego_(San_Mart%C3%ADn_del_Rey_Aurelio)_-_Museo_de_la_Miner%C3%ADa_y_la_Industria_(MUMI)_03.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:El_Entrego_(San_Mart%C3%ADn_del_Rey_Aurelio)_-_Museo_de_la_Miner%C3%ADa_y_la_Industria_(MUMI)_06.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:El_Entrego_(San_Mart%C3%ADn_del_Rey_Aurelio)_-_Museo_de_la_Miner%C3%ADa_y_la_Industria_(MUMI)_17.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horario y precio, orientativos, el 29 de diciembre en guías de Asturias. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:El_Entrego_(San_Mart%C3%ADn_del_Rey_Aurelio)_-_Museo_de_la_Miner%C3%ADa_y_la_Industria_(MUMI)_13.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:El_Entrego_(San_Mart%C3%ADn_del_Rey_Aurelio)_-_Museo_de_la_Miner%C3%ADa_y_la_Industria_(MUMI)_03.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:El_Entrego_(San_Mart%C3%ADn_del_Rey_Aurelio)_-_Museo_de_la_Miner%C3%ADa_y_la_Industria_(MUMI)_06.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:El_Entrego_(San_Mart%C3%ADn_del_Rey_Aurelio)_-_Museo_de_la_Miner%C3%ADa_y_la_Industria_(MUMI)_17.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>

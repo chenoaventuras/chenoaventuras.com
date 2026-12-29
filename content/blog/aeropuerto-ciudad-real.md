@@ -1,6 +1,7 @@
 ---
 title: 'Aeropuerto de Ciudad Real: el aeropuerto que se quedó sin pasajeros'
 seoTitle: 'Aeropuerto de Ciudad Real: historia del aeropuerto fantasma'
+seoDescription: 'Costó unos 1.100 millones y apenas tuvo pasajeros. La historia del aeropuerto de Ciudad Real, qué uso tiene hoy y si se puede visitar.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Aeropuerto de Ciudad Real'
 lat: 38.8564

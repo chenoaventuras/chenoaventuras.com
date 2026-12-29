@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Aranjuez: el Palacio Real, sus jardines y el Tren de la Fresa'
 seoTitle: 'Qué ver en Aranjuez: Palacio Real, jardines y Tren de la Fresa'
+seoDescription: 'Aranjuez: Palacio Real a 9 € (gratis miércoles y domingos por la tarde), jardines gratuitos y Tren de la Fresa. Horarios y plan a menos de una hora de Madrid.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Aranjuez'
 lat: 40.036

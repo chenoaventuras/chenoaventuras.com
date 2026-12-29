@@ -1,6 +1,7 @@
 ---
 title: 'Jameos del Agua y Cueva de los Verdes: el Lanzarote volcánico'
 seoTitle: 'Jameos del Agua y Cueva de los Verdes: entradas y visita'
+seoDescription: 'Jameos del Agua y Cueva de los Verdes: 17 € cada uno, gratis hasta 6 años. Cuál elegir, horarios, los cangrejos ciegos y cómo ver los dos en medio día.'
 date: 2026-10-10T09:50:00.000Z
 lugar: 'Jameos del Agua'
 lat: 29.1571

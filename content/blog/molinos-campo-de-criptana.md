@@ -1,7 +1,9 @@
 ---
 title: 'Qué ver en Campo de Criptana: los molinos de Don Quijote, el Albaicín y la sierra'
 seoTitle: 'Qué ver en Campo de Criptana: molinos, Albaicín y horarios'
+seoDescription: 'Molinos de Campo de Criptana: cuáles se visitan, horario y la molienda tradicional del primer domingo de mes (4 €). El Albaicín y cómo ir desde Madrid.'
 date: 2026-10-20T10:00:00.000Z
+updated: 2026-12-29
 lugar: 'Campo de Criptana'
 lat: 39.4046
 lng: -3.1267
@@ -26,6 +28,8 @@ faq:
     a: "Los molinos de la Sierra, el barrio del Albaicín, el Museo Sara Montiel, el Pósito Real y el Pozo de Nieve."
   - q: "¿Se pueden visitar los molinos por dentro?"
     a: "Algunos sí, pero las fuentes no coinciden en cuáles. Pregunta en la oficina de turismo, en el molino Poyatos."
+  - q: "¿Cuándo es la molienda de Campo de Criptana?"
+    a: "El primer domingo de cada mes, de octubre a junio, en el molino Burleta, desde las 10:00-10:30 hasta las 14:00 aproximadamente. Cuesta 4 € (3 € la reducida) y conviene reservar."
   - q: "¿Cuántos molinos hay?"
     a: "Diez, de los que tres (Burleta, Infanto y Sardinero) son del siglo XVI."
   - q: "¿Cómo se llega desde Madrid?"
@@ -39,7 +43,7 @@ Una hilera de **molinos blancos** sobre una sierra, el barrio del Albaicín con 
 
 Te cuento qué ver, qué molinos se visitan y cuándo ir 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Horarios:</strong> Se citan horarios de mañana (10:00-14:00) y de tarde, que cambian entre invierno y verano. <strong>Confirma los horarios</strong> antes de ir. <strong>Cómo llegar:</strong> Queda a unos 150 km de Madrid. Desde Madrid hay también excursiones en el «Tren de los Molinos», con visitas guiadas.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Horario:</strong> en invierno, de <strong>10:00 a 14:00 y de 15:30 a 18:30</strong>; en verano, por la tarde, de 16:00 a 19:00. Llama antes a la oficina de turismo (926 56 39 31). <strong>Molienda:</strong> el <strong>primer domingo de mes</strong>, de octubre a junio. <strong>Cómo llegar:</strong> Queda a unos 150 km de Madrid. Desde Madrid hay también excursiones en el «Tren de los Molinos», con visitas guiadas.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌬️</b><span>Molinos de Don Quijote</span></div><div><b>🏔️</b><span>Sierra de los Molinos</span></div><div><b>🏘️</b><span>Pueblo</span></div><div><b>📖</b><span>Quijote</span></div><div><b>🌅</b><span>Vistas</span></div></div>
@@ -47,7 +51,7 @@ Te cuento qué ver, qué molinos se visitan y cuándo ir 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Campo de Criptana: lo básico</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🌬️ Los molinos</h3><p>El pueblo conserva <strong>diez molinos</strong>, y tres (<strong>Burleta, Infanto y Sardinero</strong>) se remontan al siglo XVI. Según las guías, algunos se pueden visitar por dentro, pero las fuentes no coinciden en cuáles: <strong>pregunta en la oficina de turismo</strong> (en el molino Poyatos).</p></div>
-<div class="guide__tip"><h3>🕙 Horarios</h3><p>Se citan horarios de mañana (10:00-14:00) y de tarde, que cambian entre invierno y verano. <strong>Confirma los horarios</strong> antes de ir.</p></div>
+<div class="guide__tip"><h3>🕙 Horarios</h3><p>Invierno: <strong>10:00–14:00 y 15:30–18:30</strong>. Verano: 10:00–14:00 y 16:00–19:00, según la web de Castilla-La Mancha. Se pide <strong>reserva previa</strong> en el 926 56 39 31.</p></div>
 <div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>Queda a unos 150 km de Madrid. Desde Madrid hay también excursiones en el «Tren de los Molinos», con visitas guiadas.</p></div>
 </div>
 
@@ -67,6 +71,15 @@ Te cuento qué ver, qué molinos se visitan y cuándo ir 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/molinos-campo-de-criptana/albaicin.webp" alt="Molinos y casas encaladas del Albaicín de Campo de Criptana desde arriba" loading="lazy" decoding="async" /><span class="gcard__n">09</span></div><div class="gcard__body"><h3>El Albaicín</h3><p>El barrio tradicional, a los pies de la sierra, con casas blancas y zócalo azul.</p></div></li>
 </ol>
 
+<div class="guide__head"><span class="eyebrow">Primer domingo de mes</span><h2>La molienda tradicional: ver un molino en marcha</h2></div>
+<p>Es la mejor forma de entender estos gigantes. El <strong>primer domingo de cada mes, de octubre a junio</strong>, el molinero viste las aspas del <strong>molino Burleta</strong>, lo orienta al viento y muele como se hacía desde el siglo XVI. Lo acompaña una asociación con escenas del Quijote.</p>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Próxima molienda</span><b>domingo 3 de enero de 2027</b></li>
+<li><span>Horario</span><b>de 10:00-10:30 a 14:00, aprox.</b></li>
+<li><span>Entrada general</span><b>4 €</b></li>
+<li><span>Reducida</span><b>3 €</b></li>
+</ul><p>Se compra en la oficina de turismo y las <strong>plazas son limitadas</strong>: reserva en el 926 56 39 31. Datos de <a href="https://tierradegigantes.es/agenda/molienda-campo-de-criptana-2/" target="_blank" rel="noopener">Turismo de Campo de Criptana</a>.</p></div>
+
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Molinos visitables:</strong> Infanto, Burleta, Culebro (Museo Sara Montiel), Quimera y Poyatos (oficina de turismo), según las guías.</li><li><strong>Pósito Real:</strong> del siglo XVI, hoy Museo Municipal, con entrada gratuita según las guías.</li><li><strong>Pozo de Nieve:</strong> un antiguo almacén de hielo del siglo XVIII, en lo alto de un cerro.</li><li><strong>Cerca:</strong> <a href="/blog/tablas-de-daimiel.html">Las Tablas de Daimiel</a>, <a href="/blog/almagro-que-ver.html">Almagro</a> y <a href="/blog/parque-nacional-cabaneros.html">Cabañeros</a>.</li></ul>
 
@@ -83,4 +96,4 @@ Te cuento qué ver, qué molinos se visitan y cuándo ir 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026 en guías de viaje y webs de turismo. Los molinos abiertos y los horarios cambian: confírmalos en la oficina de turismo (en el molino Poyatos). Fotos con dron propio (abril de 2024).</p>
+<p class="guide__note">Información consultada en octubre de 2026 (horarios y molienda, el 29 de diciembre) en guías de viaje y webs de turismo. Los molinos abiertos y los horarios cambian: confírmalos en la oficina de turismo (en el molino Poyatos). Fotos con dron propio (abril de 2024).</p>

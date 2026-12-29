@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Xàtiva: el castillo, los Borja y el rey colgado boca abajo'
 seoTitle: 'Qué ver en Xàtiva (Játiva): castillo, precio y Felipe V'
+seoDescription: 'El castillo de Xàtiva cuesta unos 6 € y tiene aforo limitado: cómo reservar. Además, el Felipe V boca abajo, la Seu, los Borja y cómo ir desde Valencia.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Xàtiva'
 lat: 38.985

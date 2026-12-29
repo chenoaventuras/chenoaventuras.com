@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Pastrana: el palacio de la Princesa de Éboli, los tapices góticos y la villa ducal de la Alcarria'
 seoTitle: 'Qué ver en Pastrana: Palacio Ducal y tapices'
+seoDescription: 'Pastrana, a 1 h 15 de Madrid: el Palacio Ducal de la Princesa de Éboli, los tapices de la Colegiata y el barrio morisco. Plan para un día en la Alcarria.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Pastrana'
 provincia: Guadalajara

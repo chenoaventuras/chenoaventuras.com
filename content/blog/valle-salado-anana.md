@@ -1,6 +1,7 @@
 ---
 title: 'Valle Salado de Añana: unas salinas de interior con miles de años y un spa de agua hipersalina'
 seoTitle: 'Valle Salado de Añana: visita, precios y spa salino'
+seoDescription: 'Valle Salado de Añana: visita guiada de una hora desde 10 €, spa salino para los pies y taller de salinero. A 30 km de Vitoria: horarios y cómo reservar.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Valle Salado de Añana'
 provincia: Álava

@@ -1,6 +1,7 @@
 ---
 title: 'Playa de Gulpiyuri: la playa sin mar de Asturias'
 seoTitle: 'Playa de Gulpiyuri: cómo llegar, mareas y consejos'
+seoDescription: 'La playa sin mar de Asturias está en Naves (Llanes). Cómo llegar andando en 10 minutos, con qué marea tiene agua y dónde aparcar. Es gratis.'
 date: 2026-10-20T08:00:00.000Z
 updated: 2026-12-28
 lugar: 'Playa de Gulpiyuri'

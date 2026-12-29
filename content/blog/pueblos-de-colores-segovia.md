@@ -1,6 +1,7 @@
 ---
 title: 'Pueblos de colores de Segovia: ruta por los pueblos rojos, negros y amarillos de la sierra de Ayllón'
 seoTitle: 'Pueblos rojos, negros y amarillos de Segovia: ruta y guía'
+seoDescription: 'La ruta de los pueblos rojos, negros y amarillos de Segovia, a 120 km de Madrid: los ocho pueblos en orden, dos días de plan y qué ver cerca de Riaza.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Pueblos de colores (Riaza, Segovia)'
 provincia: Segovia

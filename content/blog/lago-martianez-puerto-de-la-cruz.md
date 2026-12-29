@@ -5,6 +5,7 @@ updated: 2026-12-29
 destino: tenerife
 lugar: 'Lago Martiánez'
 seoTitle: 'Lago Martiánez: piscinas de César Manrique en Tenerife'
+seoDescription: 'Lago Martiánez: entrada 7 € (niños 4 €) con tumbona incluida. Horario de invierno y verano y qué piscinas tiene el complejo de César Manrique en Tenerife.'
 lat: 28.4193
 lng: -16.5436
 excerpt: 'Lago Martiánez, en Puerto de la Cruz, es un complejo de piscinas de agua salada diseñado por César Manrique. Zonas, tarifas y horario de visita.'

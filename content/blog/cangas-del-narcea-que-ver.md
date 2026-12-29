@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Cangas del Narcea: el Monasterio de Corias, el concejo más grande de Asturias y Muniellos'
 seoTitle: 'Qué ver en Cangas del Narcea: Corias, Muniellos y fiestas'
+seoDescription: 'Cangas del Narcea, el concejo más grande de Asturias: monasterio de Corias, permiso para entrar en Muniellos, fiestas, vino y cómo llegar desde Oviedo.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Cangas del Narcea'
 lat: 43.1769

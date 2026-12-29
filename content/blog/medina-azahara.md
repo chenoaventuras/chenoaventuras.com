@@ -1,6 +1,7 @@
 ---
 title: 'Medina Azahara: la ciudad perdida de los califas de Córdoba'
 seoTitle: 'Medina Azahara: entradas, autobús lanzadera y qué ver'
+seoDescription: 'Medina Azahara es gratis para ciudadanos de la UE; el autobús lanzadera se paga aparte. Horario, cómo llegar desde Córdoba y qué ver en 2-3 horas.'
 date: 2026-10-10T10:20:00.000Z
 updated: 2026-12-15
 lugar: 'Medina Azahara'

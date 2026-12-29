@@ -1,6 +1,7 @@
 ---
 title: 'Fervenza do Ézaro: la cascada que cae al mar y el fin del mundo en Fisterra'
 seoTitle: 'Fervenza do Ézaro: horario, iluminación y cómo llegar'
+seoDescription: 'La cascada que cae al mar en la Costa da Morte: verla es gratis. Cuándo lleva más agua, qué noches se ilumina, el mirador y cómo llegar.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Fervenza do Ézaro'
 lat: 42.911

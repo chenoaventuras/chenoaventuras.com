@@ -1,6 +1,7 @@
 ---
 title: 'Dalt Vila: la ciudad amurallada de Ibiza, Patrimonio de la Humanidad, paso a paso'
 seoTitle: 'Dalt Vila (Ibiza): ruta por las murallas y qué ver'
+seoDescription: 'Dalt Vila a pie y gratis: ruta de 2 o 3 horas por las murallas, desde el Portal de ses Taules hasta la catedral. Baluartes, miradores y Puig des Molins.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Dalt Vila'
 provincia: Islas Baleares

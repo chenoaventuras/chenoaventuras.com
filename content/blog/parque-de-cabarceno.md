@@ -1,6 +1,7 @@
 ---
 title: 'Parque de la Naturaleza de Cabárceno: entradas, precios, comida y qué ver'
 seoTitle: 'Cabárceno: precios, horarios, comida y cómo ir'
+seoDescription: 'Cabárceno: entradas de 25 a 45 € según temporada, con telecabina incluida. Horarios, si puedes llevar comida, qué animales ver y cómo organizar el día.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Cabárceno'
 provincia: Cantabria

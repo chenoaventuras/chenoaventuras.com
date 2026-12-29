@@ -1,7 +1,9 @@
 ---
 title: 'Casa Museo del Ratón Pérez: el ratón tiene casa en Madrid'
 seoTitle: 'Casita Museo del Ratón Pérez (Madrid): dónde está y su historia'
+seoDescription: 'Casa del Ratón Pérez en Madrid: entrada 8 €, abierta todos los días en la calle del Arenal, 8. Horario, cómo comprar la entrada y qué se ve en 45 minutos.'
 date: 2026-10-10T09:00:00.000Z
+updated: 2026-12-29
 lugar: 'Casita Museo del Ratón Pérez'
 lat: 40.4175
 lng: -3.7062
@@ -18,7 +20,11 @@ faq:
   - q: "¿Dónde vive el Ratoncito Pérez?"
     a: "Según el cuento, en una caja de galletas de la confitería Prast, en la calle del Arenal, 8, de Madrid."
   - q: "¿Se puede visitar su casa?"
-    a: "Sí, hay una casita-museo en el mismo edificio, con entrada barata."
+    a: "Sí. La casita-museo está en el mismo edificio y se ve en una visita guiada de unos 45 minutos. Cuesta 8 € por persona desde los 2 años."
+  - q: "¿Qué horario tiene la casa del Ratón Pérez?"
+    a: "De lunes a jueves, de 10:30 a 13:30 y de 16:30 a 19:30; el viernes, de 10:30 a 14:00 y de 16:00 a 19:30; sábado y domingo, de 10:30 a 14:15 y de 15:30 a 19:30."
+  - q: "¿Hace falta reservar?"
+    a: "Es lo mejor, porque el sitio es muy pequeño. Si llegas sin entrada y quedan plazas a esa hora, puedes comprarla allí."
   - q: "¿Hay una placa?"
     a: "Sí, el Ayuntamiento de Madrid colocó una placa en la fachada."
 actividadesTitulo: 'Actividades en Madrid'
@@ -56,7 +62,7 @@ Si alguna vez te preguntaste dónde vive el **Ratoncito Pérez**, la respuesta e
 
 Te cuento de dónde sale el cuento y cómo visitar su casita-museo 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>calle del Arenal, 8</strong>, entre Sol y Ópera. <strong>Precio:</strong> Entrada barata. Consulta horarios: cierra algunos días.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>calle del Arenal, 8</strong>, entre Sol y Ópera. <strong>Precio:</strong> <strong>8 €</strong> por persona desde los 2 años (los menores de 2, gratis). <strong>Horario:</strong> abre todos los días, mañana y tarde, con visita guiada de unos 45 minutos.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐭</b><span>Ratoncito Pérez</span></div><div><b>📍</b><span>Calle del Arenal, 8</span></div><div><b>📖</b><span>Cuento para el rey</span></div><div><b>🏠</b><span>Casa-museo</span></div><div><b>👶</b><span>Para niños</span></div></div>
@@ -65,8 +71,17 @@ Te cuento de dónde sale el cuento y cómo visitar su casita-museo 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>calle del Arenal, 8</strong>, entre Sol y Ópera.</p></div>
 <div class="guide__tip"><h3>👧 Para quién</h3><p>Pensado para <strong>niños</strong>, pero a los mayores les encanta la historia.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Entrada barata. Consulta horarios: cierra algunos días.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>8 €</strong> por persona desde los 2 años. Se compra en su web, eligiendo día y hora.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Horario y precio</span><h2>Horario y entradas de la casa del Ratón Pérez</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Lunes a jueves</span><b>10:30–13:30 y 16:30–19:30</b></li>
+<li><span>Viernes</span><b>10:30–14:00 y 16:00–19:30</b></li>
+<li><span>Sábado y domingo</span><b>10:30–14:15 y 15:30–19:30</b></li>
+<li><span>Entrada al museo (desde 2 años)</span><b>8 €</b></li>
+<li><span>Realidad virtual «El viaje de Pérez», 5 minutos, aparte</span><b>4 €</b></li>
+</ul><p>Horario y precios de su <a href="https://casamuseoratonperez.es/en/visits" target="_blank" rel="noopener">web oficial</a>, consultada el 29 de diciembre de 2026. En festivos puede cambiar. Llega unos 15 minutos antes: no se puede entrar con carritos, maletas ni mochilas grandes.</p></div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un cuento para un rey niño</h2></div>
 <p>A finales del <strong>siglo XIX</strong>, al pequeño rey <strong>Alfonso XIII</strong>, de 8 años, se le cayó un diente. La reina pidió al escritor jesuita <strong>Luis Coloma</strong> que le escribiera un cuento, y así nació el <strong>Ratón Pérez</strong>, que en el cuento llevaba al rey («Buby») a recorrer Madrid.</p><p>Coloma situó la casa del ratón <strong>dentro de una caja de galletas</strong> en la confitería Prast, en la calle del Arenal, 8. Por eso el Ayuntamiento puso allí una placa.</p><div class="guide__legend"><h3>🦷 Una tradición muy española</h3><p>En otros países el diente lo recoge un hada. En España y en buena parte de Latinoamérica, es el ratón Pérez quien deja un regalo bajo la almohada.</p></div>
@@ -94,4 +109,4 @@ Te cuento de dónde sale el cuento y cómo visitar su casita-museo 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Horarios, accesos y precios pueden cambiar: consúltalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AMadrid_-_Casita-Museo_del_Rat%C3%B3n_P%C3%A9rez_%28Arenal_8%29.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3ACalle_del_Arenal_%28Madrid%29_02.jpg" target="_blank" rel="noopener">Darío Álvarez from Madrid (Spain)</a> (CC BY 2.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026; horario y precio, el 29 de diciembre. Horarios, accesos y precios pueden cambiar: consúltalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AMadrid_-_Casita-Museo_del_Rat%C3%B3n_P%C3%A9rez_%28Arenal_8%29.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3ACalle_del_Arenal_%28Madrid%29_02.jpg" target="_blank" rel="noopener">Darío Álvarez from Madrid (Spain)</a> (CC BY 2.0).</p>

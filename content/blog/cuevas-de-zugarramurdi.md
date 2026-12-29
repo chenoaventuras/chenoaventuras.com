@@ -1,6 +1,7 @@
 ---
 title: 'Cueva de las Brujas de Zugarramurdi: leyenda y visita'
 seoTitle: 'Cueva de las Brujas de Zugarramurdi: qué ver y precios'
+seoDescription: 'Cueva de las Brujas de Zugarramurdi: unos 6,50 € la cueva y otro tanto el museo, con descuento juntos. Qué pasó en 1610, cuánto se tarda y cómo llegar.'
 date: 2026-10-11T09:00:00.000Z
 lugar: 'Zugarramurdi'
 lat: 43.2696

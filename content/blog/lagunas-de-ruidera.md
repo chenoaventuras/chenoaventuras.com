@@ -1,6 +1,7 @@
 ---
 title: 'Lagunas de Ruidera: baño, kayak y rutas en el oasis de La Mancha'
 seoTitle: 'Lagunas de Ruidera: dónde bañarse, rutas y qué ver'
+seoDescription: 'Dónde está permitido bañarse en las Lagunas de Ruidera, rutas a pie, kayak y barcas, y la cueva de Montesinos. A unas 2 h 30 min de Madrid.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Lagunas de Ruidera'
 lat: 38.95

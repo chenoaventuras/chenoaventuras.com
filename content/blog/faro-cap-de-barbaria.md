@@ -1,6 +1,7 @@
 ---
 title: 'Faro de Cap de Barbaria: el atardecer más famoso de Formentera, cómo llegar y qué ver'
 seoTitle: 'Faro de Cap de Barbaria (Formentera): cómo llegar'
+seoDescription: 'Cómo llegar al faro de Cap de Barbaria (Formentera), con la restricción de coches en verano. La Cova Foradada, el atardecer y «Lucía y el sexo».'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Formentera'
 provincia: Islas Baleares

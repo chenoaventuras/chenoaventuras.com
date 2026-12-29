@@ -1,6 +1,7 @@
 ---
 title: 'Catedral de Justo: el hombre que levantó una catedral él solo'
 seoTitle: 'Catedral de Justo (Mejorada del Campo): historia y si está abierta'
+seoDescription: 'Justo Gallego levantó casi solo una catedral en Mejorada del Campo durante 60 años. Su historia, en qué estado está hoy y si se puede visitar.'
 date: 2026-10-10T08:30:00.000Z
 lugar: 'Catedral de Justo'
 lat: 40.3958

@@ -1,6 +1,7 @@
 ---
 title: 'Cabo Vidío: el faro y los acantilados de más de 100 metros de Cudillero, cómo llegar y qué ver'
 seoTitle: 'Cabo Vidío: faro, acantilados y cómo llegar (Cudillero)'
+seoDescription: 'Cómo llegar a Cabo Vidío (Cudillero), con faro y acantilados de más de 100 metros. Dónde ver el atardecer, precauciones y qué ver cerca.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Cabo Vidío'
 lat: 43.5945

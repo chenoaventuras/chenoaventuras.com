@@ -1,6 +1,7 @@
 ---
 title: 'Desfiladero de La Hermida: el cañón más largo de España'
 seoTitle: 'Desfiladero de La Hermida: mirador, balneario y qué ver'
+seoDescription: '21 km de cañón entre Panes y Potes: se cruza en 30 minutos en coche, pero pide medio día. Mirador de Santa Catalina, aguas termales y Santa María de Lebeña.'
 updated: 2026-12-15
 date: 2026-10-17T10:00:00.000Z
 lugar: 'La Hermida'

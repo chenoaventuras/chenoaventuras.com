@@ -1,6 +1,7 @@
 ---
 title: 'Ochate: el pueblo maldito del Condado de Treviño'
 seoTitle: 'Ochate, el pueblo maldito: leyenda y cómo llegar'
+seoDescription: 'Ochate, el pueblo abandonado de Treviño con fama de maldito: qué hay de verdad en las epidemias y las luces, y la ruta de 2 horas desde San Vicentejo.'
 date: 2026-10-15T08:00:00.000Z
 lugar: 'Ochate'
 lat: 42.7495

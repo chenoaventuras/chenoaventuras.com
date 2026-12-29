@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Sóller: el tren de madera, el puerto y la Serra de Tramuntana'
 seoTitle: 'Tren de Sóller: precio, horario, cierre de invierno y qué ver'
+seoDescription: 'El Tren de Sóller cuesta 30 € ida y vuelta y está cerrado del 23 de noviembre al 1 de febrero de 2027. Cómo ir mientras tanto, el tranvía y qué ver.'
 date: 2026-10-10T08:00:00.000Z
 updated: 2026-12-28
 lugar: 'Sóller'

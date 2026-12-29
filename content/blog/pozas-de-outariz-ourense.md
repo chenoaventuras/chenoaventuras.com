@@ -1,6 +1,7 @@
 ---
 title: 'Pozas de Outariz y Burga de Canedo (Ourense): termas junto al Miño, estado actual y cómo llegar'
 seoTitle: 'Pozas de Outariz (Ourense): estado actual, horarios y cómo llegar'
+seoDescription: 'Qué termas de Ourense están abiertas y cuáles cerradas: Outariz, Burga de Canedo, A Chavasqueira y Muíño da Veiga. Precios, horario y cómo llegar.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Pozas de Outariz'
 lat: 42.3477

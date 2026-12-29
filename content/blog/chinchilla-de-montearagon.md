@@ -1,6 +1,7 @@
 ---
 title: 'Chinchilla de Montearagón: el castillo donde estuvo preso César Borgia, sus casas-cueva y una plaza con historia'
 seoTitle: 'Qué ver en Chinchilla de Montearagón (Albacete)'
+seoDescription: 'Chinchilla de Montearagón, a 15 km de Albacete: el castillo donde estuvo preso César Borgia, la Plaza Mayor y las casas-cueva. Se ve en 2 o 3 horas.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Chinchilla de Montearagón'
 provincia: Albacete

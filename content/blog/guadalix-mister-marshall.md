@@ -1,6 +1,7 @@
 ---
 title: 'Guadalix de la Sierra: el pueblo de «Bienvenido, Mister Marshall»'
 seoTitle: 'Guadalix de la Sierra: dónde se rodó Bienvenido, Mister Marshall'
+seoDescription: '«Bienvenido, Mister Marshall» se rodó en Guadalix de la Sierra, a 45 minutos de Madrid. Los rincones de la película, la escultura homenaje y qué ver.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Guadalix de la Sierra'
 lat: 40.7836

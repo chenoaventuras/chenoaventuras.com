@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Palma de Mallorca: la catedral junto al mar, el «ocho de luz», Bellver y los patios'
 seoTitle: 'Qué ver en Palma de Mallorca: catedral, Bellver y casco'
+seoDescription: 'Qué ver en Palma en 1 o 2 días: catedral, Almudaina (10 €), Bellver (gratis los domingos), baños árabes y casco antiguo. Precios y recorrido a pie.'
 date: 2026-10-12T13:00:00.000Z
 updated: 2026-12-28
 lugar: 'Palma de Mallorca'

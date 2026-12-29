@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Badajoz en un día: Alcazaba, Plaza Alta, Catedral y Puente de Palmas'
 seoTitle: 'Qué ver en Badajoz: Alcazaba, Plaza Alta y museos gratis'
+seoDescription: 'Badajoz en un día: Alcazaba, Torre de Espantaperros, Plaza Alta y museos gratis. Recorrido, mejor hora si hace calor y cómo llegar desde Mérida.'
 date: 2026-10-20T10:00:00.000Z
 updated: 2026-12-29
 lugar: 'Badajoz'

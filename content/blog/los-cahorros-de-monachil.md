@@ -1,6 +1,7 @@
 ---
 title: 'Los Cahorros de Monachil: la ruta de los puentes colgantes'
 seoTitle: 'Los Cahorros de Monachil: ruta, puentes colgantes y cómo llegar'
+seoDescription: 'Los Cahorros de Monachil: gratis y sin reserva. Ruta de 9-10 km y unas 4 horas entre puentes colgantes, versión corta, dónde aparcar y cómo ir desde Granada.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Los Cahorros de Monachil'
 lat: 37.13

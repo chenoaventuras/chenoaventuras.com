@@ -1,6 +1,7 @@
 ---
 title: 'Cuevas de Puente Viesgo: El Castillo, Las Monedas y las manos de hace 40.000 años'
 seoTitle: 'Cueva de El Castillo y Las Monedas (Puente Viesgo): visita'
+seoDescription: 'El Castillo y Las Monedas: 15 € cada cueva, visita guiada de 45 minutos. Cuál elegir, cómo reservar, horarios y cómo ir desde Santander.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Puente Viesgo'
 provincia: Cantabria

@@ -5,6 +5,7 @@ updated: 2026-10-09T10:00:00.000Z
 destino: pirineo-aragones
 lugar: 'Balneario de Panticosa'
 seoTitle: 'Balneario de Panticosa: termas romanas a 1.636 m'
+seoDescription: 'Balneario de Panticosa: termas desde 39 €, circuito de 1 h 15 min y qué llevar. Pasear por el lago, a 1.636 m en el Pirineo, es gratis.'
 lat: 42.7611
 lng: -0.2326
 excerpt: 'El Balneario de Panticosa, en el Pirineo Aragonés, ofrece aguas termales conocidas desde época romana a más de 1.600 metros de altitud. Precio y horario.'

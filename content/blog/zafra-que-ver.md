@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Zafra: la «Sevilla chica» de Extremadura, sus dos plazas y la feria más antigua de España'
 seoTitle: 'Qué ver en Zafra: plazas, Parador y Feria Ganadera'
+seoDescription: 'Zafra en medio día o un día: Plaza Grande y Plaza Chica, el Alcázar (hoy Parador), Santa Clara y la feria ganadera. A 60 km de Mérida y 140 de Sevilla.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Zafra'
 provincia: Badajoz

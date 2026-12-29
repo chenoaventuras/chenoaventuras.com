@@ -1,6 +1,7 @@
 ---
 title: 'Playa de Cofete: cómo llegar a la playa más salvaje de Fuerteventura y el misterio de Villa Winter'
 seoTitle: 'Playa de Cofete: cómo llegar, pista y Villa Winter'
+seoDescription: 'Cómo llegar a Cofete: 20 km de pista desde Morro Jable, en coche o en guagua. Por qué no bañarse, el misterio de Villa Winter y cuánto tiempo necesitas.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Playa de Cofete'
 provincia: Las Palmas

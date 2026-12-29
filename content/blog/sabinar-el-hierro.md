@@ -1,6 +1,7 @@
 ---
 title: 'El Sabinar de El Hierro: las sabinas retorcidas por el viento, el Mirador de Bascos y el faro de Orchilla'
 seoTitle: 'El Sabinar de El Hierro: cómo llegar y qué ver'
+seoDescription: 'Cómo llegar a El Sabinar (El Hierro) y ver las sabinas dobladas por el viento. Gratis: la pista, el Mirador de Bascos y el faro de Orchilla.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'El Sabinar (El Hierro)'
 provincia: Santa Cruz de Tenerife

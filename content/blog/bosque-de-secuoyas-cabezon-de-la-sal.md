@@ -1,6 +1,7 @@
 ---
 title: 'Bosque de secuoyas de Cabezón de la Sal: gigantes en Cantabria'
 seoTitle: 'Bosque de secuoyas de Cabezón de la Sal: cómo llegar y ruta'
+seoDescription: 'El bosque de secuoyas de Cantabria: 848 árboles de más de 35 metros. Gratis, abierto todo el año y con paseo de 30-45 minutos. Cómo llegar y aparcar.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Bosque de secuoyas del Monte Cabezón'
 lat: 43.2995

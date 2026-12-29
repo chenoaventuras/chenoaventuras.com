@@ -1,6 +1,7 @@
 ---
 title: 'Asturias en 4 días: ruta en coche por Oviedo, Covadonga, los Picos de Europa y la costa'
 seoTitle: 'Asturias en 4 días: itinerario en coche y qué ver'
+seoDescription: 'Itinerario de 4 días por Asturias en coche: Oviedo, Covadonga y los lagos, Cangas de Onís, Llanes y Ribadesella. Qué ver, dónde comer y qué reservar.'
 date: 2026-10-24T12:00:00.000Z
 lugar: 'Asturias'
 lat: 43.3614

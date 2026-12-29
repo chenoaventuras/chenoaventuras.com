@@ -1,6 +1,7 @@
 ---
 title: 'Congost de Mont-rebei: guía para visitar el desfiladero (y aviso sobre Montfalcó)'
 seoTitle: 'Congost de Mont-rebei: ruta, parking, kayak y pasarelas de Montfalcó'
+seoDescription: 'Mont-rebei: parking de La Masieta (unos 5 €, con reserva), ruta de 8-10 km y puente colgante. Las pasarelas de Montfalcó siguen cerradas.'
 date: 2026-10-10T12:00:00.000Z
 lugar: 'Congost de Mont-rebei'
 lat: 42.095

@@ -1,6 +1,7 @@
 ---
 title: 'Cueva El Soplao: la cueva de las helictitas y su visita de aventura'
 seoTitle: 'Cueva El Soplao: precios, visita turística y de aventura'
+seoDescription: 'El Soplao: visita turística 15 € (niños 12,50 €) y de aventura 36 €. Horarios, cuánto dura, si hace falta reservar y cómo ir desde Santander.'
 date: 2026-10-17T10:00:00.000Z
 lugar: 'El Soplao'
 provincia: Cantabria

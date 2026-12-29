@@ -1,6 +1,7 @@
 ---
 title: 'Júzcar: el pueblo blanco que se pintó de azul por los Pitufos'
 seoTitle: 'Júzcar, el pueblo pitufo: por qué es azul y qué ver'
+seoDescription: 'Júzcar se pintó de azul en 2011 por los Pitufos y así se quedó. Qué ver en la Aldea Azul de Málaga, cuánto se tarda y cómo llegar desde Ronda.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Júzcar'
 lat: 36.6254

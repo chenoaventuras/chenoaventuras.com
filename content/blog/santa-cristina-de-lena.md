@@ -1,6 +1,7 @@
 ---
 title: 'Santa Cristina de Lena: la iglesia prerrománica Patrimonio de la Humanidad, horarios y cómo llegar'
 seoTitle: 'Santa Cristina de Lena: visitas, horarios y cómo llegar'
+seoDescription: 'Santa Cristina de Lena: entrada 2 €, gratis los martes. Abre de martes a domingo por la mañana y cierra en noviembre. Qué ver y cómo llegar desde Oviedo.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Santa Cristina de Lena'
 lat: 43.1273

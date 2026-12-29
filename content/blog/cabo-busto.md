@@ -1,6 +1,7 @@
 ---
 title: 'Cabo Busto: el faro y los acantilados de Valdés, ruta y cómo llegar'
 seoTitle: 'Cabo Busto: faro, acantilados y cómo llegar (Valdés)'
+seoDescription: 'Cabo Busto, en Valdés: cómo llegar desde Luarca y Cudillero, el sendero PR-AS 4, el faro y sus acantilados. Consejos para verlo con seguridad.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Cabo Busto'
 lat: 43.5692

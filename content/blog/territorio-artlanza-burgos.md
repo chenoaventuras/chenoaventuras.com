@@ -5,6 +5,7 @@ updated: 2026-11-30
 destino: burgos
 lugar: 'Quintanilla del Agua'
 seoTitle: 'Territorio Artlanza: el pueblo en miniatura de Burgos'
+seoDescription: 'Un pueblo castellano entero hecho por una sola persona, en Quintanilla del Agua (Burgos). Precio de la entrada, horario y cuánto se tarda en verlo.'
 lat: 42.0337
 lng: -3.6527
 excerpt: 'Territorio Artlanza: un pueblo castellano a tamaño real hecho por una sola persona, la escultura más grande del mundo, en Quintanilla del Agua (Burgos).'

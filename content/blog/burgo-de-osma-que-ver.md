@@ -4,6 +4,7 @@ date: 2026-03-08T08:56:30.000Z
 lugar: 'El Burgo de Osma'
 provincia: Soria
 seoTitle: 'El Burgo de Osma: qué ver en uno de los pueblos de Soria'
+seoDescription: 'El Burgo de Osma: catedral (8 €, gratis los miércoles por la tarde), Plaza Mayor porticada, una farmacia histórica y el castillo. Cómo organizar la visita.'
 lat: 41.5869
 lng: -3.0674
 excerpt: 'Qué ver en El Burgo de Osma: su catedral, la farmacia más antigua de España, el castillo y por qué combinarlo con el Cañón del Río Lobos o Calatañazor.'

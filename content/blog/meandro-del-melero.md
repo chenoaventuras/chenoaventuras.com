@@ -1,6 +1,7 @@
 ---
 title: 'Meandro del Melero: la casi isla del río Alagón en Las Hurdes'
 seoTitle: 'Meandro del Melero: mirador, cómo llegar y ruta'
+seoDescription: 'Cómo llegar al mirador de La Antigua desde Riomalo de Abajo para ver el Meandro del Melero (Cáceres). Es gratis: ruta a pie, mejor época y qué ver cerca.'
 date: 2026-10-11T09:50:00.000Z
 lugar: 'Meandro del Melero'
 lat: 40.3542

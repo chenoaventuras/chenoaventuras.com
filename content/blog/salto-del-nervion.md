@@ -1,6 +1,7 @@
 ---
 title: 'Salto del Nervión: la cascada más alta de la península'
 seoTitle: 'Salto del Nervión: cuándo ver la cascada más alta de España'
+seoDescription: 'El Salto del Nervión cae 222 metros, pero solo lleva agua con lluvias o deshielo. Cuándo ir, dónde aparcar y el camino de 4 km al mirador. Gratis.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Salto del Nervión'
 lat: 42.9397

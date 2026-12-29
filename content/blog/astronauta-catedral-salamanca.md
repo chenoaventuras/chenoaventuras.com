@@ -1,6 +1,7 @@
 ---
 title: 'El astronauta de la Catedral de Salamanca y la rana de la suerte'
 seoTitle: 'Astronauta de la Catedral de Salamanca: dónde está y cómo verlo'
+seoDescription: 'Está en la Puerta de Ramos de la Catedral Nueva de Salamanca y se ve gratis desde la calle. Dónde mirar, por qué lo tallaron en 1992 y cómo encontrar la rana.'
 date: 2026-10-10T08:20:00.000Z
 lugar: 'Catedral Nueva de Salamanca'
 lat: 40.9604

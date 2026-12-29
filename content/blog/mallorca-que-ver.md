@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Mallorca: calas, la Serra de Tramuntana y Palma'
 seoTitle: 'Qué ver en Mallorca: 11 lugares imprescindibles y ruta'
+seoDescription: 'Qué ver en Mallorca en 4 días: Palma, Valldemossa, Sóller, Sa Calobra, Formentor y las Cuevas del Drach. Ruta en coche, calas y mejor época.'
 date: 2026-10-11T19:40:00.000Z
 lugar: 'Mallorca'
 lat: 39.6953

@@ -1,6 +1,7 @@
 ---
 title: 'Pirámides de Güímar: el misterio de las pirámides de Tenerife'
 seoTitle: 'Pirámides de Güímar (Tenerife): historia, visita y cómo llegar'
+seoDescription: 'Seis pirámides escalonadas a 25 km de Santa Cruz de Tenerife. Quién las hizo de verdad, qué decía Thor Heyerdahl, cuánto se tarda en verlas y cómo llegar.'
 date: 2026-10-10T09:20:00.000Z
 updated: 2026-12-15
 lugar: 'Pirámides de Güímar'

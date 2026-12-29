@@ -1,6 +1,7 @@
 ---
 title: 'Rihonor de Castilla: un pueblo partido entre España y Portugal'
 seoTitle: 'Rihonor de Castilla y Rio de Onor: el pueblo de dos países'
+seoDescription: 'Un pueblo partido por la frontera: Rihonor (Zamora) y Rio de Onor (Portugal). Cómo se vive con dos países y una hora de diferencia, qué ver y cómo llegar.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Rihonor de Castilla'
 lat: 41.945

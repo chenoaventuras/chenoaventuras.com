@@ -1,6 +1,7 @@
 ---
 title: 'American Star: el transatlántico que naufragó en Fuerteventura'
 seoTitle: 'American Star: el barco naufragado en Fuerteventura (y lo que queda)'
+seoDescription: 'El American Star encalló en 1994 en la playa de Garcey. Qué queda hoy del barco (solo asoma con marea muy baja), su historia y cómo llegar.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Playa de Garcey, Fuerteventura'
 lat: 28.352

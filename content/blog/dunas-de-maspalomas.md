@@ -1,6 +1,7 @@
 ---
 title: 'Dunas de Maspalomas: un desierto junto al mar en Gran Canaria'
 seoTitle: 'Dunas de Maspalomas: cómo llegar, la Charca y el Faro'
+seoDescription: 'Cómo llegar a las Dunas de Maspalomas, por dónde entrar y dónde está el mirador. Gratis: qué se puede pisar, la Charca, el Faro y la mejor hora.'
 date: 2026-10-11T11:00:00.000Z
 lugar: 'Dunas de Maspalomas'
 lat: 27.7425

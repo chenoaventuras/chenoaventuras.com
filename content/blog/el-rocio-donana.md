@@ -1,6 +1,7 @@
 ---
 title: 'El Rocío y Doñana: la aldea de arena, la marisma de los flamencos y cómo visitar el parque nacional'
 seoTitle: 'El Rocío y Doñana: qué ver y cómo visitar el parque'
+seoDescription: 'El Rocío y Doñana: la aldea y la marisma son gratis; al interior del parque se entra en 4x4 con guía. Cuándo ver flamencos, Cuesta Maneli y cómo llegar.'
 date: 2026-10-12T13:00:00.000Z
 updated: 2026-12-29
 lugar: 'El Rocío'

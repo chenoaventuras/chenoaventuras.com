@@ -1,6 +1,7 @@
 ---
 title: 'Faro de Chipiona: el faro más alto de España'
 seoTitle: 'Faro de Chipiona: el faro más alto de España y cómo visitarlo'
+seoDescription: 'El faro más alto de España mide 62 metros. Cómo visitarlo por dentro, su origen romano y qué ver en Chipiona, a 30 minutos de Jerez.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Faro de Chipiona'
 lat: 36.7379

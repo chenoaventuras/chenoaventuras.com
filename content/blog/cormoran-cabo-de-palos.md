@@ -1,5 +1,6 @@
 ---
 title: 'El cormorán: el buceador de élite de las costas rocosas'
+seoDescription: 'Hasta qué profundidad bucea el cormorán, por qué abre las alas al sol y dónde verlo en España. Curiosidades de un ave que grabé en Cabo de Palos.'
 date: 2026-09-03T18:32:13.000Z
 destino: cabo-de-palos
 lugar: 'Cabo de Palos'

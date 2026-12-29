@@ -1,6 +1,7 @@
 ---
 title: 'Castillo de Colomares: el castillo «loco» dedicado a Colón'
 seoTitle: 'Castillo de Colomares: entradas, horario y cómo llegar'
+seoDescription: 'Castillo de Colomares (Benalmádena): entrada 3,50 € sin reserva, abierto de martes a domingo. Horario, cómo llegar y la historia del médico que lo levantó.'
 date: 2026-10-10T11:10:00.000Z
 updated: 2026-12-29
 lugar: 'Castillo de Colomares'

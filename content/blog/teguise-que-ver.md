@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Teguise (Lanzarote): mercadillo del domingo, castillo y casco histórico'
 seoTitle: 'Qué ver en Teguise: mercadillo del domingo, castillo y casco histórico'
+seoDescription: 'El mercadillo de Teguise es los domingos: a qué hora ir y dónde aparcar. Además, el castillo de Santa Bárbara y el casco histórico, en 2 o 3 horas.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Teguise'
 lat: 29.0605

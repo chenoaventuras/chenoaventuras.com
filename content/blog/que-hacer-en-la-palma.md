@@ -1,6 +1,7 @@
 ---
 title: '12 cosas que hacer en La Palma, la Isla Bonita'
 seoTitle: 'Qué hacer en La Palma: 12 planes imprescindibles (y en 5 o 7 días)'
+seoDescription: 'Los 12 planes de La Palma que no te puedes perder: Caldera de Taburiente, Roque de los Muchachos, volcanes y charcos. Con ruta para 5 o 7 días.'
 date: 2026-10-10T12:00:00.000Z
 lugar: 'La Palma'
 lat: 28.7136

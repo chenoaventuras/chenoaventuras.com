@@ -1,6 +1,7 @@
 ---
 title: 'Pueblo Viejo de Belchite: el pueblo fantasma de la Guerra Civil'
 seoTitle: 'Pueblo Viejo de Belchite: visitas, historia y misterio'
+seoDescription: 'Al Pueblo Viejo de Belchite solo se entra con visita guiada, de día o de noche. Dónde comprar la entrada, cuánto dura, su historia y cómo llegar.'
 date: 2026-10-11T08:00:00.000Z
 lugar: 'Belchite'
 lat: 41.3048

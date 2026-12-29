@@ -1,6 +1,7 @@
 ---
 title: 'Lagos de Covadonga: cómo llegar, rutas y qué ver en los lagos Enol y Ercina'
 seoTitle: 'Lagos de Covadonga: cómo llegar, ruta y qué ver (Enol y Ercina)'
+seoDescription: 'Cuándo puedes subir en coche a los Lagos de Covadonga y cuándo toca autobús (9 €). Parkings, ruta circular a Enol y Ercina, y miradores.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Lagos de Covadonga'
 lat: 43.2704

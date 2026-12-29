@@ -1,6 +1,7 @@
 ---
 title: 'Chulilla: la ruta de los puentes colgantes, el cañón del Turia y el Charco Azul'
 seoTitle: 'Chulilla: ruta de los puentes colgantes y Charco Azul'
+seoDescription: 'Ruta de los puentes colgantes de Chulilla: gratis, medio día y a 60 km de Valencia. Recorrido por el cañón del Turia, Charco Azul y dónde aparcar.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Chulilla'
 provincia: Valencia

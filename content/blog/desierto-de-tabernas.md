@@ -1,6 +1,7 @@
 ---
 title: 'Desierto de Tabernas: el «salvaje oeste» de Almería'
 seoTitle: 'Desierto de Tabernas: qué ver, poblados del oeste y rutas'
+seoDescription: 'El desierto del cine está a 30 km de Almería y recorrerlo es gratis. Poblados del oeste, rutas por las ramblas, mejor época y cómo llegar.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Desierto de Tabernas'
 lat: 37.03

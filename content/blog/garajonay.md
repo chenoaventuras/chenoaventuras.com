@@ -1,6 +1,7 @@
 ---
 title: 'Parque Nacional de Garajonay: el bosque de niebla de La Gomera, rutas y la leyenda de Gara y Jonay'
 seoTitle: 'Garajonay: rutas, miradores y cómo visitar el parque'
+seoDescription: 'Cómo visitar Garajonay (La Gomera): gratis, a 30-40 minutos de San Sebastián. Subida al Alto, ruta de El Cedro, miradores y por qué llevar chaqueta.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Parque Nacional de Garajonay'
 provincia: Santa Cruz de Tenerife

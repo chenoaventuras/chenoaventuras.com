@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Mondoñedo: la «catedral arrodillada», el barrio dos Muíños y la tierra de Álvaro Cunqueiro'
 seoTitle: 'Qué ver en Mondoñedo (Lugo): catedral y Os Muíños'
+seoDescription: 'Mondoñedo en medio día: la «catedral arrodillada», el barrio de Os Muíños, la Fonte Vella, la tarta y la feria de As San Lucas. Cómo llegar desde Lugo.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Mondoñedo'
 provincia: Lugo

@@ -1,6 +1,7 @@
 ---
 title: 'Pasarelas de Alquézar: la ruta sobre el río Vero'
 seoTitle: 'Pasarelas de Alquézar: precio, horario y qué ver'
+seoDescription: 'Pasarelas de Alquézar: precio, horario y dónde comprar la entrada. La ruta circular del río Vero dura entre 1 h 30 y 2 horas; qué ver después en el pueblo.'
 date: 2026-10-20T08:00:00.000Z
 lugar: 'Alquézar'
 lat: 42.1716

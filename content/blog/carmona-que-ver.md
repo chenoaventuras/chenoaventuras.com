@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Carmona: la necrópolis romana, sus alcázares y la puerta de Sevilla, a media hora de Sevilla'
 seoTitle: 'Qué ver en Carmona: necrópolis romana y alcázares'
+seoDescription: 'Carmona, a 35 km de Sevilla: necrópolis romana gratis para la UE, Alcázar de la Puerta de Sevilla y su mirador, y Puerta de Córdoba. Plan de medio día o un día.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Carmona'
 provincia: Sevilla

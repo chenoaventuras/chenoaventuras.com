@@ -1,6 +1,7 @@
 ---
 title: 'Gruta de las Maravillas: la cueva bajo el pueblo de Aracena'
 seoTitle: 'Gruta de las Maravillas (Aracena): horario, visita y qué ver'
+seoDescription: 'Gruta de las Maravillas: abre de 10:00 a 14:00 y de 15:30 a 18:00, solo con visita guiada de 45 minutos. Precio, qué días cierra y cómo comprar la entrada.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Gruta de las Maravillas'
 lat: 37.8925

@@ -1,6 +1,7 @@
 ---
 title: 'Los Beatles en Las Ventas: el día que tocaron en Madrid'
 seoTitle: 'Los Beatles en Madrid (1965): el concierto de Las Ventas'
+seoDescription: 'El 2 de julio de 1965 los Beatles tocaron en Las Ventas. Cómo fue aquella noche en Madrid, anécdotas de su único paso por España y cómo ver la plaza.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Plaza de toros de Las Ventas'
 lat: 40.432

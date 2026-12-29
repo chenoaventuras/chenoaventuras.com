@@ -5,6 +5,7 @@ evento: true
 destino: chinchon
 lugar: 'Chinchón'
 seoTitle: 'Mercado Medieval de Chinchón: cuándo es y qué ver'
+seoDescription: 'Cuándo es el Mercado Medieval de Chinchón y qué vas a ver: pasacalles, luchas medievales, artesanía y puestos de comida en la Plaza Mayor.'
 lat: 40.1408
 lng: -3.4231
 excerpt: 'El Mercado Medieval de Chinchón lleva su Plaza Mayor a la Edad Media: pasacalles, luchas, artesanía y gastronomía. Cuándo se celebra.'

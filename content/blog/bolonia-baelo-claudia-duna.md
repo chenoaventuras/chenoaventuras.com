@@ -1,6 +1,7 @@
 ---
 title: 'Bolonia (Tarifa): ruinas romanas de Baelo Claudia, la duna y la playa, cómo llegar'
 seoTitle: 'Bolonia (Tarifa): Baelo Claudia, la duna y cómo llegar'
+seoDescription: 'Baelo Claudia es gratis para la UE y cierra los lunes. Horario de invierno y verano, la duna y la playa de Bolonia, dónde aparcar y cómo llegar.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Bolonia'
 lat: 36.0896

@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Córdoba en un día: Mezquita-Catedral, Judería, Alcázar y Puente Romano'
 seoTitle: 'Qué ver en Córdoba en un día: Mezquita, Judería y Alcázar'
+seoDescription: 'Córdoba en un día: Mezquita (15 €, gratis de 8:30 a 9:30 de lunes a sábado), Judería, Alcázar y Puente Romano. Orden de visita y qué reservar.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Córdoba'
 lat: 37.8882

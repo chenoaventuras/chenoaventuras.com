@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Atienza: castillo, Plaza del Trigo, iglesias románicas y La Caballada'
 seoTitle: 'Atienza (Guadalajara): qué ver, castillo y La Caballada'
+seoDescription: 'Atienza en un día: el castillo sobre la roca, la Plaza del Trigo, las iglesias románicas y cuándo es La Caballada. Cómo llegar y plan de visita.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Atienza'
 lat: 41.1978

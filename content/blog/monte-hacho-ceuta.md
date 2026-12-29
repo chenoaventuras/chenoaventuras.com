@@ -1,6 +1,7 @@
 ---
 title: 'Monte Hacho: la vuelta al monte de Ceuta, su fortaleza, el Desnarigado y el faro de Punta Almina'
 seoTitle: 'Monte Hacho (Ceuta): ruta, fortaleza, miradores y Desnarigado'
+seoDescription: 'La vuelta al Monte Hacho en coche o a pie: mirador de San Antonio, fortaleza, castillo del Desnarigado y faro de Punta Almina. Gratis y con vistas a Gibraltar.'
 date: 2026-10-12T16:30:00.000Z
 lugar: 'Monte Hacho'
 provincia: Ceuta

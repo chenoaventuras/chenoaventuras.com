@@ -1,6 +1,7 @@
 ---
 title: 'Qué ver en Madrid en 2 días: Palacio Real, Prado, Retiro, Debod y los mejores rincones'
 seoTitle: 'Qué ver en Madrid en 2 días: itinerario, entradas y consejos'
+seoDescription: 'Madrid en 2 días, por zonas y casi todo a pie: Palacio Real, Prado, Retiro y Debod. Qué entradas comprar antes y a qué horas son gratis los museos.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Madrid'
 lat: 40.4168

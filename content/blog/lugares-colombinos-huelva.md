@@ -1,6 +1,7 @@
 ---
 title: 'Lugares Colombinos de Huelva: el Muelle de las Carabelas, La Rábida, Palos y Moguer, tras los pasos de Colón'
 seoTitle: 'Lugares Colombinos: Muelle de las Carabelas y La Rábida'
+seoDescription: 'Muelle de las Carabelas (unos 3,60 €, cierra los lunes), La Rábida, Palos y Moguer: la ruta de Colón en un día, a 10-20 minutos de Huelva.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Palos de la Frontera'
 provincia: Huelva
