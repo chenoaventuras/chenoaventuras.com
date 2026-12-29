@@ -540,8 +540,10 @@ p { margin: 0 0 1em; }
 .article__body .guide__tip p { font-size: .96rem; color: var(--ink-soft); line-height: 1.6; margin: 0 0 .8em; }
 .guide__tip--warn { background: var(--paper-2); }
 .article__body .guide__prices { list-style: none; padding: 0; margin: 0; }
+.article__body .guide__prices + p { margin-top: 14px; }
 .article__body .guide__prices li { display: flex; justify-content: space-between; gap: 12px; margin: 0; padding: 7px 0; border-top: 1px solid var(--line); font-size: .9rem; line-height: 1.4; }
 .guide__prices b { font-family: var(--font-display); font-weight: 900; color: var(--night); white-space: nowrap; }
+@media (max-width: 760px) { .guide__prices b { white-space: normal; text-align: right; flex: 0 0 auto; max-width: 62%; } .guide__prices li > span { min-width: 0; } }
 .guide__head { text-align: center; margin: clamp(44px, 7vw, 72px) 0 28px; }
 .article__body .guide__head h2, .article__body .guide__plan h2, .article__body .guide__cta h2 {
   font-family: var(--font-display); font-weight: 900; text-transform: uppercase; letter-spacing: -.02em;
