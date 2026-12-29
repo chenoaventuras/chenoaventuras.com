@@ -49,12 +49,16 @@ Oviedo es el mejor punto de partida para Asturias. Esto es lo que yo reservaría
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/oviedo/free-tour-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Oviedo</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/oviedo/free-tour-prerromanico-asturiano/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por el prerrománico asturiano</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/oviedo/entrada-museo-fernando-alonso/?aid=110968" target="_blank" rel="noopener sponsored">Entrada al Museo Fernando Alonso</a></strong>: más en el post del <a href="/blog/museo-fernando-alonso.html">Museo Fernando Alonso</a></li>
 <li><strong><a href="https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por Oviedo</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/oviedo/visita-guiada-catedral-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la catedral de Oviedo</a></strong></li>
 </ul>
 <div class="guide__head"><span class="eyebrow">Excursiones</span><h2>Desde Oviedo</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/oviedo/excursion-covadonga/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Covadonga desde Oviedo</a></strong>: más en el post de <a href="/blog/covadonga-que-ver.html">Covadonga</a></li>
+<li><strong><a href="https://www.civitatis.com/es/oviedo/picos-europa-cueva-queso-cabrales/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Picos de Europa y una cueva de queso Cabrales</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/oviedo/excursion-parque-natural-somiedo/?aid=110968" target="_blank" rel="noopener sponsored">Excursión al Parque Natural de Somiedo</a></strong>: más en <a href="/blog/somiedo-que-ver.html">Somiedo</a></li>
 <li><strong><a href="https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Llanes, Ribadesella y Tazones + Mirador del Fito</a></strong>: más en el post de <a href="/blog/llanes-que-ver.html">Llanes</a></li>
 <li><strong><a href="https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Avilés, Cudillero y Luarca</a></strong>: más en <a href="/blog/cudillero-que-ver.html">Cudillero</a> y <a href="/blog/luarca-que-ver.html">Luarca</a></li>
 <li><strong><a href="https://www.civitatis.com/es/oviedo/excursion-playa-catedrales-tapia-ribadeo/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a la playa de Las Catedrales, Tapia y Ribadeo</a></strong>: más en el post de <a href="/blog/ribadeo-que-ver.html">Ribadeo</a></li>

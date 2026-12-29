@@ -45,6 +45,9 @@ Granada gira alrededor de la Alhambra, pero tiene más planes buenos. Esto es lo
 <div class="guide__head"><span class="eyebrow">Alhambra</span><h2>Visita con guía y entradas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/granada/tour-alhambra-palacios-nazaries/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Alhambra y los Palacios Nazaríes con entradas</a></strong>: con guía y entrada incluida; más datos en el <a href="/blog/alhambra-entradas-que-ver.html">post de la Alhambra</a></li>
+<li><strong><a href="https://www.civitatis.com/es/granada/entrada-alhambra-audioguia/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a la Alhambra con audioguía</a></strong>: si prefieres ir a tu ritmo</li>
+<li><strong><a href="https://www.civitatis.com/es/granada/tour-nocturno-alhambra-palacios-nazaries/?aid=110968" target="_blank" rel="noopener sponsored">Tour nocturno por la Alhambra y los Palacios Nazaríes</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/granada/visita-catedral-capilla-real/?aid=110968" target="_blank" rel="noopener sponsored">Visita a la catedral y la Capilla Real</a></strong>: más en <a href="/blog/catedral-de-granada.html">la catedral</a> y <a href="/blog/capilla-real-de-granada.html">la Capilla Real</a></li>
 </ul>
 <div class="guide__head"><span class="eyebrow">A pie</span><h2>Albaicín y leyendas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
@@ -55,8 +58,15 @@ Granada gira alrededor de la Alhambra, pero tiene más planes buenos. Esto es lo
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/granada/senderismo-cahorros-monachil/?aid=110968" target="_blank" rel="noopener sponsored">Senderismo por los Cahorros de Monachil</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/granada/excursion-sierra-nevada/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Sierra Nevada en 4x4</a></strong>: mira también el post de <a href="/blog/sierra-nevada-esqui.html">Sierra Nevada y su esquí</a></li>
+<li><strong><a href="https://www.civitatis.com/es/granada/excursion-alpujarra/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a la Alpujarra</a></strong>: los pueblos blancos de la sierra. Más en <a href="/blog/alpujarra-granada.html">la Alpujarra</a></li>
 </ul>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/granada-que-ver/catedral.webp" alt="Catedral de Granada" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Catedral de Granada</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/granada-que-ver/darro.webp" alt="Carrera del Darro" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Carrera del Darro</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/granada-que-ver/san-nicolas.webp" alt="Mirador de San Nicolás" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Mirador de San Nicolás</figcaption></figure></div>
+<div class="guide__head"><span class="eyebrow">Por la noche</span><h2>Flamenco en Granada</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong><a href="https://www.civitatis.com/es/granada/espectaculo-flamenco-casa-ana/?aid=110968" target="_blank" rel="noopener sponsored">Espectáculo flamenco en Casa Ana</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/granada/show-flamenco-amayas/?aid=110968" target="_blank" rel="noopener sponsored">Show flamenco en Los Amayas</a></strong></li>
+</ul>
+
 <div class="guide__head"><span class="eyebrow">Organízate</span><h2>Cómo repartir el día</h2></div>
 <p><strong>Mañana o tarde, según la hora de tu entrada a la Alhambra.</strong> Cuenta con tres o cuatro horas entre palacios nazaríes, Generalife y Alcazaba. Las entradas llevan hora fija para los palacios, así que no llegues justo.</p>
 <p><strong>El otro tramo del día, Albaicín y Sacromonte.</strong> Sube por la Carrera del Darro, pierde el tiempo entre callejones y termina en el mirador de San Nicolás para ver la Alhambra al atardecer.</p>

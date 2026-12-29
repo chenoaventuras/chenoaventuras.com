@@ -49,13 +49,18 @@ Zaragoza se ve a pie en un día. Esto es lo que yo reservaría. Para el itinerar
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-basilica-pilar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Basílica del Pilar</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-palacio-aljaferia/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por el palacio de la Aljafería</a></strong>: más en el post de la <a href="/blog/palacio-de-la-aljaferia-zaragoza.html">Aljafería</a></li>
+<li><strong><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-catedral-salvador/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Seo</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/zaragoza/tour-zaragoza-romana/?aid=110968" target="_blank" rel="noopener sponsored">Tour por la Zaragoza romana</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-cartuja-aula-dei/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Cartuja de Aula Dei</a></strong>: con pinturas de Goya</li>
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/free-tour-zaragoza/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Zaragoza</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/free-tour-misterios-leyendas-zaragoza/?aid=110968" target="_blank" rel="noopener sponsored">Free tour de los misterios y leyendas de Zaragoza</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/tour-tapas-zaragoza/?aid=110968" target="_blank" rel="noopener sponsored">Tour de tapas por Zaragoza</a></strong></li>
 </ul>
-<div class="guide__head"><span class="eyebrow">Naturaleza</span><h2>Excursión</h2></div>
+<div class="guide__head"><span class="eyebrow">Naturaleza</span><h2>Excursiones desde Zaragoza</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/excursion-ordesa-monte-perdido/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Ordesa y Monte Perdido desde Zaragoza</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/zaragoza/excursion-jaca-canfranc-sallent-gallego/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Jaca, Canfranc y Sallent de Gállego</a></strong>: más en <a href="/blog/jaca-que-ver.html">Jaca</a></li>
 </ul>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/zaragoza-que-ver/ebro.webp" alt="El Ebro a su paso por Zaragoza" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">El Ebro a su paso por Zaragoza</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/zaragoza-que-ver/aljaferia-arcos.webp" alt="Arcos de la Aljafería" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Arcos de la Aljafería</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/zaragoza-que-ver/portada.webp" alt="Zaragoza" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Zaragoza</figcaption></figure></div>
 <div class="guide__head"><span class="eyebrow">Organízate</span><h2>Cómo repartir el día</h2></div>

@@ -47,6 +47,9 @@ Toledo se ve en un día, pero con guía se entiende mucho mejor. Esto es lo que 
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/toledo/visita-guiada-catedral-toledo/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Catedral de Toledo</a></strong>: más en el post de la <a href="/blog/catedral-de-toledo.html">Catedral de Toledo</a></li>
 <li><strong><a href="https://www.civitatis.com/es/toledo/tour-toledo-tres-culturas-monumentos/?aid=110968" target="_blank" rel="noopener sponsored">Tour de las 3 culturas + Catedral de Toledo</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/toledo/visita-alcazar-toledo-museo-ejercito/?aid=110968" target="_blank" rel="noopener sponsored">Visita al Alcázar y al Museo del Ejército</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/toledo/tour-juderia-toledo/?aid=110968" target="_blank" rel="noopener sponsored">Tour por la Judería de Toledo</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/toledo/tour-termas-romanas-toledo/?aid=110968" target="_blank" rel="noopener sponsored">Tour por las termas romanas</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/toledo/free-tour-toledo/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Toledo</a></strong></li>
 </ul>
 <div class="guide__head"><span class="eyebrow">Misterio</span><h2>Leyendas y subterráneos</h2></div>
@@ -58,8 +61,15 @@ Toledo se ve en un día, pero con guía se entiende mucho mejor. Esto es lo que 
 <div class="guide__head"><span class="eyebrow">Espectáculo</span><h2>Puy du Fou</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/toledo/entrada-puy-fou-sueno-toledo/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a Puy du Fou España + El Sueño de Toledo</a></strong>: más en el post de <a href="/blog/puy-du-fou-toledo.html">Puy du Fou</a></li>
+<li><strong><a href="https://www.civitatis.com/es/toledo/entrada-puy-du-fou/?aid=110968" target="_blank" rel="noopener sponsored">Entrada de día a Puy du Fou España</a></strong>: en temporada; más en el post de <a href="/blog/puy-du-fou-toledo.html">Puy du Fou</a></li>
 </ul>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/toledo/tajo.webp" alt="El Tajo rodeando Toledo" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">El Tajo rodeando Toledo</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/toledo/noche.webp" alt="Toledo de noche" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Toledo de noche</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/toledo/jesuitas.webp" alt="Iglesia de los Jesuitas" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Iglesia de los Jesuitas</figcaption></figure></div>
+<div class="guide__head"><span class="eyebrow">Con adrenalina</span><h2>La tirolina sobre el Tajo</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong><a href="https://www.civitatis.com/es/toledo/tirolina-toledo/?aid=110968" target="_blank" rel="noopener sponsored">Tirolina de Toledo</a></strong>: cruzas el río junto al puente de San Martín</li>
+<li><strong><a href="https://www.civitatis.com/es/toledo/autobus-turistico-toledo/?aid=110968" target="_blank" rel="noopener sponsored">Autobús turístico de Toledo</a></strong>: para llegar al Mirador del Valle sin cuestas</li>
+</ul>
+
 <div class="guide__head"><span class="eyebrow">Organízate</span><h2>Cómo repartir el día</h2></div>
 <p><strong>Por la mañana, lo grande.</strong> La Catedral y el barrio judío, con la sinagoga de Santa María la Blanca. Con guía, el recorrido por las tres culturas tiene más sentido.</p>
 <p><strong>A mediodía, comer sin prisa.</strong> Toledo tiene buenos restaurantes de cocina manchega y, por supuesto, mazapán para llevarte a casa.</p>

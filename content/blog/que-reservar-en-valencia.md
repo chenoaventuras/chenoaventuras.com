@@ -51,6 +51,9 @@ Valencia combina ciudad, parques y naturaleza. Esto es lo que yo reservaría. Pa
 <li><strong><a href="https://www.civitatis.com/es/valencia/entrada-ciudad-artes-ciencias/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a la Ciudad de las Artes y las Ciencias</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/valencia/visita-guiada-ciudad-artes/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Ciudad de las Artes con entradas</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/valencia/entrada-bioparc-valencia/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a Bioparc Valencia</a></strong>: más en el post del <a href="/blog/bioparc-valencia.html">Bioparc</a></li>
+<li><strong><a href="https://www.civitatis.com/es/valencia/entrada-iglesia-san-nicolas/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a la iglesia de San Nicolás</a></strong>: la llaman la «Capilla Sixtina» valenciana, por sus frescos</li>
+<li><strong><a href="https://www.civitatis.com/es/valencia/entrada-centro-arte-hortensia-herrero/?aid=110968" target="_blank" rel="noopener sponsored">Entrada al Centro de Arte Hortensia Herrero</a></strong>: arte contemporáneo en un palacio restaurado</li>
+<li><strong><a href="https://www.civitatis.com/es/valencia/tour-estadio-mestalla/?aid=110968" target="_blank" rel="noopener sponsored">Tour por el estadio de Mestalla</a></strong>: si vas con futboleros</li>
 </ul>
 <div class="guide__head"><span class="eyebrow">Naturaleza</span><h2>La Albufera</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
@@ -60,12 +63,24 @@ Valencia combina ciudad, parques y naturaleza. Esto es lo que yo reservaría. Pa
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/valencia/free-tour-valencia/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Valencia</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/valencia/tour-misterios-leyendas-valencia/?aid=110968" target="_blank" rel="noopener sponsored">Tour de misterios y leyendas de Valencia</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/valencia/tour-borgia-valencia-visita-catedral/?aid=110968" target="_blank" rel="noopener sponsored">Tour de los Borgia con visita a la catedral</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/valencia/autobus-turistico-valencia/?aid=110968" target="_blank" rel="noopener sponsored">Autobús turístico de Valencia</a></strong>: útil para unir el centro, la Ciudad de las Artes y la playa</li>
 </ul>
-<div class="guide__head"><span class="eyebrow">Fuera de la ciudad</span><h2>Excursión</h2></div>
+<div class="guide__head"><span class="eyebrow">Fuera de la ciudad</span><h2>Excursiones desde Valencia</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/valencia/excursion-bocairente/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Bocairent desde Valencia</a></strong>: más en el post de <a href="/blog/bocairent-que-ver.html">Bocairent</a></li>
+<li><strong><a href="https://www.civitatis.com/es/valencia/excursion-morella-peniscola/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Morella y Peñíscola</a></strong>: dos pueblos amurallados en un día. Más en <a href="/blog/morella-que-ver.html">Morella</a> y <a href="/blog/peniscola-que-ver.html">Peñíscola</a></li>
+<li><strong><a href="https://www.civitatis.com/es/valencia/excursion-cuevas-san-jose/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a las Cuevas de San José</a></strong>: un río subterráneo que se recorre en barca</li>
+<li><strong><a href="https://www.civitatis.com/es/valencia/excursion-altea-guadalest-fuentes-algar/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Altea, Guadalest y las Fuentes del Algar</a></strong>: más en <a href="/blog/guadalest-que-ver.html">Guadalest</a></li>
+<li><strong><a href="https://www.civitatis.com/es/valencia/excursion-altea-villajoyosa/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Altea y Villajoyosa</a></strong>: más en <a href="/blog/altea-que-ver-costa-blanca.html">Altea</a></li>
 </ul>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/albufera.webp" alt="La Albufera" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">La Albufera</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/hemisferic.webp" alt="L'Hemisfèric" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">L'Hemisfèric</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/valencia-que-ver/serranos.webp" alt="Torres de Serranos" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Torres de Serranos</figcaption></figure></div>
+<div class="guide__head"><span class="eyebrow">Para el recuerdo</span><h2>Paella y flamenco</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong><a href="https://www.civitatis.com/es/valencia/taller-paella-valenciana/?aid=110968" target="_blank" rel="noopener sponsored">Taller de paella valenciana</a></strong>: la cocinas tú y luego te la comes</li>
+<li><strong><a href="https://www.civitatis.com/es/valencia/espectaculo-flamenco-tablao-palosanto/?aid=110968" target="_blank" rel="noopener sponsored">Espectáculo flamenco en el tablao Palosanto</a></strong></li>
+</ul>
+
 <div class="guide__head"><span class="eyebrow">Organízate</span><h2>Cómo repartir el día</h2></div>
 <p><strong>Mañana: centro histórico.</strong> Lonja, <a href="/blog/mercado-central-valencia.html">Mercado Central</a>, la plaza de la Virgen y el Miguelete. Se recorre bien a pie y se combina con un tour para entender la historia de la ciudad.</p>
 <p><strong>Mediodía: paella.</strong> Mejor en la Albufera o en una casa de arroces de confianza que en cualquier local turístico.</p>

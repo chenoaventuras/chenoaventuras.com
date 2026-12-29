@@ -67,10 +67,19 @@ Madrid tiene mucho que ver y no todo hace falta reservarlo. Esto es lo que yo co
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/madrid/excursion-toledo-segovia/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Toledo y Segovia</a></strong>: dos ciudades en un día; mira mi post de <a href="/blog/toledo-que-ver.html">Toledo</a></li>
 <li><strong><a href="https://www.civitatis.com/es/madrid/excursion-segovia/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Segovia desde Madrid</a></strong></li>
+<li><strong><a href="https://www.civitatis.com/es/madrid/excursion-avila-segovia/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Ávila y Segovia</a></strong>: dos ciudades Patrimonio de la Humanidad en un día. Más en <a href="/blog/avila-que-ver.html">Ávila</a></li>
+<li><strong><a href="https://www.civitatis.com/es/madrid/excursion-toledo-dia-completo/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Toledo de día completo</a></strong>: más en <a href="/blog/toledo-que-ver.html">Toledo</a></li>
+<li><strong><a href="https://www.civitatis.com/es/madrid/excursion-monasterio-escorial-valle-caidos/?aid=110968" target="_blank" rel="noopener sponsored">Excursión al monasterio de El Escorial</a></strong>: más en <a href="/blog/monasterio-de-el-escorial.html">El Escorial</a></li>
 
 <li><strong><a href="https://www.civitatis.com/es/madrid/excursion-campos-lavanda-brihuega/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a los campos de lavanda de Brihuega</a></strong>: solo en temporada de lavanda; mira el post de <a href="/blog/brihuega-lavanda.html">Brihuega</a></li>
 </ul>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/madrid-que-ver/retiro.webp" alt="Parque del Retiro" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Parque del Retiro</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/madrid-que-ver/debod.webp" alt="Templo de Debod" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Templo de Debod</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/madrid-que-ver/almudena.webp" alt="Catedral de la Almudena" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Catedral de la Almudena</figcaption></figure></div>
+<div class="guide__head"><span class="eyebrow">Fútbol y flamenco</span><h2>Otros planes con reserva</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;">
+<li><strong><a href="https://www.civitatis.com/es/madrid/tour-estadio-santiago-bernabeu/?aid=110968" target="_blank" rel="noopener sponsored">Tour por el estadio Santiago Bernabéu</a></strong>: los días de partido cambia o se suspende</li>
+<li><strong><a href="https://www.civitatis.com/es/madrid/espectaculo-flamenco-torres-bermejas/?aid=110968" target="_blank" rel="noopener sponsored">Espectáculo flamenco en Torres Bermejas</a></strong></li>
+</ul>
+
 <div class="guide__head"><span class="eyebrow">Organízate</span><h2>Cómo repartir tu visita</h2></div>
 <p><strong>Mañana: Madrid de los Austrias.</strong> Plaza Mayor, Puerta del Sol, Palacio Real y Catedral de la Almudena. Con la entrada reservada, evitas las colas más largas.</p>
 <p><strong>Mediodía: tapas y paseo.</strong> La Latina y el Rastro (los domingos) para comer algo sin prisas.</p>
