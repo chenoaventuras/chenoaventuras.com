@@ -38,8 +38,6 @@ actividades:
     u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
   - t: "Excursión a la playa de las Catedrales, Tapia y Ribadeo desde Oviedo"
     u: "https://www.civitatis.com/es/oviedo/excursion-playa-catedrales-tapia-ribadeo/"
-  - t: "Visita guiada a la playa de las Catedrales"
-    u: "https://www.civitatis.com/es/ribadeo/playa-catedrales/"
   - t: "Paseo en lancha por la playa de las Catedrales"
     u: "https://www.civitatis.com/es/foz/paseo-lancha-playa-catedrales-rinlo/"
 comer:

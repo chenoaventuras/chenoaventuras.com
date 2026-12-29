@@ -34,8 +34,6 @@ actividades:
     u: "https://www.civitatis.com/es/tarragona/visita-guiada-tarragona-romana/"
   - t: "Visita a la catedral de Tarragona"
     u: "https://www.civitatis.com/es/tarragona/visita-catedral-tarragona/"
-  - t: "Entrada al anfiteatro romano"
-    u: "https://www.civitatis.com/es/tarragona/anfiteatro-romano/"
 faqTitulo: "Dudas sobre las Fiestas de Santa Tecla"
 faq:
   - q: "¿Cuándo son las Fiestas de Santa Tecla 2027?"

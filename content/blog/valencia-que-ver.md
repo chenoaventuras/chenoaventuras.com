@@ -44,6 +44,8 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/entrada-ciudad-artes-ciencias/"
   - t: "Excursión a la Albufera"
     u: "https://www.civitatis.com/es/valencia/excursion-albufera/"
+  - t: "🥘 Taller de paella valenciana"
+    u: "https://www.civitatis.com/es/valencia/taller-paella-valenciana/"
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
 ---

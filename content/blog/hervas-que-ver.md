@@ -34,6 +34,8 @@ actividades:
     u: "https://www.civitatis.com/es/caceres/excursion-valle-jerte/"
   - t: "Free tour por Hervás"
     u: "https://www.civitatis.com/es/hervas/free-tour-hervas/"
+  - t: "🚶 Free tour por Plasencia"
+    u: "https://www.civitatis.com/es/plasencia/free-tour-plasencia/"
 comer:
   - n: "Restaurante Más Que Parrilla"
     r: 4.9

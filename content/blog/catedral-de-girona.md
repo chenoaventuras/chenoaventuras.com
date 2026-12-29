@@ -25,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/gerona/tour-gerona-completo/"
   - t: "🗺️ Free tour por Girona"
     u: "https://www.civitatis.com/es/gerona/free-tour-gerona/"
+  - t: "🌋 Excursión a la Garrotxa desde Girona"
+    u: "https://www.civitatis.com/es/gerona/excursion-garrocha/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta la catedral de Girona?"

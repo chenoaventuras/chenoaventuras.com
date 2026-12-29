@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/huelva/free-tour-huelva/"
   - t: "⛵ Paseo en barco al Muelle de las Carabelas"
     u: "https://www.civitatis.com/es/huelva/paseo-barco-muelle-carabelas/"
+  - t: "🦌 Visita guiada a Doñana"
+    u: "https://www.civitatis.com/es/almonte/visita-guiada-donana/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Merece la pena Huelva capital?"

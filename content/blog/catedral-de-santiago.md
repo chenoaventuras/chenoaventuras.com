@@ -17,8 +17,6 @@ actividadesTitulo: 'Visitas guiadas a la Catedral y Santiago'
 actividades:
   - t: "Visita guiada por la Catedral de Santiago de Compostela"
     u: "https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-museo-catedral-santiago/"
-  - t: "Audioguía de la Catedral de Santiago"
-    u: "https://www.civitatis.com/es/santiago-de-compostela/audioguia-catedral-santiago/"
   - t: "Free tour por el centro histórico de Santiago"
     u: "https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-santiago-compostela/"
   - t: "Excursión a Finisterre, Muxía y Costa da Morte desde Santiago"
@@ -79,7 +77,7 @@ Te cuento el horario, qué se paga, el botafumeiro y los cambios por obras de es
 <div class="guide__tip"><h3>🚫 Durante las misas</h3><p>No se hace visita turística ni se accede al Pórtico.</p></div>
 </div>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Reserva el Pórtico y las cubiertas</b> con antelación: van por grupos con hora.</li><li><b>Deja la mochila</b> en el alojamiento o en una consigna.</li><li><b>Visita guiada</b> si quieres entender todo: la <a href="https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-museo-catedral-santiago/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por la catedral</a> o la <a href="https://www.civitatis.com/es/santiago-de-compostela/audioguia-catedral-santiago/?aid=110968" target="_blank" rel="noopener sponsored">audioguía</a>.</li><li><b>Combínala con</b> <a href="/blog/santiago-de-compostela-que-ver.html">qué ver en Santiago</a> y una excursión al <a href="/blog/cabo-fisterra.html">Cabo de Fisterra</a>.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Reserva el Pórtico y las cubiertas</b> con antelación: van por grupos con hora.</li><li><b>Deja la mochila</b> en el alojamiento o en una consigna.</li><li><b>Visita guiada</b> si quieres entender todo: la <a href="https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-museo-catedral-santiago/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por la catedral</a>.</li><li><b>Combínala con</b> <a href="/blog/santiago-de-compostela-que-ver.html">qué ver en Santiago</a> y una excursión al <a href="/blog/cabo-fisterra.html">Cabo de Fisterra</a>.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a>.</p>
 

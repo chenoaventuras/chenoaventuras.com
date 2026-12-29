@@ -35,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-mezquita-juderia/"
   - t: "Visita guiada por Medina Azahara"
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-medina-azahara/"
+  - t: "🌺 Visita guiada por los patios de Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/visita-guiada-patios-cordoba/"
 faqTitulo: "Dudas sobre la Semana Santa de Córdoba"
 faq:
   - q: "¿Cuándo es la Semana Santa de Córdoba 2027?"

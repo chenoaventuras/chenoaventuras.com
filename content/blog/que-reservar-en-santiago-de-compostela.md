@@ -48,7 +48,6 @@ Santiago se recorre a pie en un día, pero la Costa da Morte pide transporte. Es
 <div class="guide__head"><span class="eyebrow">Catedral y ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-museo-catedral-santiago/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Catedral de Santiago</a></strong></li>
-<li><strong><a href="https://www.civitatis.com/es/santiago-de-compostela/audioguia-catedral-santiago/?aid=110968" target="_blank" rel="noopener sponsored">Audioguía de la Catedral de Santiago</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-santiago-compostela/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Santiago de Compostela</a></strong></li>
 </ul>
 <div class="guide__head"><span class="eyebrow">Costa da Morte</span><h2>Excursiones</h2></div>

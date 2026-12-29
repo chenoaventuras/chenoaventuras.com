@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/visita-guiada-catedral-sevilla/"
   - t: "Free tour por Triana"
     u: "https://www.civitatis.com/es/sevilla/free-tour-triana/"
+  - t: "🦌 Excursión a Doñana desde Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/excursion-donana/"
 faqTitulo: "Dudas sobre el Real Alcázar de Sevilla"
 updated: 2026-11-23
 faq:

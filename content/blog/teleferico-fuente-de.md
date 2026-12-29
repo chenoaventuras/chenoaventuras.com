@@ -36,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
   - t: "Entrada para el Teleférico de Fuente Dé"
     u: "https://www.civitatis.com/es/fuente-de/entrada-teleferico-fuente-de/"
+  - t: "♨️ Entrada al balneario de La Hermida"
+    u: "https://www.civitatis.com/es/la-hermida/entrada-balneario-la-hermida/"
 comer:
   - n: "Restaurante del Hostal Remoña"
     r: 4.8

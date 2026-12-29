@@ -31,8 +31,6 @@ actividades:
     u: "https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-santiago-compostela/"
   - t: "Visita guiada por la Catedral de Santiago"
     u: "https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-museo-catedral-santiago/"
-  - t: "Audioguía de la catedral de Santiago"
-    u: "https://www.civitatis.com/es/santiago-de-compostela/audioguia-catedral-santiago/"
   - t: "Excursión a Finisterre, Muxía y Costa da Morte"
     u: "https://www.civitatis.com/es/santiago-de-compostela/excursion-finisterre-costa-morte/"
 faqTitulo: "Dudas sobre el Año Santo 2027"

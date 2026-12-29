@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/arriondas/barranquismo-arriondas/"
   - t: "Covadonga, Cangas de Onís y Lastres desde Oviedo"
     u: "https://www.civitatis.com/es/oviedo/excursion-covadonga/"
+  - t: "🛶 Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
 faqTitulo: "Dudas sobre Cangas de Onís"
 updated: 2026-12-28
 faq:

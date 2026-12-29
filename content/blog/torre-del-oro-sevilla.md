@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/visita-guiada-archivo-indias/"
   - t: "💃 Free tour por Triana"
     u: "https://www.civitatis.com/es/sevilla/free-tour-triana/"
+  - t: "🦌 Excursión a Doñana desde Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/excursion-donana/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta entrar en la Torre del Oro?"

@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/jandia/tour-4x4-peninsula-jandia/"
   - t: "Avistamiento de cetáceos en Morro Jable"
     u: "https://www.civitatis.com/es/morro-jable/avistamiento-cetaceos-morro-jable/"
+  - t: "🦒 Entrada a Oasis Wildlife Fuerteventura"
+    u: "https://www.civitatis.com/es/la-lajita/entrada-oasis-park/"
 faqTitulo: 'Dudas sobre la playa de Sotavento'
 faq:
   - q: "¿Cuándo se forma la laguna de Sotavento?"

@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/paseo-barco-sevilla-guia/"
   - t: "Excursión a Itálica desde Sevilla"
     u: "https://www.civitatis.com/es/sevilla/excursion-italica/"
+  - t: "🦌 Excursión a Doñana desde Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/excursion-donana/"
 actividadesTitulo: 'Actividades en Sevilla'
 faqTitulo: "Dudas sobre Sevilla"
 faq:

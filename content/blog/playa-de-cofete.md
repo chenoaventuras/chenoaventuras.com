@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/morro-jable/velero-avistamiento-cetaceos-morro-jable/"
   - t: "Tour en 4x4 por la península de Jandía desde el sur de Fuerteventura"
     u: "https://www.civitatis.com/es/jandia/tour-4x4-peninsula-jandia/"
+  - t: "🦒 Entrada a Oasis Wildlife Fuerteventura"
+    u: "https://www.civitatis.com/es/la-lajita/entrada-oasis-park/"
 faqTitulo: "Dudas sobre Cofete"
 faq:
   - q: "¿Cómo llegar a la playa de Cofete?"

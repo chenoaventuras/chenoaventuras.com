@@ -49,7 +49,6 @@ Zaragoza se ve a pie en un día. Esto es lo que yo reservaría. Para el itinerar
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-basilica-pilar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Basílica del Pilar</a></strong></li>
-<li><strong><a href="https://www.civitatis.com/es/zaragoza/catedral-basilica-pilar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Basílica del Pilar (otra opción)</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/free-tour-zaragoza/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Zaragoza</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/free-tour-misterios-leyendas-zaragoza/?aid=110968" target="_blank" rel="noopener sponsored">Free tour de los misterios y leyendas de Zaragoza</a></strong></li>
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/tour-tapas-zaragoza/?aid=110968" target="_blank" rel="noopener sponsored">Tour de tapas por Zaragoza</a></strong></li>

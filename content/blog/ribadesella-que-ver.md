@@ -43,6 +43,8 @@ actividades:
     u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
   - t: "Free tour por Lastres"
     u: "https://www.civitatis.com/es/lastres/free-tour-lastres/"
+  - t: "🛶 Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
 ---
 La villa del **Descenso Internacional del Sella**, una playa urbana enorme, un paseo con ilustraciones de Mingote y una de las cuevas de arte rupestre más importantes del mundo: **Tito Bustillo**. **Ribadesella** reúne mar, historia y naturaleza en un solo día.
 

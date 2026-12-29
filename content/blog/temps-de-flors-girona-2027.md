@@ -35,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/gerona/free-tour-murallas-gerona/"
   - t: "🕍 Tour por el barrio judío"
     u: "https://www.civitatis.com/es/gerona/tour-barrio-judio/"
+  - t: "🌋 Excursión a la Garrotxa desde Girona"
+    u: "https://www.civitatis.com/es/gerona/excursion-garrocha/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuándo es Temps de Flors 2027?"

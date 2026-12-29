@@ -33,6 +33,8 @@ actividades:
     u: "https://www.getyourguide.es/sevilla-l48/ticket-de-acceso-a-la-catedral-y-la-giralda-con-audioguia-t1014366/"
   - t: "Entradas a la Catedral de Sevilla y la Giralda"
     u: "https://www.civitatis.com/es/sevilla/entradas-catedral-sevilla/"
+  - t: "🦌 Excursión a Doñana desde Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/excursion-donana/"
 comer:
   - n: "El Sella"
     r: 4.7

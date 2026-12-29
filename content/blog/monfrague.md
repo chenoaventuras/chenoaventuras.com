@@ -36,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/torrejon-el-rubio/tour-historico-monfrague/"
   - t: "Avistamiento de aves en Extremadura"
     u: "https://www.civitatis.com/es/caceres/avistamiento-aves-extremadura/"
+  - t: "🐖 Tour por la dehesa extremeña"
+    u: "https://www.civitatis.com/es/caceres/tour-dehesa-caceres/"
 comer:
   - n: "Al Mofrag Terraza & Restaurante"
     r: 4.5

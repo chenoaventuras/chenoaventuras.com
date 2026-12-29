@@ -33,10 +33,10 @@ actividadesTitulo: 'Actividades en Sepúlveda y alrededores'
 actividades:
   - t: "Free tour por Segovia"
     u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
-  - t: "Visitas guiadas y entradas al Alcázar de Segovia"
-    u: "https://www.civitatis.com/es/segovia/alcazar-segovia/"
-  - t: "Actividades y visitas guiadas por el acueducto de Segovia"
-    u: "https://www.civitatis.com/es/segovia/acueducto-segovia/"
+  - t: "Visita guiada por Segovia con catedral y Alcázar"
+    u: "https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/"
+  - t: "Visita guiada por el acueducto de Segovia"
+    u: "https://www.civitatis.com/es/segovia/visita-guiada-centro-interpretacion-acueducto/"
 guia: /assets/guias/guia-segovia-chenoaventuras.pdf
 guiaTitulo: 'Guía Segovia en PDF'
 updated: 2026-12-15

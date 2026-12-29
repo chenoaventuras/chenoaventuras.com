@@ -49,6 +49,8 @@ actividades:
     u: "https://www.civitatis.com/es/fuente-de/paseo-raquetas-nieve-picos-europa/"
   - t: "Vía ferrata de La Hermida"
     u: "https://www.civitatis.com/es/la-hermida/via-ferrata-hermida/"
+  - t: "♨️ Entrada al balneario de La Hermida"
+    u: "https://www.civitatis.com/es/la-hermida/entrada-balneario-la-hermida/"
 guia: /assets/guias/guia-liebana-chenoaventuras.pdf
 guiaTitulo: 'Guía Picos de Europa en PDF'
 updated: 2026-12-29

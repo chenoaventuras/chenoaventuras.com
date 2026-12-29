@@ -40,10 +40,10 @@ actividades:
     u: "https://www.getyourguide.es/barcelona-l45/barcelona-gracia-local-walk-bunkers-golden-hour-views-t1484309/"
   - t: "Free tour por Barcelona"
     u: "https://www.civitatis.com/es/barcelona/free-tour-barcelona/"
-  - t: "Parque Güell: entradas y visitas guiadas"
-    u: "https://www.civitatis.com/es/barcelona/parque-guell/"
-  - t: "Entradas a la Sagrada Familia"
-    u: "https://www.civitatis.com/es/barcelona/sagrada-familia/"
+  - t: "Visita guiada por el Park Güell"
+    u: "https://www.civitatis.com/es/barcelona/visita-guiada-parque-guell/"
+  - t: "Visita guiada por la Sagrada Familia"
+    u: "https://www.civitatis.com/es/barcelona/visita-guiada-sagrada-familia/"
 comer:
   - n: "Restaurante Saó BCN"
     r: 4.7

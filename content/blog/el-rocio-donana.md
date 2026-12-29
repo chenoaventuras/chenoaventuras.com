@@ -43,6 +43,8 @@ actividades:
     u: "https://www.civitatis.com/es/rocio/tour-4x4-donana/"
   - t: "Free tour por El Rocío"
     u: "https://www.civitatis.com/es/rocio/free-tour-rocio/"
+  - t: "🦌 Excursión a Doñana desde Sevilla"
+    u: "https://www.civitatis.com/es/sevilla/excursion-donana/"
 guia: /assets/guias/guia-huelva-chenoaventuras.pdf
 guiaTitulo: 'Guía Huelva en PDF'
 ---

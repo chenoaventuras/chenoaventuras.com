@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/entrada-ciudad-artes-ciencias/"
   - t: "Visita guiada por la Ciudad de las Artes con entradas"
     u: "https://www.civitatis.com/es/valencia/visita-guiada-ciudad-artes/"
+  - t: "🥘 Taller de paella valenciana"
+    u: "https://www.civitatis.com/es/valencia/taller-paella-valenciana/"
 faqTitulo: "Dudas sobre el Oceanogràfic"
 faq:
   - q: "¿Cuánto cuesta la entrada al Oceanogràfic?"

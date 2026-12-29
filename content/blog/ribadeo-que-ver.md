@@ -16,8 +16,6 @@ wide: true
 actividades:
   - t: "Excursión a la playa de Las Catedrales desde Lugo"
     u: "https://www.civitatis.com/es/lugo/excursion-playa-catedrales/"
-  - t: "Excursiones a la playa de Las Catedrales"
-    u: "https://www.civitatis.com/es/ribadeo/playa-catedrales/"
   - t: "Excursión a la playa de Las Catedrales, Tapia y Ribadeo"
     u: "https://www.civitatis.com/es/oviedo/excursion-playa-catedrales-tapia-ribadeo/"
   - t: "Paseo en lancha por la playa de las Catedrales"

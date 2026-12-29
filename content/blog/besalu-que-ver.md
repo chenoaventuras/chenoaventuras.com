@@ -34,6 +34,8 @@ actividades:
     u: "https://www.civitatis.com/es/besalu/free-tour-besalu/"
   - t: "Tour por el barrio judío de Besalú"
     u: "https://www.civitatis.com/es/besalu/tour-barrio-judio-besalu/"
+  - t: "🌋 Excursión a la Garrotxa desde Girona"
+    u: "https://www.civitatis.com/es/gerona/excursion-garrocha/"
 comer:
   - n: "Restaurant Pont Vell"
     r: 4.6

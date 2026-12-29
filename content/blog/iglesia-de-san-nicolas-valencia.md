@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/entrada-centro-arte-hortensia-herrero/"
   - t: "🚶 Free tour por Valencia"
     u: "https://www.civitatis.com/es/valencia/free-tour-valencia/"
+  - t: "🥘 Taller de paella valenciana"
+    u: "https://www.civitatis.com/es/valencia/taller-paella-valenciana/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta entrar en San Nicolás de Valencia?"

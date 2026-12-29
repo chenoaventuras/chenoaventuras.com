@@ -30,6 +30,8 @@ actividades:
     u: "https://www.civitatis.com/es/jerte/tour-4x4-garganta-infiernos/"
   - t: "Tour en 4x4 por el Valle del Jerte + recogida de cerezas"
     u: "https://www.civitatis.com/es/jerte/tour-4x4-jerte-recogida-cerezas/"
+  - t: "🚶 Free tour por Plasencia"
+    u: "https://www.civitatis.com/es/plasencia/free-tour-plasencia/"
 comer:
   - n: "El Siglo – Restaurante"
     r: 4.5

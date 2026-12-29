@@ -38,8 +38,8 @@ actividades:
     u: "https://www.civitatis.com/es/segovia/entrada-catedral-palacio-episcopal/"
   - t: "Free tour por Segovia"
     u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
-  - t: "Entradas al Alcázar de Segovia"
-    u: "https://www.civitatis.com/es/segovia/alcazar-segovia/"
+  - t: "Visita guiada por Segovia con catedral y Alcázar"
+    u: "https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/"
 comer:
   - n: "Asador El Alcaudón"
     r: 4.7

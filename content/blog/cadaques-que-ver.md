@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/barcelona/tour-dali-cadaques-figueras-portlligat/"
   - t: "Snorkel en las islas Medas"
     u: "https://www.civitatis.com/es/estartit/snorkel-islas-medas/"
+  - t: "⛵ Barco de Roses a Cadaqués"
+    u: "https://www.civitatis.com/es/rosas/excursion-cadaques-barco/"
 faqTitulo: "Dudas sobre Cadaqués"
 faq:
   - q: "¿Qué ver en Cadaqués?"

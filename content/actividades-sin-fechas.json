@@ -1,6 +1,7 @@
 {
-  "comprobado": "2026-12-28",
+  "comprobado": "2026-12-29",
   "sinFechas": [
+    "albarracin/tour-nocturno-albarracin",
     "alcoy/tour-privado-alcoy",
     "almeria/excursion-mini-hollywood",
     "argueso/visita-guiada-poblado-cantabro-argueso",
@@ -8,6 +9,8 @@
     "biescas/via-ferrata-valle-tena",
     "brihuega/tour-campos-lavanda-brihuega-destileria",
     "buitrago-lozoya/free-tour-buitrago-lozoya",
+    "cabo-de-palos/free-tour-cabo-palos",
+    "caceres/avistamiento-aves-extremadura",
     "cambados/visita-bodegas-martin-codax",
     "cambados/visita-bodegas-vionta",
     "cartagena/paseo-barco-bahia-cartagena",
@@ -29,6 +32,7 @@
     "leon/excursion-cueva-valporquero",
     "llanes/tour-kayak-llanes",
     "los-llanos-de-aridane/ruta-volcanes-la-palma",
+    "luarca/visita-guiada-jardin-fonte-baxa",
     "lugo/excursion-ribeira-sacra",
     "mahon/tour-menorca",
     "orense/excursion-ribeira-sacra",
@@ -49,6 +53,7 @@
     "santa-pola/tabarca-barco-vision-submarina",
     "santander/paseo-barco-bahia-santander",
     "soller/barco-sa-calobra",
+    "tabernas/entradas-fort-bravo",
     "tabernas/tour-desierto-tabernas",
     "valladolid/tour-tapas-valladolid",
     "valle-gran-rey/avistamiento-cetaceos-valle-gran-rey",

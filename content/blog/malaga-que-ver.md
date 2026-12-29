@@ -42,6 +42,8 @@ actividades:
     u: "https://www.civitatis.com/es/malaga/tour-malaga-completo/"
   - t: "Excursión al Caminito del Rey desde Málaga"
     u: "https://www.civitatis.com/es/malaga/excursion-caminito-rey/"
+  - t: "🛁 Baño árabe en el Hammam Al Ándalus"
+    u: "https://www.civitatis.com/es/malaga/hammam-al-andalus-malaga/"
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
 ---

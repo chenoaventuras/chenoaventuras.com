@@ -40,6 +40,8 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/free-tour-valencia/"
   - t: "Autobús turístico de Valencia"
     u: "https://www.civitatis.com/es/valencia/autobus-turistico-valencia/"
+  - t: "🥘 Taller de paella valenciana"
+    u: "https://www.civitatis.com/es/valencia/taller-paella-valenciana/"
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
 ---

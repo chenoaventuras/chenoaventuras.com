@@ -22,6 +22,8 @@ actividades:
     u: "https://www.getyourguide.es/costa-brava-l473/vuelo-en-globo-sobre-los-volcanes-de-la-costa-brava-desde-santa-pau-t35210/"
   - t: "Excursión a Cadaqués y Cabo de Creus"
     u: "https://www.civitatis.com/es/gerona/excursion-cadaques-cabo-creus/"
+  - t: "⛵ Barco de Roses a Cadaqués"
+    u: "https://www.civitatis.com/es/rosas/excursion-cadaques-barco/"
 faqTitulo: "Dudas sobre el Cap de Creus"
 faq:
   - q: "¿Cuándo se construyó el faro del Cap de Creus?"

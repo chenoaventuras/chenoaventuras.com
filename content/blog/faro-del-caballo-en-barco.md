@@ -22,7 +22,7 @@ actividades:
   - t: "🚐 Excursión a Santoña y Laredo"
     u: "https://www.civitatis.com/es/santander/excursion-santona-laredo/"
   - t: "🏰 Tour teatralizado por la Santoña napoleónica"
-    u: "https://www.civitatis.com/es/santona/tour-teatralizado-napoleonica/"
+    u: "https://www.civitatis.com/es/santona/tour-teatralizado-santona-napoleonica/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta el barco al Faro del Caballo?"

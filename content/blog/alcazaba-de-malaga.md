@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/malaga/free-tour-alcazaba-teatro-romano/"
   - t: "Tour de Málaga al completo con entradas"
     u: "https://www.civitatis.com/es/malaga/tour-malaga-completo/"
+  - t: "🛁 Baño árabe en el Hammam Al Ándalus"
+    u: "https://www.civitatis.com/es/malaga/hammam-al-andalus-malaga/"
 actividadesTitulo: 'Visitas guiadas a la Alcazaba'
 faqTitulo: "Dudas sobre la Alcazaba de Málaga"
 faq:

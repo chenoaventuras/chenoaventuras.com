@@ -28,6 +28,8 @@ actividades:
     u: "https://www.civitatis.com/es/cangas-onis/excursion-lagos-covadonga/"
   - t: "Excursión a Covadonga y Cangas de Onís en grupo reducido"
     u: "https://www.civitatis.com/es/gijon/excursion-covadonga-grupo-reducido/"
+  - t: "🛶 Descenso del Sella en canoa"
+    u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---

@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/entrada-oceanografic/"
   - t: "Entrada a la Ciudad de las Artes y las Ciencias"
     u: "https://www.civitatis.com/es/valencia/entrada-ciudad-artes-ciencias/"
+  - t: "🛶 Excursión a las Cuevas de San José"
+    u: "https://www.civitatis.com/es/valencia/excursion-cuevas-san-jose/"
 faqTitulo: "Dudas sobre el Bioparc Valencia"
 faq:
   - q: "¿Cuánto cuesta la entrada al Bioparc Valencia?"

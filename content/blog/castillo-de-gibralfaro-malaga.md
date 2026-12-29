@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/malaga/free-tour-malaga/"
   - t: "🎨 Visita guiada al Museo Picasso"
     u: "https://www.civitatis.com/es/malaga/visita-guiada-museo-picasso/"
+  - t: "🛁 Baño árabe en el Hammam Al Ándalus"
+    u: "https://www.civitatis.com/es/malaga/hammam-al-andalus-malaga/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta Gibralfaro?"

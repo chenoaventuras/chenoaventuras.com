@@ -16,13 +16,13 @@ wide: true
 actividadesTitulo: 'Visitas y planes para reservar en San Sebastián'
 actividades:
   - t: "🚶 Visita guiada por San Sebastián"
-    u: "https://www.civitatis.com/es/san-sebastian/visita-guiada/"
+    u: "https://www.civitatis.com/es/san-sebastian/visita-guiada-san-sebastian/"
   - t: "🍢 Tour de pintxos y vinos"
-    u: "https://www.civitatis.com/es/san-sebastian/tour-pintxos-vinos/"
+    u: "https://www.civitatis.com/es/san-sebastian/tour-pintxos-vinos-san-sebastian/"
   - t: "🚲 Tour en bicicleta"
-    u: "https://www.civitatis.com/es/san-sebastian/tour-bicicleta/"
+    u: "https://www.civitatis.com/es/san-sebastian/tour-bicicleta-san-sebastian/"
   - t: "🗺️ Free tour por San Sebastián"
-    u: "https://www.civitatis.com/es/san-sebastian/free-tour/"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta el Aquarium de San Sebastián?"

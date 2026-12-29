@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/caceres/excursion-monfrague-plasencia-yuste/"
   - t: "Excursión al Valle del Jerte"
     u: "https://www.civitatis.com/es/caceres/excursion-valle-jerte/"
+  - t: "🐖 Tour por la dehesa extremeña"
+    u: "https://www.civitatis.com/es/caceres/tour-dehesa-caceres/"
 guia: /assets/guias/guia-caceres-chenoaventuras.pdf
 guiaTitulo: 'Guía Cáceres completa en PDF'
 faqTitulo: "Dudas sobre la guía"

@@ -36,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/peniscola/visita-guiada-peniscola/"
   - t: "Tour por Castellón con degustación de quesos"
     u: "https://www.civitatis.com/es/castellon-de-la-plana/tour-castellon-degustacion-quesos/"
+  - t: "🛶 Excursión a las Cuevas de San José"
+    u: "https://www.civitatis.com/es/valencia/excursion-cuevas-san-jose/"
 faqTitulo: "Dudas sobre la Magdalena de Castellón"
 faq:
   - q: "¿Cuándo son las Fiestas de la Magdalena 2027?"

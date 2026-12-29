@@ -48,6 +48,8 @@ actividades:
     u: "https://www.civitatis.com/es/potes/descenso-canones-potes/"
   - t: "Teleférico de Fuente Dé (comprueba antes si ha reabierto)"
     u: "https://www.civitatis.com/es/fuente-de/entrada-teleferico-fuente-de/"
+  - t: "♨️ Entrada al balneario de La Hermida"
+    u: "https://www.civitatis.com/es/la-hermida/entrada-balneario-la-hermida/"
 guia: /assets/guias/guia-liebana-chenoaventuras.pdf
 guiaTitulo: 'Guía Picos de Europa en PDF'
 ---

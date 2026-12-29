@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/tour-santo-grial-indiana-jones/"
   - t: "🚶 Free tour por Valencia"
     u: "https://www.civitatis.com/es/valencia/free-tour-valencia/"
+  - t: "🥘 Taller de paella valenciana"
+    u: "https://www.civitatis.com/es/valencia/taller-paella-valenciana/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta la catedral de Valencia?"

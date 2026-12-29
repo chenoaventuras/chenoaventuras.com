@@ -34,6 +34,8 @@ actividades:
     u: "https://www.civitatis.com/es/corralejo/excursion-isla-lobos/"
   - t: "Tour 4x4 por la península de Jandía"
     u: "https://www.civitatis.com/es/corralejo/tour-4x4-peninsula-jandia/"
+  - t: "🦒 Entrada a Oasis Wildlife Fuerteventura"
+    u: "https://www.civitatis.com/es/la-lajita/entrada-oasis-park/"
 comer:
   - n: "El Rincón - Restobar Argentino"
     r: 4.7
