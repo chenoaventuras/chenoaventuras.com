@@ -206,7 +206,7 @@ function shell({ title, description, canonical, image, ogType = "website", jsonl
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(recortarDescripcion(description))}" />
   <meta name="twitter:image" content="${esc(img)}" />
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261228a" />${extraHead}
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261229a" />${extraHead}
   <script>document.documentElement.classList.add("js");</script>${jsonld ? `\n  <script type="application/ld+json">\n${jsonld}\n  </script>` : ""}
 </head>
 <body>
@@ -697,6 +697,25 @@ function autoLink(html, self, map) {
     }
     return out + rest;
   });
+}
+
+// Filas de fotos sueltas (rejilla de 3): cada foto lleva a la guía del sitio que
+// enseña. Primero manda el pie (content/fotos-enlaces.json); si no, el post del
+// que sale la imagen. Las fotos del propio post se quedan como están.
+function enlazarFotos(html, self, published, pies) {
+  if (!html.includes("repeat(3,1fr)")) return html;
+  return html.replace(/<div style="display:grid;grid-template-columns:repeat\(3,1fr\)[^>]*>[\s\S]*?<\/div>/g, (fila) =>
+    fila.replace(/<figure[^>]*>[\s\S]*?<\/figure>/g, (fig) => {
+      if (fig.includes("<a ")) return fig;
+      const pie = (fig.match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/)?.[1] || "").replace(/<[^>]+>/g, "").replace(/&#39;/g, "'").trim();
+      const img = fig.match(/\/assets\/img\/blog\/([a-z0-9-]+)\//)?.[1];
+      const slug = [pies[pie], img, img && img + "-que-ver"].find((x) => x && x !== self && published.has(x));
+      if (!slug) return fig;
+      return fig
+        .replace(/(<figure[^>]*>)([\s\S]*)(<\/figure>)/, `$1<a class="foto-guia" href="/blog/${slug}.html">$2</a>$3`)
+        .replace("</figcaption>", `<span class="foto-guia__ver">Ver la guía →</span></figcaption>`);
+    })
+  );
 }
 
 function renderPost(p, tagColorMap, nextPost, related = [], destino = null, nearby = []) {
@@ -1523,8 +1542,11 @@ const tagColorMap = buildTagColorMap(orderedTags);
 rmSync(OUT_DIR, { recursive: true, force: true });
 mkdirSync(OUT_DIR, { recursive: true });
 const linkMap = loadLinkMap(posts);
+const slugsPublicados = new Set(posts.map((p) => p.slug));
+const piesFotos = JSON.parse(readFileSync(join(ROOT, "content", "fotos-enlaces.json"), "utf8"));
 for (let i = 0; i < posts.length; i++) {
   const p = posts[i];
+  p.html = enlazarFotos(p.html, p.slug, slugsPublicados, piesFotos);
   p.html = autoLink(p.html, p.slug, linkMap);
   const nextPost = posts[i + 1] || null;
   const fijos = p.relacionados.length > 0;

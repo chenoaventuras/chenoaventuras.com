@@ -579,6 +579,11 @@ p { margin: 0 0 1em; }
 .article__body a.guide__btn { --btn-bg: var(--gold); --btn-fg: var(--night); color: var(--night); border-color: var(--gold); font-size: 1rem; padding: 1em 2.4em; margin: 10px 0 18px; box-shadow: var(--shadow-md); }
 .article__body a.guide__btn:hover { background: var(--gold-bright); border-color: var(--gold-bright); color: var(--night); }
 .article__body .guide__follow { font-size: .95rem; }
+/* Fotos en fila que llevan a la guía del sitio que enseñan */
+.article__body a.foto-guia { display: block; text-decoration: none; color: inherit; }
+.article__body a.foto-guia img { transition: transform .25s ease, box-shadow .25s ease; }
+.article__body a.foto-guia:hover img, .article__body a.foto-guia:focus-visible img { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(0,0,0,.16); }
+.article__body .foto-guia__ver { display: block; margin-top: .15rem; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 .article__body .guide__note { text-align: center; font-size: .8rem; line-height: 1.6; color: var(--ink-mute); max-width: 70ch; margin: 24px auto 0; }
 
 .guide__story { max-width: 68ch; margin: clamp(40px, 6vw, 64px) auto 0; }
