@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Medina de Rioseco 2027: fechas, gremios y pasos'
 seoTitle: 'Semana Santa de Medina de Rioseco 2027: fechas y pasos'
-seoDescription: 'Semana Santa de Medina de Rioseco 2027: del 21 al 28 de marzo. Interés Turístico Internacional, Desfile de Gremios, Procesión de la Soledad con los Pasos Grandes y tradiciones. Guía.'
+seoDescription: 'Semana Santa de Medina de Rioseco 2027: del 21 al 28 de marzo. Desfile de Gremios, Pasos Grandes y Procesión de la Soledad.'
 date: 2026-12-27T12:00:00.000Z
 lugar: 'Medina de Rioseco'
 provincia: 'Valladolid'

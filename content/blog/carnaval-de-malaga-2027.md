@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval de Málaga 2027: programa, Gran Desfile y Entierro del Boquerón'
 seoTitle: 'Carnaval de Málaga 2027: fechas, programa y horarios'
-seoDescription: 'Programa del Carnaval de Málaga 2027 día a día, con horarios: Gran Desfile (31 de enero), Batalla de las Flores (6 de febrero), Boqueroná gratis y Entierro del Boquerón (7).'
+seoDescription: 'Carnaval de Málaga 2027 día a día: Gran Desfile (31 de enero), Batalla de las Flores (6 de febrero) y Entierro del Boquerón (7). Horarios.'
 date: 2026-12-28T21:10:00.000Z
 lugar: 'Málaga'
 provincia: 'Málaga'

@@ -1,7 +1,7 @@
 ---
 title: 'Museo del Jurásico de Asturias (MUJA): horario, precios y huellas de dinosaurio en la costa'
 seoTitle: 'MUJA: horario, precio y huellas de dinosaurio en Asturias'
-seoDescription: 'Museo del Jurásico de Asturias (MUJA), en Colunga: horario, entrada (7,21 €, gratis los miércoles), qué se ve y dónde están las 9 zonas con huellas de dinosaurio.'
+seoDescription: 'Museo del Jurásico de Asturias (MUJA), en Colunga: horario, entrada 7,21 € (gratis los miércoles) y dónde ver huellas de dinosaurio.'
 date: 2026-12-28T21:30:00.000Z
 lugar: 'Museo del Jurásico de Asturias'
 provincia: 'Asturias'

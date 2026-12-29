@@ -1,7 +1,7 @@
 ---
 title: 'Feria de Albacete 2027: fechas, cabalgata y qué ver en el recinto ferial'
 seoTitle: 'Feria de Albacete 2027: fechas, programa y consejos'
-seoDescription: 'Feria de Albacete 2027: del 7 al 17 de septiembre. Pregón, cabalgata con carrozas, Batalla de Flores y el recinto ferial de Interés Turístico Internacional. Qué ver y consejos.'
+seoDescription: 'Feria de Albacete 2027: del 7 al 17 de septiembre. Pregón, cabalgata con carrozas, Batalla de Flores y el recinto ferial. Consejos.'
 date: 2026-12-28T16:00:00.000Z
 lugar: 'Albacete'
 provincia: 'Albacete'

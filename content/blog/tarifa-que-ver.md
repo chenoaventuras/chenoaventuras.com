@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Tarifa: castillo, playas, isla de las Palomas y ferry a Tánger'
 seoTitle: 'Qué ver en Tarifa: castillo, playas y ferry a Tánger'
-seoDescription: 'Qué ver en Tarifa (Cádiz): el castillo de Guzmán el Bueno y su horario, el casco antiguo, las 8 playas, la isla de las Palomas, kitesurf, ballenas y cómo ir a Tánger en un día.'
+seoDescription: 'Qué ver en Tarifa (Cádiz): el castillo y su horario, el casco antiguo, las 8 playas, kitesurf, ballenas y cómo ir a Tánger en un día.'
 date: 2026-12-28T22:00:00.000Z
 lugar: 'Tarifa'
 provincia: 'Cádiz'

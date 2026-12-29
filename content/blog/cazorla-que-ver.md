@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Cazorla (Jaén): el pueblo blanco bajo el castillo de la Yedra'
 seoTitle: 'Qué ver en Cazorla (Jaén): castillo, ruinas y casco antiguo'
-seoDescription: 'Qué ver en el pueblo de Cazorla (Jaén): el castillo de la Yedra y su museo, las ruinas de Santa María, la plaza de Santa María, sus palacios, el río Cerezuelo y visitas guiadas.'
+seoDescription: 'Qué ver en Cazorla (Jaén): el castillo de la Yedra, las ruinas de Santa María y su plaza, los palacios, el río Cerezuelo y visitas guiadas.'
 date: 2026-11-23T11:00:00.000Z
 updated: 2026-12-28
 lugar: 'Cazorla'

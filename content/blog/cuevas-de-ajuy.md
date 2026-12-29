@@ -1,7 +1,7 @@
 ---
 title: 'Cuevas de Ajuy: las rocas más antiguas de Canarias, en Fuerteventura'
 seoTitle: 'Cuevas de Ajuy (Fuerteventura): cómo llegar, sendero y qué ver'
-seoDescription: 'Cuevas de Ajuy (Fuerteventura): cómo llegar, el sendero desde la playa negra, Caleta Negra, las rocas más antiguas de Canarias, consejos de seguridad y excursiones.'
+seoDescription: 'Cuevas de Ajuy (Fuerteventura): cómo llegar, el sendero desde la playa negra, Caleta Negra, seguridad con el mar y excursiones.'
 date: 2026-11-22T13:00:00.000Z
 lugar: 'Cuevas de Ajuy'
 lat: 28.4045

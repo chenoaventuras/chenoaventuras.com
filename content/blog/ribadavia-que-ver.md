@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Ribadavia: la villa judía del Ribeiro y su castillo de los Sarmiento'
 seoTitle: 'Qué ver en Ribadavia: judería, castillo y vino del Ribeiro'
-seoDescription: 'Qué ver en Ribadavia (Ourense): el barrio judío, el castillo de los condes de los Sarmiento, la Praza Maior, sus iglesias románicas y el vino del Ribeiro. La Festa da Istoria y cómo llegar desde Ourense o Vigo.'
+seoDescription: 'Qué ver en Ribadavia (Ourense): el barrio judío, el castillo, las iglesias románicas y el vino del Ribeiro. Festa da Istoria y cómo llegar.'
 date: 2026-11-18T18:00:00.000Z
 lugar: 'Ribadavia'
 provincia: 'Ourense'

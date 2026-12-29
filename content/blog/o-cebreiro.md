@@ -1,7 +1,7 @@
 ---
 title: 'O Cebreiro: la aldea de las pallozas, el Santo Grial y la nieve del Camino'
 seoTitle: 'O Cebreiro: qué ver, pallozas, nieve y cómo llegar'
-seoDescription: 'Qué ver en O Cebreiro (Lugo), la puerta del Camino de Santiago en Galicia: las pallozas, la iglesia prerrománica de Santa María la Real y su cáliz del Santo Milagro, el queso, el mar de nubes y la nieve en invierno.'
+seoDescription: 'Qué ver en O Cebreiro (Lugo): las pallozas, la iglesia del Santo Milagro, el queso, el mar de nubes y la nieve en la puerta gallega del Camino.'
 date: 2026-11-18T17:00:00.000Z
 lugar: 'O Cebreiro'
 provincia: 'Lugo'

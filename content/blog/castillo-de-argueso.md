@@ -1,7 +1,7 @@
 ---
 title: 'Castillo de Argüeso: la fortaleza medieval de Campoo, en Cantabria'
 seoTitle: 'Castillo de Argüeso (Cantabria): qué ver y planes cerca'
-seoDescription: 'El Castillo de Argüeso, en la Hermandad de Campoo de Suso (Cantabria): una fortaleza medieval sobre un cerro a 979 metros, con el Poblado Cántabro al lado y la estación de Alto Campoo muy cerca. Qué ver, cómo llegar y qué combinar.'
+seoDescription: 'Castillo de Argüeso (Cantabria): una fortaleza medieval a 979 metros, junto al Poblado Cántabro y Alto Campoo. Qué ver y cómo llegar.'
 date: 2026-11-19T11:00:00.000Z
 updated: 2026-12-29
 lugar: 'Argüeso'

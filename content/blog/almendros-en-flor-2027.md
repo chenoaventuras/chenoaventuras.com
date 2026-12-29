@@ -1,7 +1,7 @@
 ---
 title: 'Almendros en flor 2027: dónde verlos y cuándo ir (enero-marzo)'
 seoTitle: 'Almendros en flor 2027: dónde verlos y cuándo ir en España'
-seoDescription: 'Dónde ver los almendros en flor en 2027: Tejeda y Valsequillo (Gran Canaria), Guadalest (Alicante), Quinta de los Molinos (Madrid), Mula (Murcia) y Almería. Cuándo ir y cómo planificarlo.'
+seoDescription: 'Dónde ver los almendros en flor en 2027: Gran Canaria, Guadalest, la Quinta de los Molinos (Madrid), Mula y Almería. Cuándo ir a cada sitio.'
 date: 2026-12-11T22:30:00.000Z
 updated: 2026-12-11
 lugar: 'España'

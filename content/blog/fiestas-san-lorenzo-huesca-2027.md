@@ -1,7 +1,7 @@
 ---
 title: 'Fiestas de San Lorenzo 2027 en Huesca: fechas, chupinazo y peñas'
 seoTitle: 'Fiestas de San Lorenzo Huesca 2027: fechas y programa'
-seoDescription: 'Fiestas de San Lorenzo 2027 en Huesca: del 9 al 15 de agosto. Chupinazo a las 12:00, Dance de los Danzantes, procesión, peñas y vaquillas. Qué ver y consejos para ir.'
+seoDescription: 'San Lorenzo 2027 en Huesca: del 9 al 15 de agosto. Chupinazo a las 12:00, Danzantes, procesión, peñas y vaquillas. Consejos.'
 date: 2026-12-28T23:30:00.000Z
 lugar: 'Huesca'
 provincia: 'Huesca'

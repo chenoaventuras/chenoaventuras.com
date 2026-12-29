@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Llanes: Los Cubos de la Memoria, el casco antiguo, el paseo de San Pedro y las playas'
 seoTitle: 'Qué ver en Llanes: puerto, Cubos de la Memoria y playas'
-seoDescription: 'Qué ver y cosas que hacer en Llanes (Asturias): el puerto y los Cubos de la Memoria, el casco antiguo con muralla, el Paseo de San Pedro, la basílica, playas, bufones y Gulpiyuri.'
+seoDescription: 'Qué ver en Llanes (Asturias): los Cubos de la Memoria, el casco antiguo, el Paseo de San Pedro, playas, bufones y Gulpiyuri.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Llanes'
 lat: 43.4201

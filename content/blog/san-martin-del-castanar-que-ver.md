@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en San Martín del Castañar: castillo, plaza de toros y casco histórico (Sierra de Francia)'
 seoTitle: 'Qué ver en San Martín del Castañar: castillo y plaza de toros'
-seoDescription: 'Qué ver en San Martín del Castañar (Salamanca): el castillo del siglo XV con el cementerio dentro, la plaza de toros en el antiguo patio de armas, la Plaza Mayor y el casco histórico.'
+seoDescription: 'Qué ver en San Martín del Castañar (Salamanca): un castillo con el cementerio dentro, su plaza de toros, la Plaza Mayor y el casco histórico.'
 date: 2026-12-06T18:00:00.000Z
 lugar: 'San Martín del Castañar'
 lat: 40.5231

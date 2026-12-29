@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Candelario: batipuertas, regaderas y el museo de la chacinería (Sierra de Béjar)'
 seoTitle: 'Qué ver en Candelario (Salamanca): batipuertas y regaderas'
-seoDescription: 'Qué ver en Candelario (Salamanca): las batipuertas, las regaderas de agua, el Museo de la Casa Chacinera, la iglesia de la Asunción y sus fuentes. Cómo llegar y plan de medio día.'
+seoDescription: 'Qué ver en Candelario (Salamanca): las batipuertas, las regaderas de agua, la Casa Chacinera y sus fuentes. Cómo llegar y plan de medio día.'
 date: 2026-12-06T18:00:00.000Z
 lugar: 'Candelario'
 lat: 40.3681

@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Segovia 2027: fechas, procesiones y el Acueducto'
 seoTitle: 'Semana Santa de Segovia 2027: fechas y procesiones'
-seoDescription: 'Semana Santa de Segovia 2027: del 21 al 28 de marzo. Procesión de los Pasos el Viernes Santo a las 21:00, Santo Entierro con antorchas y procesiones junto al Acueducto. Guía y consejos.'
+seoDescription: 'Semana Santa de Segovia 2027: del 21 al 28 de marzo. Procesión de los Pasos el Viernes Santo y desfiles junto al Acueducto. Horarios.'
 date: 2026-12-28T20:00:00.000Z
 lugar: 'Segovia'
 provincia: 'Segovia'

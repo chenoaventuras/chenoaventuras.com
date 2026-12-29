@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Muro (Mallorca): la Albufera, su playa y el Sant Antoni'
 seoTitle: 'Qué ver en Muro, Mallorca: s''Albufera, playa y Sant Antoni'
-seoDescription: 'Qué ver en Muro (Mallorca): la iglesia de Sant Joan Baptista y su campanario, el Museo Etnológico, el Parque Natural de s''Albufera, la playa de Muro y la fiesta de Sant Antoni.'
+seoDescription: 'Qué ver en Muro (Mallorca): la iglesia de Sant Joan, el Museo Etnológico, s''Albufera, la playa de Muro y la fiesta de Sant Antoni.'
 date: 2026-11-23T19:30:00.000Z
 lugar: 'Muro'
 lat: 39.7353

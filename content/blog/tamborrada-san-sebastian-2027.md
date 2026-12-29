@@ -1,7 +1,7 @@
 ---
 title: 'Tamborrada de San Sebastián 2027: fecha, horarios y cómo vivirla'
 seoTitle: 'Tamborrada de San Sebastián 2027: horarios y programa'
-seoDescription: 'Tamborrada de San Sebastián 2027: miércoles 20 de enero. Izado de la bandera a medianoche en la plaza de la Constitución, 24 horas de tambores y Tamborrada infantil. Cómo vivirla.'
+seoDescription: 'Tamborrada de San Sebastián 2027: miércoles 20 de enero. Izada a medianoche en la Constitución, 24 horas de tambores y Tamborrada infantil.'
 date: 2026-12-19T15:00:00.000Z
 updated: 2026-12-29
 lugar: 'San Sebastián'

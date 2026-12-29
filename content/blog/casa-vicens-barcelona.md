@@ -1,7 +1,7 @@
 ---
 title: 'Casa Vicens: la primera casa de Gaudí en Barcelona, con precio, horario y qué mirar'
 seoTitle: 'Casa Vicens: precio, horario y qué ver por dentro'
-seoDescription: 'Visitar la Casa Vicens de Barcelona, la primera casa de Gaudí: precio, horario, cierre de enero de 2027, qué ver por dentro y si merece la pena frente a la Batlló.'
+seoDescription: 'Casa Vicens (Barcelona), la primera casa de Gaudí: precio, horario, cierre de enero de 2027, qué ver por dentro y si compensa.'
 date: 2026-12-28T21:25:00.000Z
 lugar: 'Casa Vicens, Barcelona'
 provincia: 'Barcelona'

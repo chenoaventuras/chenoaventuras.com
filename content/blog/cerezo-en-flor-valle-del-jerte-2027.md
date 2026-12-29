@@ -1,7 +1,7 @@
 ---
 title: 'Cerezo en Flor del Valle del Jerte 2027: cuándo ir, rutas y qué ver'
 seoTitle: 'Cerezo en Flor Valle del Jerte 2027: cuándo florece y rutas'
-seoDescription: 'Cerezo en Flor 2027 en el Valle del Jerte: más de un millón de cerezos florecen entre la segunda quincena de marzo y primeros de abril. Rutas, pueblos y consejos.'
+seoDescription: 'Cerezo en Flor 2027 en el Valle del Jerte: florece entre la segunda quincena de marzo y primeros de abril. Rutas, pueblos y consejos.'
 date: 2026-12-27T12:00:00.000Z
 lugar: 'Valle del Jerte'
 provincia: 'Cáceres'

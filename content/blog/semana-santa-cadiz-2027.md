@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Cádiz 2027: fechas, recorrido y procesiones'
 seoTitle: 'Semana Santa de Cádiz 2027: fechas, procesiones y recorrido'
-seoDescription: 'Semana Santa de Cádiz 2027: del 21 al 28 de marzo. 30 hermandades, pasos a hombro por el casco antiguo, la Carrera Oficial por la Catedral y qué sale cada día. Guía y consejos.'
+seoDescription: 'Semana Santa de Cádiz 2027: del 21 al 28 de marzo. 30 hermandades, Carrera Oficial por la Catedral y qué sale cada día. Consejos.'
 date: 2026-12-28T12:00:00.000Z
 lugar: 'Cádiz'
 provincia: 'Cádiz'

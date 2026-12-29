@@ -1,7 +1,7 @@
 ---
 title: 'Llum BCN 2027 y Santa Eulàlia: fechas, qué ver y cómo recorrer el festival de luz de Barcelona'
 seoTitle: 'Llum BCN 2027: fechas, horario y Santa Eulàlia'
-seoDescription: 'Llum BCN 2027 es del 5 al 7 de febrero en el Poblenou, gratis y sin reserva. Qué habrá, por dónde empezar y cuándo es Santa Eulàlia, la fiesta mayor de invierno.'
+seoDescription: 'Llum BCN 2027: del 5 al 7 de febrero en el Poblenou, gratis y sin reserva. Qué habrá, por dónde empezar y cuándo es Santa Eulàlia.'
 date: 2026-12-28T21:25:00.000Z
 lugar: 'Barcelona'
 provincia: 'Barcelona'

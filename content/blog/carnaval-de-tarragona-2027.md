@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval de Tarragona 2027: rúas, fechas y la quema de la Bóta'
 seoTitle: 'Carnaval de Tarragona 2027: rúas, fechas y programa'
-seoDescription: 'Carnaval de Tarragona 2027, del 29 de enero al 9 de febrero: Rua de l’Artesania (sábado 6), Rua de Lluïment (domingo 7), Disfressa d’Or, entradas y la quema de la Bóta.'
+seoDescription: 'Carnaval de Tarragona 2027, del 29 de enero al 9 de febrero: Rua de l’Artesania (sábado 6), Lluïment (domingo 7), entradas y la Bóta.'
 date: 2026-12-28T21:00:00.000Z
 lugar: 'Tarragona'
 provincia: 'Tarragona'

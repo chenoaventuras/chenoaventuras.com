@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Ávila 2027: fechas, procesiones y la muralla'
 seoTitle: 'Semana Santa de Ávila 2027: fechas, procesiones y horarios'
-seoDescription: 'Semana Santa de Ávila 2027: del 19 al 28 de marzo. Silencio, Vía Crucis alrededor de la muralla y Santo Entierro. Horarios de referencia de 2026, procesiones clave y consejos.'
+seoDescription: 'Semana Santa de Ávila 2027: del 19 al 28 de marzo. Vía Crucis alrededor de la muralla, Silencio y Santo Entierro. Horarios de referencia.'
 date: 2026-12-27T23:00:00.000Z
 lugar: 'Ávila'
 provincia: 'Ávila'

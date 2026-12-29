@@ -1,7 +1,7 @@
 ---
 title: "Charco Azul, La Palma: las piscinas naturales de San Andrés y Sauces entre plataneras y lava"
 seoTitle: "Charco Azul (La Palma): piscinas naturales, cómo llegar y normas"
-seoDescription: "Charco Azul, en San Andrés y Sauces (La Palma): piscinas naturales entre rocas volcánicas y plataneras. Cómo llegar, normas, cuándo ir y qué ver cerca, como Los Tilos y Puerto Espíndola."
+seoDescription: 'Charco Azul (La Palma): piscinas naturales entre roca volcánica y plataneras. Cómo llegar, normas, cuándo ir y qué ver cerca.'
 date: 2026-11-11T12:00:00.000Z
 lugar: "Charco Azul (La Palma)"
 provincia: Santa Cruz de Tenerife

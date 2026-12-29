@@ -1,7 +1,7 @@
 ---
 title: 'Molina de Aragón: el castillo gigante de Guadalajara y su puente viejo sobre el río Gallo'
 seoTitle: 'Qué ver en Molina de Aragón: castillo, puente y visitas'
-seoDescription: 'Qué ver en Molina de Aragón (Guadalajara): uno de los castillos más grandes de España, con doble recinto y la torre de Aragón, el puente viejo sobre el río Gallo y el casco histórico. Visitas, cómo llegar y planes cerca.'
+seoDescription: 'Qué ver en Molina de Aragón (Guadalajara): uno de los castillos más grandes de España, el puente viejo, el casco histórico y cómo llegar.'
 date: 2026-11-19T18:00:00.000Z
 updated: 2026-12-08
 lugar: 'Molina de Aragón'

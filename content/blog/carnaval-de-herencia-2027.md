@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval de Herencia 2027: Ofertorio, Perlé, fechas y programa'
 seoTitle: 'Carnaval de Herencia 2027: Ofertorio, fechas y programa'
-seoDescription: 'El Carnaval de Herencia (Ciudad Real) 2027 es del 30 de enero al 10 de febrero y el Ofertorio, el martes 9. Programa día a día, quién es Perlé, el «puñao» y cómo ir.'
+seoDescription: 'Carnaval de Herencia 2027 (Ciudad Real): del 30 de enero al 10 de febrero, Ofertorio el martes 9. Programa, Perlé y el «puñao».'
 date: 2026-12-28T19:00:00.000Z
 lugar: 'Herencia'
 provincia: 'Ciudad Real'

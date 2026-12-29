@@ -1,7 +1,7 @@
 ---
 title: 'Fiestas de San Mateo de Logroño 2027: fechas, vendimia y programa'
 seoTitle: 'Fiestas de San Mateo Logroño 2027: fechas y programa'
-seoDescription: 'Fiestas de San Mateo de Logroño 2027: del sábado 18 al 25 de septiembre. Cohete, pisado de la uva, desfile de carrozas, chamizos y quema de la cuba. Qué ver y consejos.'
+seoDescription: 'San Mateo 2027 en Logroño: del 18 al 25 de septiembre. Cohete, pisado de la uva, carrozas, chamizos y quema de la cuba. Consejos.'
 date: 2026-12-28T14:00:00.000Z
 lugar: 'Logroño'
 provincia: 'La Rioja'

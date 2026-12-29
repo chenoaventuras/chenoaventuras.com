@@ -1,7 +1,7 @@
 ---
 title: 'Calatrava la Nueva: el castillo de los monjes guerreros'
 seoTitle: 'Castillo de Calatrava la Nueva: entrada y horario'
-seoDescription: 'El castillo de Calatrava la Nueva (Ciudad Real): precio, horario, visita guiada incluida, cómo subir y la historia de los monjes guerreros que vivieron 600 años allí.'
+seoDescription: 'Castillo de Calatrava la Nueva (Ciudad Real): precio, horario, visita guiada incluida, cómo subir y la historia de sus monjes guerreros.'
 date: 2026-12-28T21:20:00.000Z
 lugar: 'Castillo de Calatrava la Nueva, Ciudad Real'
 provincia: 'Ciudad Real'

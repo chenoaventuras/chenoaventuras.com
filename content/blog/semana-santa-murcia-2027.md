@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Murcia 2027: fechas, procesiones y los pasos de Salzillo'
 seoTitle: 'Semana Santa de Murcia 2027: fechas, procesiones y horarios'
-seoDescription: 'Semana Santa de Murcia 2027: del 19 al 28 de marzo. Procesión de los Salzillos el Viernes Santo, Los Coloraos el Miércoles Santo, caramelos y Bando de la Huerta. Guía y horarios de referencia.'
+seoDescription: 'Semana Santa de Murcia 2027: del 19 al 28 de marzo. Salzillos el Viernes Santo, Los Coloraos el miércoles y caramelos. Horarios de referencia.'
 date: 2026-12-25T18:00:00.000Z
 lugar: 'Murcia'
 provincia: 'Murcia'

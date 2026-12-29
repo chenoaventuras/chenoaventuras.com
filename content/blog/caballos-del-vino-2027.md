@@ -1,7 +1,7 @@
 ---
 title: 'Caballos del Vino 2027 en Caravaca de la Cruz: fechas, horarios y dónde verlos'
 seoTitle: 'Caballos del Vino 2027: fechas, horario y dónde verlos'
-seoDescription: 'Caballos del Vino 2027 en Caravaca: la carrera es el domingo 2 de mayo, sobre las 14:00. Programa día a día, precio de las tribunas, dónde ponerse y consejos de seguridad.'
+seoDescription: 'Caballos del Vino 2027 en Caravaca: la carrera es el domingo 2 de mayo, sobre las 14:00. Programa, precio de las tribunas y dónde ponerse.'
 date: 2026-12-28T21:25:00.000Z
 lugar: 'Caravaca de la Cruz, Murcia'
 provincia: 'Murcia'

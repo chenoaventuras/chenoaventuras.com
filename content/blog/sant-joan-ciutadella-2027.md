@@ -1,7 +1,7 @@
 ---
 title: 'Fiestas de Sant Joan de Ciutadella 2027: fechas, caballos y jaleo'
 seoTitle: 'Sant Joan de Ciutadella 2027: fechas, programa y consejos'
-seoDescription: 'Fiestas de Sant Joan de Ciutadella 2027 (Menorca): domingo 20 de junio y 23-24 de junio. Caballos, jaleo, Caragol des Born y Jocs des Pla. Qué ver y consejos para ir.'
+seoDescription: 'Sant Joan de Ciutadella 2027 (Menorca): domingo 20 y días 23 y 24 de junio. Caballos, jaleo, Caragol des Born y Jocs des Pla.'
 date: 2026-12-27T20:00:00.000Z
 lugar: 'Ciutadella de Menorca'
 provincia: 'Islas Baleares'

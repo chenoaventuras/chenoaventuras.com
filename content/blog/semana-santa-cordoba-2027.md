@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Córdoba 2027: fechas, qué ver y la estación en la Mezquita'
 seoTitle: 'Semana Santa de Córdoba 2027: fechas, recorrido y consejos'
-seoDescription: 'Semana Santa de Córdoba 2027: del 21 al 28 de marzo. 38 hermandades, la Carrera Oficial por la Mezquita-Catedral, dónde ver las procesiones y consejos para organizar la visita.'
+seoDescription: 'Semana Santa de Córdoba 2027: del 21 al 28 de marzo. 38 hermandades, Carrera Oficial por la Mezquita-Catedral y dónde verlas.'
 date: 2026-12-27T22:00:00.000Z
 lugar: 'Córdoba'
 provincia: 'Córdoba'

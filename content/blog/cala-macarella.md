@@ -1,7 +1,7 @@
 ---
 title: 'Cala Macarella y Macarelleta: cómo llegar a las calas más famosas de Menorca'
 seoTitle: 'Cala Macarella (Menorca): cómo llegar, bus, parking y Macarelleta'
-seoDescription: 'Cala Macarella y Macarelleta (Menorca): cómo llegar en bus desde Ciutadella o en coche, parking y acceso en verano, el Camí de Cavalls, snorkel, kayak y consejos.'
+seoDescription: 'Cala Macarella y Macarelleta (Menorca): cómo llegar en bus desde Ciutadella o en coche, acceso en verano, Camí de Cavalls y kayak.'
 date: 2026-11-22T09:00:00.000Z
 lugar: 'Cala Macarella'
 lat: 39.9375

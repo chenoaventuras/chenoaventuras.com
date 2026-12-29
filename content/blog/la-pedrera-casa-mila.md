@@ -1,7 +1,7 @@
 ---
 title: 'La Pedrera (Casa Milà): precio, horario, visita nocturna y qué ver'
 seoTitle: 'La Pedrera (Casa Milà): precio, horario y visita nocturna'
-seoDescription: 'La Pedrera-Casa Milà (Barcelona): precio de las entradas (desde 29 €), horario de invierno, cierre de enero, visita nocturna, la azotea de los guerreros, el desván y cómo llegar.'
+seoDescription: 'La Pedrera (Casa Milà): entradas desde 29 €, horario de invierno, cierre de enero, visita nocturna y qué ver en la azotea de los guerreros.'
 date: 2026-11-23T14:00:00.000Z
 lugar: 'La Pedrera - Casa Milà'
 lat: 41.3954

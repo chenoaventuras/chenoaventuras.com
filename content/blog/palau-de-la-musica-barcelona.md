@@ -1,7 +1,7 @@
 ---
 title: 'Palau de la Música de Barcelona: precio, horario y qué ver bajo su sol de cristal'
 seoTitle: 'Palau de la Música: precio, horario y visita'
-seoDescription: 'Visitar el Palau de la Música Catalana de Barcelona: precio por libre y con guía, horario, qué ver dentro, qué es gratis y si merece más la visita o un concierto.'
+seoDescription: 'Palau de la Música de Barcelona: precio por libre y con guía, horario, qué ver dentro, qué es gratis y si compensa la visita o un concierto.'
 date: 2026-12-28T21:25:00.000Z
 lugar: 'Palau de la Música, Barcelona'
 provincia: 'Barcelona'

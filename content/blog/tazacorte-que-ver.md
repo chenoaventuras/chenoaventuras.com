@@ -1,7 +1,7 @@
 ---
 title: "Tazacorte, La Palma: puerto, playa de arena negra, plátanos y el lugar donde empezó la conquista de la isla"
 seoTitle: "Qué ver en Tazacorte (La Palma): puerto, playa y mirador del Time"
-seoDescription: "Qué ver en Tazacorte, en La Palma: la playa de arena negra, el puerto, la Plaza de España con su pérgola, las plataneras, el mirador del Time y las excursiones en barco para ver cetáceos."
+seoDescription: 'Qué ver en Tazacorte (La Palma): la playa de arena negra, el puerto, la plaza de España, el mirador del Time y barcos para ver cetáceos.'
 date: 2026-11-11T12:00:00.000Z
 lugar: "Tazacorte (La Palma)"
 provincia: Santa Cruz de Tenerife

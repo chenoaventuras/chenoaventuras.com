@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Dénia: castillo, Baix la Mar, Les Rotes y la Cova Tallada'
 seoTitle: 'Qué ver en Dénia: castillo, calas y la Cova Tallada'
-seoDescription: 'Qué ver en Dénia en uno o dos días: el castillo (3 €), el barrio de Baix la Mar, las calas de Les Rotes y la Cova Tallada. Horarios, reserva, barcos y qué comer.'
+seoDescription: 'Qué ver en Dénia en uno o dos días: el castillo (3 €), Baix la Mar, las calas de Les Rotes y la Cova Tallada. Horarios, reserva y barcos.'
 date: 2026-12-28T20:30:00.000Z
 lugar: 'Dénia, Alicante'
 provincia: 'Alicante'

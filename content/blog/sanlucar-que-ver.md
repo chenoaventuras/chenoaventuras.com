@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Sanlúcar de Barrameda: castillo, bodegas, Doñana y carreras de caballos en la playa'
 seoTitle: 'Qué ver en Sanlúcar de Barrameda: 8 sitios, horarios y Doñana'
-seoDescription: 'Qué ver en Sanlúcar de Barrameda en un día: castillo (con visita gratis los lunes), palacios, bodegas y barco a Doñana. Precios, Feria de la Manzanilla 2027 y mapa.'
+seoDescription: 'Qué ver en Sanlúcar de Barrameda en un día: castillo (gratis los lunes), palacios, bodegas, barco a Doñana y Feria de la Manzanilla 2027.'
 date: 2026-12-28T21:20:00.000Z
 lugar: 'Sanlúcar de Barrameda, Cádiz'
 provincia: 'Cádiz'

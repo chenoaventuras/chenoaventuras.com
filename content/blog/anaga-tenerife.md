@@ -1,7 +1,7 @@
 ---
 title: 'Anaga (Tenerife): cómo reservar, lanzadera nueva y qué ver'
 seoTitle: 'Anaga: reserva obligatoria, guagua lanzadera y rutas'
-seoDescription: 'Anaga, Tenerife: desde diciembre de 2026 hay que reservar y llegar en guagua a Cruz del Carmen. Lanzadera 673, El Pijaral, senderos, Taganana y la playa de Benijo, cerrada.'
+seoDescription: 'Anaga (Tenerife): desde diciembre de 2026 hay que reservar y llegar en guagua. Lanzadera 673, El Pijaral, senderos y Benijo, cerrada.'
 date: 2026-12-28T21:20:00.000Z
 lugar: 'Parque Rural de Anaga'
 provincia: 'Santa Cruz de Tenerife'

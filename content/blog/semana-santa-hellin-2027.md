@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Hellín 2027: las tamboradas de la Ciudad del Tambor'
 seoTitle: 'Semana Santa de Hellín 2027: tamboradas y fechas'
-seoDescription: 'Semana Santa de Hellín 2027: del 21 al 28 de marzo. Las tamboradas de miles de tambores, la subida al Calvario y el Encuentro del Domingo de Resurrección. Guía y consejos.'
+seoDescription: 'Semana Santa de Hellín 2027: del 21 al 28 de marzo. Miles de tambores, la subida al Calvario y el Encuentro del Domingo de Resurrección.'
 date: 2026-12-27T19:00:00.000Z
 lugar: 'Hellín'
 provincia: 'Albacete'

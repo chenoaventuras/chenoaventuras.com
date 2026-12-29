@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Gandia: el palacio de los Borja, una cueva de hace 20.000 años y playas'
 seoTitle: 'Qué ver en Gandia: 9 sitios, horarios y qué está cerrado'
-seoDescription: 'Qué ver en Gandia en uno o dos días: Palacio Ducal (con salas cerradas en 2027), Cova del Parpalló recién reabierta, Colegiata, marjal y playas. Precios y horarios.'
+seoDescription: 'Qué ver en Gandia en uno o dos días: Palacio Ducal (con salas cerradas en 2027), Cova del Parpalló, marjal y playas. Precios y horarios.'
 date: 2026-12-28T21:30:00.000Z
 lugar: 'Gandia, Valencia'
 provincia: 'Valencia'

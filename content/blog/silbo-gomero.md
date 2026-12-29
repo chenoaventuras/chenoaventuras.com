@@ -1,7 +1,7 @@
 ---
 title: 'Silbo gomero: el idioma que se habla silbando'
 seoTitle: 'Silbo gomero: qué es y dónde escucharlo'
-seoDescription: 'Qué es el silbo gomero, cómo funciona, cuál es su historia y dónde escucharlo en directo en La Gomera: restaurantes con demostración, rutas, fiestas y miradores.'
+seoDescription: 'Qué es el silbo gomero, cómo funciona, su historia y dónde escucharlo en La Gomera: restaurantes con demostración, rutas y fiestas.'
 date: 2026-12-28T21:20:00.000Z
 lugar: 'Agulo, La Gomera'
 provincia: 'Santa Cruz de Tenerife'

@@ -1,7 +1,7 @@
 ---
 title: 'Cascada de Gujuli (Goiuri): un salto de más de 100 metros en Álava'
 seoTitle: 'Cascada de Gujuli (Álava): cómo llegar al mirador y cuándo ir'
-seoDescription: 'La cascada de Gujuli o Goiuri, en Urkabustaiz (Álava): un salto de agua de más de 100 metros en un cañón de roca, con mirador gratuito a pocos minutos del aparcamiento. Cómo llegar desde Vitoria y la mejor época para verla con agua.'
+seoDescription: 'Cascada de Gujuli o Goiuri (Álava): un salto de más de 100 metros con mirador gratis. Cómo llegar desde Vitoria y cuándo lleva agua.'
 date: 2026-11-20T11:00:00.000Z
 lugar: 'Goiuri'
 provincia: 'Álava'

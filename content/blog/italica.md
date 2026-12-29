@@ -1,7 +1,7 @@
 ---
 title: 'Itálica: la primera ciudad romana de Hispania, donde se rodó Juego de Tronos'
 seoTitle: 'Itálica (Sevilla): entrada gratis, horario y qué ver'
-seoDescription: 'Itálica, en Santiponce, a 9 km de Sevilla: la primera ciudad romana de Hispania y cuna del emperador Trajano. Anfiteatro de Juego de Tronos, mosaicos, entrada gratis para ciudadanos de la UE y cómo llegar en bus.'
+seoDescription: 'Itálica, a 9 km de Sevilla: anfiteatro de Juego de Tronos y mosaicos romanos. Entrada gratis para ciudadanos de la UE y cómo llegar en bus.'
 date: 2026-11-18T15:00:00.000Z
 lugar: 'Itálica'
 provincia: 'Sevilla'

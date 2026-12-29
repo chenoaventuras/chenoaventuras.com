@@ -1,7 +1,7 @@
 ---
 title: 'Cabo de Fisterra: el faro del fin del mundo, el km 0 y la puesta de sol'
 seoTitle: 'Cabo Fisterra: qué ver, faro, km 0 y cómo llegar desde Santiago'
-seoDescription: 'Cabo de Fisterra (Finisterre, A Coruña): el faro, el mojón del km 0 del Camino, el atardecer del fin del mundo, el Monte Facho, la playa de Mar de Fóra y cómo llegar desde Santiago.'
+seoDescription: 'Cabo de Fisterra (Finisterre): el faro, el km 0 del Camino, dónde ver el atardecer, Mar de Fóra y cómo llegar desde Santiago.'
 date: 2026-11-23T06:30:00.000Z
 lugar: 'Cabo de Fisterra'
 lat: 42.8826

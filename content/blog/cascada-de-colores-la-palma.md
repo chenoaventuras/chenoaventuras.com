@@ -1,7 +1,7 @@
 ---
 title: "Cascada de Colores, La Palma: la ruta por el barranco de las Angustias hasta la cascada naranja de la Caldera"
 seoTitle: "Cascada de Colores (La Palma): ruta, duración y cómo ir"
-seoDescription: "Ruta a la Cascada de Colores, en la Caldera de Taburiente (La Palma): por el barranco de las Angustias, duración, dificultad, riesgos de crecidas, qué llevar y cómo comprobar si está abierta."
+seoDescription: 'Cascada de Colores (La Palma): ruta por el barranco de las Angustias, duración, dificultad, riesgo de crecidas y cómo saber si está abierta.'
 date: 2026-11-11T12:00:00.000Z
 lugar: "Cascada de Colores (La Palma)"
 provincia: Santa Cruz de Tenerife

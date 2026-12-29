@@ -1,7 +1,7 @@
 ---
 title: 'Dónde ir en Semana Santa 2027: escapadas, fiestas y reservas que se agotan'
 seoTitle: 'Dónde ir en Semana Santa 2027: escapadas y planes (21-28 marzo)'
-seoDescription: 'Dónde ir en Semana Santa 2027 (21-28 de marzo): ciudades con procesiones, pueblos con encanto, playa y sol en Canarias, naturaleza y nieve. Y qué reservar ya porque se agota.'
+seoDescription: 'Dónde ir en Semana Santa 2027 (21-28 de marzo): procesiones, pueblos con encanto, sol en Canarias y nieve. Y qué reservar ya.'
 date: 2026-12-11T21:00:00.000Z
 updated: 2026-12-11
 lugar: 'España'

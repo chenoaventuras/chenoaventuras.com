@@ -1,7 +1,7 @@
 ---
 title: 'Castro Caldelas: el pueblo del castillo sobre los Cañones del Sil'
 seoTitle: 'Qué ver en Castro Caldelas (Ourense): castillo y Ribeira Sacra'
-seoDescription: 'Qué ver en Castro Caldelas, en Ourense: su castillo del siglo XIV con vistas a la Ribeira Sacra, las calles de piedra, la plaza y los miradores. Horario del castillo, cómo llegar y el paseo en barco por los Cañones del Sil.'
+seoDescription: 'Qué ver en Castro Caldelas (Ourense): el castillo sobre la Ribeira Sacra y su horario, miradores, cómo llegar y barco por los Cañones del Sil.'
 date: 2026-11-19T17:00:00.000Z
 lugar: 'Castro Caldelas'
 provincia: 'Ourense'

@@ -1,7 +1,7 @@
 ---
 title: 'MUMI, el Museo de la Minería de Asturias: baja a una mina de verdad en El Entrego'
 seoTitle: 'MUMI de Asturias: horario, precio y visita a la mina'
-seoDescription: 'El MUMI de El Entrego: bajada simulada a la mina con mineros como guías. Horario de invierno y verano, precio orientativo, cómo reservar y cómo llegar desde Oviedo.'
+seoDescription: 'MUMI de El Entrego: bajada simulada a la mina con guías mineros. Horario de invierno y verano, precio orientativo y cómo reservar.'
 date: 2026-10-24T10:00:00.000Z
 updated: 2026-12-29
 lugar: 'MUMI Museo de la Minería'

@@ -1,7 +1,7 @@
 ---
 title: 'Batalla del Vino de Haro 2027: fecha, normas y cómo vivirla'
 seoTitle: 'Batalla del Vino de Haro 2027: fecha, qué llevar y consejos'
-seoDescription: 'Batalla del Vino de Haro 2027: el 29 de junio (martes) en los Riscos de Bilibio. Qué ropa llevar, qué se puede lanzar, batalla infantil y cómo organizar la visita desde La Rioja.'
+seoDescription: 'Batalla del Vino de Haro 2027: martes 29 de junio en los Riscos de Bilibio. Qué ropa llevar, qué se puede lanzar y batalla infantil.'
 date: 2026-12-26T09:00:00.000Z
 lugar: 'Haro'
 provincia: 'La Rioja'

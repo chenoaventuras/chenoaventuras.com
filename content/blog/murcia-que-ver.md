@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Murcia en uno o dos días: catedral, Casino y Salzillo'
 seoTitle: 'Qué ver en Murcia en 1 o 2 días: 11 sitios y precios'
-seoDescription: 'Qué ver en Murcia: la catedral y su torre, el Real Casino, el Museo Salzillo, la plaza de las Flores y Monteagudo. Horarios, precios, ruta de un día y qué comer.'
+seoDescription: 'Qué ver en Murcia: la catedral y su torre, el Real Casino, el Museo Salzillo y Monteagudo. Horarios, precios, ruta de un día y qué comer.'
 date: 2026-12-28T20:00:00.000Z
 lugar: 'Murcia'
 provincia: 'Murcia'

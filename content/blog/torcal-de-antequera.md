@@ -1,7 +1,7 @@
 ---
 title: 'El Torcal de Antequera: rutas, cómo llegar, lanzadera y qué ver'
 seoTitle: 'Torcal de Antequera: rutas, parking, lanzadera y cómo llegar'
-seoDescription: 'El Torcal de Antequera (Málaga): rutas verde, amarilla y de subida, horario del centro de visitantes, restricción de acceso en coche, lanzadera, visitas guiadas y consejos.'
+seoDescription: 'El Torcal de Antequera (Málaga): rutas verde y amarilla, horario del centro de visitantes, cuándo se corta el acceso en coche y lanzadera.'
 date: 2026-11-23T03:30:00.000Z
 lugar: 'Torcal de Antequera'
 lat: 36.9533

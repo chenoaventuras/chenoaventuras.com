@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Mojácar: el pueblo blanco del indalo colgado sobre el mar'
 seoTitle: 'Qué ver en Mojácar: mirador, Fuente Mora, playas y el indalo'
-seoDescription: 'Qué ver en Mojácar (Almería): el Mirador del Castillo, la Fuente Mora, la iglesia-fortaleza de Santa María, el origen del indalo, la leyenda de Walt Disney y sus 17 km de playas. Cómo llegar y consejos.'
+seoDescription: 'Qué ver en Mojácar (Almería): Mirador del Castillo, Fuente Mora, el origen del indalo, la leyenda de Walt Disney y 17 km de playas.'
 date: 2026-11-18T16:00:00.000Z
 lugar: 'Mojácar'
 provincia: 'Almería'

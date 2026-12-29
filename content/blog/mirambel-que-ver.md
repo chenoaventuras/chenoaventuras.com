@@ -1,7 +1,7 @@
 ---
 title: 'Mirambel: el pueblo amurallado del Maestrazgo y su Portal de las Monjas'
 seoTitle: 'Qué ver en Mirambel (Teruel): muralla y Portal de las Monjas'
-seoDescription: 'Qué ver en Mirambel, en el Maestrazgo de Teruel: la muralla del siglo XIII, el Portal de las Monjas con sus celosías de yeso, las calles de piedra y los rincones donde Ken Loach rodó Tierra y libertad. Cómo llegar y qué combinar.'
+seoDescription: 'Qué ver en Mirambel (Teruel): la muralla, el Portal de las Monjas y los rincones donde Ken Loach rodó Tierra y libertad. Cómo llegar.'
 date: 2026-11-20T14:00:00.000Z
 lugar: 'Mirambel'
 provincia: 'Teruel'

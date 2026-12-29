@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Ciudad Rodrigo: murallas, catedral con cañonazos y Carnaval del Toro'
 seoTitle: 'Qué ver en Ciudad Rodrigo y Carnaval del Toro 2027 (fechas)'
-seoDescription: 'Qué ver y qué hacer en Ciudad Rodrigo (Salamanca) en un día: la muralla para pasear, la catedral con marcas de cañonazos, el castillo, la Plaza Mayor, los palacios y el Carnaval del Toro. Ganador del pueblo de Ferrero Rocher 2026.'
+seoDescription: 'Qué ver en Ciudad Rodrigo en un día: muralla, catedral, castillo, palacios y Carnaval del Toro. Pueblo ganador de Ferrero Rocher 2026.'
 date: 2026-10-10T08:00:00.000Z
 updated: 2026-12-14
 lugar: 'Ciudad Rodrigo'

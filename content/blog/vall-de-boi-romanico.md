@@ -1,7 +1,7 @@
 ---
 title: 'Vall de Boí: las iglesias románicas de Taüll, precios y cómo visitarlas'
 seoTitle: 'Vall de Boí: iglesias románicas, precios, horarios y Taüll'
-seoDescription: 'Iglesias románicas de la Vall de Boí (Patrimonio Mundial): Sant Climent y Santa Maria de Taüll, Boí, Erill la Vall y Durro. Precios, entrada conjunta, horarios y obras 2026-27.'
+seoDescription: 'Iglesias románicas de la Vall de Boí: Taüll, Boí, Erill la Vall y Durro. Precios, entrada conjunta, horarios y obras de 2026-27.'
 date: 2026-11-22T11:00:00.000Z
 lugar: 'Vall de Boí'
 lat: 42.5180

@@ -1,7 +1,7 @@
 ---
 title: 'Semana Grande de San Sebastián 2027: fechas, fuegos artificiales y qué ver'
 seoTitle: 'Semana Grande de San Sebastián 2027: fechas, fuegos y programa'
-seoDescription: 'Semana Grande (Aste Nagusia) de San Sebastián 2027: fechas previstas en torno al 15 de agosto, concurso de fuegos artificiales en La Concha, gigantes y conciertos. Guía para planearla.'
+seoDescription: 'Semana Grande de San Sebastián 2027: fechas previstas en torno al 15 de agosto, fuegos artificiales en La Concha, gigantes y conciertos.'
 date: 2026-12-25T10:00:00.000Z
 lugar: 'San Sebastián'
 provincia: 'Gipuzkoa'

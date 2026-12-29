@@ -1,7 +1,7 @@
 ---
 title: "Volcán San Antonio y Teneguía: los volcanes históricos de Fuencaliente, con cráter, sendero y centro de visitantes"
 seoTitle: "Volcán San Antonio y Teneguía (La Palma): cómo visitarlos"
-seoDescription: "Visita el volcán San Antonio (erupción de 1677) y el Teneguía (1971) en Fuencaliente, La Palma: centro de visitantes, sendero al cráter, ruta al faro, cómo llegar y consejos."
+seoDescription: 'Volcán San Antonio y Teneguía, en Fuencaliente (La Palma): centro de visitantes, sendero al cráter, ruta al faro y cómo llegar.'
 date: 2026-11-11T12:00:00.000Z
 lugar: "Volcán San Antonio y Teneguía (La Palma)"
 provincia: Santa Cruz de Tenerife

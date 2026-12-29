@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Albarracín: murallas, callejuelas y los Pinares de Rodeno'
 seoTitle: 'Qué ver en Albarracín (Teruel): murallas, rutas y Rodeno'
-seoDescription: 'Qué ver y qué hacer en Albarracín (Teruel) en un día o un fin de semana: la muralla, sus callejuelas rojizas, la catedral, el paseo del río y los Pinares de Rodeno.'
+seoDescription: 'Qué ver en Albarracín (Teruel) en un día o un fin de semana: la muralla, las calles rojizas, la catedral, el río y los Pinares de Rodeno.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Albarracín'
 lat: 40.4086

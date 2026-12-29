@@ -1,7 +1,7 @@
 ---
 title: 'Triángulo del frío: Calamocha, Molina de Aragón y Teruel, los pueblos más fríos de España'
 seoTitle: 'Triángulo del frío de España: dónde está y récords'
-seoDescription: 'Qué es el triángulo del frío de España: Calamocha, Molina de Aragón y Teruel. Mapa, récords oficiales (-30 °C), por qué hace tanto frío y qué ver si vas en invierno.'
+seoDescription: 'El triángulo del frío de España: Calamocha, Molina de Aragón y Teruel. Mapa, récord de -30 °C, por qué hace tanto frío y qué ver en invierno.'
 date: 2026-10-10T09:00:00.000Z
 updated: 2026-12-28
 lugar: 'Calamocha'

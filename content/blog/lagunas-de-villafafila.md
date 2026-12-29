@@ -1,7 +1,7 @@
 ---
 title: 'Lagunas de Villafáfila: miles de gansos y la mayor población de avutardas del mundo'
 seoTitle: 'Lagunas de Villafáfila (Zamora): ver aves en invierno'
-seoDescription: 'Lagunas de Villafáfila, en Zamora: la reserva natural con la población de avutardas más importante del mundo y miles de gansos que pasan aquí el invierno. Casa del Parque El Palomar, cuándo ir, horario y qué ver.'
+seoDescription: 'Lagunas de Villafáfila (Zamora): avutardas todo el año y miles de gansos en invierno. Casa del Parque, cuándo ir, horario y qué ver.'
 date: 2026-11-19T16:00:00.000Z
 lugar: 'Villafáfila'
 provincia: 'Zamora'

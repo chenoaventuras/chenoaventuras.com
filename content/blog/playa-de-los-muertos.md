@@ -1,7 +1,7 @@
 ---
 title: 'Playa de los Muertos (Carboneras): cómo llegar a la playa salvaje de Cabo de Gata'
 seoTitle: 'Playa de los Muertos (Almería): cómo llegar, parking y bajada'
-seoDescription: 'Playa de los Muertos, en Carboneras (Cabo de Gata): cómo llegar, aparcamiento, la bajada a pie, qué llevar (no hay servicios), por qué se llama así y la Mesa de Roldán.'
+seoDescription: 'Playa de los Muertos (Carboneras): cómo llegar, aparcamiento, la bajada a pie, qué llevar, por qué se llama así y la Mesa de Roldán.'
 date: 2026-11-22T17:00:00.000Z
 lugar: 'Playa de los Muertos'
 lat: 36.9447

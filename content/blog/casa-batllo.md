@@ -1,7 +1,7 @@
 ---
 title: 'Casa Batlló: precio de las entradas, horario y qué ver en la casa de Gaudí'
 seoTitle: 'Casa Batlló: precio de entradas, horario y visita nocturna'
-seoDescription: 'Casa Batlló (Barcelona): precio de las entradas (desde 29 €), horario, visita nocturna de invierno, niños gratis, qué ver (fachada, patio de luces, desván y azotea del dragón) y cómo llegar.'
+seoDescription: 'Casa Batlló: entradas desde 29 €, horario, visita nocturna de invierno, niños gratis, qué ver por dentro y en la azotea, y cómo llegar.'
 date: 2026-11-23T12:30:00.000Z
 lugar: 'Casa Batlló'
 lat: 41.3916

@@ -1,7 +1,7 @@
 ---
 title: 'Moros y Cristianos de Villena 2027: fechas, la Entrada y las 14 comparsas'
 seoTitle: 'Moros y Cristianos de Villena 2027: fechas y programa'
-seoDescription: 'Moros y Cristianos de Villena 2027: del 4 al 9 de septiembre. La Entrada con el bando moro primero, las Embajadas en el castillo, la Cabalgata y las 14 comparsas. Guía y consejos.'
+seoDescription: 'Moros y Cristianos de Villena 2027: del 4 al 9 de septiembre. La Entrada, las Embajadas en el castillo, la Cabalgata y 14 comparsas.'
 date: 2026-12-28T10:00:00.000Z
 lugar: 'Villena'
 provincia: 'Alicante'

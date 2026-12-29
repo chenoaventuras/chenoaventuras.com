@@ -1,7 +1,7 @@
 ---
 title: 'Qué reservar en Madrid: entradas y tours que conviene comprar antes de ir'
 seoTitle: 'Qué reservar en Madrid: entradas, tours y excursiones'
-seoDescription: 'Qué reservar en Madrid antes de viajar: Palacio Real, Museo del Prado, tours a pie y excursiones a Toledo, Segovia y El Escorial. Qué comprar online y qué no hace falta.'
+seoDescription: 'Qué reservar en Madrid antes de viajar: Palacio Real, Prado, tours a pie y excursiones a Toledo, Segovia y El Escorial. Y qué no hace falta.'
 date: 2026-12-11T12:00:00.000Z
 updated: 2026-12-28
 lugar: 'Madrid'

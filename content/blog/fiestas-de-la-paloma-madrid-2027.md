@@ -1,7 +1,7 @@
 ---
 title: 'Fiestas de la Paloma 2027 en Madrid: fecha, procesión y verbenas'
 seoTitle: 'Fiestas de la Paloma Madrid 2027: fecha y programa'
-seoDescription: 'Fiestas de la Paloma 2027 en Madrid: en torno al 15 de agosto. Procesión de la Virgen por la calle de Toledo, verbenas con chotis, corralas y mantones. Qué ver y consejos para ir.'
+seoDescription: 'Fiestas de la Paloma 2027 en Madrid: en torno al 15 de agosto. Procesión por la calle de Toledo, verbenas con chotis y mantones.'
 date: 2026-12-28T22:00:00.000Z
 lugar: 'Madrid'
 provincia: 'Madrid'

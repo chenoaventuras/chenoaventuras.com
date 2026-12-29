@@ -1,7 +1,7 @@
 ---
 title: 'Villanueva de los Infantes: la plaza de Quevedo y el «lugar de La Mancha»'
 seoTitle: 'Qué ver en Villanueva de los Infantes: plaza mayor y Quevedo'
-seoDescription: 'Qué ver en Villanueva de los Infantes (Ciudad Real): la plaza mayor con balcones de madera, la iglesia de San Andrés, la celda donde murió Quevedo, la Casa del Caballero del Verde Gabán y por qué se dice que es el «lugar de La Mancha» del Quijote.'
+seoDescription: 'Qué ver en Villanueva de los Infantes: la plaza mayor, la celda donde murió Quevedo y por qué dicen que es el «lugar de La Mancha» del Quijote.'
 date: 2026-11-18T17:00:00.000Z
 lugar: 'Villanueva de los Infantes'
 provincia: 'Ciudad Real'

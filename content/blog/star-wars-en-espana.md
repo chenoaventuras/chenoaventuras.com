@@ -1,7 +1,7 @@
 ---
 title: 'Star Wars en España: los lugares reales de Sevilla, Fuerteventura, Valencia, Xàtiva y Montserrat'
 seoTitle: 'Star Wars en España: 5 lugares de rodaje que puedes visitar'
-seoDescription: 'Dónde se rodó Star Wars en España: la Plaza de España de Sevilla (Naboo), Fuerteventura (Han Solo), y Valencia, Xàtiva y Montserrat (Andor). Qué escena es cada sitio y cómo verlo.'
+seoDescription: 'Dónde se rodó Star Wars en España: Plaza de España de Sevilla, Fuerteventura, Valencia, Xàtiva y Montserrat. Qué escena es cada sitio.'
 date: 2026-12-28T13:00:00.000Z
 lugar: 'España'
 excerpt: 'Los cinco lugares de España donde se ha rodado Star Wars: qué película o serie, qué planeta es cada uno, qué se reconoce hoy y cómo visitarlo.'

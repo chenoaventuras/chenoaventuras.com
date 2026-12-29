@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Ferrol 2027: fechas, procesiones y Santo Entierro'
 seoTitle: 'Semana Santa de Ferrol 2027: fechas y procesiones'
-seoDescription: 'Semana Santa de Ferrol 2027: del 21 al 28 de marzo. Interés Turístico Internacional, cinco cofradías, Santo Encuentro del Viernes Santo y Santo Entierro. Guía y consejos.'
+seoDescription: 'Semana Santa de Ferrol 2027: del 21 al 28 de marzo. Cinco cofradías, Santo Encuentro del Viernes Santo y Santo Entierro. Consejos.'
 date: 2026-12-27T14:00:00.000Z
 lugar: 'Ferrol'
 provincia: 'A Coruña'

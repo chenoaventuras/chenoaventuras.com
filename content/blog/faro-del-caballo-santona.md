@@ -1,7 +1,7 @@
 ---
 title: 'Faro del Caballo: escaleras cerradas y cómo verlo ahora'
 seoTitle: 'Faro del Caballo cerrado: cómo verlo en barco o a pie'
-seoDescription: 'Las escaleras del Faro del Caballo, en Santoña, están cerradas por desprendimientos y sin fecha de reapertura. Cómo verlo en barco, desde qué mirador y la ruta por el Buciero.'
+seoDescription: 'Las escaleras del Faro del Caballo (Santoña) están cerradas por desprendimientos, sin fecha. Cómo verlo en barco, desde qué mirador y ruta.'
 updated: 2026-12-29
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Santoña'

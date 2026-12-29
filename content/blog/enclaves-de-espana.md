@@ -1,7 +1,7 @@
 ---
 title: 'Enclaves de España: mapa y lista de los territorios que están en otra provincia'
 seoTitle: 'Enclaves de España: mapa y lista completa (Treviño, Ademuz…)'
-seoDescription: 'Mapa y lista de los enclaves de España: Treviño, Ademuz, Petilla de Aragón, Villaverde, Orduña, Anchuras, Llívia… Por qué existen, cuál es el más grande y cuáles visitar.'
+seoDescription: 'Mapa y lista de los enclaves de España: Treviño, Ademuz, Petilla de Aragón, Villaverde, Orduña, Llívia… Por qué existen y cuáles visitar.'
 date: 2026-12-28T18:30:00.000Z
 excerpt: 'Un trozo de Burgos dentro de Álava, otro de Valencia entre Teruel y Cuenca, y un pueblo de Girona dentro de Francia. El mapa de los enclaves de España, por qué existen y cuáles merecen una escapada.'
 cover: /assets/img/blog/enclaves-de-espana/portada.webp

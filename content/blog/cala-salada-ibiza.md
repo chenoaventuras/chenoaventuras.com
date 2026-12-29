@@ -1,7 +1,7 @@
 ---
 title: 'Cala Salada y Cala Saladeta: cómo llegar a las calas turquesa de Ibiza'
 seoTitle: 'Cala Salada (Ibiza): cómo llegar, parking, bus y Cala Saladeta'
-seoDescription: 'Cala Salada y Saladeta (Ibiza): cómo llegar desde Sant Antoni, control de acceso en coche, parking, bus y barco, cómo pasar a Saladeta y el atardecer. Consejos y excursiones.'
+seoDescription: 'Cala Salada y Saladeta (Ibiza): cómo llegar desde Sant Antoni, control de acceso en coche, parking, bus, barco y atardecer.'
 date: 2026-11-22T15:00:00.000Z
 lugar: 'Cala Salada'
 lat: 39.0115

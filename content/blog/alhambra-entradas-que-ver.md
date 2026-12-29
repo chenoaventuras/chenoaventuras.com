@@ -1,7 +1,7 @@
 ---
 title: 'Alhambra de Granada: cómo conseguir entradas, qué incluye cada ticket y qué ver'
 seoTitle: 'Alhambra de Granada: entradas, precio, horario y qué ver'
-seoDescription: 'Alhambra de Granada: precio de la entrada (22,27 €), horario de invierno y verano, visita nocturna, qué es gratis, cómo conseguir entradas y qué incluye (Palacios Nazaríes, Generalife y Alcazaba).'
+seoDescription: 'Alhambra de Granada: entrada 22,27 €, horario de invierno y verano, visita nocturna, qué es gratis y cómo conseguir entradas.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Alhambra de Granada'
 lat: 37.1761

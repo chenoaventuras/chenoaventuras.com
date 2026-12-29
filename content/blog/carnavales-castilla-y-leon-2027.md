@@ -1,7 +1,7 @@
 ---
 title: 'Carnavales de Castilla y León 2027: fechas y los mejores pueblos para vivirlos'
 seoTitle: 'Carnavales de Castilla y León 2027: fechas y los mejores'
-seoDescription: 'Carnaval 2027 en Castilla y León: Ciudad Rodrigo (5-9 feb), La Bañeza (5-14 feb), Toro, Cebreros y los cucurrumachos de Navalosa. Fechas, qué pasa cada día y cuál elegir.'
+seoDescription: 'Carnaval 2027 en Castilla y León: Ciudad Rodrigo (5-9 feb), La Bañeza (5-14 feb), Toro, Cebreros y Navalosa. Fechas y cuál elegir.'
 date: 2026-12-28T12:00:00.000Z
 lugar: 'Carnavales de Castilla y León'
 lat: 41.6523

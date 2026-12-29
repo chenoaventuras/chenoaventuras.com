@@ -1,7 +1,7 @@
 ---
 title: 'Park Güell: entradas, qué ver y la urbanización de lujo que fracasó'
 seoTitle: 'Park Güell: precio de la entrada (18 €), horario y qué ver'
-seoDescription: 'Park Güell en Barcelona: la entrada a la Zona Monumental cuesta 18 € en 2026 y hay que reservar hora. Qué ver (el dragón, el banco ondulante, la Sala Hipóstila), horario de invierno y cómo llegar en metro o bus.'
+seoDescription: 'Park Güell: la entrada a la Zona Monumental cuesta 18 € en 2026 y se reserva con hora. Qué ver, horario de invierno y cómo llegar en metro o bus.'
 date: 2026-11-18T13:00:00.000Z
 lugar: 'Park Güell'
 provincia: 'Barcelona'

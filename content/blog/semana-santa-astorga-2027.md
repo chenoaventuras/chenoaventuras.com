@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Astorga 2027: fechas, Desenclavo y procesiones'
 seoTitle: 'Semana Santa de Astorga 2027: fechas y procesiones'
-seoDescription: 'Semana Santa de Astorga 2027: del 21 al 28 de marzo. Interés Turístico Nacional, ocho cofradías, Encuentro, Desenclavo en la Plaza Mayor y procesiones. Guía y consejos.'
+seoDescription: 'Semana Santa de Astorga 2027: del 21 al 28 de marzo. Ocho cofradías, el Encuentro y el Desenclavo en la Plaza Mayor. Guía y consejos.'
 date: 2026-12-27T13:00:00.000Z
 lugar: 'Astorga'
 provincia: 'León'

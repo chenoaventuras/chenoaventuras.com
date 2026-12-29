@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval de Águilas 2027: fechas, desfiles y la Mussona'
 seoTitle: 'Carnaval de Águilas 2027: fechas, desfiles y Quema de Don Carnal'
-seoDescription: 'Carnaval de Águilas 2027 (Murcia): del 30 de enero al 20 de febrero. Suelta de la Mussona el 4 de febrero, grandes desfiles el 7, 9 y 13, y Quema de Don Carnal. Qué ver y cómo llegar.'
+seoDescription: 'Carnaval de Águilas 2027 (Murcia): del 30 de enero al 20 de febrero. La Mussona, el día 4, y grandes desfiles el 7, 9 y 13. Cómo llegar.'
 date: 2026-12-18T12:00:00.000Z
 lugar: 'Carnaval de Águilas'
 provincia: 'Murcia'

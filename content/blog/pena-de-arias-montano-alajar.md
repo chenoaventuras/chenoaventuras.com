@@ -1,7 +1,7 @@
 ---
 title: 'Peña de Arias Montano: el mirador de la Sierra de Aracena sobre Alájar'
 seoTitle: 'Peña de Arias Montano (Alájar): mirador, ermita y qué ver'
-seoDescription: 'La Peña de Arias Montano, en Alájar (Huelva): un mirador natural sobre la Sierra de Aracena con la ermita de la Reina de los Ángeles, sus campanarios blancos y la historia del humanista de Felipe II que se retiró aquí. Qué ver y cómo llegar.'
+seoDescription: 'Peña de Arias Montano, en Alájar (Huelva): el mirador sobre la Sierra de Aracena, la ermita de la Reina de los Ángeles y cómo llegar.'
 date: 2026-11-20T13:00:00.000Z
 updated: 2026-12-08
 lugar: 'Alájar'

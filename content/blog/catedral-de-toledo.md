@@ -1,7 +1,7 @@
 ---
 title: 'Catedral de Toledo: precio, horario y qué ver en la Catedral Primada'
 seoTitle: 'Catedral de Toledo: precio de la entrada, horario y qué ver'
-seoDescription: 'Catedral Primada de Toledo: precio de la entrada (12 €), horario de lunes a domingo, quién entra gratis, qué ver (el Transparente, el coro, la sacristía con El Greco) y el espectáculo nocturno Lumina.'
+seoDescription: 'Catedral de Toledo: entrada 12 €, horario de lunes a domingo, quién entra gratis, qué ver (Transparente, El Greco) y el espectáculo Lumina.'
 date: 2026-11-23T17:00:00.000Z
 lugar: 'Catedral de Toledo'
 lat: 39.8570

@@ -1,7 +1,7 @@
 ---
 title: 'Castillo de Vélez-Blanco: el patio que acabó en Nueva York'
 seoTitle: 'Castillo de Vélez-Blanco: horario y obras'
-seoDescription: 'Castillo de Vélez-Blanco (Almería): entrada gratis, qué días abre, qué se ve con las obras y la historia del patio de mármol que está en el Metropolitan de Nueva York.'
+seoDescription: 'Castillo de Vélez-Blanco (Almería): entrada gratis, qué días abre, qué se ve con las obras y por qué su patio está en Nueva York.'
 date: 2026-12-28T21:20:00.000Z
 lugar: 'Castillo de Vélez-Blanco, Almería'
 provincia: 'Almería'

@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval de Cartagena 2027: programa, recorridos y entradas'
 seoTitle: 'Carnaval de Cartagena 2027: programa, desfiles y entradas'
-seoDescription: 'Carnaval de Cartagena (Murcia) 2027, del 29 de enero al 9 de febrero. Programa día a día, recorrido del Gran Pasacalles del sábado 6, chirigotas, gala drag y entradas.'
+seoDescription: 'Carnaval de Cartagena 2027: del 29 de enero al 9 de febrero. Programa, recorrido del Gran Pasacalles del sábado 6, chirigotas y entradas.'
 date: 2026-12-28T20:00:00.000Z
 lugar: 'Cartagena'
 provincia: 'Murcia'

@@ -1,7 +1,7 @@
 ---
 title: 'Sos del Rey Católico: el pueblo de piedra donde nació Fernando el Católico'
 seoTitle: 'Qué ver en Sos del Rey Católico: Palacio de Sada y San Esteban'
-seoDescription: 'Qué ver en Sos del Rey Católico (Zaragoza): el Palacio de Sada donde nació Fernando el Católico en 1452, la iglesia de San Esteban y su cripta pintada, la judería, las murallas y el pueblo donde se rodó La vaquilla.'
+seoDescription: 'Qué ver en Sos del Rey Católico (Zaragoza): el palacio donde nació Fernando el Católico, la cripta pintada, la judería y La vaquilla.'
 date: 2026-11-19T10:00:00.000Z
 lugar: 'Sos del Rey Católico'
 provincia: 'Zaragoza'

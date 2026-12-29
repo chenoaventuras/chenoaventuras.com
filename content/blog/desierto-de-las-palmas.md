@@ -1,7 +1,7 @@
 ---
 title: 'Desierto de las Palmas: montañas rojas y monasterios sobre el mar'
 seoTitle: 'Desierto de las Palmas: subir al Bartolo, monasterio y rutas'
-seoDescription: 'Qué ver en el Desierto de las Palmas (Castellón): la subida al Bartolo (729 m) con vistas al Mediterráneo, las ruinas del monasterio carmelita, las ermitas, las rocas rojas de rodeno y rutas cerca de Benicàssim. Por qué se llama «desierto» sin serlo.'
+seoDescription: 'Desierto de las Palmas (Castellón): subida al Bartolo, ruinas del monasterio, rocas rojas y rutas cerca de Benicàssim. Por qué se llama así.'
 date: 2026-11-18T18:00:00.000Z
 lugar: 'Desierto de las Palmas'
 provincia: 'Castellón'

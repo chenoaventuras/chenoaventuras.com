@@ -1,7 +1,7 @@
 ---
 title: 'Fiestas de España 2027: calendario mes a mes, con fechas y guías'
 seoTitle: 'Fiestas de España 2027: calendario mes a mes'
-seoDescription: 'Calendario de fiestas de España 2027 mes a mes: Carnavales, Fallas, Semana Santa, Feria de Abril, San Fermín, Tomatina y más de 60 citas, con su fecha y su guía.'
+seoDescription: 'Fiestas de España 2027 mes a mes: Carnavales, Fallas, Semana Santa, Feria de Abril, San Fermín, Tomatina y más de 60 citas con su fecha.'
 date: 2026-12-28T21:25:00.000Z
 lugar: 'Fiestas de toda España'
 lat: 40.4168

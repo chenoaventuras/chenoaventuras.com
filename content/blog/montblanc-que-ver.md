@@ -1,7 +1,7 @@
 ---
 title: 'Montblanc: el pueblo donde Sant Jordi mató al dragón'
 seoTitle: 'Qué ver en Montblanc (Tarragona): Sant Jordi y la muralla'
-seoDescription: 'Qué ver en Montblanc (Tarragona): su muralla medieval, el Portal de Sant Jordi donde según la leyenda mató al dragón, Santa Maria la Major, el Pont Vell y Poblet.'
+seoDescription: 'Qué ver en Montblanc (Tarragona): la muralla medieval, el portal donde Sant Jordi mató al dragón, Santa Maria la Major y Poblet.'
 date: 2026-10-11T08:00:00.000Z
 lugar: 'Montblanc'
 lat: 41.3757

@@ -1,7 +1,7 @@
 ---
 title: "Playa de Nogales, La Palma: la playa de arena negra bajo un acantilado verde (y por qué hay que ir con cuidado)"
 seoTitle: "Playa de Nogales (La Palma): cómo llegar, baño y seguridad"
-seoDescription: "Playa de Nogales, en Puntallana (La Palma): playa de arena negra bajo un acantilado verde. Cómo llegar a pie, riesgos del baño, cierres por desprendimientos y qué ver cerca, como el Cubo de La Galga."
+seoDescription: 'Playa de Nogales, en Puntallana (La Palma): arena negra bajo un acantilado verde. Cómo llegar a pie, riesgos del baño y cierres.'
 date: 2026-11-11T12:00:00.000Z
 lugar: "Playa de Nogales (La Palma)"
 provincia: Santa Cruz de Tenerife

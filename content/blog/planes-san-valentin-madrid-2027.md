@@ -1,7 +1,7 @@
 ---
 title: 'Planes de San Valentín en Madrid 2027: ideas para parejas (gratis y con capricho)'
 seoTitle: 'Planes de San Valentín en Madrid 2027: ideas para parejas'
-seoDescription: 'Planes de San Valentín en Madrid 2027 (domingo 14 de febrero): atardecer en Debod, Retiro, azoteas, museos y escapadas a Toledo o Segovia. Gratis y con capricho.'
+seoDescription: 'San Valentín en Madrid 2027, domingo 14 de febrero: atardecer en Debod, Retiro, azoteas, museos y escapadas a Toledo o Segovia.'
 date: 2026-12-23T18:00:00.000Z
 lugar: 'Madrid'
 provincia: 'Madrid'

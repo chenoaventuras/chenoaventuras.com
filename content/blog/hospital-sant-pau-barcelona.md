@@ -1,7 +1,7 @@
 ---
 title: 'Hospital de Sant Pau en Barcelona: precio 2027, horario y qué ver en el recinto modernista'
 seoTitle: 'Hospital de Sant Pau: precio 2027, horario y visita'
-seoDescription: 'Visitar el Recinto Modernista de Sant Pau en Barcelona: precio 2027, horario, días gratis y qué ver en el hospital más bonito, a 10 minutos de la Sagrada Família.'
+seoDescription: 'Recinto Modernista de Sant Pau (Barcelona): precio 2027, horario, días gratis y qué ver, a 10 minutos de la Sagrada Família.'
 date: 2026-12-28T21:25:00.000Z
 lugar: 'Sant Pau, Barcelona'
 provincia: 'Barcelona'

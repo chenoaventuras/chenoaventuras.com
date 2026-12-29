@@ -1,7 +1,7 @@
 ---
 title: 'Bando de la Huerta y Entierro de la Sardina 2027: guía de las fiestas de Murcia'
 seoTitle: 'Bando de la Huerta 2027 y Entierro de la Sardina: fechas'
-seoDescription: 'Bando de la Huerta 2027: martes 30 de marzo. Entierro de la Sardina: sábado 3 de abril. Horarios, recorridos, precios de las barracas y dónde ver los desfiles en Murcia.'
+seoDescription: 'Bando de la Huerta 2027: martes 30 de marzo. Entierro de la Sardina: sábado 3 de abril. Horarios, recorridos y precios de las barracas.'
 date: 2026-12-28T21:25:00.000Z
 lugar: 'Murcia'
 provincia: 'Murcia'

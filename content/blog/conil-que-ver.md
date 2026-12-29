@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Conil de la Frontera: calas rojas, pueblo blanco y atún de almadraba'
 seoTitle: 'Qué ver en Conil: 9 sitios y las calas de Roche, una a una'
-seoDescription: 'Qué ver en Conil de la Frontera: calas de Roche y cómo se baja a cada una, Torre de Guzmán, La Chanca y cuándo ver la almadraba. Horarios, fiestas de 2027 y mapa.'
+seoDescription: 'Qué ver en Conil de la Frontera: calas de Roche y cómo se baja a cada una, Torre de Guzmán, La Chanca, almadraba y fiestas de 2027.'
 date: 2026-12-28T21:15:00.000Z
 lugar: 'Conil de la Frontera, Cádiz'
 provincia: 'Cádiz'

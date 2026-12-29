@@ -1,7 +1,7 @@
 ---
 title: "Salinas y faros de Fuencaliente: la punta sur de La Palma, con sal blanca sobre lava negra"
 seoTitle: "Salinas y Faros de Fuencaliente (La Palma): qué ver y cómo ir"
-seoDescription: "Salinas de Fuencaliente y sus dos faros, en la punta sur de La Palma: historia, el faro viejo y el nuevo, centro de interpretación de la reserva marina, cómo llegar y qué ver cerca."
+seoDescription: 'Salinas de Fuencaliente y sus dos faros, en la punta sur de La Palma: historia, centro de la reserva marina, cómo llegar y qué ver cerca.'
 date: 2026-11-11T12:00:00.000Z
 lugar: "Salinas y faros de Fuencaliente (La Palma)"
 provincia: Santa Cruz de Tenerife

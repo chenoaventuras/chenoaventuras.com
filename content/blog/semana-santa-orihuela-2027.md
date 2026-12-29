@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Orihuela 2027: fechas, los Armaos, la Diablesa y Salzillo'
 seoTitle: 'Semana Santa de Orihuela 2027: fechas y procesiones'
-seoDescription: 'Semana Santa de Orihuela 2027: del 21 al 28 de marzo. Los Armaos, la Diablesa del Santo Entierro, el Canto de la Pasión y las obras de Salzillo. Guía y consejos.'
+seoDescription: 'Semana Santa de Orihuela 2027: del 21 al 28 de marzo. Los Armaos, la Diablesa, el Canto de la Pasión y las obras de Salzillo.'
 date: 2026-12-27T18:00:00.000Z
 lugar: 'Orihuela'
 provincia: 'Alicante'

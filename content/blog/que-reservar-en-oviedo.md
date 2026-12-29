@@ -1,7 +1,7 @@
 ---
 title: 'Qué reservar en Oviedo: catedral, free tour y excursiones por Asturias'
 seoTitle: 'Qué reservar en Oviedo: catedral, tours y excursiones'
-seoDescription: 'Qué reservar en Oviedo antes de ir: visita guiada por la ciudad y la catedral, y excursiones a Covadonga, Llanes, Cudillero, Luarca y la playa de Las Catedrales.'
+seoDescription: 'Qué reservar en Oviedo antes de ir: visita guiada con la catedral y excursiones a Covadonga, Llanes, Cudillero y Las Catedrales.'
 date: 2026-12-11T23:00:00.000Z
 updated: 2026-12-11
 lugar: 'Oviedo'

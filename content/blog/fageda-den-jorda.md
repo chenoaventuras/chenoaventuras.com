@@ -1,7 +1,7 @@
 ---
 title: 'Fageda d''en Jordà: el hayedo que creció sobre un volcán'
 seoTitle: 'Fageda d''en Jordà: rutas, parking y cuándo ir'
-seoDescription: 'La Fageda d''en Jordà (Girona): rutas de 35 minutos a 4 horas, aparcamiento y precios, cómo ir en bus, cuándo ver el otoño y los volcanes Santa Margarida y Croscat.'
+seoDescription: 'La Fageda d''en Jordà (Girona): rutas de 35 minutos a 4 horas, aparcamiento y precios, cómo ir en bus y cuándo ver el otoño.'
 date: 2026-12-28T21:20:00.000Z
 lugar: 'Fageda d''en Jordà, Girona'
 provincia: 'Girona'

@@ -1,7 +1,7 @@
 ---
 title: 'Acuario de Gijón: qué ver, cuánto dura la visita y cómo llegar'
 seoTitle: 'Acuario de Gijón: precio de la entrada, horario y qué ver'
-seoDescription: 'BIOPARC Acuario de Gijón: precio de las entradas (21,50 € adultos, 13 € niños), horario, cuánto dura la visita, dónde aparcar gratis, autobuses y qué ver dentro.'
+seoDescription: 'Acuario de Gijón (BIOPARC): entradas a 21,50 € adultos y 13 € niños, horario, cuánto dura la visita, dónde aparcar gratis y qué ver.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Acuario de Gijón'
 lat: 43.5456

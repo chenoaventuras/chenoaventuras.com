@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval de Vinaròs 2027: fechas, desfiles, entradas y cómo vivirlo'
 seoTitle: 'Carnaval de Vinaròs 2027: fechas, desfiles y entradas'
-seoDescription: 'El Carnaval de Vinaròs 2027 es del 23 de enero al 8 de febrero. Qué días son los grandes desfiles y la gala, dónde se ven, entradas, aparcamiento y qué ver cerca.'
+seoDescription: 'Carnaval de Vinaròs 2027: del 23 de enero al 8 de febrero. Días de los grandes desfiles y la gala, dónde verlos, entradas y aparcamiento.'
 updated: 2026-12-29
 date: 2026-12-28T18:00:00.000Z
 lugar: 'Vinaròs'

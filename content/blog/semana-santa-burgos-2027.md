@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Burgos 2027: fechas, procesiones y el Santo Entierro'
 seoTitle: 'Semana Santa de Burgos 2027: fechas y procesiones'
-seoDescription: 'Semana Santa de Burgos 2027: del 21 al 28 de marzo. Procesión de las Siete Palabras, el Encuentro del Jueves Santo, el Desenclavo y el Santo Entierro con 18 pasos. Guía y consejos.'
+seoDescription: 'Semana Santa de Burgos 2027: del 21 al 28 de marzo. El Encuentro del Jueves Santo, el Desenclavo y el Santo Entierro con 18 pasos.'
 date: 2026-12-27T10:00:00.000Z
 lugar: 'Burgos'
 provincia: 'Burgos'

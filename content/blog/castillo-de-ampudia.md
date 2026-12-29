@@ -1,7 +1,7 @@
 ---
 title: 'Castillo de Ampudia: el castillo de cuento de Tierra de Campos (Palencia)'
 seoTitle: 'Castillo de Ampudia (Palencia): visita, qué ver y cómo llegar'
-seoDescription: 'Qué ver en Ampudia (Palencia): su castillo del siglo XV con la colección Eugenio Fontaneda, los soportales de la calle Corredera y la colegiata de San Miguel, la «Giralda de Campos». Cómo visitarlo y qué combinar.'
+seoDescription: 'Castillo de Ampudia (Palencia): cómo visitarlo, la colección Fontaneda, los soportales de la calle Corredera y la «Giralda de Campos».'
 date: 2026-11-19T14:00:00.000Z
 updated: 2026-12-11
 lugar: 'Ampudia'

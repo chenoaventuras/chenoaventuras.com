@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Marbella: casco antiguo, Puerto Banús, dunas y La Concha'
 seoTitle: 'Qué ver en Marbella: 11 sitios más allá de Puerto Banús'
-seoDescription: 'Qué ver en Marbella en uno o dos días: la plaza de los Naranjos, el castillo, esculturas de Dalí, una villa romana gratis, dunas y Puerto Banús. Horarios y ruta.'
+seoDescription: 'Qué ver en Marbella en uno o dos días: plaza de los Naranjos, esculturas de Dalí, una villa romana gratis, dunas y Puerto Banús. Ruta.'
 date: 2026-12-28T21:00:00.000Z
 lugar: 'Marbella, Málaga'
 provincia: 'Málaga'

@@ -1,7 +1,7 @@
 ---
 title: 'Final del Falla 2027: cuándo es, calendario del COAC y dónde verla'
 seoTitle: 'Final del Falla 2027: viernes 5 de febrero. Calendario COAC'
-seoDescription: 'La final del Falla 2027 es el viernes 5 de febrero a las 20:00. Calendario del COAC, orden de actuación de las preliminares, precio de las entradas y dónde verlo.'
+seoDescription: 'La final del Falla 2027 es el viernes 5 de febrero a las 20:00. Calendario del COAC, orden de actuación, precio de entradas y dónde verlo.'
 date: 2026-12-28T18:00:00.000Z
 lugar: 'Gran Teatro Falla, Cádiz'
 provincia: 'Cádiz'

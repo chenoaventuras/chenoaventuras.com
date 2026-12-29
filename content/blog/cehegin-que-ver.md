@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Cehegín: el casco histórico de los cien escudos y Begastri'
 seoTitle: 'Qué ver en Cehegín: casco antiguo, Begastri y Ferrero 2026'
-seoDescription: 'Qué ver en Cehegín (Murcia): su casco antiguo con más de cien escudos, la iglesia de la Magdalena, el Museo Arqueológico, Begastri y el Santuario de la Virgen de las Maravillas.'
+seoDescription: 'Qué ver en Cehegín (Murcia): casco antiguo con más de cien escudos, la Magdalena, el Museo Arqueológico, Begastri y las Maravillas.'
 date: 2026-11-23T17:00:00.000Z
 updated: 2026-12-08
 lugar: 'Cehegín'

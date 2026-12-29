@@ -1,6 +1,6 @@
 ---
 title: 'Guadalest: qué ver en uno de los pueblos más bonitos de España'
-seoDescription: 'Qué ver en Guadalest (Alicante): el castillo de San José y su túnel, el embalse turquesa, los museos, horario y precio, cómo llegar desde Benidorm y dónde aparcar.'
+seoDescription: 'Qué ver en Guadalest (Alicante): castillo de San José, embalse turquesa y museos. Horario, precio, cómo llegar desde Benidorm y dónde aparcar.'
 date: 2026-08-13T18:28:28.000Z
 lugar: 'Guadalest'
 seoTitle: 'Guadalest: qué ver, horario del castillo y cómo llegar'

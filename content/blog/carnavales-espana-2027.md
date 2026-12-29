@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval 2027 en España: fechas de 53 carnavales y los 7 mejores'
 seoTitle: 'Carnaval 2027: cuándo es (martes 9 de febrero) y los mejores de España'
-seoDescription: 'Carnaval 2027: el martes es el 9 de febrero. Fechas de 53 carnavales de España con buscador: Cádiz, Tenerife, Las Palmas, Córdoba, Tarragona, Vinaròs, Xinzo, Cartagena…'
+seoDescription: 'Carnaval 2027: el martes es el 9 de febrero. Fechas de más de 50 carnavales con buscador: Cádiz, Tenerife, Las Palmas, Xinzo, Vinaròs…'
 date: 2026-12-07T19:00:00.000Z
 updated: 2026-12-29
 lugar: 'Carnavales de España'

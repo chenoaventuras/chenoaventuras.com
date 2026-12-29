@@ -1,7 +1,7 @@
 ---
 title: 'Catedral de Santiago: horario, precio del museo, cubiertas y botafumeiro'
 seoTitle: 'Catedral de Santiago: horario, entradas, cubiertas y botafumeiro'
-seoDescription: 'Catedral de Santiago de Compostela: entrada gratis y horario, precio del Museo con el Pórtico de la Gloria (23 €), visita a las cubiertas (15 €), botafumeiro, misa del peregrino y obras 2026.'
+seoDescription: 'Catedral de Santiago: entrada gratis, horario, museo con Pórtico de la Gloria (23 €), cubiertas (15 €), botafumeiro y misa del peregrino.'
 date: 2026-11-23T15:30:00.000Z
 lugar: 'Catedral de Santiago de Compostela'
 lat: 42.8806

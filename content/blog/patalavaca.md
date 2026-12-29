@@ -1,7 +1,7 @@
 ---
 title: 'Playa de Patalavaca (Mogán): arena oscura, aguas tranquilas y Anfi del Mar al lado'
 seoTitle: 'Playa de Patalavaca (Mogán): cómo llegar, aparcar y qué hay cerca'
-seoDescription: 'Playa de Patalavaca (Mogán, Gran Canaria): arena oscura y mar tranquilo junto a Anfi del Mar. Cómo llegar, dónde aparcar, el paseo hasta Arguineguín y planes cerca.'
+seoDescription: 'Playa de Patalavaca (Gran Canaria): arena oscura y mar tranquilo junto a Anfi. Cómo llegar, dónde aparcar y el paseo hasta Arguineguín.'
 updated: 2026-11-03
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Playa de Patalavaca'

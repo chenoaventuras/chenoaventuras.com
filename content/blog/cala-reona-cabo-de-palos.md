@@ -1,7 +1,7 @@
 ---
 title: 'Cala Reona: la cala de arena dorada junto a Cabo de Palos y Calblanque'
 seoTitle: 'Cala Reona (Cabo de Palos): cómo llegar, parking y qué ver'
-seoDescription: 'Cala Reona, en Cabo de Palos (Cartagena): una cala de 200 metros de arena fina dorada, a la entrada del Parque Regional de Calblanque, con aparcamiento gratuito, aseos y vistas al faro. Cómo llegar, cuándo ir y qué hacer cerca.'
+seoDescription: 'Cala Reona (Cabo de Palos): 200 metros de arena dorada junto a Calblanque, con parking gratis y vistas al faro. Cómo llegar y cuándo ir.'
 date: 2026-11-19T13:00:00.000Z
 lugar: 'Cala Reona'
 provincia: 'Murcia'

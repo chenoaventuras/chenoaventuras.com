@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Aýna: la «Suiza manchega» donde se rodó Amanece, que no es poco'
 seoTitle: 'Qué ver en Aýna: Mirador del Diablo y la Suiza manchega'
-seoDescription: 'Qué ver en Aýna (Albacete), la «Suiza manchega»: el Mirador del Diablo sobre el río Mundo, el pueblo colgado de la roca, la Cueva del Niño con arte rupestre y los escenarios de Amanece, que no es poco.'
+seoDescription: 'Qué ver en Aýna (Albacete), la «Suiza manchega»: Mirador del Diablo, Cueva del Niño y los escenarios de Amanece, que no es poco.'
 date: 2026-11-19T12:00:00.000Z
 lugar: 'Aýna'
 provincia: 'Albacete'

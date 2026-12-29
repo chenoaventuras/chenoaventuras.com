@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Viveiro: la Porta de Carlos V, el mirador de San Roque y su ría'
 seoTitle: 'Qué ver en Viveiro (Lugo): casco histórico, San Roque y playas'
-seoDescription: 'Qué ver en Viveiro, en la Mariña lucense: la Porta de Carlos V de 1548, el casco histórico amurallado, la Ponte da Misericordia, el mirador y la ermita de San Roque y la costa de la ría. Cómo llegar y qué ver cerca.'
+seoDescription: 'Qué ver en Viveiro (Lugo): la Porta de Carlos V, el casco amurallado, la Ponte da Misericordia, el mirador de San Roque y las playas de la ría.'
 date: 2026-11-29T21:30:00.000Z
 updated: 2026-12-11
 lugar: 'Viveiro'

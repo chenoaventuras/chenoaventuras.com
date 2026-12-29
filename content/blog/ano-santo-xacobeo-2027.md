@@ -1,7 +1,7 @@
 ---
 title: 'Año Santo Xacobeo 2027: qué es, cuándo empieza y cómo ganar el jubileo'
 seoTitle: 'Año Santo Xacobeo 2027: fechas, jubileo y Camino'
-seoDescription: 'Año Santo Compostelano 2027: apertura de la Puerta Santa, qué es el jubileo, cómo ganar la indulgencia, la Compostela y qué Caminos hacer. Guía con datos de la Catedral de Santiago.'
+seoDescription: 'Año Santo Compostelano 2027: apertura de la Puerta Santa, qué es el jubileo, cómo ganar la indulgencia, la Compostela y qué Camino hacer.'
 date: 2026-12-28T23:00:00.000Z
 lugar: 'Santiago de Compostela'
 provincia: 'A Coruña'

@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Cadaqués: el pueblo blanco de Dalí junto al Cap de Creus'
 seoTitle: 'Qué ver en Cadaqués: casco antiguo, Portlligat y Cap de Creus'
-seoDescription: 'Qué ver en Cadaqués (Girona): el casco antiguo y la iglesia de Santa Maria, el paseo marítimo, la Casa de Dalí en Portlligat (15,50 €, con reserva), el faro del Cap de Creus, cómo llegar y excursiones desde Barcelona.'
+seoDescription: 'Qué ver en Cadaqués (Girona): casco antiguo, Casa de Dalí en Portlligat (15,50 €, con reserva), Cap de Creus, cómo llegar y excursiones.'
 date: 2026-11-24T11:00:00.000Z
 lugar: 'Cadaqués'
 lat: 42.2886

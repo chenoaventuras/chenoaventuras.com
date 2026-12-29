@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Salamanca 2027: fechas, procesiones y la Plaza Mayor'
 seoTitle: 'Semana Santa de Salamanca 2027: fechas, procesiones y consejos'
-seoDescription: 'Semana Santa de Salamanca 2027: del 21 al 28 de marzo. 18 cofradías, el Santo Entierro y los pasos en la Plaza Mayor. Qué ver, historia y consejos para organizar la visita.'
+seoDescription: 'Semana Santa de Salamanca 2027: del 21 al 28 de marzo. 18 cofradías, el Santo Entierro y los pasos en la Plaza Mayor. Qué ver y consejos.'
 date: 2026-12-28T10:00:00.000Z
 lugar: 'Salamanca'
 provincia: 'Salamanca'

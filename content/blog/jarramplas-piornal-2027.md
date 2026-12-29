@@ -1,7 +1,7 @@
 ---
 title: 'Jarramplas de Piornal 2027: el diablo al que lanzan nabos'
 seoTitle: 'Jarramplas 2027 en Piornal: 19 y 20 de enero, qué es y cómo verlo'
-seoDescription: 'Jarramplas 2027: el 19 y 20 de enero en Piornal (Cáceres), un hombre vestido de diablo recorre el pueblo bajo una lluvia de nabos. Qué es, cómo verlo y consejos.'
+seoDescription: 'Jarramplas 2027: 19 y 20 de enero en Piornal (Cáceres), un diablo recorre el pueblo bajo una lluvia de nabos. Qué es y cómo verlo.'
 date: 2026-12-27T13:00:00.000Z
 updated: 2026-12-29
 lugar: 'Piornal'

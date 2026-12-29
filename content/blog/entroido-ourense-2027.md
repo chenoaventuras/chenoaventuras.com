@@ -1,7 +1,7 @@
 ---
 title: 'Entroido en Ourense 2027: Laza, Xinzo y Verín (fechas y qué ver)'
 seoTitle: 'Entroido 2027 en Xinzo, Verín y Laza: programa y fechas'
-seoDescription: 'Entroido 2027 en Ourense: programa de Xinzo de Limia (16 enero-14 febrero, Gran Desfile el 9 a las 16:30), fechas de Verín y sus cigarróns, y la farrapada de Laza.'
+seoDescription: 'Entroido 2027 en Ourense: Xinzo, del 16 de enero al 14 de febrero, con Gran Desfile el día 9 a las 16:30. Fechas de Verín y Laza.'
 date: 2026-12-19T12:00:00.000Z
 updated: 2026-12-28
 lugar: 'Entroido de Ourense'

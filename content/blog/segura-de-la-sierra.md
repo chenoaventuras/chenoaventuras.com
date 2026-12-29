@@ -1,7 +1,7 @@
 ---
 title: 'Segura de la Sierra: el pueblo del castillo más alto de Jaén'
 seoTitle: 'Qué ver en Segura de la Sierra: castillo, baños árabes y vistas'
-seoDescription: 'Qué ver en Segura de la Sierra (Jaén), uno de los pueblos más bonitos de España: el castillo a más de 1.100 metros con vistas a la Sierra de Segura, los baños árabes, la plaza de toros junto a la muralla y el recuerdo de Jorge Manrique.'
+seoDescription: 'Qué ver en Segura de la Sierra (Jaén): el castillo a más de 1.100 metros, los baños árabes, la plaza de toros y la huella de Jorge Manrique.'
 date: 2026-11-19T16:00:00.000Z
 updated: 2026-12-29
 lugar: 'Segura de la Sierra'

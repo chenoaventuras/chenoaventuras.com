@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Miranda del Castañar: muralla, castillo y calles medievales (Sierra de Francia)'
 seoTitle: 'Qué ver en Miranda del Castañar: castillo y muralla'
-seoDescription: 'Qué ver en Miranda del Castañar (Salamanca): la muralla con cuatro puertas, el castillo con torre del homenaje y el casco histórico medieval. Cómo llegar y plan de medio día.'
+seoDescription: 'Qué ver en Miranda del Castañar (Salamanca): la muralla con cuatro puertas, el castillo y el casco medieval. Cómo llegar y plan de medio día.'
 date: 2026-12-06T18:00:00.000Z
 lugar: 'Miranda del Castañar'
 lat: 40.4842

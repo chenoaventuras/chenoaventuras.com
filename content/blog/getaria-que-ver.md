@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Getaria: el pueblo de Elcano, el Ratón y el pescado a la brasa'
 seoTitle: 'Qué ver en Getaria: el Ratón, Elcano, Balenciaga y txakoli'
-seoDescription: 'Qué ver en Getaria (Gipuzkoa): el monte San Antón o «Ratón de Getaria», la iglesia de San Salvador con su suelo inclinado, el monumento a Elcano en los 500 años de su muerte, el Museo Balenciaga, el txakoli y sus parrillas.'
+seoDescription: 'Qué ver en Getaria (Gipuzkoa): el Ratón, la iglesia de San Salvador y su suelo inclinado, el Museo Balenciaga, el txakoli y las parrillas.'
 date: 2026-11-19T15:00:00.000Z
 lugar: 'Getaria'
 provincia: 'Gipuzkoa'

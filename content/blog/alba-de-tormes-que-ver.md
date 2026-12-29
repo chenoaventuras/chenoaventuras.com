@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Alba de Tormes: la tumba de Santa Teresa, la basílica y el castillo de los Duques'
 seoTitle: 'Qué ver en Alba de Tormes: Santa Teresa, basílica y horarios'
-seoDescription: 'Qué ver en Alba de Tormes (Salamanca): el sepulcro de Santa Teresa en el convento de las Carmelitas, el museo CARMUS, la basílica teresiana y la torre del castillo. Horarios y cómo llegar desde Salamanca.'
+seoDescription: 'Qué ver en Alba de Tormes (Salamanca): el sepulcro de Santa Teresa, el museo CARMUS, la basílica y la torre del castillo. Horarios.'
 date: 2026-12-06T18:00:00.000Z
 lugar: 'Alba de Tormes'
 lat: 40.8247

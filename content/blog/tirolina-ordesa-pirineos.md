@@ -1,7 +1,7 @@
 ---
 title: 'Tirolina Ordesa Pirineos (Fiscal, Huesca): la más rápida del mundo, precio y cómo reservar'
 seoTitle: 'Tirolina Ordesa Pirineos: precio, horarios y cómo reservar'
-seoDescription: 'Tirolina Ordesa Pirineos, en Fiscal (Huesca): más de 2 km, hasta 160 km/h, precio desde 44,90 €, peso, vuelo en pareja, bono regalo y reapertura el 26 de febrero de 2027.'
+seoDescription: 'Tirolina Ordesa, en Fiscal (Huesca): más de 2 km y hasta 160 km/h, desde 44,90 €. Peso, vuelo en pareja y reapertura el 26 de febrero de 2027.'
 date: 2026-12-09T18:00:00.000Z
 updated: 2026-12-09
 destino: pirineo-aragones

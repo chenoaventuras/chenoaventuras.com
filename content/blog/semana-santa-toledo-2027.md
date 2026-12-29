@@ -1,7 +1,7 @@
 ---
 title: 'Semana Santa de Toledo 2027: fechas, procesiones y el Cristo de la Vega'
 seoTitle: 'Semana Santa de Toledo 2027: fechas, procesiones y horarios'
-seoDescription: 'Semana Santa de Toledo 2027: del 21 al 28 de marzo. Cristo de la Vega a medianoche, Silencio de madrugada y Santo Entierro por Zocodover. Fechas, horarios de referencia y consejos.'
+seoDescription: 'Semana Santa de Toledo 2027: del 21 al 28 de marzo. Cristo de la Vega a medianoche, Silencio de madrugada y Santo Entierro. Horarios.'
 date: 2026-12-27T18:00:00.000Z
 lugar: 'Toledo'
 provincia: 'Toledo'

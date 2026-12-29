@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en El Puerto de Santa María: castillo, bodegas y catamarán'
 seoTitle: 'Qué ver en El Puerto de Santa María (con horarios y catamarán)'
-seoDescription: 'Qué ver en El Puerto de Santa María: castillo de San Marcos (gratis los lunes), bodegas Osborne, playas y palacios. Horario del catamarán a Cádiz y ruta de un día.'
+seoDescription: 'Qué ver en El Puerto de Santa María: castillo (gratis los lunes), bodegas Osborne, playas y palacios. Horario del catamarán a Cádiz y ruta.'
 date: 2026-12-28T21:20:00.000Z
 lugar: 'El Puerto de Santa María, Cádiz'
 provincia: 'Cádiz'

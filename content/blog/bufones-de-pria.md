@@ -1,7 +1,7 @@
 ---
 title: 'Bufones de Pría: dónde están, cuándo «soplan» y cómo verlos con seguridad en Llanes'
 seoTitle: 'Bufones de Pría: cuándo soplan y cómo llegar (Llanes)'
-seoDescription: 'Bufones de Pría (Llanes): qué marea y qué olas hacen falta para verlos, dónde aparcar gratis, cuánto se anda desde Llames, ruta PR-AS 57 y cómo verlos sin peligro.'
+seoDescription: 'Bufones de Pría (Llanes): con qué marea y qué olas soplan, dónde aparcar gratis, cuánto se anda desde Llames y cómo verlos sin peligro.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Bufones de Pría'
 lat: 43.4583

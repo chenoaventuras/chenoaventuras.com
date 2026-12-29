@@ -1,7 +1,7 @@
 ---
 title: 'Barranco del Río Dulce y Hoz de Pelegrina: la ruta de Félix'
 seoTitle: 'Barranco del Río Dulce: ruta Hoz de Pelegrina'
-seoDescription: 'La ruta de la Hoz de Pelegrina, en el Barranco del Río Dulce (Guadalajara): 4 km fáciles, buitres, la caseta de Félix, el mirador, dónde aparcar y qué ver cerca.'
+seoDescription: 'Hoz de Pelegrina, en el Barranco del Río Dulce (Guadalajara): ruta de 4 km fáciles, buitres, la caseta de Félix y dónde aparcar.'
 date: 2026-12-28T21:20:00.000Z
 lugar: 'Pelegrina, Guadalajara'
 provincia: 'Guadalajara'

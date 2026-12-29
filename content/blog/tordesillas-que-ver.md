@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Tordesillas: el pueblo donde se repartió el mundo'
 seoTitle: 'Qué ver en Tordesillas: Santa Clara, Casas del Tratado y el Duero'
-seoDescription: 'Qué ver en Tordesillas (Valladolid): el Real Monasterio de Santa Clara (precio y horario), las Casas del Tratado donde se firmó el reparto del Nuevo Mundo en 1494, la plaza mayor, el puente sobre el Duero y la historia de Juana I.'
+seoDescription: 'Qué ver en Tordesillas (Valladolid): Santa Clara (precio y horario), las Casas del Tratado de 1494, la plaza mayor y la historia de Juana I.'
 date: 2026-11-18T14:00:00.000Z
 updated: 2026-12-28
 lugar: 'Tordesillas'

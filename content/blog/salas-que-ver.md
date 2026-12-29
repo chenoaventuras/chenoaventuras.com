@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Salas: la Colegiata de Santa María la Mayor, la Torre de los Valdés y la «Puerta del Occidente»'
 seoTitle: 'Qué ver en Salas (Asturias): colegiata, torre, museo y carajitos'
-seoDescription: 'Qué ver en Salas: la colegiata con el sepulcro del inquisidor Valdés, la torre medieval y su museo prerrománico, Cornellana, los carajitos del Profesor y cómo llegar.'
+seoDescription: 'Qué ver en Salas (Asturias): la colegiata, la torre medieval y su museo prerrománico, Cornellana, los carajitos del Profesor y cómo llegar.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Salas'
 lat: 43.4125

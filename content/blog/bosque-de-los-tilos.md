@@ -1,7 +1,7 @@
 ---
 title: "Bosque de Los Tilos: la selva de laurisilva de La Palma, con cascada y Reserva de la Biosfera"
 seoTitle: "Bosque de Los Tilos (La Palma): cómo llegar, sendero y qué ver"
-seoDescription: "Guía del Bosque de Los Tilos, en San Andrés y Sauces: Reserva de la Biosfera desde 1983, laurisilva, cascada, centro de visitantes, senderos y cómo llegar desde Santa Cruz de La Palma."
+seoDescription: 'Bosque de Los Tilos (La Palma): laurisilva, cascada, centro de visitantes, senderos y cómo llegar desde Santa Cruz de La Palma.'
 date: 2026-11-11T12:00:00.000Z
 lugar: "Bosque de Los Tilos (La Palma)"
 provincia: Santa Cruz de Tenerife

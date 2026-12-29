@@ -1,7 +1,7 @@
 ---
 title: 'Carnaval de Madrid 2027: desfile, pelele y Entierro de la Sardina'
 seoTitle: 'Carnaval de Madrid 2027: fechas, desfile y programa'
-seoDescription: 'Carnaval de Madrid 2027, del 6 al 10 de febrero: desfile a Matadero (sábado 6), manteo del pelele (domingo 7) y Entierro de la Sardina (miércoles 10), con horas y recorrido.'
+seoDescription: 'Carnaval de Madrid 2027: desfile a Matadero (sábado 6 de febrero), manteo del pelele (7) y Entierro de la Sardina (10). Horas y recorrido.'
 date: 2026-12-28T21:20:00.000Z
 lugar: 'Matadero Madrid'
 provincia: 'Madrid'

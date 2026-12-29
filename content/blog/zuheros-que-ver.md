@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Zuheros: el pueblo blanco colgado de la roca en la Subbética'
 seoTitle: 'Qué ver en Zuheros: castillo, Cueva de los Murciélagos y queso'
-seoDescription: 'Qué ver en Zuheros (Córdoba), uno de los pueblos más bonitos de España: el castillo sobre la roca, el Mirador de la Villa, la Cueva de los Murciélagos con pinturas prehistóricas, el cañón del Bailón y sus quesos premiados.'
+seoDescription: 'Qué ver en Zuheros (Córdoba): el castillo sobre la roca, el Mirador de la Villa, la Cueva de los Murciélagos, el cañón del Bailón y sus quesos.'
 date: 2026-11-19T09:00:00.000Z
 lugar: 'Zuheros'
 provincia: 'Córdoba'

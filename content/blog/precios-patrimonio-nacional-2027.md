@@ -1,7 +1,7 @@
 ---
 title: 'Precios de Patrimonio Nacional en 2027: qué sube, cuánto y cuándo es gratis'
 seoTitle: 'Patrimonio Nacional 2027: nuevos precios y cuándo es gratis'
-seoDescription: 'El Palacio Real de Madrid pasa de 18 a 21 € y El Escorial, de 14 a 15 € el 1 de enero de 2027. Tabla con todos los precios nuevos, horarios gratuitos y cómo mantener la tarifa de 2026.'
+seoDescription: 'El Palacio Real pasa de 18 a 21 € y El Escorial, de 14 a 15 € el 1 de enero de 2027. Tabla con todos los precios y horarios gratuitos.'
 date: 2026-12-28T13:00:00.000Z
 updated: 2026-12-28
 lugar: 'Palacios y monasterios reales de España'

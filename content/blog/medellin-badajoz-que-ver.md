@@ -1,7 +1,7 @@
 ---
 title: 'Medellín (Badajoz): un teatro romano a los pies de un castillo junto al Guadiana'
 seoTitle: 'Qué ver en Medellín (Badajoz): teatro romano y castillo'
-seoDescription: 'Qué ver en Medellín, en Badajoz: el teatro romano de Metellinum, excavado entre 2007 y 2011 y premiado por Europa Nostra, el castillo medieval sobre el cerro, el puente del siglo XVII sobre el Guadiana y la estatua de Hernán Cortés.'
+seoDescription: 'Qué ver en Medellín (Badajoz): el teatro romano, el castillo sobre el cerro, el puente del siglo XVII sobre el Guadiana y Hernán Cortés.'
 date: 2026-11-19T15:00:00.000Z
 updated: 2026-12-29
 lugar: 'Medellín'

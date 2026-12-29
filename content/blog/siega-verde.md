@@ -1,7 +1,7 @@
 ---
 title: 'Siega Verde: el museo al aire libre de arte rupestre cerca de Ciudad Rodrigo'
 seoTitle: 'Siega Verde: precio, horarios y reserva (arte rupestre UNESCO)'
-seoDescription: 'Siega Verde (Salamanca): precio de la entrada (9 €), horarios en diciembre, cómo reservar y qué se ve en este yacimiento de arte rupestre Patrimonio de la Humanidad.'
+seoDescription: 'Siega Verde (Salamanca): entrada 9 €, horario de diciembre, cómo reservar y qué se ve en este yacimiento de arte rupestre Patrimonio Mundial.'
 date: 2026-12-13T12:00:00.000Z
 updated: 2026-12-15
 provincia: Salamanca

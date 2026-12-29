@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Tejeda: Roque Nublo, almendros en flor y el pueblo ganador de Ferrero Rocher 2025'
 seoTitle: 'Qué ver en Tejeda (Gran Canaria): Roque Nublo y almendros en flor'
-seoDescription: 'Qué ver en Tejeda (Gran Canaria): el Roque Nublo, los almendros en flor de febrero, la Cruz de Tejeda y el Roque Bentayga. Pueblo ganador de Ferrero Rocher 2025. Cómo llegar y plan.'
+seoDescription: 'Qué ver en Tejeda (Gran Canaria): Roque Nublo, almendros en flor en febrero, Cruz de Tejeda y Roque Bentayga. Cómo llegar y plan.'
 date: 2026-12-06T18:00:00.000Z
 lugar: 'Tejeda'
 lat: 27.9974

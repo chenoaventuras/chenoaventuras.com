@@ -1,7 +1,7 @@
 ---
 title: 'Almonaster la Real: el pueblo con una mezquita de mil años en lo alto'
 seoTitle: 'Qué ver en Almonaster la Real: la mezquita, el castillo y la sierra'
-seoDescription: 'Qué ver en Almonaster la Real (Huelva), uno de los pueblos más bonitos de la Sierra de Aracena: su mezquita del siglo X dentro del castillo, la plaza de toros junto a ella, la iglesia de San Martín, el pueblo blanco y rutas por la sierra.'
+seoDescription: 'Qué ver en Almonaster la Real (Huelva): la mezquita del siglo X dentro del castillo, la plaza de toros de al lado y rutas por la sierra.'
 date: 2026-11-18T15:00:00.000Z
 lugar: 'Almonaster la Real'
 provincia: 'Huelva'
