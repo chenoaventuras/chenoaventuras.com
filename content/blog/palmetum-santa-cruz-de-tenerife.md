@@ -72,6 +72,8 @@ Se llama **Palmetum**, cuesta muy poco y mucha gente que pasa por delante ni sab
 
 <!--faq-->
 
+<div class="article__callout">📍 Está al lado del Auditorio. Completa el día con mi guía de <a href="/blog/santa-cruz-de-tenerife-que-ver.html">qué ver en Santa Cruz de Tenerife</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: Palmetum de Santa Cruz de Tenerife, Wikipedia y Civitatis. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:At_Palmetum_de_Santa_Cruz_de_Tenerife_2022_012.jpg" target="_blank" rel="noopener">Photograph by Mike Peel (www.mikepeel.net).</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:At_Palmetum_de_Santa_Cruz_de_Tenerife_2023_021.jpg" target="_blank" rel="noopener">Photograph by Mike Peel (www.mikepeel.net).</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:At_Palmetum_de_Santa_Cruz_de_Tenerife_2022_030.jpg" target="_blank" rel="noopener">Photograph by Mike Peel (www.mikepeel.net).</a> (CC BY-SA 4.0).</p>

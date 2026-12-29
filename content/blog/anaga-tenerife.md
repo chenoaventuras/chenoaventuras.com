@@ -98,6 +98,8 @@ Mucha gente lo une con [La Laguna](/blog/san-cristobal-de-la-laguna-que-ver.html
 
 <!--faq-->
 
+<div class="article__callout">📍 Al bajar de Anaga llegas a la capital y a Las Teresitas: <a href="/blog/santa-cruz-de-tenerife-que-ver.html">qué ver en Santa Cruz de Tenerife</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: el Cabildo de Tenerife, y prensa local de diciembre de 2026 para la lanzadera. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:DSC08872_El_Pijaral_(Anaga,_Tenerife,_Canarias).jpg" target="_blank" rel="noopener">Tanja Freibott</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:J00_700_mirador_Cruz_de_Carmen.jpg" target="_blank" rel="noopener">Falk2</a> (CC BY-SA 4.0).</p>

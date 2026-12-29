@@ -66,4 +66,6 @@ Aquí tienes todos los sitios agrupados por zonas, y la **guía completa en PDF*
 
 <!--faq-->
 
+<div class="article__callout">📍 ¿Duermes en la capital? Mira <a href="/blog/huesca-que-ver.html">qué ver en Huesca en un día</a>: catedral, claustro de San Pedro el Viejo y la leyenda de la Campana.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

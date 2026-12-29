@@ -94,6 +94,8 @@ Te cuento cómo hacerla y qué ver en **Alquézar** antes o después 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 Si te sobra media jornada, combínalo con <a href="/blog/huesca-que-ver.html">qué ver en Huesca capital</a>: catedral con torre y un claustro románico.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información consultada en octubre de 2026; horarios y precios, revisados el 29 de diciembre. Consulta horarios, precio y compra de entradas en la web oficial de las Pasarelas de Alquézar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ACastillo_y_Colegiata_de_Santa_Mar%C3%ADa_de_Alqu%C3%A9zar_%28Huesca%2C_Arag%C3%B3n%2C_Espa%C3%B1a%29.jpg" target="_blank" rel="noopener">LSanzSal</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3ACa%C3%B1%C3%B3n_de_la_Sierra_de_Guara.jpg" target="_blank" rel="noopener">Iván Carmona Berriguete</a> (CC BY-SA 4.0).</p>

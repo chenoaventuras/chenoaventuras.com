@@ -82,6 +82,8 @@ Más ideas para la isla en [qué ver en Tenerife](/blog/tenerife-que-ver.html).
 
 <!--faq-->
 
+<div class="article__callout">📍 A un paseo en tranvía tienes la capital: <a href="/blog/santa-cruz-de-tenerife-que-ver.html">qué ver en Santa Cruz de Tenerife en un día</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: la Catedral de La Laguna y Museos de Tenerife. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:J00_684_casa_Lercaro.jpg" target="_blank" rel="noopener">Falk2</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:J00_676_Torre_del_campanario_de_la_iglesia_de_la_concepci%C3%B3n.jpg" target="_blank" rel="noopener">Falk2</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Catedral_de_San_Crist%C3%B3bal_de_La_Laguna,_Tenerife,_Espa%C3%B1a,_2022-01-07,_DD,_DD_70-72_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 4.0).</p>

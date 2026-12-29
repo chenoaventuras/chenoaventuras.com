@@ -88,6 +88,8 @@ Te lo enseño en vídeo 👇
 
 <!--faq-->
 
+<div class="article__callout">📍 Para completar el día, <a href="/blog/huesca-que-ver.html">qué ver en Huesca capital</a>: catedral, San Pedro el Viejo y el parque de las Pajaritas.</div>
+
 <div class="guide__cta"><h2>¿Te vas al Pirineo?</h2><p>En mi guía completa tienes los pueblos, rutas, cascadas e ibones del Pirineo Aragonés, zona por zona.</p><a class="btn guide__btn" href="/blog/pirineo-aragones-que-ver.html">Ver la guía del Pirineo</a><a class="btn btn--ghost guide__dl guide__dl--cta" href="#guia-gratis">📱 Recibir la guía PDF</a><p class="guide__follow">Y si te gustan estos planes, sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>.</p></div>
 
 <p class="guide__note">Datos consultados en octubre de 2026 en fuentes oficiales; pueden cambiar, así que confírmalos antes de ir. Fotos de Chenoaventuras. </p>

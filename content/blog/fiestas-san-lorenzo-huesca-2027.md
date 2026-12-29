@@ -85,6 +85,8 @@ En <strong>2027</strong> arrancan el <strong>lunes 9</strong> y acaban el <stron
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<div class="article__callout">📍 Aprovecha la mañana para ver la ciudad: <a href="/blog/huesca-que-ver.html">qué ver en Huesca en un día</a>.</div>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de <a href="https://www.turismodearagon.com/ficha/fiestas-de-san-lorenzo-huesca/" target="_blank" rel="noopener">Turismo de Aragón</a> y Wikipedia, revisados el 29 de diciembre de 2026. Los horarios son los de ediciones anteriores; el programa de 2027 no está publicado. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Huesca._San_Lorenzo_-_3006517310.jpg" target="_blank" rel="noopener">Fernando</a> (CC BY-SA 2.0, 2 fotos), <a href="https://commons.wikimedia.org/wiki/File:Danzants_de_Uesca_figura_mayoral.jpg" target="_blank" rel="noopener">Willtron</a> (CC BY-SA 4.0) y el busto de Juli Soler i Santaló (dominio público).</p>
