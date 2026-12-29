@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Salamanca 2026: árbol de 23 metros, videomapping de la rana y jardines de luz'
 seoTitle: 'Navidad en Salamanca 2026: luces, rana y jardines gratis'
-seoDescription: 'Navidad en Salamanca 2026: luces encendidas desde el 26 de noviembre, árbol de 23 m en la Plaza Mayor, videomapping «La rana que detuvo la Navidad», Jardín de los Deseos en el Huerto de Calixto y Melibea, belenes, conciertos y Cabalgata.'
+seoDescription: 'Navidad en Salamanca: Cabalgata de Reyes el 5 de enero a las 19:00, árbol de 23 m en la Plaza Mayor, videomapping, Jardín de los Deseos y belenes.'
 date: 2026-11-29T15:00:00.000Z
 evento: true
 lugar: 'Plaza Mayor de Salamanca'

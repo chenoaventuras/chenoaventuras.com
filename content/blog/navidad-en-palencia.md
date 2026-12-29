@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Palencia 2026: Bosque Mágico, Navipalencia, circo y Bautizo del Niño'
 seoTitle: 'Navidad en Palencia 2026: luces, Bosque Mágico y programa'
-seoDescription: 'Navidad en Palencia 2026: encendido el 3 de diciembre en la Plaza Mayor, Bosque Mágico en la Huerta de Guadián, Navipalencia, circo, Cabalgata de Papá Noel y Reyes y Bautizo del Niño el 1 de enero.'
+seoDescription: 'Navidad en Palencia: Bautizo del Niño el 1 de enero, Cabalgata de Reyes el 5 a las 18:30, Bosque Mágico en la Huerta de Guadián y Navipalencia.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

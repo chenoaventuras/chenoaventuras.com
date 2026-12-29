@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Toledo 2026: videomapping en la Puerta de Bisagra, luz y sonido en Zocodover y belenes'
 seoTitle: 'Navidad en Toledo 2026: videomapping, luces y belenes'
-seoDescription: 'Navidad en Toledo 2026: luces encendidas desde el 28 de noviembre, luz y sonido en Zocodover hasta el 7 de enero, videomapping en la Puerta de Bisagra el 4 y 5 de diciembre, belenes desde el 11, pista de hielo y Cabalgata del 5 de enero.'
+seoDescription: 'Navidad en Toledo: luz y sonido en Zocodover hasta el 7 de enero, belenes, pista de hielo y Cabalgata de Reyes el 5 de enero a las 18:00.'
 date: 2026-11-29T14:30:00.000Z
 evento: true
 lugar: 'Plaza de Zocodover, Toledo'

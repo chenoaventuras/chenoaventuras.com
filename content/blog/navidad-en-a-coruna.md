@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en A Coruña 2026: Praza do Nadal en María Pita, luces, belén y feria de artesanía'
 seoTitle: 'Navidad en A Coruña 2026: luces, Praza do Nadal y planes'
-seoDescription: 'Navidad en A Coruña 2026: encendido el 4 de diciembre, la nueva Praza do Nadal en María Pita con árbol gigante, Casa de Papá Noel, tren polar y carrusel, belén municipal y feria de artesanía.'
+seoDescription: 'Cabalgata de Reyes de A Coruña: 5 de enero a las 17:00 desde Xuxán, con el recorrido completo. Praza do Nadal, árbol gigante, tren polar y belén.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

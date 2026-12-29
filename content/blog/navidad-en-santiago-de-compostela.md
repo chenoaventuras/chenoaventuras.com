@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Santiago de Compostela 2026: luces, árbol del Obradoiro, mercados y belenes'
 seoTitle: 'Navidad en Santiago de Compostela 2026: luces y mercados'
-seoDescription: 'Navidad en Santiago de Compostela 2026: encendido del 1 de diciembre en el Obradoiro, árbol transitable de 20 m, 290 arcos de luz, mercados de Carreira do Conde y Área Central, belenes y Mercado da Estrela.'
+seoDescription: 'Navidad en Santiago de Compostela: árbol transitable de 20 m, 290 arcos de luz, mercados de Carreira do Conde y Área Central y belenes.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

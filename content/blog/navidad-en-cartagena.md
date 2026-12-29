@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Cartagena 2026: encendido con drones, mercadillos, belenes, Lucidum Aqua y Cabalgata de Reyes'
 seoTitle: 'Navidad en Cartagena 2026: luces, belenes y Cabalgata'
-seoDescription: 'Navidad en Cartagena 2026: encendido con 300 drones el 5 de diciembre, mercadillos, belenes, Lucidum Aqua (17 dic-9 ene), Papá Noel el 22 de diciembre, Preúvas y Cabalgata de Reyes el 5 de enero a las 18:00.'
+seoDescription: 'Cabalgata de Reyes de Cartagena: 5 de enero a las 18:00, con recorrido. Lucidum Aqua hasta el 9 de enero, Preúvas, mercadillos y belenes.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

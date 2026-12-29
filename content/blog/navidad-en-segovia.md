@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Segovia 2026: luces del Acueducto, mercado de la Plaza Mayor y Árbol Mágico'
 seoTitle: 'Navidad en Segovia 2026: luces, mercado y horarios'
-seoDescription: 'Navidad en Segovia 2026: luces encendidas desde el 4 de diciembre en la avenida del Acueducto (124 arcos, hasta el 6 de enero), Mercado de Navidad de la Plaza Mayor con horarios, Árbol Mágico y tren turístico.'
+seoDescription: 'Navidad en Segovia: luces en el Acueducto hasta el 6 de enero, Mercado de Navidad de la Plaza Mayor con horarios, Árbol Mágico y tren turístico.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Aranjuez 2026: luces, pista de hielo, drones, Reino Mágico y Cabalgata de Reyes'
 seoTitle: 'Navidad en Aranjuez 2026: luces, hielo, drones y Cabalgata'
-seoDescription: 'Navidad en Aranjuez 2026: encendido (4 dic), pista de hielo en la calle de las Infantas, drones el 18 de diciembre, vídeo mapping, Reino Mágico, Campanadas y Cabalgata de Reyes el 5 de enero a las 18:00.'
+seoDescription: 'Navidad en Aranjuez: Cabalgata de Reyes el 5 de enero a las 18:00, con recorrido, Campanadas, pista de hielo en la calle de las Infantas y Reino Mágico.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

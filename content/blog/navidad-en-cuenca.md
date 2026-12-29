@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Cuenca 2026: dos millones de luces LED, mercado de Carretería y cabalgata'
 seoTitle: 'Navidad en Cuenca 2026: luces, mercado y cabalgata'
-seoDescription: 'Navidad en Cuenca 2026: encendido el 4 de diciembre con dos millones de luces LED, segundo encendido en el Casco Antiguo por los 30 años de Patrimonio Mundial, Mercado Navideño de Carretería (51 puestos) y Cabalgata de Reyes.'
+seoDescription: 'Navidad en Cuenca: dos millones de luces, Casco Antiguo iluminado, Mercado Navideño de Carretería con 51 puestos y Cabalgata de Reyes el 5 de enero.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

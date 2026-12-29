@@ -45,7 +45,7 @@ faq:
     a: "Cerca de Porta do Sol es casi imposible en las horas punta. Lo más práctico es dejar el coche en Samil o en Vialia y moverte en los autobuses urbanos de Vitrasa, que refuerzan el servicio en Navidad."
   - q: "¿Cuántas luces tiene Vigo en Navidad?"
     a: "Unos 12 millones de luces LED repartidas por cerca de 500 calles, con más de 7.000 motivos ornamentales, según el Concello."
-updated: 2026-12-15
+updated: 2026-12-29
 relacionados:
   - navidad-en-pontevedra
   - navidad-en-ourense
@@ -56,7 +56,7 @@ relacionados:
 
 Te cuento la fecha del encendido, los horarios, qué ver y cómo organizarte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> las luces de Navidad de Vigo se encendieron el <strong>14 de noviembre de 2026 a las 20:00</strong> en Porta do Sol y se encienden <strong>cada día a partir de las 18:00</strong>; algunas noches señaladas (23, 24, 25, 30 y 31 de diciembre y 1, 5 y 6 de enero) se quedan encendidas toda la noche. La fecha de apagado no está anunciada: suelen durar hasta el segundo o tercer fin de semana de enero (en 2025 se apagaron el 11 de enero). La <strong>noria</strong> está en el aparcamiento de Vialia y cuesta <strong>6 €</strong>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> las luces de Navidad de Vigo se encendieron el <strong>14 de noviembre de 2026 a las 20:00</strong> en Porta do Sol y se encienden <strong>cada día a partir de las 18:00</strong>; algunas noches señaladas (23, 24, 25, 30 y 31 de diciembre y 1, 5 y 6 de enero) se quedan encendidas toda la noche. La fecha de apagado no está anunciada: suelen durar hasta el segundo o tercer fin de semana de enero (en 2025 se apagaron el 11 de enero). La <strong>noria</strong> está en el aparcamiento de Vialia y cuesta <strong>6 €</strong>: abre de 17:00 a 22:30 los laborables, y desde las 11:00 los fines de semana y festivos.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Encendido 14 nov</span></div><div><b>🎄</b><span>Árbol gigante</span></div><div><b>🎡</b><span>Noria en Vialia</span></div><div><b>🛍️</b><span>Cíes Market</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🚌</b><span>Mejor en bus</span></div></div>

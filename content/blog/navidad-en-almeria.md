@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Almería 2026: Paseo de las estrellas, mercado de la Rambla, AlmeriPark y belenes'
 seoTitle: 'Navidad en Almería 2026: luces, mercado y AlmeriPark'
-seoDescription: 'Navidad en Almería 2026: encendido del 27 de noviembre, espectáculo de luz en el Paseo con pases cada hora, mercado de la Rambla, pista de hielo, AlmeriPark en el Puerto, belenes y 12 Tomates de la Suerte.'
+seoDescription: 'Navidad en Almería: espectáculo de luz en el Paseo con pases cada hora, mercado de la Rambla, pista de hielo, AlmeriPark en el Puerto y belenes.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

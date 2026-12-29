@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Valencia 2026: encendido de luces, fechas clave y planes'
 seoTitle: 'Navidad en Valencia 2026: encendido de luces el 4 de diciembre'
-seoDescription: 'Navidad en Valencia 2026: encendido de luces el 4 de diciembre en la plaza del Ayuntamiento, pista de hielo ya abierta (10 €), pirotecnia «Espurnes de Nadal» los sábados a las 20:30, castillo de Nochevieja, Cabalgata y cortes de tráfico.'
+seoDescription: 'Navidad en Valencia: castillo de Nochevieja, Cabalgata de Reyes el 5 de enero a las 17:30 y cortes de tráfico, pista de hielo (10 €) y luces.'
 date: 2026-11-23T22:00:00.000Z
 evento: true
 lugar: 'Navidad en Valencia'

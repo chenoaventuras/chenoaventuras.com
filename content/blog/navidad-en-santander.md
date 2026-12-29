@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Santander 2026: encendido el 4 de diciembre, Navilia y pista de hielo'
 seoTitle: 'Navidad en Santander 2026: encendido el 4 de diciembre y Navilia'
-seoDescription: 'Navidad en Santander 2026: encendido de luces el viernes 4 de diciembre en la plaza del Ayuntamiento, pista de hielo en la Porticada (10:00-22:00), mercado navideño en los Jardines de Pereda y Navilia, abierto desde el 11 de diciembre hasta el 10 de enero.'
+seoDescription: 'Navidad en Santander: pista de hielo en la Porticada (10:00-22:00), mercado en los Jardines de Pereda, Navilia hasta el 10 de enero y Cabalgata.'
 date: 2026-11-29T11:00:00.000Z
 evento: true
 lugar: 'Plaza del Ayuntamiento, Santander'

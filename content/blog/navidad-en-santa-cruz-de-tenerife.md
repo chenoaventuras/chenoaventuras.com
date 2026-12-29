@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Santa Cruz de Tenerife 2026: luces, mercadillo, Cabalgata de Papá Noel y Reyes Magos'
 seoTitle: 'Navidad en Santa Cruz de Tenerife 2026: luces y Cabalgatas'
-seoDescription: 'Navidad en Santa Cruz de Tenerife 2026: 2,3 millones de luces LED, mercadillo de la Alameda (16 dic-6 ene), Cabalgata de Papá Noel el 22 dic, Fin de Año en la plaza de La Candelaria y Cabalgata de Reyes el 5 de enero a las 19:00.'
+seoDescription: 'Navidad en Santa Cruz de Tenerife: Fin de Año en La Candelaria, Cabalgata de Reyes el 5 de enero a las 19:00 y mercadillo de la Alameda hasta el 6.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

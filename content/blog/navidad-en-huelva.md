@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Huelva 2026: 3,6 millones de luces, Belén de Autómatas y Techo Mágico'
 seoTitle: 'Navidad en Huelva 2026: luces, belén de autómatas y programa'
-seoDescription: 'Navidad en Huelva 2026: 3,6 millones de luces LED desde el 27 de noviembre, Techo Mágico con pases de luz y sonido, Belén de Autómatas con más de 50 pases semanales, pista de hielo, mercadillo y Cabalgata el 5 de enero.'
+seoDescription: 'Cabalgata de Reyes de Huelva: 5 de enero a las 14:30 desde La Orden. Techo Mágico con pases de luz y sonido, Belén de Autómatas y pista de hielo.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Murcia 2026: luces, Gran Árbol de la plaza Circular, Cortylandia y Navilandia'
 seoTitle: 'Cortylandia Murcia 2026: pases, Gran Árbol y luces de Navidad'
-seoDescription: 'Navidad en Murcia 2026: horario de Cortylandia (pases de 12:30 a 20:30, gratis), Gran Árbol de la plaza Circular (6 de diciembre, 19:00), luces, Navilandia y belenes.'
+seoDescription: 'Navidad en Murcia: Cortylandia con pases de 12:30 a 20:30 (gratis), Gran Árbol de la plaza Circular, Navilandia y Cabalgata el 5 de enero a las 17:00.'
 date: 2026-11-29T10:00:00.000Z
 updated: 2026-12-24
 evento: true

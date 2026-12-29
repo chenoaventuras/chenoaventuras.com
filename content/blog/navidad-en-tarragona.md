@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Tarragona 2026: luces, árbol giratorio de 14 m, ferias de la Rambla Nova y Parc de Nadal'
 seoTitle: 'Navidad en Tarragona 2026: luces, ferias y programa'
-seoDescription: 'Navidad en Tarragona 2026: encendido el 3 de diciembre en la plaça de la Font, luces en 70 calles hasta el 7 de enero, árbol giratorio de 14 m, ferias de Nadal y Artesanía en Rambla Nova y Reyes el 5 de enero.'
+seoDescription: 'Navidad en Tarragona: luces en 70 calles hasta el 7 de enero, árbol giratorio de 14 m, ferias en la Rambla Nova y Reyes el 5 de enero.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

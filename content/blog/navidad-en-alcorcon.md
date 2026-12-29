@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Alcorcón 2026: encendido, mercadillos, videomapping en los Castillos, Preuvas y Cabalgata de Reyes'
 seoTitle: 'Navidad en Alcorcón 2026: luces, videomapping y Cabalgata'
-seoDescription: 'Navidad en Alcorcón 2026: luces encendidas el 3 de diciembre, mercadillos, Navidad en el Buero, videomapping en los Castillos de Valderas (25-30 dic), Preuvas, Tardevieja y Cabalgata de Reyes el 5 de enero.'
+seoDescription: 'Cabalgata de Reyes de Alcorcón: 5 de enero a las 17:00, con recorrido. Videomapping en los Castillos hasta el 30, Preuvas, Tardevieja y mercadillos.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Madrid 2026: luces, Cortylandia, mercados y Mágicas Navidades'
 seoTitle: 'Navidad en Madrid 2026: luces, Cortylandia hasta el 5 de enero y mercados'
-seoDescription: 'Navidad en Madrid 2026: luces desde el 21 de noviembre, Cortylandia (20 nov-5 ene, gratis), Plaza Mayor, belenes, Circo Price, Naturaleza Encendida y pistas de hielo.'
+seoDescription: 'Navidad en Madrid: luces, Cortylandia gratis hasta el 5 de enero, Plaza Mayor, belenes, pistas de hielo, Nochevieja y Cabalgata el 5 a las 18:00.'
 date: 2026-11-02T12:00:00.000Z
 evento: true
 lugar: 'Navidad en Madrid'

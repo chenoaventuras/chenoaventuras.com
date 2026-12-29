@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Zaragoza 2026: belén de la plaza del Pilar, luces y mercados'
 seoTitle: 'Navidad en Zaragoza 2026: belén del Pilar, horarios y mercados'
-seoDescription: 'Navidad en Zaragoza 2026: luces encendidas desde el 27 de noviembre, horario del belén gigante de la plaza del Pilar, pista de hielo, mercados, Nochevieja y nueva cabalgata.'
+seoDescription: 'Navidad en Zaragoza: horario del belén gigante del Pilar, pista de hielo, mercados, Nochevieja y la nueva Cabalgata, el 5 de enero a las 18:00.'
 date: 2026-11-21T20:00:00.000Z
 evento: true
 lugar: 'Navidad en Zaragoza'

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Girona 2026: encendido, mercado de Nadal, pista de hielo y Cabalgata de Reyes'
 seoTitle: 'Navidad en Girona 2026: luces, mercado y pista de hielo'
-seoDescription: 'Navidad en Girona 2026: encendido el 27 de noviembre, mercado de Nadal en la plaça de la Independència hasta el 5 de enero, pista de hielo de 800 m² (22 dic-6 ene), Gran Festa del Tió y Cabalgata de Reyes.'
+seoDescription: 'Navidad en Girona: mercado de Nadal en la plaça de la Independència hasta el 5 de enero, pista de hielo de 800 m² hasta el 6 y Cabalgata a las 18:00.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

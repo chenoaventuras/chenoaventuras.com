@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Ourense 2026: encendido, mercado de San Lázaro, belén de Baltar y carrusel'
 seoTitle: 'Navidad en Ourense 2026: luces, mercado y programa'
-seoDescription: 'Navidad en Ourense 2026: encendido el 4 de diciembre en la Alameda con Esperanza Cortiñas, mercado del parque de San Lázaro hasta el 7 de enero, Poblado de Navidad, belén de Baltar, carrusel y Papá Noel.'
+seoDescription: 'Navidad en Ourense: mercado del parque de San Lázaro hasta el 7 de enero, Poblado de Navidad, belén de Baltar, carrusel y Cabalgata el 5 de enero.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

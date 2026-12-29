@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Palma 2026: luces, mercados, belenes y Cabalgata'
 seoTitle: 'Navidad en Palma 2026: mercados, Belén de Cort, Nochevieja y Reyes'
-seoDescription: 'Navidad en Palma de Mallorca 2026 según el programa oficial: luces encendidas desde el 21 de noviembre, mercados de Navidad en Parc de les Estacions, Plaça Major y La Rambla, el Belén de Cort, Nochevieja en Cort y la Cabalgata del 5 de enero.'
+seoDescription: 'Navidad en Palma: Nochevieja en Cort, Cabalgata de Reyes el 5 de enero a las 18:00 desde el Moll Vell, luces, mercados y el Belén de Cort.'
 date: 2026-11-24T13:00:00.000Z
 evento: true
 lugar: 'Navidad en Palma'

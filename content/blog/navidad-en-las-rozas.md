@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Las Rozas 2026: pistas de hielo, Navilandia, mercado navideño y Cabalgata de Reyes'
 seoTitle: 'Navidad en Las Rozas 2026: hielo, Navilandia y Cabalgata de Reyes'
-seoDescription: 'Navidad en Las Rozas de Madrid 2026 «Navidad con Alma»: dos pistas de hielo, Navilandia desde el 18 de diciembre, mercado en la calle Real, Vals de la Navidad y Cabalgatas de Reyes el 5 de enero.'
+seoDescription: 'Navidad en Las Rozas: Cabalgatas de Reyes el 5 de enero a las 17:00 (Las Matas) y a las 18:00 (centro), dos pistas de hielo, Navilandia y mercado.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

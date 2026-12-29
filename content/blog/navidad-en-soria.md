@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Soria 2026: encendido, Zoo Luminoso, pista de hielo, Casa de Papá Noel y Cabalgata'
 seoTitle: 'Navidad en Soria 2026: luces, pista de hielo y Papá Noel'
-seoDescription: 'Navidad en Soria 2026: encendido el 4 de diciembre, Casa de Papá Noel en el Espacio San Nicolás, Zoo Luminoso en la Alameda, pista de hielo con horarios, Vive la Magia y Cabalgata de Reyes el 5 de enero.'
+seoDescription: 'Navidad en Soria: Cabalgata de Reyes el 5 de enero a las 19:00, Zoo Luminoso en la Alameda, pista de hielo con horarios y Vive la Magia.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

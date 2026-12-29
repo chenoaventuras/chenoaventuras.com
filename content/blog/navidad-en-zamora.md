@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Zamora 2026: luces de la Plaza Mayor, árbol de 17 metros y cascada de hielo'
 seoTitle: 'Navidad en Zamora 2026: luces, árbol y espectáculo de luz'
-seoDescription: 'Navidad en Zamora 2026: encendido del 27 de noviembre, unos 200.000 puntos de luz, árbol de 17 m, la cascada de hielo de la Plaza Mayor, espectáculo de luces a las 19:00, 20:00 y 21:00 y horario del alumbrado.'
+seoDescription: 'Navidad en Zamora: espectáculo de luces a las 19:00, 20:00 y 21:00, cascada de hielo de la Plaza Mayor, árbol de 17 m y horario del alumbrado.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

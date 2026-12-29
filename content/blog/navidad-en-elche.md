@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Elche 2026: luces, Coronas de los Reyes Magos, mercado navideño, Papá Noel y Cabalgata de Reyes'
 seoTitle: 'Navidad en Elche 2026: luces, mercado y Cabalgata de Reyes'
-seoDescription: 'Navidad en Elche 2026: más de 2 millones de luces LED hasta el 6 de enero, Coronas de los Reyes Magos en el Paseo de Jaca, mercado navideño, cabalgata de Papá Noel el 19 de diciembre y Cabalgata de Reyes el 5 de enero.'
+seoDescription: 'Cabalgata de Reyes de Elche: 5 de enero a las 17:30, con recorrido. Coronas de los Reyes Magos en el Paseo de Jaca, mercado y luces hasta el 6.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

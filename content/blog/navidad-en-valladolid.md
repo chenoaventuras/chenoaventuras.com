@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Valladolid 2026: espectáculo de luz y sonido, árbol de 28 metros y mercado de la Plaza Mayor'
 seoTitle: 'Luces de Navidad Valladolid 2026: horario de pases y mercado'
-seoDescription: 'Navidad en Valladolid 2026: luces encendidas desde el 26 de noviembre, pases del espectáculo de luz y sonido de la calle Santiago y Portugalete, árbol de 28 m en la Plaza Mayor, mercado navideño, pista de hielo del Campo Grande, belenes y Cabalgata.'
+seoDescription: 'Luces de Valladolid: pases en la calle Santiago (18:30, 19:30 y 20:45) y Portugalete hasta el 6 de enero. Mercado navideño, pista de hielo y Cabalgata.'
 date: 2026-11-29T04:00:00.000Z
 evento: true
 lugar: 'Plaza Mayor de Valladolid'
@@ -52,13 +52,13 @@ relacionados:
   - navidad-en-zamora
   - navidad-en-segovia
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2026-12-29
 ---
 Valladolid ha apostado fuerte esta Navidad: un **espectáculo de luz y sonido** en la calle Santiago, un **árbol transitable de 28 metros** en la Plaza Mayor y un **túnel de luz** en Portugalete. Las luces se encendieron el **26 de noviembre** y siguen hasta el **6 de enero**.
 
 Te dejo los horarios de cada pase, el mercado, la pista de hielo y los belenes 👇
 
-<div class="article__callout">💡 <strong>Lo que no te puedes perder:</strong> el espectáculo de la <strong>calle Santiago</strong> (19:30 y 20:45 cada día) y el <strong>videomapping</strong> de la iglesia de La Antigua, solo el <strong>18 y el 19 de diciembre</strong> a las 20:30, 21:00 y 21:30.</div>
+<div class="article__callout">💡 <strong>Lo que no te puedes perder:</strong> el espectáculo de luz y sonido de la <strong>calle Santiago</strong>, a las <strong>18:30, 19:30 y 20:45</strong>, y el de la <strong>plaza de Portugalete</strong>, a las <strong>19:00, 20:00 y 21:15</strong>. Los dos, hasta el 6 de enero.</div>
 
 <div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 

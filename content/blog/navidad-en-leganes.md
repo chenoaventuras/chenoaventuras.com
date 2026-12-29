@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Leganés 2026: programa «Leganés tiene estrella», Papá Noel, preuvas y Cabalgata de Reyes'
 seoTitle: 'Navidad en Leganés 2026: programa, preuvas y Cabalgata de Reyes'
-seoDescription: 'Navidad en Leganés 2026: inauguración el 11 de diciembre en la Plaza Mayor, visita de Papá Noel, zambombá, preuvas, Tardevieja y Gran Cabalgata de Reyes el 5 de enero a las 17:30.'
+seoDescription: 'Cabalgata de Reyes de Leganés: 5 de enero a las 17:30, de la Fuente Grecia a la Plaza Mayor. Preuvas, Tardevieja y el resto del programa.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Pontevedra 2026: árbol de 25 metros, pista de hielo, Poboado de Nadal y luces'
 seoTitle: 'Navidad en Pontevedra 2026: luces, pista de hielo y poblado'
-seoDescription: 'Navidad en Pontevedra 2026: encendido el 4 de diciembre, árbol de 25 m en la Praza de España, 161 arcos de luz, pista y tobogán de hielo, tren infantil y Poboado de Nadal en la Praza da Ferrería.'
+seoDescription: 'Navidad en Pontevedra: árbol de 25 m en la Praza de España, pista y tobogán de hielo, tren infantil, 161 arcos de luz y Poboado de Nadal.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

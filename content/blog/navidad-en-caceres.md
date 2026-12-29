@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Cáceres 2026: luces, pista de hielo de 600 m² y mercado en la Plaza Mayor'
 seoTitle: 'Navidad en Cáceres 2026: luces, pista de hielo y mercado'
-seoDescription: 'Navidad en Cáceres 2026: encendido del 27 de noviembre con videomapping en la Plaza Mayor, más de un millón de luces LED, pista de hielo de 600 m², mercado de Navidad, atracciones y poblado navideño.'
+seoDescription: 'Navidad en Cáceres: Cabalgata de Reyes el 5 de enero a las 18:00, con recorrido, pista de hielo de 600 m², mercado, atracciones y un millón de luces.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

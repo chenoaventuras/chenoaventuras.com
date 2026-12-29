@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Córdoba 2026: encendido de luces, espectáculo de Cruz Conde, drones y patios'
 seoTitle: 'Navidad en Córdoba 2026: encendido el 3 de diciembre y programa'
-seoDescription: 'Navidad en Córdoba 2026: encendido de luces y espectáculo de Cruz Conde el 3 de diciembre a las 19:00, Belén Municipal, drones en la Ribera el 7, videomapping en la Corredera, 39 patios abiertos, Nochevieja en las Tendillas y Cabalgata.'
+seoDescription: 'Navidad en Córdoba: espectáculo de luces de Cruz Conde, Belén Municipal, patios abiertos, Nochevieja en las Tendillas y Cabalgata el 5 a las 17:00.'
 date: 2026-11-25T14:00:00.000Z
 evento: true
 lugar: 'Navidad en Córdoba'

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Lugo 2026: 1,3 millones de luces, Mercado de Nadal en la Praza Maior y carruseles gratis'
 seoTitle: 'Navidad en Lugo 2026: luces, mercado y programa'
-seoDescription: 'Navidad en Lugo 2026: encendido el 4 de diciembre con 1,3 millones de microLED, belén luminoso y Mercado de Nadal en la Praza Maior hasta el 5 de enero, carruseles gratuitos y más de cien actividades.'
+seoDescription: 'Navidad en Lugo: belén luminoso y Mercado de Nadal en la Praza Maior hasta el 5 de enero, carruseles gratuitos y más de cien actividades.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

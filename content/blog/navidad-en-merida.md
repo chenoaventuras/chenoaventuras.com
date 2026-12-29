@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Mérida 2026: alumbrado con gran campana, Navilandia, mercado navideño y Cabalgata de Reyes'
 seoTitle: 'Navidad en Mérida 2026: luces, Navilandia y Cabalgata'
-seoDescription: 'Navidad en Mérida 2026: más de 1 millón de luces LED hasta el 7 de enero, gran campana en la Plaza de España, Navilandia, mercado en el parque López de Ayala, Preuvas el 29 de diciembre y Cabalgata el 5 de enero a las 18:00.'
+seoDescription: 'Navidad en Mérida: Preuvas el 29 de diciembre, Cabalgata de Reyes el 5 de enero a las 18:00, Navilandia, mercado y luces hasta el 7 de enero.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

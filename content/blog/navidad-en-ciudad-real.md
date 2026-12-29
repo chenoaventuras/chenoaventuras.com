@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Ciudad Real 2026: árbol de 24 m, mercado navideño, belenes y Jugarama'
 seoTitle: 'Navidad en Ciudad Real 2026: luces, mercado, belenes y Jugarama'
-seoDescription: 'Navidad en Ciudad Real 2026: encendido el 27 de noviembre en la Plaza Mayor con árbol de 24 m, mercado navideño ampliado con horarios, belén monumental «La sombra de Herodes», Jugarama y Cabalgata de Reyes.'
+seoDescription: 'Navidad en Ciudad Real: árbol de 24 m en la Plaza Mayor, mercado navideño con horarios, belén monumental, Jugarama y Cabalgata de Reyes.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

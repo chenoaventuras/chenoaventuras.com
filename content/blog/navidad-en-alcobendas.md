@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Alcobendas 2026: Navibendas, pista de hielo y Cabalgata de Reyes'
 seoTitle: 'Navidad en Alcobendas 2026: Navibendas, hielo y Cabalgata'
-seoDescription: 'Navidad en Alcobendas 2026: Navibendas y su pista de hielo (hasta el 10 ene), Brilla Navibendas con 8.000 guirnaldas LED, preúvas el 27 y 31 dic y Cabalgata de Reyes el 5 de enero.'
+seoDescription: 'Navibendas, en Alcobendas: pista de hielo hasta el 10 de enero, horarios y precios. Preúvas el 31 de diciembre y Cabalgata de Reyes el 5 a las 18:00.'
 date: 2026-12-06T12:00:00.000Z
 updated: 2026-12-15
 evento: true

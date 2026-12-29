@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Huesca 2026: luces en 40 calles, encendido en López Allué y mercado de Santo Domingo'
 seoTitle: 'Navidad en Huesca 2026: luces, mercado y pista de hielo'
-seoDescription: 'Navidad en Huesca 2026: encendido el 28 de noviembre en la plaza López Allué con chocolatada, luces en cerca de 40 calles y plazas, mercado navideño en la plaza de Santo Domingo y pista de hielo.'
+seoDescription: 'Navidad en Huesca: luces en cerca de 40 calles y plazas, mercado navideño en la plaza de Santo Domingo, pista de hielo y Reyes.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

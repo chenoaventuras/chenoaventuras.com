@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Badajoz 2026: luces de la Plaza de España, mercado de San Francisco y belenes'
 seoTitle: 'Navidad en Badajoz 2026: luces, mercados y programa'
-seoDescription: 'Navidad en Badajoz 2026: encendido del 26 de noviembre con casi 1,5 millones de LED, árbol de 21 m en la Plaza de España, mercado de San Francisco (50 casetas), Plaza Alta, belenes y Cabalgata el 5 de enero.'
+seoDescription: 'Navidad en Badajoz: árbol de 21 m en la Plaza de España, mercado de San Francisco con 50 casetas, Plaza Alta iluminada, belenes y Cabalgata el 5 de enero.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

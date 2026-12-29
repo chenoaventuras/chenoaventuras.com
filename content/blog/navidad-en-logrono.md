@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Logroño 2026: encendido el 3 de diciembre, árbol giratorio del Espolón y belén'
 seoTitle: 'Navidad en Logroño 2026: encendido el 3 de diciembre y planes'
-seoDescription: 'Navidad en Logroño 2026: encendido el jueves 3 de diciembre a las 19:00 en la plaza del Mercado, 1,2 millones de luces, árbol giratorio de 13 m en el Espolón al que se puede subir (3 €), Belén Monumental el 4, mercadillos, pista de hielo y Cabalgata.'
+seoDescription: 'Navidad en Logroño: árbol giratorio de 13 m al que se sube (3 €), Belén Monumental, pista de hielo, mercadillos y Cabalgata el 5 de enero a las 19:00.'
 date: 2026-11-29T16:30:00.000Z
 evento: true
 lugar: 'Plaza del Mercado, Logroño'

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Vitoria-Gasteiz 2026: árbol de luz de 13 metros, noria de la Virgen Blanca y carrusel'
 seoTitle: 'Navidad en Vitoria 2026: noria, árbol de 13 m y horarios'
-seoDescription: 'Navidad en Vitoria-Gasteiz 2026: árbol de 13 m, noria de la Virgen Blanca (5,50 €), Belén Monumental y pista de hielo en La Florida, mercados navideños con fechas, Olentzero el 24 a las 18:00 y Cabalgata el 5 de enero a las 19:00.'
+seoDescription: 'Noria de Vitoria: 5,50 € y horario hasta el 6 de enero. Árbol de luz de 13 m, pista de hielo y belén de La Florida, y Cabalgata el 5 de enero a las 19:00.'
 date: 2026-11-29T16:00:00.000Z
 evento: true
 lugar: 'Plaza de la Virgen Blanca, Vitoria-Gasteiz'
@@ -23,7 +23,7 @@ actividades:
   - t: "Tour por Vitoria con degustación de pinchos"
     u: "https://www.civitatis.com/es/vitoria/tour-pinchos-vitoria/"
 faqTitulo: "Dudas sobre la Navidad en Vitoria"
-updated: 2026-12-24
+updated: 2026-12-29
 faq:
   - q: "¿Dónde está el mercado navideño de Vitoria en 2026?"
     a: "Hay varios: el Mercado Navideño municipal en la calle Independencia y la plaza Celedones de Oro (15 de diciembre-6 de enero), la feria de artesanía Lan ta Lan en la plaza de la Provincia (14 de diciembre-5 de enero) y el Mercado de Navidad de La Florida (18 de diciembre-6 de enero). El 17 de diciembre hay Mercado Agrícola en la Plaza Nueva."

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Ávila 2026: luces, pista de hielo, mercado de Santa Teresa y belenes junto a la muralla'
 seoTitle: 'Navidad en Ávila 2026: luces, pista de hielo y mercado'
-seoDescription: 'Navidad en Ávila 2026: encendido el 27 de noviembre en el Mercado Chico, pista de hielo y mercado de Navidad en la plaza de Santa Teresa con horarios, Casa de la Navidad, Belén Municipal y Papá Noel.'
+seoDescription: 'Navidad en Ávila: pista de hielo y mercado en la plaza de Santa Teresa, con horarios, Casa de la Navidad, Belén Municipal, luces y Reyes.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

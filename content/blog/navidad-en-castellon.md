@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Castellón 2026: luces, Feria Medieval, mercados y videomapping en la plaza Mayor'
 seoTitle: 'Navidad en Castellón 2026: luces, mercados y videomapping'
-seoDescription: 'Navidad en Castellón 2026: 1,7 millones de luces LED, Feria Medieval del 4 al 8 de diciembre, tres mercados navideños, videomapping en la plaza Mayor con horarios y Cabalgata de Reyes el 5 de enero.'
+seoDescription: 'Navidad en Castellón: Cabalgata de Reyes el 5 de enero a las 18:30, videomapping en la plaza Mayor con horarios, mercados y 1,7 millones de luces.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

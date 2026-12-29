@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Barcelona 2026: luces, Fira de Santa Llúcia y mercados navideños'
 seoTitle: 'Navidad en Barcelona 2026: luces, mercados y fechas clave'
-seoDescription: 'Navidad en Barcelona 2026: luces encendidas desde el 26 de noviembre, horarios, Fira de Santa Llúcia, mercado de la Sagrada Família, Sant Jaume y planes gratis.'
+seoDescription: 'Navidad en Barcelona: horario de las luces, mercados, belenes, planes gratis y Cabalgata de Reyes el 5 de enero a las 18:00.'
 date: 2026-11-21T18:00:00.000Z
 evento: true
 lugar: 'Navidad en Barcelona'

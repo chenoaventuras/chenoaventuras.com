@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en San Sebastián de los Reyes 2026: Mercado de Navidad, espectáculos, preúvas y Cabalgata de Reyes'
 seoTitle: 'Navidad en Sanse 2026: mercado, preúvas y Cabalgata de Reyes'
-seoDescription: 'Navidad en San Sebastián de los Reyes (Sanse) 2026: Mercado de Navidad del 11 al 22 de diciembre, espectáculos, Sanselvestre el 27 de diciembre, preúvas el 31 y Cabalgata de Reyes el 5 de enero a las 17:30.'
+seoDescription: 'Navidad en San Sebastián de los Reyes (Sanse): Cabalgata de Reyes el 5 de enero a las 17:30, preúvas el 31 y el resto del programa.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

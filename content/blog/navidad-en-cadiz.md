@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Cádiz 2026: luces de San Juan de Dios, Belén Municipal, zambombas y pista de hielo'
 seoTitle: 'Navidad en Cádiz 2026: luces, belén, zambombas y Cabalgata'
-seoDescription: 'Navidad en Cádiz 2026: luces encendidas desde el 27 de noviembre con pases a las 19:00, 20:00 y 21:00 en San Juan de Dios, Belén Municipal de la calle Ancha desde el 4 de diciembre, zambomba de María José Santiago, parque navideño con pista de hielo y Cabalgata del 5 de enero.'
+seoDescription: 'Navidad en Cádiz: pases de luces a las 19:00, 20:00 y 21:00 en San Juan de Dios, belén de la calle Ancha, pista de hielo y Cabalgata el 5 a las 18:00.'
 date: 2026-11-29T17:00:00.000Z
 evento: true
 lugar: 'Plaza de San Juan de Dios, Cádiz'

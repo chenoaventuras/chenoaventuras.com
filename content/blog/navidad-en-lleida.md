@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Lleida 2026: 20 km de luces, bola de la plaza Sant Joan, pista de hielo y videomapping'
 seoTitle: 'Navidad en Lleida 2026: luces, pista de hielo y programa'
-seoDescription: 'Navidad en Lleida 2026: encendido el 27 de noviembre, 20,5 km de calles iluminadas y 1.011 elementos decorativos, bola LED de la plaza Sant Joan, pista de hielo, videomapping en la Paeria y Cabalgata de Reyes.'
+seoDescription: 'Navidad en Lleida: Cucalòcum hasta el 4 de enero, pista de hielo, videomapping en la Paeria, bola LED de la plaza Sant Joan y Cabalgata de Reyes.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

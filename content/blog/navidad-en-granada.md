@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Granada 2026: encendido de luces el 2 de diciembre, árbol de Plaza Nueva y bosque de luz'
 seoTitle: 'Luces de Navidad Granada 2026: encendido el 2 de diciembre'
-seoDescription: 'Encendido de las luces de Navidad de Granada 2026: miércoles 2 de diciembre a las 19:30 en Puerta Real, con música desde las 18:30. Horarios, el abeto de 16,8 m de Plaza Nueva, el bosque de luz de Ángel Ganivet y los belenes.'
+seoDescription: 'Luces de Navidad de Granada: horarios, abeto de 16,8 m de Plaza Nueva, bosque de luz de Ángel Ganivet, belenes y Cabalgata el 5 de enero a las 17:00.'
 date: 2026-11-28T17:00:00.000Z
 evento: true
 lugar: 'Puerta Real, Granada'

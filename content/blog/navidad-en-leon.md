@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en León 2026: luces, horarios, atracciones y el ramo leonés'
 seoTitle: 'Navidad en León 2026: horario de las luces y planes'
-seoDescription: 'Navidad en León 2026: luces encendidas desde el 26 de noviembre (2,6 millones de LED en más de cien calles), horario de cada día hasta el 6 de enero, atracciones infantiles a 1,50 € con hora silenciosa y el ramo leonés.'
+seoDescription: 'Navidad en León: horario de las luces de cada día hasta el 6 de enero, 2,6 millones de LED, atracciones infantiles a 1,50 € y el ramo leonés.'
 updated: 2026-12-24
 date: 2026-11-29T14:00:00.000Z
 evento: true

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Jaén 2026: luces de Bernabé Soriano, 6 millones de LED y programa hasta Reyes'
 seoTitle: 'Navidad en Jaén 2026: luces, programa y Cabalgata'
-seoDescription: 'Navidad en Jaén 2026: encendido el 4 de diciembre en Bernabé Soriano, seis millones de luces LED con 250 arcos, 125 actividades hasta el 6 de enero y Cabalgata de Reyes el 5 de enero.'
+seoDescription: 'Navidad en Jaén: seis millones de luces con 250 arcos, actividades hasta el 6 de enero y Cabalgata de Reyes el 5 a las 18:30 desde Santa María.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Alicante 2026: árbol de 19 metros, Belén Gigante y pista de hielo'
 seoTitle: 'Navidad en Alicante 2026: Belén Gigante, árbol y pista de hielo'
-seoDescription: 'Navidad en Alicante 2026: luces encendidas desde el 20 de noviembre (2,5 millones de LED y árbol de 19 m en la avenida de la Constitución), Belén Gigante inaugurado el 4 de diciembre, pista de hielo en la Plaza de Toros y mercados.'
+seoDescription: 'Navidad en Alicante: Cabalgata de Reyes el 5 de enero a las 19:00, Belén Gigante, pista de hielo en la Plaza de Toros, árbol de 19 m y mercados.'
 date: 2026-11-29T13:00:00.000Z
 updated: 2026-12-24
 evento: true

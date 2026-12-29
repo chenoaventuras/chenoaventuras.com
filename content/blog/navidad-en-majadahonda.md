@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Majadahonda 2026: pista de hielo, Villa de la Navidad, Santa Claus y Cabalgata de Reyes'
 seoTitle: 'Navidad en Majadahonda 2026: pista de hielo, Villa y Cabalgata'
-seoDescription: 'Navidad en Majadahonda 2026: pista de hielo en los Jardinillos del 18 de diciembre al 5 de enero, Villa de la Navidad desde el 4 de diciembre, Santa Claus el 22 y Cabalgata de Reyes el 5 de enero a las 18:00.'
+seoDescription: 'Navidad en Majadahonda: pista de hielo en los Jardinillos hasta el 5 de enero, Villa de la Navidad y Cabalgata de Reyes el 5 a las 18:00.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:

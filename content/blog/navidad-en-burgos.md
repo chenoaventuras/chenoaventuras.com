@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Burgos 2026: encendido el 4 de diciembre, ángeles de luz y flores gigantes junto a la Catedral'
 seoTitle: 'Navidad en Burgos 2026: encendido el 4 de diciembre y planes'
-seoDescription: 'Navidad en Burgos 2026: encendido el viernes 4 de diciembre (Gamonal a las 18:00 y Plaza Mayor a las 19:30 con videomapping), ángeles de 11 m con luz y sonido en el puente de Santa María, flores gigantes junto a la Catedral, Pueblo Navideño y pista de hielo.'
+seoDescription: 'Navidad en Burgos: ángeles de 11 m con luz y sonido en el puente de Santa María, flores gigantes junto a la Catedral, Pueblo Navideño y pista de hielo.'
 date: 2026-11-29T15:30:00.000Z
 evento: true
 lugar: 'Plaza Mayor de Burgos'

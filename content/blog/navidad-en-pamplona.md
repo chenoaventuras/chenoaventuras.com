@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Pamplona 2026: encendido de luces el 30 de noviembre, horarios y Olentzero'
 seoTitle: 'Luces de Navidad Pamplona 2026: encendido el 30 de noviembre'
-seoDescription: 'Navidad en Pamplona 2026: luces encendidas desde el 30 de noviembre, Feria de Navidad en la plaza del Castillo (11 dic-6 ene), pista de hielo a 9 € la hora, Txikipamp, Otras Luces en la Ciudadela, belén y Olentzero.'
+seoDescription: 'Navidad en Pamplona: Feria en la plaza del Castillo hasta el 6 de enero, pista de hielo a 9 € la hora, Txikipamp y la Cabalgata del centenario.'
 date: 2026-11-29T06:00:00.000Z
 evento: true
 lugar: 'Plaza Consistorial, Pamplona'

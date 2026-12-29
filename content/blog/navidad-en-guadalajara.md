@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Guadalajara 2026: 1,5 millones de luces, 300 drones y Cabalgata con animales'
 seoTitle: 'Navidad en Guadalajara 2026: luces, drones y cabalgata'
-seoDescription: 'Navidad en Guadalajara 2026: encendido el 4 de diciembre con 1,5 millones de luces LED, espectáculo de 300 drones el 2 y 3 de enero, Paseo de la Navidad con pista de hielo, Belén Monumental y Cabalgata de Reyes con animales.'
+seoDescription: 'Navidad en Guadalajara: 300 drones el 2 y el 3 de enero, Paseo de la Navidad con pista de hielo, Belén Monumental y Cabalgata de Reyes el 5 de enero.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:
