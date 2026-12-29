@@ -70,7 +70,7 @@ Te cuento cómo llegar, qué ver y cómo organizar el día 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/bolonia-baelo-claudia-duna/ruinas2.webp" alt="Vista del yacimiento romano de Baelo Claudia con el mar al fondo" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La ciudad con el mar al fondo</h3><p>Desde el yacimiento se ve el mar: Baelo Claudia vivió del pescado y de la elaboración de salazones.</p></div></li>
 </ol>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la playa de Bolonia</h2></div>
 <div class="guide__howto"><p>Desde la <strong>N-340</strong> se toma la salida hacia Bolonia (alrededor del km 70-71) y después la carretera local <strong>CA-8202</strong>, unos 8 km hasta el yacimiento y la playa.</p><p>Está a unos 20 km de Tarifa. En verano el acceso se llena: llega temprano.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Baelo+Claudia+Bolonia" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>🐴 ¿Día sin playa? <a href="/blog/jerez-de-la-frontera-que-ver.html">Jerez de la Frontera</a>, con sus bodegas y su Alcázar, es el mejor plan B de la provincia.</p>

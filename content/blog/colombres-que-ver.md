@@ -85,7 +85,7 @@ Te cuento qué ver y cómo organizar la visita 👇
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Cueva del Pindal:</strong> <a href='/blog/cueva-del-pindal.html'>arte rupestre cercano</a>.</li><li><strong>Llanes:</strong> <a href='/blog/llanes-que-ver.html'>villa marinera</a>.</li><li><strong>San Vicente de la Barquera:</strong> <a href='/blog/san-vicente-de-la-barquera.html'>ya en Cantabria</a>.</li><li><strong>Picos de Europa:</strong> los desfiladeros están a poca distancia.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Colombres</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> por la A-8 hasta la salida de Colombres.</p><p><strong>Sin coche:</strong> hay autobuses a Colombres desde Llanes; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Colombres" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas.</p>

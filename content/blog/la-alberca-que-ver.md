@@ -68,7 +68,7 @@ Te cuento qué ver, la tradición del Marrano de San Antón y cómo llegar 👇
 
 <div class="guide__howto"><h3>🗺️ Si estás por la zona</h3><p>A menos de una hora de La Alberca tienes <a href="/blog/ciudad-rodrigo-que-ver.html">Ciudad Rodrigo</a>, con su muralla entera que se puede recorrer por arriba, la catedral y el castillo de Enrique II.</p></div>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a La Alberca</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Salamanca, unos 80 km por carreteras de montaña. Deja el coche en el aparcamiento de la entrada.</p><p><strong>Consejo:</strong> en agosto y fines de semana de verano hay mucha gente: ve a primera hora.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=La Alberca, Salamanca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Alberca en medio día</h2><ul><li><b>Mañana</b>: Plaza Mayor, calles y dinteles.</li><li><b>Mediodía</b>: Comida con jamón, chorizo y otros productos del cerdo.</li><li><b>Tarde</b>: Iglesia de la Asunción y paseo por las calles de arriba.</li><li><b>Atardecer</b>: Peña de Francia o los miradores de la sierra.</li><li><b>Si tienes más días</b>: Las Batuecas, Mogarraz y Miranda del Castañar.</li></ul></div>

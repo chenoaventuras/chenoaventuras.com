@@ -61,7 +61,7 @@ Se llama **Los Órganos** y parece un órgano de catedral de **80 metros de alto
 <div class="guide__head"><span class="eyebrow">¿Y desde tierra?</span><h2>Lo más cerca que llegas</h2></div>
 <p>Desde los miradores no se ve la pared. Pero la zona vale el viaje: <strong>Vallehermoso</strong>, con su roque Cano, la playa y el <strong>Castillo del Mar</strong>, un antiguo embarcadero de plátanos. Son unos 20 minutos desde Agulo.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>A Valle Gran Rey</h2></div>
+<div class="guide__head"><span class="eyebrow">A Valle Gran Rey</span><h2>Cómo llegar a Los Órganos</h2></div>
 <div class="guide__howto"><p><strong>Desde San Sebastián de La Gomera:</strong> una hora larga en coche, con curvas y vistas, cruzando Garajonay. Hay <strong>guagua</strong>, con pocos horarios. <strong>Desde Tenerife:</strong> ferry de Los Cristianos a San Sebastián, unos 50 minutos. En un solo día se hace muy justo: duerme al menos una noche en la isla.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Puerto+de+Vueltas+Valle+Gran+Rey" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Pastilla del mareo</b>, media hora antes. En serio.</li><li><b>Cortavientos y gorra</b>: sol y viento a la vez.</li><li><b>Siéntate a la derecha</b> a la ida, que es el lado de la costa.</li><li><b>Funda para el móvil</b>: salpica.</li><li><b>Pregunta el día antes</b> si salen seguro.</li></ul></div>

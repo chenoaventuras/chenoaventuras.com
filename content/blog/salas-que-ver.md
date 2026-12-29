@@ -87,7 +87,7 @@ Te cuento qué ver, su historia y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Cornellana:</strong> el monasterio de San Salvador (siglo XI), que fue de la orden de Cluny y es monumento nacional. El pueblo es la capital salmonera de Asturias, con la Senda del Salmón junto al Narcea.</li><li><strong>Malleza y Mallecina:</strong> pueblos de casas de indianos, dentro de la Ruta de los Indianos.</li><li><strong>Las Dorigas:</strong> la iglesia de San Esteban, con pinturas románicas.</li><li><strong>Láneo:</strong> aldea a orillas del Narcea con hórreos, paneras y casas palaciegas.</li><li><strong>Oviedo:</strong> <a href='/blog/oviedo-que-ver.html'>a unos 45 km</a>.</li><li><strong>Cudillero:</strong> <a href='/blog/cudillero-que-ver.html'>pueblo marinero</a> a media hora.</li><li><strong>Cangas del Narcea:</strong> <a href='/blog/cangas-del-narcea-que-ver.html'>concejo vecino</a>.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Salas</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span>Desde <strong>Cudillero</strong></span><b>unos 42 km</b></li>
 <li><span>Desde <strong>Oviedo</strong></span><b>unos 42 km</b></li>

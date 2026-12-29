@@ -67,7 +67,7 @@ Te cuento qué ver, horarios (orientativos) y consejos 👇
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Alcazaba:</strong> el punto más alto del cerro, con vistas inmejorables.</li><li><strong>Bodega medieval:</strong> con sus lagares y tina.</li><li><strong>Rincón de los Poetas:</strong> un pequeño jardín antes de entrar al recinto principal.</li><li><strong>Cerca:</strong> <a href="/blog/jaen-que-ver.html">Jaén</a>, <a href="/blog/sierra-de-cazorla.html">la Sierra de Cazorla</a> y <a href="/blog/ubeda-baeza-que-ver.html">Úbeda y Baeza</a>.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Fortaleza de la Mota</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> Alcalá la Real queda a unos 70 km de Jaén y de Granada. La fortaleza está en lo alto del cerro, con aparcamiento cerca.</p><p><strong>Consejo:</strong> lleva calzado cómodo, gorra y agua, porque el recinto es amplio y con poca sombra.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Fortaleza de la Mota, Alcalá la Real" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>👉 Muy cerca, ya en Córdoba: <a href="/blog/priego-de-cordoba.html">Priego de Córdoba</a>.</p>

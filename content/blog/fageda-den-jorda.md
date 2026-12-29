@@ -64,7 +64,7 @@ La **Fageda d'en Jordà** está en la Garrotxa, entre Olot y Santa Pau. En novie
 
 <!--actividades-->
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Coche, aparcamiento y bus</h2></div>
+<div class="guide__head"><span class="eyebrow">Coche, aparcamiento y bus</span><h2>Cómo llegar a la Fageda d’en Jordà</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Girona, unos 50 minutos; desde Barcelona, sobre 1 h 45. Hay dos aparcamientos, ambos <strong>de pago</strong>: <strong>Can Serra</strong>, con un centenar de plazas y cobro por minutos (unos 5 € por tres horas en 2026), y <strong>Santa Margarida</strong>, con precio único de unos 4 €. <strong>Sin coche:</strong> autobús de Teisa de Barcelona a Olot y, los fines de semana y festivos, el <strong>Rumbus</strong>, que para en la entrada del bosque. Entre semana, fuera de julio y agosto, el Rumbus casi no sirve para esto.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Can+Serra+Fageda+d'en+Jorda" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Trucos</h2><ul><li><b>En otoño, entre semana</b>: los domingos de noviembre a las diez ya no cabe un coche.</li><li><b>Llega antes de las nueve</b>: luz bonita y bosque vacío.</li><li><b>Mira el estado del color</b> antes de salir: cada año cambia una semana arriba o abajo.</li><li><b>Come en Santa Pau</b>: pide las <em>fesols</em>, sus alubias pequeñas.</li><li><b>No te lleves nada</b>: ni piedras ni musgo. Es reserva natural.</li></ul></div>

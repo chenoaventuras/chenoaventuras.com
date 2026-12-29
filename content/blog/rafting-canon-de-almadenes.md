@@ -86,8 +86,7 @@ Al ser un río regulado, se hace **casi todo el año**. **Primavera y verano** s
 
 <!--actividades-->
 
-## Cómo llegar
-
+## Cómo llegar al Cañón de Almadenes
 El cañón está entre **Cieza** y **Calasparra**. El punto de encuentro depende de la empresa (suele ser en Calasparra). Desde **Murcia** son alrededor de **1 hora**. Puedes ver la zona en [Google Maps](https://www.google.com/maps/search/?api=1&query=Ca%C3%B1%C3%B3n%20de%20Almadenes%2C%20Murcia).
 
 <div class="article__callout article__callout--booking">🎟️ Reserva el rafting por el Cañón de Almadenes con el código de descuento <strong>CHENOAVENTURAS5</strong>: <a class="btn" href="https://gyg.me/qnpedDrF" target="_blank" rel="noopener">Reservar en GetYourGuide</a></div>

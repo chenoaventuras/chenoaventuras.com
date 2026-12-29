@@ -68,7 +68,7 @@ Son **737 vidrieras**. Así se visitan 👇
 <div class="guide__head"><span class="eyebrow">Una catedral frágil</span><h2>Casi se cae de verdad</h2></div>
 <p>Se empezó en el <strong>siglo XIII</strong>, siguiendo el gótico francés, y se hizo tan ligera que dio problemas desde el principio. En el <strong>siglo XIX</strong> hubo que desmontar y rehacer una parte, y las vidrieras se quitaron para restaurarlas. En <strong>1966</strong> un rayo quemó el tejado; las vidrieras se salvaron.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>En pleno centro</h2></div>
+<div class="guide__head"><span class="eyebrow">En pleno centro</span><h2>Cómo llegar a la catedral de León</h2></div>
 <div class="guide__howto"><p><strong>Andando:</strong> está en la plaza de Regla, al final de la calle Ancha. Desde la estación de tren son unos 25 minutos. <strong>En coche:</strong> deja el coche en un aparcamiento del borde del centro: la zona es peatonal.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Catedral+de+León" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Vuelve de noche</b>: por fuera, iluminada, es otra visita, y gratis.</li><li><b>Prismáticos o el zoom del móvil</b>: las vidrieras altas tienen detalles que no se ven desde abajo.</li><li><b>Siéntate</b>: cinco minutos en un banco, mirando cómo cambia la luz.</li><li><b>Abrígate</b>: en invierno hace frío dentro.</li><li><b>Después, tapas</b>: el barrio Húmedo está a cinco minutos.</li></ul></div>

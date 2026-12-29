@@ -92,8 +92,7 @@ En 2026 la Cueva del Puerto se convirtió en la **primera cueva turística de Es
 
 <!--actividades-->
 
-## Cómo llegar
-
+## Cómo llegar a la Cueva del Puerto
 La cueva está a unos **9 km de Calasparra**. Desde **Murcia** son alrededor de **1 hora** en coche. La ubicación exacta del punto de encuentro te la dan al reservar. Puedes ver la zona en [Google Maps](https://www.google.com/maps/search/?api=1&query=Cueva%20del%20Puerto%2C%20Calasparra%2C%20Murcia).
 
 <div class="article__callout article__callout--booking">🎟️ Reserva la visita a la Cueva del Puerto con el código de descuento <strong>CHENOAVENTURAS5</strong>: <a class="btn" href="https://gyg.me/Tx0uxnsS" target="_blank" rel="noopener">Reservar en GetYourGuide</a></div>

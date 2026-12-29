@@ -66,7 +66,7 @@ La **Aljafería** tiene casi mil años y sigue en activo: es la sede del parlame
 
 <!--actividades-->
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Andando o en autobús</h2></div>
+<div class="guide__head"><span class="eyebrow">Andando o en autobús</span><h2>Cómo llegar a la Aljafería</h2></div>
 <div class="guide__howto"><p><strong>Andando:</strong> unos 25 minutos desde el Pilar, por un camino llano. <strong>En autobús y tranvía:</strong> varias líneas urbanas paran cerca. <strong>En coche:</strong> hay aparcamientos en la zona. <strong>En tren:</strong> desde la estación de Zaragoza-Delicias son unos 20 minutos a pie, así que sirve como primera o última visita.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Palacio+de+la+Aljafería+Zaragoza" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>A primera hora</b>: el patio, sin gente, es otra cosa.</li><li><b>Con guía</b>: sin explicación te pierdes la mitad de los detalles.</li><li><b>Mira hacia arriba</b>: los techos son lo mejor de la planta alta.</li><li><b>Rodea el edificio</b>: la foto con el foso está fuera.</li><li><b>Combínalo</b>: por la mañana la Aljafería y por la tarde el Pilar y las tapas del Tubo.</li></ul></div>

@@ -93,8 +93,7 @@ El acceso es fácil, pero hay zonas donde el agua cubre **unos 2,5 metros** y no
 - **Julio y agosto:** el mejor baño, pero se llena; ve a primera hora y con entrada comprada.
 - **Otoño e invierno:** gratis, sin colas y con el agua más calentita que el aire. Un lujo.
 
-## Cómo llegar
-
+## Cómo llegar a la Fuente de los Baños
 Montanejos está en el **Alto Mijares**. Desde **Castellón**, por la CV-20; desde **Valencia**, por la A-23 hasta Segorbe y luego hacia Montanejos. La fuente está a las afueras del pueblo, con **aparcamientos** que en verano se llenan pronto. Puedes ver la ubicación en [Google Maps](https://www.google.com/maps/search/?api=1&query=Fuente%20de%20los%20Ba%C3%B1os%2C%20Montanejos%2C%20Castell%C3%B3n).
 
 ## Qué más hacer en Montanejos

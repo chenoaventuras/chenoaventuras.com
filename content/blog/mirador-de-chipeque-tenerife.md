@@ -101,8 +101,7 @@ El mirador está dentro del **Paisaje Protegido de Las Lagunetas**, rodeado de *
 
 Chipeque se ha hecho popular y a veces aparece **basura** en la zona. Llévate todo lo que traigas y no salgas de los caminos: es un espacio protegido.
 
-## Cómo llegar
-
+## Cómo llegar al Mirador de Chipeque
 Desde **La Laguna**, sube por la **TF-24** hacia La Esperanza y el Teide. Hacia el **km 26**, el mirador queda a un lado de la carretera (si bajas desde el Teide, a la izquierda), con un pequeño aparcamiento. Desde **Santa Cruz** o La Laguna son unos **40 minutos**. Si vas de noche, conduce con cuidado: hay curvas y a veces niebla. Puedes ver la ubicación en [Google Maps](https://www.google.com/maps/search/?api=1&query=Mirador%20de%20Chipeque%2C%20Tenerife).
 
 <!--actividades-->

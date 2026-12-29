@@ -102,8 +102,7 @@ Aprovecha el viaje, porque Alcalá es **Patrimonio de la Humanidad**:
 
 <!--actividades-->
 
-## Cómo llegar
-
+## Cómo llegar al Mercado Cervantino
 Alcalá de Henares está a unos **35 km de Madrid**. Lo más cómodo es el **Cercanías** (líneas C-2 y C-7), porque durante el mercado aparcar en el centro es casi imposible. En coche, por la **A-2**. Puedes ver el casco histórico en [Google Maps](https://www.google.com/maps/search/?api=1&query=Casco%20hist%C3%B3rico%20de%20Alcal%C3%A1%20de%20Henares).
 
 ## Otros mercados medievales cerca de Madrid

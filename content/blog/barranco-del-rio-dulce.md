@@ -69,7 +69,7 @@ El **Barranco del Río Dulce** está al lado de Sigüenza, en Guadalajara, y su 
 
 <!--actividades-->
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo ir desde Madrid</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo ir desde Madrid</span><h2>Cómo llegar al Barranco del Río Dulce</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Madrid son algo menos de dos horas por la A-2, hasta Torremocha del Campo, y luego la GU-118. Primero el mirador, después el pueblo. <strong>Aparcar:</strong> hay sitio en Pelegrina o a la entrada; las calles son muy estrechas, no te metas. <strong>En transporte:</strong> puedes llegar en tren a Sigüenza, pero hasta Pelegrina te hará falta coche o taxi.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Pelegrina+Guadalajara" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un día redondo</h2><ul><li><b>A primera hora</b>, el mirador, antes de que llegue la gente.</li><li><b>Después</b>, la ruta de la hoz. Lleva agua: no cuentes con encontrarla por el camino.</li><li><b>Comida</b>, en Sigüenza, a un cuarto de hora.</li><li><b>Por la tarde</b>, la catedral y el Doncel.</li></ul></div>

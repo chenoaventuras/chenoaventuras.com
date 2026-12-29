@@ -117,8 +117,7 @@ Tenerife tiene buen tiempo **todo el año**, y el norte de la isla es algo más 
 
 <!--actividades-->
 
-## Cómo llegar
-
+## Cómo llegar al Lago Martiánez
 El complejo está en la avenida de Colón, en el paseo marítimo de **Puerto de la Cruz**. Puedes ir **andando** desde el casco histórico, en **guagua** o en coche; hay aparcamientos públicos cerca. Desde el **aeropuerto Tenerife Norte** son unos 25 minutos. Puedes ver la ubicación en [Google Maps](https://www.google.com/maps/search/?api=1&query=Lago%20Marti%C3%A1nez%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife).
 
 ## Qué más hacer en Puerto de la Cruz

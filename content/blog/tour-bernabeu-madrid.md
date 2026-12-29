@@ -68,7 +68,7 @@ Así es el **Tour Bernabéu** 👇
 
 <!--actividades-->
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>En metro, siempre</h2></div>
+<div class="guide__head"><span class="eyebrow">En metro, siempre</span><h2>Cómo llegar al Bernabéu</h2></div>
 <div class="guide__howto"><p><strong>En metro:</strong> línea 10, estación <strong>Santiago Bernabéu</strong>: sales en la puerta. <strong>Entrada:</strong> con la entrada comprada se accede por la avenida de <strong>Concha Espina</strong>. <strong>En coche:</strong> no compensa: aparcar en la zona es caro y complicado.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Estadio+Santiago+Bernabéu+Madrid" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>A primera hora entre semana</b>: las fotos, sin cabezas delante.</li><li><b>Muchas escaleras</b>: pregunta por el recorrido adaptado si lo necesitas.</li><li><b>Mochila pequeña</b>: hay control en la entrada.</li><li><b>La tienda, al final</b>: y no es pequeña. Pon límite antes de entrar.</li><li><b>Con niños</b>: dales la cámara a ellos.</li></ul></div>

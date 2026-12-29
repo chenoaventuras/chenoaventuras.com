@@ -72,7 +72,7 @@ Aquellas cuevas siguen ahí. Se llaman **San Pedro de Rocas** y son el **monaste
 <p>Desde el monasterio sale una <strong>ruta señalizada</strong>, circular, por un bosque de robles y castaños con tramos de camino empedrado muy antiguo. Son unos <strong>9 km</strong>. Si no te apetece tanto, haz solo el primer trozo: en noviembre, con las hojas en el suelo, es precioso.</p>
 <p>En la antigua casa de los monjes hay un <strong>centro de interpretación</strong> de la Ribeira Sacra, también gratis. Buen sitio para empezar un viaje por la zona.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cerca de Ourense</h2></div>
+<div class="guide__head"><span class="eyebrow">Cerca de Ourense</span><h2>Cómo llegar a San Pedro de Rocas</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> unos 20 minutos desde Ourense por la OU-536 hasta Esgos, y de ahí una carretera de monte bien señalizada. <strong>Aparcar:</strong> hay sitio junto a la entrada. <strong>Cuánto se tarda:</strong> una hora. El suelo es irregular y resbala con lluvia.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Monasterio+San+Pedro+de+Rocas+Esgos" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Lleva linterna</b> o usa la del móvil para los rincones.</li><li><b>Los lunes de invierno, cerrado</b>: también Navidad, Año Nuevo y Reyes.</li><li><b>Sigue al Sil</b>: en media hora estás en Parada de Sil y sus miradores.</li><li><b>Baja a las termas</b> de Ourense para terminar.</li></ul></div>

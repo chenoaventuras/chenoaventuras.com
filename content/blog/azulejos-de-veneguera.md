@@ -67,7 +67,7 @@ Te cuento cómo llegar y qué esperar 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/azulejos-de-veneguera/ladera.webp" alt="Vista del valle de Veneguera desde Los Azulejos, con la carretera y las montañas" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El valle de Veneguera</h3><p>La carretera serpentea por un valle de montañas rojizas y secas, muy distinto de las playas del sur.</p></div></li>
 </ol>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Los Azulejos de Veneguera</h2></div>
 <div class="guide__howto"><p>Se llega por la <strong>GC-200</strong>, la carretera que sube al valle de <strong>Veneguera</strong>. Hay sitio para aparcar en la cuneta cerca de la formación: aparca con cuidado y sin bloquear la vía.</p><p>Si quieres caminar, existen <strong>rutas de senderismo</strong> que salen de la zona; según la fuente, miden entre unos 4 y unos 8 km. Mira siempre un mapa o un track antes de salir, porque las distancias varían.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Los+Azulejos+de+Veneguera" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>👉 Más rocas de colores: el <a href="/blog/barranco-de-las-vacas.html">Barranco de las Vacas</a>.</p>

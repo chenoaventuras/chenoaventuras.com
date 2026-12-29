@@ -82,7 +82,7 @@ Te cuento los recorridos, los horarios (orientativos) y cómo organizar el día 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Hoces de Vegacervera:</strong> una carretera entre paredes de roca, muy bonita en coche.</li><li><strong>Reserva de la Biosfera de los Argüellos:</strong> senderos y pueblos de montaña.</li><li><strong>León capital:</strong> consulta nuestro artículo de <a href="/blog/leon-que-ver.html">León</a>.</li><li><strong>Cerca:</strong> <a href="/blog/las-medulas.html">Las Médulas</a> y <a href="/blog/astorga-que-ver.html">Astorga</a>.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Cueva de Valporquero</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span>Desde <strong>León</strong></span><b>unos 46 km</b></li>
 <li><span>Desde <strong>Oviedo</strong></span><b>unos 87 km</b></li>

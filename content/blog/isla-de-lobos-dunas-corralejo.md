@@ -77,7 +77,7 @@ Para ir a Lobos necesitas un permiso gratuito. Te explico cómo organizarlo todo
 
 <!--actividades-->
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la isla de Lobos</h2></div>
 <div class="guide__howto"><p>A <strong>Corralejo</strong> se llega por la FV-1 desde el aeropuerto de Fuerteventura (unos 40 minutos), o en ferry desde Playa Blanca (Lanzarote).</p><p>La carretera FV-1 cruza las Dunas de Corralejo: hay pequeños aparcamientos junto a las Grandes Playas.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Puerto+de+Corralejo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al puerto de Corralejo</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Pide el permiso de Lobos con tiempo</b>: en temporada alta se agota.</li><li><b>Coge el primer barco</b>: y tendrás la Playa de la Concha casi para ti.</li><li><b>Haz snorkel en Lobos</b>: el agua es transparente y hay muchos peces.</li><li><b>Termina en las dunas</b>: la puesta de sol en Corralejo es espectacular.</li></ul></div>

@@ -110,8 +110,7 @@ El acceso al tobogán **no es apto para personas con movilidad reducida**.
 
 De **finales de primavera a principios de otoño**, con **julio y agosto** como los meses ideales para bañarse: el agua de Gredos es **fría** incluso en verano. **Evita los fines de semana** de agosto si puedes: se llena. Y si hay **tormenta**, sal del río: el nivel del agua puede subir de golpe.
 
-## Cómo llegar
-
+## Cómo llegar al Charco Verde
 Las pozas están a las afueras de **Arenas de San Pedro**. Desde **Madrid** son unas **2 horas** por la A-5 o por la M-501 y el valle del Tiétar. Puedes ver la ubicación de Arenas en [Google Maps](https://www.google.com/maps/search/?api=1&query=Arenas%20de%20San%20Pedro%2C%20%C3%81vila).
 
 ## Qué más ver en Arenas de San Pedro

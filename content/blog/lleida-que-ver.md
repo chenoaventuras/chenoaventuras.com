@@ -78,7 +78,7 @@ Una **catedral gótica sobre un cerro**, un castillo donde nació la Corona de A
 
 <div class="guide__howto"><h3>🗺️ Si estás por la zona</h3><p>Si subes hacia el Pirineo, a unas dos horas y media en coche tienes el <a href="/blog/valle-de-aran.html">Valle de Arán</a>, el único valle catalán que mira al Atlántico, con pueblos de piedra y pizarra como Vielha, Arties y Bossòst.</p></div>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Lleida</h2></div>
 <div class="guide__howto"><p><strong>En tren:</strong> la estación de Lleida-Pirineus tiene AVE. Desde allí, el centro y el cerro quedan a unos 15-20 minutos andando.</p><p><strong>En coche:</strong> deja el coche en un parking y sube andando al cerro.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Lleida" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Lleida en un día</h2><ul><li><b>Mañana</b>: Seu Vella, castillo de la Suda y murallas.</li><li><b>Mediodía</b>: Comida con caracoles a la llauna o platos de la huerta.</li><li><b>Tarde</b>: La Paeria, La Llotja y el casco antiguo.</li><li><b>Atardecer</b>: Vistas desde el campanario o desde el cerro.</li><li><b>Si tienes más días</b>: Congost de Mont-rebei y Valle de Arán.</li></ul></div>

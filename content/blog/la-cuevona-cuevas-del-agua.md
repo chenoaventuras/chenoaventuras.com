@@ -82,7 +82,7 @@ Te cuento cómo llegar, qué ver y qué hacer en el pueblo 👇
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Ribadesella:</strong> <a href='/blog/ribadesella-que-ver.html'>qué ver en la villa</a>.</li><li><strong>Tito Bustillo:</strong> cueva con arte rupestre, en Ribadesella.</li><li><strong>Playa de Vega:</strong> una de las playas más bonitas del concejo.</li><li><strong>Sidra y queso:</strong> degustación en el pueblo.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a La Cuevona</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span>Desde <strong>Cangas de Onís</strong></span><b>unos 22 km</b></li>
 <li><span>Desde <strong>Llanes</strong></span><b>unos 39 km</b></li>

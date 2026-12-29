@@ -90,7 +90,7 @@ Te cuento qué ver, cómo visitarla y cuánto cuesta aproximadamente 👇
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>De orfanato minero a Ciudad de la Cultura</h2></div>
 <p>El edificio nació como <strong>orfanato minero</strong>, pero durante las obras el Ministerio de Trabajo decidió crear las <strong>Universidades Laborales</strong>, y la de Gijón fue la primera de España. La dirección estuvo en manos de los jesuitas hasta 1978.</p>
 <p>El <strong>19 de mayo de 2016</strong> fue declarada <strong>Bien de Interés Cultural</strong> con la categoría de monumento.</p>
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Laboral</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde el centro de Gijón por la carretera de Villaviciosa, unos 10 minutos (aprox.).</p><p><strong>Sin coche:</strong> hay autobuses urbanos hasta la Laboral; <strong>confirma líneas y horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Laboral+Ciudad+de+la+Cultura" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>👉 En la misma ciudad: el <a href="/blog/acuario-de-gijon.html">Acuario de Gijón</a>. Otro plan bajo techo: bajar a la mina en el <a href="/blog/mumi-museo-de-la-mineria.html">MUMI</a>.</p>

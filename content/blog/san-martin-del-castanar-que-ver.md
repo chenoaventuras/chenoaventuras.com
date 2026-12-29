@@ -63,7 +63,7 @@ Te cuento qué ver, qué hace un cementerio dentro del castillo y cómo llegar �
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Plaza de toros:</strong> sobre el antiguo patio de armas, a los pies del castillo.</li><li><strong>Ermita del Socorro o del Humilladero:</strong> una de las ermitas del pueblo.</li><li><strong>Puente medieval:</strong> a la entrada del casco histórico.</li><li><strong><a href="/blog/miranda-del-castanar-que-ver.html">Miranda del Castañar</a>:</strong> a unos 18 km, con muralla y castillo.</li><li><strong><a href="/blog/pena-de-francia.html">Peña de Francia</a>:</strong> el santuario más alto de la sierra.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a San Martín del Castañar</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> unos 75 km desde Salamanca, por la CL-512 hasta Tamames y después por carreteras de la sierra. <strong>Consejo:</strong> combínalo con Miranda del Castañar y La Alberca en un día.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=San Martín del Castañar, Salamanca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <!--actividades-->

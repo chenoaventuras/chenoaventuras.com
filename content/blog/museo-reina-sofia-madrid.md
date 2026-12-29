@@ -71,7 +71,7 @@ Está en el **Museo Reina Sofía**, en **Madrid**, y hay horas en las que se ent
 
 <!--actividades-->
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Al lado de Atocha</h2></div>
+<div class="guide__head"><span class="eyebrow">Al lado de Atocha</span><h2>Cómo llegar al Reina Sofía</h2></div>
 <div class="guide__howto"><p><strong>En metro:</strong> <strong>Estación del Arte</strong> (línea 1) o <strong>Lavapiés</strong> (línea 3). <strong>En tren:</strong> desde Atocha son cinco minutos andando. <strong>Qué puerta:</strong> con entrada comprada, mejor la del <strong>edificio Nouvel</strong>, en la ronda de Atocha.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Museo+Reina+Sofía+Madrid" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Foto al Guernica</b>: se puede desde 2023, sin flash ni palo.</li><li><b>Sin maletas</b>: deja las grandes en el hotel o en la consigna de Atocha.</li><li><b>Directo al Guernica</b>: a primera hora, y lo demás después.</li><li><b>No quieras verlo todo</b>: con dos plantas bien vistas vas de sobra.</li><li><b>Si vas en las horas gratis</b>: llega a las 18:45 con la entrada reservada.</li><li><b>Con niños</b>: hazles buscar el toro, la bombilla y la flor.</li></ul></div>

@@ -89,7 +89,7 @@ Te cuento qué ver y cómo llegar 👇
 <p>Si quieres reservar con guía, hay un <a href="https://www.civitatis.com/es/valderrobres/tour-castillo-iglesia-santa-maria/?aid=110968" target="_blank" rel="noopener sponsored">tour por el castillo y la iglesia</a> y una <a href="https://www.civitatis.com/es/valderrobres/visita-guiada-valderrobres/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por el casco histórico</a> desde 8 €.</p>
 
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Valderrobres</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Teruel, entre una hora y media y dos horas. <strong>Consejo:</strong> combínalo con otros pueblos del Matarraña. Fue el primer pueblo iluminado por Ferrero Rocher, en 2013: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">mira el concurso de 2026</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Valderrobres, Teruel" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Cerca</span><h2>Qué ver cerca de Valderrobres</h2></div>

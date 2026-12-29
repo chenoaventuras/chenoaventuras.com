@@ -70,7 +70,7 @@ Tiene más de **1.300 años** y no está donde la construyeron. A esta iglesia l
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Época</th><th>Horario</th></tr></thead><tbody><tr><td><strong>Verano</strong></td><td>Martes a domingo, de 10:30 a 13:30 y de 17:00 a 20:00</td></tr><tr><td><strong>Primavera y otoño</strong></td><td>Viernes y sábado, de 10:00 a 13:30 y de 16:30 a 18:30</td></tr><tr><td><strong>Invierno</strong></td><td>Cerrada, solo llamando</td></tr></tbody></table></div>
 <p>Cambia de un año a otro y han avisado de que <strong>quieren empezar a cobrar</strong> una entrada. Una llamada y te quitas de sustos.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Solo en coche</h2></div>
+<div class="guide__head"><span class="eyebrow">Solo en coche</span><h2>Cómo llegar a San Pedro de la Nave</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> unos 20 minutos desde Zamora por la N-122, dirección Portugal, y desvío a El Campillo. <strong>Aparcar:</strong> al lado de la iglesia. <strong>Cuánto se tarda:</strong> media hora dentro, y otra media dando una vuelta. No hay bar siempre abierto, así que lleva agua.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Iglesia+de+San+Pedro+de+la+Nave+El+Campillo" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Haz el día completo</h2><ul><li><b>Mañana</b>, San Pedro de la Nave.</li><li><b>Mediodía</b>, el embalse de Ricobayo, con sus miradores.</li><li><b>Tarde</b>, los Arribes del Duero o el románico de Zamora.</li></ul></div>

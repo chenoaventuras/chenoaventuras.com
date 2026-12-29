@@ -75,7 +75,7 @@ Te cuento qué ver, cómo llegar y qué tener en cuenta 👇
 <p>La Dirección General de Puertos solo había previsto una simple señal en este cabo, pero tras varios <strong>naufragios</strong> se decidió construir un faro. Las obras se proyectaron en 1944 y el faro, obra del arquitecto <strong>José María González del Valle</strong>, entró en funcionamiento en <strong>1950</strong>. Sigue activo, automatizado, y no se puede visitar por dentro.</p>
 <p>El Ayuntamiento de Cudillero habla de <strong>acantilados de más de 100 metros</strong>; otras guías dan cifras algo menores, pero la caída es muy vertical. Toda esta zona forma parte del <strong>Paisaje Protegido de la Costa Occidental</strong>. Muy cerca está <strong>La Iglesiona</strong>, una gran cueva marina que solo se puede recorrer con marea baja y con mucha precaución.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Cabo Vidío</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> hasta Oviñana (Cudillero) y de ahí al cabo, por carretera local.</p><p><strong>Sin coche:</strong> el transporte público es limitado; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cabo+Vidío" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>👉 Otro cabo con acantilados: <a href="/blog/cabo-busto.html">Cabo Busto</a>.</p>

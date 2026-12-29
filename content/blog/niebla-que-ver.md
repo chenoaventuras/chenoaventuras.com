@@ -70,7 +70,7 @@ guiaTitulo: 'Guía Huelva en PDF'
 <p>Abre <strong>todos los días</strong>, de <strong>10:00 a 14:00 y de 17:00 a 21:00</strong>; en invierno la tarde suele adelantarse. La entrada ronda los <strong>4,50 a 5 €</strong>. Llama antes al <strong>959 362 270</strong>: hay restauraciones en marcha y puede haber zonas cerradas.</p>
 <p>En julio y agosto, el patio acoge el <strong>Festival de Teatro y Danza Castillo de Niebla</strong>, uno de los veteranos de Andalucía: en 2026 fue la edición 41.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Fácil, por la A-49</h2></div>
+<div class="guide__head"><span class="eyebrow">Fácil, por la A-49</span><h2>Cómo llegar a Niebla</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> 25 minutos desde Huelva y unos 45 desde Sevilla, por la A-49. <strong>Aparcar:</strong> junto a la puerta del Socorro o la del Buey, gratis. <strong>En tren:</strong> para la línea Sevilla-Huelva, con pocos trenes al día. Mira la vuelta antes de ir.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Castillo+de+los+Guzmanes+Niebla" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Evita el mediodía en verano</b>: la muralla no da sombra.</li><li><b>Junta el dolmen de Soto</b>, en Trigueros, a un cuarto de hora. Se visita con reserva.</li><li><b>Come aquí</b>: vino del Condado, guisos y precios de pueblo.</li><li><b>Sigue el río</b>: su nacimiento, en las minas, parece Marte.</li></ul></div>

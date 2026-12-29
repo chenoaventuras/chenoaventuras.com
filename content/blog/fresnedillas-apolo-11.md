@@ -76,7 +76,7 @@ Te cuento su historia y qué se puede visitar hoy 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fresnedillas-apolo-11/pueblo.webp" alt="Iglesia de Fresnedillas de la Oliva" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Fresnedillas</h3><p>Un pueblo tranquilo de la sierra, orgulloso de su papel en la historia.</p></div></li>
 </ol>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Fresnedillas de la Oliva</h2></div>
 <div class="guide__howto"><p>Desde <strong>Madrid</strong>, unos 50 minutos por la A-5 o la M-501 hacia Navalagamella y Fresnedillas.</p><p>El centro de visitantes del complejo de la NASA está en Robledo de Chavela, a unos 15 minutos.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Fresnedillas%20de%20la%20Oliva%2C%20Madrid" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Consulta el horario</b>: del centro de visitantes de Robledo antes de ir.</li><li><b>Noche de estrellas</b>: la zona tiene buen cielo para observar.</li><li><b>San Lorenzo de El Escorial</b>: está a media hora.</li></ul></div>

@@ -115,8 +115,7 @@ Funciona casi todo el año, pero puede cerrar con **viento fuerte o tormenta**. 
 
 <!--actividades-->
 
-## Cómo llegar
-
+## Cómo llegar a la tirolina de Cuenca
 La tirolina está en el casco histórico de Cuenca, junto a la Hoz del Huécar y el Puente de San Pablo. Desde **Madrid** son unas **2 horas** en coche o **55 minutos en AVE**. En el casco antiguo se aparca mal: mejor deja el coche abajo y sube andando o en bus urbano. Puedes ver la zona en [Google Maps](https://www.google.com/maps/search/?api=1&query=Puente%20de%20San%20Pablo%2C%20Cuenca).
 
 <div class="article__callout article__callout--booking">🎟️ Reserva la tirolina de Cuenca en Civitatis: <a class="btn" href="https://www.civitatis.com/es/cuenca/tirolina-cuenca/?aid=110968" target="_blank" rel="noopener">Reservar en Civitatis</a></div>

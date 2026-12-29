@@ -80,7 +80,7 @@ Te cuento qué ver y cuándo ir 👇
 <div class="guide__head"><span class="eyebrow">Qué ver cerca</span><h2>Para completar la escapada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/patalavaca.html">Playa de Patalavaca</a>:</strong> una playa de arena oscura (a unos 15-20 minutos en coche).</li><li><strong><a href="/blog/azulejos-de-veneguera.html">Los Azulejos de Veneguera</a>:</strong> rocas de colores (a unos 20 minutos en coche, por la GC-200).</li><li><strong><a href="/blog/dunas-de-maspalomas.html">Dunas de Maspalomas</a>:</strong> un desierto junto al mar (a unos 30 minutos en coche).</li><li><strong><a href="/blog/roque-nublo.html">Roque Nublo</a>:</strong> el símbolo de la isla (a menos de una hora en coche).</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Puerto de Mogán</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span>Desde <strong>Puerto Rico</strong></span><b>unos 11 km</b></li>
 <li><span>Desde <strong>Maspalomas</strong></span><b>unos 24 km</b></li>

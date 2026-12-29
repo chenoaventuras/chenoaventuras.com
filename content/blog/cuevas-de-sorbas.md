@@ -75,7 +75,7 @@ Las **cuevas de Sorbas** están en Almería, entre el desierto de Tabernas y Moj
 <p>En mitad de una de las zonas más secas de Europa brota un manantial. Hay un sendero con cañas, sombra y agua. En pleno verano, solo a primera hora.</p>
 <figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/cuevas-de-sorbas/paisaje.webp" alt="Barranco del karst en yesos de Sorbas" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Por fuera nadie diría lo que hay debajo</figcaption></figure>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Desde Almería o Mojácar</h2></div>
+<div class="guide__head"><span class="eyebrow">Desde Almería o Mojácar</span><h2>Cómo llegar a las Cuevas de Sorbas</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> unos 45 minutos desde Almería y 30 desde Mojácar, por la A-7. El centro de visitantes está a las afueras del pueblo, en el Barranco del Infierno. <strong>Llega 15 minutos antes</strong> para equiparte. Hay aparcamiento, baños y bar.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cuevas+de+Sorbas" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un día redondo</h2><ul><li><b>Por la mañana</b>, las cuevas. Reserva la de las diez.</li><li><b>A mediodía</b>, comida en Sorbas.</li><li><b>Por la tarde</b>, el <a href="/blog/desierto-de-tabernas.html">desierto de Tabernas</a> o la playa en Mojácar.</li></ul></div>

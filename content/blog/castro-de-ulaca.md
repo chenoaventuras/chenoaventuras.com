@@ -70,7 +70,7 @@ El **castro de Ulaca**, en **Ávila**, es una ciudad vetona a cielo abierto. Sin
 <p>Arriba <strong>casi no hay sombra</strong>. En julio y agosto, solo a primera hora. Abril, mayo y octubre son perfectos. En invierno está precioso con nieve, pero con <strong>niebla no subas</strong>: es fácil perder las marcas.</p>
 <p>En verano, Solosancho monta <strong>Luna Celta</strong>, una fiesta con hogueras, mercado y una recreación en el pueblo.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Desde Ávila</h2></div>
+<div class="guide__head"><span class="eyebrow">Desde Ávila</span><h2>Cómo llegar al Castro de Ulaca</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> N-502 hasta Solosancho y desvío a Villaviciosa; antes del pueblo sale el camino señalizado al castro. El último tramo es de <strong>tierra</strong>: con un coche normal se pasa despacio. <strong>Al volver:</strong> para en Villaviciosa a ver el castillo (es un hotel) y su verraco, y en la plaza de la iglesia de Solosancho, que tiene otro.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Castro+de+Ulaca+Solosancho" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Agua, mucha</b>: no hay fuente fiable arriba.</li><li><b>Descarga el mapa</b>: la cobertura va y viene.</li><li><b>No te subas a las piedras del altar</b>: lleva dos mil años entero.</li><li><b>Perro, atado</b>: suele haber vacas sueltas.</li></ul></div>

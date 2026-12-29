@@ -85,7 +85,7 @@ Te cuento qué ver, qué playas y bufones no perderte y cómo organizarlo 👇
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Cuándo ir</h2></div>
 <p>En julio se celebran La Magdalena y Santa Ana (la procesión marinera es el 26 de julio); el 15 de agosto, la patrona Nuestra Señora del Conceyu; y en septiembre la fiesta de <strong>La Guía</strong>. <strong>Confirma fechas</strong> en el ayuntamiento.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Llanes</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> por la A-8 (Autovía del Cantábrico), con salidas a Llanes.</p><p><strong>Sin coche:</strong> hay autobuses desde Oviedo, Gijón y Santander; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Llanes" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Llanes en un día</h2><ul><li><b>Mañana</b>: Casco antiguo, basílica y puerto.</li><li><b>Mediodía</b>: Comida de pescado y marisco.</li><li><b>Tarde</b>: Paseo de San Pedro, playas y bufones.</li><li><b>Combínalo</b>: con Gulpiyuri y Ribadesella.</li></ul></div>

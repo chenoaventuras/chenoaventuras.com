@@ -66,7 +66,7 @@ Te cuento qué ver y cómo organizar la visita 👇
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Cueva Huerta:</strong> cerca de Fresnedo; confirma visitas.</li><li><strong>Senda del Oso:</strong> <a href='/blog/senda-del-oso.html'>ruta verde</a> a pie o en bici.</li><li><strong>Somiedo:</strong> <a href='/blog/somiedo-que-ver.html'>parque natural</a> vecino.</li><li><strong>Oviedo:</strong> <a href='/blog/oviedo-que-ver.html'>la capital</a> a menos de una hora.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Teverga</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Oviedo por la AS-228 por el valle del Trubia.</p><p><strong>Sin coche:</strong> hay autobuses desde Oviedo a Teverga; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Teverga" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Teverga en un día</h2><ul><li><b>Mañana</b>: Colegiata de San Pedro.</li><li><b>Mediodía</b>: Comida asturiana.</li><li><b>Tarde</b>: Parque de la Prehistoria.</li><li><b>Si tienes más tiempo</b>: Senda del Oso o Cueva Huerta.</li></ul></div>

@@ -72,7 +72,7 @@ Pueblo de pescadores, plazas de azulejos, marismas y kilómetros de playa. Lo ti
 
 <!--actividades-->
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>La última de la A-49</h2></div>
+<div class="guide__head"><span class="eyebrow">La última de la A-49</span><h2>Cómo llegar a Ayamonte</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> 45 minutos desde Huelva y algo menos de hora y media desde Sevilla, por la A-49. <strong>En autobús:</strong> hay líneas desde Huelva y Sevilla. <strong>Aparcar:</strong> en verano el centro se llena; prueba cerca del puerto deportivo y camina. <strong>A Portugal en coche:</strong> por el puente internacional, en unos minutos.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Plaza+de+la+Laguna+Ayamonte" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un fin de semana</h2><ul><li><b>Sábado por la mañana</b>, plaza, La Villa y mercado.</li><li><b>Sábado por la tarde</b>, barco a Vila Real y atardecer.</li><li><b>Domingo</b>, Isla Canela y comida en Punta del Moral.</li><li><b>Con niños</b>, el barco es lo que más les gusta.</li></ul></div>

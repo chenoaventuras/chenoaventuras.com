@@ -46,6 +46,10 @@
     "Alcazaba de Málaga",
     "teatro romano de Málaga"
   ],
+  "alcazar-reyes-cristianos-cordoba": [
+    "Alcázar de los Reyes Cristianos",
+    "Alcázar de Córdoba"
+  ],
   "alicante-que-ver": [
     "Alicante"
   ],
@@ -400,6 +404,9 @@
   "casa-dali-portlligat": [
     "Portlligat"
   ],
+  "casa-de-pilatos-sevilla": [
+    "Casa de Pilatos"
+  ],
   "casa-museo-raton-perez": [
     "Ratón Pérez"
   ],
@@ -435,6 +442,10 @@
   "castillo-de-colomares": [
     "Castillo de Colomares",
     "Colomares"
+  ],
+  "castillo-de-gibralfaro-malaga": [
+    "castillo de Gibralfaro",
+    "Gibralfaro"
   ],
   "castillo-de-loarre": [
     "Castillo de Loarre",
@@ -509,6 +520,11 @@
   "chulilla-puentes-colgantes": [
     "Chulilla",
     "puentes colgantes de Chulilla"
+  ],
+  "ciudad-de-las-artes-y-las-ciencias-valencia": [
+    "Ciudad de las Artes y las Ciencias",
+    "Ciudad de las Artes",
+    "Hemisfèric"
   ],
   "ciudad-encantada-cuenca": [
     "Ciudad Encantada"
@@ -709,6 +725,9 @@
   "faro-del-caballo-santona": [
     "Faro del Caballo"
   ],
+  "faunia-madrid": [
+    "Faunia"
+  ],
   "favaritx-albufera-des-grau": [
     "Favàritx",
     "Albufera des Grau"
@@ -902,6 +921,9 @@
     "Isla de Tabarca",
     "isla de Tabarca",
     "Tabarca"
+  ],
+  "isla-magica-sevilla": [
+    "Isla Mágica"
   ],
   "islas-cies": [
     "Islas Cíes",
@@ -1282,9 +1304,17 @@
     "Real Casino de Murcia",
     "catedral de Murcia"
   ],
+  "museo-picasso-malaga": [
+    "Museo Picasso Málaga",
+    "Museo Picasso de Málaga"
+  ],
   "museo-reina-sofia-madrid": [
     "Museo Reina Sofía",
     "Reina Sofía"
+  ],
+  "museo-thyssen-madrid": [
+    "Museo Thyssen",
+    "Thyssen-Bornemisza"
   ],
   "nacimiento-del-ebro-fontibre": [
     "Nacimiento del Ebro",
@@ -1461,6 +1491,9 @@
   "park-guell": [
     "Park Güell",
     "Parque Güell"
+  ],
+  "parque-de-atracciones-madrid": [
+    "Parque de Atracciones de Madrid"
   ],
   "parque-de-cabarceno": [
     "Parque de la Naturaleza de Cabárceno",
@@ -1978,6 +2011,9 @@
   "tenerife-que-ver": [
     "Tenerife"
   ],
+  "terra-mitica-benidorm": [
+    "Terra Mítica"
+  ],
   "territorio-artlanza-burgos": [
     "Artlanza",
     "Territorio Artlanza"
@@ -2028,6 +2064,11 @@
   ],
   "trasmoz-pueblo-maldito": [
     "Trasmoz"
+  ],
+  "triana-sevilla-que-ver": [
+    "puente de Triana",
+    "mercado de Triana",
+    "Triana (Sevilla)"
   ],
   "trujillo-que-ver": [
     "Trujillo"
@@ -2125,6 +2166,10 @@
   "zaragoza-que-ver": [
     "basílica del Pilar",
     "qué ver en Zaragoza"
+  ],
+  "zoo-aquarium-madrid": [
+    "Zoo Aquarium de Madrid",
+    "Zoo de Madrid"
   ],
   "zuheros-que-ver": [
     "Zuheros"

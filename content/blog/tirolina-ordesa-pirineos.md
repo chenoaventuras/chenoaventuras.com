@@ -132,8 +132,7 @@ Si buscas un regalo diferente, hay **bonos de fecha abierta**: quien lo recibe e
 - **Más Ordesa:** la [ruta a la Cola de Caballo](/blog/ruta-cola-de-caballo-ordesa.html), la [Cascada del Sorrosal en Broto](/blog/cascada-del-sorrosal-broto.html), la [Senda de los Cazadores](/blog/senda-de-los-cazadores-ordesa.html) y el pueblo de [Aínsa](/blog/ainsa-que-ver.html).
 - Todo el Pirineo en mi guía [Pirineo Aragonés](/blog/pirineo-aragones-que-ver.html).
 
-## Cómo llegar
-
+## Cómo llegar a la tirolina de Fiscal
 Fiscal está en el **Sobrarbe (Huesca)**, entre Aínsa y Broto, y la tirolina queda en la **Carretera de Bergua PK 0,7 km**. Puedes ver la ubicación en [Google Maps](https://www.google.com/maps/search/?api=1&query=Tirolina%20Ordesa%20Pirineos%2C%20Fiscal%2C%20Huesca).
 
 <!--actividades-->

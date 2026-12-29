@@ -95,8 +95,7 @@ Tiene dos **corrales de comedias** que en verano se llenan de **teatro, flamenco
 
 El recorrido termina en una **zona infantil** con figuras de colores de **personajes de dibujos animados**. Funciona igual de bien en familia que en pareja.
 
-## Cómo llegar
-
+## Cómo llegar a Territorio Artlanza
 Quintanilla del Agua está a unos **45 minutos de Burgos** por la A-1 hasta Lerma y luego hacia Covarrubias. Desde **Madrid**, unas 2 h 15 min. Puedes ver la ubicación en [Google Maps](https://www.google.com/maps/search/?api=1&query=Territorio%20Artlanza%2C%20Quintanilla%20del%20Agua%2C%20Burgos).
 
 ## Haz la ruta del valle del Arlanza

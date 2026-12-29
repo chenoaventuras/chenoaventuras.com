@@ -59,8 +59,7 @@ Una de las sorpresas de Ouzoud es la presencia de **monos de Berbería** viviend
 <p>Las <strong>Cascadas de Ouzoud</strong>, en la provincia de Azilal (Medio Atlas), caen unos <strong>110 metros</strong> en tres saltos, formadas por el río <strong>Oued Ouzoud</strong>, que más abajo se une al Oued El Abid. El significado del nombre es incierto: unas fuentes lo traducen como «oliva» y otras como «moler», por los molinos de agua.</p>
 <p>En la parte alta hay una docena de pequeños <strong>molinos de agua</strong> tradicionales todavía en uso, y en las rocas viven <strong>macacos de Berbería</strong>. Algunas fuentes describen la cascada como una cascada de <strong>travertino</strong>, es decir, que el agua construye la roca por la que cae, pero los datos sobre la geología son escasos y las edades que se citan varían mucho.</p>
 
-## Cómo llegar
-
+## Cómo llegar a las cascadas de Ouzoud
 Las Cascadas de Ouzoud se encuentran a poco más de 2 horas en coche desde Marrakech, y es habitual visitarlas como excursión de un día, ya sea por cuenta propia o con alguna de las muchas excursiones organizadas que salen a diario desde la ciudad. Puedes consultar la ubicación en [Google Maps](https://www.google.com/maps/search/?api=1&query=Cascades%20d%27Ouzoud%2C%20Morocco).
 
 <div class="article__callout article__callout--booking">🎟️ Reserva la excursión a las Cascadas de Ouzoud desde Marrakech con el código de descuento <strong>CHENOAVENTURAS5</strong>: <a class="btn" href="https://gyg.me/zXUgQ2tr" target="_blank" rel="noopener">Reservar en GetYourGuide</a></div>

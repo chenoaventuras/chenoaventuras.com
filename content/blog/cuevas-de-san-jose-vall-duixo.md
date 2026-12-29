@@ -117,8 +117,7 @@ Es un plan perfecto con niños: la visita es corta, en barca y con un guía que 
 <p>Las Cuevas de San José forman un <strong>sistema kárstico</strong> excavado por el agua en calizas, dolomías y margas del <strong>Triásico</strong> (unos 230 millones de años), de la formación conocida como Muschelkalk. Según el Instituto Geológico y Minero, el sistema mide unos 2.350 metros, de los que unos 800 son navegables; las fuentes turísticas hablan de 2.750 metros. Por eso se presenta como <strong>el río subterráneo navegable más largo de Europa</strong>.</p>
 <p>Los vecinos conocían la cueva desde siempre, y las primeras exploraciones se citan hacia <strong>1902</strong>; en el siglo XX se hicieron voladuras controladas para abrir el paso. Todavía no se sabe con certeza dónde nace el río. La visita dura unos 40-45 minutos, casi toda en barca, y termina en una galería seca de unos 250 m, la zona que se recorre a pie.</p>
 
-## Cómo llegar
-
+## Cómo llegar a las Cuevas de San José
 Las cuevas están en el **Paraje de San José**, a las afueras de la Vall d'Uixó. Desde **Valencia**, unos 45 minutos por la **A-7** o la **AP-7**; desde **Castellón**, unos 30. Hay **aparcamiento** junto a la entrada. Puedes ver la ubicación en [Google Maps](https://www.google.com/maps/search/?api=1&query=Cuevas%20de%20San%20Jos%C3%A9%2C%20la%20Vall%20d%27Uix%C3%B3).
 
 ## Qué hacer cerca

@@ -66,7 +66,7 @@ Te cuento qué ver, los horarios del convento y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Monasterio de las Carmelitas:</strong> la iglesia con el sepulcro de Santa Teresa y el museo CARMUS.</li><li><strong><a href="/blog/salamanca-que-ver.html">Salamanca</a>:</strong> la ciudad dorada, a unos 20 km.</li><li><strong><a href="/blog/astronauta-catedral-salamanca.html">El astronauta de la catedral</a>:</strong> una de las curiosidades de Salamanca.</li><li><strong><a href="/blog/cueva-de-salamanca.html">Cueva de Salamanca</a>:</strong> la cueva donde, según la leyenda, enseñaba el diablo.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Alba de Tormes</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Salamanca, unos 20 km (20-25 minutos). <strong>En autobús:</strong> hay servicios desde la estación de Salamanca. <strong>Consejo:</strong> combina Alba de Tormes con Salamanca en un mismo día o con un viaje a la Sierra de Francia.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Alba de Tormes, Salamanca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <!--actividades-->
