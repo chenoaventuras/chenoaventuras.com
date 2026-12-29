@@ -84,6 +84,8 @@ Sigue con [qué ver en Mérida](/blog/merida-que-ver.html).
 
 <p>🎭 ¿Vienes en febrero? Del 5 al 9 se celebra el <a href="/blog/carnaval-romano-merida-2027.html">Carnaval Romano de Mérida</a>, con coplas ante el Templo de Diana.</p>
 
+<p>🏛️ Si te gusta la historia, no te pierdas la <a href="/blog/tarragona-romana.html">Tarragona romana</a>: circo, murallas y un museo recién reabierto.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -1,6 +1,6 @@
 ---
 title: 'Qué ver en Tarragona: el anfiteatro junto al mar, la Tarraco romana, el Pont del Diable y los castells'
-seoTitle: 'Tarragona romana: ruinas de Tarraco, anfiteatro y qué ver'
+seoTitle: 'Qué ver en Tarragona en un día: ruinas, catedral y mar'
 seoDescription: 'Ruinas romanas de Tarragona (Tarraco): anfiteatro junto al mar, circo, murallas y foro, con precios (5 € cada uno, 15 € la conjunta). Qué ver y cómo visitarla.'
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Tarragona'
@@ -25,7 +25,7 @@ actividades:
   - t: "Entrada a PortAventura"
     u: "https://www.civitatis.com/es/tarragona/entrada-portaventura/"
 faqTitulo: "Dudas sobre Tarragona"
-updated: 2026-11-21
+updated: 2026-12-29
 faq:
   - q: "¿Qué ruinas romanas hay en Tarragona?"
     a: "En la ciudad: anfiteatro, circo y Pretorio, murallas (Passeig Arqueològic), Foro de la Colonia y la Volta del Pallol del foro provincial. En los alrededores: el Pont del Diable, la Torre dels Escipions, la Pedrera del Mèdol, el Arco de Berà, la Villa dels Munts y Centcelles."
@@ -74,6 +74,7 @@ Te cuento qué ver, la entrada conjunta para los monumentos romanos, la tradici�
 <p>Los romanos desembarcaron aquí en el 218 a. C., durante la guerra contra Cartago, y <strong>Tarraco</strong> llegó a ser la capital de la provincia más grande de Hispania. El emperador Augusto vivió aquí una temporada. La ciudad tenía templo, foro, circo, teatro y anfiteatro, y muchos de esos restos se conservan entre las casas del casco antiguo. En el año <strong>2000</strong>, el conjunto arqueológico de Tarraco fue declarado <strong>Patrimonio de la Humanidad</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Romanos</span><h2>La Tarraco romana</h2></div>
+<p>👉 La ruta a pie con horas, precios y el museo recién reabierto, en <a href="/blog/tarragona-romana.html"><strong>Tarragona romana: ruta, entradas y horarios</strong></a>.</p>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tarragona-que-ver/anfiteatro.webp" alt="Gradas del anfiteatro romano de Tarragona frente al mar" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El anfiteatro</h3><p>Del siglo II, junto al mar. Aquí luchaban gladiadores y fueron martirizados el obispo Fructuoso y sus diáconos en el año 259; luego se construyó una basílica visigoda en la arena.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tarragona-que-ver/circo.webp" alt="Restos del circo romano de Tarragona y la torre del Pretorio" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El circo y el Pretorio</h3><p>El circo de las carreras de cuadrigas, uno de los mejor conservados de Occidente. Se recorren sus <strong>galerías abovedadas</strong> y se sube a la torre del <strong>Pretorio</strong>, con vistas de la ciudad.</p></div></li>
@@ -93,6 +94,7 @@ Te cuento qué ver, la entrada conjunta para los monumentos romanos, la tradici�
 <div class="guide__tip"><h3>🎆 Volta del Pallol</h3><p>Bóveda del antiguo foro provincial con un <strong>video mapping</strong> sobre la Tarraco romana (5 €, gratis hasta 12 años).</p></div>
 <div class="guide__tip"><h3>🌉 Pont del Diable</h3><p>El acueducto de les Ferreres, a 4 km: <strong>acceso libre y gratuito</strong>.</p></div>
 <div class="guide__tip"><h3>🗿 Torre dels Escipions</h3><p>Torre funeraria romana junto a la antigua Vía Augusta, a unos 6 km hacia Barcelona.</p></div>
+<div class="guide__tip"><h3>🏛️ Museo Arqueológico de Tárraco</h3><p>En la plaza del Rei. <strong>Reabrió el 4 de diciembre de 2026</strong> tras ocho años de obras. Gratis hasta el 6 de enero de 2027 con reserva (casi todo agotado). Lunes, cerrado.</p></div>
 <div class="guide__tip"><h3>⛏️ Pedrera del Mèdol</h3><p>La cantera de donde salió la piedra de Tarraco, con una aguja de roca que dejaron los canteros en el centro.</p></div>
 <div class="guide__tip"><h3>🏹 Arco de Berà</h3><p>Arco romano sobre la Vía Augusta en Roda de Berà, a unos 20 km.</p></div>
 <div class="guide__tip"><h3>🏡 Villa dels Munts</h3><p>Villa romana junto al mar en Altafulla, con termas y restos de pinturas.</p></div>

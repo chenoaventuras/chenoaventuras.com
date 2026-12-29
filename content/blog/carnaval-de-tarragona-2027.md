@@ -99,6 +99,8 @@ Para completar la escapada, mira [qué ver en Tarragona](/blog/tarragona-que-ver
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>, <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a> y <a href="/blog/catedral-de-tarragona.html">la catedral de Tarragona</a>.</p>
 
+<p>🏛️ Si te gusta la historia, no te pierdas la <a href="/blog/tarragona-romana.html">Tarragona romana</a>: circo, murallas y un museo recién reabierto.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

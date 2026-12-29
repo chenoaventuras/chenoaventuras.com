@@ -76,6 +76,8 @@ Más en [qué ver en Tarragona](/blog/tarragona-que-ver.html), y para comparar, 
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-tarragona.html">la catedral de Tarragona</a>.</p>
 
+<p>🏛️ Si te gusta la historia, no te pierdas la <a href="/blog/tarragona-romana.html">Tarragona romana</a>: circo, murallas y un museo recién reabierto.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

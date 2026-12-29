@@ -74,6 +74,8 @@ Lo difícil no es decidir si subes al **catamarán**. Es saber **desde dónde**:
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para acertar con el barco</h2><ul><li><b>Llévate una chaqueta</b>: en marcha hace bastante más frío que en la orilla. Sí, también en agosto.</li><li><b>Mira bien el embarcadero</b>: es el error clásico. Entre dos que se ven en el mapa pegados puede haber una hora de curvas.</li><li><b>En otoño, reserva con semanas</b>: vendimia y hojas rojas. Se llena.</li><li><b>Remata en una bodega</b>: la zona es D.O. <strong>Ribeira Sacra</strong>, tierra de mencía.</li></ul></div>
 
+<p>📸 ¿Tienes coche? Haz la ruta por los <a href="/blog/miradores-del-sil.html">miradores del Cañón del Sil</a>: gratis y con muy poca caminata.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

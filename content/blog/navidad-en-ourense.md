@@ -80,6 +80,8 @@ Te cuento fechas, horarios y qué ver en la ciudad de las termas 👇
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/monasterio-de-oseira.html">el monasterio de Oseira</a>.</p>
 
+<p>📸 ¿Tienes coche? Haz la ruta por los <a href="/blog/miradores-del-sil.html">miradores del Cañón del Sil</a>: gratis y con muy poca caminata.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

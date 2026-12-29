@@ -2,7 +2,7 @@
 title: 'Cañón del Sil: catamarán, miradores y viñedos imposibles en la Ribeira Sacra'
 seoTitle: 'Cañón del Sil: catamarán, miradores y qué ver en la Ribeira Sacra'
 date: 2026-10-10T08:00:00.000Z
-updated: 2026-12-15
+updated: 2026-12-29
 lugar: 'Cañón del Sil'
 lat: 42.406
 lng: -7.665
@@ -110,6 +110,7 @@ La mejor forma de verlo es desde dos sitios: **desde el río, en catamarán**, y
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Miradores</span><h2>Los mejores miradores del Cañón del Sil</h2><p>Casi todos están en Parada de Sil (Ourense) y se llega en coche.</p></div>
+<p>👉 Cuánto se camina en cada uno, dónde aparcar y una ruta de un día, en <a href="/blog/miradores-del-sil.html"><strong>miradores del Cañón del Sil</strong></a>.</p>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span><strong>Balcones de Madrid</strong> · Parada de Sil, a unos 500 m de altura. Desde la OU-0605, pista a la zona recreativa de Os Torgás y unos metros a pie</span><b>el más famoso</b></li>
 <li><span><strong>Cabezoás</strong> · Parada de Sil, junto a la carretera, frente al meandro de Coto das Boedas</span><b>sin caminar</b></li>

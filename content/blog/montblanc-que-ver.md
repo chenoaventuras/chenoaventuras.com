@@ -99,6 +99,8 @@ Una muralla medieval casi intacta, torres, portales y un casco antiguo que parec
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>.</p>
 
+<p>🏛️ Si te gusta la historia, no te pierdas la <a href="/blog/tarragona-romana.html">Tarragona romana</a>: circo, murallas y un museo recién reabierto.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan los lugares con leyenda?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
