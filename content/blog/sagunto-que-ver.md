@@ -3,6 +3,7 @@ title: 'Qué ver en Sagunto: Castillo, Teatro Romano, Judería y qué hacer en u
 seoTitle: 'Qué ver en Sagunto: castillo, teatro romano y judería (entrada gratis)'
 seoDescription: 'Qué ver y qué hacer en Sagunto: el Castillo y el Teatro Romano (entrada gratuita), horarios, la Judería, el Circo Romano y cómo llegar desde Valencia.'
 date: 2026-10-20T10:00:00.000Z
+updated: 2026-12-29
 lugar: 'Sagunto'
 lat: 39.6794
 lng: -0.2777
@@ -24,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/excursion-albufera/"
 faqTitulo: "Dudas sobre Sagunto"
 faq:
+  - q: "¿Hay free tour en Sagunto?"
+    a: "No hemos encontrado ninguno. Hay una visita guiada de dos horas y cuarto desde 30 €, con las entradas incluidas, que sale de la estación de tren."
   - q: "¿Por qué es famoso el asedio de Sagunto?"
     a: "Porque en 219 a. C. Aníbal asedió la ciudad durante ocho meses y su caída desencadenó la Segunda Guerra Púnica."
   - q: "¿Qué ver en Sagunto?"
@@ -75,6 +78,10 @@ Te cuento qué ver, en qué orden y cómo aprovechar la visita 👇
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Judería:</strong> calles estrechas y la Casa dels Berenguer, con un posible baño ritual judío.</li><li><strong>Circo romano:</strong> restos de un estadio del siglo II, con una puerta en el carrer dels Horts.</li><li><strong>Museo histórico y Antiquarium Epigráfico:</strong> una de las colecciones epigráficas más ricas de la península.</li><li><strong>Cerca:</strong> <a href="/blog/valencia-que-ver.html">Valencia</a>, <a href="/blog/albufera-valencia.html">la Albufera</a> y <a href="/blog/xativa-que-ver.html">Xàtiva</a>.</li></ul>
+
+<div class="guide__head"><span class="eyebrow">Con guía</span><h2>Visita guiada por Sagunto: precio y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><th scope="row">Precio</th><td>Desde 30 €, con entradas incluidas</td></tr><tr><th scope="row">Duración</th><td>2 h 15 min</td></tr><tr><th scope="row">Quedada</th><td>Estación de tren de Sagunto</td></tr></tbody></table></div>
+<p>Free tour no hemos encontrado. La <a href="https://www.civitatis.com/es/sagunto/visita-guiada-sagunto/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Sagunto</a> pasa por el teatro romano, el castillo, la judería y el Museo Histórico. Empieza en la <strong>estación</strong>, así que va muy bien si vienes en tren desde Valencia. Hay cuestas.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Sagunto</h2></div>
 <div class="guide__howto"><p><strong>En tren:</strong> Cercanías desde Valencia, en unos 30 minutos. La estación queda a unos 15-20 minutos andando del casco antiguo.</p><p><strong>En coche:</strong> deja el coche abajo y sube a pie o en coche al castillo si hace mucho calor.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Sagunto" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

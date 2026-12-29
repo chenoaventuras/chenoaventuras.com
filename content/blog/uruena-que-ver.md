@@ -3,6 +3,7 @@ title: 'Urueña: el pueblo amurallado con más librerías que bares'
 seoTitle: 'Urueña, la Villa del Libro: qué ver, muralla y librerías'
 seoDescription: 'Dónde está Urueña (Valladolid) y qué ver en la primera Villa del Libro de España: sus librerías, la muralla para pasear, museos curiosos y la ermita de la Anunciada.'
 date: 2026-10-10T08:00:00.000Z
+updated: 2026-12-29
 lugar: 'Urueña'
 lat: 41.727
 lng: -5.203
@@ -23,6 +24,8 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
 actividadesTitulo: 'Actividades en Urueña y Valladolid'
 faq:
+  - q: "¿Hay free tour en Urueña?"
+    a: "No hemos encontrado ninguno. Sí hay una visita guiada de una hora y cuarto desde 10 €, que se reserva como mínimo dos días antes."
   - q: "¿Se puede ir a Urueña sin coche?"
     a: "Sí, pero solo algunos días. La línea de Linecar une Valladolid y Urueña los martes, los jueves y los sábados. Confirma el horario con el Ayuntamiento antes de ir. Lo más cómodo sigue siendo el coche."
   - q: "¿Por qué Urueña es la Villa del Libro?"
@@ -85,6 +88,10 @@ Además, desde su muralla tienes una de las vistas más amplias de Tierra de Cam
 <!--cerca-->
 <div class="guide__head"><span class="eyebrow">Qué ver cerca</span><h2>Para completar la escapada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/toro-que-ver.html">Toro</a>:</strong> la Colegiata y su Pórtico de la Majestad (a menos de una hora en coche).</li><li><strong><a href="/blog/valladolid-que-ver.html">Valladolid</a>:</strong> la Plaza Mayor y el Colegio de San Gregorio (a poco más de una hora en coche).</li><li><strong><a href="/blog/medina-del-campo-castillo-mota.html">Medina del Campo</a>:</strong> el castillo de la Mota (a poco más de una hora en coche).</li></ul>
+
+<div class="guide__head"><span class="eyebrow">Con guía</span><h2>Visita guiada por Urueña: precio y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><th scope="row">Precio</th><td>Desde 10 €</td></tr><tr><th scope="row">Duración</th><td>1 h 15 min</td></tr><tr><th scope="row">Quedada</th><td>Letras de la «Villa del Libro»</td></tr><tr><th scope="row">Reserva</th><td>Hasta 2 días antes</td></tr></tbody></table></div>
+<p>Free tour no hay, que sepamos. Lo que sí hay es una <a href="https://www.civitatis.com/es/uruena/visita-guiada-uruena/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Urueña</a> por la muralla, el castillo, las plazas y el mirador de Tierra de Campos. Los perros pueden ir.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Urueña</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde la autovía <strong>A-6</strong> (Madrid-A Coruña) hay salida hacia Urueña. Desde Valladolid son unos 50 minutos y desde Madrid, unas dos horas.</p><p><strong>En autobús desde Valladolid:</strong> hay una línea de <strong>Linecar</strong>, pero solo algunos días. El Ayuntamiento publica viajes los martes, los jueves y los sábados. Los sábados sale por la mañana y vuelve por la tarde, justo para pasar el día. Llama antes al Ayuntamiento (<strong>983 717 445</strong>): los horarios cambian según la época.</p><p>Aparca fuera de la muralla, en la entrada del pueblo, y recórrelo a pie. La ermita de la Anunciada está abajo, a unos minutos en coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Urueña" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

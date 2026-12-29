@@ -3,7 +3,7 @@ title: 'Laboral Ciudad de la Cultura en Gijón: la antigua Universidad Laboral, 
 seoTitle: 'Universidad Laboral de Gijón: horarios, precios y subir a la torre'
 seoDescription: 'Universidad Laboral de Gijón: horarios y precios (visita guiada desde 6 €), cómo subir a la torre de 117 m, su historia y cómo llegar.'
 date: 2026-10-24T10:00:00.000Z
-updated: 2026-12-28
+updated: 2026-12-29
 lugar: 'Laboral Ciudad de la Cultura'
 lat: 43.5245
 lng: -5.6167
@@ -25,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/gijon/visita-llagar-sidra-jr/"
 faqTitulo: "Dudas sobre la Laboral"
 faq:
+  - q: "¿Hay free tour en la Universidad Laboral de Gijón?"
+    a: "Sí. Sale de la entrada principal y dura una hora y cuarto. Recorre patios, plaza y jardines; la iglesia y la torre se ven por fuera."
   - q: "¿Cuándo se construyó la Universidad Laboral de Gijón?"
     a: "Entre 1946 y 1956, según proyecto de Luis Moya Blanco."
   - q: "¿Qué es hoy la Laboral?"
@@ -90,6 +92,10 @@ Te cuento qué ver, cómo visitarla y cuánto cuesta aproximadamente 👇
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>De orfanato minero a Ciudad de la Cultura</h2></div>
 <p>El edificio nació como <strong>orfanato minero</strong>, pero durante las obras el Ministerio de Trabajo decidió crear las <strong>Universidades Laborales</strong>, y la de Gijón fue la primera de España. La dirección estuvo en manos de los jesuitas hasta 1978.</p>
 <p>El <strong>19 de mayo de 2016</strong> fue declarada <strong>Bien de Interés Cultural</strong> con la categoría de monumento.</p>
+<div class="guide__head"><span class="eyebrow">Con guía</span><h2>Free tour por la Laboral de Gijón</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><th scope="row">Precio</th><td>Gratis al reservar. Al final das lo que quieras</td></tr><tr><th scope="row">Duración</th><td>1 h 15 min</td></tr><tr><th scope="row">Quedada</th><td>Entrada principal de la Laboral</td></tr></tbody></table></div>
+<p>El <a href="https://www.civitatis.com/es/gijon/free-tour-laboral-ciudad-cultura/?aid=110968" target="_blank" rel="noopener sponsored">free tour por la Laboral</a> recorre el patio corintio, la gran plaza central, la fachada del teatro y los jardines. Ojo: la <strong>iglesia se ve por fuera</strong> y subir a la torre va aparte. Merece la pena porque el edificio está lleno de guiños que por libre se te escapan.</p>
+
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Laboral</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde el centro de Gijón por la carretera de Villaviciosa, unos 10 minutos (aprox.).</p><p><strong>Sin coche:</strong> hay autobuses urbanos hasta la Laboral; <strong>confirma líneas y horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Laboral+Ciudad+de+la+Cultura" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 

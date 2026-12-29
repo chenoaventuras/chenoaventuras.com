@@ -12,6 +12,8 @@ tags:
   - Comunidad de Madrid
 wide: true
 faq:
+  - q: "¿Hay free tour en Aranjuez?"
+    a: "Sí. Sale de la plaza de San Antonio y dura hora y media. Recorre el centro y los jardines, y el Palacio Real se ve por fuera."
   - q: "¿Cuánto cuesta entrar al Palacio Real de Aranjuez?"
     a: "Según Patrimonio Nacional, la tarifa básica cuesta 9 € y la reducida 4 € (guía, 8 € más; audioguía, 5 €). Es gratis los miércoles y domingos de 15:00 a 18:00 de octubre a marzo, y hasta las 19:00 de abril a septiembre. La Casa del Labrador cuesta 10 €, con visita guiada obligatoria incluida."
   - q: "¿Los jardines de Aranjuez son gratis?"
@@ -31,7 +33,7 @@ actividades:
     u: "https://www.civitatis.com/es/aranjuez/free-tour-aranjuez/"
   - t: "Paseo en barco por Aranjuez"
     u: "https://www.civitatis.com/es/aranjuez/paseo-barco-aranjuez/"
-updated: 2026-12-07
+updated: 2026-12-29
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
@@ -88,6 +90,10 @@ Y para llegar hay una forma de cuento: el **Tren de la Fresa**, un tren históri
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/chinchon-castillo-de-noche.html">Chinchón de noche</a>, <a href="/blog/parque-warner-madrid.html">Parque Warner</a> y <a href="/blog/alcala-de-henares-que-ver.html">qué ver en Alcalá de Henares</a>.</p>
 
 <!--actividades-->
+
+<div class="guide__head"><span class="eyebrow">Con guía</span><h2>Free tour por Aranjuez: qué recorre y cómo reservar</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><th scope="row">Precio</th><td>Gratis al reservar. Al final das lo que quieras</td></tr><tr><th scope="row">Duración</th><td>1 h 30 min</td></tr><tr><th scope="row">Quedada</th><td>Plaza de San Antonio, en la fuente de la Mariblanca</td></tr><tr><th scope="row">Termina en</th><td>Jardín de la Isla</td></tr></tbody></table></div>
+<p>El <a href="https://www.civitatis.com/es/aranjuez/free-tour-aranjuez/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Aranjuez</a> cuenta el <strong>motín de 1808</strong> donde ocurrió y sigue por la Casa de Oficios y los jardines junto al Tajo. El palacio se ve <strong>por fuera</strong>. Para entrar, tienes la <a href="https://www.civitatis.com/es/aranjuez/visita-guiada-palacio-aranjuez/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada al Palacio Real</a>. Un buen plan es hacer el tour por la mañana y el palacio después.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Aranjuez</h2></div>
 <div class="guide__howto"><p>En <strong>tren de Cercanías</strong> (C-3) desde Atocha se llega en unos 45 minutos. En coche, por la A-4, en unos 45 minutos desde Madrid.</p><p>Desde la estación se va andando al palacio en unos 10 minutos. Para recorrer los jardines grandes, lo mejor es alquilar una bici o coger el trenecito turístico.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Palacio+Real+de+Aranjuez" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://tickets.patrimonionacional.es/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg> Entradas Patrimonio Nacional</a></div></div>

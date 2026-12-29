@@ -2,6 +2,7 @@
 title: 'Qué ver en Badajoz en un día: Alcazaba, Plaza Alta, Catedral y Puente de Palmas'
 seoTitle: 'Qué ver en Badajoz: Alcazaba, Plaza Alta y museos gratis'
 date: 2026-10-20T10:00:00.000Z
+updated: 2026-12-29
 lugar: 'Badajoz'
 lat: 38.8794
 lng: -6.9707
@@ -14,6 +15,8 @@ tags:
 wide: true
 faqTitulo: "Dudas sobre Badajoz"
 faq:
+  - q: "¿Hay free tour en Badajoz?"
+    a: "Sí. Sale de la plaza de España, junto a la catedral, y acaba en la Alcazaba. Dura una hora y tres cuartos y se reserva gratis por internet."
   - q: "¿Quién fundó Badajoz?"
     a: "Ibn Marwan, en el año 875."
   - q: "¿Qué ver en Badajoz en un día?"
@@ -83,6 +86,10 @@ Una **alcazaba almohade** con una torre albarrana, una plaza con casas pintadas 
 <div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>Una ciudad fundada por un rey de taifa</h2></div>
 <p>Badajoz nació en el año <strong>875</strong> cuando <strong>Ibn Marwan</strong>, un caudillo muladí, la fundó junto al Guadiana. Más tarde fue la capital de un <strong>reino de taifas</strong> (siglo XI), y por su situación fronteriza con Portugal vivió asedios y guerras durante siglos. Esa herencia se ve en la <strong>Alcazaba</strong>, una de las más grandes de Europa, y en la <strong>Torre de Espantaperros</strong>, de origen almohade.</p>
 <p>Las murallas y baluartes abaluartados de época moderna, como el <strong>Fuerte de San Cristóbal</strong>, se construyeron para defender la frontera. Es una ciudad con mucho patrimonio sin la afluencia de otras capitales, y que además es puerta de entrada a Extremadura.</p>
+
+<div class="guide__head"><span class="eyebrow">Con guía</span><h2>Free tour por Badajoz: qué recorre y cómo reservar</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><th scope="row">Precio</th><td>Gratis al reservar. Al final das lo que quieras</td></tr><tr><th scope="row">Duración</th><td>1 h 45 min</td></tr><tr><th scope="row">Quedada</th><td>Plaza de España, junto a la catedral</td></tr><tr><th scope="row">Termina en</th><td>La Alcazaba</td></tr></tbody></table></div>
+<p>El <a href="https://www.civitatis.com/es/badajoz/free-tour-badajoz/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Badajoz</a> pasa por la ermita de la Soledad, la <strong>Giraldilla</strong> y la Plaza Alta, y sube a la Alcazaba. Allí te cuentan de dónde sale el nombre de la <strong>Torre de Espantaperros</strong>. Hay cuestas y no es apto para silla de ruedas. Los perros sí pueden ir.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Badajoz</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Mérida, unos 60 km por la autovía. Deja el coche en un parking del centro y recorre la ciudad a pie.</p><p><strong>En tren:</strong> hay conexión con Mérida y Madrid; consulta horarios.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Badajoz" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

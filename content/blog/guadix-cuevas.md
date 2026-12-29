@@ -3,6 +3,7 @@ title: 'Guadix: uno de los mayores barrios de cuevas de Europa, su catedral y la
 seoTitle: 'Qué ver en Guadix: casas cueva, catedral y miradores'
 seoDescription: 'Barrio de las Cuevas de Guadix: unas 2.000 casas cueva habitadas, el centro de interpretación, el mirador del Padre Poveda, la catedral y dónde dormir en una cueva.'
 date: 2026-10-12T13:00:00.000Z
+updated: 2026-12-29
 lugar: 'Guadix'
 provincia: Granada
 lat: 37.2990
@@ -29,6 +30,8 @@ actividades:
 actividadesTitulo: 'Actividades en Guadix'
 faqTitulo: "Dudas sobre Guadix"
 faq:
+  - q: "¿Hay visita guiada a las cuevas de Guadix?"
+    a: "Sí, un free tour de dos horas por el barrio de las Cuevas. Sale de la estatua del Cascamorras y se reserva gratis por internet."
   - q: "¿Cuántas casas cueva hay en Guadix?"
     a: "Unas 2.000, habitadas por varios miles de personas. Es uno de los mayores conjuntos de viviendas troglodíticas de Europa, y siguen siendo casas normales, con luz, agua e internet."
   - q: "¿Por qué se vive en cuevas en Guadix?"
@@ -88,6 +91,10 @@ Te cuento qué ver, cómo son las cuevas por dentro, por qué la gente vive en e
 <!--cerca-->
 <div class="guide__head"><span class="eyebrow">Qué ver cerca</span><h2>Para completar la escapada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/alpujarra-granada.html">Capileira</a>:</strong> pueblos blancos en la falda de Sierra Nevada (a poco más de una hora en coche).</li><li><strong><a href="/blog/granada-que-ver.html">Granada</a>:</strong> Alhambra, Albaicín y tapas (a poco más de una hora en coche).</li><li><strong><a href="/blog/los-cahorros-de-monachil.html">Los Cahorros de Monachil</a>:</strong> puentes colgantes en la sierra (a poco más de una hora en coche).</li></ul>
+
+<div class="guide__head"><span class="eyebrow">Con guía</span><h2>Free tour por las cuevas de Guadix</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><th scope="row">Precio</th><td>Gratis al reservar. Al final das lo que quieras</td></tr><tr><th scope="row">Duración</th><td>2 horas</td></tr><tr><th scope="row">Quedada</th><td>Estatua del Cascamorras</td></tr><tr><th scope="row">Termina en</th><td>Mirador del Cerro de la Bala</td></tr></tbody></table></div>
+<p>El <a href="https://www.civitatis.com/es/guadix/free-tour-cuevas-guadix/?aid=110968" target="_blank" rel="noopener sponsored">free tour por el barrio de las Cuevas</a> sube al mirador de la Magdalena, entra en la <strong>iglesia excavada en la arcilla</strong>, pasa por la cueva de un vecino y termina en lo más alto, el <strong>Cerro de la Bala</strong>. Son dos horas de cuestas: calzado cómodo. Se reserva hasta 3 horas antes.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Guadix</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> desde Granada, unos 60 km por la A-92, en menos de una hora; desde Almería, alrededor de hora y cuarto.</p><p><strong>En tren y autobús:</strong> hay conexiones desde Granada y Almería.</p><p><strong>Al Barrio de Cuevas:</strong> está a poco más de un kilómetro del centro; se puede ir andando o en coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Mirador%20Padre%20Poveda%2C%20Guadix" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

@@ -27,6 +27,8 @@ actividades:
 actividadesTitulo: 'Actividades en Olite y Pamplona'
 faqTitulo: "Dudas sobre Olite"
 faq:
+  - q: "¿Hay free tour en Olite?"
+    a: "No hemos encontrado ninguno. Hay una visita guiada desde 12 € que incluye la entrada al castillo y un paseo por el pueblo."
   - q: "¿Quién construyó el Palacio Real de Olite?"
     a: "Carlos III el Noble y su esposa Leonor de Trastámara, a comienzos del siglo XV."
   - q: "¿Qué ver en Olite?"
@@ -47,7 +49,7 @@ faq:
     a: "No: hoy es el Parador de Olite y solo se conservan sus murallas y torres."
 guia: /assets/guias/guia-navarra-chenoaventuras.pdf
 guiaTitulo: 'Guía Navarra en PDF'
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 Un **castillo-palacio de cuento**, calles empedradas medievales y buen vino. **Olite**, en la Ribera de **Navarra**, fue residencia de reyes en la Edad Media y hoy es uno de los pueblos más visitados de la comunidad, a unos 35 minutos de Pamplona.
 
@@ -87,6 +89,10 @@ Te cuento qué ver y cómo organizar la visita 👇
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares para visitar</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Iglesia de Santa María la Real:</strong> gótica y junto al Palacio, con una fachada de piedra con mucho detalle escultórico.</li><li><strong>Iglesia de San Pedro:</strong> con una torre estilizada en forma de aguja y un claustro románico.</li><li><strong>Torre del Chapitel:</strong> con restos romanos y medievales.</li><li><strong>Galerías medievales:</strong> hoy museo y sala de exposiciones, en la plaza.</li><li><strong>Museo del Vino de Navarra:</strong> para entender la tradición vinícola de la zona.</li></ul>
+
+<div class="guide__head"><span class="eyebrow">Con guía</span><h2>Visita guiada al castillo de Olite: precio y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><th scope="row">Precio</th><td>Desde 12 €, con la entrada al castillo</td></tr><tr><th scope="row">Duración</th><td>De 1 h 30 a 2 h</td></tr><tr><th scope="row">Quedada</th><td>Plaza de los Teobaldos</td></tr><tr><th scope="row">Reserva</th><td>Hasta 1 día antes</td></tr></tbody></table></div>
+<p>Free tour no hemos encontrado, pero la <a href="https://www.civitatis.com/es/olite/visita-guiada-olite-castillo/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Olite y su castillo</a> ya <strong>incluye la entrada</strong>. Ves los aposentos reales, el jardín colgante de la reina, la galería del Rey y la morera, y luego el pueblo.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Olite</h2><p>Está en el centro de Navarra, junto a la autopista AP-15, entre Pamplona y Tudela.</p></div>
 <div class="guide__howto"><ul class="guide__prices"><li><span>Desde Pamplona (unos 45 km)</span><b>35 min</b></li><li><span>Desde Logroño (unos 100 km)</span><b>1 h 10 min</b></li><li><span>Desde Zaragoza (unos 135 km)</span><b>1 h 20 min</b></li><li><span>Desde Bilbao (unos 200 km)</span><b>2 h</b></li><li><span>Desde Madrid (unos 360 km)</span><b>3 h 30 min</b></li></ul><p><strong>En coche:</strong> desde Pamplona o Zaragoza, por la <strong>AP-15</strong> (salida de Olite); desde Logroño, por la A-12 hasta Estella y luego por la NA-132 hacia Tafalla. Aparca en las afueras y entra a pie.</p><p><strong>En tren:</strong> hay trenes regionales de Renfe entre Pamplona y Olite, de unos 35 minutos. Hay pocos al día: mira los horarios en Renfe.</p><p><strong>En autobús:</strong> la línea <strong>321</strong> va de la estación de autobuses de Pamplona (Yanguas y Miranda) a Olite en unos 50 minutos. Tienes los horarios en la tabla de abajo.</p><p><strong>Dónde aparcar:</strong> el centro es pequeño y medieval. Deja el coche en los aparcamientos de las afueras y entra andando: todo está a pocos minutos.</p><p><strong>Desde Pamplona:</strong> si duermes en la capital, aprovecha para hacer el <a href="https://www.civitatis.com/es/pamplona/free-tour-pamplona/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Pamplona</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Olite+Navarra" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

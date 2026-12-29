@@ -3,7 +3,7 @@ title: 'Qué ver en Mahón (Maó): el gran puerto natural de Menorca, su herenci
 seoTitle: 'Qué ver en Mahón (Menorca): puerto, ginebra y fortalezas'
 seoDescription: 'Qué ver en Mahón y alrededores (Menorca): el paseo en barco por el puerto, la Illa del Rei, La Mola, Santa María, la ginebra Xoriguer, Es Castell y calas.'
 date: 2026-10-12T13:00:00.000Z
-updated: 2026-12-28
+updated: 2026-12-29
 lugar: 'Mahón'
 provincia: Islas Baleares
 lat: 39.8885
@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/ciudadela/free-tour-ciudadela/"
 faqTitulo: "Dudas sobre Mahón"
 faq:
+  - q: "¿Hay free tour en Mahón?"
+    a: "Sí. Sale de la plaça de s'Esplanada y termina en el mirador de la Miranda, sobre el puerto. Dura entre hora y media y dos horas."
   - q: "¿Qué ver en Mahón en un día?"
     a: "El casco antiguo con Santa María y el ayuntamiento, el mercado del Claustre del Carme, un paseo por el puerto (a pie o en barco), la destilería Xoriguer y, por la tarde, Es Castell o la fortaleza de La Mola."
   - q: "¿Es el puerto de Mahón el más grande del Mediterráneo?"
@@ -103,6 +105,10 @@ Te cuento qué ver, cómo recorrer el puerto, la herencia británica que se nota
 
 <div class="guide__head"><span class="eyebrow">Comer</span><h2>Qué comer en Mahón</h2></div>
 <p>Prueba la <strong>caldereta de langosta</strong> (en Fornells es la más famosa, pero en el puerto también la preparan), el <strong>queso Mahón-Menorca</strong>, la <strong>sobrasada</strong>, el <strong>oliaigua</strong> y las <strong>ensaimadas</strong>. Y para beber, ginebra de Mahón, sola o en pomada. Los restaurantes del puerto y de Cales Fonts tienen las mejores terrazas.</p>
+
+<div class="guide__head"><span class="eyebrow">Con guía</span><h2>Free tour por Mahón: qué recorre y cómo reservar</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><th scope="row">Precio</th><td>Gratis al reservar. Al final das lo que quieras</td></tr><tr><th scope="row">Duración</th><td>De 1 h 30 a 2 h</td></tr><tr><th scope="row">Quedada</th><td>Plaça de s'Esplanada</td></tr><tr><th scope="row">Termina en</th><td>Mirador de la plaça de la Miranda</td></tr></tbody></table></div>
+<p>El <a href="https://www.civitatis.com/es/mahon/free-tour-mahon/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Mahón</a> va de la mano de los <strong>ingleses</strong>, que mandaron aquí casi todo el siglo XVIII. Pasas por el Teatro Principal, la calle Hannover, Santa María, el mercado del pescado y el claustro del Carmen. Termina con vistas al puerto. Puedes reservar hasta 15 minutos antes, si queda sitio.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Mahón</h2></div>
 <div class="guide__howto"><p><strong>En avión:</strong> el aeropuerto de Menorca está a unos 5 km, con autobús al centro.</p><p><strong>En barco:</strong> ferris desde Barcelona, Valencia y Palma.</p><p><strong>Dónde aparcar:</strong> en los aparcamientos del centro o del puerto; el casco antiguo es pequeño y se recorre a pie, aunque tiene cuestas entre la ciudad alta y el muelle.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Puerto%20de%20Mah%C3%B3n" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
