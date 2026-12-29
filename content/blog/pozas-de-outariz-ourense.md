@@ -1,13 +1,14 @@
 ---
-title: 'Pozas de Outariz y Burga de Canedo (Ourense): termas junto al Miño, estado actual y cómo llegar'
-seoTitle: 'Pozas de Outariz (Ourense): estado actual, horarios y cómo llegar'
-seoDescription: 'Qué termas de Ourense están abiertas y cuáles cerradas: Outariz, Burga de Canedo, A Chavasqueira y Muíño da Veiga. Precios, horario y cómo llegar.'
+title: 'Termas de Ourense: cuáles están abiertas este invierno, precio y cómo llegar a Outariz'
+seoTitle: 'Termas de Ourense abiertas en invierno: Outariz y precios'
+seoDescription: 'Qué termas de Ourense están abiertas este invierno y cuáles cerradas: Outariz (6,95 €), A Chavasqueira, Burga de Canedo gratis, horarios y Nochevieja.'
 date: 2026-10-20T10:00:00.000Z
+updated: 2026-12-29
 lugar: 'Pozas de Outariz'
 lat: 42.3477
 lng: -7.9171
 provincia: 'Ourense'
-excerpt: 'Pozas de Outariz y Burga de Canedo (Ourense): termas de agua caliente junto al río Miño, con su estado actual según el Ayuntamiento, horarios, cómo llegar y aparcamiento.'
+excerpt: 'Termas de Ourense: cuáles están abiertas este invierno, cuáles cierran, qué cuestan las de pago, horarios de Nochevieja y cómo llegar a Outariz.'
 cover: /assets/img/blog/pozas-de-outariz-ourense/portada.webp
 tags:
   - Spots
@@ -24,11 +25,13 @@ actividades:
 faqTitulo: "Dudas sobre las pozas de Outariz"
 faq:
   - q: "¿Las pozas de Outariz son gratis?"
-    a: "Depende de la zona. Según el Ayuntamiento de Ourense (actualización del 1 de octubre de 2026), las pozas gratuitas de Outariz están cerradas por ahora, pero Burga de Canedo y A Chavasqueira son gratuitas y abren todos los días. Las Termas de Outariz son de pago (en torno a 7 €, según la web municipal)."
-  - q: "¿Qué horario tienen?"
-    a: "Burga de Canedo y A Chavasqueira (gratuitas): todos los días de 10:00 a 19:00, según el Ayuntamiento. Los horarios cambian con el tiempo y el nivel del Miño: confírmalo antes de ir."
+    a: "Depende de la zona. Las pozas al aire libre lo son, pero este invierno están cerradas (parte municipal del 1 de diciembre de 2026). La gratuita que sigue abierta, en parte, es la de Burga de Canedo, al lado. Las Termas de Outariz son de pago: 6,95 € por dos horas."
+  - q: "¿Qué termas de Ourense están abiertas en invierno?"
+    a: "De pago, las Termas de A Chavasqueira y las de Outariz. Gratis, solo Burga de Canedo y de forma parcial, de 10:00 a 19:00. Las pozas gratuitas de A Chavasqueira, Outariz y Muíño da Veiga y la piscina de As Burgas están cerradas."
+  - q: "¿Abren las termas de Ourense en Nochevieja y Año Nuevo?"
+    a: "El 31 de diciembre las dos de pago abren de 10:00 a 18:00 y el 1 de enero cierran. Burga de Canedo cierra el 31 de diciembre y el 1 y 6 de enero."
   - q: "¿Cómo se llega?"
-    a: "Por la OU-402. La zona es peatonal: aparca en los aparcamientos gratuitos (Reza/Pozas de Maimón o Muíño da Veiga) o ve en bus (línea 5), a pie o en bici por el paseo fluvial."
+    a: "Por la OU-402. La zona es peatonal: aparca en Outariz/Reza, en la otra orilla del Miño (el de Muíño da Veiga está cerrado por obras) o ve en bus (línea 5), a pie o en bici por el paseo fluvial."
   - q: "¿Pueden cerrar?"
     a: "Sí: están junto al río Miño y pueden cerrar por crecidas. Comprueba que estén abiertas."
   - q: "¿Qué son las Burgas?"
@@ -36,11 +39,16 @@ faq:
 guia: /assets/guias/guia-lugo-ourense-chenoaventuras.pdf
 guiaTitulo: 'Guía Lugo y Ourense en PDF'
 ---
-Pozas de **agua caliente junto al río Miño**, en pleno campo, a pocos minutos del centro de **Ourense**. Las **pozas de Outariz y Burga de Canedo** son uno de los mejores planes termales de Galicia. **Aviso importante:** según la actualización del Ayuntamiento de Ourense del 1 de octubre de 2026, las pozas **gratuitas de Outariz y de Muíño da Veiga están cerradas** ahora mismo; siguen abiertos los baños gratuitos de **Burga de Canedo** y **A Chavasqueira**, y las **Termas de Outariz** (de pago).
+Pozas de **agua caliente junto al río Miño**, en pleno campo, a pocos minutos del centro de **Ourense**. Las **pozas de Outariz y Burga de Canedo** son uno de los mejores planes termales de Galicia. **Ojo si vas este invierno:** casi todas las pozas gratuitas están **cerradas**. Aquí tienes cuáles abren y cuánto cuestan.
 
 Te cuento cómo llegar, cuándo ir y cómo evitar sorpresas 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Outariz y Burga de Canedo</strong>: según el Ayuntamiento (1 de octubre de 2026), Burga de Canedo y A Chavasqueira son gratuitas (10:00-19:00); las pozas gratuitas de Outariz y Muíño da Veiga están cerradas. Las Termas de Outariz son de pago (unos 7 €) y están abiertas. Confirma en la oficina de turismo.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> este invierno solo hay una zona gratis abierta, y en parte: <strong>Burga de Canedo</strong> (10:00-19:00). De pago abren las <strong>Termas de Outariz</strong> (6,95 € por dos horas) y las de <strong>A Chavasqueira</strong>. Las pozas gratuitas de Outariz, A Chavasqueira y Muíño da Veiga están <strong>cerradas</strong>.</div>
+
+<div class="guide__head"><span class="eyebrow">Actualizado el 29 de diciembre de 2026</span><h2>Qué termas de Ourense están abiertas ahora</h2></div>
+<table><thead><tr><th>Termas</th><th>Precio</th><th>Ahora</th></tr></thead><tbody><tr><td>Termas de Outariz</td><td>6,95 € (2 horas)</td><td>✅ Abiertas</td></tr><tr><td>Termas de A Chavasqueira</td><td>De pago</td><td>✅ Abiertas; lunes cierran</td></tr><tr><td>Burga de Canedo</td><td>Gratis</td><td>🟡 En parte, 10:00–19:00</td></tr><tr><td>Pozas de Outariz</td><td>Gratis</td><td>⛔ Cerradas</td></tr><tr><td>Pozas de A Chavasqueira</td><td>Gratis</td><td>⛔ Cerradas</td></tr><tr><td>Muíño da Veiga</td><td>Gratis</td><td>⛔ Cerradas</td></tr><tr><td>Piscina de As Burgas</td><td>—</td><td>⛔ Cerrada</td></tr></tbody></table>
+<p>Es el parte de Turismo de Ourense del 1 de diciembre, el último publicado, según <a href="https://www.laregion.es/ourense/termas-ourense-abriran-navidad-horarios_1_20261220-4538465.html" target="_blank" rel="noopener">La Región</a>. Las pozas de la orilla suelen cerrar en invierno, porque el Miño las inunda.</p>
+<p>🎆 <strong>En Nochevieja y Reyes:</strong> las dos de pago abren el 31 de diciembre de 10:00 a 18:00 y cierran el 1 de enero. Burga de Canedo cierra el 31 de diciembre y el 1 y el 6 de enero.</p>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>♨️</b><span>Termas junto al río</span></div><div><b>🏊</b><span>Pozas de Outariz</span></div><div><b>🏘️</b><span>Burga de Canedo</span></div><div><b>🚂</b><span>Tren de las termas</span></div><div><b>⚠️</b><span>Ojo con el río</span></div></div>
@@ -48,7 +56,7 @@ Te cuento cómo llegar, cuándo ir y cómo evitar sorpresas 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Outariz y Burga de Canedo: lo esencial</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>♨️ Qué hay</h3><p>Dos zonas de baño separadas por una pasarela: <strong>Outariz</strong> (tres pozas de agua caliente y una fría) y <strong>Burga de Canedo</strong> (tres pozas dobles calientes y una fría). Hay aseos, taquillas y vestuarios.</p></div>
-<div class="guide__tip"><h3>🆓 Estado actual</h3><p>Según el Ayuntamiento (1 de octubre de 2026): <strong>Burga de Canedo</strong> y <strong>A Chavasqueira</strong> son gratuitas y abren todos los días de 10:00 a 19:00; las pozas gratuitas de Outariz y Muíño da Veiga están <strong>cerradas</strong>. Las <strong>Termas de Outariz</strong> son de pago (unos 7 € según la web municipal) y están abiertas. <strong>Confirma el estado</strong> en la oficina de turismo.</p></div>
+<div class="guide__tip"><h3>🎟️ Las de pago</h3><p>En <strong>Outariz</strong> no se reserva: pagas 6,95 € y tienes dos horas, contando el vestuario. <strong>A Chavasqueira</strong> abre de martes a domingo desde las 9:00, y los viernes y sábados hasta la 1:30.</p></div>
 <div class="guide__tip"><h3>🌊 Ojo con el río</h3><p>Están junto al río Miño y <strong>pueden cerrarse por crecidas</strong>. Comprueba si están abiertas, sobre todo tras lluvias fuertes.</p></div>
 </div>
 
@@ -64,7 +72,7 @@ Te cuento cómo llegar, cuándo ir y cómo evitar sorpresas 👇
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a las Pozas de Outariz</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> por la carretera <strong>OU-402</strong>. Toda la zona es peatonal, así que deja el coche en uno de los <strong>aparcamientos gratuitos</strong> (como el de Reza / Pozas de Maimón, al otro lado del río, o el de Muíño da Veiga, a algo más de un kilómetro de Outariz).</p><p><strong>En bus:</strong> la línea 5 tiene parada en el aparcamiento de Pozas de Maimón.</p><p><strong>A pie o en bici:</strong> por el paseo fluvial del Miño desde Ourense.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Pozas+de+Outariz+Ourense" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p><strong>En coche:</strong> por la carretera <strong>OU-402</strong>. Toda la zona es peatonal, así que deja el coche en uno de los <strong>aparcamientos gratuitos</strong> (como el de Reza / Pozas de Maimón, al otro lado del río).</p><p><strong>En bus:</strong> la línea 5 tiene parada en el aparcamiento de Pozas de Maimón.</p><p><strong>A pie o en bici:</strong> por el paseo fluvial del Miño desde Ourense.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Pozas+de+Outariz+Ourense" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve entre semana o a primera hora</b>: en verano y fines de semana se llenan.</li><li><b>Lleva toalla y chanclas</b>: y una bolsa para la ropa.</li><li><b>Comprueba el estado del río</b>: si ha llovido mucho, pueden estar cerradas.</li><li><b>Hidrátate</b>: el agua caliente deshidrata.</li><li><b>Combínalo con el Cañón del Sil</b>: está en la misma provincia: <a href="/blog/canon-del-sil.html">leer</a>.</li></ul></div>
 
