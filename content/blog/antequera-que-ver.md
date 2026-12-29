@@ -104,6 +104,8 @@ Te cuento cómo organizar el día, qué es gratis y a qué hora abre cada sitio 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Empieza por los dólmenes</b> a primera hora.</li><li><b>Compra la entrada combinada</b> de Alcazaba y Colegiata.</li><li><b>Comprueba la estación</b> antes de comprar el tren.</li><li><b>Lleva chaqueta al Torcal</b>: está a más altura y sopla el viento.</li><li><b>Puedes ir con perro a la Alcazaba</b>, siempre atado.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

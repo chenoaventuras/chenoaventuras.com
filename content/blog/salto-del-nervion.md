@@ -86,6 +86,8 @@ Pero tiene truco: no siempre lleva agua. Te cuento cuándo ir y cómo llegar al 
 
 <p>🏛️ Muy cerca tienes <a href="/blog/orduna-que-ver.html">Urduña/Orduña</a>, la única ciudad de Bizkaia y participante en el concurso de Ferrero Rocher 2026.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/merindades-burgos-que-ver.html">Las Merindades de Burgos</a>.</div>

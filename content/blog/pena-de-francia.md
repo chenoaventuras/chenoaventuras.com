@@ -67,6 +67,8 @@ Te cuento cómo subir, horarios y qué ver 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Peña de Francia en una mañana</h2><ul><li><b>Mañana</b>: Subir al santuario y a los miradores.</li><li><b>Mediodía</b>: Comida en La Alberca o Mogarraz.</li><li><b>Tarde</b>: Miranda del Castañar o San Martín del Castañar.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla, el pueblo abandonado</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

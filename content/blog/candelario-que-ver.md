@@ -70,6 +70,8 @@ Te cuento qué ver, qué son las batipuertas y cómo llegar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Candelario en medio día</h2><ul><li><b>Mañana</b>: Calles de piedra, batipuertas y regaderas.</li><li><b>Mediodía</b>: Comida con chacinería de la zona.</li><li><b>Tarde</b>: Museo de la Casa Chacinera e iglesia de la Asunción.</li><li><b>Si tienes más tiempo</b>: Béjar y la sierra, o vuelta a Salamanca.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla, el pueblo abandonado</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

@@ -85,7 +85,7 @@ Te cuento el horario de 2026, cuánto cuesta, cómo es la visita y cómo llegar 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Compra online</b> y elige hora: en verano y puentes hay colas.</li><li><b>Descarga la audioguía</b> antes de entrar.</li><li><b>Calzado cómodo</b>: hay escaleras y el suelo puede estar húmedo.</li><li><b>No te olvides del museo</b>: tienes 10 días para usarlo.</li><li><b>Combínala con</b> <a href="/blog/frigiliana-que-ver.html">Frigiliana</a>, a 15 minutos, y con <a href="/blog/malaga-que-ver.html">Málaga</a>.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/salobrena-que-ver.html">qué ver en Salobreña</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/salobrena-que-ver.html">qué ver en Salobreña</a> y <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>.</p>
 
 <!--faq-->
 

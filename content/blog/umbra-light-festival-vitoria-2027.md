@@ -89,6 +89,8 @@ Es el **Umbra Light Festival**, es gratis y en 2027 cae **justo en San Valentín
 
 Para completar el viaje: el [Valle Salado de Añana](/blog/valle-salado-anana.html), [Laguardia](/blog/laguardia-que-ver.html) y la [cascada de Gujuli](/blog/cascada-de-gujuli.html), que en febrero suele llevar agua.
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

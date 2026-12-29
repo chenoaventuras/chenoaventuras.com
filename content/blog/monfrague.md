@@ -88,6 +88,8 @@ Se visita gratis y en coche llegas a casi todos los miradores. Te cuento cómo a
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva prismáticos</b>: o el teleobjetivo: hay aves que crían en paredes lejanas.</li><li><b>Ve a media mañana</b>: cuando los buitres empiezan a volar con las corrientes de aire caliente.</li><li><b>Haz una ruta a pie</b>: la ruta roja desde Villarreal de San Carlos sube al castillo y baja al Salto del Gitano.</li><li><b>Respeta las normas</b>: no salgas de los caminos ni hagas ruido: es zona de cría.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla, el pueblo abandonado</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -73,6 +73,8 @@ Te cuento de dónde sale la idea, qué ver y cómo combinarlo con La Alberca y M
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Mogarraz en medio día</h2><ul><li><b>Mañana</b>: Plaza Mayor, Torre del Campanil y calles de los retratos.</li><li><b>Mediodía</b>: Comida con productos de la sierra en el propio pueblo.</li><li><b>Tarde</b>: Casa de las Artesanías y Camino del Agua.</li><li><b>Si tienes más tiempo</b>: La Alberca y Miranda del Castañar, a pocos minutos.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla, el pueblo abandonado</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

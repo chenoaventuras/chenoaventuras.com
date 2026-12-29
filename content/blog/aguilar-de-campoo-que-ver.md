@@ -120,7 +120,7 @@ El pueblo tiene fácil acceso en coche y aparcamiento gratuito. Puedes consultar
 
 Si quieres alargar la escapada hacia Cantabria, muy cerca tienes Reinosa, con su [máquina de leche recién ordeñada](/blog/maquina-leche-reinosa-cantabria.html), y algo más al norte el [Partenón cántabro de Las Fraguas](/blog/partenon-de-las-fraguas-cantabria.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/las-tuerces-palencia.html">Las Tuerces</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/las-tuerces-palencia.html">Las Tuerces</a> y <a href="/blog/orbaneja-del-castillo.html">Orbaneja del Castillo</a>.</p>
 
 <!--faq-->
 

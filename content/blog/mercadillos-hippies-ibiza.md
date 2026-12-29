@@ -74,6 +74,8 @@ El lío es que cada uno abre un día distinto. Te lo dejo ordenado 👇
 
 Más Ibiza: [qué ver en la isla](/blog/ibiza-que-ver.html), [Santa Eulària des Riu](/blog/santa-eularia-des-riu-que-ver.html), [Dalt Vila](/blog/dalt-vila-ibiza.html) e [Ibiza Medieval 2027](/blog/ibiza-medieval-2027.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/es-vedra-ibiza.html">Es Vedrà</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

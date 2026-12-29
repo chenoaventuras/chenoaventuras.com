@@ -103,7 +103,7 @@ Te cuento cómo se formó, qué se ve en la visita, cuánto cuesta, cómo meter 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve en verano para ver la sal</b>: de mayo a septiembre las eras están blancas y hay salineros trabajando.</li><li><b>Lleva calzado que agarre</b>: hay escaleras de madera, cuestas y suelo que puede resbalar con la sal.</li><li><b>Toalla pequeña</b>: para secarte los pies después del spa salino.</li><li><b>No te vayas sin comprar sal</b>: las escamas y la flor de sal son un regalo perfecto.</li><li><b>Combínalo en el día</b>: Añana por la mañana, lago de Arreo antes de comer y Vitoria por la tarde.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/umbra-light-festival-vitoria-2027.html">Umbra Light Festival 2027</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/umbra-light-festival-vitoria-2027.html">Umbra Light Festival 2027</a> y <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

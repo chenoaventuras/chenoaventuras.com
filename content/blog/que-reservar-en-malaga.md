@@ -78,6 +78,8 @@ Málaga se ve a pie, pero las mejores excursiones salen desde aquí. Esto es lo 
 
 <p>🌊 ¿Te quedas en la Costa del Sol? Mira <a href="/blog/marbella-que-ver.html">qué ver en Marbella</a>, con sus planes por tierra y por mar, y <a href="/blog/torremolinos-que-ver.html">qué ver en Torremolinos</a>, con excursiones que salen desde allí.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cueva-del-tesoro.html">Cueva del Tesoro</a>.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>

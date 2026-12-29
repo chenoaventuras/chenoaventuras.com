@@ -67,7 +67,7 @@ Te cuento cómo llegar, cuándo ir y cómo evitar sorpresas 👇
 
 <p>📍 <strong>Cerca:</strong> a unos 5 km está Ourense. Te cuento todo lo que ver en mi <a href="/blog/ourense-que-ver.html">guía de Ourense</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a> y <a href="/blog/monforte-de-lemos-que-ver.html">qué ver en Monforte de Lemos</a>.</p>
 
 <!--faq-->
 
