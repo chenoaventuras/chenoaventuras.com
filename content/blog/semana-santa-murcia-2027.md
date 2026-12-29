@@ -92,6 +92,8 @@ Te cuento las fechas de **2027**, qué procesiones no te puedes perder y cómo p
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/real-casino-de-murcia.html">Real Casino de Murcia</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

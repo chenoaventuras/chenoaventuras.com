@@ -91,6 +91,8 @@ Te cuento su historia, cómo visitarlo y cómo llegar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>El Naranco en una mañana</h2><ul><li><b>Antes</b>: Consulta horarios y cierres: pueden cambiar.</li><li><b>Cuándo</b>: Por la mañana hay menos gente.</li><li><b>Combínalo</b>: con la catedral y el casco antiguo de Oviedo.</li><li><b>Cámara</b>: Mira los detalles de las columnas y los arcos.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

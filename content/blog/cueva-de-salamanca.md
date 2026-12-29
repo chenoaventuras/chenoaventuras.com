@@ -90,6 +90,8 @@ La **Cueva de Salamanca** existe, se puede visitar, y es el punto de partida per
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Busca la rana tú solo</b>: es tradición no dejar que nadie te la señale.</li><li><b>Haz una ruta nocturna de leyendas</b>: Salamanca iluminada de noche es otra ciudad.</li><li><b>Sube a las torres de la Catedral</b>: el recorrido por los tejados de Ieronimus tiene unas vistas increíbles.</li><li><b>Tapea en la calle Van Dyck</b>: una de las zonas de tapas más famosas de la ciudad.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-salamanca.html">catedral de Salamanca por dentro</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

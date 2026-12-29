@@ -93,6 +93,8 @@ Te dejo los horarios de cada pase, el mercado, la pista de hielo y los belenes �
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Valladolid</h2><ul><li><b>17:00</b>: mercado de la Plaza Mayor y un paseo por las casetas.</li><li><b>18:30</b>: Belén Monumental de Las Francesas.</li><li><b>19:30</b>: espectáculo de la calle Santiago.</li><li><b>20:00</b>: baja a Portugalete para ver el túnel de luz y su espectáculo.</li><li><b>Para cenar</b>: tapas por la zona de la catedral. Y de día, todo lo que ver en mi guía de <a href="/blog/valladolid-que-ver.html">Valladolid</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-nacional-de-escultura-valladolid.html">Museo Nacional de Escultura</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

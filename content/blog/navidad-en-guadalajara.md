@@ -27,8 +27,8 @@ tags:
 wide: true
 actividadesTitulo: 'Planes en Guadalajara para estas Navidades'
 actividades:
-  - t: "Free tour por Guadalajara"
-    u: "https://www.civitatis.com/es/guadalajara/free-tour-guadalajara/"
+  - t: "Visita guiada por Brihuega"
+    u: "https://www.civitatis.com/es/brihuega/visita-guiada-brihuega/"
   - t: "Visita guiada por Alcalá de Henares"
     u: "https://www.civitatis.com/es/alcala-de-henares/visita-guiada-alcala-de-henares/"
   - t: "Ruta Cervantes por Alcalá de Henares"

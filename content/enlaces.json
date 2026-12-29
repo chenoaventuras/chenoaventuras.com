@@ -91,12 +91,19 @@
   "american-star-fuerteventura": [
     "American Star"
   ],
+  "anfiteatro-romano-de-tarragona": [
+    "anfiteatro de Tarragona",
+    "anfiteatro romano de Tarragona"
+  ],
   "ano-nuevo-chino-madrid-2027": [
     "Año Nuevo Chino en Madrid",
     "Año Nuevo Chino"
   ],
   "aplec-del-caragol-lleida-2027": [
     "Aplec del Caragol"
+  ],
+  "aquarium-de-san-sebastian": [
+    "Aquarium de San Sebastián"
   ],
   "aranjuez-que-ver": [
     "Aranjuez"
@@ -126,6 +133,10 @@
   "astronauta-catedral-salamanca": [
     "Catedral Nueva de Salamanca",
     "astronauta de la catedral"
+  ],
+  "atapuerca-yacimientos-museo-evolucion-humana": [
+    "Atapuerca",
+    "Museo de la Evolución Humana"
   ],
   "atienza-que-ver": [
     "Atienza"
@@ -285,6 +296,9 @@
     "El Burgo de Osma",
     "Burgo de Osma"
   ],
+  "burgos-que-ver": [
+    "Burgos"
+  ],
   "caballos-del-vino-2027": [
     "Caballos del Vino"
   ],
@@ -327,6 +341,10 @@
   ],
   "calamocha-pueblo-mas-frio": [
     "Calamocha"
+  ],
+  "calle-laurel-logrono": [
+    "calle Laurel",
+    "calle del Laurel"
   ],
   "calpe-que-ver": [
     "Peñón de Ifach",
@@ -496,6 +514,10 @@
   "castropol-que-ver": [
     "Castropol"
   ],
+  "catedral-de-girona": [
+    "catedral de Girona",
+    "Catedral de Girona"
+  ],
   "catedral-de-justo": [
     "Catedral de Justo",
     "catedral de Justo"
@@ -503,9 +525,18 @@
   "catedral-de-leon": [
     "catedral de León"
   ],
+  "catedral-de-oviedo": [
+    "catedral de Oviedo",
+    "Catedral de Oviedo",
+    "Cámara Santa"
+  ],
   "catedral-de-palma-mallorca": [
     "catedral de Palma",
     "La Seu de Palma"
+  ],
+  "catedral-de-salamanca": [
+    "catedral de Salamanca",
+    "Catedral de Salamanca"
   ],
   "catedral-de-sevilla": [
     "Catedral de Sevilla",
@@ -993,8 +1024,7 @@
     "La Geria"
   ],
   "la-gomera-que-ver": [
-    "La Gomera",
-    "Garajonay"
+    "La Gomera"
   ],
   "la-graciosa": [
     "La Graciosa"
@@ -1088,8 +1118,7 @@
     "Llum BCN"
   ],
   "logrono-que-ver": [
-    "Logroño",
-    "calle Laurel"
+    "Logroño"
   ],
   "loro-parque-tenerife": [
     "Loro Parque"
@@ -1317,8 +1346,14 @@
   ],
   "murcia-que-ver": [
     "qué ver en Murcia",
-    "Real Casino de Murcia",
     "catedral de Murcia"
+  ],
+  "museo-helga-de-alvear-caceres": [
+    "Museo Helga de Alvear",
+    "Helga de Alvear"
+  ],
+  "museo-nacional-de-escultura-valladolid": [
+    "Museo Nacional de Escultura"
   ],
   "museo-picasso-malaga": [
     "Museo Picasso Málaga",
@@ -1494,7 +1529,6 @@
   ],
   "palma-de-mallorca-que-ver": [
     "castillo de Bellver",
-    "catedral de Palma",
     "Palma de Mallorca"
   ],
   "palomares-bombas": [
@@ -1728,8 +1762,7 @@
     "La Palma"
   ],
   "que-ver-en-matarrana": [
-    "Matarraña",
-    "Valderrobres"
+    "Matarraña"
   ],
   "rafting-canon-de-almadenes": [
     "Cañón de Almadenes",
@@ -1743,6 +1776,16 @@
   "real-alcazar-sevilla": [
     "Real Alcázar de Sevilla",
     "Alcázar de Sevilla"
+  ],
+  "real-casino-de-murcia": [
+    "Real Casino de Murcia",
+    "Casino de Murcia"
+  ],
+  "real-escuela-ecuestre-jerez": [
+    "Real Escuela Andaluza del Arte Ecuestre"
+  ],
+  "recorrido-del-encierro-pamplona": [
+    "recorrido del encierro"
   ],
   "riano": [
     "embalse de Riaño",
@@ -2130,9 +2173,7 @@
   "valderrobres-que-ver": [
     "Valderrobres"
   ],
-  "valencia-que-ver": [
-    "Albufera"
-  ],
+  "valencia-que-ver": [],
   "valladolid-que-ver": [
     "Valladolid"
   ],

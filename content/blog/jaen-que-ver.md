@@ -17,7 +17,7 @@ faq:
   - q: "¿Qué ver en Jaén en un día?"
     a: "La catedral, los baños árabes del Palacio de Villardompardo, el barrio de La Magdalena y la fuente del lagarto, y por la tarde el castillo de Santa Catalina y su cruz, con vistas sobre el mar de olivos al atardecer."
   - q: "¿Cuánto cuesta entrar en la catedral de Jaén?"
-    a: "La entrada general ronda los 6 €, con audioguía incluida, y hay reducidas. Suele cerrar los lunes. Consulta horarios antes de ir, porque cambian según la temporada y el culto."
+    a: "La entrada general cuesta 10 €, con audioguía, y hay reducidas; los menores de 12 años entran gratis. Abre todos los días, aunque los domingos solo por la tarde, desde las 14:00."
   - q: "¿Qué es el Santo Rostro?"
     a: "Una reliquia que, según la tradición, es uno de los paños con los que la Verónica enjugó el rostro de Cristo. Llegó a Jaén en el siglo XIV y se expone a los fieles los viernes."
   - q: "¿Los baños árabes de Jaén son gratis?"

@@ -106,7 +106,7 @@ Te cuento qué ver, la cámara oscura de la Torre Tavira, cuándo ver el atardec
 
 <p>📅 Si vas en marzo, mira la <a href="/blog/semana-santa-cadiz-2027.html">Semana Santa de Cádiz 2027</a>; y en febrero, el <a href="/blog/carnaval-de-cadiz.html">Carnaval de Cádiz</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/torre-tavira-cadiz.html">Torre Tavira</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/torre-tavira-cadiz.html">Torre Tavira</a> y <a href="/blog/real-escuela-ecuestre-jerez.html">espectáculo de caballos de Jerez</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

@@ -83,6 +83,8 @@ Te cuento cuánto cuesta, cuándo no pagar, el horario y qué no te puedes perde
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Si vas gratis el martes</b>, llega pronto: la taquilla solo da entradas gratuitas hasta las 11:15.</li><li><b>Descarga la app oficial</b> antes de entrar: la guía multimedia es gratis.</li><li><b>Fotos sin flash</b> ni trípode, y respeta a quien esté rezando.</li><li><b>Ponte bajo el Papamoscas</b> a una hora en punto.</li><li><b>Sigue por la provincia</b>: <a href="/blog/covarrubias-que-ver.html">Covarrubias</a>, <a href="/blog/lerma-que-ver.html">Lerma</a>, <a href="/blog/orbaneja-del-castillo.html">Orbaneja del Castillo</a> o <a href="/blog/merindades-burgos-que-ver.html">Las Merindades</a>.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/atapuerca-yacimientos-museo-evolucion-humana.html">yacimientos de Atapuerca</a> y <a href="/blog/burgos-que-ver.html">qué ver en Burgos</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -104,7 +104,7 @@ Te cuento qué ver y por qué su carnaval es de los más especiales de España �
 
 <p>👉 A unos minutos de la ciudad tienes <a href="/blog/siega-verde.html">Siega Verde</a>, un yacimiento de arte rupestre al aire libre Patrimonio de la Humanidad; la visita es guiada y con reserva.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla, el pueblo abandonado</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla, el pueblo abandonado</a> y <a href="/blog/catedral-de-salamanca.html">catedral de Salamanca por dentro</a>.</p>
 
 <!--faq-->
 

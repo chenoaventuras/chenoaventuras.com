@@ -87,7 +87,7 @@ Te cuento dónde verlo, cómo llegar y qué más hay hasta Reyes 👇
 
 <p>Y si te quedas hasta enero, no te pierdas la <a href="/blog/tamborrada-san-sebastian-2027.html">Tamborrada de San Sebastián 2027</a>, el 20 de enero.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/peine-del-viento-san-sebastian.html">Peine del Viento</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/peine-del-viento-san-sebastian.html">Peine del Viento</a> y <a href="/blog/aquarium-de-san-sebastian.html">Aquarium de San Sebastián</a>.</p>
 
 <!--faq-->
 

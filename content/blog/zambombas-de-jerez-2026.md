@@ -104,6 +104,8 @@ Te dejo los días fuertes, dónde ir y lo que hay que saber 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutar las zambombas</h2><ul><li><b>Llega a las 14:00</b>: las de hermandades se llenan pronto y el mejor ambiente es a primera hora de la tarde.</li><li><b>Ve sin coche</b>: el centro se corta y aparcar es imposible esos días.</li><li><b>Aprende un par de villancicos</b>: «Los peces en el río» o «Pastores venid» suenan en todas.</li><li><b>Combínalo</b> con la <a href="/blog/navidad-en-cadiz.html">Navidad de Cádiz</a> o la de <a href="/blog/navidad-en-sevilla.html">Sevilla</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/real-escuela-ecuestre-jerez.html">espectáculo de caballos de Jerez</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

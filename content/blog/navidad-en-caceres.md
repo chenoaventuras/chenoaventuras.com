@@ -87,6 +87,8 @@ Te cuento qué hay, qué ver en la Ciudad Monumental y cómo organizarlo 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Cáceres</h2><ul><li><b>17:00</b>: Paseo por la Ciudad Monumental con la luz del atardecer.</li><li><b>18:30</b>: Pista de hielo o atracciones en el corredor navideño.</li><li><b>19:30</b>: Plaza Mayor con las luces y el mercado.</li><li><b>Para cenar</b>: Zona de la Plaza Mayor y la plaza de San Juan. Más en mi <a href="/blog/guia-caceres.html">guía de Cáceres</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-helga-de-alvear-caceres.html">Museo Helga de Alvear</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

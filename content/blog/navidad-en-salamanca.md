@@ -95,6 +95,8 @@ Te cuento qué ver, horarios y fechas clave 👇
 </div>
 <p class="guide__note">Datos del programa «Salamanca es Navidad» (El Diario de Salamanca). Pueden cambiar: confírmalo en la web del Ayuntamiento.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-salamanca.html">catedral de Salamanca por dentro</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

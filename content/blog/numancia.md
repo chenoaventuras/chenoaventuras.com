@@ -77,6 +77,8 @@ Te cuento cómo visitarla, horarios, precio y qué ver 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/guia-soria.html">Soria</a>, <a href="/blog/calatanazor-que-ver.html">qué ver en Calatañazor</a> y <a href="/blog/monte-de-las-animas-soria.html">Monte de las Ánimas</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/atapuerca-yacimientos-museo-evolucion-humana.html">yacimientos de Atapuerca</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/burgo-de-osma-que-ver.html">El Burgo de Osma</a>.</div>

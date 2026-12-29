@@ -100,7 +100,7 @@ Está a 40 minutos de Cáceres y es perfecta para medio día o una noche. Te cue
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube al castillo al atardecer</b>: la luz sobre la dehesa es preciosa.</li><li><b>Cena en la Plaza Mayor</b>: con las fachadas iluminadas es otra experiencia.</li><li><b>Prueba el queso de la zona</b>: la torta del Casar y los quesos de cabra extremeños.</li><li><b>Combínalo con Cáceres y Guadalupe</b>: forman una ruta perfecta de dos o tres días.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a> y <a href="/blog/museo-helga-de-alvear-caceres.html">Museo Helga de Alvear</a>.</p>
 
 <!--faq-->
 

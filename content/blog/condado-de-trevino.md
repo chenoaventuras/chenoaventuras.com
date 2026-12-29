@@ -130,6 +130,8 @@ Te cuento por qué pasa esto y qué ver allí 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/elciego-que-ver.html">qué ver en Elciego</a>, <a href="/blog/vitoria-gasteiz-que-ver.html">qué ver en Vitoria-Gasteiz</a> y <a href="/blog/laguardia-que-ver.html">qué ver en Laguardia</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/burgos-que-ver.html">qué ver en Burgos</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/merindades-burgos-que-ver.html">Las Merindades de Burgos</a>.</div>

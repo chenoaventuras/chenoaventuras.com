@@ -122,4 +122,6 @@ Aquí tienes todos los sitios agrupados por zonas, y la **guía completa en PDF*
 
 <p>Más sobre la región: <a href="/blog/que-comer-en-asturias.html">qué comer en Asturias</a>, <a href="/blog/asturias-en-4-dias.html">Asturias en 4 días</a> y el <a href="/blog/descenso-del-sella.html">Descenso del Sella</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a>.</p>
+
 <!--faq-->

@@ -61,6 +61,8 @@ Aquí tienes todos los sitios agrupados por zonas, y la **guía completa en PDF*
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cáceres en 4 días</h2><ul><li><b>Día 1</b>: Cáceres y Los Barruecos.</li><li><b>Día 2</b>: Trujillo y Monfragüe.</li><li><b>Día 3</b>: Guadalupe.</li><li><b>Día 4</b>: Norte: Jerte, Hervás y Yuste.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-helga-de-alvear-caceres.html">Museo Helga de Alvear</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

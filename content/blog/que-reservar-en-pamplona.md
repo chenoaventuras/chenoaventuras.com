@@ -78,6 +78,8 @@ Pamplona se ve en medio día; lo mejor de Navarra queda alrededor. Esto es lo qu
 
 <p>Para las fiestas de julio, mira <a href="/blog/san-fermin-pamplona-2027.html">San Fermín 2027</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/recorrido-del-encierro-pamplona.html">recorrido del encierro a pie</a>.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>

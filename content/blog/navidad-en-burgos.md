@@ -85,6 +85,8 @@ Te cuento el programa del encendido y todo lo que hay hasta Reyes 👇
 
 <p>📅 Y en primavera, la <a href="/blog/semana-santa-burgos-2027.html">Semana Santa de Burgos 2027</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/atapuerca-yacimientos-museo-evolucion-humana.html">yacimientos de Atapuerca</a> y <a href="/blog/burgos-que-ver.html">qué ver en Burgos</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

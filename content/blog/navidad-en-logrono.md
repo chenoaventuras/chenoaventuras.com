@@ -79,6 +79,8 @@ Te cuento el programa y lo que hay hasta Reyes 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Logroño</h2><ul><li><b>17:00</b>: árbol giratorio y mercadillo del Espolón.</li><li><b>18:30</b>: calle Portales y la plaza del Mercado frente a La Redonda.</li><li><b>Para cenar</b>: pinchos por la calle Laurel y San Juan, sin prisa. De día, todo en mi guía de <a href="/blog/logrono-que-ver.html">qué ver en Logroño</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/calle-laurel-logrono.html">calle Laurel de Logroño</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

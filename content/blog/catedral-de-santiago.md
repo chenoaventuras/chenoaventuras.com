@@ -81,6 +81,8 @@ Te cuento el horario, qué se paga, el botafumeiro y los cambios por obras de es
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Reserva el Pórtico y las cubiertas</b> con antelación: van por grupos con hora.</li><li><b>Deja la mochila</b> en el alojamiento o en una consigna.</li><li><b>Visita guiada</b> si quieres entender todo: la <a href="https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-museo-catedral-santiago/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por la catedral</a> o la <a href="https://www.civitatis.com/es/santiago-de-compostela/audioguia-catedral-santiago/?aid=110968" target="_blank" rel="noopener sponsored">audioguía</a>.</li><li><b>Combínala con</b> <a href="/blog/santiago-de-compostela-que-ver.html">qué ver en Santiago</a> y una excursión al <a href="/blog/cabo-fisterra.html">Cabo de Fisterra</a>.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

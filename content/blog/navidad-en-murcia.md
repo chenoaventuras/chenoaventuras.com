@@ -85,6 +85,8 @@ Te cuento qué hay, con horarios 👇
 </div>
 <p class="guide__note">Datos de la prensa local y del programa en navidadmurcia.es. Pueden cambiar: confírmalo en la web del Ayuntamiento.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/real-casino-de-murcia.html">Real Casino de Murcia</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

@@ -47,7 +47,7 @@ Hay ciudades doradas y luego está **Salamanca**, donde la piedra de Villamayor 
 Te cuento qué ver, dónde buscar la rana, las mejores vistas desde las torres, cuánto cuesta entrar en cada sitio y qué comer 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Árbol de 23 metros, videomapping de la rana y jardines de luz gratis en mi post de <a href="/blog/navidad-en-salamanca.html">Navidad en Salamanca 2026</a>.</div>
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A orillas del <strong>Tormes</strong>, a unos 210 km de Madrid y 100 de Ávila y Zamora. <strong>Tiempo:</strong> <strong>Un día</strong> para lo esencial. <strong>Dos</strong> para entrar en todo y vivir su noche. <strong>Precio:</strong> Pasear es gratis. Universidad unos <strong>10 €</strong>, catedrales unos <strong>10 €</strong>, torres unos <strong>4 €</strong>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A orillas del <strong>Tormes</strong>, a unos 210 km de Madrid y 100 de Ávila y Zamora. <strong>Tiempo:</strong> <strong>Un día</strong> para lo esencial. <strong>Dos</strong> para entrar en todo y vivir su noche. <strong>Precio:</strong> Pasear es gratis. Universidad unos <strong>10 €</strong>, catedrales unos <strong>10 €</strong>, torres <strong>6 €</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🐸</b><span>Rana de la Universidad</span></div><div><b>⛪</b><span>Dos catedrales</span></div><div><b>🐚</b><span>Casa de las Conchas</span></div><div><b>⛪</b><span>La Clerecía</span></div></div>
@@ -56,7 +56,7 @@ Te cuento qué ver, dónde buscar la rana, las mejores vistas desde las torres, 
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>A orillas del <strong>Tormes</strong>, a unos 210 km de Madrid y 100 de Ávila y Zamora.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo esencial. <strong>Dos</strong> para entrar en todo y vivir su noche.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es gratis. Universidad unos <strong>10 €</strong>, catedrales unos <strong>10 €</strong>, torres unos <strong>4 €</strong>.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es gratis. Universidad unos <strong>10 €</strong>, catedrales unos <strong>10 €</strong>, torres <strong>6 €</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La ciudad del saber</h2></div>
@@ -75,7 +75,7 @@ Te cuento qué ver, dónde buscar la rana, las mejores vistas desde las torres, 
 <div class="guide__head"><span class="eyebrow">Vistas</span><h2>Las mejores vistas de Salamanca</h2></div>
 <p><img src="/assets/img/blog/salamanca-que-ver/vistas-torres.webp" alt="Vista de Salamanca y la catedral desde las torres de la Clerecía" loading="lazy" decoding="async" /></p>
 <ul>
-<li><strong>Ieronimus</strong>: el recorrido por las torres de la catedral, con terrazas y pasillos en las alturas. Entrada unos 4 €; los fines de semana hay visitas nocturnas.</li>
+<li><strong>Ieronimus</strong>: el recorrido por las torres de la catedral, con terrazas y pasillos en las alturas. Entrada 6 €; de noche hay visitas de 10 €.</li>
 <li><strong>Scala Coeli</strong>: las torres de la Clerecía, con vistas de la catedral enfrente. Los martes por la mañana hay franja gratuita.</li>
 <li><strong>El puente romano</strong>: cruza al otro lado del Tormes al atardecer para ver la ciudad dorada reflejada en el río.</li>
 <li><strong>El Huerto de Calixto y Melibea</strong>: el jardín que la tradición relaciona con <em>La Celestina</em>, con la catedral asomando.</li>
@@ -102,6 +102,8 @@ Te cuento qué ver, dónde buscar la rana, las mejores vistas desde las torres, 
 <p>Muy cerca de Salamanca, Ciudad Rodrigo ha ganado el pueblo de Navidad de Ferrero Rocher 2026: <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher 2026</a>.</p>
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-castilla-y-leon-2027.html">carnavales de Castilla y León</a> en 2027.</p>
+
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-salamanca.html">catedral de Salamanca por dentro</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

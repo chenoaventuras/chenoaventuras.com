@@ -98,7 +98,7 @@ Se llama **Temps de Flors**, es gratis y para mucha gente es la mejor semana del
 
 Aprovecha el viaje: [qué ver en Girona](/blog/girona-que-ver.html), [Besalú](/blog/besalu-que-ver.html), la [Fageda d'en Jordà](/blog/fageda-den-jorda.html) y [Cadaqués](/blog/cadaques-que-ver.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/pals-que-ver.html">qué ver en Pals</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/pals-que-ver.html">qué ver en Pals</a> y <a href="/blog/catedral-de-girona.html">catedral de Girona</a>.</p>
 
 <!--faq-->
 

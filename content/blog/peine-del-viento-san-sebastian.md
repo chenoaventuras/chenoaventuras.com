@@ -73,6 +73,8 @@ El paseo completo, las mareas y cuándo saltan los géiseres 👇
 
 Sigue con el [parque del monte Igueldo](/blog/guia-monte-igueldo.html), [qué ver en San Sebastián](/blog/san-sebastian-que-ver.html) y la [Tamborrada 2027](/blog/tamborrada-san-sebastian-2027.html), el 20 de enero.
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/aquarium-de-san-sebastian.html">Aquarium de San Sebastián</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

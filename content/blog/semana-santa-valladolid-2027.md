@@ -91,6 +91,8 @@ En **2027** va del **domingo 21 al domingo 28 de marzo**, con la gran **Procesi�
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-nacional-de-escultura-valladolid.html">Museo Nacional de Escultura</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

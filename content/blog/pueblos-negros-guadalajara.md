@@ -14,12 +14,12 @@ tags:
 wide: true
 actividadesTitulo: 'Actividades cerca de Valverde de los Arroyos'
 actividades:
+  - t: "Visita guiada por Brihuega"
+    u: "https://www.civitatis.com/es/brihuega/visita-guiada-brihuega/"
   - t: "Tour privado por Sigüenza"
     u: "https://www.civitatis.com/es/siguenza/tour-privado-siguenza/"
   - t: "Alquiler de kayak en el embalse de Riosequillo"
     u: "https://www.civitatis.com/es/pinilla-de-buitrago/alquiler-kayak-embalse-riosequillo/"
-  - t: "Free tour por Guadalajara"
-    u: "https://www.civitatis.com/es/guadalajara/free-tour-guadalajara/"
   - t: "Free tour por Madrid"
     u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
 faqTitulo: "Dudas sobre los pueblos negros"

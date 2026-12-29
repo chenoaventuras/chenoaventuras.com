@@ -80,7 +80,7 @@ Qué entrada coger, qué horario tiene y cómo ver también lo demás 👇
 
 Sigue con [qué ver en Mérida](/blog/merida-que-ver.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-cartagena.html">teatro romano de Cartagena</a> y <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a>.</p>
 
 <!--faq-->
 

@@ -94,7 +94,7 @@ Te cuento qué ver y qué ruta hacer 👇
 
 <p>⛵ <strong>De camino a Donostia:</strong> <a href="/blog/pasaia-que-ver.html">Pasaia</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/peine-del-viento-san-sebastian.html">Peine del Viento</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/peine-del-viento-san-sebastian.html">Peine del Viento</a> y <a href="/blog/aquarium-de-san-sebastian.html">Aquarium de San Sebastián</a>.</p>
 
 <!--faq-->
 

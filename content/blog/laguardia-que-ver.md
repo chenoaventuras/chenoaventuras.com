@@ -97,7 +97,7 @@ Te cuento qué ver, desde el pórtico que conserva sus colores medievales hasta 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva la visita al pórtico</b>: se hace con guía y por turnos desde la Oficina de Turismo.</li><li><b>Baja a un calado</b>: visitar una bodega subterránea del casco es la experiencia más de Laguardia.</li><li><b>Para en el Balcón de La Rioja</b>: si vienes desde Vitoria, el mirador del puerto de Herrera es espectacular.</li><li><b>Ven en vendimia</b>: en septiembre y octubre los viñedos cambian de color.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/umbra-light-festival-vitoria-2027.html">Umbra Light Festival 2027</a> y <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/umbra-light-festival-vitoria-2027.html">Umbra Light Festival 2027</a>, <a href="/blog/condado-de-trevino.html">Condado de Treviño</a> y <a href="/blog/calle-laurel-logrono.html">calle Laurel de Logroño</a>.</p>
 
 <!--faq-->
 

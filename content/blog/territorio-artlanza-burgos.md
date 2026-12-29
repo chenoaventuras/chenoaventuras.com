@@ -108,6 +108,8 @@ Territorio Artlanza es la parada perfecta para un día por la comarca:
 - **Las ruinas de San Pedro de Arlanza**, un monasterio abandonado junto al río.
 - Más ideas en mi [guía de Burgos](/destinos/burgos.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/atapuerca-yacimientos-museo-evolucion-humana.html">yacimientos de Atapuerca</a> y <a href="/blog/burgos-que-ver.html">qué ver en Burgos</a>.</p>
+
 <!--faq-->
 
 ¿Conocías Territorio Artlanza? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más rincones sorprendentes de España, y échale un vistazo al resto del blog.

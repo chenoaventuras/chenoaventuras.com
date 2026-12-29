@@ -76,7 +76,7 @@ Precio, cuándo es gratis y qué ver 👇
 
 Más en [qué ver en Cartagena](/blog/cartagena-que-ver.html) y la [batería de Castillitos](/blog/bateria-castillitos-cartagena.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a>, <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a> y <a href="/blog/real-casino-de-murcia.html">Real Casino de Murcia</a>.</p>
 
 <!--faq-->
 

@@ -95,7 +95,7 @@ Tan bien conservada está que Juego de Tronos la eligió para rodar escenas de D
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Vuelve de noche</b>: la Ciudad Monumental iluminada y casi vacía es lo mejor de Cáceres.</li><li><b>Sube a una torre</b>: Bujaco o el campanario de la concatedral: las vistas valen la pena.</li><li><b>Prueba la torta del Casar</b>: un queso cremoso que se come con cuchara, típico de la zona.</li><li><b>Combínalo con Trujillo y Mérida</b>: están a menos de una hora y se hacen en un fin de semana.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a> y <a href="/blog/museo-helga-de-alvear-caceres.html">Museo Helga de Alvear</a>.</p>
 
 <!--faq-->
 

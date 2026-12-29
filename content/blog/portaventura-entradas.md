@@ -81,6 +81,8 @@ Fechas de 2027, entradas, alturas y cómo organizar el día 👇
 
 Cerca tienes [Tarragona](/blog/tarragona-que-ver.html) y su anfiteatro junto al mar, el [monasterio de Poblet](/blog/poblet-que-ver.html) y el [Delta del Ebro](/blog/delta-del-ebro-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

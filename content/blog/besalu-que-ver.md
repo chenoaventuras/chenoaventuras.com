@@ -100,7 +100,7 @@ Te cuento qué ver y cómo combinarlo con la zona volcánica de la Garrotxa 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Visita el miqvé</b>: las visitas se organizan desde la Oficina de Turismo; pregunta horarios.</li><li><b>Combínalo con la Garrotxa</b>: volcanes, hayedos como la Fageda d'en Jordà y pueblos como Santa Pau.</li><li><b>Ve temprano</b>: a media mañana llegan muchos grupos desde la Costa Brava.</li><li><b>Para en el mirador de Castellfollit</b>: la vista del pueblo sobre el acantilado es espectacular.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/fageda-den-jorda.html">La Fageda d’en Jordà</a> y <a href="/blog/pals-que-ver.html">qué ver en Pals</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/fageda-den-jorda.html">La Fageda d’en Jordà</a>, <a href="/blog/pals-que-ver.html">qué ver en Pals</a> y <a href="/blog/catedral-de-girona.html">catedral de Girona</a>.</p>
 
 <!--faq-->
 

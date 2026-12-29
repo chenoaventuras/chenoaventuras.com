@@ -75,7 +75,7 @@ Te cuento qué ver, la tradición del Marrano de San Antón y cómo llegar 👇
 
 <p>A poco más de una hora de La Alberca está Ciudad Rodrigo, ganadora del pueblo de Navidad de Ferrero Rocher 2026: <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher 2026</a>.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla, el pueblo abandonado</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla, el pueblo abandonado</a> y <a href="/blog/catedral-de-salamanca.html">catedral de Salamanca por dentro</a>.</p>
 
 <!--faq-->
 

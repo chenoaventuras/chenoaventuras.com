@@ -93,6 +93,8 @@ Te cuento fechas, horarios y precios, y qué ver aprovechando la escapada 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Girona</h2><ul><li><b>Mañana</b>: Catedral, Call y muralla con calma.</li><li><b>17:00</b>: Mercado de Nadal en la plaça de la Independència.</li><li><b>Tarde</b>: Paseo por las casas del Onyar al atardecer.</li><li><b>Para cenar</b>: Barrio Vell. Todo en mi guía de <a href="/blog/girona-que-ver.html">qué ver en Girona</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-girona.html">catedral de Girona</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

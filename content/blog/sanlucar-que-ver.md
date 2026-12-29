@@ -105,6 +105,8 @@ Aquí tienes qué ver, cuánto cuesta cada cosa y cómo cruzar al otro lado del 
 
 Para seguir cerca: [Jerez](/blog/jerez-de-la-frontera-que-ver.html), [El Puerto de Santa María](/blog/el-puerto-de-santa-maria-que-ver.html), el [faro de Chipiona](/blog/faro-de-chipiona.html), [Cádiz](/blog/cadiz-que-ver.html) y [Conil](/blog/conil-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/real-escuela-ecuestre-jerez.html">espectáculo de caballos de Jerez</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

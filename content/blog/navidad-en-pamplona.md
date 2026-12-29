@@ -89,6 +89,8 @@ Te cuento el programa, el horario de las luces y lo que hay hasta Reyes 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Pamplona</h2><ul><li><b>17:45</b>: se encienden las luces; empieza en la <strong>plaza del Castillo</strong>.</li><li><b>Después</b>: baja por Chapitela y Mercaderes hasta la plaza Consistorial y mira el belén del zaguán.</li><li><b>Para cenar</b>: pintxos por la calle Estafeta y San Nicolás.</li><li><b>Vuelta</b>: por la avenida de Carlos III, una de las calles más iluminadas. De día, todo lo que ver en mi guía de <a href="/blog/pamplona-que-ver.html">Pamplona</a>.</li></ul></div>
 
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/recorrido-del-encierro-pamplona.html">recorrido del encierro a pie</a>.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

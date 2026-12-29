@@ -85,6 +85,8 @@ En <strong>2027</strong> el 21 de septiembre cae en <strong>martes</strong>, as�
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/calle-laurel-logrono.html">calle Laurel de Logroño</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

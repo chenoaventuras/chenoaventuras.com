@@ -115,6 +115,8 @@ Para completar el viaje, mira [la Semana Santa de Murcia](/blog/semana-santa-mur
 
 <p>⛪ Entre desfile y desfile, aprovecha la ciudad: <a href="/blog/murcia-que-ver.html">qué ver en Murcia</a> en uno o dos días.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/real-casino-de-murcia.html">Real Casino de Murcia</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

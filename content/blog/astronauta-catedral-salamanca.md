@@ -93,6 +93,8 @@ Te cuento dónde está cada uno y su historia 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva prismáticos o zoom</b>: el astronauta es pequeño y la rana todavía más.</li><li><b>Ve con buena luz</b>: a primera hora o al atardecer la piedra de Villamayor se pone dorada.</li><li><b>Busca el dragón</b>: está muy cerca del astronauta y casi nadie se fija.</li><li><b>Sube a las torres</b>: la visita Ieronimus da unas vistas de Salamanca de las mejores.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-salamanca.html">catedral de Salamanca por dentro</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

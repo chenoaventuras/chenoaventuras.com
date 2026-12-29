@@ -92,6 +92,8 @@ Te cuento las fechas de **2027**, qué llevar y cómo organizar la visita 👇
 
 <!--actividades-->
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/calle-laurel-logrono.html">calle Laurel de Logroño</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

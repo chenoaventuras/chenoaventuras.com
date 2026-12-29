@@ -109,6 +109,8 @@ Cuatro días dan para ver **lo mejor de Asturias** sin ir con la lengua fuera: u
 
 <p>Para el viaje: la <a href="/blog/guia-asturias.html">guía de Asturias en PDF</a> y <a href="/blog/que-comer-en-asturias.html">qué comer en Asturias</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

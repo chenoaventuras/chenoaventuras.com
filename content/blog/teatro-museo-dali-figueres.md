@@ -89,7 +89,7 @@ Te cuento el horario, cuánto cuesta, cuándo es gratis y cómo llegar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva online</b>: el aforo es limitado y hay que recoger la entrada media hora antes.</li><li><b>Fotos sí, sin flash</b> ni trípode.</li><li><b>Come antes o después</b>: no hay cafetería en el museo.</li><li><b>El triángulo daliniano</b>: Púbol y Portlligat (Cadaqués) están a unos 40 km; hacen falta dos días para los tres.</li><li><b>Combínalo con</b> <a href="/blog/girona-que-ver.html">Girona</a>.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/islas-medas-estartit.html">islas Medas</a> y <a href="/blog/pals-que-ver.html">qué ver en Pals</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/islas-medas-estartit.html">islas Medas</a>, <a href="/blog/pals-que-ver.html">qué ver en Pals</a> y <a href="/blog/catedral-de-girona.html">catedral de Girona</a>.</p>
 
 <!--faq-->
 

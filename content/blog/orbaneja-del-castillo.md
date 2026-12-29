@@ -128,6 +128,8 @@ Te cuento qué ver, cuándo ir para pillar la cascada en su mejor momento y cóm
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/nacimiento-del-ebro-fontibre.html">Fontibre</a>, <a href="/blog/maquina-leche-reinosa-cantabria.html">Reinosa</a> y <a href="/blog/castillo-de-argueso.html">Argüeso</a>.</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/atapuerca-yacimientos-museo-evolucion-humana.html">yacimientos de Atapuerca</a> y <a href="/blog/burgos-que-ver.html">qué ver en Burgos</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

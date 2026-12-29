@@ -33,12 +33,12 @@ faq:
 guia: /assets/guias/guia-guadalajara-chenoaventuras.pdf
 guiaTitulo: 'Guía Guadalajara en PDF'
 actividades:
+  - t: "Visita guiada por Brihuega"
+    u: "https://www.civitatis.com/es/brihuega/visita-guiada-brihuega/"
   - t: "Free tour por el Alcalá de Henares desconocido"
     u: "https://www.civitatis.com/es/alcala-de-henares/free-tour-alcala-henares-desconocida/"
   - t: "Ruta de Cervantes por Alcalá de Henares"
     u: "https://www.civitatis.com/es/alcala-de-henares/ruta-cervantes/"
-  - t: "Free tour por Guadalajara"
-    u: "https://www.civitatis.com/es/guadalajara/free-tour-guadalajara/"
   - t: "Free tour por Madrid"
     u: "https://www.civitatis.com/es/madrid/free-tour-madrid/"
 actividadesTitulo: 'Actividades cerca de Pastrana'

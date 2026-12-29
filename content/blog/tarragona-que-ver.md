@@ -131,7 +131,7 @@ Te cuento qué ver, la entrada conjunta para los monumentos romanos, la tradici�
 
 <p>📅 En septiembre, las <a href="/blog/fiestas-santa-tecla-tarragona-2027.html">Fiestas de Santa Tecla 2027</a>, con castells y Seguici Popular.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a> y <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
