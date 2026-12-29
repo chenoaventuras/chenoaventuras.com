@@ -89,6 +89,8 @@ Te cuento qué ver, en qué orden y cómo combinarlo con Ourense 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Allariz en medio día</h2><ul><li><b>Mañana</b>: Casco histórico, iglesias y convento.</li><li><b>Mediodía</b>: Comida gallega en la villa.</li><li><b>Tarde</b>: Parque Etnográfico del Arnoia y paseo por el río.</li><li><b>Si te gustan las compras</b>: tiendas outlet.</li><li><b>Si tienes más días</b>: Ourense, Outariz y Cañón del Sil.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

@@ -83,6 +83,8 @@ Te cuento cómo es la ruta, cuánto se tarda y lo que tienes que saber antes de 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Empieza temprano</b>: para pillar aparcamiento y evitar el calor de la vuelta.</li><li><b>Ropa de abrigo y chubasquero</b>: a 2.000 metros el tiempo cambia en minutos.</li><li><b>Agua y comida</b>: no hay fuentes seguras garantizadas en todo el camino.</li><li><b>Respeta a la fauna</b>: ni comida para las cabras ni basura en la laguna.</li><li><b>Fuera del verano, consulta la nieve</b>: en invierno y primavera la ruta puede necesitar crampones.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castro-de-ulaca.html">castro de Ulaca</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

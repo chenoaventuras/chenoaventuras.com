@@ -83,6 +83,8 @@ Te cuento qué ver, las bodegas y los miradores 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Fermoselle en medio día</h2><ul><li><b>Mañana</b>: Casco antiguo, iglesia y castillo.</li><li><b>Mediodía</b>: Comida zamorana con vino de la zona.</li><li><b>Tarde</b>: Visita a una bodega subterránea.</li><li><b>Atardecer</b>: Mirador del Torrejón.</li><li><b>Si tienes más días</b>: Los Arribes desde Aldeadávila y Zamora.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-la-nave.html">San Pedro de la Nave</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
