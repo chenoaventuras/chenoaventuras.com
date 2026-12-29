@@ -86,6 +86,8 @@ Más Lanzarote: [qué ver en la isla](/blog/lanzarote-que-ver.html), [Playa de P
 
 <!--faq-->
 
+<p>🏖️ La playa más a mano es la de <a href="/blog/puerto-del-carmen-que-ver.html">Puerto del Carmen</a>, a 15 minutos.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 28 de diciembre de 2026: webs de El Grifo y Bodega La Geria (precios y horarios) y Wikipedia (historia y cultivo). Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:%2B_Besuch_der_Bodega_La_Geria._01.jpg" target="_blank" rel="noopener">Holger Uwe Schmitt</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_de_Guardilama_-_La_Geria.jpg" target="_blank" rel="noopener">Patrice78500</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Zentrales_Weinbaugebiet_von_Lanzarote.jpg" target="_blank" rel="noopener">GerritR</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Yaiza_-_LZ-30_-_Bodega_La_Geria_01_ies.jpg" target="_blank" rel="noopener">Frank Vincentz</a> (CC BY-SA 3.0). Bebe con moderación.</p>

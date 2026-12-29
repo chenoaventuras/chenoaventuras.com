@@ -83,6 +83,8 @@ Cinco calas de **arena dorada y aguas turquesas** al sur de Lanzarote, dentro de
 
 <!--faq-->
 
+<p>🏖️ La base más cercana es <a href="/blog/playa-blanca-lanzarote-que-ver.html">Playa Blanca</a>: playas sin olas, faro y ferry a Fuerteventura.</p>
+
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/teguise-que-ver.html">Teguise (Lanzarote)</a>.</div>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

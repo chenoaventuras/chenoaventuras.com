@@ -78,6 +78,8 @@ Te cuento qué ver y la historia de Colón en la isla 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>San Sebastián en medio día</h2><ul><li><b>Mañana</b>: Torre del Conde, Pozo de la Aguada y calle Real.</li><li><b>Mediodía</b>: Comida canaria: potaje de berros, almogrote y queso.</li><li><b>Tarde</b>: Iglesia de la Asunción y Casa de Colón.</li><li><b>Atardecer</b>: Parador y vistas.</li><li><b>Si tienes más días</b>: Garajonay y Valle Gran Rey.</li></ul></div>
 
+<p>⛴️ El ferry sale de Los Cristianos. Antes o después, mira <a href="/blog/costa-adeje-que-ver.html">qué hacer por esa zona de Tenerife</a>.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/los-organos-la-gomera.html">Los Órganos</a>.</p>
 
 <!--faq-->

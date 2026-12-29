@@ -75,6 +75,8 @@ Después, baño en [El Cotillo](/blog/el-cotillo-fuerteventura.html) o barco a l
 
 <!--faq-->
 
+<p>🏜️ La base natural es <a href="/blog/corralejo-que-ver.html">Corralejo</a>, a 15 minutos: dunas, puerto y cena.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: las guías de senderismo de Lajares y Fuerteventura. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Calder%C3%B3n_Hondo,_Fuerteventura_2023-09-09-2.jpg" target="_blank" rel="noopener">Alexey Komarov</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Calderon_Hondo.jpg" target="_blank" rel="noopener">Matzetatz</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Calder%C3%B3n_Hondo,_Fuerteventura_2023-09-09-7.jpg" target="_blank" rel="noopener">Alexey Komarov</a> (CC BY-SA 4.0).</p>

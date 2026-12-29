@@ -105,6 +105,8 @@ El **Barranco del Infierno** es una de las rutas más famosas de la isla, con pl
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva con antelación</b>: hay unas 300 plazas al día y en temporada alta se agotan días o semanas antes.</li><li><b>En verano, ve a primera hora</b>: del 1 de junio al 15 de septiembre solo se entra por la mañana y el calor aprieta.</li><li><b>Lleva agua y calzado de montaña</b>: no hay fuentes en el camino y hay tramos con piedra suelta.</li><li><b>Ojo con los niños y las mascotas</b>: no se admiten menores de 5 años ni animales.</li></ul></div>
 
+<p>🏖️ Después de la caminata, un baño: <a href="/blog/costa-adeje-que-ver.html">las playas de Costa Adeje</a> están a 10 minutos.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a>, <a href="/blog/masca-que-ver.html">Masca y su barranco</a> y <a href="/blog/acantilados-de-los-gigantes.html">los acantilados de Los Gigantes</a>.</p>
 
 <!--faq-->

@@ -78,6 +78,8 @@ Un peñón, un montón de casas blancas agarradas a él y un castillo en la punt
 
 <!--faq-->
 
+<p>🏰 A 15 minutos tienes <a href="/blog/almunecar-que-ver.html">Almuñécar</a>, con otro castillo, ruinas fenicias y La Herradura.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: web del Castillo de Salobreña (horarios, tarifas y acceso), Turismo de Salobreña, ¡Hola! (historia) y Málaga-Online. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Salobre%C3%B1a._Mole_desde_el_llano.jpg" target="_blank" rel="noopener">Enrique Íñiguez Rodríguez (Qoan)</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_Salobre%C3%B1a_01.jpg" target="_blank" rel="noopener">Gartxoak</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Salobre%C3%B1a_parte_vieja_01.jpg" target="_blank" rel="noopener">Gartxoak</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Sierra_Nevada_desde_el_castillo_de_Salobre%C3%B1a.JPG" target="_blank" rel="noopener">Gahlaiba</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:Vista_-_Playa_del_Penon_-_Salobrena_-_Granada_04.jpg" target="_blank" rel="noopener">Javier Pérez Montes</a> (CC BY-SA 4.0).</p>

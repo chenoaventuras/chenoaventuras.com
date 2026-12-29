@@ -11,7 +11,7 @@ tags:
   - Spots
   - Canarias
 wide: true
-updated: 2026-12-15
+updated: 2026-12-29
 faq:
   - q: "¿Cuánto cuesta la entrada a Timanfaya?"
     a: "Según el CACT, la entrada a las Montañas del Fuego cuesta 30 € por adulto e incluye la Ruta de los Volcanes en guagua. Los niños de 0 a 6 años no pagan. Hay que reservar día y hora online."
@@ -101,6 +101,8 @@ Y la tierra sigue caliente: a pocos metros de profundidad hay cientos de grados.
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llega temprano</b>: para evitar la cola del aparcamiento.</li><li><b>Siéntate a la izquierda del autobús</b>: suele tener las mejores vistas en el recorrido.</li><li><b>Sigue por la costa</b>: El Golfo, Los Hervideros y las Salinas de Janubio están muy cerca.</li><li><b>Reserva una ruta a pie</b>: las rutas guiadas del Parque Nacional se llenan pronto.</li></ul></div>
 
 <!--faq-->
+
+<p>🏖️ Para la tarde, playa: <a href="/blog/playa-blanca-lanzarote-que-ver.html">Playa Blanca</a> o <a href="/blog/puerto-del-carmen-que-ver.html">Puerto del Carmen</a>, las dos a menos de media hora.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

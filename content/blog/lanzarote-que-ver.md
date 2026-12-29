@@ -107,6 +107,8 @@ Es **Reserva de la Biosfera** y se recorre fácil en coche. Te dejo los 13 sitio
 </ol>
 
 
+<p>🛏️ ¿Dónde dormir? Compara <a href="/blog/puerto-del-carmen-que-ver.html">Puerto del Carmen</a>, céntrico y animado, con <a href="/blog/playa-blanca-lanzarote-que-ver.html">Playa Blanca</a>, más tranquila y junto a Papagayo.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/playa-de-papagayo.html">Playa de Papagayo</a>, <a href="/blog/los-hervideros-el-golfo.html">Los Hervideros y el Charco de los Clicos</a>.</p>
 
 <!--actividades-->

@@ -89,6 +89,8 @@ Te cuento qué ver en Salou además del parque: el **camino de ronda**, el faro,
 
 <!--faq-->
 
+<p>🎣 Para comer, el pueblo de al lado: <a href="/blog/cambrils-que-ver.html">qué ver en Cambrils</a> y a qué hora llegan las barcas.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos de Turismo de Salou (faro, fuentes y playas). Precios de actividades de sus fichas. Consultado el 29 de diciembre de 2026; puede cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Passeig_Jaume_I.jpg" target="_blank" rel="noopener">Txapisotegi</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cala_de_Penya_Tallada_(Salou)_-_1.jpg" target="_blank" rel="noopener">Ferran Llorens</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Faro_de_Salou.JPG" target="_blank" rel="noopener">Vanbasten 23</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Torre_Vella_de_Salou.jpg" target="_blank" rel="noopener">Txapisotegi</a> (CC BY-SA 4.0).</p>

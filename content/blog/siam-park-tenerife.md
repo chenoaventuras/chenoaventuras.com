@@ -75,6 +75,8 @@ Cerca tienes el [barranco del Infierno](/blog/barranco-del-infierno-tenerife.htm
 
 <p>🐋 El otro gran plan de Costa Adeje es el mar: compara los <a href="/blog/ver-ballenas-en-tenerife.html">barcos para ver ballenas en Tenerife</a>.</p>
 
+<p>🏖️ ¿Te alojas cerca? Aquí tienes <a href="/blog/costa-adeje-que-ver.html">qué ver en Costa Adeje y Los Cristianos</a>, playa por playa.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/acantilados-de-los-gigantes.html">los acantilados de Los Gigantes</a> y <a href="/blog/palmetum-santa-cruz-de-tenerife.html">el Palmetum, un jardín sobre un vertedero</a>.</p>
 
 <!--faq-->

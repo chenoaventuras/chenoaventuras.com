@@ -82,6 +82,8 @@ Para ir a Lobos necesitas un permiso gratuito. Te explico cómo organizarlo todo
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Pide el permiso de Lobos con tiempo</b>: en temporada alta se agota.</li><li><b>Coge el primer barco</b>: y tendrás la Playa de la Concha casi para ti.</li><li><b>Haz snorkel en Lobos</b>: el agua es transparente y hay muchos peces.</li><li><b>Termina en las dunas</b>: la puesta de sol en Corralejo es espectacular.</li></ul></div>
 
+<p>🍽️ ¿Y el pueblo? Aquí tienes <a href="/blog/corralejo-que-ver.html">qué ver en Corralejo</a>, con plan de tres días.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/calderon-hondo.html">la ruta al volcán Calderón Hondo</a>.</p>
 
 <!--faq-->

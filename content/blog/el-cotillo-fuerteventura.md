@@ -82,6 +82,8 @@ Al sur del pueblo, olas. Al norte, **lagunas de agua quieta y turquesa** entre r
 
 Más Fuerteventura: [qué ver en la isla](/blog/fuerteventura-que-ver.html), [Isla de Lobos y las dunas de Corralejo](/blog/isla-de-lobos-dunas-corralejo.html), [Sotavento](/blog/playa-de-sotavento-fuerteventura.html) y [Betancuria](/blog/betancuria-que-ver.html).
 
+<p>🏜️ Al otro lado del norte está <a href="/blog/corralejo-que-ver.html">Corralejo</a>, con las dunas y los barcos a Lobos.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/calderon-hondo.html">la ruta al volcán Calderón Hondo</a>.</p>
 
 <!--faq-->

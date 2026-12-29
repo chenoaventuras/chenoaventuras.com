@@ -113,6 +113,8 @@ El **norte** es verde y fresco; el **sur**, seco y soleado. Te dejo mis impresci
 
 <p>🐋 <strong>¿Te apetece ver ballenas?</strong> En el sur viven calderones todo el año. Mira <a href="/blog/ver-ballenas-en-tenerife.html">qué barco elegir en Tenerife</a>, desde 27 €.</p>
 
+<p>🏖️ ¿Duermes en el sur? Mira <a href="/blog/costa-adeje-que-ver.html">qué ver en Costa Adeje y Los Cristianos</a>.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/loro-parque-tenerife.html">Loro Parque</a>, <a href="/blog/siam-park-tenerife.html">Siam Park</a> y <a href="/blog/palmetum-santa-cruz-de-tenerife.html">el Palmetum, un jardín sobre un vertedero</a>.</p>
 
 <p>🚧 Antes de viajar, mira la <a href="/blog/sitios-cerrados-espana-2027.html">lista de sitios cerrados en España en 2027</a> y qué ver a cambio.</p>

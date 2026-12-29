@@ -20,7 +20,7 @@ actividades:
   - t: "Timanfaya, Jameos del Agua y Charco de los Clicos"
     u: "https://www.civitatis.com/es/arrecife/excursion-timanfaya-jameos-agua/"
 faqTitulo: "Dudas sobre Los Hervideros y El Golfo"
-updated: 2026-12-28
+updated: 2026-12-29
 faq:
   - q: "¿Cómo llegar a Los Hervideros?"
     a: "En coche, por la LZ-703, la carretera de la costa entre las Salinas de Janubio y El Golfo. Desde Playa Blanca son unos 25 minutos; desde Puerto del Carmen, 30, y desde Arrecife, 35-40. Hay aparcamiento gratis al lado."
@@ -85,6 +85,8 @@ Te cuento cómo llegar y qué se puede (y qué no) hacer 👇
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/playa-de-papagayo.html">Playa de Papagayo</a>, <a href="/blog/lanzarote-que-ver.html">qué ver en Lanzarote</a> y <a href="/blog/mirador-del-rio.html">Mirador del Río</a>.</p>
 
 <!--faq-->
+
+<p>🏖️ A 20 minutos tienes <a href="/blog/playa-blanca-lanzarote-que-ver.html">Playa Blanca</a>, buena parada para comer y bañarse.</p>
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/barco-telamon-lanzarote.html">Barco Telamon</a> y <a href="/blog/teguise-que-ver.html">Teguise (Lanzarote)</a>.</div>
 

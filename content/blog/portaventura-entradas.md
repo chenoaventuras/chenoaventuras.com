@@ -83,6 +83,8 @@ Cerca tienes [Tarragona](/blog/tarragona-que-ver.html) y su anfiteatro junto al 
 
 <p>🏖️ ¿Te alojas al lado? Antes o después del parque, aquí tienes <a href="/blog/salou-que-ver.html">qué ver en Salou</a>: calas, faro y camino de ronda.</p>
 
+<p>🎣 ¿Cena con pescado? <a href="/blog/cambrils-que-ver.html">Cambrils</a> está a 15 minutos.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a> y <a href="/blog/catedral-de-tarragona.html">la catedral de Tarragona</a>.</p>
 
 <!--faq-->

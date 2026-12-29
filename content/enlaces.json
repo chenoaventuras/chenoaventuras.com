@@ -91,6 +91,9 @@
     "Almonaster la Real",
     "Almonaster"
   ],
+  "almunecar-que-ver": [
+    "Almuñécar"
+  ],
   "alpujarra-granada": [
     "Alpujarra",
     "Pampaneira",
@@ -401,6 +404,9 @@
     "Cambados",
     "Santa Mariña Dozo"
   ],
+  "cambrils-que-ver": [
+    "Cambrils"
+  ],
   "caminito-del-rey": [
     "Caminito del Rey"
   ],
@@ -710,8 +716,14 @@
     "Corpus de Granada",
     "Feria del Corpus"
   ],
+  "corralejo-que-ver": [
+    "Corralejo"
+  ],
   "coruna-que-ver": [
     "A Coruña"
+  ],
+  "costa-adeje-que-ver": [
+    "Costa Adeje"
   ],
   "costa-quebrada-urros-de-liencres": [
     "Costa Quebrada"
@@ -1087,8 +1099,7 @@
   "isla-de-lobos-dunas-corralejo": [
     "Isla de Lobos",
     "isla de Lobos",
-    "Dunas de Corralejo",
-    "Corralejo"
+    "Dunas de Corralejo"
   ],
   "isla-de-los-faisanes": [
     "Isla de los Faisanes",
@@ -1860,6 +1871,9 @@
   "planes-gratis-madrid-navidad-2026": [
     "planes gratis en Madrid"
   ],
+  "playa-blanca-lanzarote-que-ver": [
+    "Playa Blanca"
+  ],
   "playa-de-barayo": [
     "Playa de Barayo"
   ],
@@ -1967,6 +1981,9 @@
   ],
   "puerto-de-mogan": [
     "Puerto de Mogán"
+  ],
+  "puerto-del-carmen-que-ver": [
+    "Puerto del Carmen"
   ],
   "punta-de-tarifa": [
     "Punta de Tarifa",
