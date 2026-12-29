@@ -115,6 +115,8 @@ Aquí tienes las **fechas del Carnaval 2027** en 45 sitios de España, con busca
 
 <p>🎭 Más fiestas de invierno: <a href="/blog/jarramplas-piornal-2027.html">el Jarramplas de Piornal</a> (19 y 20 de enero) y <a href="/blog/calcotada-valls-2027.html">la Calçotada de Valls</a> (31 de enero).</p>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/santona-que-ver.html">qué ver en Santoña</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

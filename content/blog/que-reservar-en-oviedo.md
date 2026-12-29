@@ -77,7 +77,7 @@ Oviedo es el mejor punto de partida para Asturias. Esto es lo que yo reservaría
 <li><strong>Lluvia:</strong> lleva chubasquero, que en Asturias cambia rápido el tiempo.</li>
 </ul>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a> y <a href="/blog/museo-fernando-alonso.html">el Museo Fernando Alonso</a>.</p>
 
 <!--faq-->
 

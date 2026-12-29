@@ -76,7 +76,7 @@ Santander es una buena base para Cantabria. Esto es lo que yo reservaría. Para 
 <li><strong>Temporada alta:</strong> en verano reserva con antelación.</li>
 </ul>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-magdalena-santander.html">palacio de la Magdalena</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-magdalena-santander.html">palacio de la Magdalena</a> y <a href="/blog/santona-que-ver.html">qué ver en Santoña</a>.</p>
 
 <!--faq-->
 

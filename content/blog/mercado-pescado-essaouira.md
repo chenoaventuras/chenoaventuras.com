@@ -119,6 +119,8 @@ Essaouira está a unos **190 km de Marrakech**, unas **2 h 30 min** en coche o a
 
 Más planes en Marruecos: las [Cascadas de Ouzoud](/blog/cascadas-de-ouzoud.html), el [vuelo en globo sobre Marrakech](/blog/vuelo-globo-marrakech.html) al amanecer y mi [guía de Marruecos](/destinos/marruecos.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/marrakech-que-ver.html">qué ver en Marrakech</a> y <a href="/blog/desierto-de-agafay.html">el desierto de Agafay</a>.</p>
+
 <!--faq-->
 
 ¿Comerías sardinas recién sacadas del mar en Essaouira? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más rincones de Marruecos, y échale un vistazo al resto del blog.

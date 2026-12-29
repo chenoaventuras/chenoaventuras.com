@@ -73,7 +73,7 @@ Precios, alturas y cómo ahorrarte colas 👇
 
 Cerca tienes el [barranco del Infierno](/blog/barranco-del-infierno-tenerife.html), que es de caminar, y para otro día el [Teide](/blog/teide.html) y [Loro Parque](/blog/loro-parque-tenerife.html).
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/acantilados-de-los-gigantes.html">los acantilados de Los Gigantes</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/acantilados-de-los-gigantes.html">los acantilados de Los Gigantes</a> y <a href="/blog/palmetum-santa-cruz-de-tenerife.html">el Palmetum, un jardín sobre un vertedero</a>.</p>
 
 <!--faq-->
 

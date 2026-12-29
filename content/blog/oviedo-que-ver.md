@@ -105,7 +105,7 @@ Te cuento qué ver, el prerrománico del Naranco (Patrimonio de la Humanidad), l
 
 <p>📅 En marzo, la <a href="/blog/semana-santa-oviedo-2027.html">Semana Santa de Oviedo 2027</a>, con la tradición del bollo.</p>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a> y <a href="/blog/museo-fernando-alonso.html">el Museo Fernando Alonso</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

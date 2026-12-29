@@ -96,7 +96,7 @@ Te dejo las fechas y los lugares 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Santa Cruz</h2><ul><li><b>Tarde</b>: Mercadillo de la Alameda (desde el 16 de diciembre).</li><li><b>19:00</b>: La Banda de los Copos en la plaza del Cabildo.</li><li><b>Después</b>: Luces de la plaza de España y del centro.</li><li><b>Para cenar</b>: Gastro Navidad Market junto al charco de la plaza de España.</li></ul></div>
 
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-cristobal-de-la-laguna-que-ver.html">qué ver en La Laguna</a> y <a href="/blog/anaga-tenerife.html">el bosque de Anaga</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-cristobal-de-la-laguna-que-ver.html">qué ver en La Laguna</a>, <a href="/blog/anaga-tenerife.html">el bosque de Anaga</a> y <a href="/blog/palmetum-santa-cruz-de-tenerife.html">el Palmetum, un jardín sobre un vertedero</a>.</p>
 
 <!--faq-->
 

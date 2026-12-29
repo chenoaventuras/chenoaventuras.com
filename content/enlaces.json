@@ -779,6 +779,10 @@
     "Desfiladero de La Hermida",
     "desfiladero de La Hermida"
   ],
+  "desierto-de-agafay": [
+    "desierto de Agafay",
+    "Agafay"
+  ],
   "desierto-de-las-palmas": [
     "Desierto de las Palmas"
   ],
@@ -1297,6 +1301,9 @@
     "qué ver en Marbella",
     "Puerto Banús"
   ],
+  "marrakech-que-ver": [
+    "qué ver en Marrakech"
+  ],
   "masca-que-ver": [
     "barranco de Masca",
     "Masca"
@@ -1488,6 +1495,10 @@
     "Museo del Jurásico de Asturias",
     "Museo del Jurásico",
     "MUJA"
+  ],
+  "museo-fernando-alonso": [
+    "Museo Fernando Alonso",
+    "Museo de Fernando Alonso"
   ],
   "museo-helga-de-alvear-caceres": [
     "Museo Helga de Alvear",
@@ -1693,6 +1704,9 @@
   ],
   "palma-de-mallorca-que-ver": [
     "Palma de Mallorca"
+  ],
+  "palmetum-santa-cruz-de-tenerife": [
+    "Palmetum"
   ],
   "palomares-bombas": [
     "Palomares"
@@ -2181,6 +2195,9 @@
   ],
   "santo-domingo-de-la-calzada-que-ver": [
     "Santo Domingo de la Calzada"
+  ],
+  "santona-que-ver": [
+    "Santoña"
   ],
   "segura-de-la-sierra": [
     "Segura de la Sierra"

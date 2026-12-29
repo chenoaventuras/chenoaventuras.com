@@ -119,6 +119,8 @@ No se recomienda a **embarazadas**, personas con **problemas graves de espalda**
 - Mi guía para organizar el viaje: **[Marruecos](/destinos/marruecos.html)**.
 - Y si te ha gustado volar, en España tienes el [vuelo en globo sobre Segovia](/blog/vuelo-en-globo-segovia.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/marrakech-que-ver.html">qué ver en Marrakech</a> y <a href="/blog/desierto-de-agafay.html">el desierto de Agafay</a>.</p>
+
 <!--faq-->
 
 ¿Volarías en globo sobre Marrakech? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más aventuras, y échale un vistazo al resto del blog.

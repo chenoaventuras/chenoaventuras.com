@@ -76,6 +76,8 @@ Precio, la Cámara Santa y cómo subir a la torre 👇
 
 Completa el día con [Santa María del Naranco](/blog/santa-maria-del-naranco.html) y [qué ver en Oviedo](/blog/oviedo-que-ver.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-fernando-alonso.html">el Museo Fernando Alonso</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

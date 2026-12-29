@@ -66,6 +66,8 @@ Las Cascadas de Ouzoud se encuentran a poco más de 2 horas en coche desde Marra
 
 Más planes en Marruecos: el [vuelo en globo sobre Marrakech](/blog/vuelo-globo-marrakech.html) al amanecer y el [mercado de pescado de Essaouira](/blog/mercado-pescado-essaouira.html).
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/marrakech-que-ver.html">qué ver en Marrakech</a> y <a href="/blog/desierto-de-agafay.html">el desierto de Agafay</a>.</p>
+
 <!--faq-->
 
 

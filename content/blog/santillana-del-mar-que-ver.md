@@ -96,7 +96,7 @@ Casonas con escudos, balcones de madera llenos de flores, una colegiata románic
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve temprano o a última hora</b>: a media mañana llegan las excursiones y las calles se llenan.</li><li><b>Combínalo con Comillas</b>: está a 20 minutos y juntos hacen un día redondo.</li><li><b>Aprovecha la entrada gratis a Altamira</b>: los sábados por la tarde y los domingos no se paga.</li><li><b>Lleva calzado cómodo</b>: el empedrado es precioso pero irregular.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-magdalena-santander.html">palacio de la Magdalena</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/palacio-de-la-magdalena-santander.html">palacio de la Magdalena</a> y <a href="/blog/santona-que-ver.html">qué ver en Santoña</a>.</p>
 
 <!--faq-->
 

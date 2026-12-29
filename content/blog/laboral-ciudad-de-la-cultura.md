@@ -102,6 +102,8 @@ Te cuento qué ver, cómo visitarla y cuánto cuesta aproximadamente 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Laboral en medio día</h2><ul><li><b>Mañana</b>: Visita guiada y subida a la torre.</li><li><b>Mediodía</b>: Comida en Gijón.</li><li><b>Tarde</b>: Paseo por el centro y Cimadevilla.</li><li><b>Consejo</b>: Reserva con antelación en temporada alta.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/museo-fernando-alonso.html">el Museo Fernando Alonso</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

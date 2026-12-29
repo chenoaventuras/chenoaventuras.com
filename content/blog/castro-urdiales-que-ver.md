@@ -91,6 +91,8 @@ Está pegado al País Vasco, a 30 km de Bilbao, y es perfecto para una escapada 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Atardecer en el puerto</b>: la luz sobre la iglesia y el castillo es la mejor del día.</li><li><b>Sube a la Atalaya</b>: por detrás de la iglesia, para ver el puerto desde arriba.</li><li><b>Ven el primer viernes de julio</b>: para ver el Coso Blanco, con carrozas de flores y fuegos.</li><li><b>Combínalo</b>: con Laredo y Santoña, a unos 25 minutos.</li></ul></div>
 
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/santona-que-ver.html">qué ver en Santoña</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

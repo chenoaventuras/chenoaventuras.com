@@ -97,7 +97,7 @@ Te cuento su historia, cómo visitarlo y cómo llegar 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>El Naranco en una mañana</h2><ul><li><b>Antes</b>: Consulta horarios y cierres: pueden cambiar.</li><li><b>Cuándo</b>: Por la mañana hay menos gente.</li><li><b>Combínalo</b>: con la catedral y el casco antiguo de Oviedo.</li><li><b>Cámara</b>: Mira los detalles de las columnas y los arcos.</li></ul></div>
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a>.</p>
+<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/catedral-de-oviedo.html">catedral de Oviedo</a> y <a href="/blog/museo-fernando-alonso.html">el Museo Fernando Alonso</a>.</p>
 
 <!--faq-->
 
