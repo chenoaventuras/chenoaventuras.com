@@ -105,5 +105,5 @@
     if (!prueba && visto()) return;
     abrir();
   }
-  setTimeout(intentar, prueba ? 500 : 10000);
+  setTimeout(intentar, prueba ? 500 : 5000);
 })();
