@@ -1656,3 +1656,16 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
   body.querySelectorAll("figure img").forEach(function (i) { i.style.cursor = "zoom-in"; });
 })();
+
+/* ---------- Recap 2026: pop-up temporal con el reel del año ----------
+   Solo hasta el 2 de enero de 2027 incluido (hora de España). Después no
+   carga nada; se puede borrar este bloque y assets/js/recap.js. */
+(function () {
+  if (Date.now() >= Date.parse("2027-01-03T00:00:00+01:00")) return;
+  if ((document.documentElement.lang || "es").indexOf("es") !== 0) return;
+  if (/minijuego|politica-|contacto|\/admin/.test(location.pathname)) return;
+  var s = document.createElement("script");
+  s.src = "/assets/js/recap.js";
+  s.async = true;
+  document.body.appendChild(s);
+})();
