@@ -13,6 +13,14 @@
   function marcar() { try { localStorage.setItem(CLAVE, "1"); } catch (e) {} }
   if (!prueba && visto()) return;
 
+  // Contador: se apunta como una «página» en las estadísticas de Vercel (sin cookies).
+  // En el panel: /popup-recap/aparece, /popup-recap/ver y /popup-recap/seguir.
+  function contar(que) {
+    if (prueba) return;
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    window.va("pageview", { path: "/popup-recap/" + que });
+  }
+
   // En los artículos sale como tarjeta en la esquina: no tapa lo que se está leyendo
   // (Google penaliza los avisos que cubren el contenido al llegar desde el buscador).
   var esquina = /^\/(blog|destinos)\/./.test(ruta);
@@ -59,6 +67,7 @@
       "</div>";
     document.body.appendChild(el);
     marcar();
+    contar("aparece");
     // La tarjeta de la esquina se apoya encima del aviso de cookies mientras esté abierto.
     var barra = esquina && document.querySelector(".cookiebar");
     if (barra) {
@@ -90,7 +99,9 @@
     document.addEventListener("keydown", tecla);
     x.addEventListener("click", cerrar);
     el.addEventListener("click", function (ev) {
-      if (ev.target === el || ev.target.closest("a")) cerrar();
+      var a = ev.target.closest("a");
+      if (a) contar(a.classList.contains("btn") ? "seguir" : "ver");
+      if (a || ev.target === el) cerrar();
     });
   }
 
