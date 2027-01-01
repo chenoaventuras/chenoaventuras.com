@@ -31,7 +31,7 @@ faq:
   - q: "¿Cuándo es San Antón en 2027?"
     a: "El 17 de enero, que cae en domingo. La noche antes, la del sábado 16, se encienden las hogueras."
   - q: "¿Cuál es la mejor fiesta de enero para ir con niños?"
-    a: "La Cabalgata de Reyes, claro. Y también la Vijanera infantil de Silió, el sábado 2 a las 12:00, y la Tamborrada infantil de San Sebastián, el día 20."
+    a: "La Cabalgata de Reyes, claro. Y también la Vijanera infantil de Silió, el sábado 2 a las 12:00, y las tamborradas infantiles de San Sebastián, el 19 por la tarde y el 20 a las 12:00."
   - q: "¿Son gratis?"
     a: "Casi todas son en la calle y gratis. FITUR sí tiene entrada, y en la Calçotada de Valls se paga la degustación."
 ---

@@ -94,6 +94,8 @@ Te cuento qué ver y qué ruta hacer 👇
 
 <p>⛵ <strong>De camino a Donostia:</strong> <a href="/blog/pasaia-que-ver.html">Pasaia</a>.</p>
 
+<p>🥁 En enero, no te pierdas la <a href="/blog/tamborrada-san-sebastian-2027.html">Tamborrada de San Sebastián</a>, a media hora.</p>
+
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/peine-del-viento-san-sebastian.html">Peine del Viento</a> y <a href="/blog/aquarium-de-san-sebastian.html">Aquarium de San Sebastián</a>.</p>
 
 <p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
