@@ -1,9 +1,9 @@
 ---
 title: 'Carnaval del Toro 2027 en Ciudad Rodrigo: fechas, encierros y cómo vivirlo'
-seoTitle: 'Carnaval del Toro 2027 (Ciudad Rodrigo): fechas y guía'
-seoDescription: 'Carnaval del Toro 2027 en Ciudad Rodrigo: del 5 al 9 de febrero. Qué es, la plaza de madera en la Plaza Mayor, encierros, capeas y consejos.'
+seoTitle: 'Carnaval del Toro 2027: programa día a día'
+seoDescription: 'Carnaval del Toro 2027 en Ciudad Rodrigo, del 5 al 9 de febrero: qué hay cada día, encierro a caballo del domingo, Toro del Antruejo y consejos.'
 date: 2026-12-07T18:30:00.000Z
-updated: 2026-12-28
+updated: 2027-01-01
 lugar: 'Carnaval del Toro de Ciudad Rodrigo'
 provincia: 'Salamanca'
 lat: 40.5998
@@ -42,6 +42,8 @@ actividades:
     u: "https://www.civitatis.com/es/salamanca/visita-guiada-universidad-salamanca/"
 faqTitulo: "Dudas sobre el Carnaval del Toro"
 faq:
+  - q: "¿Quién da el pregón del Carnaval del Toro 2027?"
+    a: "El periodista José Ribagorda, el viernes 5 de febrero."
   - q: "¿Cuándo es el Carnaval del Toro 2027?"
     a: "Del viernes 5 al martes 9 de febrero de 2027. Son las fechas que fijó el Ayuntamiento de Ciudad Rodrigo en las bases del concurso del cartel. El programa con horarios de encierros y capeas se publica unas semanas antes."
   - q: "¿Qué es el Carnaval del Toro?"
@@ -77,8 +79,9 @@ En **2027** se celebra del **5 al 9 de febrero**. Te cuento qué es, qué vas a 
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Programa</span><h2>Carnaval del Toro 2027: qué hay cada día</h2></div>
-<p>Las fechas son oficiales, pero el programa por horas <strong>aún no se ha publicado</strong> (28 de diciembre). Los actos «previstos» siguen el orden de otros años. Como pista, en 2026 el programa salió en enero.</p>
-<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>2027</th><th>Qué hay</th><th>Estado</th></tr></thead><tbody><tr><td><strong>Vie 5 feb</strong></td><td><strong>El Campanazo</strong>: abre la fiesta. Encierro de mansos y pregón</td><td>Previsto</td></tr><tr><td><strong>Sáb 6 feb</strong></td><td><strong>Toro del Antruejo</strong>, a las 11:00. Encierro y festejos en la plaza</td><td>Confirmado el Antruejo</td></tr><tr><td><strong>Dom 7 feb</strong></td><td><strong>Encierro a caballo</strong> desde el campo</td><td>Previsto</td></tr><tr><td><strong>Lun 8 feb</strong></td><td>Encierros y <strong>desfile de carrozas</strong></td><td>Previsto</td></tr><tr><td><strong>Mar 9 feb</strong></td><td><strong>Toro del Aguardiente</strong> por la mañana y quema del Toro de Cenizos por la noche</td><td>Previsto</td></tr></tbody></table></div>
+<p>Las fechas son oficiales. Los festejos son el <strong>avance</strong> que dieron el Ayuntamiento y la prensa taurina hasta el 1 de enero. <strong>Las horas aún no están</strong>: en 2026 el programa salió en enero.</p>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>En la calle</th><th>En la plaza</th></tr></thead><tbody><tr><td><strong>Vie 5</strong></td><td><strong>El Campanazo</strong>, encierro de mansos y pregón del periodista José Ribagorda</td><td>Capea nocturna</td></tr><tr><td><strong>Sáb 6</strong></td><td><strong>Toro del Antruejo</strong> a las 11:00 y encierro</td><td>Festival taurino</td></tr><tr><td><strong>Dom 7</strong></td><td><strong>Encierro a caballo</strong> desde el campo</td><td>Novillada del Bolsín Taurino</td></tr><tr><td><strong>Lun 8</strong></td><td>Encierro y <strong>desfile de carrozas</strong></td><td>Novillada con picadores</td></tr><tr><td><strong>Mar 9</strong></td><td><strong>Toro del Aguardiente</strong>, encierro y quema del Toro de Cenizos</td><td>Festival taurino y capea nocturna</td></tr></tbody></table></div>
+<p>Para los festivales suenan José María Manzanares, Miguel Ángel Perera y Manuel Diosleguarde el sábado, y Diego Urdiales, Juan Ortega y Pablo Aguado el martes. Falta la presentación oficial. Los toros se presentan el <strong>8 de enero</strong> en el Teatro Nuevo Fernando Arrabal.</p>
 <p>¿Solo un día? El <strong>domingo del encierro a caballo</strong> es el más multitudinario. Si prefieres disfraces, ve el <strong>lunes de carrozas</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Lo último</span><h2>Lo que ya se sabe de 2027</h2></div>
@@ -88,6 +91,10 @@ En **2027** se celebra del **5 al 9 de febrero**. Te cuento qué es, qué vas a 
 <div class="guide__tip"><h3>🎟️ Qué se paga</h3><p>Encierros y ambiente en la calle son gratis. Los asientos de los <strong>tablaos</strong> de la Plaza Mayor son de pago y conviene reservarlos con semanas.</p></div>
 <div class="guide__tip"><h3>🎄 Un año redondo</h3><p>Ciudad Rodrigo ganó en diciembre el concurso de <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ferrero Rocher 2026</a>, así que este Carnaval puede haber más gente que nunca: reserva ya.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Diccionario</span><h2>Las palabras que vas a oír</h2></div>
+<ul class="checklist"><li><strong>Campanazo:</strong> el acto que abre el Carnaval el viernes. Se hace desde 2009.</li><li><strong>Antruejo:</strong> una palabra antigua para decir «carnaval».</li><li><strong>Toro del Aguardiente:</strong> el del martes por la mañana. Antes de soltarlo se reparten aguardiente y perronillas, unas pastas de la zona.</li><li><strong>Tablaos:</strong> las gradas de madera de la Plaza Mayor, montadas a mano.</li><li><strong>Talanqueras:</strong> las vallas de madera que cierran las calles del encierro. Tú, detrás.</li><li><strong>Farinato:</strong> el embutido de la ciudad, de pan, grasa y pimentón. A la gente de aquí la llaman farinatos.</li></ul>
+<p>¿Llegas un día antes o te quedas uno más? Aprovecha para ver la ciudad sin toros: la muralla, la catedral y los palacios, con el <a href="https://www.civitatis.com/es/ciudad-rodrigo/free-tour-ciudad-rodrigo/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Ciudad Rodrigo</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Ciudad Rodrigo</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> está a 1 hora de Salamanca por la autovía A-62 y a unas 3 horas de Madrid. En carnaval el centro se cierra: aparca fuera del casco histórico y entra andando.</p><p><strong>En autobús:</strong> hay líneas regulares desde Salamanca, que refuerzan servicios en los días grandes.</p></div>
@@ -104,4 +111,4 @@ En **2027** se celebra del **5 al 9 de febrero**. Te cuento qué es, qué vas a 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas y cartel según el Ayuntamiento de Ciudad Rodrigo (bases del XLV Concurso de Carteles) y prensa local (Tribuna de Salamanca, SALAMANCArtv AL DÍA), Salamancahoy, La Guía Go! y fiestasen.com (orden habitual de los actos), consultados el 28 de diciembre de 2026. Declaración de Interés Turístico Nacional según Turismo de Castilla y León. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Carnaval_del_Toro_2014_-_Ciudad_Rodrigo_(12961854294)_(1)_(cropped).jpg" target="_blank" rel="noopener">rober____</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_del_Toro_2014_-_Ciudad_Rodrigo_(12961516305)_(2).jpg" target="_blank" rel="noopener">rober____</a> (CC BY 2.0) y <a href="https://commons.wikimedia.org/wiki/File:Encierros_en_Ciudad_Rodrigo_(2353818567).jpg" target="_blank" rel="noopener">Gonzalo Malpartida</a> (CC BY-SA 2.0).</p>
+<p class="guide__note">Fechas y cartel según el Ayuntamiento de Ciudad Rodrigo (bases del XLV Concurso de Carteles) y prensa local (Tribuna de Salamanca, SALAMANCArtv AL DÍA), Salamancahoy, La Guía Go! y fiestasen.com (orden habitual de los actos), consultados entre el 28 de diciembre de 2026 y el 1 de enero de 2027. Declaración de Interés Turístico Nacional según Turismo de Castilla y León. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Carnaval_del_Toro_2014_-_Ciudad_Rodrigo_(12961854294)_(1)_(cropped).jpg" target="_blank" rel="noopener">rober____</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_del_Toro_2014_-_Ciudad_Rodrigo_(12961516305)_(2).jpg" target="_blank" rel="noopener">rober____</a> (CC BY 2.0) y <a href="https://commons.wikimedia.org/wiki/File:Encierros_en_Ciudad_Rodrigo_(2353818567).jpg" target="_blank" rel="noopener">Gonzalo Malpartida</a> (CC BY-SA 2.0).</p>
