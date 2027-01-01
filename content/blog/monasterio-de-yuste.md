@@ -15,6 +15,8 @@ tags:
 wide: true
 faqTitulo: "Dudas sobre el Monasterio de Yuste"
 faq:
+  - q: "¿Cuánto pagan los niños en el Monasterio de Yuste?"
+    a: "Nada: desde el 1 de enero de 2027 los menores de 18 años entran gratis, según la norma publicada en el BOE. Lleva su DNI o el libro de familia a la taquilla."
   - q: "¿Quién vivió en el Monasterio de Yuste?"
     a: "El emperador Carlos V, que se retiró aquí en 1557 y murió en 1558."
   - q: "¿Dónde está enterrado Carlos V?"
@@ -28,7 +30,7 @@ faq:
   - q: "¿Qué horario tiene el Monasterio de Yuste?"
     a: "De martes a domingo, de 10:00 a 18:00 de octubre a marzo y de 10:00 a 19:00 de abril a septiembre. El último acceso es una hora antes y los lunes cierra."
   - q: "¿Cuándo es gratis el Monasterio de Yuste?"
-    a: "Los miércoles y domingos por la tarde: de 15:00 a 18:00 de octubre a marzo y de 15:00 a 19:00 de abril a septiembre, según las condiciones de Patrimonio Nacional."
+    a: "Los miércoles y domingos por la tarde: de 15:00 a 18:00 de octubre a marzo y de 16:00 a 19:00 de abril a septiembre, según las condiciones de Patrimonio Nacional."
   - q: "¿Qué es el cementerio alemán de Cuacos?"
     a: "Un cementerio militar con soldados y aviadores alemanes de las dos guerras mundiales."
   - q: "¿Cuánto dura la visita al Monasterio de Yuste?"
@@ -72,7 +74,7 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Junto a <strong>Cuacos de Yuste</strong>, en la comarca de La Vera, a 45 minutos de Plasencia.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita dura alrededor de <strong>una hora</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>General 2027</span><b>9 €</b></li><li><span>Reducida 2027</span><b>5 €</b></li><li><span>Miércoles y domingos desde las 15:00</span><b>Gratis*</b></li></ul><p>*Consulta quién puede entrar gratis en la web de Patrimonio Nacional.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>General 2027</span><b>9 €</b></li><li><span>Reducida 2027</span><b>5 €</b></li><li><span>Menores de 18 años</span><b>Gratis</b></li><li><span>Miércoles y domingos por la tarde</span><b>Gratis*</b></li></ul><p>*Consulta quién puede entrar gratis en la web de Patrimonio Nacional.</p></div>
 <div class="guide__tip"><h3>🕙 Horario</h3><p>De <strong>martes a domingo</strong>: 10:00-18:00 de octubre a marzo y 10:00-19:00 de abril a septiembre. Último acceso, una hora antes. <strong>Cierra los lunes</strong>.</p></div>
 <div class="guide__tip"><h3>🚧 Ojo</h3><p>El <strong>dormitorio de Carlos V</strong> está cerrado por trabajos de mejora, según Patrimonio Nacional (diciembre de 2026).</p></div>
 </div>

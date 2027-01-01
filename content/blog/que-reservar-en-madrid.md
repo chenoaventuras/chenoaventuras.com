@@ -38,7 +38,7 @@ Madrid tiene mucho que ver y no todo hace falta reservarlo. Esto es lo que yo co
 <div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Madrid</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Museo del Prado:</strong> general 15 € y reducida 7,50 €; al comprar eliges pase horario. Abre de lunes a sábado de 10:00 a 20:00 y domingos y festivos de 10:00 a 19:00</li>
-<li><strong>Palacio Real:</strong> 21 € en 2027 (reducida 10 €); de octubre a marzo es gratis de lunes a jueves de 16:00 a 18:00, con último acceso a las 17:00. En invierno abre de lunes a sábado de 10:00 a 18:00</li>
+<li><strong>Palacio Real:</strong> 21 € en 2027 (reducida 10 €; menores de 18 años, gratis); de octubre a marzo es gratis de lunes a jueves de 16:00 a 18:00, con último acceso a las 17:00. En invierno abre de lunes a sábado de 10:00 a 18:00</li>
 <li><strong>Reina Sofía:</strong> 12 € la general; gratis de lunes a sábado de 19:00 a 21:00 (los martes cierra) y los domingos de 12:30 a 14:30 reservando entrada</li>
 <li><strong>El Escorial:</strong> 15 € en 2027 (reducida 8 €); de octubre a marzo abre de martes a domingo de 10:00 a 18:00 y cierra los lunes. Es gratis miércoles y domingos de 15:00 a 18:00 con documento de la UE</li>
 <li><strong>Toledo desde Madrid:</strong> unos 30-35 minutos en tren Avant desde Atocha; con autobús o coche, en torno a una hora</li>

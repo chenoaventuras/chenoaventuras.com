@@ -40,7 +40,7 @@ La mayoría para en **Burgos** dos horas, ve la catedral y sigue hacia el norte.
 
 Qué ver, con precios y horarios, en uno o dos días 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>un día</strong>: <strong>catedral</strong> (11 €), Arco de Santa María, paseo del Espolón, <strong>Museo de la Evolución Humana</strong> (6 €) y atardecer en el <strong>mirador del Castillo</strong> (gratis). En <strong>dos</strong>, añade el <strong>monasterio de Las Huelgas</strong> (9 €), la <strong>Cartuja de Miraflores</strong> (5 €) o los <strong>yacimientos de Atapuerca</strong> (8 €).</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>un día</strong>: <strong>catedral</strong> (11 €), Arco de Santa María, paseo del Espolón, <strong>Museo de la Evolución Humana</strong> (6 €) y atardecer en el <strong>mirador del Castillo</strong> (gratis). En <strong>dos</strong>, añade el <strong>monasterio de Las Huelgas</strong> (9 €; menores de 18, gratis), la <strong>Cartuja de Miraflores</strong> (5 €) o los <strong>yacimientos de Atapuerca</strong> (8 €).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral gótica</span></div><div><b>⚔️</b><span>La ciudad del Cid</span></div><div><b>🦴</b><span>Atapuerca y Miguelón</span></div><div><b>👑</b><span>Monasterio de reyes</span></div><div><b>🍽️</b><span>Morcilla y lechazo</span></div></div>

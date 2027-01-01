@@ -1,8 +1,9 @@
 ---
 title: 'Palacio Real de Madrid: precio, horario, cuándo es gratis y qué ver'
 seoTitle: 'Palacio Real de Madrid gratis: cuándo es, precio y horario'
-seoDescription: 'Palacio Real de Madrid: entrada 21 € en 2027, gratis de lunes a jueves por la tarde, horario de invierno y verano, qué ver y cómo llegar.'
+seoDescription: 'Palacio Real de Madrid: 21 € en 2027, gratis para menores de 18 años y de lunes a jueves por la tarde. Horario de invierno y verano y cómo llegar.'
 date: 2026-11-23T09:30:00.000Z
+updated: 2027-01-01
 lugar: 'Palacio Real de Madrid'
 lat: 40.4179
 lng: -3.7143
@@ -24,20 +25,21 @@ actividades:
   - t: "Palacio Real + Catedral de la Almudena"
     u: "https://www.civitatis.com/es/madrid/palacio-real-catedral-almudena/"
 faqTitulo: "Dudas sobre el Palacio Real de Madrid"
-updated: 2027-01-01
 faq:
+  - q: "¿Cuánto pagan los niños en el Palacio Real?"
+    a: "Nada: desde el 1 de enero de 2027 los menores de 18 años entran gratis, según la norma publicada en el BOE. Lleva su DNI o el libro de familia a la taquilla. La Real Cocina y la Real Botica quedan fuera."
   - q: "¿Qué días cierra el Palacio Real en Navidad?"
     a: "El Belén del Príncipe, dentro del recorrido, abre del 4 de diciembre al 10 de enero; cierra el 25 de diciembre, el 1 y el 7 de enero, y el 24 y el 31 de diciembre abre solo de 10:00 a 15:00 (último acceso a las 14:00). Puede haber más cierres por actos oficiales."
   - q: "¿Cuánto cuesta entrar al Palacio Real de Madrid?"
     a: "En 2027, 21 € la tarifa básica y 10 € la reducida. La combinada con la Galería de las Colecciones Reales cuesta 27 € (14 € reducida) y la combinada con la Cocina Real, 24 € (12 €)."
-  - q: "¿Cuándo sube el precio del Palacio Real?"
-    a: "El 1 de enero de 2027: la entrada básica pasa de 18 a 21 €. Patrimonio Nacional avisa de que las entradas compradas antes mantienen el precio del momento de la compra, aunque la visita sea después."
+  - q: "¿Ha subido el precio del Palacio Real?"
+    a: "Subió el 1 de enero de 2027: la entrada básica pasó de 18 a 21 €. Patrimonio Nacional avisa de que las entradas compradas antes mantienen el precio del momento de la compra, aunque la visita sea después."
   - q: "¿Cuándo es gratis el Palacio Real?"
     a: "De octubre a marzo, de lunes a jueves de 16:00 a 18:00 (último acceso 17:00); de abril a septiembre, de lunes a jueves de 17:00 a 19:00. La Real Cocina no se visita en el horario gratuito."
   - q: "¿Quién entra gratis siempre en el Palacio Real?"
-    a: "Los menores de 5 años, las familias numerosas, las personas en paro, los docentes en activo y las personas con una discapacidad del 33 % o más, enseñando el documento oficial en taquilla."
+    a: "Los menores de 18 años (desde 2027; antes, solo los menores de 5), las familias numerosas, las personas en paro, los docentes en activo y las personas con una discapacidad del 33 % o más, enseñando el documento oficial en taquilla."
   - q: "¿Quién paga entrada reducida en el Palacio Real?"
-    a: "De 5 a 16 años, mayores de 65, estudiantes hasta los 25 años y titulares de carné joven."
+    a: "Mayores de 65 años, estudiantes hasta los 25 y titulares de carné joven. Los menores de 18 ya no pagan desde el 1 de enero de 2027."
   - q: "¿Qué horario tiene el Palacio Real de Madrid?"
     a: "De lunes a sábado, de 10:00 a 18:00 de octubre a marzo y de 10:00 a 19:00 de abril a septiembre. Los domingos, de 10:00 a 16:00. El último acceso es una hora antes del cierre. Puede cerrar por actos oficiales."
   - q: "¿Vive el Rey en el Palacio Real?"
@@ -55,7 +57,9 @@ Más de **135.000 metros cuadrados**, salones de seda y oro, una armería con ar
 
 Te cuento cuánto cuesta, cuándo es gratis, el horario y qué no te puedes perder 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>21 €</strong> en 2027 (reducida 10 €) y es <strong>gratis de lunes a jueves de 16:00 a 18:00</strong> de octubre a marzo (último acceso a las 17:00; la Real Cocina no entra). Horario de invierno: de lunes a sábado de 10:00 a 18:00 y domingos de 10:00 a 16:00. 🎄 Hasta el 10 de enero se puede ver el <strong>Belén del Príncipe</strong> (más en <a href="/blog/belenes-de-madrid-2026.html">belenes de Madrid 2026</a>).</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>21 €</strong> en 2027 (reducida 10 €). Es <strong>gratis para menores de 18 años</strong> y, para el resto, <strong>de lunes a jueves de 16:00 a 18:00</strong> de octubre a marzo (último acceso a las 17:00; la Real Cocina no entra). Horario de invierno: de lunes a sábado de 10:00 a 18:00 y domingos de 10:00 a 16:00. 🎄 Hasta el 10 de enero se puede ver el <strong>Belén del Príncipe</strong> (más en <a href="/blog/belenes-de-madrid-2026.html">belenes de Madrid 2026</a>).</div>
+
+<div class="article__callout">👨‍👩‍👧 <strong>Novedad de 2027: los menores de 18 años entran gratis</strong> en el Palacio Real (menos en la Cocina y la Botica), todos los días. Hasta ahora solo lo hacían los menores de 5. Lo dice la norma publicada en el <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27099" target="_blank" rel="noopener">BOE</a>, en vigor desde el 1 de enero. La web oficial aún mostraba la condición antigua ese día: lleva el <strong>DNI o el libro de familia</strong> y sácala en taquilla.</div>
 
 <div class="article__callout">💶 <strong>Precio nuevo en 2027:</strong> desde el 1 de enero la entrada cuesta <strong>21 €</strong> (reducida, 10 €). En 2026 eran 18 €. Mira <a href="/blog/precios-patrimonio-nacional-2027.html">todos los precios de 2027</a>.</div>
 
@@ -71,8 +75,8 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué no te puedes perd
 </div>
 
 <div class="guide__head"><span class="eyebrow">Quién paga menos</span><h2>Entrada reducida y gratis: ¿te toca?</h2></div>
-<div class="guide__tips guide__tips--2"><div class="guide__tip"><h3>🎫 Pagan reducida</h3><p>De <strong>5 a 16 años</strong>, mayores de <strong>65</strong>, estudiantes hasta los <strong>25</strong> y quienes tengan <strong>carné joven</strong>.</p></div><div class="guide__tip"><h3>🆓 Entran gratis todo el año</h3><p>Menores de <strong>5 años</strong>, <strong>familias numerosas</strong>, personas en <strong>paro</strong>, docentes en activo y personas con <strong>discapacidad del 33 %</strong> o más (y su acompañante, si lo necesitan).</p></div></div>
-<p>En todos los casos hay que enseñar el <strong>documento oficial en taquilla</strong>. Además, la entrada es gratis para todo el mundo el <strong>12 de octubre</strong> y el <strong>18 de mayo</strong>, si no cae en día de cierre. La Real Cocina no entra en la gratuidad. Condiciones oficiales: <a href="https://www.patrimonionacional.es/tarifa-reducida" target="_blank" rel="noopener">reducida</a> y <a href="https://www.patrimonionacional.es/tarifa-gratuita" target="_blank" rel="noopener">gratuita</a>.</p>
+<div class="guide__tips guide__tips--2"><div class="guide__tip"><h3>🎫 Pagan reducida</h3><p>Mayores de <strong>65</strong>, estudiantes hasta los <strong>25</strong> y quienes tengan <strong>carné joven</strong>.</p></div><div class="guide__tip"><h3>🆓 Entran gratis todo el año</h3><p><strong>Menores de 18 años</strong> (nuevo en 2027), <strong>familias numerosas</strong>, personas en <strong>paro</strong>, docentes en activo y personas con <strong>discapacidad del 33 %</strong> o más (y su acompañante, si lo necesitan).</p></div></div>
+<p>En todos los casos hay que enseñar el <strong>documento oficial en taquilla</strong>. Además, la entrada es gratis para todo el mundo el <strong>18 de abril</strong> (domingo en 2027) y el <strong>12 de octubre</strong>, si ese día abre y no hay actos oficiales. La Real Cocina y la Real Botica no entran en la gratuidad. Condiciones oficiales: <a href="https://www.patrimonionacional.es/tarifa-reducida" target="_blank" rel="noopener">reducida</a> y <a href="https://www.patrimonionacional.es/tarifa-gratuita" target="_blank" rel="noopener">gratuita</a>.</p>
 <p>Las tardes gratis de lunes a jueves son para <strong>ciudadanos de la UE e Iberoamérica y residentes</strong>. Lleva el DNI, el pasaporte o el permiso de residencia.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en el Palacio Real de Madrid</h2></div>

@@ -1,8 +1,9 @@
 ---
 title: 'Monasterio de El Escorial: precio, horario, cuándo es gratis y qué ver'
 seoTitle: 'Monasterio de El Escorial: tarifas, horario y cuándo es gratis'
-seoDescription: 'El Escorial: entrada 15 € en 2027 (reducida 8 €), gratis las tardes de miércoles y domingo, horario de martes a domingo y cómo llegar.'
+seoDescription: 'El Escorial: 15 € en 2027 (reducida 8 €), gratis para menores de 18 años y las tardes de miércoles y domingo. Horario y cómo llegar.'
 date: 2026-11-22T23:30:00.000Z
+updated: 2027-01-01
 lugar: 'Monasterio de El Escorial'
 lat: 40.5890
 lng: -4.1477
@@ -26,20 +27,21 @@ actividades:
   - t: "Free tour teatralizado de Ana de Austria por El Escorial"
     u: "https://www.civitatis.com/es/el-escorial/free-tour-teatralizado-ana-austria/"
 faqTitulo: "Dudas sobre el Monasterio de El Escorial"
-updated: 2027-01-01
 faq:
+  - q: "¿Cuánto pagan los niños en El Escorial?"
+    a: "Nada: desde el 1 de enero de 2027 los menores de 18 años entran gratis, según la norma publicada en el BOE. Lleva su DNI o el libro de familia a la taquilla. Las Casitas del Príncipe y del Infante quedan fuera."
   - q: "¿Cuánto cuesta entrar al Monasterio de El Escorial?"
     a: "En 2027, 15 € la tarifa básica y 8 € la reducida, con los Museos de Arquitectura y Pintura incluidos. La guía son 8 € más y la audioguía, 5 €."
   - q: "¿Cuándo es gratis el Monasterio de El Escorial?"
     a: "De octubre a marzo, los miércoles y domingos de 15:00 a 18:00, según Patrimonio Nacional, para ciudadanos de la UE, de países iberoamericanos y residentes que enseñen un documento válido; estas entradas solo se sacan en taquilla. La visita solo a los Museos de Pintura y Arquitectura, que era gratuita hasta 2026, cuesta ahora 8 € (4 € la reducida)."
   - q: "¿Quién entra gratis siempre en El Escorial?"
-    a: "Los menores de 5 años, las familias numerosas, las personas en paro, los docentes en activo y las personas con una discapacidad del 33 % o más. Hay que enseñar el documento en taquilla. No vale para las Casitas del Príncipe y del Infante."
+    a: "Los menores de 18 años (desde 2027; antes, solo los menores de 5), las familias numerosas, las personas en paro, los docentes en activo y las personas con una discapacidad del 33 % o más. Hay que enseñar el documento en taquilla. No vale para las Casitas del Príncipe y del Infante."
   - q: "¿Quién paga entrada reducida en El Escorial?"
-    a: "De 5 a 16 años, mayores de 65, estudiantes hasta los 25 años y titulares de carné joven. En 2027 cuesta 8 €."
+    a: "Mayores de 65 años, estudiantes hasta los 25 y titulares de carné joven. Los menores de 18 ya no pagan desde el 1 de enero de 2027. En 2027 cuesta 8 €."
   - q: "¿Cuánto se tarda en ver El Escorial?"
     a: "Entre dos y tres horas. En las tardes gratis el último acceso de invierno es a las 16:45, así que entra a las 15:00 si quieres verlo entero."
-  - q: "¿Cuándo sube el precio de El Escorial?"
-    a: "El 1 de enero de 2027. Patrimonio Nacional avisa de que las entradas compradas antes mantienen el precio del momento de la compra, aunque la visita sea después."
+  - q: "¿Ha subido el precio de El Escorial?"
+    a: "Sí: el 1 de enero de 2027 pasó de 14 a 15 €. Patrimonio Nacional avisa de que las entradas compradas antes mantienen el precio del momento de la compra, aunque la visita sea después."
   - q: "¿Qué horario tiene El Escorial?"
     a: "De octubre a marzo, de martes a domingo de 10:00 a 18:00, con último acceso a las 16:45. De abril a septiembre suele abrir hasta las 19:00. Cierra todos los lunes del año y, en Navidad, los días 24, 25 y 31 de diciembre y el 1 y el 6 de enero."
   - q: "¿Qué se ve en El Escorial?"
@@ -59,6 +61,8 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>15 €</strong> en 2027 (reducida 8 €; guía 8 €, audioguía 5 €). De octubre a marzo abre de <strong>martes a domingo de 10:00 a 18:00</strong> (último acceso a las 16:45) y <strong>cierra los lunes</strong> y los días 24, 25 y 31 de diciembre y 1 y 6 de enero. Es <strong>gratis los miércoles y domingos de 15:00 a 18:00</strong> (con documento de la UE, Iberoamérica o de residente, solo en taquilla). Se compra online en la web de Patrimonio Nacional o en el Centro de Recepción de Visitantes, frente a la fachada norte.</div>
 
+<div class="article__callout">👨‍👩‍👧 <strong>Novedad de 2027: los menores de 18 años entran gratis</strong> en el monasterio (menos en las dos Casitas), todos los días. Hasta ahora solo lo hacían los menores de 5. Lo dice la norma publicada en el <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27099" target="_blank" rel="noopener">BOE</a>, en vigor desde el 1 de enero. La web oficial aún mostraba la condición antigua ese día: lleva el <strong>DNI o el libro de familia</strong> y sácala en taquilla.</div>
+
 <div class="article__callout">💶 <strong>Precio nuevo en 2027:</strong> desde el 1 de enero la entrada cuesta <strong>15 €</strong> (reducida, 8 €). En 2026 eran 14 €. Mira <a href="/blog/precios-patrimonio-nacional-2027.html">todos los precios de 2027</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
@@ -73,12 +77,12 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 </div>
 
 <div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario del Monasterio de El Escorial</h2></div>
-<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Qué</th><th>Octubre a marzo</th><th>Abril a septiembre</th></tr></thead><tbody><tr><td><b>Monasterio</b><br><small>Cierra los lunes</small></td><td>10:00-18:00<br><small>Último acceso, 16:45</small></td><td>10:00-19:00<br><small>Último acceso, 17:45</small></td></tr><tr><td><b>Tardes gratis</b><br><small>Miércoles y domingos</small></td><td>15:00-18:00</td><td>15:00-19:00</td></tr><tr><td><b>Casita del Príncipe</b><br><small>Solo con guía</small></td><td>Sábados y festivos, 10:00-15:00</td><td>Viernes, sábados y festivos, 12:00-19:00</td></tr><tr><td><b>Casita del Infante</b><br><small>Solo con guía</small></td><td>Domingos y festivos, 10:00-15:00</td><td>Jueves, domingos y festivos, 12:00-19:00</td></tr></tbody></table></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Qué</th><th>Octubre a marzo</th><th>Abril a septiembre</th></tr></thead><tbody><tr><td><b>Monasterio</b><br><small>Cierra los lunes</small></td><td>10:00-18:00<br><small>Último acceso, 16:45</small></td><td>10:00-19:00<br><small>Último acceso, 17:45</small></td></tr><tr><td><b>Tardes gratis</b><br><small>Miércoles y domingos</small></td><td>15:00-18:00</td><td>16:00-19:00</td></tr><tr><td><b>Casita del Príncipe</b><br><small>Solo con guía</small></td><td>Sábados y festivos, 10:00-15:00</td><td>Viernes, sábados y festivos, 12:00-19:00</td></tr><tr><td><b>Casita del Infante</b><br><small>Solo con guía</small></td><td>Domingos y festivos, 10:00-15:00</td><td>Jueves, domingos y festivos, 12:00-19:00</td></tr></tbody></table></div>
 <p>El horario de verano del monasterio es el que ha tenido otros años: confírmalo <a href="https://www.patrimonionacional.es/visita/real-monasterio-de-san-lorenzo-de-el-escorial" target="_blank" rel="noopener">en la web oficial</a> a partir de abril. Las tardes gratis son para ciudadanos de la UE e Iberoamérica y residentes.</p>
 
 <div class="guide__head"><span class="eyebrow">Quién paga menos</span><h2>Entrada reducida y gratis: ¿te toca?</h2></div>
-<div class="guide__tips guide__tips--2"><div class="guide__tip"><h3>🎫 Pagan reducida</h3><p>De <strong>5 a 16 años</strong>, mayores de <strong>65</strong>, estudiantes hasta los <strong>25</strong> y quienes tengan <strong>carné joven</strong>.</p></div><div class="guide__tip"><h3>🆓 Entran gratis todo el año</h3><p>Menores de <strong>5 años</strong>, <strong>familias numerosas</strong>, personas en <strong>paro</strong>, docentes en activo y personas con <strong>discapacidad del 33 %</strong> o más (y su acompañante, si lo necesitan).</p></div></div>
-<p>En todos los casos hay que enseñar el <strong>documento oficial en taquilla</strong>. Además, la entrada es gratis para todo el mundo el <strong>12 de octubre</strong> y el <strong>18 de mayo</strong>, si no cae en día de cierre. Las dos Casitas no entran en la gratuidad. Condiciones oficiales: <a href="https://www.patrimonionacional.es/tarifa-reducida" target="_blank" rel="noopener">reducida</a> y <a href="https://www.patrimonionacional.es/tarifa-gratuita" target="_blank" rel="noopener">gratuita</a>.</p>
+<div class="guide__tips guide__tips--2"><div class="guide__tip"><h3>🎫 Pagan reducida</h3><p>Mayores de <strong>65</strong>, estudiantes hasta los <strong>25</strong> y quienes tengan <strong>carné joven</strong>.</p></div><div class="guide__tip"><h3>🆓 Entran gratis todo el año</h3><p><strong>Menores de 18 años</strong> (nuevo en 2027), <strong>familias numerosas</strong>, personas en <strong>paro</strong>, docentes en activo y personas con <strong>discapacidad del 33 %</strong> o más (y su acompañante, si lo necesitan).</p></div></div>
+<p>En todos los casos hay que enseñar el <strong>documento oficial en taquilla</strong>. Además, la entrada es gratis para todo el mundo el <strong>18 de abril</strong> (domingo en 2027) y el <strong>12 de octubre</strong>. El <strong>18 de mayo</strong> son gratis los Museos de Arquitectura y Pintura. Las dos Casitas no entran en la gratuidad. Condiciones oficiales: <a href="https://www.patrimonionacional.es/tarifa-reducida" target="_blank" rel="noopener">reducida</a> y <a href="https://www.patrimonionacional.es/tarifa-gratuita" target="_blank" rel="noopener">gratuita</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Elige bien</span><h2>¿Qué entrada me conviene?</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Si quieres…</th><th>Tu opción</th></tr></thead><tbody><tr><td><b>Ir a tu aire</b></td><td>Entrada básica: 15 €. Entras por el <strong>Patio de Reyes</strong>, en la fachada oeste</td></tr><tr><td><b>Que te lo expliquen al oído</b></td><td>Básica más audioguía: 20 €</td></tr><tr><td><b>Enterarte de verdad</b></td><td><a href="https://www.civitatis.com/es/el-escorial/tour-el-escorial-completo/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada de 2 horas</a> con la entrada incluida. Se cancela gratis hasta 48 horas antes</td></tr><tr><td><b>Ir con niños</b></td><td><a href="https://www.civitatis.com/es/el-escorial/free-tour-teatralizado-ana-austria/?aid=110968" target="_blank" rel="noopener sponsored">Free tour teatralizado</a>: la reina Ana de Austria te enseña los jardines y el exterior</td></tr><tr><td><b>Gastar lo mínimo</b></td><td>Miércoles o domingo por la tarde, gratis. Llega antes de las 15:00: solo se saca en taquilla</td></tr><tr><td><b>Conocer también el pueblo</b></td><td><a href="https://www.civitatis.com/es/el-escorial/visita-guiada-san-lorenzo-escorial/?aid=110968" target="_blank" rel="noopener sponsored">Paseo guiado por San Lorenzo</a>, de hora y media</td></tr></tbody></table></div>

@@ -3,7 +3,7 @@ title: 'Qué reservar en Palma de Mallorca: catedral, Drach, Sóller y barco'
 seoTitle: 'Qué reservar en Palma: catedral, Drach, Sóller y barco'
 seoDescription: 'Qué reservar en Palma de Mallorca antes de ir: catedral, paseo en barco por la bahía, cuevas del Drach, excursión a Sóller y Valldemossa, y tour de tapas.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-01
 lugar: 'Palma de Mallorca'
 lat: 39.5675
 lng: 2.648
@@ -37,7 +37,7 @@ Palma se ve a pie, pero lo mejor de la isla queda fuera. Esto es lo que yo reser
 <div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Palma y alrededores</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Catedral:</strong> en torno a 10-11 €</li>
-<li><strong>Palacio de la Almudaina:</strong> unos 8 €</li>
+<li><strong>Palacio de la Almudaina:</strong> 10 € en 2027; menores de 18 años, gratis</li>
 <li><strong>Castillo de Bellver:</strong> unos pocos euros, con domingos gratis</li>
 <li><strong>Cuevas del Drach:</strong> 18,50 € online (19,50 € en taquilla); niños de 3 a 12 años, 11,50 €. Concierto y barca incluidos; la visita dura una hora y conviene llegar 15 minutos antes</li>
 <li><strong>Sóller:</strong> a unos 30 km; el tren sale de Palma y tarda alrededor de una hora. Consulta precios y horarios en su web</li>

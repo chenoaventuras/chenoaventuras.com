@@ -3,6 +3,7 @@ title: 'Qué ver en Aranjuez: el Palacio Real, sus jardines y el Tren de la Fres
 seoTitle: 'Qué ver en Aranjuez: Palacio Real, jardines y Tren de la Fresa'
 seoDescription: 'Aranjuez: Palacio Real a 9 € (gratis miércoles y domingos por la tarde), jardines gratuitos y Tren de la Fresa. Horarios y plan a menos de una hora de Madrid.'
 date: 2026-10-10T08:00:00.000Z
+updated: 2027-01-01
 lugar: 'Aranjuez'
 lat: 40.036
 lng: -3.608
@@ -13,10 +14,12 @@ tags:
   - Comunidad de Madrid
 wide: true
 faq:
+  - q: "¿Cuánto pagan los niños en el Palacio Real de Aranjuez?"
+    a: "Nada: desde el 1 de enero de 2027 los menores de 18 años entran gratis, según la norma publicada en el BOE. Lleva su DNI o el libro de familia a la taquilla. La Casa del Labrador queda fuera."
   - q: "¿Hay free tour en Aranjuez?"
     a: "Sí. Sale de la plaza de San Antonio y dura hora y media. Recorre el centro y los jardines, y el Palacio Real se ve por fuera."
   - q: "¿Cuánto cuesta entrar al Palacio Real de Aranjuez?"
-    a: "Según Patrimonio Nacional, la tarifa básica cuesta 9 € y la reducida 4 € (guía, 8 € más; audioguía, 5 €). Es gratis los miércoles y domingos de 15:00 a 18:00 de octubre a marzo, y hasta las 19:00 de abril a septiembre. La Casa del Labrador cuesta 10 €, con visita guiada obligatoria incluida."
+    a: "Según Patrimonio Nacional, la tarifa básica cuesta 9 € y la reducida 4 € (guía, 8 € más; audioguía, 5 €). Es gratis los miércoles y domingos de 15:00 a 18:00 de octubre a marzo, y de 16:00 a 19:00 de abril a septiembre. La Casa del Labrador cuesta 10 €, con visita guiada obligatoria incluida."
   - q: "¿Los jardines de Aranjuez son gratis?"
     a: "Sí, los jardines del Parterre, de la Isla y del Príncipe son de acceso libre."
   - q: "¿Cuándo funciona el Tren de la Fresa?"
@@ -34,7 +37,6 @@ actividades:
     u: "https://www.civitatis.com/es/aranjuez/free-tour-aranjuez/"
   - t: "Paseo en barco por Aranjuez"
     u: "https://www.civitatis.com/es/aranjuez/paseo-barco-aranjuez/"
-updated: 2026-12-29
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
@@ -60,7 +62,7 @@ Un palacio real rodeado de jardines, fuentes y bosques junto al río Tajo, a men
 
 Y para llegar hay una forma de cuento: el **Tren de la Fresa**, un tren histórico de madera que sale de Madrid. Te cuento qué ver 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Palacio Real de Aranjuez</strong>: entrada general <strong>9 €</strong> (reducida 4 €; gratis miércoles y domingos desde las 15:00 según Patrimonio Nacional, precios de noviembre de 2026). Abre de <strong>martes a domingo</strong> y cierra los lunes. Los jardines del Parterre, de la Isla y del Príncipe son <strong>gratuitos</strong>. Está a menos de una hora de Madrid.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Palacio Real de Aranjuez</strong>: entrada general <strong>9 €</strong> (reducida 4 €; gratis para menores de 18 años y, para el resto, miércoles y domingos por la tarde; tarifas de 2027). Abre de <strong>martes a domingo</strong> y cierra los lunes. Los jardines del Parterre, de la Isla y del Príncipe son <strong>gratuitos</strong>. Está a menos de una hora de Madrid.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio Real</span></div><div><b>🌳</b><span>Jardines</span></div><div><b>🍓</b><span>Tren de la Fresa</span></div><div><b>🎸</b><span>Concierto de Aranjuez</span></div><div><b>⛲</b><span>Fuentes</span></div></div>
@@ -68,7 +70,7 @@ Y para llegar hay una forma de cuento: el **Tren de la Fresa**, un tren históri
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Palacio Real de Aranjuez: precio y horario</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Palacio Real</h3><p>Se compran en la web de Patrimonio Nacional o en taquilla.</p>
-<ul class="guide__prices"><li><span>General</span><b>9 €</b></li><li><span>Reducida</span><b>4 €</b></li><li><span>Miércoles y domingos desde las 15:00</span><b>Gratis</b></li><li><span>Casa del Labrador (visita guiada)</span><b>10 €</b></li><li><span>Jardines de la Isla y del Príncipe</span><b>Gratis</b></li></ul><p>Horario del palacio: de martes a domingo, de 10:00 a 18:00 (octubre-marzo) o 19:00 (abril-septiembre); <strong>cierra los lunes</strong>. La Casa del Labrador abre de viernes a domingo. Precios de Patrimonio Nacional, noviembre de 2026.</p>
+<ul class="guide__prices"><li><span>General</span><b>9 €</b></li><li><span>Reducida</span><b>4 €</b></li><li><span>Menores de 18 años</span><b>Gratis</b></li><li><span>Miércoles y domingos por la tarde</span><b>Gratis</b></li><li><span>Casa del Labrador (visita guiada)</span><b>10 €</b></li><li><span>Jardines de la Isla y del Príncipe</span><b>Gratis</b></li></ul><p>Horario del palacio: de martes a domingo, de 10:00 a 18:00 (octubre-marzo) o 19:00 (abril-septiembre); <strong>cierra los lunes</strong>. La Casa del Labrador abre de viernes a domingo. Tarifas de 2027, según el BOE: el palacio no sube.</p>
 </div>
 <div class="guide__tip"><h3>🌳 Jardines</h3><p>Los jardines del Parterre, de la Isla y del Príncipe son de <strong>acceso libre y gratuito</strong>. Cierran al anochecer.</p></div>
 <div class="guide__tip"><h3>🚂 Tren de la Fresa</h3><p>Funciona en <strong>primavera y otoño</strong> desde el Museo del Ferrocarril de Madrid, con revisores de época y fresas a bordo. Consulta fechas y tarifas en su web.</p></div>

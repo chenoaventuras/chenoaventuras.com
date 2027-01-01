@@ -3,6 +3,7 @@ title: 'Palacio Real de La Granja: precio, horario, jardines y fuentes'
 seoTitle: 'Palacio de La Granja: precio, horario y cuándo es gratis'
 seoDescription: 'La Granja de San Ildefonso: entrada 12 € en 2027, gratis las tardes de miércoles y domingo, jardines gratis, cuándo corren las fuentes y cómo llegar.'
 date: 2026-11-23T11:00:00.000Z
+updated: 2027-01-01
 lugar: 'Palacio Real de La Granja'
 lat: 40.8992
 lng: -4.0040
@@ -26,12 +27,13 @@ actividades:
   - t: "Visita guiada por la Real Casa de Moneda de Segovia"
     u: "https://www.civitatis.com/es/segovia/visita-real-casa-moneda-segovia/"
 faqTitulo: "Dudas sobre el Palacio de La Granja"
-updated: 2027-01-01
 faq:
+  - q: "¿Cuánto pagan los niños en el Palacio de La Granja?"
+    a: "Nada: desde el 1 de enero de 2027 los menores de 18 años entran gratis, según la norma publicada en el BOE. Lleva su DNI o el libro de familia a la taquilla."
   - q: "¿Cuánto cuesta entrar al Palacio de La Granja?"
     a: "En 2027, 12 € la tarifa básica y 6 € la reducida. Los jardines son gratuitos."
   - q: "¿Cuándo es gratis el Palacio de La Granja?"
-    a: "Los miércoles y domingos por la tarde: de octubre a marzo, de 15:00 a 18:00; de abril a septiembre, de 15:00 a 19:00. El último acceso es una hora antes."
+    a: "Los miércoles y domingos por la tarde: de octubre a marzo, de 15:00 a 18:00; de abril a septiembre, de 16:00 a 19:00. El último acceso es una hora antes."
   - q: "¿Qué horario tiene el Palacio de La Granja?"
     a: "De martes a domingo, de 10:00 a 18:00 de octubre a marzo y de 10:00 a 19:00 de abril a septiembre. Cierra los lunes."
   - q: "¿Los jardines de La Granja son gratis?"
@@ -53,6 +55,8 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario de los jardines y cómo 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el palacio cuesta <strong>12 €</strong> en 2027 (reducida 6 €) y abre de <strong>martes a domingo de 10:00 a 18:00</strong> de octubre a marzo (último acceso a las 17:00); los lunes cierra. Es <strong>gratis los miércoles y domingos de 15:00 a 18:00</strong>. Los <strong>jardines son gratis y abren todos los días</strong>, de noviembre a febrero de 10:00 a 18:00. Las fuentes monumentales solo funcionan en su temporada (primavera y verano).</div>
 
+<div class="article__callout">👨‍👩‍👧 <strong>Novedad de 2027: los menores de 18 años entran gratis</strong> en el palacio, todos los días. Hasta ahora solo lo hacían los menores de 5. Lo dice la norma publicada en el <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27099" target="_blank" rel="noopener">BOE</a>, en vigor desde el 1 de enero. La web oficial aún mostraba la condición antigua ese día: lleva el <strong>DNI o el libro de familia</strong> y sácala en taquilla.</div>
+
 <div class="article__callout">💶 <strong>Precio nuevo en 2027:</strong> desde el 1 de enero la entrada cuesta <strong>12 €</strong> (reducida, 6 €). En 2026 eran 9 €. Mira <a href="/blog/precios-patrimonio-nacional-2027.html">todos los precios de 2027</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
@@ -60,9 +64,9 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario de los jardines y cómo 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de La Granja</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>General 2027</span><b>12 €</b></li><li><span>Reducida 2027</span><b>6 €</b></li><li><span>Jardines</span><b>Gratis</b></li><li><span>Fuentes monumentales (2026)</span><b>5 €</b></li></ul><p>El <strong>Museo de Tapices</strong> está cerrado por obras; a cambio hay tres salas nuevas de pintura.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>General 2027</span><b>12 €</b></li><li><span>Reducida 2027</span><b>6 €</b></li><li><span>Jardines</span><b>Gratis</b></li><li><span>Fuentes monumentales</span><b>5 €</b></li></ul><p>El <strong>Museo de Tapices</strong> está cerrado por obras; a cambio hay tres salas nuevas de pintura.</p></div>
 <div class="guide__tip"><h3>🕙 Horario</h3><p>De <strong>martes a domingo</strong>, 10:00-18:00 (octubre-marzo) y 10:00-19:00 (abril-septiembre). <strong>Lunes cerrado</strong>.</p></div>
-<div class="guide__tip"><h3>🆓 Gratis</h3><p><strong>Miércoles y domingos</strong> desde las 15:00.</p></div>
+<div class="guide__tip"><h3>🆓 Gratis</h3><p><strong>Miércoles y domingos</strong>, de 15:00 a 18:00 (de abril a septiembre, de 16:00 a 19:00). Los <strong>menores de 18</strong>, siempre.</p></div>
 <div class="guide__tip"><h3>⚠️ Ahora mismo</h3><p>El <strong>Museo de Tapices</strong> está cerrado por obras; a cambio se han abierto tres salas con pinturas de Felipe V e Isabel de Farnesio.</p></div>
 </div>
 
