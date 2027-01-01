@@ -84,6 +84,8 @@ Diez escapadas en pareja, de las que se recuerdan más que una caja de bombones 
 
 <!--faq-->
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-febrero-2027.html">las fiestas de febrero de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas y precios consultados en diciembre de 2026 en las guías enlazadas de cada lugar. Confírmalos antes de reservar. Los créditos de las fotos están en el artículo de cada destino.</p>

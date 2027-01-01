@@ -83,6 +83,8 @@ En <strong>2027</strong>, si se mantiene la regla habitual, la fiesta principal 
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-febrero-2027.html">las fiestas de febrero de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Información según Turismo de Castilla y León y el Turismo de Segovia (consultada el 23 de diciembre de 2026). La fecha de 2027 es un cálculo según la regla habitual, no una confirmación oficial. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Baile_alcaldesas.JPG" target="_blank" rel="noopener">Margo47</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Segovia_-_Vista_de_Zamarramala_-_132649.jpg" target="_blank" rel="noopener">Barcex</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Zamarramala_desde_los_jardines_del_Alc%C3%A1zar_-_panoramio.jpg" target="_blank" rel="noopener">Wamba Wambez</a> (CC BY-SA 3.0). Resto de fotos: archivo de Chenoaventuras.</p>

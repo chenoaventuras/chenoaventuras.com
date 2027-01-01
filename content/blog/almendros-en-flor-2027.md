@@ -113,6 +113,8 @@ Entre finales de enero y marzo, los campos se llenan de **flores blancas y rosad
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-febrero-2027.html">las fiestas de febrero de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos: <a href="https://fiestasdelalmendroenflor.eu/es/" target="_blank" rel="noopener">Fiestas del Almendro en Flor de Tejeda</a>, <a href="https://www.esmadrid.com/informacion-turistica/quinta-molinos" target="_blank" rel="noopener">Turismo de Madrid</a> y Ayuntamiento de Madrid. Consultado el 29 de diciembre de 2026; la floración cambia cada año. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Almendro_-_Parque_de_la_Quinta_de_los_Molinos_-_Madrid_16.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Almendro_-_Parque_de_la_Quinta_de_los_Molinos_-_Madrid_28.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Abierta_al_p%C3%BAblico_la_Quinta_de_los_Molinos_03.jpg" target="_blank" rel="noopener">Diario de Madrid</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Almendro_-_Parque_de_la_Quinta_de_los_Molinos_-_Madrid_01.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0).</p>

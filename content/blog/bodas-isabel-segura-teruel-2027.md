@@ -91,6 +91,8 @@ En **2027** son del **jueves 18 al domingo 21 de febrero** y cumplen **31 edicio
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-febrero-2027.html">las fiestas de febrero de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas, edición y distancias según la web oficial de las Bodas de Isabel (bodasdeisabel.com) y Turismo de Teruel; historia y actos, según Wikipedia (consultadas el 28 de diciembre de 2026). Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:BODAS_DE_ISABEL_DE_SEGURA_EN_TERUEL_1748.jpg" target="_blank" rel="noopener">Turol Jones</a> (2 fotos, CC BY-SA 4.0).</p>

@@ -89,6 +89,8 @@ Ese mismo fin de semana arranca el [Carnaval de Madrid 2027](/blog/carnaval-de-m
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-febrero-2027.html">las fiestas de febrero de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: esMadrid (agenda, Usera y restaurantes), Un buen día en Madrid y elDiario.es para la edición de 2026. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Chinese_new_year_parade_2026_-_Parque_de_Pradolongo_-_Madrid_110.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Chinese_new_year_festival_2026_-_Parque_de_Pradolongo_-_Madrid_07.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Chinese_new_year_parade_2026_-_Parque_de_Pradolongo_-_Madrid_20.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Chinese_new_year_festival_2026_-_Parque_de_Pradolongo_-_Madrid_03.jpg" target="_blank" rel="noopener">Javier Perez Montes</a> (CC BY-SA 4.0).</p>

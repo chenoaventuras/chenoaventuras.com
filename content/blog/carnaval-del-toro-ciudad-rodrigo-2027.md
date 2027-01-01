@@ -109,6 +109,8 @@ En **2027** se celebra del **5 al 9 de febrero**. Te cuento qué es, qué vas a 
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-febrero-2027.html">las fiestas de febrero de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas y cartel según el Ayuntamiento de Ciudad Rodrigo (bases del XLV Concurso de Carteles) y prensa local (Tribuna de Salamanca, SALAMANCArtv AL DÍA), Salamancahoy, La Guía Go! y fiestasen.com (orden habitual de los actos), consultados entre el 28 de diciembre de 2026 y el 1 de enero de 2027. Declaración de Interés Turístico Nacional según Turismo de Castilla y León. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Carnaval_del_Toro_2014_-_Ciudad_Rodrigo_(12961854294)_(1)_(cropped).jpg" target="_blank" rel="noopener">rober____</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_del_Toro_2014_-_Ciudad_Rodrigo_(12961516305)_(2).jpg" target="_blank" rel="noopener">rober____</a> (CC BY 2.0) y <a href="https://commons.wikimedia.org/wiki/File:Encierros_en_Ciudad_Rodrigo_(2353818567).jpg" target="_blank" rel="noopener">Gonzalo Malpartida</a> (CC BY-SA 2.0).</p>

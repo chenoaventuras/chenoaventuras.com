@@ -97,6 +97,8 @@ Para completar el viaje: el [Valle Salado de Añana](/blog/valle-salado-anana.ht
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-febrero-2027.html">las fiestas de febrero de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: Ayuntamiento de Vitoria-Gasteiz (presentación del 10 de diciembre), web de Umbra, Planeta 28 y Lightecture. Pueden cambiar: confírmalos antes de ir. Las fotos son de los lugares del recorrido, no del festival; Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Arquillos_of_Vitoria-Gasteiz.jpg" target="_blank" rel="noopener">Endikamgm</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Artium_7.jpg" target="_blank" rel="noopener">No machine-readable author provided. Yrithinnd assumed (based on copyright claims).</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Plaza_Nueva_-_Vitoria_1.jpg" target="_blank" rel="noopener">No machine-readable author provided. Yrithinnd assumed (based on copyright claims).</a> (CC BY-SA 3.0).</p>

@@ -71,7 +71,7 @@ Aquí tienes el <strong>calendario de enero de 2027</strong> y las que más mere
 
 <!--actividades-->
 
-<p>🤍 ¿Vas en febrero? El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas. Y el sábado 6 empieza el <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino, que Madrid celebra en Usera</a>.</p>
+<p>🤍 ¿Vas en febrero? Mira el <a href="/blog/fiestas-febrero-2027.html">calendario de fiestas de febrero de 2027</a>. El <strong>lunes 8 de febrero de 2027</strong> son <a href="/blog/los-indianos-la-palma-2027.html">Los Indianos</a>, el carnaval blanco de Santa Cruz de La Palma: talco, guayaberas y más de 70.000 personas. Y el sábado 6 empieza el <a href="/blog/ano-nuevo-chino-madrid-2027.html">Año Nuevo Chino, que Madrid celebra en Usera</a>.</p>
 
 <p>🎤 El concurso del Carnaval de Cádiz empieza el 8 de enero: mira el <a href="/blog/final-falla-coac-2027.html">calendario del COAC y la final del Falla 2027</a> (viernes 5 de febrero).</p>
 
