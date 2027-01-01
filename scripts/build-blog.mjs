@@ -653,6 +653,7 @@ function faqBox(p) {
 // Enlaces internos automáticos: la primera vez que un post nombra un lugar
 // que tiene post propio (content/enlaces.json), se enlaza. Un enlace por
 // destino, máximo LINK_MAX por post, nunca dentro de títulos ni de otros enlaces.
+// Con data-sin-enlaces en una etiqueta, lo de dentro no se enlaza («Cristo de Burgos»).
 const LINK_MAX = 8;
 const LINK_SKIP = new Set(["a", "h1", "h2", "h3", "h4", "h5", "h6", "script", "style", "figcaption", "button", "summary"]);
 // «calle Vitoria» o «Puerta de Alicante» son calles, no la ciudad: no se enlazan
@@ -677,7 +678,7 @@ function autoLink(html, self, map) {
       if (t && !tag.endsWith("/>")) {
         const name = t[2].toLowerCase();
         if (t[1]) { const i = stack.findLastIndex((s) => s.name === name); if (i !== -1) stack.length = i; }
-        else if (!/^(br|img|hr|input|meta|link|source|wbr)$/.test(name)) stack.push({ name, skip: LINK_SKIP.has(name) || /class="[^"]*(eyebrow|guide__head)/.test(tag) });
+        else if (!/^(br|img|hr|input|meta|link|source|wbr)$/.test(name)) stack.push({ name, skip: LINK_SKIP.has(name) || /class="[^"]*(eyebrow|guide__head)|data-sin-enlaces/.test(tag) });
       }
       return tag;
     }
