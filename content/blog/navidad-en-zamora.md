@@ -62,7 +62,7 @@ Te cuento los horarios, qué ver y cómo combinar la Navidad con el románico de
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces <strong>de 18:00 a 00:30</strong> (fines de semana hasta las 05:00; toda la noche en Nochebuena y Nochevieja); <strong>espectáculo de luz</strong> en la Plaza Mayor a las <strong>19:00, 20:00 y 21:00</strong>; <strong>árbol de 17 m</strong> y <strong>cascada de hielo</strong>.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>💡</b><span>200.000 puntos de luz</span></div><div><b>🎄</b><span>Árbol de 17 m</span></div><div><b>❄️</b><span>Cascada de hielo</span></div><div><b>🎶</b><span>Espectáculo 19, 20 y 21 h</span></div><div><b>⛪</b><span>Románico</span></div></div>

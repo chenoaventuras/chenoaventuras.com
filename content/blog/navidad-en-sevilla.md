@@ -66,7 +66,7 @@ Más de **9 millones de luces LED** en 316 calles, un espectáculo de luz sobre 
 
 Te cuento las fechas oficiales de 2026, los horarios y qué no perderte 👇
 
-<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 16:00</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 16:00</strong>.</div>
 
 <div class="article__callout">🎆 <strong>Horario del mapping de Sevilla (plaza de San Francisco):</strong> pases a las <strong>18:30, 19:15, 20:00, 20:40, 21:30 y 22:15</strong>, todos los días hasta el 5 de enero. Duran unos 15 minutos y son gratis.</div>
 

@@ -62,7 +62,7 @@ Aquí tienes el programa por fechas 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces encendidas desde el <strong>3 de diciembre</strong>; <strong>Navidad en el Buero</strong> del 22 de diciembre al 3 de enero; <strong>videomapping en los Castillos</strong> del 25 al 30 de diciembre (19:00 y 20:00); <strong>Preuvas</strong> el 30 de diciembre; <strong>Cabalgata</strong> el 5 de enero desde las 17:00.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Luces 3 dic</span></div><div><b>🏰</b><span>Videomapping Castillos</span></div><div><b>🛍️</b><span>Mercadillos</span></div><div><b>🎨</b><span>Navidad en el Buero</span></div><div><b>🍇</b><span>Preuvas 30 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

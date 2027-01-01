@@ -27,7 +27,7 @@ faq:
   - q: "¿Cuánto cuesta el castillo de Bellver?"
     a: "La entrada es barata, de unos pocos euros, y los domingos suele ser gratuita. Los niños entran gratis."
   - q: "¿Se puede visitar el Palacio de la Almudaina?"
-    a: "Sí, es residencia oficial de los reyes en Palma y está gestionado por Patrimonio Nacional. Tras una reforma reabrió en verano de 2026; la entrada cuesta 10 € desde el 1 de enero de 2027 (reducida 5 €; 8 € hasta entonces) y cierra los lunes. Es gratis los miércoles y domingos desde las 15:00, según las condiciones de Patrimonio Nacional."
+    a: "Sí, es residencia oficial de los reyes en Palma y está gestionado por Patrimonio Nacional. Tras una reforma reabrió en verano de 2026; la entrada cuesta 10 € en 2027 (reducida 5 €) y cierra los lunes. Es gratis los miércoles y domingos desde las 15:00, según las condiciones de Patrimonio Nacional."
   - q: "¿Qué ver en Palma en un día?"
     a: "La catedral y el Parc de la Mar, la Almudaina, los baños árabes y el casco antiguo con sus patios, el paseo del Born, la Lonja y, al atardecer, el castillo de Bellver."
   - q: "¿Qué comer en Palma?"

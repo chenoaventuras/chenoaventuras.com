@@ -39,7 +39,7 @@ relacionados:
   - navidad-en-cuenca
   - pistas-de-hielo-navidad-2026
 ---
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> este puente ya pasó. Las ideas de escapada te sirven para otras fechas. ¿Buscas el siguiente? El <strong>6 de enero (miércoles)</strong> es festivo en toda España, y en <a href="/blog/puentes-y-festivos-2027.html">puentes y festivos de 2027</a> tienes el calendario completo del año.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> este puente ya pasó. Las ideas de escapada te sirven para otras fechas. ¿Buscas el siguiente? El <strong>6 de enero (miércoles)</strong> es festivo en toda España, y en <a href="/blog/puentes-y-festivos-2027.html">puentes y festivos de 2027</a> tienes el calendario completo del año.</div>
 
 El **puente de diciembre de 2026** viene con regalo para media España: el **6 de diciembre cae en domingo** y varias comunidades pasan el festivo al **lunes 7**. Con la **Inmaculada el martes 8**, salen **cuatro días seguidos**, del sábado 5 al martes 8.
 

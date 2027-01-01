@@ -57,7 +57,7 @@ En Navidad, el pueblo amurallado de **Buitrago del Lozoya** se convierte en Bel�
 
 La edición de 2026 ya se celebró, pero te cuento cómo funciona para que no te quedes sin entrada el próximo año 👇
 
-<div class="article__callout">📌 <strong>Actualizado el 24 de diciembre:</strong> el belén de 2026 se representó los días 12, 13, 19 y 20 de diciembre, con las entradas agotadas. <strong>Todavía puedes ver otros</strong>: Alalpardo (25 y 26 dic), El Berrueco (26 dic), Valdepiélagos (2 ene) o Serranillos del Valle (5 ene) en <a href="/blog/belenes-vivientes-madrid-2026.html">belenes vivientes de Madrid</a>. Y Buitrago merece la visita todo el año: <a href="/blog/buitrago-del-lozoya-que-ver.html">qué ver en Buitrago</a>.</div>
+<div class="article__callout">📌 <strong>Actualizado el 1 de enero:</strong> el belén de 2026 se representó los días 12, 13, 19 y 20 de diciembre, con las entradas agotadas. <strong>Todavía puedes ver otros</strong>: Alalpardo (25 y 26 dic), El Berrueco (26 dic), Valdepiélagos (2 ene) o Serranillos del Valle (5 ene) en <a href="/blog/belenes-vivientes-madrid-2026.html">belenes vivientes de Madrid</a>. Y Buitrago merece la visita todo el año: <a href="/blog/buitrago-del-lozoya-que-ver.html">qué ver en Buitrago</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌟</b><span>Casi 40 escenas</span></div><div><b>🏰</b><span>Dentro de la muralla</span></div><div><b>👪</b><span>200 vecinos actores</span></div><div><b>🔥</b><span>Antorchas y hogueras</span></div><div><b>🎟️</b><span>Entradas que vuelan</span></div></div>

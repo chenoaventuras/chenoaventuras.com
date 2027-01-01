@@ -60,7 +60,7 @@ Te dejo los horarios de cada pase, el mercado, la pista de hielo y los belenes �
 
 <div class="article__callout">💡 <strong>Lo que no te puedes perder:</strong> el espectáculo de luz y sonido de la <strong>calle Santiago</strong>, a las <strong>18:30, 19:30 y 20:45</strong>, y el de la <strong>plaza de Portugalete</strong>, a las <strong>19:00, 20:00 y 21:15</strong>. Los dos, hasta el 6 de enero.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎶</b><span>Luz y sonido</span></div><div><b>🎄</b><span>Árbol de 28 m</span></div><div><b>🛍️</b><span>72 casetas</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>⭐</b><span>Belén Monumental</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

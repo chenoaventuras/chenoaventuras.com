@@ -3,6 +3,7 @@ title: 'FITUR 2027: fechas, entradas para el público y qué ver en IFEMA'
 seoTitle: 'FITUR 2027: fechas, entradas y horario del público'
 seoDescription: 'FITUR 2027 es del 20 al 24 de enero en IFEMA Madrid. El público entra el sábado 23 y el domingo 24: precio de las entradas, horarios, qué ver y cómo llegar.'
 date: 2026-12-28T21:20:00.000Z
+updated: 2027-01-01
 lugar: 'IFEMA Madrid'
 provincia: 'Madrid'
 lat: 40.466
@@ -62,7 +63,7 @@ De miércoles a viernes es solo para quien trabaja en esto. **El fin de semana e
 <div class="guide__head"><span class="eyebrow">Entradas</span><h2>Precios de FITUR 2027</h2></div>
 <ul class="guide__prices"><li><span>Entrada general online, con promoción</span><b>15 €</b></li><li><span>Entrada general sin promoción o en taquilla</span><b>18 €</b></li><li><span>Menores de 8 años con un adulto</span><b>Gratis</b></li><li><span>Discapacidad del 33 % o más</span><b>Gratis</b></li></ul>
 <p>La entrada vale para <strong>una persona, un día y un solo acceso</strong>, y no se devuelve. Se compra en <a href="https://www.ifema.es/fitur/entradas" target="_blank" rel="noopener">la web de IFEMA</a>. Elige bien el día antes de pagar.</p>
-<p>Si trabajas en turismo, el pase profesional cuesta <strong>15 € por un día o 30 € por los cinco</strong> si lo compras <strong>hasta el 31 de diciembre</strong>. Después sube a 30 € y 60 € online, y a 40 € y 80 € en taquilla.</p>
+<p>Si trabajas en turismo, el pase profesional cuesta <strong>30 € por un día o 60 € por los cinco</strong> si lo compras por internet, y 40 € y 80 € en taquilla. El precio reducido de 15 € y 30 € terminó el 31 de diciembre.</p>
 
 <div class="guide__head"><span class="eyebrow">Horarios</span><h2>Qué día puedes entrar</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Horario</th><th>Quién entra</th></tr></thead><tbody><tr><td>Miércoles 20</td><td>10:00-19:00</td><td>Profesionales</td></tr><tr><td>Jueves 21</td><td>10:00-19:00</td><td>Profesionales</td></tr><tr><td>Viernes 22</td><td>10:00-19:00</td><td>Profesionales</td></tr><tr><td><b>Sábado 23</b></td><td><b>10:00-20:00</b></td><td><b>Todos</b></td></tr><tr><td><b>Domingo 24</b></td><td><b>10:00-18:00</b></td><td><b>Todos</b></td></tr></tbody></table></div>

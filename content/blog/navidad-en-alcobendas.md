@@ -3,7 +3,7 @@ title: 'Navidad en Alcobendas 2026: Navibendas, pista de hielo y Cabalgata de Re
 seoTitle: 'Navidad en Alcobendas 2026: Navibendas, hielo y Cabalgata'
 seoDescription: 'Navibendas, en Alcobendas: pista de hielo hasta el 10 de enero, horarios y precios. Preúvas el 31 de diciembre y Cabalgata de Reyes el 5 a las 18:00.'
 date: 2026-12-06T12:00:00.000Z
-updated: 2026-12-15
+updated: 2027-01-01
 evento: true
 eventoInfo:
   nombre: 'Navidad en Alcobendas 2026'
@@ -62,7 +62,7 @@ faq:
 
 Te dejo lo más importante, con fechas y lugares 👇
 
-<div class="article__callout">💡 <strong>Lo que queda (a 24 de diciembre):</strong> <strong>Navibendas</strong> abierto hasta el 5 de enero (pista de hielo hasta el <strong>10 de enero</strong>); <strong>preúvas</strong> el 27 de diciembre a las 11:15 y el 31 a las 11:30; <strong>Cabalgata</strong> el 5 de enero a las 18:00. La zambomba gratuita del 20 de diciembre ya se celebró.</div>
+<div class="article__callout">💡 <strong>Lo que queda:</strong> <strong>Navibendas</strong> abierto hasta el 5 de enero (pista de hielo hasta el <strong>10 de enero</strong>); <strong>Cabalgata</strong> el 5 de enero a las 18:00.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎡</b><span>Navibendas</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>💡</b><span>Brilla Navibendas</span></div><div><b>🐻</b><span>8 osos luminosos</span></div><div><b>🎶</b><span>Preúvas 27 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

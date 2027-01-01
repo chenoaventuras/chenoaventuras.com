@@ -62,7 +62,7 @@ Te cuento fechas, qué ver y cómo combinarlo con la Tarraco romana 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces hasta el <strong>7 de enero</strong> en unas 70 calles; ferias de Navidad y Artesanía en la <strong>Rambla Nova desde el 4 de diciembre</strong>; <strong>árbol giratorio de 14 m</strong> en la plaça Verdaguer; <strong>Reyes el 5 de enero</strong>.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 19:00, desde el carrer Reial</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 19:00, desde el carrer Reial</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 3 dic</span></div><div><b>💡</b><span>70 calles iluminadas</span></div><div><b>🎄</b><span>Árbol giratorio 14 m</span></div><div><b>🛍️</b><span>Ferias en la Rambla Nova</span></div><div><b>🎠</b><span>Parc de Nadal Fantàstic</span></div><div><b>🏛️</b><span>Tarraco romana</span></div></div>

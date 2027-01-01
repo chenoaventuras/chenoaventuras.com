@@ -49,7 +49,7 @@ Te dejo el horario de cada día, dónde están las atracciones y qué ver en el 
 
 <div class="article__callout">💡 <strong>Horario de las luces:</strong> lunes a jueves de <strong>18:00 a 00:00</strong>; viernes, sábados y vísperas de <strong>17:30 a 2:00</strong>; domingos y festivos de <strong>17:30 a 00:00</strong>. El 24 y 31 de diciembre y el 1 y 5 de enero, hasta las <strong>4:00</strong>.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 18:00, desde Pendones Leoneses</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 18:00, desde Pendones Leoneses</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>2,6 millones de luces</span></div><div><b>🌳</b><span>122 árboles iluminados</span></div><div><b>🎠</b><span>16 atracciones a 1,50 €</span></div><div><b>🤫</b><span>Hora silenciosa</span></div><div><b>🌿</b><span>Ramo leonés</span></div></div>

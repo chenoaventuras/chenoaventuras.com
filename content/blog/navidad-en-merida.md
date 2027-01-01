@@ -64,7 +64,7 @@ Te dejo el programa oficial resumido 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>alumbrado</strong> del 26 de noviembre al 7 de enero; <strong>mercado navideño</strong> hasta el 5 de enero; <strong>Santa Eulalia</strong> el 9 y 10 de diciembre; <strong>Preuvas</strong> el 29 de diciembre; <strong>Cabalgata</strong> el 5 de enero a las 18:00.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>1 M de luces LED</span></div><div><b>🔔</b><span>Gran campana</span></div><div><b>🎡</b><span>Navilandia</span></div><div><b>🛍️</b><span>Mercado López de Ayala</span></div><div><b>🎆</b><span>Santa Eulalia</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

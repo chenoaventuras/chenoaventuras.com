@@ -60,7 +60,7 @@ Calles con arcos de luces, el paseo del Born convertido en un túnel brillante y
 
 Te cuento las fechas y horarios oficiales y qué no perderte 👇
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Luces hasta el 6 de enero</span></div><div><b>🛍️</b><span>3 mercados navideños</span></div><div><b>🌟</b><span>Belén de Cort</span></div><div><b>🥂</b><span>Nochevieja en Cort</span></div><div><b>👑</b><span>Cabalgata el 5 de enero</span></div></div>

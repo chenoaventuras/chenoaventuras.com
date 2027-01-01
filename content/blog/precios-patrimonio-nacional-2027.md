@@ -3,11 +3,11 @@ title: 'Precios de Patrimonio Nacional en 2027: qué sube, cuánto y cuándo es 
 seoTitle: 'Patrimonio Nacional 2027: nuevos precios y cuándo es gratis'
 seoDescription: 'El Palacio Real pasa de 18 a 21 € y El Escorial, de 14 a 15 € el 1 de enero de 2027. Tabla con todos los precios y horarios gratuitos.'
 date: 2026-12-28T13:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-01
 lugar: 'Palacios y monasterios reales de España'
 lat: 40.4179
 lng: -3.7143
-excerpt: 'Patrimonio Nacional sube precios el 1 de enero de 2027: Palacio Real de Madrid (21 €), El Escorial (15 €), La Granja (12 €) y más. Tabla de tarifas, horarios gratuitos y cómo pagar todavía el precio de 2026.'
+excerpt: 'Precios de Patrimonio Nacional en 2027, tras la subida del 1 de enero: Palacio Real de Madrid (21 €), El Escorial (15 €), La Granja (12 €) y más. Tabla de tarifas, horarios gratuitos y trucos para pagar menos.'
 cover: /assets/img/blog/palacio-real-de-madrid/plaza-armeria.webp
 tags:
   - Actividades
@@ -28,9 +28,9 @@ actividades:
 faqTitulo: "Dudas sobre los precios de Patrimonio Nacional"
 faq:
   - q: "¿Cuándo suben los precios de Patrimonio Nacional?"
-    a: "El 1 de enero de 2027, según el aviso publicado en la web de Patrimonio Nacional. Hasta el 31 de diciembre de 2026 se aplican las tarifas de siempre."
-  - q: "¿Puedo comprar ahora y pagar el precio de 2026?"
-    a: "Sí. Patrimonio Nacional indica que las entradas compradas antes del 1 de enero de 2027 mantienen el precio del momento de la compra, aunque la visita se haga después."
+    a: "El 1 de enero de 2027, según el aviso publicado en la web de Patrimonio Nacional."
+  - q: "Compré la entrada en 2026, ¿tengo que pagar la diferencia?"
+    a: "No. Patrimonio Nacional indica que las entradas compradas antes del 1 de enero de 2027 mantienen el precio del momento de la compra, aunque la visita se haga después."
   - q: "¿Cuánto cuesta el Palacio Real de Madrid en 2027?"
     a: "21 € la entrada básica y 10 € la reducida. Con la Galería de las Colecciones Reales, 27 € (14 € la reducida), y con la Cocina Real, 24 € (12 € la reducida)."
   - q: "¿Cuánto cuesta El Escorial en 2027?"
@@ -44,11 +44,11 @@ faq:
   - q: "¿Qué día cierran los monumentos de Patrimonio Nacional?"
     a: "La mayoría cierra los lunes. La excepción es el Palacio Real de Madrid, que abre de lunes a domingo, aunque puede cerrar por actos oficiales."
 ---
-Si tienes pendiente el **Palacio Real de Madrid** o **El Escorial**, esto te interesa: **Patrimonio Nacional sube los precios el 1 de enero de 2027**. Y hay una forma sencilla de pagar todavía la tarifa de 2026.
+Si tienes pendiente el **Palacio Real de Madrid** o **El Escorial**, esto te interesa: **Patrimonio Nacional ha subido los precios el 1 de enero de 2027**.
 
 Aquí tienes la tabla completa, sacada de la web oficial, y los días en que se entra gratis 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> desde el <strong>1 de enero de 2027</strong>, el <strong>Palacio Real de Madrid</strong> pasa de 18 a <strong>21 €</strong>, <strong>El Escorial</strong> de 14 a <strong>15 €</strong> y <strong>La Granja</strong> de 9 a <strong>12 €</strong>. Si compras la entrada en la web oficial <strong>antes de esa fecha, mantienes el precio de 2026</strong> aunque vayas meses después.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> desde el <strong>1 de enero de 2027</strong>, el <strong>Palacio Real de Madrid</strong> ha pasado de 18 a <strong>21 €</strong>, <strong>El Escorial</strong> de 14 a <strong>15 €</strong> y <strong>La Granja</strong> de 9 a <strong>12 €</strong>. Si la compraste en la web oficial <strong>antes de esa fecha, vale al precio de 2026</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💶</b><span>Precios 2027</span></div><div><b>🎟️</b><span>Cómo pagar menos</span></div><div><b>🆓</b><span>Horarios gratis</span></div><div><b>👑</b><span>Palacios</span></div><div><b>⛪</b><span>Monasterios</span></div></div>
@@ -81,7 +81,7 @@ Aquí tienes la tabla completa, sacada de la web oficial, y los días en que se 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monasterio-de-yuste/jardin.webp" alt="Jardín y estanque del Monasterio de Yuste" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Yuste</h3><p>Donde murió Carlos V, en plena Vera. Ojo: su dormitorio está cerrado por obras. <a href="/blog/monasterio-de-yuste.html">Guía de Yuste →</a></p></div></li>
 </ol>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para pagar menos</h2><ul><li><b>¿Ya tienes fecha?</b> Compra antes del 1 de enero y te quedas con la tarifa de 2026.</li><li><b>Usa las tardes gratis</b>, pero llega pronto: el aforo es limitado.</li><li><b>Mira si tienes tarifa reducida</b>: es más o menos la mitad.</li><li><b>Comprueba los cierres</b>: el Palacio Real puede cerrar por actos oficiales con poco aviso.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para pagar menos</h2><ul><li><b>Usa las tardes gratis</b>, pero llega pronto: el aforo es limitado.</li><li><b>Mira si tienes tarifa reducida</b>: es más o menos la mitad.</li><li><b>Comprueba los cierres</b>: el Palacio Real puede cerrar por actos oficiales con poco aviso.</li></ul></div>
 
 <p>¿Vas a pasar unos días en la capital? Mira <a href="/blog/que-reservar-en-madrid.html">qué reservar en Madrid</a> y <a href="/blog/madrid-que-ver.html">qué ver en Madrid</a>.</p>
 

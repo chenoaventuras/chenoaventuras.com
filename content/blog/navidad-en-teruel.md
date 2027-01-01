@@ -60,7 +60,7 @@ Te cuento qué hay, qué ver y cómo combinar Navidad y patrimonio 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>325.515 luces LED</strong> en 310 figuras y motivos; nueva iluminación en la avenida Sagunto y cortinas de LED en la <strong>calle Amantes</strong>; el encendido fue el <strong>3 de diciembre a las 19:00</strong> en la Plaza del Torico.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 17:30, hasta el paseo del Óvalo</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 17:30, hasta el paseo del Óvalo</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 3 dic</span></div><div><b>💡</b><span>325.515 luces LED</span></div><div><b>🐂</b><span>Plaza del Torico</span></div><div><b>🎶</b><span>Villancicos infantiles</span></div><div><b>🍫</b><span>Chocolatada</span></div><div><b>🏰</b><span>Torres mudéjares</span></div></div>

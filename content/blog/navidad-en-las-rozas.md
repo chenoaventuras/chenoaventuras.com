@@ -64,7 +64,7 @@ Te dejo lo más importante del programa oficial 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>pistas de hielo</strong> hasta el 9-10 de enero; <strong>mercado</strong> del 4 de diciembre al 6 de enero; <strong>Vals de la Navidad</strong> el 18; <strong>Cabalgatas</strong> el 5 de enero (Las Matas 17:00, centro 18:00).</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛸️</b><span>Pistas de hielo</span></div><div><b>🛍️</b><span>Mercado calle Real</span></div><div><b>🎡</b><span>Navilandia</span></div><div><b>💃</b><span>Vals 18 dic</span></div><div><b>🏃</b><span>San Silvestre 31 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

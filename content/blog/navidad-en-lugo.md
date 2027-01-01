@@ -62,7 +62,7 @@ Te cuento qué hay, fechas y cómo combinarlo con la muralla 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>1.313.757 microLED</strong> y 241 arcos; <strong>Mercado de Nadal</strong> en la Praza Maior (4 de diciembre-5 de enero); <strong>carruseles gratuitos</strong> con bono y <strong>carpa intergeneracional</strong> gratis en la Praza da Horta do Seminario.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 18:00, desde el parque da Milagrosa</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 28 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 18:00, desde el parque da Milagrosa</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>💡</b><span>1,3 millones de microLED</span></div><div><b>🛍️</b><span>Mercado de Nadal</span></div><div><b>🎠</b><span>Carruseles gratis</span></div><div><b>🎪</b><span>Carpa gratuita</span></div><div><b>🧱</b><span>Muralla romana</span></div></div>

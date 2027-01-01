@@ -62,7 +62,7 @@ Te cuento qué ver, horarios y fechas clave 👇
 
 <div class="article__callout">🐸 <strong>No te lo pierdas:</strong> «<strong>La rana que detuvo la Navidad</strong>», luz y sonido en la Plaza Mayor todos los días hasta el 5 de enero (excepto el 17 de diciembre), con pases a las <strong>18:30 y 19:30</strong> y un tercero a las <strong>21:00</strong> del 18 de diciembre al 5 de enero (salvo el 24 y el 31) y el 11, 12 y 13 de diciembre; dura unos 10 minutos, y el <strong>Jardín de los Deseos</strong> en el Huerto de Calixto y Melibea, de 18:30 a 22:00. Todo gratis.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>Árbol de 23 m</span></div><div><b>🐸</b><span>Videomapping de la rana</span></div><div><b>✨</b><span>Jardines de luz</span></div><div><b>⭐</b><span>Ruta de belenes</span></div><div><b>🎶</b><span>14 conciertos</span></div><div><b>🆓</b><span>Casi todo gratis</span></div></div>

@@ -60,7 +60,7 @@ Te cuento fechas y horarios 👇
 
 <div class="article__callout">✨ <strong>Pases de luces en San Juan de Dios:</strong> cada día a las <strong>19:00, 20:00 y 21:00</strong>. Las luces lucen de <strong>18:00 a 00:00</strong> hasta el 6 de enero, y algunos fines de semana hasta la 1:00.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Pases de luces</span></div><div><b>⭐</b><span>Belén Municipal</span></div><div><b>🥁</b><span>Zambombas</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🎭</b><span>Autos de la Tía Norica</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

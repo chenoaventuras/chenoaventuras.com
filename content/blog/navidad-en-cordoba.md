@@ -60,7 +60,7 @@ Arcos de luces, villancicos sonando entre las calles y la Mezquita-Catedral ilum
 
 Te cuento las fechas del programa oficial y qué no perderte 👇
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido el 3 de diciembre</span></div><div><b>🎶</b><span>Luz y sonido en Cruz Conde</span></div><div><b>🚁</b><span>Drones en la Ribera</span></div><div><b>🌿</b><span>39 patios abiertos</span></div><div><b>👑</b><span>Cabalgata el 5 de enero</span></div></div>

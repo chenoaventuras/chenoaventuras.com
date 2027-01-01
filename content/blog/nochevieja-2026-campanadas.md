@@ -3,7 +3,7 @@ title: 'Nochevieja 2026: dónde tomar las uvas en España (Sol, Barcelona, Valen
 seoTitle: 'Nochevieja 2026: dónde tomar las uvas en España y a qué hora'
 seoDescription: 'Nochevieja 2026 en la calle: preuvas y campanadas en Sol (desalojo a las 21:00, accesos y metro), Montjuïc, Valencia, Málaga, Zaragoza y 13 ciudades más.'
 date: 2026-12-23T18:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-01
 evento: true
 lugar: 'España'
 lat: 40.4169
@@ -53,9 +53,11 @@ faq:
   - q: "¿A qué hora son las campanadas en Canarias?"
     a: "Una hora más tarde que en la Península: a las 00:00 de Canarias, que son la 01:00 en Madrid. En Las Palmas se celebran en la plaza de Santa Ana."
 ---
-Tomar las **uvas en la calle** es de los planes más típicos de Nochevieja en España. Para la **Nochevieja de 2026** (jueves 31 de diciembre) ya hay programa en varias ciudades. Te dejo dónde ir, a qué hora y qué hay en cada sitio 👇
+Tomar las **uvas en la calle** es de los planes más típicos de Nochevieja en España. Aquí tienes cómo fue la **Nochevieja de 2026** en cada ciudad: dónde, a qué hora y cómo se entraba. Te sirve para hacerte una idea de la próxima 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>Madrid</strong>, campanadas en la <strong>Puerta del Sol</strong>, con <strong>preuvas el miércoles 30</strong>. Los dos días la plaza <strong>se vacía a las 21:00</strong> y se vuelve a entrar con control. En <strong>Barcelona</strong>, drones, fuegos y música en <strong>Montjuïc de 23:50 a 00:10</strong>. En <strong>Valencia</strong>, fiesta en la <strong>plaza del Ayuntamiento de 22:30 a 01:30</strong>, con aforo controlado. En <strong>Zaragoza</strong>, orquesta en la <strong>plaza del Pilar desde las 23:00</strong>. Todo es <strong>gratis</strong>. </div>
+<div class="article__callout">📌 <strong>Esta edición ya pasó.</strong> La próxima Nochevieja es el <strong>viernes 31 de diciembre de 2027</strong>; los ayuntamientos suelen publicar el programa en diciembre. ¿Qué viene ahora? Las <a href="/blog/cabalgata-de-reyes-2027.html">cabalgatas de Reyes del 5 de enero</a> y las <a href="/blog/fiestas-enero-2027.html">fiestas de enero</a>.</div>
+
+<div class="article__callout"><strong>Así fue en 2026:</strong> en <strong>Madrid</strong>, campanadas en la <strong>Puerta del Sol</strong>, con <strong>preuvas el miércoles 30</strong>. Los dos días la plaza <strong>se vacía a las 21:00</strong> y se vuelve a entrar con control. En <strong>Barcelona</strong>, drones, fuegos y música en <strong>Montjuïc de 23:50 a 00:10</strong>. En <strong>Valencia</strong>, fiesta en la <strong>plaza del Ayuntamiento de 22:30 a 01:30</strong>, con aforo controlado. En <strong>Zaragoza</strong>, orquesta en la <strong>plaza del Pilar desde las 23:00</strong>. Todo es <strong>gratis</strong>. </div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕛</b><span>Campanadas en la calle</span></div><div><b>🍇</b><span>Preuvas el 30</span></div><div><b>🎆</b><span>Fuegos artificiales</span></div><div><b>🚁</b><span>Drones en Montjuïc</span></div><div><b>🎶</b><span>DJ y orquestas</span></div><div><b>🆓</b><span>Gratis</span></div></div>

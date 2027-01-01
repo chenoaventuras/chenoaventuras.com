@@ -64,7 +64,7 @@ Te cuento fechas, horarios y precios, y qué ver aprovechando la escapada 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>mercado de Nadal</strong> en la plaça de la Independència (27 de noviembre-5 de enero, 10:30-21:00); <strong>pista de hielo</strong> en el Palau de Fires (22 de diciembre-6 de enero, 12 €/hora con patines); <strong>Cabalgata de Reyes</strong> el 5 de enero a las 18:00.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>🛍️</b><span>Mercado de Nadal</span></div><div><b>⛸️</b><span>Pista de hielo 800 m²</span></div><div><b>🎪</b><span>Circ de Nadal</span></div><div><b>🎉</b><span>Fiesta de Cap d'Any</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

@@ -3,7 +3,7 @@ title: 'Qué reservar en Madrid: entradas y tours que conviene comprar antes de 
 seoTitle: 'Qué reservar en Madrid: entradas, tours y excursiones'
 seoDescription: 'Qué reservar en Madrid antes de viajar: Palacio Real, Prado, tours a pie y excursiones a Toledo, Segovia y El Escorial. Y qué no hace falta.'
 date: 2026-12-11T12:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-01
 lugar: 'Madrid'
 provincia: 'Madrid'
 lat: 40.4168
@@ -38,9 +38,9 @@ Madrid tiene mucho que ver y no todo hace falta reservarlo. Esto es lo que yo co
 <div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Madrid</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong>Museo del Prado:</strong> general 15 € y reducida 7,50 €; al comprar eliges pase horario. Abre de lunes a sábado de 10:00 a 20:00 y domingos y festivos de 10:00 a 19:00</li>
-<li><strong>Palacio Real:</strong> 21 € desde el 1 de enero de 2027 (reducida 10 €; hasta entonces, 18 €); de octubre a marzo es gratis de lunes a jueves de 16:00 a 18:00, con último acceso a las 17:00. En invierno abre de lunes a sábado de 10:00 a 18:00</li>
+<li><strong>Palacio Real:</strong> 21 € en 2027 (reducida 10 €); de octubre a marzo es gratis de lunes a jueves de 16:00 a 18:00, con último acceso a las 17:00. En invierno abre de lunes a sábado de 10:00 a 18:00</li>
 <li><strong>Reina Sofía:</strong> 12 € la general; gratis de lunes a sábado de 19:00 a 21:00 (los martes cierra) y los domingos de 12:30 a 14:30 reservando entrada</li>
-<li><strong>El Escorial:</strong> 15 € desde el 1 de enero de 2027 (reducida 8 €; hasta entonces, 14 €); de octubre a marzo abre de martes a domingo de 10:00 a 18:00 y cierra los lunes. Es gratis miércoles y domingos de 15:00 a 18:00 con documento de la UE</li>
+<li><strong>El Escorial:</strong> 15 € en 2027 (reducida 8 €); de octubre a marzo abre de martes a domingo de 10:00 a 18:00 y cierra los lunes. Es gratis miércoles y domingos de 15:00 a 18:00 con documento de la UE</li>
 <li><strong>Toledo desde Madrid:</strong> unos 30-35 minutos en tren Avant desde Atocha; con autobús o coche, en torno a una hora</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>

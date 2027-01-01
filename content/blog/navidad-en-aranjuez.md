@@ -64,7 +64,7 @@ Te dejo el programa del Ayuntamiento, día a día 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> encendido el <strong>4 de diciembre a las 19:00</strong>; <strong>drones</strong> el 18 de diciembre a las 20:00; <strong>vídeo mapping</strong> el 19 de diciembre (20:00, 20:30 y 21:00); <strong>Campanadas</strong> el 31 de diciembre; <strong>Cabalgata</strong> el 5 de enero a las 18:00.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Encendido 4 dic</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🚁</b><span>Drones 18 dic</span></div><div><b>✨</b><span>Reino Mágico</span></div><div><b>🎠</b><span>Carrusel</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>

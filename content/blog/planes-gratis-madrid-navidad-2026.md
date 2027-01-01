@@ -38,13 +38,13 @@ actividades:
 faqTitulo: "Dudas sobre la Navidad en Madrid"
 faq:
   - q: "¿Qué planes gratis hay en Madrid en Navidad 2026?"
-    a: "Las luces (hasta el 6 de enero), Cortylandia (hasta el 5 de enero), el mercado de la Plaza Mayor (hasta el 31 de diciembre), los belenes de la Puerta del Sol, Cibeles, el Museo de Historia, el Museo de San Isidro y el Retiro, los villancicos en la Real Casa de Correos, el Parque Europa de Torrejón y la Cabalgata de Reyes del 5 de enero."
+    a: "Las luces (hasta el 6 de enero), Cortylandia (hasta el 5 de enero), los belenes de la Puerta del Sol, Cibeles, el Museo de Historia, el Museo de San Isidro y el Retiro, los villancicos en la Real Casa de Correos, el Parque Europa de Torrejón y la Cabalgata de Reyes del 5 de enero."
   - q: "¿Hasta cuándo están las luces de Navidad de Madrid?"
     a: "Hasta el 6 de enero de 2027. Se encendieron el 21 de noviembre en más de 250 calles y plazas de los 21 distritos, con más de 14 millones de bombillas LED."
   - q: "¿Cortylandia es gratis?"
     a: "Sí, no hace falta reservar. Está en la fachada de El Corte Inglés de Preciados (calle del Maestro Victoria) hasta el 5 de enero, con pases a las 12:00, 13:00, 14:00 y de 17:00 a 21:00."
   - q: "¿Hay villancicos gratis en la Puerta del Sol?"
-    a: "Sí: la web oficial anuncia más de 300 actuaciones gratuitas de 260 corales y agrupaciones musicales en la Real Casa de Correos hasta el 31 de diciembre."
+    a: "Terminaron el 31 de diciembre. En la Navidad de 2026 hubo más de 300 actuaciones gratuitas de corales en la Real Casa de Correos."
   - q: "¿Qué belenes de Madrid se pueden ver gratis?"
     a: "El de la Real Casa de Correos (Sol), el de CentroCentro (Cibeles, con 0,50 euros de gestión si se reserva), el del Museo de Historia, el del Museo de San Isidro, el de la Montaña de los Gatos del Retiro y la exposición Basanta-Martín. Los horarios están en la guía de belenes de Madrid."
   - q: "¿El Parque Europa de Torrejón es gratis?"
@@ -56,15 +56,15 @@ relacionados:
   - navidad-en-madrid
   - cortylandia-2026
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2027-01-01
 ---
 Madrid tiene en Navidad **muchísimos planes que no cuestan nada**: **luces** en más de 250 calles, **Cortylandia**, el **mercado de la Plaza Mayor**, **belenes** en Sol, Cibeles y el Retiro, **villancicos** en la Puerta del Sol y la **Cabalgata de Reyes**.
 
 Te los dejo ordenados, con fechas y horarios 👇
 
-<div class="article__callout">💡 <strong>Lo esencial:</strong> luces <strong>hasta el 6 de enero</strong> · Cortylandia <strong>hasta el 5 de enero</strong> · mercado de la Plaza Mayor <strong>hasta el 31 de diciembre</strong> · belén de Sol <strong>hasta el 6 de enero</strong> · Cabalgata <strong>el 5 de enero a las 18:00</strong>.</div>
+<div class="article__callout">💡 <strong>Lo esencial:</strong> luces <strong>hasta el 6 de enero</strong> · Cortylandia <strong>hasta el 5 de enero</strong> · belén de Sol <strong>hasta el 6 de enero</strong> · Cabalgata <strong>el 5 de enero a las 18:00</strong>.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Luces hasta el 6 ene</span></div><div><b>🎶</b><span>Cortylandia</span></div><div><b>🛍️</b><span>Mercado de la Plaza Mayor</span></div><div><b>🕊️</b><span>Belenes</span></div><div><b>🎤</b><span>Villancicos en Sol</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
@@ -74,7 +74,7 @@ Te los dejo ordenados, con fechas y horarios 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-madrid/gran-via.webp" alt="Gran Vía de Madrid iluminada en Navidad" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las luces de Navidad</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">21 nov-6 ene</span></p><p>Más de 250 calles y plazas de los 21 distritos y más de 14 millones de bombillas LED. Las imprescindibles: Gran Vía, la calle de Alcalá, la Puerta del Sol y la calle Mayor. (Foto de otra época del año).</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-madrid/cortylandia.webp" alt="Cortylandia en El Corte Inglés de Preciados" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Cortylandia 2026: «Estación Invernal»</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">20 nov-5 ene</span></p><p>Unos 30 personajes y más de 50 movimientos en la fachada de Preciados, con pases de unos 11 minutos. Más en mi guía de <a href="/blog/cortylandia-2026.html">Cortylandia 2026</a>. (Foto de otra época del año).</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-madrid/mercado-plaza-mayor.webp" alt="Mercado de Navidad de la Plaza Mayor de Madrid" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Mercado de Navidad de la Plaza Mayor</h3><p class="gcard__meta"><span class="gcard__price">Entrada libre</span><span class="gcard__age">27 nov-31 dic</span></p><p>El mercadillo de toda la vida, con casetas de belenes, adornos y artículos de broma. (Foto de otra época del año).</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-madrid/arbol-sol.webp" alt="Puerta del Sol de Madrid en Navidad" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Sol: belén y villancicos</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Hasta el 6 ene</span></p><p>El belén de la Real Casa de Correos (10:00-22:00) y más de 300 actuaciones gratuitas de corales hasta el 31 de diciembre. (Foto de otra época del año).</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-madrid/arbol-sol.webp" alt="Puerta del Sol de Madrid en Navidad" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Sol: belén y villancicos</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Hasta el 6 ene</span></p><p>El belén de la Real Casa de Correos (10:00-22:00). (Foto de otra época del año).</p></div></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Más planes</span><h2>Otros planes gratis que no te puedes perder</h2></div>

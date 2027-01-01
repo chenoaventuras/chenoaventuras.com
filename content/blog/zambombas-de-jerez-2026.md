@@ -64,7 +64,7 @@ Te dejo los días fuertes, dónde ir y lo que hay que saber 👇
 
 <div class="article__callout">🔥 <strong>Los mejores días de 2026 (ya pasaron):</strong> el <strong>puente de diciembre</strong> (5, 6 y 7), el <strong>sábado 12</strong> (Zambomba BIC) y el <strong>sábado 19</strong>. En otros años, los sábados y el puente son los mejores días y la mayoría empiezan a las <strong>14:00</strong>. El periodo de 2026 termina el <strong>25 de diciembre</strong>.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔥</b><span>Villancicos y candela</span></div><div><b>📅</b><span>20 nov – 25 dic</span></div><div><b>🎉</b><span>18 zambombas el 5 dic</span></div><div><b>🏛️</b><span>Zambomba BIC</span></div><div><b>🆓</b><span>Casi todas gratis</span></div></div>

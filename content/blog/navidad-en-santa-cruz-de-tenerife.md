@@ -64,7 +64,7 @@ Te dejo las fechas y los lugares 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> luces encendidas desde el <strong>19 de noviembre</strong>; <strong>mercadillo</strong> en la Alameda del 16 de diciembre al 6 de enero; <strong>Cabalgata de Papá Noel</strong> el 22 de diciembre a las 18:30; <strong>Fin de Año</strong> a las 22:00 en la plaza de La Candelaria; <strong>Cabalgata de Reyes</strong> el 5 de enero a las 19:00.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>2,3 M de luces LED</span></div><div><b>🛍️</b><span>Mercadillo Alameda</span></div><div><b>🎅</b><span>Cabalgata Papá Noel</span></div><div><b>❄️</b><span>Banda de los Copos</span></div><div><b>🎆</b><span>Fin de Año 22:00</span></div><div><b>👑</b><span>Reyes 5 ene</span></div></div>

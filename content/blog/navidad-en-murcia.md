@@ -55,7 +55,7 @@ Te cuento qué hay, con horarios 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cortylandia Murcia</strong> está en la avenida de la Libertad hasta el <strong>5 de enero</strong>, con pases gratis a las <strong>12:30, 13:30, 17:30, 18:30, 19:30 y 20:30</strong> (unos 15 minutos). El 24 y el 31 de diciembre y el 5 de enero el último es a las 19:30; el 25 de diciembre y el 1 de enero no hay. El <strong>Gran Árbol de la plaza Circular</strong> (10.º aniversario) ya está encendido desde el 6 de diciembre.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎄</b><span>Gran Árbol</span></div><div><b>💡</b><span>Luces desde el 21 nov</span></div><div><b>🎶</b><span>Cortylandia</span></div><div><b>🛍️</b><span>Muestra de Artesanía</span></div><div><b>🎡</b><span>Navilandia</span></div><div><b>⭐</b><span>Casa del Belén</span></div></div>

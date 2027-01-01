@@ -62,7 +62,7 @@ Te dejo los horarios de cada cosa y cómo combinarlo con la muralla iluminada �
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>pista de hielo</strong> y <strong>mercado de Navidad</strong> en la plaza de Santa Teresa; <strong>Casetas Chicas del Chico</strong> en el Mercado Chico (27 nov-7 ene); <strong>Casa de la Navidad</strong> (27 nov-5 ene); <strong>Belén Municipal</strong> en Superunda (4 dic-5 ene).</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🛍️</b><span>Mercado en Santa Teresa</span></div><div><b>🏠</b><span>Casa de la Navidad</span></div><div><b>🕊️</b><span>Belenes</span></div><div><b>🏰</b><span>Muralla de Ávila</span></div></div>

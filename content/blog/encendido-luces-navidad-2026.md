@@ -12,7 +12,7 @@ cover: /assets/img/blog/navidad-en-asturias-2026/portada.webp
 tags:
   - Actividades
 wide: true
-updated: 2026-12-15
+updated: 2027-01-01
 actividadesTitulo: 'Tours navideños para ver las luces'
 actividades:
   - t: "Tour navideño por Madrid: Plaza Mayor, Cortylandia y luces"
@@ -52,7 +52,7 @@ relacionados:
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📅</b><span>Calendario 2026</span></div><div><b>🕖</b><span>Hora y lugar</span></div><div><b>🚁</b><span>Encendidos con drones</span></div><div><b>🔗</b><span>Guía de cada ciudad</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Lo que queda</span><h2>El último encendido de 2026</h2></div>
+<div class="guide__head"><span class="eyebrow">El último</span><h2>El último encendido de 2026</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
 <li><span><strong><a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">Ciudad Rodrigo, pueblo ganador de Ferrero Rocher</a></strong> · Plaza Mayor</span><b>mié 16 dic</b></li>
 </ul></div>

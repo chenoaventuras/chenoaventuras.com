@@ -3,7 +3,7 @@ title: 'Monasterio de Yuste: donde el emperador Carlos V pasó sus últimos día
 seoTitle: 'Monasterio de Yuste: horario, precio y qué ver (Carlos V)'
 seoDescription: 'Monasterio de Yuste: dónde murió Carlos V (1558) y por qué está enterrado en El Escorial. Su historia, qué ver dentro y cómo llegar a La Vera.'
 date: 2026-10-10T09:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-01
 lugar: 'Monasterio de Yuste'
 lat: 40.1142
 lng: -5.7389
@@ -24,7 +24,7 @@ faq:
   - q: "¿Se puede visitar?"
     a: "Sí, lo gestiona Patrimonio Nacional, con entrada de pago. Por trabajos de mejora, el dormitorio de Carlos V está cerrado al público (diciembre de 2026)."
   - q: "¿Cuánto cuesta la entrada al Monasterio de Yuste?"
-    a: "Desde el 1 de enero de 2027, 9 € la básica y 5 € la reducida. Hasta el 31 de diciembre de 2026, 8 € y 5 €. La guía son 8 € más y la audioguía, 5 €."
+    a: "En 2027, 9 € la básica y 5 € la reducida. La guía son 8 € más y la audioguía, 5 €."
   - q: "¿Qué horario tiene el Monasterio de Yuste?"
     a: "De martes a domingo, de 10:00 a 18:00 de octubre a marzo y de 10:00 a 19:00 de abril a septiembre. El último acceso es una hora antes y los lunes cierra."
   - q: "¿Cuándo es gratis el Monasterio de Yuste?"
@@ -72,7 +72,7 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Junto a <strong>Cuacos de Yuste</strong>, en la comarca de La Vera, a 45 minutos de Plasencia.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita dura alrededor de <strong>una hora</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>General 2027</span><b>9 €</b></li><li><span>Reducida 2027</span><b>5 €</b></li><li><span>General hasta el 31 dic 2026</span><b>8 €</b></li><li><span>Miércoles y domingos desde las 15:00</span><b>Gratis*</b></li></ul><p>*Consulta quién puede entrar gratis en la web de Patrimonio Nacional.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>General 2027</span><b>9 €</b></li><li><span>Reducida 2027</span><b>5 €</b></li><li><span>Miércoles y domingos desde las 15:00</span><b>Gratis*</b></li></ul><p>*Consulta quién puede entrar gratis en la web de Patrimonio Nacional.</p></div>
 <div class="guide__tip"><h3>🕙 Horario</h3><p>De <strong>martes a domingo</strong>: 10:00-18:00 de octubre a marzo y 10:00-19:00 de abril a septiembre. Último acceso, una hora antes. <strong>Cierra los lunes</strong>.</p></div>
 <div class="guide__tip"><h3>🚧 Ojo</h3><p>El <strong>dormitorio de Carlos V</strong> está cerrado por trabajos de mejora, según Patrimonio Nacional (diciembre de 2026).</p></div>
 </div>

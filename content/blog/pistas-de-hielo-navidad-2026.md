@@ -45,7 +45,7 @@ relacionados:
 ---
 Patinar sobre hielo es uno de los planes más navideños que hay, y este año muchas ciudades vuelven a montar su **pista de hielo**, algunas de **hielo natural**. Te dejo las de **2026** ciudad por ciudad, con **fechas y precios**.
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛸️</b><span>16 ciudades</span></div><div><b>🧊</b><span>2 de hielo natural</span></div><div><b>💶</b><span>De 9 a 12 €</span></div><div><b>🧤</b><span>Lleva guantes</span></div></div>

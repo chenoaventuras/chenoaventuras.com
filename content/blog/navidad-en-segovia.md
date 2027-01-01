@@ -66,7 +66,7 @@ Te dejo horarios del mercado, qué ver con la Navidad en Segovia y cómo combina
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> encendido el <strong>4 de diciembre a las 19:00</strong> en la avenida del Acueducto; <strong>124 arcos de luz</strong> hasta el <strong>6 de enero</strong>; mercado de la Plaza Mayor <strong>hasta el 6 de enero</strong>, abierto de 11:00 a 15:00 y de 17:00 a 22:00 los viernes, sábados, domingos y festivos.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>🌉</b><span>124 arcos de luz</span></div><div><b>🛍️</b><span>21 casetas en la Plaza Mayor</span></div><div><b>🌳</b><span>Árbol Mágico</span></div><div><b>🚂</b><span>Tren turístico</span></div><div><b>🏰</b><span>Acueducto y Alcázar</span></div></div>

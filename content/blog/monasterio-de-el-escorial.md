@@ -26,12 +26,12 @@ actividades:
   - t: "Free tour teatralizado de Ana de Austria por El Escorial"
     u: "https://www.civitatis.com/es/el-escorial/free-tour-teatralizado-ana-austria/"
 faqTitulo: "Dudas sobre el Monasterio de El Escorial"
-updated: 2026-12-28
+updated: 2027-01-01
 faq:
   - q: "¿Cuánto cuesta entrar al Monasterio de El Escorial?"
-    a: "Desde el 1 de enero de 2027, 15 € la tarifa básica y 8 € la reducida, con los Museos de Arquitectura y Pintura incluidos. Hasta el 31 de diciembre de 2026 cuesta 14 € y 7 €. La guía son 8 € más y la audioguía, 5 €."
+    a: "En 2027, 15 € la tarifa básica y 8 € la reducida, con los Museos de Arquitectura y Pintura incluidos. La guía son 8 € más y la audioguía, 5 €."
   - q: "¿Cuándo es gratis el Monasterio de El Escorial?"
-    a: "De octubre a marzo, los miércoles y domingos de 15:00 a 18:00, según Patrimonio Nacional, para ciudadanos de la UE, de países iberoamericanos y residentes que enseñen un documento válido; estas entradas solo se sacan en taquilla. Además, hasta el 31 de diciembre de 2026 la visita solo a los Museos de Pintura y Arquitectura es gratuita (entrada en taquilla); en 2027 costará 8 € (4 € la reducida)."
+    a: "De octubre a marzo, los miércoles y domingos de 15:00 a 18:00, según Patrimonio Nacional, para ciudadanos de la UE, de países iberoamericanos y residentes que enseñen un documento válido; estas entradas solo se sacan en taquilla. La visita solo a los Museos de Pintura y Arquitectura, que era gratuita hasta 2026, cuesta ahora 8 € (4 € la reducida)."
   - q: "¿Quién entra gratis siempre en El Escorial?"
     a: "Los menores de 5 años, las familias numerosas, las personas en paro, los docentes en activo y las personas con una discapacidad del 33 % o más. Hay que enseñar el documento en taquilla. No vale para las Casitas del Príncipe y del Infante."
   - q: "¿Quién paga entrada reducida en El Escorial?"
@@ -57,18 +57,18 @@ Un edificio inmenso de granito a los pies de la sierra de Guadarrama, una biblio
 
 Te cuento cuánto cuesta, cuándo es gratis, el horario y qué ver dentro 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>15 €</strong> desde el 1 de enero de 2027 (reducida 8 €; guía 8 €, audioguía 5 €) y <strong>14 €</strong> hasta entonces. De octubre a marzo abre de <strong>martes a domingo de 10:00 a 18:00</strong> (último acceso a las 16:45) y <strong>cierra los lunes</strong> y los días 24, 25 y 31 de diciembre y 1 y 6 de enero. Es <strong>gratis los miércoles y domingos de 15:00 a 18:00</strong> (con documento de la UE, Iberoamérica o de residente, solo en taquilla), y los Museos de Pintura y Arquitectura son gratis por separado hasta el 31 de diciembre de 2026. Se compra online en la web de Patrimonio Nacional o en el Centro de Recepción de Visitantes, frente a la fachada norte.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>15 €</strong> en 2027 (reducida 8 €; guía 8 €, audioguía 5 €). De octubre a marzo abre de <strong>martes a domingo de 10:00 a 18:00</strong> (último acceso a las 16:45) y <strong>cierra los lunes</strong> y los días 24, 25 y 31 de diciembre y 1 y 6 de enero. Es <strong>gratis los miércoles y domingos de 15:00 a 18:00</strong> (con documento de la UE, Iberoamérica o de residente, solo en taquilla). Se compra online en la web de Patrimonio Nacional o en el Centro de Recepción de Visitantes, frente a la fachada norte.</div>
 
-<div class="article__callout">⚠️ <strong>Sube el 1 de enero de 2027:</strong> la entrada pasa de 14 € a <strong>15 €</strong> (reducida, 8 €). Si la compras antes en la web oficial de Patrimonio Nacional, <strong>mantienes el precio de 2026</strong> aunque vayas más tarde. Mira <a href="/blog/precios-patrimonio-nacional-2027.html">todos los precios de 2027</a>.</div>
+<div class="article__callout">💶 <strong>Precio nuevo en 2027:</strong> desde el 1 de enero la entrada cuesta <strong>15 €</strong> (reducida, 8 €). En 2026 eran 14 €. Mira <a href="/blog/precios-patrimonio-nacional-2027.html">todos los precios de 2027</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📚</b><span>Biblioteca</span></div><div><b>👑</b><span>Panteón de Reyes</span></div><div><b>⛪</b><span>Basílica</span></div><div><b>🏰</b><span>Palacios</span></div><div><b>🆓</b><span>Gratis algunas tardes</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de El Escorial</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>General 2027</span><b>15 €</b></li><li><span>Reducida 2027</span><b>8 €</b></li><li><span>Solo los Museos (2027)</span><b>8 €</b></li><li><span>General hasta el 31 dic 2026</span><b>14 €</b></li><li><span>Guía / audioguía</span><b>8 € / 5 €</b></li></ul></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>General 2027</span><b>15 €</b></li><li><span>Reducida 2027</span><b>8 €</b></li><li><span>Solo los Museos (2027)</span><b>8 €</b></li><li><span>Guía / audioguía</span><b>8 € / 5 €</b></li></ul></div>
 <div class="guide__tip"><h3>🕙 Horario (octubre-marzo)</h3><p>De <strong>martes a domingo, 10:00-18:00</strong>. Último acceso, 16:45. <strong>Cierra los lunes</strong>.</p></div>
-<div class="guide__tip"><h3>🆓 Gratis</h3><p>De octubre a marzo, <strong>miércoles y domingos de 15:00 a 18:00</strong>, con documento de la UE, Iberoamérica o de residente y solo en taquilla. Los Museos de Pintura y Arquitectura, gratis hasta el 31 de diciembre de 2026.</p></div>
+<div class="guide__tip"><h3>🆓 Gratis</h3><p>De octubre a marzo, <strong>miércoles y domingos de 15:00 a 18:00</strong>, con documento de la UE, Iberoamérica o de residente y solo en taquilla.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Cuenta con <strong>2-3 horas</strong> para verlo con calma: es enorme.</p></div>
 </div>
 
