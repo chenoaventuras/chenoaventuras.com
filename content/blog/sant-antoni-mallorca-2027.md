@@ -95,6 +95,8 @@ En **2027**, el santo cae en **domingo 17 de enero**, así que la gran noche, la
 
 <!--actividades-->
 
+<p>🐶 ¿Te pilla en la península? Así es <a href="/blog/san-anton-madrid-2027.html">San Antón en Madrid</a>, con la bendición de mascotas de la calle Hortaleza.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

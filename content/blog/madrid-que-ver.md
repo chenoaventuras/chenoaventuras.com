@@ -105,6 +105,8 @@ Un **palacio real**, un **templo egipcio** de más de dos mil años, la mayor co
 
 <p>🌸 ¿Vienes entre finales de febrero y mediados de marzo? La <a href="/blog/almendros-en-flor-2027.html">Quinta de los Molinos</a> se llena de almendros en flor. Es gratis.</p>
 
+<p>🐶 ¿Vienes en enero? El domingo 17 se bendicen mascotas en la calle Hortaleza: <a href="/blog/san-anton-madrid-2027.html">San Antón 2027 en Madrid</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

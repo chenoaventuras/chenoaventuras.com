@@ -78,6 +78,8 @@ El **14 de febrero de 2027 cae en domingo**, así que muchas parejas lo celebrar
 
 <p>🌸 Otro plan bonito y gratis: los <a href="/blog/almendros-en-flor-2027.html">almendros de la Quinta de los Molinos</a>, que suelen empezar a florecer entre mediados y finales de febrero.</p>
 
+<p>💘 La iglesia que guarda los restos atribuidos a San Valentín es la misma donde se bendicen las mascotas en enero: <a href="/blog/san-anton-madrid-2027.html">San Antón en Madrid</a>.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

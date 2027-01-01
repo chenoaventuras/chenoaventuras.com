@@ -98,6 +98,8 @@ Te cuento a qué hora es, dónde ponerte y qué son los biñuelos 👇
 
 <p>📅 Más planes, en las <a href="/blog/fiestas-enero-2027.html">fiestas de enero de 2027</a>, <a href="/blog/carantonas-acehuche-2027.html">Las Carantoñas de Acehúche</a> y el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<p>🐶 El mismo fin de semana, en la capital: <a href="/blog/san-anton-madrid-2027.html">San Antón en Madrid</a>, con la bendición de mascotas.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
