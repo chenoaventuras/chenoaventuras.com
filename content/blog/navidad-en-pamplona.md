@@ -53,7 +53,7 @@ faq:
   - q: "¿Dónde ver el belén en Pamplona?"
     a: "En el zaguán del Ayuntamiento se inaugura un belén el 30 de noviembre por la tarde, visitable hasta el 6 de enero."
   - q: "¿Cuándo es la Cabalgata de Reyes de Pamplona 2027?"
-    a: "El 5 de enero por la tarde. Es una edición especial porque se cumplen cien años de la primera cabalgata de Pamplona, organizada en 1927. El horario habitual que publica la asociación organizadora: a las 16:00 los Reyes cruzan el puente de la Magdalena en dromedario, a las 16:30 llegan al Portal de Francia, a las 17:00 a la plaza Consistorial y a las 19:00 sale la cabalgata de la calle Abejeras. Confírmalo antes de ir, por si cambia algo en el centenario."
+    a: "El 5 de enero por la tarde. Es una edición especial porque se cumplen cien años de la primera cabalgata de Pamplona, organizada en 1927. El horario: a las 16:00 los Reyes cruzan el puente de la Magdalena en dromedario, a las 16:30 llegan al Portal de Francia, a las 17:00 a la plaza Consistorial y a las 19:00 sale la cabalgata de la calle Abejeras. Este año no pasa por el paseo de Sarasate, que está en obras: termina en la plaza del Castillo y Espoz y Mina."
 relacionados:
   - navidad-en-san-sebastian
   - navidad-en-logrono
@@ -66,7 +66,7 @@ Te cuento el programa, el horario de las luces y lo que hay hasta Reyes 👇
 
 <div class="article__callout">💡 <strong>Encendido:</strong> lunes <strong>30 de noviembre</strong>, plaza Consistorial. Música desde las <strong>17:50</strong>, Argiluna a las <strong>18:20</strong> y encendido a las <strong>18:30</strong>. Gratis y al aire libre.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>: lo <a href="https://www.reyesmagospamplona.com/la-cabalgata/recorrido/" target="_blank" rel="noopener">habitual</a> es que los Reyes lleguen al puente de la Magdalena a las 16:00 y el desfile salga a las 19:00 de la calle Abejeras.</div>
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>: los Reyes llegan al puente de la Magdalena a las 16:00 y el desfile sale a las 19:00 de la calle Abejeras. Cambia de recorrido por las obras de Sarasate: <a href="/blog/cabalgata-de-reyes-2027.html">aquí lo tienes calle a calle</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Encendido 30 nov</span></div><div><b>🎻</b><span>Argiluna</span></div><div><b>🕓</b><span>Desde las 17:45</span></div><div><b>⭐</b><span>Belén del Ayuntamiento</span></div><div><b>🎅</b><span>Olentzero 24 dic</span></div></div>

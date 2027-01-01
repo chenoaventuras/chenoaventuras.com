@@ -58,7 +58,7 @@ Te cuento los horarios, cuántas luces hay y qué ver 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>túnel de luz</strong> de la calle Ancha con <strong>cinco pases diarios</strong> (18:00, 19:00, 20:00, 21:00 y 21:30) <strong>hasta el 7 de enero</strong>; <strong>310 arcos</strong> y más de 190 árboles iluminados en la ciudad y las pedanías.</div>
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 18:00 desde el Asilo de San Antón (los Reyes llegan en helicóptero a las 11:00 al Carlos Belmonte)</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>🌉</b><span>Túnel de luz 240 m</span></div><div><b>🎄</b><span>15 árboles de 11 m</span></div><div><b>💡</b><span>310 arcos</span></div><div><b>🎆</b><span>Fuegos artificiales</span></div><div><b>🎪</b><span>Luces de la Feria</span></div></div>

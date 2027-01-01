@@ -59,7 +59,7 @@ Madrid en Navidad tiene **más de 14 millones de bombillas**, muñecos que canta
 
 Te cuento las fechas de 2026, qué es gratis, qué se paga y cómo verlo todo en un día 👇
 
-<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
+<div class="article__callout">📅 <strong>Actualizado el 24 de diciembre:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado), Nochevieja y la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes</a> del 5 de enero, <strong>a las 18:00</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💡</b><span>Luces desde el 21 nov</span></div><div><b>🎶</b><span>Cortylandia</span></div><div><b>🛍️</b><span>Mercado de la Plaza Mayor</span></div><div><b>⛸️</b><span>Pistas de hielo</span></div><div><b>🎅</b><span>Mágicas Navidades</span></div><div><b>👑</b><span>Cabalgata de Reyes</span></div></div>
