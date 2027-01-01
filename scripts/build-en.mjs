@@ -54,7 +54,7 @@ const NAV = `
       <ul class="nav__links">
         <li><a href="/en/"{{CUR}}>Guides in English</a></li>
         <li><a href="/blog.html" hreflang="es" lang="es">Blog (Español)</a></li>
-        <li><a href="/mapa.html" hreflang="es">Map</a></li>
+        <li class="nav__maplink"><a href="/mapa.html" hreflang="es">Map</a></li>
         <li><a href="/contacto.html" hreflang="es">Contact</a></li>
         <li class="nav__social">
           <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>

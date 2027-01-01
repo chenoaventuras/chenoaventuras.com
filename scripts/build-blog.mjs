@@ -127,7 +127,7 @@ const NAV = `
       <ul class="nav__links">
         <li><a href="/index.html">Inicio</a></li>
         <li><a href="/blog.html"{{CUR_BLOG}}>Blog</a></li>
-        <li><a href="/mapa.html"{{CUR_MAPA}}>Mapa</a></li>
+        <li class="nav__maplink"><a href="/mapa.html"{{CUR_MAPA}}>Mapa</a></li>
         <li><a href="/equipo.html">Mi equipo</a></li>
         <li><a href="/servicios.html">Servicios</a></li>
         <li><a href="/contacto.html">Contacto</a></li>
