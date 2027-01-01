@@ -1,8 +1,9 @@
 ---
-title: 'San Fermín 2027: fechas, encierros, chupinazo y cómo organizarte'
-seoTitle: 'San Fermín 2027: fechas (6-14 julio), encierros y chupinazo'
-seoDescription: 'San Fermín 2027 en Pamplona: fechas aproximadas del 6 al 14 de julio, chupinazo, encierro a las 8:00, recorrido y consejos para ir sin agobios.'
+title: 'San Fermín 2027: fechas, chupinazo, encierros y qué días hay menos gente'
+seoTitle: 'San Fermín 2027: del 6 al 14 de julio, día a día'
+seoDescription: 'San Fermín 2027: del martes 6 al miércoles 14 de julio. Chupinazo a las 12:00, encierros a las 8:00, qué días hay menos gente y dónde ver el encierro.'
 date: 2026-12-22T09:00:00.000Z
+updated: 2027-01-01
 lugar: 'Sanfermines de Pamplona'
 provincia: 'Navarra'
 lat: 42.8169
@@ -19,7 +20,7 @@ eventoInfo:
   organizador: 'Ayuntamiento de Pamplona'
   web: 'https://www.pamplona.es/'
   precioMin: 0
-excerpt: 'Los Sanfermines de 2027 serían del 6 al 14 de julio: chupinazo, encierro a las 8:00 y fiestas. Fechas orientativas, recorrido, consejos y qué reservar con antelación.'
+excerpt: 'Los Sanfermines de 2027 son del 6 al 14 de julio. Chupinazo a las 12:00, encierro cada mañana a las 8:00 y cómo organizarte.'
 cover: /assets/img/blog/san-fermin-pamplona-2027/portada.webp
 tags:
   - Actividades
@@ -37,10 +38,14 @@ actividades:
     u: "https://www.civitatis.com/es/pamplona/olite-leyre-castillo-javier-ujue/"
 faqTitulo: "Dudas sobre San Fermín"
 faq:
+  - q: "¿Qué días hay menos gente en San Fermín 2027?"
+    a: "Los últimos, del lunes 12 al miércoles 14 de julio. Los más llenos serán el 6 y el 7, y el fin de semana del 10 y 11."
+  - q: "¿Qué es San Fermín Txikito y cuándo es en 2027?"
+    a: "Es la fiesta pequeña del Casco Viejo de Pamplona, a finales de septiembre. En 2026 fue el fin de semana del 26 y 27. Las fechas de 2027 aún no están anunciadas."
   - q: "¿Cuándo es San Fermín 2027?"
-    a: "Del 6 al 14 de julio de 2027, según los calendarios. El programa oficial del Ayuntamiento de Pamplona aún no está publicado, así que las horas de cada acto son orientativas."
+    a: "Del martes 6 al miércoles 14 de julio de 2027. Las fechas son las mismas todos los años; el programa con los actos sale en junio."
   - q: "¿Cuándo es el chupinazo?"
-    a: "El 6 de julio, hacia el mediodía, desde el balcón del Ayuntamiento. Es el cohete que abre las fiestas."
+    a: "El martes 6 de julio de 2027, a las 12:00, desde el balcón del Ayuntamiento. Es el cohete que abre las fiestas."
   - q: "¿A qué hora es el encierro?"
     a: "A las 8:00 de la mañana, del 7 al 14 de julio. Dura pocos minutos."
   - q: "¿Cuánto mide el recorrido del encierro?"
@@ -54,21 +59,23 @@ faq:
 ---
 Los **Sanfermines** son las fiestas más conocidas de **Pamplona** y de Navarra: el **chupinazo**, los **encierros** cada mañana, la ropa blanca con pañuelo rojo y nueve días de ambiente en el Casco Viejo.
 
-En **2027** caerían del **6 al 14 de julio**. Esto es lo que necesitas saber para organizarte 👇
+En **2027** son del **martes 6 al miércoles 14 de julio**. Esto es lo que necesitas saber para organizarte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>San Fermín 2027 sería del 6 al 14 de julio</strong>. El <strong>chupinazo</strong> es el <strong>6</strong> hacia el mediodía y los <strong>encierros</strong> son a las <strong>8:00</strong> del 7 al 14. <em>El programa oficial de 2027 aún no está publicado: las fechas y horas son orientativas.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>San Fermín 2027 es del martes 6 al miércoles 14 de julio</strong>. El <strong>chupinazo</strong> es el <strong>6 a las 12:00</strong> y hay <strong>encierro</strong> cada mañana a las <strong>8:00</strong>, del 7 al 14. <em>El programa completo sale en junio.</em></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚀</b><span>Chupinazo el 6</span></div><div><b>🐂</b><span>Encierro a las 8:00</span></div><div><b>🧣</b><span>Pañuelo rojo</span></div><div><b>🎆</b><span>Fiestas de noche</span></div><div><b>🛏️</b><span>Reserva ya</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario orientativo</h2><p>Sin programa oficial publicado: es el esquema habitual.</p></div>
-<ol class="guide__timeline">
-<li><b>6 jul</b><span>Chupinazo, hacia el mediodía, desde el Ayuntamiento</span></li>
-<li><b>7 jul</b><span>Primer encierro a las 8:00 y día de San Fermín, con la procesión por el Casco Viejo</span></li>
-<li><b>7-14 jul</b><span>Encierro cada mañana a las 8:00 y fiestas durante todo el día</span></li>
-<li><b>14 jul</b><span>Pobre de mí a medianoche: fin de las fiestas</span></li>
-</ol>
+<div class="guide__head"><span class="eyebrow">Día a día</span><h2>Calendario de San Fermín 2027</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Qué pasa</th><th>Gente</th></tr></thead><tbody><tr><td><strong>Mar 6</strong></td><td><strong>Chupinazo</strong> a las 12:00 en el Ayuntamiento</td><td>A tope</td></tr><tr><td><strong>Mié 7</strong></td><td>Primer encierro y procesión de San Fermín</td><td>A tope</td></tr><tr><td><strong>Jue 8 y vie 9</strong></td><td>Encierro a las 8:00 y fiesta todo el día</td><td>Mucha</td></tr><tr><td><strong>Sáb 10 y dom 11</strong></td><td>Fin de semana grande</td><td>A tope</td></tr><tr><td><strong>Lun 12 y mar 13</strong></td><td>Encierro, gigantes y conciertos</td><td>Menos</td></tr><tr><td><strong>Mié 14</strong></td><td>Último encierro y <strong>Pobre de mí</strong> a medianoche</td><td>Menos</td></tr></tbody></table></div>
+<p>La última columna es una estimación por cómo caen los días en 2027. Si solo quieres un día y no te gustan los agobios, elige <strong>lunes o martes</strong>.</p>
 
+<div class="guide__head"><span class="eyebrow">Cada día</span><h2>Cómo es un día en Sanfermines</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Plan</th></tr></thead><tbody><tr><td>6:45</td><td>Las <strong>dianas</strong>: la banda despierta a la ciudad</td></tr><tr><td>8:00</td><td><strong>Encierro</strong>. Dura entre dos y tres minutos</td></tr><tr><td>9:30</td><td><strong>Gigantes y cabezudos</strong>, lo mejor con niños</td></tr><tr><td>17:30</td><td>Desfile de mulillas, banda y peñas desde el Ayuntamiento</td></tr><tr><td>23:00</td><td><strong>Fuegos artificiales</strong> en la Ciudadela</td></tr></tbody></table></div>
+<p>Son las horas de 2026; confírmalas en el programa de 2027.</p>
+
+<div class="guide__head"><span class="eyebrow">Ver el encierro</span><h2>Dónde ver el encierro</h2></div>
+<ul class="checklist"><li><strong>Desde el vallado, gratis:</strong> el público va detrás de la segunda valla. Para tener hueco, llega unas dos horas antes, hacia las 6:00.</li><li><strong>Desde un balcón:</strong> se alquilan en Estafeta, Mercaderes o Santo Domingo. En 2026 costaban desde unos 60 a 100 € con desayuno. Reserva con meses.</li><li><strong>En la plaza de toros:</strong> ves la llegada. En 2026 las puertas abrían a las 6:00 y la entrada costaba de 4 a 12 €.</li><li><strong>Cualquier otro día del año:</strong> haz el <a href="/blog/recorrido-del-encierro-pamplona.html">recorrido del encierro a pie</a>, sin toros y sin prisa.</li></ul>
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/san-fermin-pamplona-2027/portada.webp" alt="Corredores y toros durante el encierro en la calle Estafeta de Pamplona" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El encierro</h3><p>Cada mañana, a las 8:00, seis toros bravos recorren unos 875 metros del Casco Viejo hasta la plaza de toros. Dura pocos minutos. Es el acto más conocido y el más peligroso.</p></div></li>
@@ -93,12 +100,10 @@ En **2027** caerían del **6 al 14 de julio**. Esto es lo que necesitas saber pa
 
 <!--actividades-->
 
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/recorrido-del-encierro-pamplona.html">recorrido del encierro a pie</a>.</p>
-
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas orientativas: aún no hay programa oficial de 2027 (consultado el 21 de diciembre de 2026). Horarios y distancias del encierro, según fuentes oficiales de Pamplona y la edición de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Running_of_the_Bulls_on_Estafeta_Street.jpg" target="_blank" rel="noopener">Atkins525</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Los_toros_piden_paso_(5929918083).jpg" target="_blank" rel="noopener">Asier Solana Bermejo</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Plaza_de_toros_de_Pamplona_tras_encierro.jpg" target="_blank" rel="noopener">BigSus</a> (CC BY 2.5), <a href="https://commons.wikimedia.org/wiki/File:Vallado_del_encierro_en_la_plaza_Consistorial_2.jpg" target="_blank" rel="noopener">JLVwiki</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Pobre_de_m%C3%AD_2012_1.jpg" target="_blank" rel="noopener">Iaramburu</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Sanfermines_Vaquillas_Pamplona_01.jpg" target="_blank" rel="noopener">Baltasar García</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:14_de_julio_d%C3%ADa_de_despedidas_(28903265487).jpg" target="_blank" rel="noopener">San Fermin Pamplona Navarra from España</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Pamplona-encierro-graffiti-abir82-02.jpg" target="_blank" rel="noopener">Abir Anwar from Sydney, Australia</a> (CC BY 2.0).</p>
+<p class="guide__note">Las fechas son fijas; el programa de 2027 aún no ha salido (consultado el 1 de enero de 2027). Horarios y distancias del encierro, según fuentes oficiales de Pamplona y la edición de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Running_of_the_Bulls_on_Estafeta_Street.jpg" target="_blank" rel="noopener">Atkins525</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Los_toros_piden_paso_(5929918083).jpg" target="_blank" rel="noopener">Asier Solana Bermejo</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Plaza_de_toros_de_Pamplona_tras_encierro.jpg" target="_blank" rel="noopener">BigSus</a> (CC BY 2.5), <a href="https://commons.wikimedia.org/wiki/File:Vallado_del_encierro_en_la_plaza_Consistorial_2.jpg" target="_blank" rel="noopener">JLVwiki</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Pobre_de_m%C3%AD_2012_1.jpg" target="_blank" rel="noopener">Iaramburu</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Sanfermines_Vaquillas_Pamplona_01.jpg" target="_blank" rel="noopener">Baltasar García</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:14_de_julio_d%C3%ADa_de_despedidas_(28903265487).jpg" target="_blank" rel="noopener">San Fermin Pamplona Navarra from España</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Pamplona-encierro-graffiti-abir82-02.jpg" target="_blank" rel="noopener">Abir Anwar from Sydney, Australia</a> (CC BY 2.0).</p>

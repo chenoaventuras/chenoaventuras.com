@@ -93,7 +93,7 @@ En **2027** será del **sábado 21 al domingo 29 de agosto**. Te cuento cómo es
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Reserva alojamiento pronto</b>: las fiestas llenan Bilbao.</li><li><b>Mira el programa oficial</b> cuando salga: los actos y los escenarios cambian cada año.</li><li><b>Combina con la ciudad</b>: <a href="/blog/bilbao-que-ver.html">qué ver en Bilbao</a>, el <a href="/blog/museo-guggenheim-bilbao.html">Guggenheim</a> y el Casco Viejo.</li><li><b>¿Con niños?</b>: ve de día. Los gigantes y cabezudos salen por la mañana.</li></ul></div>
 
-<p>Si te gustan las fiestas de verano, mira también la <a href="/blog/semana-grande-san-sebastian-2027.html">Semana Grande de San Sebastián</a>, que acaba el 15 de agosto, <a href="/blog/la-tomatina-bunol-2027.html">La Tomatina 2027</a> y <a href="/blog/san-fermin-pamplona-2027.html">San Fermín 2027</a>.</p>
+<p>Si te gustan las fiestas de verano, mira también la <a href="/blog/semana-grande-san-sebastian-2027.html">Semana Grande de San Sebastián</a>, que acaba el día que empieza la de Bilbao, <a href="/blog/la-tomatina-bunol-2027.html">La Tomatina 2027</a> y <a href="/blog/san-fermin-pamplona-2027.html">San Fermín 2027</a>.</p>
 
 <!--actividades-->
 
