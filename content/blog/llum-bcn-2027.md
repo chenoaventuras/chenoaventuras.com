@@ -102,7 +102,7 @@ Para completar el viaje: [qué ver en Barcelona en 3 días](/blog/barcelona-que-
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
-<p>📅 Más planes del mes, en <a href="/blog/fiestas-febrero-2027.html">las fiestas de febrero de 2027</a>.</p>
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-febrero-2027.html">las fiestas de febrero de 2027</a>. Antes, el 23 de enero, los <a href="/blog/tres-tombs-barcelona-2027.html">Tres Tombs</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

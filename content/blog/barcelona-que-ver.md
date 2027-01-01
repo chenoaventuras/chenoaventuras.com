@@ -106,6 +106,8 @@ Una basílica de **Gaudí** que lleva en obras desde 1882, un casco gótico de c
 <tr><td>Diciembre</td><td><a href="/blog/navidad-en-barcelona.html">Navidad en Barcelona</a></td></tr>
 </tbody></table></div>
 
+<p>🐴 <strong>¿Vas en enero?</strong> El sábado 23, la ciudad se llena de caballos y carros antiguos con los <a href="/blog/tres-tombs-barcelona-2027.html">Tres Tombs</a>. Es gratis.</p>
+
 <!--faq-->
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-cataluna-2027.html">carnavales de Cataluña</a> en 2027.</p>

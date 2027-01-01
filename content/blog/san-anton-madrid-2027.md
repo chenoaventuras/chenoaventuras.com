@@ -99,7 +99,7 @@ En **2027** cae en **domingo**, así que pinta a lleno. Te cuento a qué hora ir
 
 <!--faq-->
 
-<p>📅 Más planes del mes, en <a href="/blog/fiestas-enero-2027.html">las fiestas de enero de 2027</a>.</p>
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-enero-2027.html">las fiestas de enero de 2027</a>. Y si te gustan los caballos, los <a href="/blog/tres-tombs-barcelona-2027.html">Tres Tombs de Barcelona</a>, el 23.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

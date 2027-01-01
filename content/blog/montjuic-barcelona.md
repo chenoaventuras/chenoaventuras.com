@@ -94,6 +94,8 @@ Barcelona tiene una montaña con un castillo, un estadio olímpico, un palacio l
 
 Sigue por la ciudad: [qué ver en Barcelona en 3 días](/blog/barcelona-que-ver.html), el [Barrio Gótico](/blog/barrio-gotico-barcelona.html), los [Búnkers del Carmel](/blog/bunkers-del-carmel.html) y el [Park Güell](/blog/park-guell.html).
 
+<p>🐴 <strong>¿Vas en enero?</strong> El sábado 23, la ciudad se llena de caballos y carros antiguos con los <a href="/blog/tres-tombs-barcelona-2027.html">Tres Tombs</a>. Es gratis.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

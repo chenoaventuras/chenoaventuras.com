@@ -85,7 +85,7 @@ En **2027**, el santo cae en **domingo 17 de enero**, así que la gran noche, la
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y moverse</h2></div>
 <div class="guide__howto"><p><strong>En tren:</strong> la línea de SFM une Palma con sa Pobla. En 2026 pusieron trenes especiales durante toda la noche hacia sa Pobla y Manacor. SFM publica los horarios unos días antes.</p><p><strong>En coche:</strong> sa Pobla está en el norte de la isla, a unos 40 km de Palma. La noche de la revetla aparcar es difícil: deja el coche a las afueras y camina.</p><p><strong>Alojamiento:</strong> reserva con tiempo si quieres dormir cerca; si no, la opción cómoda es dormir en Palma o Alcúdia y volver en coche, con un conductor que no beba.</p></div>
 
-<p>📅 Más planes para este mes: <a href="/blog/fiestas-enero-2027.html">todas las fiestas de enero de 2027</a>, día a día.</p>
+<p>📅 Más planes para este mes: <a href="/blog/fiestas-enero-2027.html">todas las fiestas de enero de 2027</a>, día a día. En Barcelona, Sant Antoni se celebra con los <a href="/blog/tres-tombs-barcelona-2027.html">Tres Tombs</a>, el 23 de enero.</p>
 
 <p>🔥 El martes 19 de enero de 2027 es la <a href="/blog/sant-sebastia-palma-2027.html">Revetla de Sant Sebastià en Palma</a>: conciertos gratis en cinco plazas, hogueras y torrada en la calle.</p>
 
