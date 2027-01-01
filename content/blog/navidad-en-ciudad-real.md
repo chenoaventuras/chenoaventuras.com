@@ -48,7 +48,9 @@ faq:
   - q: "¿Hay carrusel y tren en Ciudad Real?"
     a: "Sí: un carrusel infantil en la Plaza Mayor del 27 de noviembre al 10 de enero (11:00-14:00 y 17:00-22:30) y un tren navideño en la plaza de la Constitución hasta el 6 de enero. También hay un tren turístico del 4 de diciembre al 5 de enero, con salida en la plaza del Pilar."
   - q: "¿Cuándo es la Cabalgata de Reyes de Ciudad Real?"
-    a: "El 5 de enero por la tarde. Este año cambia el recorrido del Heraldo Real, que termina en la Puerta de Toledo con dos pases de videomapping. El horario exacto de la cabalgata no está publicado."
+    a: "El martes 5 de enero de 2027 a las 18:30. Sale del Parque de Gasset y llega a la Plaza Mayor hacia las 20:00. En la calle Ruiz Morote los Reyes se bajan de las carrozas y siguen a pie."
+  - q: "¿Dónde entregar la carta a los Reyes en Ciudad Real?"
+    a: "A los pajes reales: el sábado 2 de enero en la plaza de la Constitución (18:30 a 20:30), el domingo 3 en Jugarama (18:00 a 20:00) y el lunes 4 en la Plaza Mayor (11:30 a 13:30)."
   - q: "¿Qué es la Noche de los Belenes?"
     a: "Una nueva actividad el 2 de enero, de 22:00 a 00:00, dentro del programa de la Navidad."
 relacionados:
@@ -56,13 +58,15 @@ relacionados:
   - navidad-en-aranjuez
   - navidad-en-jaen
   - pistas-de-hielo-navidad-2026
-updated: 2026-12-24
+updated: 2027-01-02
 ---
 **Ciudad Real** enciende la Navidad con un **árbol de 24 metros** en la Plaza Mayor, **mercado navideño ampliado** a las plazas del Pilar y de la Constitución, **tres belenes** y **Jugarama** para los niños. El programa llega hasta el **10 de enero**.
 
 Te dejo horarios y qué ver en la ciudad 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>Gran Mercado Navideño</strong> del 4 de diciembre al 6 de enero (11:00-15:00 y 17:00-23:00); <strong>belén monumental «La sombra de Herodes»</strong> del 2 de diciembre al 10 de enero; <strong>Cabalgata de Reyes</strong> el 5 de enero.</div>
+
+<div class="article__callout">👑 <strong>Cabalgata de Reyes, martes 5 de enero a las 18:30.</strong> Del Parque de Gasset a la Plaza Mayor (llega hacia las 20:00), por Alarcos, plaza del Pilar, Ramón y Cajal, General Rey, Mata, Pozo Concejo, avenida del Torreón, Palma, San Francisco y Ruiz Morote. Desde ahí, los Reyes van a pie. Más ciudades, en la <a href="/blog/cabalgata-de-reyes-2027.html">guía de cabalgatas 2027</a>.</div>
 
 <div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
