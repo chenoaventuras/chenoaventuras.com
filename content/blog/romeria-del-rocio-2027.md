@@ -1,9 +1,9 @@
 ---
 title: 'Romería del Rocío 2027: fechas, salto de la reja y cómo vivirla'
-seoTitle: 'Romería del Rocío 2027: fechas, programa y consejos'
-seoDescription: 'Romería del Rocío 2027: Pentecostés es el 16 de mayo. Presentación de hermandades, salto de la reja, procesión de la Virgen y cómo organizarte.'
+seoTitle: 'Rocío 2027: del 14 al 17 de mayo, camino y programa'
+seoDescription: 'El Rocío 2027 es del 14 al 17 de mayo. Cuándo salen las hermandades, lunes de Rocío, salto de la reja, qué pasa cada día y fechas de 2028.'
 date: 2026-12-23T20:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-01
 lugar: 'El Rocío'
 provincia: 'Huelva'
 lat: 37.1309
@@ -11,7 +11,7 @@ lng: -6.4863
 evento: true
 eventoInfo:
   nombre: 'Romería del Rocío 2027'
-  inicio: '2027-05-15T00:00:00+00:00'
+  inicio: '2027-05-14T00:00:00+00:00'
   fin: '2027-05-17T23:59:00+00:00'
   lugar: 'Aldea de El Rocío'
   localidad: 'Almonte'
@@ -38,6 +38,10 @@ actividades:
     u: "https://www.civitatis.com/es/huelva/paseo-barco-muelle-carabelas/"
 faqTitulo: "Dudas sobre la Romería del Rocío"
 faq:
+  - q: "¿Cuándo es el camino del Rocío 2027?"
+    a: "En la semana del 10 al 14 de mayo. En 2026, las hermandades de Sevilla salieron el miércoles y la de Huelva, el jueves; en 2027 serían el 12 y el 13 de mayo, por confirmar."
+  - q: "¿Cuándo es el lunes de Rocío 2027?"
+    a: "El lunes 17 de mayo de 2027, lunes de Pentecostés. Es el día de la procesión de la Virgen. En Almonte aparece como fiesta local; en otros municipios, mira el calendario de tu ayuntamiento."
   - q: "¿Cuándo es la Romería del Rocío 2027?"
     a: "Del viernes 14 al lunes 17 de mayo de 2027. El domingo de Pentecostés es el 16 y la Virgen sale en la madrugada del lunes 17."
   - q: "¿Dónde está ahora la Virgen del Rocío?"
@@ -74,6 +78,14 @@ En **2027**, Pentecostés cae el **domingo 16 de mayo**, así que la romería es
 <li><b>16 may (domingo)</b><span>Misa Pontifical (en 2026, a las 10:00) y rosario de las hermandades a medianoche</span></li>
 <li><b>17 may (lunes)</b><span>De madrugada, el <strong>salto de la reja</strong>. La Virgen recorre la aldea hasta mediodía, más o menos</span></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">El camino</span><h2>Cuándo es el camino del Rocío 2027</h2><p>Muchas hermandades salen entre el miércoles y el jueves antes de Pentecostés. Las que vienen de más lejos, antes.</p></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>En 2026</th><th>En 2027, si se repite</th></tr></thead><tbody><tr><td><strong>Sevilla</strong> (Triana, Salvador, Macarena, Cerro, Sur)</td><td>Mié 20 may</td><td>Mié 12 may</td></tr><tr><td><strong>Jerez</strong></td><td>Mié 20 may</td><td>Mié 12 may</td></tr><tr><td><strong>Sanlúcar</strong> (cruce del río)</td><td>—</td><td>Mié 12 may</td></tr><tr><td><strong>Huelva</strong></td><td>Jue 21 may</td><td>Jue 13 may</td></tr></tbody></table></div>
+<p>Las horas las publica cada hermandad unos días antes. La vuelta empieza después de la procesión del lunes.</p>
+
+<div class="guide__head"><span class="eyebrow">Otros años</span><h2>En qué fecha cae el Rocío cada año</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Año</th><th>Romería</th><th>Lunes de Rocío</th></tr></thead><tbody><tr><td>2026</td><td>22-25 de mayo</td><td>25 de mayo</td></tr><tr><td><strong>2027</strong></td><td><strong>14-17 de mayo</strong></td><td><strong>17 de mayo</strong></td></tr><tr><td>2028</td><td>2-5 de junio</td><td>5 de junio</td></tr></tbody></table></div>
+<p>Cambia porque depende de Pentecostés, que es 50 días después del Domingo de Resurrección. En 2027 la <a href="/blog/semana-santa-2027.html">Semana Santa</a> cae pronto, el 28 de marzo, y por eso el Rocío se adelanta.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

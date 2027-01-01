@@ -3,6 +3,7 @@ title: 'El astronauta de la Catedral de Salamanca y la rana de la suerte'
 seoTitle: 'Astronauta de la Catedral de Salamanca: dónde está y cómo verlo'
 seoDescription: 'Está en la Puerta de Ramos de la Catedral Nueva de Salamanca y se ve gratis desde la calle. Dónde mirar, por qué lo tallaron en 1992 y cómo encontrar la rana.'
 date: 2026-10-10T08:20:00.000Z
+updated: 2027-01-01
 lugar: 'Catedral Nueva de Salamanca'
 lat: 40.9604
 lng: -5.6662
@@ -15,7 +16,7 @@ wide: true
 faqTitulo: "Dudas sobre el astronauta y la rana de Salamanca"
 faq:
   - q: "¿Dónde está el astronauta de la Catedral de Salamanca?"
-    a: "En la Puerta de Ramos de la Catedral Nueva, en el lado de la calle Cardenal Pla y Deniel."
+    a: "En la Puerta de Ramos de la Catedral Nueva, la que da a la plaza de Anaya. Mirando la puerta de frente, en el lado izquierdo, por encima de la cabeza. Se ve gratis desde la calle."
   - q: "¿Por qué hay un astronauta en la Catedral de Salamanca?"
     a: "Se talló en la restauración de 1992 como símbolo del siglo XX, siguiendo la costumbre de los canteros de dejar figuras de su época."
   - q: "¿Dónde está la rana de Salamanca?"
@@ -73,6 +74,10 @@ Te cuento dónde está cada uno y su historia 👇
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Encontrarlos lleva <strong>media hora</strong>. Con las visitas por dentro, una mañana.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>Los dos se ven <strong>gratis desde la calle</strong>. Entrar en la catedral o en la Universidad es de pago.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Paso a paso</span><h2>Dónde está el astronauta exactamente</h2></div>
+<ol class="guide__timeline"><li><b>1</b><span>Ve a la <strong>plaza de Anaya</strong>, a 5 minutos de la Plaza Mayor.</span></li><li><b>2</b><span>Busca la <strong>Puerta de Ramos</strong>, la portada de la Catedral Nueva que da a la plaza. No hace falta entrar.</span></li><li><b>3</b><span>Ponte de frente y mira el lado <strong>izquierdo</strong> de la puerta, <strong>por encima de tu cabeza</strong>.</span></li><li><b>4</b><span>Está entre hojas talladas, con casco y botas. Cerca tienes el <strong>dragón del helado</strong>.</span></li></ol>
+<p>¿No lo ves? Haz una foto con zoom a toda esa parte y búscalo en la pantalla.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>¿Qué hace un astronauta en una catedral?</h2></div>
 <p>En <strong>1992</strong> se restauró la Puerta de Ramos de la Catedral Nueva. Siguiendo una vieja costumbre de los canteros, que dejaban figuras de su época en las obras, el cantero <strong>Miguel Romero</strong> añadió algunos detalles del siglo XX.</p><p>El más famoso es un <strong>astronauta</strong> flotando entre las hojas de piedra. Muy cerca hay otro: un <strong>dragón comiéndose un helado</strong> de cucurucho. Busca los dos.</p><div class="guide__legend"><h3>🐸 La rana de la suerte</h3><p>En la fachada plateresca de la Universidad hay una <strong>rana sobre una calavera</strong>. Dice la tradición que el estudiante que la encuentra sin ayuda <strong>aprueba los exámenes</strong>. Si no la ves... mala suerte. Pista: mira la columna de la derecha, sobre una de las calaveras.</p></div>
