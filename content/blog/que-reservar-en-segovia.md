@@ -83,6 +83,8 @@ Segovia se ve en un día desde Madrid. Esto es lo que yo reservaría. Mira tambi
 
 <p>🎟️ ¿Vas a visitar palacios y monasterios reales? Mira los <a href="/blog/precios-patrimonio-nacional-2027.html">precios de Patrimonio Nacional en 2027</a> y cuándo son gratis.</p>
 
+<p>🚶 <strong>¿Pasas el día en la ciudad?</strong> Mira la ruta a pie de <a href="/blog/segovia-que-ver.html">qué ver en Segovia en un día</a>, con horas y precios.</p>
+
 <!--faq-->
 
 <p class="guide__note">Los enlaces a actividades son de afiliado: si reservas por ellos, recibo una pequeña comisión sin coste extra para ti. Los precios y horarios cambian: confírmalos al reservar.</p>

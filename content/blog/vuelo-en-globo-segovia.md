@@ -130,6 +130,8 @@ Te queda todo el día por delante: sube al **Alcázar**, come **cochinillo** y a
 
 <p>💘 <strong>¿Plan en pareja?</strong> Mira estas <a href="/blog/san-valentin-2027-escapadas-romanticas.html">escapadas románticas para San Valentín 2027</a>.</p>
 
+<p>🚶 <strong>¿Pasas el día en la ciudad?</strong> Mira la ruta a pie de <a href="/blog/segovia-que-ver.html">qué ver en Segovia en un día</a>, con horas y precios.</p>
+
 <!--faq-->
 
 ¿Te animarías a volar en globo sobre Segovia? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más experiencias únicas por España, y échale un vistazo al resto del blog para tu próxima aventura.

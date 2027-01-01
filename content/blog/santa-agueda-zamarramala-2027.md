@@ -77,6 +77,8 @@ En <strong>2027</strong>, si se mantiene la regla habitual, la fiesta principal 
 
 <!--actividades-->
 
+<p>🚶 <strong>¿Pasas el día en la ciudad?</strong> Mira la ruta a pie de <a href="/blog/segovia-que-ver.html">qué ver en Segovia en un día</a>, con horas y precios.</p>
+
 <!--faq-->
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>

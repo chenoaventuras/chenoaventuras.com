@@ -94,6 +94,8 @@ Te dejo horarios del mercado, qué ver con la Navidad en Segovia y cómo combina
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Una tarde de Navidad en Segovia</h2><ul><li><b>Mañana</b>: Alcázar y Catedral, con menos gente y buena luz.</li><li><b>Tarde</b>: Mercado de la Plaza Mayor y Árbol Mágico.</li><li><b>19:00</b>: Acueducto con las luces y el paseo por la avenida.</li><li><b>Para cenar</b>: Cochinillo o judiones de La Granja. Más en mi guía del <a href="/blog/acueducto-de-segovia.html">Acueducto y qué ver en Segovia</a>.</li></ul></div>
 
 
+<p>🚶 <strong>¿Pasas el día en la ciudad?</strong> Mira la ruta a pie de <a href="/blog/segovia-que-ver.html">qué ver en Segovia en un día</a>, con horas y precios.</p>
+
 <!--faq-->
 
 <!--ferrero-finalistas-->

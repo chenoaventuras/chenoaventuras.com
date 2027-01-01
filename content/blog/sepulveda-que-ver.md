@@ -80,6 +80,8 @@ Te cuento qué ver y cómo organizar la visita 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva el cordero</b>: en fin de semana los restaurantes se llenan.</li><li><b>Empieza por San Salvador</b>: y sigue por las otras iglesias del románico.</li><li><b>Dedica tiempo a las Hoces</b>: buitres, miradores y senderos.</li><li><b>Calzado cómodo</b>: las calles son empinadas y empedradas.</li><li><b>Combínalo con Pedraza</b>: y los pueblos de colores de Segovia: están en la misma zona.</li></ul></div>
 
+<p>🚶 <strong>¿Pasas el día en la ciudad?</strong> Mira la ruta a pie de <a href="/blog/segovia-que-ver.html">qué ver en Segovia en un día</a>, con horas y precios.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

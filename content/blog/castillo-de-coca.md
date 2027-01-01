@@ -67,13 +67,13 @@ Te cuento horario, precio y cómo es la visita 👇
 <div class="guide__howto"><ul class="guide__prices">
 <li><span>Desde <strong>Cuéllar</strong></span><b>unos 35 km</b></li>
 <li><span>Desde <strong><a href="/blog/medina-del-campo-castillo-mota.html">Medina del Campo</a></strong></span><b>unos 42 km</b></li>
-<li><span>Desde <strong><a href="/blog/acueducto-de-segovia.html">Segovia</a></strong></span><b>unos 52 km</b></li>
+<li><span>Desde <strong><a href="/blog/segovia-que-ver.html">Segovia</a></strong></span><b>unos 52 km</b></li>
 <li><span>Desde <strong><a href="/blog/valladolid-que-ver.html">Valladolid</a></strong></span><b>unos 65 km</b></li>
 <li><span>Desde <strong><a href="/blog/avila-que-ver.html">Ávila</a></strong></span><b>unos 72 km</b></li>
 <li><span>Desde <strong>Madrid</strong></span><b>unos 143 km</b></li>
 </ul><p>El castillo está a las afueras del pueblo de Coca. La oficina de turismo está enfrente (en temporada alta; el resto del año atiende el Ayuntamiento).</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Castillo+de+Coca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para aprovechar la visita</h2><ul><li><b>Llama antes</b>: así te aseguras de que no coincide con el cierre del primer martes ni con un grupo.</li><li><b>Ve a última hora</b> para la foto: el ladrillo se pone casi naranja con el sol bajo.</li><li><b>Combínalo</b> con el <a href="/blog/medina-del-campo-castillo-mota.html">Castillo de la Mota</a>, en Medina del Campo, o con <a href="/blog/acueducto-de-segovia.html">Segovia</a>.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para aprovechar la visita</h2><ul><li><b>Llama antes</b>: así te aseguras de que no coincide con el cierre del primer martes ni con un grupo.</li><li><b>Ve a última hora</b> para la foto: el ladrillo se pone casi naranja con el sol bajo.</li><li><b>Combínalo</b> con el <a href="/blog/medina-del-campo-castillo-mota.html">Castillo de la Mota</a>, en Medina del Campo, o con <a href="/blog/segovia-que-ver.html">Segovia</a>.</li></ul></div>
 
 <!--faq-->
 

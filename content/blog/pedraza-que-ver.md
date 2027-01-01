@@ -115,6 +115,8 @@ Pedraza es de esos pueblos que se recorren en pocas horas pero que se quedan en 
 
 Y si vas por la provincia de Segovia, el plan más especial es verla desde el aire: te cuento cómo es el [vuelo en globo sobre Segovia](/blog/vuelo-en-globo-segovia.html).
 
+<p>🚶 <strong>¿Pasas el día en la ciudad?</strong> Mira la ruta a pie de <a href="/blog/segovia-que-ver.html">qué ver en Segovia en un día</a>, con horas y precios.</p>
+
 <!--faq-->
 
 

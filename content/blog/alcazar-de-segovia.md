@@ -92,6 +92,8 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y lo que no te puedes pe
 
 <p>⛲ <strong>Muy cerca:</strong> el <a href="/blog/palacio-real-la-granja.html">Palacio Real de La Granja</a>, con jardines gratis.</p>
 
+<p>🚶 <strong>¿Pasas el día en la ciudad?</strong> Mira la ruta a pie de <a href="/blog/segovia-que-ver.html">qué ver en Segovia en un día</a>, con horas y precios.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
