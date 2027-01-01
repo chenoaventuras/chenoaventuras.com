@@ -1,103 +1,110 @@
 ---
-title: 'Descenso del Sella: cuándo es, el recorrido de Arriondas a Ribadesella y cómo hacerlo en canoa'
-seoTitle: 'Descenso del Sella: fecha, recorrido y cómo bajarlo en canoa'
+title: 'Descenso del Sella 2027: fecha, programa, tren y dónde verlo'
+seoTitle: 'Descenso del Sella 2027: fecha, programa y dónde verlo'
+seoDescription: 'El Descenso del Sella 2027 será, previsiblemente, el sábado 7 de agosto. Horario de la salida, tren fluvial, dónde ver las piraguas, aparcar y acampar.'
 date: 2026-10-24T10:00:00.000Z
+updated: 2027-01-02
 lugar: 'Descenso del Sella'
 lat: 43.3894
 lng: -5.1866
 provincia: 'Asturias'
-excerpt: 'Descenso Internacional del Sella: cuándo es, recorrido de Arriondas a Ribadesella (unos 20 km), historia y cómo hacer el descenso en canoa como actividad.'
-cover: /assets/img/blog/descenso-del-sella/portada.webp
+excerpt: 'La Fiesta de las Piraguas, de Arriondas a Ribadesella: cuándo es en 2027, programa por horas, tren fluvial, dónde verlo, aparcar y acampar.'
+cover: /assets/img/blog/descenso-del-sella/salida.webp
+evento: true
+eventoInfo:
+  nombre: 'Descenso Internacional del Sella 2027'
+  inicio: '2027-08-07T10:00:00+02:00'
+  fin: '2027-08-07T23:59:00+02:00'
+  lugar: 'Puente de Arriondas'
+  localidad: 'Arriondas'
+  cp: '33540'
+  region: 'Asturias'
+  organizador: 'Comité Organizador del Descenso Internacional del Sella'
+  web: 'https://www.descensodelsella.com/'
+  precioMin: 0
 tags:
   - Actividades
   - Asturias
 wide: true
+actividadesTitulo: 'Planes en el Sella'
 actividades:
-  - t: "Barranquismo en Arriondas"
-    u: "https://www.civitatis.com/es/arriondas/barranquismo-arriondas/"
-  - t: "Descenso del Sella en canoa"
-    u: "https://www.civitatis.com/es/ribadesella/descenso-sella/"
-  - t: "Descenso del Sella desde Cangas de Onís"
+  - t: "🛶 Descenso del Sella en canoa"
     u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
+  - t: "💦 Barranquismo en Arriondas"
+    u: "https://www.civitatis.com/es/arriondas/barranquismo-arriondas/"
 faqTitulo: "Dudas sobre el Descenso del Sella"
 faq:
-  - q: "¿Cuándo es el próximo Descenso del Sella?"
-    a: "Se celebra el primer sábado de agosto posterior al día 2, con salida a las 12:00 desde el puente de Arriondas. En 2026 fue el 8 de agosto (88.ª edición); en 2027 tocaría el sábado 7 de agosto. Confirma la fecha oficial."
-  - q: "¿Cuánto cuesta hacer el descenso del Sella en canoa?"
-    a: "Las empresas de Arriondas lo ofrecen desde unos 35 € por persona (a octubre de 2026), con canoa, remo, chaleco y vuelta en autobús al punto de salida."
-  - q: "¿Qué rutas hay para bajar el Sella en canoa?"
-    a: "Las habituales salen de Arriondas: 7 km hasta Toraño (1-2 h), 12 km hasta Llordón (2,5-3 h) y 15 km hasta Llovio, cerca de Ribadesella (unas 4 h)."
-  - q: "¿Desde qué edad se puede hacer el descenso del Sella?"
-    a: "Normalmente desde los 6 años y 1,20 m de altura, en canoa doble o triple con un adulto. Confirma las condiciones con la empresa."
-  - q: "¿Cuándo se celebra?"
-    a: "El primer sábado de agosto posterior al día 2."
-  - q: "¿Qué recorrido tiene?"
-    a: "Unos 20 km, de Arriondas a Ribadesella."
+  - q: "¿Cuándo es el Descenso del Sella 2027?"
+    a: "Previsiblemente, el sábado 7 de agosto de 2027. Se celebra el primer sábado de agosto posterior al día 2. La organización todavía no ha publicado la fecha oficial."
+  - q: "¿A qué hora empieza el Descenso del Sella?"
+    a: "La salida es a las 12:00 en el puente de Arriondas. Antes, a las 10:00, hay un desfile, y a las 11:50 se recita la salida en verso. Los primeros llegan a Ribadesella poco después de las 13:00."
+  - q: "¿Dónde empieza y dónde acaba?"
+    a: "Empieza en Arriondas y termina en el puente de Ribadesella, tras unos 20 km. Algunas categorías acaban antes, en Llovio, a los 15 km."
+  - q: "¿Hay que pagar por ver el Descenso del Sella?"
+    a: "No. Verlo desde Arriondas, las orillas o Ribadesella es gratis. Solo se paga por el tren fluvial, la acampada y algunos aparcamientos."
+  - q: "¿Cuánto cuesta el tren fluvial del Sella?"
+    a: "En 2023 costaba 60 €, con bollo preñao y bebida. El precio de 2027 no está publicado. Los billetes salen a la venta unas semanas antes y se agotan."
+  - q: "¿Se puede bajar el Sella en canoa el día de la carrera?"
+    a: "Sí, pero más tarde. Empresas como Los Cauces anuncian salidas a las 13:00, 13:30 y 14:00 ese día. Hay que reservar con mucha antelación. Cualquier otro día es más tranquilo."
+  - q: "¿Dónde se puede acampar en el Sella?"
+    a: "Solo en la zona oficial. En 2026 fue el Prau de San Juan, en Ribadesella: 20 € por persona, o 10 € si entrabas después de las 8:00 del sábado. Acampar por libre está prohibido."
   - q: "¿Desde cuándo se celebra?"
-    a: "Desde 1930."
-  - q: "¿Se puede hacer como actividad?"
-    a: "Sí, hay descensos en canoa para visitantes."
-  - q: "¿Es Fiesta de Interés Turístico?"
-    a: "Sí, de interés turístico internacional desde 1980."
-seoDescription: 'Descenso del Sella: cuándo es, su historia, el recorrido de Arriondas a Ribadesella y cómo bajar el Sella en canoa: rutas de 7 a 15 km, precio y edad.'
-updated: 2026-12-29
+    a: "Nació de una excursión en 1929 y la primera carrera fue en 1932, con 13 participantes. Es Fiesta de Interés Turístico Internacional desde 1980."
+  - q: "¿Quién ganó el Descenso del Sella 2026?"
+    a: "Walter Bouzán y Alberto Llera, en K2, con 1 h 8 min 26 s y un solo segundo de ventaja."
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---
-Una **fiesta de piraguas** que baja el río Sella desde Arriondas hasta Ribadesella cada verano. El **Descenso Internacional del Sella** es la prueba más famosa del piragüismo español y, además, puedes hacer tú el descenso en canoa como actividad en temporada.
+Mil piragüistas corriendo hacia el agua con la piragua a cuestas, un tren lleno de gente que los persigue por la orilla y todo un valle de romería. Eso es el **Descenso del Sella**, la **Fiesta de las Piraguas** de Asturias.
 
-Te cuento cuándo es, qué recorrido hace y cómo hacerlo como actividad 👇
+Te cuento **cuándo es en 2027**, a qué hora pasa cada cosa y dónde ponerte para verlo 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Descenso del Sella</strong> es el <strong>primer sábado de agosto posterior al día 2</strong> (en 2027 sería el 7 de agosto; confirma la fecha oficial). Son unos <strong>20 km</strong> de Arriondas a Ribadesella y la salida es a las 12:00. Fiesta de Interés Turístico Internacional.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Descenso del Sella 2027</strong> será, previsiblemente, el <strong>sábado 7 de agosto</strong>. Sale a las <strong>12:00</strong> del puente de <strong>Arriondas</strong> y acaba en <strong>Ribadesella</strong>, tras unos <strong>20 km</strong>. Los primeros llegan poco después de las 13:00. Verlo es <strong>gratis</strong>. La organización aún no ha publicado la fecha oficial.</div>
+
+<div class="article__callout">🛶 <strong>¿Lo que quieres es remar tú?</strong> No hace falta que sea agosto ni que compitas. Tienes precios, recorridos y horarios en <a href="/blog/descenso-del-sella-en-canoa.html">bajar el Sella en canoa</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🛶</b><span>Canoas</span></div><div><b>📅</b><span>Cuándo es</span></div><div><b>🏞️</b><span>Arriondas a Ribadesella</span></div><div><b>🏁</b><span>La llegada</span></div><div><b>🎉</b><span>Ambiente</span></div></div>
+<div class="etiles"><div><b>🛶</b><span>Mil piragüistas</span></div><div><b>🚂</b><span>Tren fluvial</span></div><div><b>🥁</b><span>Desfile con gaitas</span></div><div><b>🧺</b><span>Comida en el prado</span></div><div><b>🎉</b><span>Verbena</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Descenso del Sella: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📅 Cuándo es</h3><p>El primer sábado de agosto posterior al día 2. En 2027 sería el <strong>sábado 7 de agosto</strong> (confirma la fecha oficial).</p></div>
-<div class="guide__tip"><h3>🛶 Recorrido</h3><p>Unos 20 km por el río Sella, de Arriondas a Ribadesella. La salida es a las 12:00.</p></div>
-<div class="guide__tip"><h3>🏅 Reconocimiento</h3><p>Fiesta de Interés Turístico Internacional desde 1980.</p></div>
-<div class="guide__tip"><h3>🎉 Ambiente</h3><p>Se la conoce popularmente como «Las Piraguas»: miles de aficionados en las orillas.</p></div>
-</div>
+<div class="guide__head"><span class="eyebrow">La fecha</span><h2>Cuándo es el Descenso del Sella 2027</h2></div>
+<p>La regla es siempre la misma: <strong>el primer sábado de agosto posterior al día 2</strong>. Con ella, en 2027 toca el <strong>sábado 7 de agosto</strong>, y sería la 89.ª edición. Hasta que la organización lo confirme, reserva con cancelación gratis.</p>
 
-<div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>
-<p>La primera edición fue en <strong>1930</strong>, impulsada por la excursión de 1929 en la que participó Alfonso Argüelles. En la edición de 1994 tomaron la salida más de <strong>1.400 embarcaciones</strong>. La prueba se canceló en 2020 y 2021. El récord absoluto masculino es de <strong>1 h 1 min 14 s</strong> (2009). Hoy conviven la prueba oficial y los descensos para visitantes.</p>
+<div class="guide__head"><span class="eyebrow">El programa</span><h2>Qué pasa a cada hora</h2><p>Horario del sábado en 2026. El de 2027 se publica unas semanas antes y suele ser casi igual.</p></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead><tbody><tr><td>10:00</td><td>Desfile con gaitas y charangas</td><td>Arriondas</td></tr><tr><td>11:50</td><td>Salida en verso y <em>Asturias, patria querida</em></td><td>Puente de Arriondas</td></tr><tr><td><strong>12:00</strong></td><td><strong>Salida de las piraguas</strong></td><td>Puente de Arriondas</td></tr><tr><td>12:15</td><td>Sale el tren fluvial</td><td>Estación de Arriondas</td></tr><tr><td>13:00</td><td>Llegan los primeros</td><td>Puente de Ribadesella</td></tr><tr><td>14:30</td><td>Comida campestre</td><td>Campos de Oba, en Llovio</td></tr><tr><td>17:00</td><td>Entrega de premios</td><td>Campos de Oba</td></tr><tr><td>20:00</td><td>Desfile de campeones</td><td>Ribadesella</td></tr><tr><td>23:00</td><td>Verbena</td><td>Ribadesella</td></tr></tbody></table></div>
+<p>La fiesta empieza antes. El <strong>viernes</strong> por la tarde es la ceremonia de apertura en Arriondas, y por la noche, <strong>L'Allume</strong>: bajan candelas por el río. En Ribadesella hay orquestas desde el miércoles.</p>
 
-<p>La primera edición competitiva fue en <strong>1932</strong>, con trece palistas. La <strong>Fiesta de las Piraguas</strong> (también de Interés Turístico Internacional) se celebra el viernes por la noche en Arriondas y el sábado por la noche en Ribadesella. Tras la prueba hay una comida asturiana de fabes y arroz con leche en los Campos de la Oba (Llovio), con entrega de trofeos. Además, un tren fluvial de Renfe une Arriondas y Ribadesella para seguir la prueba.</p>
+<div class="guide__head"><span class="eyebrow">Dónde verlo</span><h2>Los 4 mejores sitios para ver las piraguas</h2></div>
+<div class="guide__tips guide__tips--2"><div class="guide__tip"><h3>🏁 La salida, en Arriondas</h3><p>Lo más emocionante. Salen <strong>desde tierra</strong>, corriendo con la piragua hasta el agua. Ve muy temprano.</p></div><div class="guide__tip"><h3>🌉 La llegada, en Ribadesella</h3><p>Junto al puente. Ves el esprint final y ya estás donde sigue la fiesta. En 2026 también hubo pantalla gigante.</p></div><div class="guide__tip"><h3>🌿 A mitad de río</h3><p>Hacia <strong>Toraño</strong> o <strong>Llovio</strong> hay mucha menos gente. Pasan una vez, pero los ves de cerca.</p></div><div class="guide__tip"><h3>🚂 Desde el tren</h3><p>Acompaña a la carrera por la orilla, así que la sigues casi entera.</p></div></div>
+<figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/descenso-del-sella/portada.webp" alt="Piraguas llegando a Ribadesella con público y tiendas de campaña en la orilla" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">La llegada, con la orilla de Ribadesella llena.</figcaption></figure>
 
-<div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Cómo vivir el Descenso del Sella</h2><p>Como espectador o como piragüista.</p></div>
-<ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/descenso-del-sella/portada.webp" alt="Meta del Descenso del Sella con público en las orillas" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La llegada</h3><p>Ribadesella recibe a los piragüistas con las orillas llenas.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/descenso-del-sella/d2.webp" alt="Piragüistas durante el Descenso del Sella" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>En plena carrera</h3><p>Las embarcaciones bajan en grupo por el río.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/descenso-del-sella/d3.webp" alt="Canoas en el río Sella" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las canoas</h3><p>Las canoas bajan por el Sella en la versión para visitantes.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/descenso-del-sella/d4.webp" alt="Salida del Descenso del Sella con muchos participantes" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La salida</h3><p>Una multitud de piraguas en la salida.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/descenso-del-sella/arriondas.webp" alt="Río Sella en Arriondas" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El Sella</h3><p>El río en Arriondas, de donde salen los descensos.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/descenso-del-sella/arriondas2.webp" alt="Alquiler de canoas en Arriondas" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Alquiler de canoas</h3><p>Los puntos de alquiler están en Arriondas.</p></div></li>
-</ol>
+<div class="guide__head"><span class="eyebrow">El tren</span><h2>El tren fluvial del Sella: horario y precio</h2></div>
+<p>Lleva más de <strong>75 años</strong> siguiendo la carrera por la vía que va pegada al río. En 2026 salió de Arriondas a las <strong>12:15</strong>, quince minutos después que las piraguas.</p>
+<ul class="checklist"><li><strong>Precio:</strong> en 2023 eran <strong>60 €</strong>, con bollo preñao y bebida. El de 2027 no está publicado.</li><li><strong>Billetes:</strong> los vende Renfe. En 2023 salieron a mediados de julio y vuelan.</li><li><strong>Puedes subir antes:</strong> otros años sale a primera hora de Oviedo y te da tiempo a ver el desfile.</li><li><strong>Es puntual.</strong> Si te quedas a ver la salida, corre a la estación.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
-<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Hacerlo tú:</strong> Hay una actividad de descenso en canoa por el Sella con guía; consulta los enlaces de reserva en la ficha.</li><li><strong>Ribadesella:</strong> <a href='/blog/ribadesella-que-ver.html'>qué ver en la meta</a>.</li><li><strong>Cangas de Onís:</strong> <a href='/blog/cangas-de-onis-que-ver.html'>villa histórica</a> cercana.</li><li><strong>Lagos de Covadonga:</strong> <a href='/blog/lagos-de-covadonga.html'>a poca distancia</a>.</li></ul>
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y dónde aparcar</h2></div>
+<div class="guide__howto"><p><strong>En coche:</strong> Arriondas y Ribadesella están junto a la A-8, pero ese día <strong>se cortan calles</strong> y se aparca fatal. En 2026 hubo aparcamientos gratis a la salida de Ribadesella hacia Llanes (AS-379).</p><p><strong>En tren o autobús:</strong> es lo más cómodo. Los dos pueblos tienen estación.</p><p><strong>Entre Ribadesella y los Campos de Oba:</strong> en 2026, autobús gratis de 14:00 a 19:30.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Arriondas" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
-<!--enr-->
-<div class="guide__head"><span class="eyebrow">Hazlo tú</span><h2>Cómo bajar el Sella en canoa (sin ser deportista)</h2></div>
-<p>Fuera del día de la carrera, el Sella se convierte en el río más famoso de España para bajar en canoa por libre. Lo ofrecen decenas de empresas en <strong>Arriondas</strong>, en temporada de primavera a otoño. Funciona así: te dan la canoa (individual, doble o triple), el remo y el chaleco, una explicación de unos minutos, y bajas a tu ritmo. Al final, un autobús te devuelve al punto de salida.</p>
-<p>👉 Lo tienes con todo detalle (precios, paradas, niños, perros y qué llevar) en <a href="/blog/descenso-del-sella-en-canoa.html"><strong>bajar el Sella en canoa</strong></a>.</p>
-<ul>
-<li><strong>Ruta corta, 7 km</strong> (Arriondas – Toraño): 1-2 horas. Ideal con niños o si es tu primera vez.</li>
-<li><strong>Ruta media, 12 km</strong> (hasta Llordón): 2,5-3 horas. La más elegida.</li>
-<li><strong>Ruta larga, 15 km</strong> (hasta Llovio, casi en Ribadesella): unas 4 horas con paradas.</li>
-</ul>
-<p>Los precios parten de unos <strong>35 €</strong> por persona (consultados en octubre de 2026) y suele haber opción con pícnic. La edad mínima habitual es de <strong>6 años y 1,20 m</strong>, en canoa con un adulto. El agua del Sella es fría incluso en verano y hay tramos con poca profundidad, así que lo normal es acabar mojado: lleva <strong>escarpines o calzado que se pueda mojar</strong>, bañador, crema y ropa de recambio en el coche. El móvil, en una bolsa estanca.</p>
-<p><strong>Mejor época</strong>: de junio a septiembre, con el agua más templada. En julio y agosto reserva con antelación, y evita el fin de semana de la carrera: ese día el río es solo para los competidores.</p>
+<div class="guide__head"><span class="eyebrow">Dormir</span><h2>Dónde dormir y acampar en el Sella</h2></div>
+<p>Los hoteles de Arriondas, <a href="/blog/cangas-de-onis-que-ver.html">Cangas de Onís</a> y Ribadesella se llenan con <strong>meses de antelación</strong>. Si no encuentras, busca hacia <a href="/blog/llanes-que-ver.html">Llanes</a>, <a href="/blog/lastres-que-ver.html">Lastres</a> o Gijón.</p>
+<p><strong>Acampar por libre está prohibido.</strong> La zona oficial de 2026 fue el <strong>Prau de San Juan</strong>, en Ribadesella, con duchas y aseos: 20 € por persona, o 10 € si entrabas después de las 8:00 del sábado.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> Arriondas y Ribadesella están junto a la A-8. En los días de la carrera, <strong>llega con mucha antelación</strong>: se cortan calles.</p><p><strong>Sin coche:</strong> hay autobuses desde Oviedo a Arriondas; <strong>confirma horarios</strong>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Arriondas" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__head"><span class="eyebrow">Participar</span><h2>¿Puedo bajar el río ese día?</h2></div>
+<p><strong>En la carrera</strong>, solo con licencia federativa e inscripción. <strong>Como turista, sí</strong>, pero cuando ya han pasado los palistas: Los Cauces, por ejemplo, anuncia salidas a las <strong>13:00, 13:30 y 14:00</strong>. Vas con las orillas llenas de gente animando.</p>
+<figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/descenso-del-sella/d3.webp" alt="Turistas con remos esperando turno para subir a las canoas en el río Sella" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Canoas de alquiler, el resto del verano.</figcaption></figure>
+<p>¿Prefieres calma? Ve otro día. Cuesta <strong>unos 35 €</strong> por adulto: <a href="/blog/descenso-del-sella-en-canoa.html">todo sobre la bajada en canoa</a>.</p>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>El Sella, bien planificado</h2><ul><li><b>Si vas a verlo</b>: Mira el desfile en Ribadesella; reserva alojamiento con meses de antelación.</li><li><b>Si lo haces tú</b>: Reserva la actividad con antelación y lleva ropa de baño y calzado de agua.</li><li><b>Seguridad</b>: Haz caso al guía; el río tiene tramos con corriente.</li><li><b>Combínalo</b>: con Covadonga y Ribadesella.</li></ul></div>
+<!--actividades-->
+
+<div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>De una excursión de amigos a mil piraguas</h2></div>
+<ul><li><strong>1929:</strong> Dionisio de la Huerta y unos amigos bajan en piragua un trozo del río Piloña. De ahí salió todo.</li><li><strong>1932:</strong> primera carrera, con <strong>trece</strong> participantes.</li><li><strong>1994:</strong> más de <strong>1.400 embarcaciones</strong> en la salida.</li><li><strong>El récord:</strong> 1 h 1 min 14 s, de Julio Martínez y Miguel Fernández Castañón, en 2009.</li><li><strong>La reina del Sella:</strong> Mara Santos, con 22 victorias.</li><li><strong>2026:</strong> ganaron Walter Bouzán y Alberto Llera por <strong>un segundo</strong>.</li></ul>
+<figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/descenso-del-sella/d2.webp" alt="Tres palistas remando en el Descenso Internacional del Sella" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Los de delante bajan los 20 km en poco más de una hora.</figcaption></figure>
+
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para no sufrirlo</h2><ul><li><b>Elige un solo pueblo</b>: o ves la salida o ves la llegada. Las dos, solo en tren.</li><li><b>Vístete de sellero</b>: chaleco, montera y collar de flores. Darás menos el cante que sin ellos.</li><li><b>Con niños, por la mañana</b>: desfile y salida. La noche es otra historia.</li><li><b>Quédate unos días</b>: <a href="/blog/ribadesella-que-ver.html">Ribadesella</a>, la <a href="/blog/cueva-de-tito-bustillo.html">cueva de Tito Bustillo</a> y los <a href="/blog/lagos-de-covadonga.html">Lagos de Covadonga</a> están al lado.</li></ul></div>
 
 <!--faq-->
 
+<p>📅 Más fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Descenso_internacional_del_Sella_2016_02.jpg" target="_blank" rel="noopener">Ricardo Yagüe</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Descenso_internacional_del_Sella_2016_01.jpg" target="_blank" rel="noopener">Ricardo Yagüe</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Descenso_del_Sella_2006_1.jpg" target="_blank" rel="noopener">ctrlw</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Descenso_Del_Sella_79_Edici%C3%B3n_(117709121).jpeg" target="_blank" rel="noopener">Fernando Garoz Crespo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Arriondas_-_r%C3%ADo_Sella_8.jpg" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Arriondas_-_r%C3%ADo_Sella_5.jpg" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Datos consultados el 2 de enero de 2027. Programa, aparcamiento y acampada de 2026 según Asturias Mundial, Conocer Asturias y Comer en Asturias; tren, según miGijón (2023); salidas en canoa y récords, según Los Cauces. Todo puede cambiar en 2027: confírmalo en la <a href="https://www.descensodelsella.com/" target="_blank" rel="noopener">web oficial</a>. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Descenso_internacional_del_Sella_2016_02.jpg" target="_blank" rel="noopener">Ricardo Yagüe</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Descenso_internacional_del_Sella_2016_01.jpg" target="_blank" rel="noopener">Ricardo Yagüe</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Descenso_del_Sella_2006_1.jpg" target="_blank" rel="noopener">ctrlw</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Descenso_Del_Sella_79_Edici%C3%B3n_(117709121).jpeg" target="_blank" rel="noopener">Fernando Garoz Crespo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Arriondas_-_r%C3%ADo_Sella_8.jpg" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Arriondas_-_r%C3%ADo_Sella_5.jpg" target="_blank" rel="noopener">Zarateman</a> (CC BY-SA 3.0).</p>

@@ -1,8 +1,9 @@
 ---
-title: 'Bajar el Sella en canoa: precio, recorridos, horarios y con niños'
-seoTitle: 'Bajar el Sella en canoa: precio, recorrido y horarios'
+title: 'Descenso del Sella en canoa: precio, recorridos, horarios y con niños'
+seoTitle: 'Descenso del Sella en canoa: precio, recorrido y horarios'
 seoDescription: 'Descenso del Sella en canoa desde Arriondas: cuánto cuesta, recorridos de 8 a 17 km, horarios, edad mínima, con niños o perro y qué llevar para bajarlo.'
 date: 2026-12-28T21:20:00.000Z
+updated: 2027-01-02
 lugar: 'Arriondas'
 provincia: 'Asturias'
 lat: 43.3894
@@ -71,8 +72,8 @@ Es el plan estrella de Asturias: remas un rato, paras en una playita, te comes e
 <p><strong>Niños, sí.</strong> Desde los 5 años y 1,15 m en unas empresas, 6 años y 1,20 m en otras. Van en canoa triple, en medio, con dos adultos. Todos tienen que <strong>saber nadar</strong>.</p>
 <p><strong>Perros, en algunas.</strong> Pregunta al reservar: hay empresas que los dejan subir gratis. Cánsalo antes, que al río se tiran solos.</p>
 
-<div class="guide__head"><span class="eyebrow">Cuidado con la fecha</span><h2>El día de la carrera no</h2></div>
-<p>En agosto se celebra el <strong>Descenso Internacional</strong>, con miles de piragüistas. En 2027 tocaría el <strong>sábado 7 de agosto</strong>. Ese día el río es para la carrera y Arriondas, una fiesta enorme. Te lo cuento en el post del <a href="/blog/descenso-del-sella.html">Descenso del Sella</a>.</p>
+<div class="guide__head"><span class="eyebrow">Cuidado con la fecha</span><h2>El día de la carrera, mejor no</h2></div>
+<p>En agosto se celebra el <strong>Descenso Internacional</strong>, con miles de piragüistas. En 2027 tocaría el <strong>sábado 7 de agosto</strong>. Algunas empresas bajan ese día, pero solo desde las <strong>13:00</strong>, cuando ya ha pasado la carrera, y se llena. Si te apetece la fiesta, mira el <a href="/blog/descenso-del-sella.html">programa del Descenso del Sella 2027</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Arriondas</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> Arriondas está a unos 50 minutos de Gijón y a una hora de Oviedo. Cangas de Onís queda a 10 minutos y Ribadesella, a 20. Casi todas las empresas tienen aparcamiento gratis.</p><p><strong>Sin coche:</strong> hay autobús desde Oviedo y Gijón, y el tren de cercanías de ancho métrico para en Arriondas. Va despacio: mira los horarios.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Arriondas" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
