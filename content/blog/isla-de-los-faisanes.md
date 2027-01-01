@@ -1,8 +1,9 @@
 ---
 title: 'Isla de los Faisanes: a quién pertenece y por qué cambia de país'
-seoTitle: 'Isla de los Faisanes: a quién pertenece, quién vive y cómo verla'
-seoDescription: '¿De quién es la Isla de los Faisanes? De España de febrero a julio y de Francia de agosto a enero. No se visita, pero se ve desde Behobia (Irun).'
+seoTitle: 'Isla de los Faisanes: de quién es en cada mes y cómo verla'
+seoDescription: '¿De quién es la Isla de los Faisanes? De Francia hasta el 31 de enero y de España desde el 1 de febrero. Por qué cambia, qué hay y desde dónde verla.'
 date: 2026-10-10T10:00:00.000Z
+updated: 2027-01-01
 lugar: 'Isla de los Faisanes'
 lat: 43.3428
 lng: -1.7653
@@ -14,6 +15,10 @@ tags:
 wide: true
 faqTitulo: "Dudas sobre la Isla de los Faisanes"
 faq:
+  - q: "¿Qué hay en la Isla de los Faisanes?"
+    a: "Árboles y un monumento que recuerda la paz de 1659. No hay casas ni faisanes."
+  - q: "¿Cuánto mide la Isla de los Faisanes?"
+    a: "Unos 224 metros de largo y 41 de ancho como máximo: menos de una hectárea."
   - q: "¿Qué tratado se firmó en la Isla de los Faisanes?"
     a: "El Tratado de los Pirineos, firmado el 7 de noviembre de 1659 por Luis de Haro, por España, y el cardenal Mazarino, por Francia. Puso fin a la guerra que ambos países mantenían desde 1635."
   - q: "¿Desde cuándo la Isla de los Faisanes cambia de país cada seis meses?"
@@ -66,7 +71,6 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-gipuzkoa-chenoaventuras.pdf
 guiaTitulo: 'Guía Gipuzkoa en PDF'
-updated: 2026-12-15
 ---
 En el río Bidasoa, entre **Irun** y **Hendaya**, hay una isla diminuta que **cambia de país cada seis meses**: de febrero a julio es española y de agosto a enero, francesa. Es la **Isla de los Faisanes**, el condominio más pequeño del mundo.
 
@@ -86,8 +90,12 @@ Y aquí se firmó la paz entre España y Francia en 1659. Te lo cuento 👇
 <div class="guide__tip"><h3>🚫 Visitas</h3><p><strong>No se puede entrar</strong> por libre. Se ve desde la orilla.</p></div>
 </div>
 
+<div class="guide__head"><span class="eyebrow">Mes a mes</span><h2>¿De quién es hoy la Isla de los Faisanes?</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Fechas</th><th>País</th><th>Días</th></tr></thead><tbody><tr><td>1 febrero – 31 julio</td><td>🇪🇸 <strong>España</strong></td><td>181</td></tr><tr><td>1 agosto – 31 enero</td><td>🇫🇷 <strong>Francia</strong></td><td>184</td></tr></tbody></table></div>
+<p>El próximo cambio es el <strong>1 de febrero de 2027</strong>, cuando pasa de Francia a España. Francia la tiene tres días más al año; en los bisiestos, dos.</p>
+
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>¿A quién pertenece la Isla de los Faisanes?</h2></div>
-<p>A los dos países. En <strong>1659</strong> se firmó aquí el <strong>Tratado de los Pirineos</strong>, que puso fin a la guerra entre España y Francia. Se eligió esta isla porque estaba justo en medio: ninguno de los dos reyes tenía que pisar el territorio del otro.</p><p>Desde entonces es un <strong>condominio</strong>: España la administra del <strong>1 de febrero al 31 de julio</strong> y Francia del <strong>1 de agosto al 31 de enero</strong>. Los encargados son los comandantes de marina de San Sebastián y de Bayona, que se pasan el «turno» cada medio año.</p><div class="guide__legend"><h3>💍 Una boda real</h3><p>En 1660 la isla volvió a ser protagonista: aquí se entregó a la infanta <strong>María Teresa</strong>, hija de Felipe IV, para casarse con <strong>Luis XIV</strong> de Francia. Pintores como Velázquez trabajaron en la decoración del encuentro.</p></div>
+<p>A los dos países. En <strong>1659</strong> se firmó aquí el <strong>Tratado de los Pirineos</strong>, que puso fin a la guerra entre España y Francia. Se eligió esta isla porque estaba justo en medio: ninguno de los dos reyes tenía que pisar el territorio del otro.</p><p>El reparto actual llegó con el <strong>Tratado de Bayona de 1856</strong>, que la convirtió en <strong>condominio</strong>: España la administra del <strong>1 de febrero al 31 de julio</strong> y Francia del <strong>1 de agosto al 31 de enero</strong>. Los encargados son los comandantes de marina de San Sebastián y de Bayona, que se pasan el «turno» cada medio año.</p><div class="guide__legend"><h3>💍 Una boda real</h3><p>En 1660 la isla volvió a ser protagonista: aquí se entregó a la infanta <strong>María Teresa</strong>, hija de Felipe IV, para casarse con <strong>Luis XIV</strong> de Francia. Pintores como Velázquez trabajaron en la decoración del encuentro.</p></div>
 
 <!--enr-->
 <div class="guide__head"><span class="eyebrow">Cronología</span><h2>La historia de la Isla de los Faisanes en fechas</h2></div>
@@ -102,7 +110,7 @@ Y aquí se firmó la paz entre España y Francia en 1659. Te lo cuento 👇
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en la Isla de los Faisanes</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/isla-de-los-faisanes/isla.webp" alt="Isla de los Faisanes en el río Bidasoa" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La isla</h3><p>Unos 200 metros de largo, cubiertos de árboles, en mitad del río.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/isla-de-los-faisanes/isla.webp" alt="Isla de los Faisanes en el río Bidasoa" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La isla</h3><p>Unos 224 metros de largo y 41 de ancho, cubiertos de árboles, en mitad del río.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/isla-de-los-faisanes/bidasoa.webp" alt="Río Bidasoa junto a la Isla de los Faisanes" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El Bidasoa</h3><p>Desde el paseo del río ves la isla con España y Francia a cada lado.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/isla-de-los-faisanes/hondarribia.webp" alt="Hondarribia vista desde Hendaya" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Hondarribia y Hendaya</h3><p>A 10 minutos: el casco histórico de Hondarribia y la playa de Hendaya.</p></div></li>
 </ol>
@@ -122,7 +130,7 @@ Y aquí se firmó la paz entre España y Francia en 1659. Te lo cuento 👇
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/guia-monte-igueldo.html">Monte Igueldo</a>, <a href="/blog/pasaia-que-ver.html">qué ver en Pasaia</a> y <a href="/blog/cuevas-de-zugarramurdi.html">Zugarramurdi</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">El traspaso</span><h2>Cómo cambia de país cada seis meses</h2></div>
-<p>Cada <strong>1 de febrero</strong> pasa a España y cada <strong>1 de agosto</strong> a Francia. Mientras escribo esto (diciembre de 2026) la administra Francia, y <strong>el 1 de febrero de 2027</strong> volverá a manos españolas. La responsabilidad recae en los comandantes navales de <strong>San Sebastián</strong> y <strong>Bayona</strong>, que actúan como representantes de cada Estado. Según la prensa, el relevo se hace en una ceremonia sencilla, con poca gente, y hasta 2012 se hacía por correspondencia. Las fuentes no coinciden del todo en cómo es el acto, así que no esperes un evento público: la isla sigue cerrada al visitante.</p>
+<p>Cada <strong>1 de febrero</strong> pasa a España y cada <strong>1 de agosto</strong> a Francia. En España, la <strong>Armada</strong> se encarga de su seguridad durante esos meses. La responsabilidad recae en los comandantes navales de <strong>San Sebastián</strong> y <strong>Bayona</strong>, que actúan como representantes de cada Estado. Según la prensa, el relevo se hace en una ceremonia sencilla, con poca gente, y hasta 2012 se hacía por correspondencia. Las fuentes no coinciden del todo en cómo es el acto, así que no esperes un evento público: la isla sigue cerrada al visitante.</p>
 
 <!--faq-->
 

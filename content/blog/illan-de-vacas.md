@@ -1,21 +1,25 @@
 ---
-title: 'Illán de Vacas: el pueblo más pequeño de España'
-seoTitle: 'Illán de Vacas: el pueblo con menos habitantes de España'
-seoDescription: 'Illán de Vacas (Toledo) es el municipio con menos habitantes de España. Cuántos vecinos tiene, por qué sigue existiendo y cómo llegar.'
+title: 'Illán de Vacas y los pueblos con menos habitantes de España (INE 2026)'
+seoTitle: 'Pueblos con menos habitantes de España: lista 2026'
+seoDescription: 'El pueblo con menos habitantes de España ya no es Illán de Vacas (6): es Torremontalbo, con 4. Lista con datos del INE de 2026 y qué ver.'
 date: 2026-10-10T08:50:00.000Z
-updated: 2026-12-15
+updated: 2027-01-01
 lugar: 'Illán de Vacas'
 lat: 39.9694
 lng: -4.5575
-excerpt: 'Illán de Vacas (Toledo) es el municipio con menos habitantes de España: apenas unos pocos vecinos censados (entre 1 y 3 según el INE). Historia, qué ver y cómo llegar a este pueblo de Toledo.'
+excerpt: 'Illán de Vacas (Toledo) fue durante años el municipio con menos habitantes de España. En 2026 tiene 6 y lo supera Torremontalbo, con 4. La lista completa, qué ver y cómo llegar.'
 cover: /assets/img/blog/illan-de-vacas/portada.webp
 tags:
   - Pueblos
   - Castilla-La Mancha
 wide: true
 faq:
-  - q: "¿Cuál es el pueblo más pequeño de España?"
-    a: "Por habitantes, Illán de Vacas (Toledo). El INE lo ha contado con entre 1 y 3 vecinos censados en los últimos años, según la fuente y la fecha; el alcalde ha hablado de unos 7 u 8 personas que viven de hecho. Otros núcleos tienen menos gente, pero no son municipios y por eso no entran en el ranking."
+  - q: "¿Cuál es el pueblo con menos habitantes de España?"
+    a: "Torremontalbo, en La Rioja, con 4 habitantes a 1 de enero de 2026, según el INE. Le siguen Villanueva de Gormaz (Soria), con 5, e Illán de Vacas (Toledo) y Torremochuela (Guadalajara), con 6."
+  - q: "¿Cuántos habitantes tiene Illán de Vacas?"
+    a: "Seis en 2026: tres hombres y tres mujeres, según el INE. En 2025 eran 8 y en 2024, solo 2."
+  - q: "¿Cuál es el pueblo más pequeño de España en tamaño?"
+    a: "Por superficie, Llocnou de la Corona, junto a València: 0,0128 km² y seis calles. Viven allí más de cien personas."
   - q: "¿Dónde está Illán de Vacas?"
     a: "En la provincia de Toledo, a 23 km de Talavera de la Reina y 88 km de Madrid."
   - q: "¿Qué ver en Illán de Vacas?"
@@ -51,23 +55,28 @@ actividades:
   - t: "Tirolina en Toledo"
     u: "https://www.civitatis.com/es/toledo/tirolina-toledo/"
 ---
-Tiene ayuntamiento, alcalde, iglesia y fiestas... y **muy pocos vecinos**. **Illán de Vacas**, en Toledo, es el **municipio con menos habitantes de España**: el INE lo ha contado con entre **1 y 3** censados en los últimos años (las cifras cambian de un año a otro y de una fuente a otra).
+Tiene ayuntamiento, alcalde, iglesia y fiestas… y **seis vecinos**. **Illán de Vacas**, en Toledo, ha sido durante años el **municipio con menos habitantes de España**. Pero en los datos de **2026** ya no es el primero: lo supera **Torremontalbo**, en La Rioja, con **cuatro**.
 
-Te cuento cómo ha llegado a esto y qué te vas a encontrar si vas 👇
+Aquí tienes la lista con los datos oficiales, la historia de Illán de Vacas y qué te vas a encontrar si vas 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Illán de Vacas</strong> (Toledo) es el municipio con menos habitantes de España: el INE lo cuenta con entre 1 y 3 censados (varía por año; consulta la cifra actual). Está a 23 km de Talavera de la Reina y 46 de Toledo, y se recorre en unos 15 minutos.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el pueblo con menos habitantes de España es <strong>Torremontalbo (La Rioja)</strong>, con <strong>4</strong>, según el INE (1 de enero de 2026). <strong>Illán de Vacas (Toledo)</strong> tiene <strong>6</strong>. En 2024 tenía 2 y era el menos poblado del país.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🏘️</b><span>El pueblo más pequeño</span></div><div><b>👥</b><span>Muy pocos vecinos</span></div><div><b>🗳️</b><span>Elecciones en miniatura</span></div><div><b>⛪</b><span>Iglesia</span></div><div><b>🪦</b><span>Cementerio</span></div></div>
+<div class="etiles"><div><b>🏘️</b><span>La lista de 2026</span></div><div><b>👥</b><span>6 vecinos</span></div><div><b>🗳️</b><span>Elecciones en miniatura</span></div><div><b>⛪</b><span>Iglesia</span></div><div><b>🪦</b><span>Cementerio</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Illán de Vacas</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la comarca de <strong>Torrijos (Toledo)</strong>, a 23 km de <strong>Talavera de la Reina</strong> y 46 de Toledo.</p></div>
-<div class="guide__tip"><h3>👥 Vecinos</h3><p><strong>Entre 1 y 3 censados</strong> según el INE (varía por año y fuente). El alcalde ha hablado de unos 7-8 vecinos reales. Consulta la cifra actual en el INE.</p></div>
+<div class="guide__tip"><h3>👥 Vecinos</h3><p><strong>6 en 2026</strong>, según el INE: tres hombres y tres mujeres. En 2025 eran 8.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Se recorre en <strong>15 minutos</strong>. Es una parada curiosa de camino a Talavera.</p></div>
 </div>
 
-<div class="guide__head"><span class="eyebrow">La historia</span><h2>De pueblo con estación de tren a un puñado de vecinos</h2></div>
+<div class="guide__head"><span class="eyebrow">La lista</span><h2>Los pueblos con menos habitantes de España en 2026</h2><p>De los 8.132 municipios del país, estos son los que tienen menos de 10 vecinos.</p></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table data-sin-enlaces><thead><tr><th>Municipio</th><th>Provincia</th><th>Vecinos</th></tr></thead><tbody><tr><td><strong>Torremontalbo</strong></td><td>La Rioja</td><td>4</td></tr><tr><td><strong>Villanueva de Gormaz</strong></td><td>Soria</td><td>5</td></tr><tr><td><strong>Illán de Vacas</strong></td><td>Toledo</td><td>6</td></tr><tr><td><strong>Torremochuela</strong></td><td>Guadalajara</td><td>6</td></tr><tr><td><strong>Alcolea de las Peñas</strong></td><td>Guadalajara</td><td>7</td></tr><tr><td><strong>Navajún</strong></td><td>La Rioja</td><td>7</td></tr><tr><td><strong>Tordelrábano</strong></td><td>Guadalajara</td><td>7</td></tr><tr><td><strong>Valdeprado</strong></td><td>Soria</td><td>7</td></tr><tr><td><strong>Valtablado del Río</strong></td><td>Guadalajara</td><td>7</td></tr><tr><td><strong>Torre en Cameros</strong></td><td>La Rioja</td><td>8</td></tr><tr><td><strong>Villamedianilla</strong></td><td>Burgos</td><td>8</td></tr><tr><td><strong>Castilnuevo</strong></td><td>Guadalajara</td><td>9</td></tr></tbody></table></div>
+<p>Con tan poca gente, basta una mudanza para cambiar el orden. Mira Illán de Vacas: <strong>3</strong> vecinos en 2023, <strong>2</strong> en 2024, <strong>8</strong> en 2025 y <strong>6</strong> en 2026.</p>
+<p>💡 <strong>¿Y el más pequeño en tamaño?</strong> Ese es <strong>Llocnou de la Corona</strong>, junto a València: seis calles y 0,0128 km². Caben en él más de cien vecinos.</p>
+
+<div class="guide__head"><span class="eyebrow">La historia</span><h2>Illán de Vacas: de tener estación de tren a seis vecinos</h2></div>
 <p>Illán de Vacas aparece en los documentos desde <strong>1210</strong>. En el siglo XVII tenía 37 familias y llegó a tener <strong>estación de tren</strong> desde 1876, desde la que se mandaban grano y vino. Con el éxodo rural del siglo XX la gente se fue marchando, la estación cerró y se derribó en los años 90.</p><p>Hoy es un pueblo de unas pocas casas en mitad del campo, pero sigue siendo <strong>municipio</strong>: tiene su ayuntamiento y sus elecciones, con un censo que cabe en una mesa.</p><div class="guide__legend"><h3>🗳️ Elecciones en miniatura</h3><p>En cada elección municipal, Illán de Vacas sale en las noticias: se decide con un puñado de votos. Uno de sus alcaldes, Julián Renilla, estuvo en el cargo casi 24 años.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Illán de Vacas</h2></div>
@@ -94,4 +103,4 @@ Te cuento cómo ha llegado a esto y qué te vas a encontrar si vas 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Datos de población del INE (2025). Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AIll%C3%A1n_de_Vacas_2.jpg" target="_blank" rel="noopener">LBM1948</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AIll%C3%A1n_de_Vacas_1.jpg" target="_blank" rel="noopener">LBM1948</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AIll%C3%A1n_de_Vacas_02.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AIll%C3%A1n_de_Vacas_07.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AIll%C3%A1n_de_Vacas%2C_cementerio.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026. Datos de población: INE, padrón a 1 de enero de 2026, consultado el 1 de enero de 2027. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AIll%C3%A1n_de_Vacas_2.jpg" target="_blank" rel="noopener">LBM1948</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AIll%C3%A1n_de_Vacas_1.jpg" target="_blank" rel="noopener">LBM1948</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AIll%C3%A1n_de_Vacas_02.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AIll%C3%A1n_de_Vacas_07.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AIll%C3%A1n_de_Vacas%2C_cementerio.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0).</p>

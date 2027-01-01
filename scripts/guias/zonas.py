@@ -690,9 +690,9 @@ ZONAS = {
 "toledo": dict(
   nombre="Toledo", h1_txt="Toledo", portada="consuegra-molinos", portada_img="/assets/img/blog/toledo/portada.webp", provincias=["Toledo"],
   orden=["cueva-de-hercules-toledo", "piedra-del-rey-moro-toledo", "consuegra-molinos", "puy-du-fou-toledo", "illan-de-vacas"],
-  sub="El Toledo de las leyendas, los molinos de Consuegra, Puy du Fou y el pueblo más pequeño de España.",
+  sub="El Toledo de las leyendas, los molinos de Consuegra, Puy du Fou y un pueblo con seis vecinos.",
   titulo_intro="Leyendas<br>y gigantes",
-  intro=["Toledo es la ciudad de las tres culturas y de las **leyendas**: la Cueva de Hércules, la Piedra del Rey Moro… Y en la provincia, los **molinos de Consuegra** que inspiraron los gigantes del Quijote, el parque **Puy du Fou** e **Illán de Vacas**, el pueblo más pequeño de España.",
+  intro=["Toledo es la ciudad de las tres culturas y de las **leyendas**: la Cueva de Hércules, la Piedra del Rey Moro… Y en la provincia, los **molinos de Consuegra** que inspiraron los gigantes del Quijote, el parque **Puy du Fou** e **Illán de Vacas**, uno de los pueblos con menos vecinos de España.",
          "Aquí tienes cada sitio a fondo."],
   tips=[("🚄 Cómo moverte", "**AVE** desde Madrid en media hora y **coche** para la provincia."),
         ("🎟️ Reserva antes", "Las entradas del espectáculo nocturno de **Puy du Fou** se agotan."),
