@@ -21,12 +21,14 @@ actividades:
     u: "https://www.civitatis.com/es/pamplona/free-tour-pamplona/"
 faqTitulo: "Dudas sobre la Selva de Irati"
 faq:
+  - q: "¿Cuánto cuesta aparcar en la Selva de Irati?"
+    a: "7 € por coche y 3 € por moto en el acceso de Arrazola (Orbaizeta), según el Valle de Aezkoa. Con ticket de descuento, 4 y 2 €."
   - q: "¿Qué tamaño tiene la Selva de Irati?"
     a: "Unas 17.000 hectáreas, repartidas entre los valles de Aezkoa y Salazar, en Navarra, y con una parte en el lado francés. Es uno de los mayores hayedo-abetales de Europa."
   - q: "¿Cuándo es mejor ir a la Selva de Irati?"
     a: "En otoño, de mediados de octubre a principios de noviembre, cuando las hayas cambian de color. Primavera también es muy bonita."
   - q: "¿Hay que pagar para entrar en la Selva de Irati?"
-    a: "El bosque es de acceso libre, pero los aparcamientos de los accesos principales son de pago en temporada."
+    a: "El bosque es libre. Por llevar el coche a la zona de Arrazola (Orbaizeta) se pagan 7 €, o 4 € con ticket de descuento. La moto paga 3 €."
   - q: "¿Cuál es la ruta más fácil de Irati?"
     a: "La de la Cascada del Cubo, unos 5 km ida y vuelta casi llanos desde Casas de Irati."
   - q: "¿Por dónde se entra a la Selva de Irati?"
@@ -41,24 +43,29 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-navarra-chenoaventuras.pdf
 guiaTitulo: 'Guía Navarra en PDF'
+updated: 2027-01-02
 ---
 En otoño, la **Selva de Irati** se pone de todos los colores: amarillos, naranjas, rojos y el verde oscuro de los abetos, todo reflejado en el río. Es uno de los bosques más grandes y mejor conservados de Europa, y en octubre está en su mejor momento.
 
 Te cuento cómo llegar, qué rutas hacer y cómo evitar las colas de coches 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Selva de Irati</strong> está en el Pirineo navarro, a unas 1 h 30 de Pamplona. Es un hayedo-abetal de unas 17.000 hectáreas. El bosque es libre, pero el aparcamiento de los accesos principales es de pago en temporada. Una ruta corta lleva 2-3 horas; para disfrutarlo, un día completo.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Selva de Irati</strong> está en el Pirineo navarro, a unas 1 h 30 de Pamplona. Es un hayedo-abetal de unas 17.000 hectáreas. El bosque es libre, pero dejar el coche cuesta <strong>7 €</strong> en temporada. Una ruta corta lleva 2-3 horas; para disfrutarlo, un día completo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🍂</b><span>Hayedo en otoño</span></div><div><b>💦</b><span>Cascada del Cubo</span></div><div><b>💧</b><span>Embalse de Irabia</span></div><div><b>🥾</b><span>Rutas</span></div><div><b>🧙</b><span>Mitología vasca</span></div></div>
+<div class="etiles"><div><b>🍂</b><span>Hayedo en otoño</span></div><div><b>💦</b><span>Cascada del Cubo</span></div><div><b>💧</b><span>Embalse de Irabia</span></div><div><b>🅿️</b><span>Coche, 7 €</span></div><div><b>🧙</b><span>Mitología vasca</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Selva de Irati</h2></div>
 <div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Ochagavía a Casas de Irati</strong></span><b>24 km · 40 min</b></li><li><span>Desde <strong>Pamplona a Arrazola (Orbaizeta)</strong></span><b>59 km · 1 h 5 min</b></li><li><span>Desde <strong>Pamplona a Casas de Irati</strong></span><b>100 km · 1 h 50 min</b></li><li><span>Desde <strong>San Sebastián a Casas de Irati</strong></span><b>182 km · 2 h 50 min</b></li><li><span>Desde <strong>Madrid a Casas de Irati</strong></span><b>483 km · casi 6 h 30 min</b></li></ul><p>Hay dos accesos principales: desde <strong>Ochagavía</strong> (Valle de Salazar) por la carretera NA-2012 hasta <strong>Casas de Irati</strong>, y desde <strong>Orbaizeta</strong> (Valle de Aezkoa) hasta la zona del embalse de Irabia.</p><p>👉 <strong>¿Cuál elegir?</strong> Desde Pamplona, el acceso de <strong>Orbaizeta</strong> queda mucho más cerca. El de <strong>Casas de Irati</strong> compensa si duermes en Ochagavía.</p><p>En los fines de semana y puentes de octubre y noviembre, los accesos se <strong>regulan</strong> y la carretera se puede cortar cuando los aparcamientos se llenan. Consulta el calendario en la web de Turismo de Navarra antes de ir.</p><p><strong>Sin coche:</strong> desde Pamplona hay una <a href="https://www.civitatis.com/es/pamplona/excursion-selva-irati-ochagavia/?aid=110968" target="_blank" rel="noopener sponsored">excursión a la Selva de Irati y Ochagavía</a>, y así te olvidas de buscar aparcamiento en los días de más gente.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Casas%20de%20Irati" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
+<div class="guide__head"><span class="eyebrow">Los dos accesos</span><h2>Orbaizeta u Ochagavía: cuál te conviene</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th></th><th>Orbaizeta (Arrazola)</th><th>Ochagavía (Casas de Irati)</th></tr></thead><tbody><tr><td><strong>Desde Pamplona</strong></td><td>1 h 5</td><td>1 h 50</td></tr><tr><td><strong>Lo mejor</strong></td><td>Embalse de Irabia y fábrica de armas</td><td>Cascada del Cubo y Ochagavía</td></tr><tr><td><strong>Ideal para</strong></td><td>Ir y volver en el día</td><td>Dormir en el valle</td></tr></tbody></table></div>
+<div class="guide__legend"><h3>🅿️ Cuánto cuesta aparcar</h3><p>En el lado de Orbaizeta, el <a href="https://valledeaezkoa.com/planifica-tu-estancia/areas-de-acogida/" target="_blank" rel="noopener">Valle de Aezkoa</a> cobra <strong>7 € por coche</strong> y 3 € por moto. Con ticket de descuento se queda en 4 y 2 €. En Casas de Irati, varias guías dan también 7 € por coche.</p><p>El punto de información de Arrazola y sus baños abren en Semana Santa, del 1 de julio al puente de noviembre, los fines de semana de noviembre y el puente de diciembre. <strong>En invierno no cuentes con ellos</strong>, y mira antes el estado de la carretera por si hay nieve.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Selva de Irati</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Pirineo navarro</strong>, entre los valles de Salazar y Aezkoa, a unas <strong>1 h 30 de Pamplona</strong>.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Una ruta corta en <strong>2-3 horas</strong>. Para disfrutarlo, <strong>un día completo</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El bosque es libre, pero el <strong>aparcamiento</strong> de los accesos principales es de pago en temporada.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>El bosque es libre, pero el <strong>aparcamiento</strong> de los accesos principales es de pago en temporada: <strong>7 € por coche</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>El bosque de las brujas</h2></div>
@@ -87,4 +94,4 @@ Te cuento cómo llegar, qué rutas hacer y cómo evitar las colas de coches 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta las fechas de regulación de accesos y el precio de los aparcamientos en la web de Turismo de Navarra. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AIrati%2C_oto%C3%B1o_1990_02.jpg" target="_blank" rel="noopener">LBM1948</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACascada_Cubo.jpg" target="_blank" rel="noopener">Mikipons</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3AEmbalse_de_Irabia_05.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AExterior_de_la_ermita_de_la_Virgen_de_las_Nieves_de_Irati_30.05.2026.jpg" target="_blank" rel="noopener">JLVwiki</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AF%C3%A1brica_de_Armas_Orbaizeta_7.JPG" target="_blank" rel="noopener">josemi merino torrens</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AOchagav%C3%ADa-Otsagabia_02.JPG" target="_blank" rel="noopener">Cherubino</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:Irati,_oto%C3%B1o_1990_11.jpg" target="_blank" rel="noopener">LBM1948</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Tarifas del Valle de Aezkoa consultadas el 2 de enero de 2027; el resto, en octubre de 2026. Consulta las fechas de regulación de accesos y el precio de los aparcamientos en la web de Turismo de Navarra. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AIrati%2C_oto%C3%B1o_1990_02.jpg" target="_blank" rel="noopener">LBM1948</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACascada_Cubo.jpg" target="_blank" rel="noopener">Mikipons</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3AEmbalse_de_Irabia_05.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AExterior_de_la_ermita_de_la_Virgen_de_las_Nieves_de_Irati_30.05.2026.jpg" target="_blank" rel="noopener">JLVwiki</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AF%C3%A1brica_de_Armas_Orbaizeta_7.JPG" target="_blank" rel="noopener">josemi merino torrens</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AOchagav%C3%ADa-Otsagabia_02.JPG" target="_blank" rel="noopener">Cherubino</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File:Irati,_oto%C3%B1o_1990_11.jpg" target="_blank" rel="noopener">LBM1948</a> (CC BY-SA 4.0).</p>
