@@ -24,8 +24,8 @@ faq:
     a: "A Coruña y Betanzos, en un día."
   - q: "¿Es gratis entrar a la Catedral de Santiago?"
     a: "Sí, de 7:00 a 21:00 todos los días y sin mochilas; el museo y el Pórtico de la Gloria son de pago."
-  - q: "¿Funciona el botafumeiro en 2026?"
-    a: "Según la web oficial, en 2026 está parado por restauración; confirma el estado actual antes de ir."
+  - q: "¿Funciona el botafumeiro en 2027?"
+    a: "Sí, volvió a volar en diciembre de 2026 tras las obras. Funciona en las grandes fiestas, como el 6 de enero, Pascua o el 25 de julio, y cuando lo pide una peregrinación."
 guia: /assets/guias/guia-a-coruna-chenoaventuras.pdf
 guiaTitulo: 'Guía A Coruña en PDF'
 ---
@@ -42,7 +42,7 @@ Santiago se recorre a pie en un día, pero la Costa da Morte pide transporte. Es
 <li><strong>Catedral:</strong> entrar es gratis todos los días de 7:00 a 21:00 (sin mochilas)</li>
 <li><strong>Museo y Pórtico de la Gloria:</strong> 23 € (reducida 19 €)</li>
 <li><strong>Cubiertas:</strong> visita a las cubiertas, 15 €</li>
-<li><strong>Obras en 2026:</strong> según la web oficial hay obras: las misas del peregrino se han trasladado y el botafumeiro está parado por restauración</li>
+<li><strong>Año Santo 2027:</strong> la <a href="/blog/ano-santo-xacobeo-2027.html">Puerta Santa</a> está abierta todo el año y el botafumeiro vuelve a funcionar</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
 <!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Santiago de Compostela</h2></div>
@@ -69,7 +69,7 @@ Santiago se recorre a pie en un día, pero la Costa da Morte pide transporte. Es
 <p>Con un día extra, las excursiones a la Costa da Morte y a Finisterre son un plan redondo. Más sobre la ciudad en <a href="/blog/santiago-de-compostela-que-ver.html">qué ver en Santiago</a>.</p>
 <div class="guide__head"><span class="eyebrow">Decide</span><h2>Qué reservar sí o sí y qué no hace falta</h2></div>
 <p><strong>Compra con antelación el museo y el Pórtico de la Gloria.</strong> Es la parte de pago de la catedral y la que más se agradece con tiempo. Entrar a la nave principal es gratis, pero sin mochila.</p>
-<p><strong>Confirma el estado de las obras antes de ir.</strong> En 2026 el botafumeiro está parado y las misas del peregrino se han trasladado. Si lo que buscas es verlo en acción, comprueba si ya se ha reanudado.</p>
+<p><strong>¿Quieres ver volar el botafumeiro?</strong> No se compra entrada: elige uno de <a href="/blog/catedral-de-santiago.html">los días en que funciona en 2027</a> y llega pronto.</p>
 <p><strong>Para las cubiertas, guía y reserva.</strong> La visita es corta y con vistas espectaculares, pero tiene grupos y horarios.</p>
 <p>El resto de Santiago, las plazas, la Rúa do Franco y el parque de la Alameda, se recorre a pie y sin entrada.</p>
 <div class="guide__head"><span class="eyebrow">Consejos</span><h2>Cómo no equivocarte</h2></div>

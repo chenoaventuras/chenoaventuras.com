@@ -79,7 +79,7 @@ Te cuento el horario, cuánto cuesta, cuándo es gratis y cómo llegar 👇
 
 <!--actividades-->
 
-<div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario del Museo Dalí en 2026</h2></div>
+<div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario del Museo Dalí</h2></div>
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>❄️ 1 enero - 14 marzo</h3><p>Martes a domingo, 10:00-17:30.</p></div>
 <div class="guide__tip"><h3>🌸 15 marzo - 31 mayo</h3><p>Martes a domingo, 9:30-18:00.</p></div>
