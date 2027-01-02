@@ -110,6 +110,11 @@ Y lo mejor: bajas por dentro de una gruta para ver una cascada de 50 metros desd
 </ol>
 
 
+<div class="guide__head"><span class="eyebrow">Organiza la visita</span><h2>Cuánto se tarda en ver el Monasterio de Piedra</h2></div>
+<p>Entre <strong>3 y 4 horas</strong> si quieres ver el parque y el monasterio sin prisas. En invierno, lo que manda es el <strong>último acceso al parque, a las 16:00</strong>.</p>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Plan</th><th>Tiempo</th><th>Qué ves</th></tr></thead><tbody><tr><td><b>Solo el parque</b></td><td>2-3 h</td><td>La ruta de unos 4 km: cascadas, Cola de Caballo y Gruta Iris</td></tr><tr><td><b>Parque y monasterio</b></td><td>3-4 h</td><td>Lo anterior, más iglesia, claustro y cocina (1 h)</td></tr><tr><td><b>Con comida en medio</b></td><td>5-6 h</td><td>Parque por la mañana, comida y monasterio por la tarde</td></tr></tbody></table></div>
+<p><strong>¿Llegas a mediodía?</strong> Empieza por el parque y deja el monasterio para el final: cierra más tarde (en invierno, último acceso a las 17:30). Guarda la entrada sellada y podrás salir a comer y volver el mismo día.</p>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Monasterio de Piedra</h2></div>
