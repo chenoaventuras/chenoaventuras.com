@@ -3,7 +3,7 @@ title: 'Castillo de Argüeso: la fortaleza medieval de Campoo, en Cantabria'
 seoTitle: 'Castillo de Argüeso (Cantabria): qué ver y planes cerca'
 seoDescription: 'Castillo de Argüeso (Cantabria): una fortaleza medieval a 979 metros, junto al Poblado Cántabro y Alto Campoo. Qué ver y cómo llegar.'
 date: 2026-11-19T11:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Argüeso'
 provincia: 'Cantabria'
 lat: 43.0335
@@ -66,7 +66,7 @@ Te cuento qué ver 👇
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Poblado Cántabro</strong>: una reconstrucción de un poblado de los antiguos cántabros, junto al castillo. Se visita con guía.</li><li><strong>Alto Campoo</strong>: la estación de esquí de Cantabria, muy cerca de Argüeso. En invierno, plan perfecto.</li><li><strong><a href="/blog/nacimiento-del-ebro-fontibre.html">El Nacimiento del Ebro</a></strong>, en Fontibre, y <a href="/blog/maquina-leche-reinosa-cantabria.html">Reinosa</a>.</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Argüeso</h2></div>
-<div class="guide__howto"><p>En coche, desde <strong>Reinosa</strong>, unos 20 minutos, por la carretera que sube a Alto Campoo. Desde <strong>Santander</strong>, alrededor de una hora y cuarto por la A-67. Hay aparcamiento junto al castillo. En invierno, lleva cadenas si ha nevado.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=43.0105,-4.2372" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p>En coche, desde <strong>Reinosa</strong>, unos 20 minutos, por la carretera que sube a Alto Campoo. Desde <strong>Santander</strong>, alrededor de una hora y cuarto por la A-67. Hay aparcamiento junto al castillo. En invierno, lleva cadenas si ha nevado.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=43.0335,-4.2040" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>Si vas por la zona, en mi guía de <a href="/blog/cantabria-en-5-dias.html">Cantabria en 5 días</a> tienes más planes.</p>
 

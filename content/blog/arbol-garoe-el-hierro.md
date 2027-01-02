@@ -5,8 +5,8 @@ seoDescription: 'Árbol Garoé, en El Hierro: horario, precio de la entrada, có
 date: 2026-12-28T21:20:00.000Z
 lugar: 'San Andrés, El Hierro'
 provincia: 'Santa Cruz de Tenerife'
-lat: 27.7936
-lng: -17.943
+lat: 27.7791
+lng: -17.9580
 excerpt: 'El árbol que daba de beber a toda una isla. Cómo visitarlo y por qué goteaba.'
 cover: /assets/img/blog/arbol-garoe-el-hierro/portada.webp
 tags:
@@ -35,6 +35,7 @@ faq:
     a: "Sí, el centro admite mascotas."
 guia: /assets/guias/guia-el-hierro-chenoaventuras.pdf
 guiaTitulo: 'Guía El Hierro en PDF'
+updated: 2027-01-02
 ---
 Un árbol que da agua. No es una leyenda: en **El Hierro**, una isla sin ríos, los antiguos habitantes bebían de lo que goteaba el **Garoé**. Lo llamaban **el árbol santo**.
 

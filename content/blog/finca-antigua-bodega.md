@@ -4,8 +4,8 @@ seoTitle: 'Finca Antigua (Los Hinojosos): visita a la bodega y cata'
 seoDescription: 'Visita a Finca Antigua (Los Hinojosos, Cuenca): 2 horas entre viñedos y cata de viura, crianza y moscatel. Cómo es y cómo reservar.'
 date: 2026-10-10T18:00:00.000Z
 lugar: 'Finca Antigua'
-lat: 39.6058
-lng: -2.9049
+lat: 39.6311
+lng: -2.8924
 excerpt: 'Visita a la bodega Finca Antigua en Los Hinojosos (Cuenca) con @conbuenvino: cata de viura, crianza y moscatel, paseo por los viñedos y cómo reservar.'
 cover: /assets/img/blog/finca-antigua-bodega/depositos.webp
 tags:
@@ -24,6 +24,7 @@ actividades:
     u: "https://www.civitatis.com/es/los-hinojosos/visita-bodega-finca-antigua/"
   - t: "Visita a la bodega Mont Reaga"
     u: "https://www.civitatis.com/es/monreal-del-llano/visita-bodega-mont-reaga/"
+updated: 2027-01-02
 ---
 Llegamos a **Finca Antigua** y qué gusto cuando alguien te recibe con alma. Fui con mi amigo <a href="https://www.instagram.com/conbuenvino/" target="_blank" rel="noopener">@conbuenvino</a>, que de vino sabe un rato, y nos guio **Rosa**. Rosa no solo trabaja allí: **Rosa es parte de la bodega**. Te habla de los vinos como quien te habla de sus hijos, con ese brillo en los ojos que solo tienen los que aman lo que hacen.
 

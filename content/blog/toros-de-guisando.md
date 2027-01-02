@@ -3,7 +3,7 @@ title: 'Toros de Guisando: los verracos de piedra donde Isabel la Católica se c
 seoTitle: 'Toros de Guisando (Ávila): qué son, historia y cómo llegar'
 seoDescription: 'Los Toros de Guisando, cuatro verracos vetones en El Tiemblo (Ávila): entrada 2 €, abre de viernes a domingo y festivos. Historia y cómo llegar.'
 date: 2026-11-20T12:00:00.000Z
-updated: 2026-12-15
+updated: 2027-01-02
 lugar: 'El Tiemblo'
 provincia: 'Ávila'
 lat: 40.3607
@@ -70,7 +70,7 @@ Te cuento qué ver 👇
 <div class="guide__legend"><h3>👑 El Tratado de los Toros de Guisando</h3><p>En septiembre de 1468, junto a estas esculturas, el rey <strong>Enrique IV</strong> reconoció a su hermanastra <strong>Isabel</strong> como heredera del trono, por delante de su hija Juana. Fue el primer paso para que Isabel llegara a reina de Castilla. Cada verano, El Tiemblo lo recuerda con unas jornadas medievales.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a los Toros de Guisando</h2></div>
-<div class="guide__howto"><p>En coche, desde <strong>Madrid</strong> se tarda algo más de una hora, pasando por San Martín de Valdeiglesias. Desde <strong>Ávila</strong>, unos 50 minutos. Están junto a la carretera C-501 (paraje de Venta Juradera), en el término de El Tiemblo, y hay sitio para aparcar. Cerca quedan las ruinas del antiguo Monasterio de los Jerónimos, declaradas «Paraje Pintoresco».</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=40.3545,-4.4016" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p>En coche, desde <strong>Madrid</strong> se tarda algo más de una hora, pasando por San Martín de Valdeiglesias. Desde <strong>Ávila</strong>, unos 50 minutos. Están junto a la carretera C-501 (paraje de Venta Juradera), en el término de El Tiemblo, y hay sitio para aparcar. Cerca quedan las ruinas del antiguo Monasterio de los Jerónimos, declaradas «Paraje Pintoresco».</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=40.3607,-4.4416" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>Muy cerca tienes la <a href="/blog/sierra-de-gredos.html">Sierra de Gredos</a> y, ya en la capital, <a href="/blog/avila-que-ver.html">Ávila</a>.</p>
 

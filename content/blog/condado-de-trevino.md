@@ -58,7 +58,7 @@ comer:
     o: 710
     t: "Bar restaurante"
     d: "C. Mayor, 30"
-updated: 2026-12-28
+updated: 2027-01-02
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-burgos-chenoaventuras.pdf
 guiaTitulo: 'Guía Burgos en PDF'
@@ -121,7 +121,7 @@ Te cuento por qué pasa esto y qué ver allí 👇
 </div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Condado de Treviño</h2></div>
-<div class="guide__howto"><p>Desde <strong>Vitoria-Gasteiz</strong>, por la A-2622 hacia el sur: en 20 minutos estás en Treviño. Desde Burgos, por la A-1 hasta La Puebla de Arganzón (algo más de 1 hora).</p><p>Para llegar a Ochate, en su post te explico el camino.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Trevi%C3%B1o%2C%20Burgos" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p>Desde <strong>Vitoria-Gasteiz</strong>, por la A-2124 hacia el sur: en unos 20 minutos estás en Treviño. Desde Burgos, por la A-1 hasta La Puebla de Arganzón (algo más de 1 hora).</p><p>Para llegar a Ochate, en su post te explico el camino.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Trevi%C3%B1o%2C%20Burgos" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>🗺️ Treviño no es el único: aquí tienes el <a href="/blog/enclaves-de-espana.html">mapa y la lista de los enclaves de España</a>.</p>
 <p>👉 Otro enclave: <a href="/blog/llivia.html">Llívia, el pueblo español rodeado por Francia</a>. Y un pueblo partido entre dos países: <a href="/blog/rihonor-de-castilla.html">Rihonor de Castilla</a>.</p>

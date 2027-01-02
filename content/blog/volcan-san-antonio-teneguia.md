@@ -5,8 +5,8 @@ seoDescription: 'Volcán San Antonio y Teneguía, en Fuencaliente (La Palma): ce
 date: 2026-11-11T12:00:00.000Z
 lugar: "Volcán San Antonio y Teneguía (La Palma)"
 provincia: Santa Cruz de Tenerife
-lat: 28.4985
-lng: -17.839
+lat: 28.4828
+lng: -17.8484
 excerpt: "Guía de los volcanes San Antonio (1677) y Teneguía (1971), en Fuencaliente (La Palma): centro de visitantes, borde del cráter, sendero hasta el Teneguía y el faro, y consejos."
 cover: /assets/img/blog/volcan-san-antonio-teneguia/portada.webp
 tags:
@@ -38,6 +38,7 @@ faq:
     a: "Las <a href=\"/blog/salinas-y-faros-de-fuencaliente.html\">salinas y los faros de Fuencaliente</a>, la <a href=\"/blog/ruta-de-los-volcanes-la-palma.html\">Ruta de los Volcanes</a> y las bodegas de malvasía volcánica de la zona."
 guia: /assets/guias/guia-la-palma-chenoaventuras.pdf
 guiaTitulo: 'Guía La Palma en PDF'
+updated: 2027-01-02
 ---
 Dos volcanes con tres siglos de diferencia, a pocos kilómetros uno de otro. En el sur de **La Palma**, el **volcán San Antonio** (1677) se recorre por el borde de su cráter y el **Teneguía** (1971), la erupción más reciente antes del Tajogaite, se visita por un sendero entre lava negra.
 

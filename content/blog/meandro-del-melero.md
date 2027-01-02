@@ -4,8 +4,8 @@ seoTitle: 'Meandro del Melero: mirador, cómo llegar y ruta'
 seoDescription: 'Cómo llegar al mirador de La Antigua desde Riomalo de Abajo para ver el Meandro del Melero (Cáceres). Es gratis: ruta a pie, mejor época y qué ver cerca.'
 date: 2026-10-11T09:50:00.000Z
 lugar: 'Meandro del Melero'
-lat: 40.3542
-lng: -6.2117
+lat: 40.3909
+lng: -6.0864
 excerpt: 'El Meandro del Melero (Las Hurdes, Cáceres): cómo llegar al mirador de La Antigua, la ruta a pie, cuándo ir y qué ver cerca de esta curva casi perfecta del río Alagón.'
 cover: /assets/img/blog/meandro-del-melero/portada.webp
 tags:
@@ -20,6 +20,10 @@ faq:
     a: "En Riomalo de Abajo (Caminomorisco), en la comarca de Las Hurdes, al norte de Cáceres, junto al límite con Salamanca."
   - q: "¿Cómo se llega al mirador del Meandro del Melero?"
     a: "Desde Riomalo de Abajo sale una pista hasta el mirador de La Antigua. Se puede subir en coche con cuidado o andando, unos 3 km."
+  - q: "¿Qué pueblos hay cerca del Meandro del Melero?"
+    a: "Riomalo de Abajo, de donde sale el camino; Las Mestas, a 7 km; Sotoserrano, a 9; y La Alberca y Mogarraz, a 19."
+  - q: "¿A qué distancia está el Meandro del Melero de La Alberca?"
+    a: "A 19 km hasta Riomalo de Abajo, unos 25 minutos en coche. Después quedan 3 km de pista hasta el mirador."
   - q: "¿Cuándo es mejor ver el Meandro del Melero?"
     a: "En primavera, con el embalse lleno, y al atardecer, con la luz lateral."
   - q: "¿Se puede bañar en el Meandro del Melero?"
@@ -52,15 +56,15 @@ El río Alagón da una vuelta tan cerrada que casi rodea por completo un monte c
 
 Está en **Las Hurdes**, en la frontera con Salamanca, y se ve desde un mirador al que se llega en coche. Te cuento cómo 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Meandro del Melero</strong> está junto a Riomalo de Abajo (Caminomorisco, norte de Cáceres) y se ve gratis. El mirador más famoso es el de La Antigua, al que se sube por una pista desde Riomalo. Mejor en primavera, con el embalse lleno y todo verde; en verano baja el nivel del agua. Está a <strong>61 km de Plasencia</strong> (1 h 10) y a 130 de Salamanca.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Meandro del Melero</strong> está junto a Riomalo de Abajo (Caminomorisco, norte de Cáceres) y se ve gratis. El mirador más famoso es el de La Antigua, al que se sube por una pista desde Riomalo. Mejor en primavera, con el embalse lleno y todo verde; en verano baja el nivel del agua. Está a <strong>19 km de La Alberca</strong> (25 min), a 87 de Plasencia (1 h 10) y a 114 de Salamanca.</div>
 
-<div class="article__callout"><strong>Cómo llegar, en corto:</strong> ve hasta <strong>Riomalo de Abajo</strong>, a 1 h 10 min de Plasencia y casi 2 h de Salamanca. Desde allí sube una pista de unos 3 km hasta el mirador de La Antigua, en coche con calma o andando.</div>
+<div class="article__callout"><strong>Cómo llegar, en corto:</strong> ve hasta <strong>Riomalo de Abajo</strong>, a 25 min de La Alberca, 1 h 10 de Plasencia y 1 h 35 de Salamanca. Desde allí sube una pista de unos 3 km hasta el mirador de La Antigua, en coche con calma o andando.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏞️</b><span>Casi isla</span></div><div><b>🌄</b><span>Mirador de La Antigua</span></div><div><b>🌿</b><span>Las Hurdes</span></div><div><b>🥾</b><span>Paseo</span></div><div><b>📸</b><span>Panorámica</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Meandro del Melero</h2></div>
-<div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Plasencia</strong></span><b>61 km · 1 h 10 min</b></li><li><span>Desde <strong>Béjar</strong></span><b>56 km</b></li><li><span>Desde <strong>Ciudad Rodrigo</strong></span><b>60 km</b></li><li><span>Desde <strong>Salamanca</strong></span><b>130 km · 1 h 50 min</b></li><li><span>Desde <strong>Cáceres</strong></span><b>133 km · 2 h</b></li><li><span>Desde <strong>Madrid</strong></span><b>271 km · 3 h 50 min</b></li></ul><p>Distancias en coche hasta el mirador de La Antigua; los últimos kilómetros son de carretera de montaña, así que calcula con calma.</p><p>Ve hasta <strong>Riomalo de Abajo</strong>: desde Plasencia se tarda algo más de una hora y desde Salamanca, casi dos. Desde allí, una pista sube hasta el mirador de La Antigua.</p><p>La pista es estrecha y de tierra en algunos tramos: si no te convence, súbela andando (unos 3 km, con subida).</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Mirador+de+La+Antigua+Meandro+del+Melero" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al mirador</a></div></div>
+<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Sotoserrano</td><td>9 km</td><td>10 min</td></tr><tr><td>La Alberca</td><td>19 km</td><td>25 min</td></tr><tr><td>Béjar</td><td>40 km</td><td>40 min</td></tr><tr><td>Hervás</td><td>51 km</td><td>50 min</td></tr><tr><td>Ciudad Rodrigo</td><td>66 km</td><td>1 h 10</td></tr><tr><td>Plasencia</td><td>87 km</td><td>1 h 10</td></tr><tr><td>Salamanca</td><td>114 km</td><td>1 h 35</td></tr><tr><td>Cáceres</td><td>160 km</td><td>2 h</td></tr><tr><td>Madrid</td><td>256 km</td><td>3 h 40</td></tr></tbody></table></div><p>Distancias hasta Riomalo de Abajo. Los últimos kilómetros son de montaña: calcula con calma.</p><ol><li>Entra en <strong>Riomalo de Abajo</strong> por la EX-204.</li><li>Busca la <strong>piscina natural</strong> del río Ladrillar. Allí empieza el camino, con carteles del mirador de La Antigua.</li><li>Sube unos <strong>3 km</strong> por la pista, en coche o a pie. Está asfaltada solo a tramos.</li><li>Arriba hay un aparcamiento pequeño y unas <strong>escaleras</strong> que bajan al segundo mirador, el de la foto.</li></ol><p><strong>A pie:</strong> unos 6 km ida y vuelta, 146 m de desnivel y 2 horas. Si ha llovido mucho o hay una señal de cierre, no subas con el coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Mirador+de+La+Antigua+Meandro+del+Melero" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al mirador</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Meandro</h2></div>
 <div class="guide__tips">
@@ -96,4 +100,4 @@ Está en **Las Hurdes**, en la frontera con Salamanca, y se ve desde un mirador 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AMeandro_del_Melero_en_el_Alag%C3%B3n%2C_Riomalo_de_Abajo%2C_Las_Hurdes_03.jpg" target="_blank" rel="noopener">Jesusccastillo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMeandro_del_Melero.jpg" target="_blank" rel="noopener">Jos Dielis https://www.flickr.com/photos/dielis/</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3AEl_Meandro_del_Melero_2.JPG" target="_blank" rel="noopener">Isidro Jabato</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Meandro_del_Melero_en_el_Alag%C3%B3n,_Riomalo_de_Abajo,_Las_Hurdes_21.jpg" target="_blank" rel="noopener">Jesusccastillo</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información revisada el 2 de enero de 2027. Datos de la ruta a pie: REDEX y ADIC-Hurdes, a través de <a href="https://cabraenaltamar.com/meandro-del-melero/" target="_blank" rel="noopener">Cabra en altamar</a>. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3AMeandro_del_Melero_en_el_Alag%C3%B3n%2C_Riomalo_de_Abajo%2C_Las_Hurdes_03.jpg" target="_blank" rel="noopener">Jesusccastillo</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AMeandro_del_Melero.jpg" target="_blank" rel="noopener">Jos Dielis https://www.flickr.com/photos/dielis/</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3AEl_Meandro_del_Melero_2.JPG" target="_blank" rel="noopener">Isidro Jabato</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Meandro_del_Melero_en_el_Alag%C3%B3n,_Riomalo_de_Abajo,_Las_Hurdes_21.jpg" target="_blank" rel="noopener">Jesusccastillo</a> (CC BY-SA 4.0).</p>
