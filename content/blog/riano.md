@@ -3,7 +3,7 @@ title: 'Riaño: los «fiordos leoneses» y los pueblos que se tragó el embalse'
 seoTitle: 'Qué ver en Riaño: fiordos leoneses y miradores'
 seoDescription: 'Qué ver en Riaño (León), los «fiordos leoneses»: los miradores de Las Hazas y Valcayo, el embalse y la historia de los 9 pueblos inundados en 1987.'
 date: 2026-11-19T11:00:00.000Z
-updated: 2026-12-15
+updated: 2027-01-02
 lugar: 'Riaño'
 provincia: 'León'
 lat: 42.9773
@@ -48,6 +48,9 @@ Te cuento qué ver, dónde están los mejores miradores y lo que pasó con los p
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏞️</b><span>Fiordos leoneses</span></div><div><b>🏔️</b><span>Picos de 2.000 m</span></div><div><b>👀</b><span>Miradores</span></div><div><b>⛪</b><span>Iglesias trasladadas</span></div><div><b>🚣</b><span>Barco y kayak</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Riaño</h2></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Potes</strong></span><b>56 km · 45 min-1 h</b></li><li><span>Desde <strong>Cangas de Onís</strong></span><b>65 km · 1 h 10 min</b></li><li><span>Desde <strong>León</strong></span><b>93 km · 1 h 25 min</b></li><li><span>Desde <strong>Oviedo</strong></span><b>115 km · 1 h 50 min</b></li><li><span>Desde <strong>Santander</strong></span><b>162 km · 2 h</b></li><li><span>Desde <strong>Madrid</strong></span><b>389 km · casi 5 h</b></li></ul><p><strong>Desde León</strong> se sube por la N-621. Desde Cangas de Onís, por la <strong>N-625</strong> y el desfiladero de los Beyos; desde Potes, por el puerto de San Glorio. Son puertos de montaña: en invierno mira el estado de la carretera. No hay transporte público práctico: necesitas coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=42.9773,-5.0039" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Riaño</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el noreste de <strong>León</strong>, en el Parque Regional Montaña de Riaño y Mampodre, junto a los Picos de Europa.</p></div>
@@ -69,9 +72,6 @@ Te cuento qué ver, dónde están los mejores miradores y lo que pasó con los p
 <p>El embalse se proyectó en los años sesenta para regar las tierras del sur, pero la presa no se cerró hasta <strong>1987</strong>, tras años de protestas. Los vecinos de <strong>nueve pueblos</strong> tuvieron que marcharse y sus casas fueron derribadas antes de llenar el pantano. El Riaño de hoy es un pueblo nuevo, construido en la ladera.</p>
 <p>Algunas cosas se salvaron: la iglesia de <strong>Nuestra Señora del Rosario</strong>, del pueblo de La Puerta, y la de <strong>Santa Águeda</strong>, de Pedrosa del Rey, se trasladaron piedra a piedra al nuevo Riaño. En el pueblo hay también un <strong>hórreo</strong> traído de Salio y un museo en recuerdo de los pueblos anegados.</p>
 <div class="guide__legend"><h3>🚣 En el agua</h3><p>En temporada (de primavera a otoño) hay <strong>paseos en barco</strong> y alquiler de <strong>kayaks y paddle surf</strong>. Ver los fiordos desde el agua es otra experiencia.</p></div>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Riaño</h2></div>
-<div class="guide__howto"><p>En coche: a algo más de <strong>hora y media de León</strong> por la N-621 y la N-625, y a unas dos horas de Santander, cruzando los Picos de Europa. No hay transporte público práctico: necesitas coche.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=42.9773,-5.0039" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>Combínalo con <a href="/blog/leon-que-ver.html">León</a> y la <a href="/blog/valporquero-que-ver.html">Cueva de Valporquero</a>, o cruza a Cantabria por los Picos de Europa hasta <a href="/blog/potes-santo-toribio-de-liebana.html">Potes</a>.</p>
 

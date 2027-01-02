@@ -54,7 +54,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
-updated: 2026-12-15
+updated: 2027-01-02
 ---
 Picos rojos que parecen de otro planeta, castaños centenarios y galerías excavadas en la montaña. **Las Médulas** no son naturales: son lo que quedó de la **mayor mina de oro del Imperio romano**.
 
@@ -64,6 +64,9 @@ Te cuento cómo llegar, qué ruta hacer y desde dónde se ve mejor 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Montañas rojas</span></div><div><b>⛏️</b><span>Mina romana</span></div><div><b>🌄</b><span>Mirador de Orellán</span></div><div><b>🌰</b><span>Castaños</span></div><div><b>💧</b><span>Lago de Carucedo</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Las Médulas</h2></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Ponferrada</strong></span><b>25 km · 30 min</b></li><li><span>Desde <strong>Lugo</strong></span><b>117 km · 1 h 30 min</b></li><li><span>Desde <strong>León</strong></span><b>141 km · 1 h 45 min</b></li><li><span>Desde <strong>Ourense</strong></span><b>137 km · 2 h 15 min</b></li><li><span>Desde <strong>Madrid</strong></span><b>417 km · 4 h 45 min</b></li></ul><p><strong>En coche:</strong> desde <strong>Ponferrada</strong>, por la N-536 hacia Carucedo y luego el desvío a Las Médulas (unos 30 minutos). Hay aparcamiento a la entrada del pueblo.</p><p>Al <strong>Mirador de Orellán</strong> se llega en coche desde el pueblo de Orellán, y los últimos metros a pie.</p><p><strong>Sin coche:</strong> no hay autobús hasta el pueblo de Las Médulas. Lo más cerca que llega es <strong>Carucedo</strong>, con la línea que sale de Ponferrada. Desde allí quedan unos <strong>4 km</strong>, a pie o en taxi. Si vais varios, sale a cuenta el taxi desde Ponferrada: pacta también la vuelta.</p><p><strong>Con excursión:</strong> desde León hay una <a href="https://www.civitatis.com/es/leon/excursion-medulas-ponferrada/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Las Médulas y Ponferrada</a> con el transporte incluido.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Las%20M%C3%A9dulas%2C%20Le%C3%B3n" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Las Médulas</h2></div>
 <div class="guide__tips">
@@ -104,9 +107,6 @@ Te cuento cómo llegar, qué ruta hacer y desde dónde se ve mejor 👇
 <p class="guide__note">Datos del Portal de Turismo de Castilla y León (consultado el 15 de diciembre de 2026), que avisa de que los horarios y tarifas pueden cambiar. No he podido confirmar en fuentes oficiales el estado actual del Mirador de Orellán ni del Aula Arqueológica tras el incendio.</p>
 
 <!--actividades-->
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Las Médulas</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> desde <strong>Ponferrada</strong>, por la N-536 hacia Carucedo y luego el desvío a Las Médulas (unos 30 minutos). Hay aparcamiento a la entrada del pueblo.</p><p>Al <strong>Mirador de Orellán</strong> se llega en coche desde el pueblo de Orellán, y los últimos metros a pie.</p><p><strong>Sin coche:</strong> no hay autobús hasta el pueblo de Las Médulas. Lo más cerca que llega es <strong>Carucedo</strong>, con la línea que sale de Ponferrada. Desde allí quedan unos <strong>4 km</strong>, a pie o en taxi. Si vais varios, sale a cuenta el taxi desde Ponferrada: pacta también la vuelta.</p><p><strong>Con excursión:</strong> desde León hay una <a href="https://www.civitatis.com/es/leon/excursion-medulas-ponferrada/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Las Médulas y Ponferrada</a> con el transporte incluido.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Las%20M%C3%A9dulas%2C%20Le%C3%B3n" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>👉 Ya en Galicia, la aldea de las pallozas: <a href="/blog/o-cebreiro.html">O Cebreiro</a>.</p>
 

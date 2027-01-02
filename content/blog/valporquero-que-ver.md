@@ -41,14 +41,16 @@ faq:
   - q: "¿Cómo se llega desde León?"
     a: "En coche, en alrededor de una hora (unos 45-50 km): por la LE-311 hasta Matallana de Torío, la LE-315 hasta Felmín y la carretera local a Valporquero de Torío."
   - q: "¿Cuándo abre la cueva?"
-    a: "Del 1 de marzo al 13 de diciembre. De marzo a abril y de octubre a diciembre solo abre de jueves a domingo y festivos; de mayo a septiembre, todos los días. Confirma los horarios en la web oficial."
+    a: "Cierra en invierno. En 2026 abrió del 1 de marzo al 13 de diciembre; las fechas de 2027 aún no están publicadas. De marzo a abril y de octubre a diciembre solo abre de jueves a domingo y festivos; de mayo a septiembre, todos los días. Confirma los horarios en la web oficial."
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
-updated: 2026-12-15
+updated: 2027-01-02
 ---
 Una cueva con **salas enormes llenas de estalactitas**, un recorrido iluminado a unos **7 grados** todo el año y un paisaje de montaña en la Reserva de la Biosfera de los Argüellos. La **Cueva de Valporquero**, en León, es una de las cuevas turísticas más espectaculares del norte de España y se visita en **un par de horas**.
 
 Te cuento los recorridos, los horarios (orientativos) y cómo organizar el día 👇
+
+<div class="article__callout">🔒 <strong>Ahora está cerrada.</strong> La temporada 2026 terminó el <strong>13 de diciembre</strong> y las fechas de 2027 aún no están publicadas. En 2026 abrió el <strong>1 de marzo</strong>. Antes de ir, míralo en la <a href="https://www.cuevadevalporquero.es/horarios/index.html" target="_blank" rel="noopener">web oficial</a>. Mientras tanto, tienes <a href="/blog/leon-que-ver.html">qué ver en León</a>.</div>
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Cuevas de Valporquero</strong> (León) se visitan <strong>solo en grupo y con guía</strong>, con reserva online recomendada. El recorrido normal dura <strong>1 hora</strong> (1.300 metros, seis salas) y dentro hay unos <strong>7 ºC</strong> todo el año. Según la web oficial, la <strong>temporada 2026 va del 1 de marzo al 13 de diciembre</strong>. Desde León son unos 45-50 km (alrededor de una hora en coche).</div>
 
@@ -56,11 +58,21 @@ Te cuento los recorridos, los horarios (orientativos) y cómo organizar el día 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cueva</span></div><div><b>✨</b><span>Salas iluminadas</span></div><div><b>🪨</b><span>Formaciones de roca</span></div><div><b>🧥</b><span>Abrígate</span></div><div><b>🎟️</b><span>Reserva online</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Cueva de Valporquero</h2></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Desde <strong>León</strong></span><b>46 km · 1 h</b></li>
+<li><span>Desde <strong>Oviedo</strong></span><b>87 km · 1 h 20 min</b></li>
+<li><span>Desde <strong>Gijón</strong></span><b>107 km · 1 h 35 min</b></li>
+<li><span>Desde <strong>Ponferrada</strong></span><b>unos 137 km</b></li>
+<li><span>Desde <strong>Valladolid</strong></span><b>unos 183 km</b></li>
+<li><span>Desde <strong>Madrid</strong></span><b>383 km · 4 h 45 min</b></li>
+</ul><p>Distancias aproximadas por carretera.</p><p><strong>En coche desde León</strong> (unos 45-50 km, alrededor de una hora): sal por la <strong>LE-311</strong> hasta <strong>Matallana de Torío</strong>, sigue por la <strong>LE-315</strong> hasta <strong>Felmín</strong> y allí toma la carretera local que sube a <strong>Valporquero de Torío</strong> y a la cueva. Hay aparcamiento junto a la entrada.</p><p><strong>En transporte público:</strong> no se puede. Ningún autobús llega a la cueva: el más cercano se queda en Felmín y sale de León por la tarde, cuando ya está cerrada. Sin coche, las opciones son un taxi o la excursión desde León, que solo sale en temporada.</p><p><strong>En invierno:</strong> es carretera de montaña; si ha nevado o helado, consulta el estado de la carretera y llama a la cueva antes de salir.</p><p><strong>Con excursión:</strong> hay una excursión a la Cueva de Valporquero desde León con traslado, guía y entrada.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cueva de Valporquero" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Valporquero: lo básico</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Reserva online</h3><p>Todas las visitas son <strong>en grupo y con guía</strong>. Según la web oficial, la temporada 2026 va del 1 de marzo al 13 de diciembre. Los pases salen a las 12:00 y 15:30 (marzo, abril y de octubre a diciembre, solo jueves a domingo y festivos) y a las 11:30, 13:00 y 16:30 (mayo a septiembre, todos los días). Conviene reservar online. <strong>Confirma horarios y precios</strong>.</p></div>
 <div class="guide__tip"><h3>🧥 Abrígate</h3><p>Dentro hace unos <strong>7 ºC</strong> todo el año. Lleva chaqueta y calzado con buen agarre: hay bastantes escaleras y el suelo puede estar mojado.</p></div>
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>La cueva está en Vegacervera, a unos 40-50 minutos de León capital por la carretera hacia Cármenes. También hay excursiones organizadas desde León.</p></div>
+<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>La cueva está en Vegacervera, a alrededor de una hora de León capital por la carretera hacia Cármenes. También hay excursiones organizadas desde León.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Tres recorridos distintos</h2></div>
@@ -85,16 +97,6 @@ Te cuento los recorridos, los horarios (orientativos) y cómo organizar el día 
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Hoces de Vegacervera:</strong> una carretera entre paredes de roca, muy bonita en coche.</li><li><strong>Reserva de la Biosfera de los Argüellos:</strong> senderos y pueblos de montaña.</li><li><strong>León capital:</strong> consulta nuestro artículo de <a href="/blog/leon-que-ver.html">León</a>.</li><li><strong>Cerca:</strong> <a href="/blog/las-medulas.html">Las Médulas</a> y <a href="/blog/astorga-que-ver.html">Astorga</a>.</li></ul>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Cueva de Valporquero</h2></div>
-<div class="guide__howto"><ul class="guide__prices">
-<li><span>Desde <strong>León</strong></span><b>unos 46 km</b></li>
-<li><span>Desde <strong>Oviedo</strong></span><b>unos 87 km</b></li>
-<li><span>Desde <strong>Gijón</strong></span><b>unos 107 km</b></li>
-<li><span>Desde <strong>Ponferrada</strong></span><b>unos 137 km</b></li>
-<li><span>Desde <strong>Valladolid</strong></span><b>unos 183 km</b></li>
-<li><span>Desde <strong>Madrid</strong></span><b>unos 383 km</b></li>
-</ul><p>Distancias aproximadas por carretera.</p><p><strong>En coche desde León</strong> (unos 45-50 km, alrededor de una hora): sal por la <strong>LE-311</strong> hasta <strong>Matallana de Torío</strong>, sigue por la <strong>LE-315</strong> hasta <strong>Felmín</strong> y allí toma la carretera local que sube a <strong>Valporquero de Torío</strong> y a la cueva. Hay aparcamiento junto a la entrada.</p><p><strong>En transporte público:</strong> no se puede. Ningún autobús llega a la cueva: el más cercano se queda en Felmín y sale de León por la tarde, cuando ya está cerrada. Sin coche, las opciones son un taxi o la excursión desde León, que solo sale en temporada.</p><p><strong>En invierno:</strong> es carretera de montaña; si ha nevado o helado, consulta el estado de la carretera y llama a la cueva antes de salir.</p><p><strong>Con excursión:</strong> hay una excursión a la Cueva de Valporquero desde León con traslado, guía y entrada.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cueva de Valporquero" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Visita a Valporquero</h2><ul><li><b>Antes</b>: reserva tu turno online y elige el recorrido.</li><li><b>Mañana o tarde</b>: visita de 1 a 3 horas según el recorrido.</li><li><b>Antes o después</b>: las hoces de Vegacervera y los pueblos del valle.</li><li><b>Ropa</b>: chaqueta, calzado con agarre y nada de tacones.</li><li><b>Con niños</b>: elige el recorrido normal y vigila las escaleras.</li></ul></div>
 

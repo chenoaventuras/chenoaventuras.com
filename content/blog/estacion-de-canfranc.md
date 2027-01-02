@@ -2,7 +2,7 @@
 title: 'Estación de Canfranc: la historia detrás de la estación más bonita de España'
 seoDescription: 'Estación Internacional de Canfranc (Huesca): cómo visitarla por dentro (visita guiada 6 €), su historia en la Segunda Guerra Mundial, el hotel y cómo llegar.'
 date: 2025-07-12T11:19:03.000Z
-updated: 2026-12-15
+updated: 2027-01-02
 destino: pirineo-aragones
 lugar: 'Estación de Canfranc'
 seoTitle: 'Estación de Canfranc: visita guiada, precio y cómo llegar'
@@ -66,6 +66,9 @@ Así es la **Estación Internacional de Canfranc** en mi vídeo 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚂</b><span>Estación internacional</span></div><div><b>🕵️</b><span>Contrabando y refugiados</span></div><div><b>🏛️</b><span>Edificio</span></div><div><b>🎟️</b><span>Visitas</span></div><div><b>🏔️</b><span>Pirineo</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Estación de Canfranc</h2></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Jaca</strong></span><b>24 km · 25 min</b></li><li><span>Desde <strong>Huesca</strong></span><b>89 km · 1 h 15 min</b></li><li><span>Desde <strong>Pamplona</strong></span><b>132 km · 1 h 50 min</b></li><li><span>Desde <strong>Zaragoza</strong></span><b>159 km · 2 h</b></li><li><span>Desde <strong>Barcelona</strong></span><b>354 km · 4 h 15 min</b></li><li><span>Desde <strong>Madrid</strong></span><b>470 km · 5 h 30 min</b></li></ul><p>Está en <strong>Canfranc-Estación</strong>, en la N-330 hacia el túnel de Somport, a unos 25 minutos de <strong>Jaca</strong>.</p><p><strong>En tren:</strong> hay trenes de Renfe desde <strong>Zaragoza</strong>, que pasan por Huesca y Jaca. Son pocos al día y tardan algo más de <strong>tres horas</strong>: mira la vuelta antes de comprar.</p><p>Aprovecha el viaje para ver la Ciudadela de Jaca o el Monasterio de San Juan de la Peña.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Estaci%C3%B3n+Internacional+de+Canfranc" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Estación de Canfranc en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Cómo visitar la estación</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>Los <strong>exteriores son gratis</strong>. Para algunas zonas interiores hace falta entrada, a la venta en la web del Ayuntamiento.</p>
@@ -97,14 +100,11 @@ Así es la **Estación Internacional de Canfranc** en mi vídeo 👇
 
 <!--actividades-->
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Estación de Canfranc</h2></div>
-<div class="guide__howto"><p>Está en <strong>Canfranc-Estación</strong>, en la N-330 hacia el túnel de Somport, a unos 15-20 minutos de <strong>Jaca</strong>. También se puede llegar en tren desde Zaragoza.</p><p>Aprovecha el viaje para ver la Ciudadela de Jaca o el Monasterio de San Juan de la Peña.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Estaci%C3%B3n+Internacional+de+Canfranc" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Estación de Canfranc en Google Maps</a></div></div>
-
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Llegas por la carretera, ves aparecer la fachada entre las montañas y entiendes por qué la llaman la estación más bonita de España. No te quedes solo en la fachada: date una vuelta por las vías y los vagones antiguos de detrás, que es donde mejor se ve lo enorme que es.</p></div>
 
 <p>👉 En el valle de al lado está <a href="/blog/lanuza-pueblo-embalse-huesca.html">Lanuza</a>, el pueblo que volvió a la vida junto a un embalse. Bajando hacia Huesca, el <a href="/blog/castillo-de-loarre.html">castillo de Loarre</a>.</p>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Haz la visita guiada</b> — si quieres ver los interiores: se reserva en la web del Ayuntamiento.</li><li><b>Busca los detalles</b> — las ventanas, la marquesina y las vías antiguas tienen mucha historia.</li><li><b>Combínala con Jaca</b> — está a solo 15-20 minutos.</li><li><b>Ven en tren</b> — llegar en tren a la estación más bonita de España tiene su encanto 🚂</li></ul><p>Si te gustan las historias de espías, lee sobre el contrabando de oro de la Segunda Guerra Mundial antes de ir: la visita cambia por completo 🕵️</p></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Haz la visita guiada</b> — si quieres ver los interiores: se reserva en la web del Ayuntamiento.</li><li><b>Busca los detalles</b> — las ventanas, la marquesina y las vías antiguas tienen mucha historia.</li><li><b>Combínala con Jaca</b> — está a unos 25 minutos.</li><li><b>Ven en tren</b> — llegar en tren a la estación más bonita de España tiene su encanto 🚂</li></ul><p>Si te gustan las historias de espías, lee sobre el contrabando de oro de la Segunda Guerra Mundial antes de ir: la visita cambia por completo 🕵️</p></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/ibon-de-anayet.html">Valle de Tena</a>, <a href="/blog/raquetas-de-nieve-pirineo.html">Raquetas de nieve en el Pirineo aragonés</a> y <a href="/blog/cascada-del-sorrosal-broto.html">Broto</a>.</p>
 

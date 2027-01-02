@@ -73,7 +73,7 @@ Son **737 vidrieras**. Así se visitan 👇
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Vuelve de noche</b>: por fuera, iluminada, es otra visita, y gratis.</li><li><b>Prismáticos o el zoom del móvil</b>: las vidrieras altas tienen detalles que no se ven desde abajo.</li><li><b>Siéntate</b>: cinco minutos en un banco, mirando cómo cambia la luz.</li><li><b>Abrígate</b>: en invierno hace frío dentro.</li><li><b>Después, tapas</b>: el barrio Húmedo está a cinco minutos.</li></ul></div>
 
-Completa el día con [qué ver en León](/blog/leon-que-ver.html), y al siguiente vete a la [cueva de Valporquero](/blog/valporquero-que-ver.html) o a [Las Médulas](/blog/las-medulas.html).
+Completa el día con [qué ver en León](/blog/leon-que-ver.html), y al siguiente vete a la [cueva de Valporquero](/blog/valporquero-que-ver.html) (cierra en invierno) o a [Las Médulas](/blog/las-medulas.html).
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/casa-botines-leon.html">Casa Botines</a> y <a href="/blog/san-isidoro-de-leon.html">San Isidoro y el Panteón de los Reyes</a>.</p>
 

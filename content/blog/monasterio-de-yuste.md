@@ -3,7 +3,7 @@ title: 'Monasterio de Yuste: donde el emperador Carlos V pasó sus últimos día
 seoTitle: 'Monasterio de Yuste: horario, precio y qué ver (Carlos V)'
 seoDescription: 'Monasterio de Yuste: dónde murió Carlos V (1558) y por qué está enterrado en El Escorial. Su historia, qué ver dentro y cómo llegar a La Vera.'
 date: 2026-10-10T09:00:00.000Z
-updated: 2027-01-01
+updated: 2027-01-02
 lugar: 'Monasterio de Yuste'
 lat: 40.1142
 lng: -5.7389
@@ -70,6 +70,9 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Carlos V</span></div><div><b>🏛️</b><span>Monasterio</span></div><div><b>🌳</b><span>Jardines</span></div><div><b>🏠</b><span>Casa del emperador</span></div><div><b>⚰️</b><span>Cementerio alemán</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Yuste</h2></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Jarandilla de la Vera</strong></span><b>11 km · 15 min</b></li><li><span>Desde <strong>Plasencia</strong></span><b>43 km · 45 min</b></li><li><span>Desde <strong>Cáceres</strong></span><b>116 km · 1 h 35 min</b></li><li><span>Desde <strong>Salamanca</strong></span><b>170 km · 2 h 15 min</b></li><li><span>Desde <strong>Madrid</strong></span><b>232 km · casi 3 h</b></li></ul><p>Desde <strong>Plasencia</strong>, unos 45 minutos por la EX-203 hacia Jaraíz de la Vera y Cuacos de Yuste.</p><p>El monasterio está a 2 km de Cuacos, con aparcamiento.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Monasterio%20de%20Yuste%2C%20Cuacos%20de%20Yuste" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Yuste</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Junto a <strong>Cuacos de Yuste</strong>, en la comarca de La Vera, a 45 minutos de Plasencia.</p></div>
@@ -97,9 +100,6 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <p>El monasterio de <strong>San Jerónimo de Yuste</strong> se fundó a principios del <strong>siglo XV</strong> por unos ermitaños que se acogieron a la orden jerónima. Carlos V lo conoció pasando por la comarca y lo eligió para retirarse porque tenía <strong>buen clima, agua abundante y silencio</strong>. Llegó en <strong>febrero de 1557</strong> y vivió aquí menos de dos años.</p>
 <p>Su cuerpo estuvo enterrado en la iglesia hasta que, en <strong>1574</strong>, su hijo <strong>Felipe II</strong> lo trasladó al Monasterio de El Escorial. En <strong>1809</strong>, durante la Guerra de la Independencia, las tropas francesas incendiaron el edificio; en <strong>1835</strong> la desamortización lo dejó abandonado y en ruinas. Se fue recuperando poco a poco a lo largo del siglo XX y hoy se gestiona por <strong>Patrimonio Nacional</strong> y está habitado por una comunidad de monjes jerónimos.</p>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Una casa sencilla:</strong> el emperador quería austeridad, pero su casa tenía salas con chimenea, algo poco habitual entonces.</li><li><strong>El entorno:</strong> está en pleno valle de La Vera, famoso por su pimentón, los cerezos y las gargantas de agua.</li></ul>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Yuste</h2></div>
-<div class="guide__howto"><p>Desde <strong>Plasencia</strong>, unos 45 minutos por la EX-203 hacia Jaraíz de la Vera y Cuacos de Yuste.</p><p>El monasterio está a 2 km de Cuacos, con aparcamiento.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Monasterio%20de%20Yuste%2C%20Cuacos%20de%20Yuste" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>⛪ Completa el viaje en <a href="/blog/plasencia-que-ver.html">Plasencia</a>, a unos 45 minutos: dos catedrales unidas, muralla y barrio judío.</p>
 

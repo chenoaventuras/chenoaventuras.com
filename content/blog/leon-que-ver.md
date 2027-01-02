@@ -99,7 +99,7 @@ Te cuento qué ver, cuánto cuestan los monumentos (y cuándo son gratis), cómo
 <li><strong>Las Médulas</strong>: el paisaje rojo de las minas de oro romanas. <a href="/blog/las-medulas.html">Cómo verlas</a>.</li>
 <li><strong>Riaño</strong>: los «fiordos leoneses», un embalse entre picos al norte de la provincia. <a href="/blog/riano.html">Qué ver en Riaño</a>.</li>
 <li><strong>Ponferrada</strong> y su castillo templario: <a href="/blog/castillo-templario-ponferrada.html">aquí lo tienes</a>.</li>
-<li><strong>La Cueva de Valporquero</strong>, en la montaña leonesa, a unos 45 minutos.</li>
+<li><strong>La Cueva de Valporquero</strong>, en la montaña leonesa, a una hora en coche. Cierra en invierno: en 2026 abrió el 1 de marzo.</li>
 </ul>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Catedral con sol</b>: las vidrieras lucen mucho más.</li><li><b>Vuelve de noche</b>: la catedral iluminada es espectacular.</li><li><b>Tapea en el Húmedo</b>: pide caña o vino y deja que te sorprendan con la tapa.</li><li><b>Mira las franjas gratis</b> de la catedral y San Isidoro.</li><li><b>Abrígate</b>: León es fría casi todo el año.</li></ul></div>
