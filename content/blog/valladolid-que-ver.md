@@ -65,13 +65,6 @@ Te cuento qué ver en Valladolid, cómo organizar el día y dónde ir de pinchos
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏛️</b><span>Colegio de San Gregorio</span></div><div><b>⛪</b><span>San Pablo</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🔥</b><span>Incendio de 1561</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Valladolid</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el centro de Castilla y León, junto al río Pisuerga. A <strong>una hora de Madrid en AVE</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> si quieres museos con calma o escaparte a Peñafiel o Urueña.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Muchos monumentos son <strong>gratis</strong> por fuera. El Museo de Escultura y la Casa de Cervantes tienen entrada barata.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La ciudad de los reyes</h2></div>
 <p>Valladolid fue una de las residencias favoritas de los reyes de Castilla. Aquí se casaron en secreto <strong>Isabel y Fernando</strong> en 1469, aquí nació <strong>Felipe II</strong> en 1527 y aquí murió <strong>Cristóbal Colón</strong> en 1506. Entre <strong>1601 y 1606</strong>, Felipe III, empujado por el duque de Lerma, trasladó la corte desde Madrid y Valladolid fue la capital de España. En esos años vivió aquí <strong>Miguel de Cervantes</strong>, justo cuando se publicó la primera parte del <em>Quijote</em> (1605).</p>
 <div class="guide__legend"><h3>🔥 El incendio que creó la plaza mayor</h3><p>En septiembre de <strong>1561</strong> un incendio arrasó buena parte del centro de Valladolid. La reconstrucción se planificó por primera vez de forma ordenada: una plaza <strong>cerrada, regular y porticada</strong>, con casas iguales alrededor. Fue la <strong>primera plaza mayor regular de España</strong>, el modelo que luego siguieron Madrid, Salamanca y muchas otras.</p></div>

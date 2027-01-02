@@ -58,13 +58,6 @@ Te cuento qué es la laurisilva, las mejores rutas (de la más fácil a la más 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌲</b><span>Laurisilva</span></div><div><b>🌫️</b><span>Bosque de niebla</span></div><div><b>⛰️</b><span>Alto de Garajonay</span></div><div><b>🪨</b><span>Roque de Agando</span></div><div><b>💧</b><span>Laguna Grande</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Garajonay</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el centro y las cumbres de <strong>La Gomera</strong>. Ocupa cerca del 10 % de la isla, a 30-40 minutos de San Sebastián.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el Alto, un mirador y un paseo. <strong>Un día</strong> si haces la ruta de El Cedro.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Lleva chaqueta: arriba hace bastante más frío que en la costa.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un bosque de hace millones de años</h2></div>
 <p>Hace millones de años, buena parte del sur de Europa y el norte de África estaba cubierta por bosques subtropicales de hoja perenne. Con las glaciaciones y el clima más seco desaparecieron… salvo en algunas islas del Atlántico, donde la humedad del mar los salvó. Eso es la <strong>laurisilva</strong>: un bosque de <strong>laureles, viñátigos, tilos, acebiños y brezos</strong> que sobrevive aquí como un fósil viviente.</p>
 <p>El secreto está en la <strong>niebla</strong>. Los vientos alisios traen nubes cargadas de humedad que chocan con las cumbres de La Gomera y se quedan enganchadas entre los árboles. Las hojas atrapan las gotas y estas caen al suelo: es la llamada <strong>«lluvia horizontal»</strong>, que aporta mucha más agua que la lluvia normal. Por eso aquí todo está verde y empapado mientras la costa es casi un desierto.</p>

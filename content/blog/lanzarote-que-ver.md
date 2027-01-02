@@ -129,8 +129,6 @@ Es **Reserva de la Biosfera** y se recorre fácil en coche. Te dejo los 13 sitio
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Lanzarote en 3 días</h2><ul><li><b>Día 1 · Sur</b>: Timanfaya por la mañana, El Golfo, Los Hervideros y Salinas de Janubio, y atardecer en Papagayo.</li><li><b>Día 2 · Centro</b>: La Geria con parada en una bodega, Fundación César Manrique, Teguise y cena en Arrecife.</li><li><b>Día 3 · Norte</b>: Jardín de Cactus, Jameos del Agua, Cueva de los Verdes y Mirador del Río. Si tienes otro día, ferry a La Graciosa.</li><li><b>Mi consejo</b>: compra el bono de los centros turísticos si vas a ver tres o más.</li></ul></div>
 
 
-<p>🎭 ¿Vienes entre enero y marzo? Mira las fechas de los <a href="/blog/carnavales-canarias-2027.html">carnavales de Canarias</a> en 2027, isla por isla.</p>
-
 <p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
 
 <!--faq-->

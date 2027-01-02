@@ -49,12 +49,7 @@ Te cuento qué ver y la historia de Colón en la isla 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Torre del Conde</span></div><div><b>⛪</b><span>Iglesia de la Asunción</span></div><div><b>⚓</b><span>Colón</span></div><div><b>🏘️</b><span>Villa</span></div><div><b>🚶</b><span>A pie</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>San Sebastián de La Gomera: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🚶 A pie</h3><p>El casco histórico es pequeño y se recorre caminando. La calle Real une la plaza de la Constitución con la iglesia.</p></div>
-<div class="guide__tip"><h3>🕙 Horarios</h3><p>Según el Cabildo, la <strong>Casa de Colón</strong> abre de lunes a viernes de 8:00 a 15:00, y la <strong>Torre del Conde</strong> y el <strong>Pozo de la Aguada</strong> figuran como <strong>cerrados temporalmente</strong>. Confirma su estado en la Oficina de Turismo antes de ir.</p></div>
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>Es la capital de la isla y el puerto de entrada desde Tenerife. Desde aquí salen las carreteras a Valle Gran Rey, Garajonay y el resto de la isla.</p></div>
-</div>
+<p><strong>🚶 A pie:</strong> El casco histórico es pequeño y se recorre caminando. La calle Real une la plaza de la Constitución con la iglesia.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Con esta agua se bautizó América</h2></div>
 <p>Según la tradición, <strong>Cristóbal Colón</strong> hizo escala en San Sebastián de La Gomera en 1492 antes de cruzar el Atlántico. En el <strong>Pozo de la Aguada</strong>, en la plaza de la Constitución, una placa dice «<strong>Con esta agua se bautizó América</strong>». La <strong>Torre del Conde</strong>, del siglo XV, es la única torre castellana de la época de la conquista que se conserva en Canarias, según una guía local.</p><div class="guide__legend"><h3>🌊 Mi consejo</h3><p>Sube hasta el Parador, en lo alto del Lomo de la Horca: las vistas del mar y de Tenerife al fondo son de las mejores de la isla.</p></div>

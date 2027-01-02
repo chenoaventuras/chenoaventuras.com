@@ -65,7 +65,6 @@ Brujas, un castillo en ruinas y un poeta que se inspiró en todo ello. Te cuento
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Trasmoz</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En las faldas del <strong>Moncayo</strong> (Zaragoza), a unos <strong>20 km de Tarazona</strong> y una hora de Zaragoza.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El pueblo y el castillo en <strong>1-2 horas</strong>. Suma el Monasterio de Veruela y Tarazona para un día completo.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. El castillo cuesta unos <strong>2 €</strong> y en invierno abre <strong>sábados, domingos y festivos de 11:00 a 14:30</strong>. Entre semana, pregunta antes en el ayuntamiento.</p></div>
 </div>
@@ -84,7 +83,6 @@ Brujas, un castillo en ruinas y un poeta que se inspiró en todo ello. Te cuento
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/trasmoz-pueblo-maldito/veruela.webp" alt="Monasterio de Veruela" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El Monasterio de Veruela</h3><p>A unos 5 km: el monasterio cisterciense que excomulgó al pueblo y donde Bécquer escribió sus cartas.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/trasmoz-pueblo-maldito/tarazona.webp" alt="Tarazona" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Tarazona</h3><p>A unos 20 minutos: la catedral, las casas colgadas y la plaza de toros vieja convertida en viviendas.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

@@ -67,7 +67,6 @@ Parte de la isla es **Patrimonio de la Humanidad** por su historia y por las pra
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ibiza</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🚗 Moverte</h3><p>Con <strong>coche o moto</strong> para llegar a las calas. Hay buses, pero no llegan a las más escondidas.</p></div>
-<div class="guide__tip"><h3>📅 Cuándo ir</h3><p>En <strong>mayo, junio o septiembre</strong>. En julio y agosto todo está lleno y los precios se disparan.</p></div>
 <div class="guide__tip"><h3>🌅 Mi consejo</h3><p>Reserva tiempo para los <strong>atardeceres</strong>: Es Vedrà, Punta de sa Galera y Sant Antoni son espectaculares.</p></div>
 </div>
 
@@ -91,7 +90,6 @@ Parte de la isla es **Patrimonio de la Humanidad** por su historia y por las pra
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ibiza-que-ver/santaeulalia.webp" alt="Vista de Santa Eulària des Riu" loading="lazy" decoding="async" /><span class="gcard__n">08</span></div><div class="gcard__body"><h3>Santa Eulària des Riu</h3><p>Un pueblo tranquilo con paseo marítimo y la iglesia fortificada del Puig de Missa en lo alto. <a href="/blog/santa-eularia-des-riu-que-ver.html">Qué ver en Santa Eulària</a>.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/formentera-que-ver/portada.webp" alt="Playa de Ses Illetes en Formentera" loading="lazy" decoding="async" /><span class="gcard__n">09</span></div><div class="gcard__body"><h3>Formentera</h3><p>La isla vecina, a un rato en ferry, con las playas de Ses Illetes. <a href="/blog/formentera-que-ver.html">Qué ver en Formentera</a>.</p></div></li>
 </ol>
-
 
 <p>📅 <strong>Según cuándo vayas:</strong> los <a href="/blog/mercadillos-hippies-ibiza.html">mercadillos hippies</a> (Las Dalias, los sábados todo el año) o <a href="/blog/ibiza-medieval-2027.html">Ibiza Medieval</a>, en mayo.</p>
 <p>Para el viaje: la <a href="/blog/guia-ibiza-formentera.html">guía de Ibiza y Formentera en PDF</a>.</p>

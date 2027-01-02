@@ -47,10 +47,7 @@ Te cuento qué ver, cuándo ir y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛰️</b><span>Roque Nublo</span></div><div><b>🌸</b><span>Almendros en flor</span></div><div><b>🏛️</b><span>Cruz de Tejeda</span></div><div><b>⛪</b><span>Iglesia del Socorro</span></div><div><b>🎄</b><span>Ganador de Ferrero 2025</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Tejeda: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>En coche, por carreteras de montaña con curvas. Desde Las Palmas, algo más de una hora.</p></div><div class="guide__tip"><h3>🌸 Cuándo ir</h3><p>Entre finales de enero y principios de marzo para los almendros en flor; febrero es el mejor mes.</p></div><div class="guide__tip"><h3>🧥 Abrigo</h3><p>En la cumbre hace frío y hay viento, incluso con sol en la costa.</p></div>
-</div>
+<p><strong>🧥 Abrigo:</strong> En la cumbre hace frío y hay viento, incluso con sol en la costa.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Tejeda: los imprescindibles</h2><p>Medio día en el pueblo, más un día si añades los roques.</p></div>
 <ol class="guide__grid guide__grid--cuenca">

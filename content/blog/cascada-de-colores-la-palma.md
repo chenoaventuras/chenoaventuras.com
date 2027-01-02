@@ -49,13 +49,7 @@ Te cuento cómo es la ruta, cuánto dura, qué riesgos tiene y cómo saber si es
 
 <div class="etiles"><div><b>🌈</b><span>Cascada de colores</span></div><div><b>🥾</b><span>Ruta por el barranco</span></div><div><b>🏞️</b><span>Parque Nacional</span></div><div><b>💧</b><span>Vadeos del arroyo</span></div><div><b>⚠️</b><span>Cuidado con las crecidas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la ruta</h2></div>
-
-<div class="guide__tips">
-<div class="guide__tip"><h3>📏 La ruta</h3><p>Unos <strong>11 km ida y vuelta</strong> y unas <strong>4 horas</strong>, con poco desnivel.</p></div>
-<div class="guide__tip"><h3>⚠️ El tiempo</h3><p>Con <strong>lluvia</strong> el barranco crece y el camino se cierra. Mira el aviso.</p></div>
-<div class="guide__tip"><h3>🥾 Lleva</h3><p><strong>Calzado que pueda mojarse</strong>, agua y comida: no hay servicios.</p></div>
-</div>
+<p><strong>📏 La ruta:</strong> Unos <strong>11 km ida y vuelta</strong> y unas <strong>4 horas</strong>, con poco desnivel.</p>
 
 <div class="guide__head"><span class="eyebrow">El porqué</span><h2>Por qué es de colores</h2></div>
 

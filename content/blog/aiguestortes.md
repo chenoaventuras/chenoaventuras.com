@@ -55,12 +55,7 @@ Te cuento cómo se entra (sin coche), las mejores rutas para todos los niveles, 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>200 lagos</span></div><div><b>🚙</b><span>Taxi 4x4</span></div><div><b>⛰️</b><span>Els Encantats</span></div><div><b>🥾</b><span>Rutas</span></div><div><b>⛪</b><span>Románico de Boí</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del parque</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Pirineo de Lleida</strong>, entre el Pallars Sobirà (entrada por <strong>Espot</strong>) y la Alta Ribagorça (entrada por <strong>Boí</strong>).</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para una ruta. <strong>Varios</strong> para conocer las dos vertientes o hacer Carros de Foc.</p></div>
-<div class="guide__tip"><h3>🚙 Acceso</h3><p>Sin coche particular dentro. <strong>Taxis 4x4</strong> desde Espot y Boí, por unos 10-12 € ida y vuelta.</p></div>
-</div>
+<p><strong>🚙 Acceso:</strong> Sin coche particular dentro. <strong>Taxis 4x4</strong> desde Espot y Boí, por unos 10-12 € ida y vuelta.</p>
 
 <div class="guide__head"><span class="eyebrow">El parque</span><h2>El parque de los 200 lagos</h2></div>
 <p>Hace miles de años, los glaciares cubrían estas montañas. Al retirarse, dejaron valles en forma de U y cientos de cubetas excavadas en el granito que se llenaron de agua: hoy hay <strong>más de 200 lagos</strong> («estanys», en catalán). El nombre <strong>Aigüestortes</strong> significa «aguas torcidas», por los meandros que forman los arroyos en las llanuras del valle de Sant Nicolau. Fue declarado <strong>Parque Nacional en 1955</strong>.</p>

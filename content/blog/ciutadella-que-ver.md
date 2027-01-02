@@ -58,13 +58,6 @@ Además, es la mejor base para las calas del sur más famosas de Menorca y la ci
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Puerto</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏘️</b><span>Ses Voltes</span></div><div><b>🛒</b><span>Mercado</span></div><div><b>🏰</b><span>Castillo de San Nicolás</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ciutadella</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>extremo oeste de Menorca</strong>, a unos 45 km de Mahón (unos 45 minutos en coche).</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para la ciudad. Úsala de base <strong>varios días</strong> para las calas del sur y del oeste.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. La catedral y algunos palacios y museos tienen entrada.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La antigua capital de Menorca</h2></div>
 <p>Ciutadella fue la capital de Menorca desde la época musulmana hasta el siglo XVIII. En <strong>1558</strong> sufrió uno de los episodios más duros de su historia: una flota otomana la asedió, la saqueó y se llevó cautivos a miles de habitantes. Se le conoce como <strong>«s'any de sa desgràcia»</strong> (el año de la desgracia), y el obelisco de la plaza des Born recuerda a quienes la defendieron.</p>
 <p>En el siglo XVIII los británicos, que dominaron Menorca durante décadas, trasladaron la capital a Mahón por su gran puerto natural. La nobleza se quedó en Ciutadella, y por eso la ciudad está llena de <strong>palacios señoriales</strong> y tiene un carácter más tradicional que el resto de la isla.</p>

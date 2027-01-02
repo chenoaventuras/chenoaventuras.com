@@ -59,7 +59,6 @@ Te cuento cómo llegar, qué llevar, cuándo bañarse (y cuándo no), la subida 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Playa de las Conchas</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>noroeste de La Graciosa</strong>, a unos 5-6 km de Caleta de Sebo.</p></div>
 <div class="guide__tip"><h3>🚲 Cómo ir</h3><p>En <strong>bici</strong>, andando o en <strong>taxi 4x4</strong>. En la isla no hay carreteras asfaltadas.</p></div>
 <div class="guide__tip"><h3>🎒 Lleva</h3><p>Agua, comida, crema y sombra: <strong>no hay ningún servicio</strong>.</p></div>
 </div>
@@ -87,7 +86,6 @@ Te cuento cómo llegar, qué llevar, cuándo bañarse (y cuándo no), la subida 
 <p>De vuelta en <strong>Caleta de Sebo</strong>, sus calles de arena y casas blancas, el puerto y los restaurantes de pescado fresco son el final perfecto del día. Tienes más planes de la isla en el post de <a href="/blog/la-graciosa.html">La Graciosa</a>, y si te quedas en el norte de Lanzarote, en el de <a href="/blog/lanzarote-que-ver.html">qué ver en Lanzarote</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Primer barco de la mañana</b>: llegarás a la playa casi solo.</li><li><b>Bici eléctrica</b> si no pedaleas a menudo: la arena cansa.</li><li><b>Mucha agua y sombra</b>: no hay nada en la playa.</li><li><b>Respeta el mar</b>: con olas, solo mirar.</li><li><b>Sube a Montaña Bermeja</b> con calzado cerrado.</li><li><b>No te lleves conchas ni arena</b>: es un espacio protegido.</li></ul></div>
-
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/barco-telamon-lanzarote.html">Barco Telamon</a>.</div>
 

@@ -80,8 +80,6 @@ En <strong>2027</strong> el 21 de septiembre cae en <strong>martes</strong>, as�
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva alojamiento pronto</b> o duerme en un pueblo de La Rioja.</li><li><b>Llega temprano a los actos centrales</b>: el pisado de la uva y el desfile se llenan.</li><li><b>Pincho por la calle Laurel</b>: <a href="/blog/logrono-que-ver.html">qué ver y comer en Logroño</a>.</li><li><b>Aprovecha el viaje</b> para visitar bodegas: la actividad de abajo te puede venir bien.</li></ul></div>
 
-<p>Si te gustan las fiestas del vino, mira también la <a href="/blog/batalla-del-vino-haro-2027.html">Batalla del Vino de Haro 2027</a>.</p>
-
 <p>📅 Más fiestas de 2027: <a href="/blog/batalla-del-vino-haro-2027.html">Batalla del Vino de Haro</a> · <a href="/blog/fiestas-del-pilar-zaragoza-2027.html">Fiestas del Pilar</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <!--actividades-->

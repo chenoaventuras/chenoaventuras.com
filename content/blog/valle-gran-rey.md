@@ -58,12 +58,7 @@ Te cuento qué ver, el mirador de César Manrique, las playas, el avistamiento d
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌴</b><span>Palmeras</span></div><div><b>🌄</b><span>Mirador del Palmarejo</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>💦</b><span>Cascada de Arure</span></div><div><b>🏘️</b><span>La Calera</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Valle Gran Rey</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>oeste de La Gomera</strong>, a alrededor de <strong>hora y media en coche</strong> de San Sebastián, atravesando Garajonay.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para verlo. Pero es un sitio para quedarse <strong>varios días</strong> y usarlo de base.</p></div>
-<div class="guide__tip"><h3>🌅 El plan</h3><p>Mirador por la mañana, playa por la tarde y <strong>atardecer</strong> en el paseo marítimo.</p></div>
-</div>
+<p><strong>🌅 El plan:</strong> Mirador por la mañana, playa por la tarde y <strong>atardecer</strong> en el paseo marítimo.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El valle de los bancales y las palmeras</h2></div>
 <p>Durante siglos, los gomeros convirtieron las laderas imposibles del barranco en <strong>bancales</strong>: terrazas de piedra seca donde cultivaban plátanos, aguacates, papas y vid, regadas con el agua que bajaba de las cumbres. Las <strong>palmeras canarias</strong> crecían por todas partes, y de su savia, el <strong>guarapo</strong>, se hacía la miel de palma.</p>

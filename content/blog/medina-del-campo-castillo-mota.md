@@ -58,12 +58,7 @@ Te cuento qué ver, la historia del castillo y sus presos, la de las ferias y c�
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo de la Mota</span></div><div><b>🗼</b><span>Torre del homenaje</span></div><div><b>🧱</b><span>Murallas de ladrillo</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏛️</b><span>Palacio Dueñas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Medina del Campo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A unos <strong>50 km de Valladolid</strong> y 155 de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el castillo, la plaza y el palacio.</p></div>
-<div class="guide__tip"><h3>🚄 Cómo ir</h3><p>Tiene <strong>estación de alta velocidad</strong>, además de buena conexión por autovía.</p></div>
-</div>
+<p><strong>🚄 Cómo ir:</strong> Tiene <strong>estación de alta velocidad</strong>, además de buena conexión por autovía.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La ciudad de las ferias y de los reyes</h2></div>
 <p>En el siglo XV, Medina del Campo se convirtió en el gran centro comercial de Castilla gracias a sus <strong>ferias</strong>, que se celebraban dos veces al año, en mayo y en octubre, durante semanas. En 1491, los Reyes Católicos les dieron la categoría de Feria General del Reino. Mercaderes y banqueros de toda Europa venían a comprar lana y telas, cambiar moneda y pagar con <strong>letras de cambio</strong>, cuyo uso se generalizó aquí. <strong>Isabel la Católica</strong> pasó largas temporadas en la villa, y aquí firmó su famoso testamento y murió el <strong>26 de noviembre de 1504</strong>. En el siglo XVI, la decadencia de las ferias y la crisis de la Corona llevaron a la ciudad a una larga decadencia.</p>

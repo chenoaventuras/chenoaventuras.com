@@ -66,12 +66,7 @@ Aquí está la Virgen de Guadalupe, patrona de Extremadura, y una de las mejores
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Real Monasterio</span></div><div><b>🎨</b><span>Ocho Zurbarán</span></div><div><b>⛪</b><span>Basílica</span></div><div><b>🏘️</b><span>Plaza de Santa María</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Guadalupe</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el este de Cáceres, en las <strong>Villuercas</strong>: a unas 2 horas de Cáceres y casi 3 de Madrid. Las carreteras son de curvas.</p></div>
-<div class="guide__tip"><h3>🎟️ Visita</h3><p><strong>7 €</strong> (6 € mayores de 65, 3 € de 4 a 13 años). Se entra en grupo y acompañado, de <strong>9:30 a 12:50</strong> y de <strong>15:30 a 17:50</strong>. No se reserva: la entrada se compra en la tienda.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el monasterio y el pueblo. Si te gusta la naturaleza, quédate a hacer rutas por el Geoparque.</p></div>
-</div>
+<p><strong>🎟️ Visita:</strong> <strong>7 €</strong> (6 € mayores de 65, 3 € de 4 a 13 años). Se entra en grupo y acompañado, de <strong>9:30 a 12:50</strong> y de <strong>15:30 a 17:50</strong>. No se reserva: la entrada se compra en la tienda.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Colón y Guadalupe</h2></div>
 <p>Guadalupe está muy ligado a América. Cristóbal Colón vino a dar gracias a la Virgen tras su primer viaje, y según la tradición los primeros indígenas que trajo fueron <strong>bautizados en la fuente de la plaza</strong>. Por eso hay ciudades llamadas Guadalupe por toda América, y la Virgen de Guadalupe de México toma su nombre de esta.</p><div class="guide__legend"><h3>🎨 Ocho Zurbarán</h3><p>La <strong>sacristía</strong> del monasterio, llamada la «Capilla Sixtina extremeña», guarda ocho grandes cuadros de Zurbarán en su sitio original. Es lo más impresionante de la visita.</p></div>
@@ -88,7 +83,6 @@ Aquí está la Virgen de Guadalupe, patrona de Extremadura, y una de las mejores
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/guadalupe-que-ver/plaza.webp" alt="Plaza de Santa María de Guadalupe con su fuente" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Plaza de Santa María</h3><p>Soportales, terrazas y la fuente donde, según la tradición, se bautizó a los primeros indígenas traídos por Colón.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/guadalupe-que-ver/pueblo.webp" alt="Calles de Guadalupe junto al monasterio" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El pueblo</h3><p>Casas con balcones de madera llenos de flores y calles empedradas. Pásate por el barrio de Arrabal.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

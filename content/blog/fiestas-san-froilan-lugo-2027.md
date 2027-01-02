@@ -80,7 +80,7 @@ En <strong>2027</strong> van del <strong>4 al 12 de octubre</strong>, según las
 
 <p>Si te gustan las fiestas gallegas, mira también el <a href="/blog/ano-santo-xacobeo-2027.html">Año Santo Xacobeo 2027</a> y la <a href="/blog/navidad-en-lugo.html">Navidad en Lugo</a>.</p>
 
-<p>📅 Más fiestas de 2027: <a href="/blog/ano-santo-xacobeo-2027.html">Año Santo Xacobeo</a> · <a href="/blog/semana-grande-san-sebastian-2027.html">Semana Grande de San Sebastián</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+<p>📅 Más fiestas de 2027: <a href="/blog/semana-grande-san-sebastian-2027.html">Semana Grande de San Sebastián</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <!--actividades-->
 

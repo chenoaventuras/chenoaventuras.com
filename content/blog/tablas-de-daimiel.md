@@ -53,13 +53,6 @@ Te cuento cómo es la visita, los tres itinerarios, qué aves ver, cuándo ir pa
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦆</b><span>Aves</span></div><div><b>🌉</b><span>Pasarelas sobre el agua</span></div><div><b>🔥</b><span>Humedal que ardió</span></div><div><b>🏝️</b><span>Isla del Pan</span></div><div><b>🗼</b><span>Torre de Prado Ancho</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A 11 km de <strong>Daimiel (Ciudad Real)</strong>, a unos 30 km de la capital y 190 de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Dos o tres horas</strong> para los itinerarios. Medio día con el centro de visitantes y el molino.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>, incluidas las visitas guiadas del parque (con reserva).</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un humedal entre dos ríos</h2></div>
 <p>Las «tablas» son zonas encharcadas que se forman donde los ríos se desbordan en una llanura casi sin pendiente. Aquí se juntan dos aguas muy distintas: la del <strong>Guadiana</strong>, dulce y procedente del acuífero subterráneo, y la del <strong>Cigüela</strong> (o Gigüela), más salobre. Esa mezcla crea un ecosistema único, con carrizales, masegares (la masiega, una planta casi desaparecida en Europa) e islas.</p>
 <p>Fue declarado <strong>Parque Nacional en 1973</strong> y forma parte de la Reserva de la Biosfera de La Mancha Húmeda. Pero durante décadas, los pozos para regar los campos de alrededor sobreexplotaron el acuífero, los <strong>Ojos del Guadiana</strong> (donde el río brotaba del suelo) se secaron y las Tablas fueron muriendo poco a poco.</p>

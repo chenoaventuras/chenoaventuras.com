@@ -54,12 +54,7 @@ Te cuento qué ver en Vegueta y Triana, cómo subir a la torre de la catedral, l
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral de Santa Ana</span></div><div><b>🏛️</b><span>Casa de Colón</span></div><div><b>🏘️</b><span>Calles de Vegueta</span></div><div><b>🏺</b><span>Museo Canario</span></div><div><b>🏖️</b><span>Las Canteras</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Las Palmas</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el noreste de <strong>Gran Canaria</strong>, a unos 20 km del aeropuerto.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para Vegueta, Triana y Las Canteras. <strong>Dos</strong> si quieres museos y playa con calma.</p></div>
-<div class="guide__tip"><h3>☀️ Clima</h3><p>Suave todo el año, de unos 18 a 26 grados. Por las mañanas puede haber nubes («panza de burro»).</p></div>
-</div>
+<p><strong>☀️ Clima:</strong> Suave todo el año, de unos 18 a 26 grados. Por las mañanas puede haber nubes («panza de burro»).</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Una ciudad de paso hacia América</h2></div>
 <p>Las Palmas se fundó en <strong>1478</strong>, durante la conquista castellana de Gran Canaria, en el barrio que hoy es <strong>Vegueta</strong>. Por su posición en mitad del Atlántico, se convirtió en escala obligada de los barcos que iban y venían de América. En <strong>1492</strong>, la flota de <strong>Colón</strong> paró en Gran Canaria para reparar la carabela <em>Pinta</em> antes de cruzar el océano, y la tradición dice que el almirante se alojó en la casa del gobernador, hoy la Casa de Colón.</p>

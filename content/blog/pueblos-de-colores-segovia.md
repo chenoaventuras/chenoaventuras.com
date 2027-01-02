@@ -51,12 +51,7 @@ Te cuento cómo es cada pueblo, la ruta en orden para no perderte ninguno y qué
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔴</b><span>Pueblos rojos</span></div><div><b>🏘️</b><span>Madriguera</span></div><div><b>🏘️</b><span>Villacorta</span></div><div><b>⛪</b><span>El Muyo</span></div><div><b>🚗</b><span>Ruta en coche</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la ruta</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Alrededor de <strong>Riaza</strong>, en la sierra de Ayllón, a unos 120 km de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Dos días</strong> para los ocho pueblos con calma; <strong>tres</strong> con Ayllón, Maderuelo y los hayedos.</p></div>
-<div class="guide__tip"><h3>🚗 Cómo moverte</h3><p>En <strong>coche</strong>, por carreteras locales como la SGV-1111, parando a pasear en cada pueblo.</p></div>
-</div>
+<p><strong>🚗 Cómo moverte:</strong> En <strong>coche</strong>, por carreteras locales como la SGV-1111, parando a pasear en cada pueblo.</p>
 
 <div class="guide__head"><span class="eyebrow">Por qué de colores</span><h2>Pueblos hechos con su propio suelo</h2></div>
 <p>En estas aldeas de montaña, durante siglos se construyó con lo que había a mano. Y la sierra de Ayllón tiene un subsuelo muy variado en pocos kilómetros: en unas zonas abundan las <strong>arcillas y piedras ferruginosas</strong>, ricas en hierro, que tiñen los muros de rojo; en otras, la <strong>pizarra</strong> oscura, que se usaba en paredes, tejados y hasta en el suelo de las calles; y en otras, la <strong>cuarcita</strong>, de tonos amarillos y blancos. El resultado son pueblos que parecen pintados con la paleta del paisaje. La mayoría son <strong>pedanías de Riaza</strong> y casi se quedaron vacíos en el siglo XX; en las últimas décadas muchas casas se han restaurado respetando sus materiales, y la zona es además Destino Turístico Starlight por la calidad de su cielo nocturno.</p>

@@ -47,7 +47,6 @@ Te cuento qué ver, qué rutas hacer y cómo comportarte en el parque 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Somiedo: lo básico</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>🏞️ Qué es</h3><p>Parque natural desde 1988 y Reserva de la Biosfera de la UNESCO desde 2000.</p></div>
 <div class="guide__tip"><h3>🐻 Fauna</h3><p>Oso pardo, lobo, ciervo, rebeco, urogallo cantábrico y unas 120 especies de aves.</p></div>
 <div class="guide__tip"><h3>🛖 Teitos</h3><p>Cabañas con cubierta vegetal de origen medieval, símbolo del parque.</p></div>
 <div class="guide__tip"><h3>ℹ️ Centro de interpretación</h3><p>Está en Pola de Somiedo, con una zona dedicada al oso pardo.</p></div>

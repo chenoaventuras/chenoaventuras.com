@@ -63,12 +63,7 @@ Te cuento qué ver, cuándo ir según la marea y dónde está la ermita de pelí
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Playa de Itzurun</span></div><div><b>📚</b><span>Flysch</span></div><div><b>🐉</b><span>Juego de Tronos</span></div><div><b>⛪</b><span>Ermita de San Telmo</span></div><div><b>🌊</b><span>Marea</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Zumaia</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa de <strong>Gipuzkoa</strong>, a 30 minutos de San Sebastián.</p></div>
-<div class="guide__tip"><h3>🌊 Marea</h3><p>Ve con <strong>marea baja</strong>: aparece la rasa mareal, las placas de roca del flysch.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La playa es <strong>gratis</strong>. Hay rutas guiadas y en barco del Geoparque, de pago.</p></div>
-</div>
+<p><strong>🌊 Marea:</strong> Ve con <strong>marea baja</strong>: aparece la rasa mareal, las placas de roca del flysch.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Dragones y dinosaurios</h2></div>
 <p>En <strong>2017</strong>, el equipo de Juego de Tronos rodó aquí escenas de la séptima temporada: la playa fue la costa de <strong>Rocadragón</strong>, la isla de Daenerys. Junto con San Juan de Gaztelugatxe, convirtió esta costa en lugar de peregrinación para fans.</p><div class="guide__legend"><h3>🪨 El libro de piedra</h3><p>El <strong>flysch</strong> son capas de roca colocadas en vertical como las páginas de un libro. Cada capa es un trozo de tiempo. Aquí se ve incluso la huella de la <strong>extinción de los dinosaurios</strong>. Algunas capas de Itzurun son referencia mundial para los geólogos.</p></div><div class="guide__legend"><h3>🎬 Ocho apellidos vascos</h3><p>La <strong>ermita de San Telmo</strong>, sobre el acantilado, también sale en <em>Ocho apellidos vascos</em>.</p></div>
@@ -84,7 +79,6 @@ Te cuento qué ver, cuándo ir según la marea y dónde está la ermita de pelí
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zumaia-juego-de-tronos/ermita-san-telmo.webp" alt="Ermita de San Telmo sobre el flysch de Zumaia" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Ermita de San Telmo</h3><p>Encima del acantilado. La foto más famosa de Zumaia.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zumaia-juego-de-tronos/playa.webp" alt="Playa de Itzurun con marea baja" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La rasa mareal</h3><p>Con marea baja aparecen las placas de roca: camina con cuidado, resbalan.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

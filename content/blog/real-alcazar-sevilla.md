@@ -55,13 +55,6 @@ Te cuento qué ver dentro, en qué orden, cuánto cuesta, quién entra gratis y 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Puerta del León</span></div><div><b>🏛️</b><span>Patio de las Doncellas</span></div><div><b>👑</b><span>Salón de Embajadores</span></div><div><b>🌿</b><span>Jardines</span></div><div><b>🛁</b><span>Baños de María de Padilla</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Real Alcázar</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En pleno centro de <strong>Sevilla</strong>, junto a la catedral y el barrio de Santa Cruz. Se entra por la <strong>Puerta del León</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Dos o tres horas</strong> para palacios y jardines. Una más con el Cuarto Real Alto.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>15,50 €</strong>; reducida <strong>8 €</strong>; Cuarto Real Alto, 5,50 € más. Gratis para residentes en Sevilla y menores de 13.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un palacio construido durante mil años</h2></div>
 <p>En el siglo X los califas de Córdoba levantaron aquí una fortaleza, que los almohades ampliaron después. Tras la conquista cristiana de 1248, los reyes castellanos lo convirtieron en su residencia y cada uno añadió su parte. La joya llegó en <strong>1364</strong>: el rey <strong>Pedro I</strong> mandó construir un palacio en estilo <strong>mudéjar</strong>, con artesanos de Toledo y de la Granada nazarí, que por eso recuerda tanto a la Alhambra.</p>
 <p>Después vinieron los salones góticos, la <strong>Casa de la Contratación</strong> desde la que se organizaba el comercio con América y los jardines renacentistas. Desde <strong>1987</strong> es Patrimonio de la Humanidad junto a la catedral y el Archivo de Indias.</p>

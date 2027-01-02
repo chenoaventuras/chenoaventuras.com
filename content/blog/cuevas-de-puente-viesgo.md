@@ -59,9 +59,6 @@ Está en **Puente Viesgo**, a media hora de Santander, junto a otras cuevas del 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de las cuevas de Puente Viesgo</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Monte Castillo</strong>, en Puente Viesgo, a unos <strong>30 km de Santander</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Cada visita guiada dura unos <strong>45 minutos</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>15 €</strong> por cueva. Reducida de 7,50 € (de 4 a 12 años, jubilados, estudiantes, desempleados y familias numerosas). Menores de 4, gratis.</p></div>
 <div class="guide__tip"><h3>📅 Reserva</h3><p>Muy recomendable: hay pocas plazas por pase. Se reserva en la web de Cuevas de Cantabria hasta las 9:00 del mismo día; después, solo en taquilla. Si haces las dos cuevas, deja al menos 60 minutos entre visitas y llega 40 minutos antes.</p></div>
 <div class="guide__tip"><h3>📵 Fotos</h3><p><strong>No se pueden hacer fotos</strong> dentro.</p></div>
 <div class="guide__tip"><h3>🗓️ Cierres</h3><p>Cierra lunes (y martes fuera de verano), el 1 y 6 de enero y el 24, 25 y 31 de diciembre.</p></div>

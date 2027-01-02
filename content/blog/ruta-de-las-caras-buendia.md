@@ -42,13 +42,6 @@ La **Ruta de las Caras** es uno de los paseos más curiosos de Cuenca, con un ai
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗿</b><span>Rostros en la roca</span></div><div><b>🌲</b><span>Pinar</span></div><div><b>🏞️</b><span>Embalse</span></div><div><b>🧘</b><span>Lugar con energía</span></div><div><b>🥾</b><span>Ruta</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Ruta de las Caras</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Junto a <strong>Buendía</strong>, en la provincia de <strong>Cuenca</strong>, al lado del embalse de Buendía. A 1 h 45 de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un paseo de <strong>unos 2 km</strong> que se hace en <strong>1-1 h 30</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El paseo es de <strong>acceso libre</strong>. Hay un nuevo aparcamiento regulado.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Las caras del pinar</h2></div>
 <p>Las caras las tallaron en los años 90 dos artistas, <strong>Eulogio Reguillo</strong> y <strong>Jorge Juan Maldonado</strong>, directamente sobre las rocas de arenisca del pinar. Hay una veintena, con temas muy distintos: figuras religiosas, personajes de la cultura y rostros inspirados en tradiciones de todo el mundo.</p><div class="guide__legend"><h3>🔮 Un lugar con energía</h3><p>Con el tiempo, la ruta se ganó fama de <strong>lugar místico</strong>: hay quien dice que tiene una energía especial y quien viene a meditar junto a las caras. Sea como sea, pasear por el pinar al atardecer tiene algo de mágico.</p></div>
 

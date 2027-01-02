@@ -53,12 +53,7 @@ Te cuento qué ver, la vida de la Princesa de Éboli, el tesoro de la Colegiata 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio Ducal</span></div><div><b>👸</b><span>Princesa de Éboli</span></div><div><b>🏘️</b><span>Plaza de la Hora</span></div><div><b>⛪</b><span>Colegiata</span></div><div><b>🍯</b><span>Miel de la Alcarria</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Pastrana</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Alcarria</strong>, a unos 45 km de Guadalajara y alrededor de 1 h 15 de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong>, con visita al palacio y al museo de tapices.</p></div>
-<div class="guide__tip"><h3>🍯 Lo típico</h3><p>La <strong>miel de la Alcarria</strong> y los dulces con miel.</p></div>
-</div>
+<p><strong>🍯 Lo típico:</strong> La <strong>miel de la Alcarria</strong> y los dulces con miel.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La villa de los duques y la princesa presa</h2></div>
 <p>En 1569, <strong>Ruy Gómez de Silva</strong>, hombre de confianza de Felipe II, y su esposa, <strong>Ana de Mendoza</strong>, la famosa <strong>Princesa de Éboli</strong>, se convirtieron en duques de Pastrana. Con ellos la villa vivió su época dorada: invitaron a <strong>Santa Teresa de Jesús</strong> a fundar dos conventos y trajeron a cientos de <strong>moriscos</strong> expulsados de Granada, que levantaron el barrio del Albaicín y desarrollaron una próspera industria de la <strong>seda</strong>. Tras enviudar, la princesa se vio envuelta en las intrigas del secretario real <strong>Antonio Pérez</strong>, y Felipe II ordenó su encierro. Pasó sus últimos años presa en el palacio de Pastrana, donde murió en <strong>1592</strong>. Hoy su casco antiguo es conjunto histórico.</p>

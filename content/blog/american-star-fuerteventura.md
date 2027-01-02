@@ -70,7 +70,6 @@ Te cuento su historia, por qué encalló y lo que queda hoy 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde estaba</h3><p>En la <strong>playa de Garcey</strong>, en la costa oeste de Fuerteventura (municipio de Pájara).</p></div>
 <div class="guide__tip"><h3>⚠️ Hoy</h3><p><strong>No esperes ver el barco de las fotos.</strong> Como mucho asoma algún hierro con marea muy baja.</p></div>
-<div class="guide__tip"><h3>🚙 Acceso</h3><p>Por pista de tierra. La playa es <strong>peligrosa para bañarse</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>De barco de lujo a barco fantasma</h2></div>
@@ -94,7 +93,6 @@ Te cuento su historia, por qué encalló y lo que queda hoy 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/american-star-fuerteventura/a.webp" alt="Restos del American Star en 2005" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>En la playa</h3><p>Partido en dos frente a la playa de Garcey, a principios de los 2000.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/american-star-fuerteventura/b.webp" alt="Playa de Garcey en Fuerteventura" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La playa hoy</h3><p>Hoy apenas quedan restos bajo el agua frente a la arena.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

@@ -44,12 +44,7 @@ Te cuento qué ver, horarios (orientativos) y consejos 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Alcazaba</span></div><div><b>🗼</b><span>Torre del Homenaje</span></div><div><b>⛪</b><span>Iglesia abacial</span></div><div><b>🎧</b><span>Audioguía</span></div><div><b>🍷</b><span>Bodega medieval</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>La Mota: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🎟️ Entrada y audioguía</h3><p>Según la web oficial de turismo, la entrada general cuesta <strong>8 €</strong> y la reducida <strong>4 €</strong> (de 7 a 16 años y mayores de 65); los menores de 6 años entran gratis. Incluye mapa y audioguía. <strong>Confirma precios y horarios</strong>.</p></div>
-<div class="guide__tip"><h3>🕙 Horarios</h3><p>Según la web oficial de turismo, abre todos los días de <strong>10:00 a 18:00</strong> del 16 de septiembre al 30 de abril y de <strong>10:00 a 19:00</strong> del 1 de mayo al 15 de septiembre (24 y 31 de diciembre y 5 de enero, de 10:00 a 14:00). En agosto hay noches especiales con «Veladas en la Frontera».</p></div>
-<div class="guide__tip"><h3>🗺️ Tiempo necesario</h3><p>Calcula <strong>al menos dos horas</strong>. Hay visitas guiadas de unas 1,5 horas a horas fijas.</p></div>
-</div>
+<p><strong>🕙 Horarios:</strong> Según la web oficial de turismo, abre todos los días de <strong>10:00 a 18:00</strong> del 16 de septiembre al 30 de abril y de <strong>10:00 a 19:00</strong> del 1 de mayo al 15 de septiembre (24 y 31 de diciembre y 5 de enero, de 10:00 a 14:00). En agosto hay noches especiales con «Veladas en la Frontera».</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Una ciudad en la frontera</h2></div>
 <p>La Mota fue una <strong>ciudad fortificada</strong> en la frontera entre Al Ándalus y Castilla. Su <strong>alcazaba</strong>, de época islámica, ocupa el punto más alto del cerro, con una entrada en doble recodo, tres torres y un patio de armas. Dentro hay también una <strong>bodega medieval</strong>, con lagares y tina, y la <strong>Puerta de la Imagen</strong>, con muros de 14 metros de altura.</p><p>La <strong>Iglesia Mayor Abacial</strong> quedó muy dañada por el incendio que provocaron las tropas francesas en 1812. Hoy se proyectan espectáculos audiovisuales sobre sus paredes que cuentan la historia de la ciudad.</p><div class="guide__legend"><h3>🌅 Mi consejo</h3><p>Sube a la <strong>Torre del Homenaje</strong> o a la alcazaba al final de la tarde: las vistas del valle y las montañas con luz dorada son lo mejor de la visita.</p></div>

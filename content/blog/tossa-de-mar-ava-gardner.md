@@ -74,7 +74,6 @@ Te cuento la historia y qué ver en su espectacular **Vila Vella** amurallada �
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Tossa</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Costa Brava</strong> (Girona), a 1 hora y cuarto de Barcelona.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para la Vila Vella y la playa. Un día con calas.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>La Vila Vella es <strong>gratis</strong>.</p></div>
 </div>
@@ -91,7 +90,6 @@ Te cuento la historia y qué ver en su espectacular **Vila Vella** amurallada �
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tossa-de-mar-ava-gardner/torre-muralla.webp" alt="Torre y murallas de la Vila Vella de Tossa" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Las murallas</h3><p>Entra por el portal y sube entre torres medievales.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/tossa-de-mar-ava-gardner/vista-desde-vila-vella.webp" alt="Tossa de Mar y su playa desde la Vila Vella" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El mirador</h3><p>Desde la iglesia vieja y el faro, vistas de toda la bahía.</p></div></li>
 </ol>
-
 
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Fiestas de Tossa de Mar</h2></div>
 <div class="guide__legend"><h3>🚶 El Pelegrí de Tossa</h3><p>Cada <strong>20 de enero</strong>, desde hace más de 500 años, un vecino de Tossa hace a pie los <strong>40 km</strong> hasta Santa Coloma de Farners para cumplir el voto que el pueblo hizo a San Sebastián durante una epidemia de peste. Cientos de personas lo acompañan, y la identidad del <strong>Pelegrí</strong> se desvela esa misma mañana en misa.</p></div>

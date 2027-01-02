@@ -60,12 +60,7 @@ Te cuento qué ver y cómo combinar historia y naturaleza 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🗿</b><span>El Doncel</span></div><div><b>🏰</b><span>Castillo-parador</span></div><div><b>🚂</b><span>Tren Medieval</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Sigüenza</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el norte de <strong>Guadalajara</strong>, a algo menos de dos horas de Madrid en coche o en tren.</p></div>
-<div class="guide__tip"><h3>🚂 Tren Medieval</h3><p>En primavera y otoño, un tren desde Madrid llega a Sigüenza con actores de época que te reciben con una visita teatralizada. Consulta fechas en Renfe.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un día para la ciudad. Suma otro medio día si quieres recorrer el Barranco del río Dulce.</p></div>
-</div>
+<p><strong>🚂 Tren Medieval:</strong> En primavera y otoño, un tren desde Madrid llega a Sigüenza con actores de época que te reciben con una visita teatralizada. Consulta fechas en Renfe.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>El Doncel que lee para siempre</h2></div>
 <p>En la catedral está el sepulcro de <strong>Martín Vázquez de Arce, el Doncel</strong>, un joven caballero que murió en la guerra de Granada en 1486. Su escultura de alabastro no está tumbada como suele ser habitual: aparece <strong>recostado, leyendo un libro</strong>, con un gesto tan sereno y moderno que es una de las obras más famosas del gótico español.</p><div class="guide__legend"><h3>🏰 Dormir en un castillo</h3><p>El <strong>castillo</strong> de Sigüenza, antigua fortaleza de los obispos, es hoy un <strong>Parador</strong>. Aunque no te alojes, puedes entrar a su patio y a la cafetería.</p></div><div class="guide__legend"><h3>🦅 El barranco de Félix</h3><p>En el <strong>Barranco del río Dulce</strong>, cerca de Pelegrina, Félix Rodríguez de la Fuente rodó escenas de sus documentales. Hay un mirador con su nombre sobre el cañón.</p></div>
@@ -84,7 +79,6 @@ Te cuento qué ver y cómo combinar historia y naturaleza 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/siguenza-que-ver/noche.webp" alt="Sigüenza al atardecer" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La Plaza Mayor y el casco</h3><p>Soportales, casas nobles y la calle Mayor, una de las cuestas más bonitas de Castilla.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/siguenza-que-ver/dulce.webp" alt="Barranco del río Dulce" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El Barranco del río Dulce</h3><p>Un cañón de paredes de caliza con buitres, rutas a pie y el mirador de Félix Rodríguez de la Fuente.</p></div></li>
 </ol>
-
 
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Fiestas de Sigüenza</h2></div>
 <div class="guide__legend"><h3>🛡️ Jornadas Medievales</h3><p>El <strong>segundo fin de semana de julio</strong>, Sigüenza recuerda el cautiverio de la reina <strong>doña Blanca de Borbón</strong> en su castillo. Hay mercado con más de 100 puestos, cetrería, combates y teatro de calle, y por la noche el barrio de las Travesañas se ilumina con <strong>antorchas</strong>. Desde 2024 es <strong>Fiesta de Interés Turístico Regional</strong>.</p></div>

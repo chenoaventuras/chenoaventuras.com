@@ -52,12 +52,7 @@ Te cuento qué ver, sus curiosidades, como la gárgola del fotógrafo, y qué es
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🕳️</b><span>Cripta de San Antolín</span></div><div><b>✝️</b><span>Cristo del Otero</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🥘</b><span>Gastronomía</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Palencia</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el centro de <strong>Castilla y León</strong>, a orillas del río Carrión, a 50 km de Valladolid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para la ciudad. Más días para el románico de la provincia.</p></div>
-<div class="guide__tip"><h3>🚶 Cómo moverte</h3><p>El centro es llano y se recorre <strong>a pie</strong>.</p></div>
-</div>
+<p><strong>🚶 Cómo moverte:</strong> El centro es llano y se recorre <strong>a pie</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>De ciudad vaccea a sede de la primera universidad</h2></div>
 <p>Palencia fue una ciudad del pueblo celtíbero de los <strong>vacceos</strong> y después romana, <strong>Pallantia</strong>. En época visigoda fue sede episcopal, y de entonces es la cripta bajo la catedral. A principios del siglo XIII, el rey <strong>Alfonso VIII</strong> dio carácter oficial a su Estudio General, que se considera la <strong>primera universidad de España</strong>, aunque desapareció pocas décadas después. En el siglo XIV comenzó la construcción de su gran catedral gótica, y en el siglo XX la ciudad se transformó con edificios modernistas en su Calle Mayor.</p>

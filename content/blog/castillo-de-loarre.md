@@ -54,13 +54,6 @@ Está considerado uno de los castillos románicos mejor conservados de Europa, y
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo románico</span></div><div><b>🎬</b><span>Reino de los cielos</span></div><div><b>⛪</b><span>Iglesia de San Pedro</span></div><div><b>🕳️</b><span>Cripta</span></div><div><b>🗼</b><span>Torre del homenaje</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Loarre</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la sierra de Loarre, sobre la Hoya de Huesca, a unos <strong>35 km de Huesca</strong> (40 minutos en coche).</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita dura <strong>1-2 horas</strong>. Merece la pena la visita guiada.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Entrada de unos <strong>6 €</strong>, con visita guiada opcional por un pequeño suplemento. Suele cerrar los lunes en temporada baja.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Un castillo de frontera</h2></div>
 <p>Lo empezó a levantar a principios del siglo XI <strong>Sancho III el Mayor</strong> de Pamplona para vigilar la frontera con los musulmanes de la llanura. Décadas después, el rey <strong>Sancho Ramírez</strong> de Aragón lo amplió con la iglesia de San Pedro y lo convirtió también en monasterio. Cuando la frontera bajó hacia el sur, el castillo quedó en tierra de nadie y se salvó de las reformas: por eso hoy lo vemos casi como era hace mil años.</p><div class="guide__legend"><h3>🎬 De película</h3><p>En 2004 Ridley Scott rodó aquí escenas de <strong><em>El reino de los cielos</em></strong>, con Orlando Bloom y Eva Green. Loarre hizo de castillo en Francia y en Tierra Santa. En la cripta de la iglesia se guardaron durante siglos las reliquias de <strong>San Demetrio</strong>, que hoy están en el relicario de la iglesia del pueblo.</p></div>
 
@@ -73,7 +66,6 @@ Está considerado uno de los castillos románicos mejor conservados de Europa, y
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/castillo-de-loarre/torre-reina.webp" alt="Torre de la Reina en el castillo de Loarre" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La torre de la Reina</h3><p>Con sus ventanas geminadas, una de las partes más antiguas del castillo.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/castillo-de-loarre/vistas.webp" alt="Vistas desde el castillo de Loarre" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Las vistas</h3><p>La llanura de la Hoya de Huesca a tus pies. Al atardecer, la piedra del castillo se pone dorada.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

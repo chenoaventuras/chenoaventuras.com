@@ -53,13 +53,6 @@ Te cuento por qué el agua es así, cómo llegar (en bici, bus o coche, y lo que
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Ses Illetes</span></div><div><b>🏖️</b><span>Playa de Llevant</span></div><div><b>🏝️</b><span>Espalmador</span></div><div><b>💧</b><span>Agua turquesa</span></div><div><b>🌅</b><span>Es Trucadors</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ses Illetes</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>norte de Formentera</strong>, a unos <strong>5 km del puerto de La Savina</strong>, dentro del Parque Natural de Ses Salines.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día de playa</strong>. Si vas solo a verla, medio día con un paseo hasta la punta de Es Trucadors.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Andando o en bici, <strong>gratis</strong>. Coches y motos pagan acceso en temporada.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">El secreto</span><h2>Por qué el agua es tan turquesa</h2></div>
 <p>El responsable tiene nombre: <strong>posidonia oceánica</strong>. No es un alga, es una planta marina que forma enormes praderas en el fondo del mar entre Ibiza y Formentera. Filtra y oxigena el agua, frena el oleaje, fija la arena y sus restos forman las playas blancas. Las praderas de posidonia de esta zona están entre los seres vivos más grandes y antiguos del planeta y son <strong>Patrimonio de la Humanidad</strong> desde 1999.</p>
 <p>Por eso, en verano verás que está prohibido fondear barcos sobre la posidonia, y que en la orilla a veces se acumulan sus hojas secas: no es suciedad, es parte del ecosistema y protege la playa de la erosión.</p>

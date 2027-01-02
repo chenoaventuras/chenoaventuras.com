@@ -49,10 +49,8 @@ Te cuento qué ver, cómo llegar y cómo visitar la casa de Dalí 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cadaqués</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el extremo noreste de <strong>Girona</strong>, dentro del Parque Natural del Cap de Creus.</p></div>
 <div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>Por la <strong>GI-614</strong> desde Roses, con curvas. Aparca a la entrada del pueblo: el centro es peatonal y estrecho.</p></div>
 <div class="guide__tip"><h3>🥚 Casa de Dalí</h3><p><strong>Reserva obligatoria</strong>. General 16 € (18,50 € en julio y agosto).</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para el pueblo, Portlligat y el Cap de Creus.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Cadaqués</h2></div>

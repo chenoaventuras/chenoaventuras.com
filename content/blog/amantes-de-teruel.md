@@ -64,13 +64,6 @@ Visitar a los **Amantes de Teruel** es la excusa perfecta para descubrir una ciu
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💘</b><span>Isabel y Diego</span></div><div><b>⚰️</b><span>Mausoleo</span></div><div><b>🗼</b><span>Torres mudéjares</span></div><div><b>🪜</b><span>Escalinata</span></div><div><b>🐂</b><span>Torico</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Teruel</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de <strong>Aragón</strong>, a unas <strong>dos horas de Valencia y de Zaragoza</strong> por la A-23.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El mausoleo en <strong>1 hora</strong>. La ciudad, en <strong>un día</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>9 €</strong> el mausoleo con el conjunto mudéjar y <strong>10 €</strong> la visita completa (7,50 y 8,50 € la reducida; gratis hasta los 6 años). Abre todos los días de 10:00 a 14:00 y de 16:00 a 20:00.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Isabel y Diego</h2></div>
 <p>Cuenta la leyenda que, a principios del siglo XIII, <strong>Diego de Marcilla</strong> quería casarse con <strong>Isabel de Segura</strong>, pero él no tenía fortuna. El padre de ella le dio <strong>cinco años</strong> para hacerse rico. Diego se fue a la guerra y volvió justo cuando se cumplía el plazo… un día tarde: Isabel se acababa de casar con otro.</p><div class="guide__legend"><h3>💔 Un beso</h3><p>Diego le pidió un beso, ella se lo negó por estar casada, y él cayó muerto allí mismo. Al día siguiente, en el funeral, Isabel se acercó a darle el beso que le había negado y murió sobre su cuerpo. Los enterraron juntos. Cada febrero, la ciudad revive la historia en <strong>Las Bodas de Isabel de Segura</strong>.</p></div>
 
@@ -83,7 +76,6 @@ Visitar a los **Amantes de Teruel** es la excusa perfecta para descubrir una ciu
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/amantes-de-teruel/torico.webp" alt="Plaza del Torico en Teruel" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La Plaza del Torico</h3><p>El centro de la ciudad, con su diminuto toro sobre una columna. Tócalo para que te dé suerte.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/amantes-de-teruel/catedral.webp" alt="Techo mudéjar de la Catedral de Teruel" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La Catedral</h3><p>Por dentro, un techo de madera pintado del siglo XIII que llaman la Capilla Sixtina del mudéjar.</p></div></li>
 </ol>
-
 
 <p>📅 Cada febrero, las <a href="/blog/bodas-isabel-segura-teruel-2027.html">Bodas de Isabel de Segura</a> recrean la leyenda en las calles de Teruel.</p>
 

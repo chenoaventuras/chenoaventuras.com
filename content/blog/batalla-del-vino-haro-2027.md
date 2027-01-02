@@ -88,7 +88,7 @@ Te cuento las fechas de **2027**, qué llevar y cómo organizar la visita 👇
 
 <p>Si te gustan las fiestas con tradición, mira los <a href="/blog/san-fermin-pamplona-2027.html">Sanfermines de 2027</a>, o planea la ruta con <a href="/blog/donde-ir-semana-santa-2027.html">más escapadas</a>.</p>
 
-<p>📅 Más fiestas de 2027: <a href="/blog/fiestas-san-mateo-logrono-2027.html">Fiestas de San Mateo (Logroño)</a> · <a href="/blog/san-fermin-pamplona-2027.html">San Fermín</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+<p>📅 Más fiestas de 2027: <a href="/blog/fiestas-san-mateo-logrono-2027.html">Fiestas de San Mateo (Logroño)</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <!--actividades-->
 

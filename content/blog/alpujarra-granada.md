@@ -53,12 +53,7 @@ Te cuento qué pueblos ver, en qué orden, la ruta a pie más bonita (la del Bar
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Pueblos blancos</span></div><div><b>🥓</b><span>Jamón de Trevélez</span></div><div><b>🥾</b><span>Barranco de Poqueira</span></div><div><b>🏔️</b><span>Mulhacén</span></div><div><b>🧶</b><span>Artesanía</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Alpujarra</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la ladera sur de <strong>Sierra Nevada</strong>, entre Granada y Almería. Lanjarón está a <strong>45 minutos de Granada</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Dos o tres días</strong> para disfrutarla. En un día desde Granada ves Poqueira y Trevélez con prisas.</p></div>
-<div class="guide__tip"><h3>🚗 Cómo moverte</h3><p>En <strong>coche</strong>: carreteras de curvas y pueblos separados. Calcula el doble del tiempo que marca el mapa.</p></div>
-</div>
+<p><strong>🚗 Cómo moverte:</strong> En <strong>coche</strong>: carreteras de curvas y pueblos separados. Calcula el doble del tiempo que marca el mapa.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El último refugio de los moriscos</h2></div>
 <p>Tras la conquista de Granada en 1492, muchos musulmanes se refugiaron en estas montañas. Las presiones para que abandonaran su lengua y sus costumbres acabaron en la <strong>rebelión de las Alpujarras (1568-1571)</strong>. Tras sofocarla, los moriscos fueron expulsados y la comarca se repobló con gente del norte de España. Pero la huella bereber se quedó en todo: en las <strong>acequias</strong> que todavía riegan los bancales, en los nombres de los pueblos y en la forma de construir.</p>

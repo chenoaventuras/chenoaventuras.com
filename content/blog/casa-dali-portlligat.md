@@ -73,13 +73,7 @@ Te cuento su historia, cómo conseguir entrada (se agotan) y qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥚</b><span>Huevos gigantes</span></div><div><b>🐻</b><span>Oso</span></div><div><b>🏠</b><span>Casa de pescadores</span></div><div><b>🌅</b><span>Ventana del amanecer</span></div><div><b>🎟️</b><span>Reserva</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la casa</h2></div>
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la cala de <strong>Portlligat</strong>, a 15 minutos andando de Cadaqués (Girona).</p></div>
-<div class="guide__tip"><h3>📅 Reserva</h3><p>Solo se visita en <strong>grupos pequeños con hora</strong>. Reserva online con días o semanas de antelación.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>16 €</strong> (18,50 € en julio y agosto); reducida 12 €. Solo el olivar, 8 €. Menores de 9 años, gratis.</p></div>
-<div class="guide__tip"><h3>🕙 Horario</h3><p>Nov-21 mar: <strong>martes a domingo, 10:30-18:00</strong>. 22 mar-oct: todos los días (9:30-20:00 del 14 de junio al 12 de septiembre). Cierre de invierno (en 2027, del 7 de enero al 11 de febrero).</p></div>
-</div>
+<p><strong>🎟️ Precio:</strong> General <strong>16 €</strong> (18,50 € en julio y agosto); reducida 12 €. Solo el olivar, 8 €. Menores de 9 años, gratis.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El refugio de Dalí y Gala</h2></div>
 <p>En <strong>1929</strong> Dalí compró una barraca de pescadores en Portlligat. Con los años fue comprando las de al lado y uniéndolas hasta formar un laberinto de habitaciones a distintas alturas. Vivió y pintó aquí con <strong>Gala</strong> desde 1930 hasta la muerte de ella en <strong>1982</strong>. Después, nunca volvió.</p><div class="guide__legend"><h3>🥚 Los huevos</h3><p>Para Dalí el huevo era símbolo de vida y renacimiento. Por eso coronan su casa... y también su museo de Figueres.</p></div><div class="guide__legend"><h3>🐻 El oso</h3><p>Al entrar te recibe un <strong>oso polar disecado</strong>, decorado con collares. Así es Dalí.</p></div><div class="guide__legend"><h3>🌅 La ventana del amanecer</h3><p>Dalí colocó un espejo para ver salir el sol desde la cama: decía que era el primer español en ver amanecer cada día.</p></div>
@@ -90,7 +84,6 @@ Te cuento su historia, cómo conseguir entrada (se agotan) y qué ver 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/casa-dali-portlligat/barca.webp" style="object-position:50% 100%" alt="Barca con un ciprés en Portlligat" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La barca con ciprés</h3><p>Una barca vieja con un ciprés plantado dentro. Puro Dalí.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/casa-dali-portlligat/bahia.webp" alt="Bahía de Portlligat" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La bahía</h3><p>Aguas tranquilas que aparecen en muchos de sus cuadros.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

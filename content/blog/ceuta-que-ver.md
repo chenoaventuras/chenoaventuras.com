@@ -71,9 +71,7 @@ Te cuento qué ver y qué aventuras hacer 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ceuta</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>⛴️ Cómo llegar</h3><p>En <strong>ferry desde Algeciras</strong> (alrededor de una hora) o en helicóptero desde Málaga o Algeciras.</p></div>
 <div class="guide__tip"><h3>🪪 Documentación</h3><p>Para viajar a Ceuta desde la península basta con el <strong>DNI</strong>. Si quieres cruzar a Marruecos, necesitas pasaporte.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un día da para lo principal; un fin de semana si quieres hacer kayak, rutas o snorkel.</p></div>
 <div class="guide__tip"><h3>🛍️ Sin IVA</h3><p>En Ceuta no hay IVA sino un impuesto propio (<strong>IPSI</strong>), más bajo: la gasolina, la electrónica o el perfume suelen salir más baratos.</p></div>
 </div>
 

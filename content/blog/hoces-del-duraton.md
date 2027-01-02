@@ -66,13 +66,6 @@ A una hora y media de Madrid, es uno de los paisajes más bestias del centro de 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦅</b><span>Buitres</span></div><div><b>⛪</b><span>Ermita de San Frutos</span></div><div><b>🏞️</b><span>Hoces</span></div><div><b>🛶</b><span>Kayak</span></div><div><b>📸</b><span>La Cuchillada</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de las Hoces del Duratón</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el nordeste de <strong>Segovia</strong>, entre <strong>Sepúlveda</strong> y el embalse de Burgomillodo, a 1 h 30 de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita a San Frutos en <strong>1-2 horas</strong>. Con Sepúlveda o kayak, <strong>un día completo</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. El kayak se alquila a empresas autorizadas.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>San Frutos y La Cuchillada</h2></div>
 <p>En el siglo VII vivieron aquí como ermitaños <strong>San Frutos</strong> y sus hermanos Valentín y Engracia, hoy patrones de Segovia. Siglos después, los monjes benedictinos levantaron un <strong>priorato románico</strong> en el mismo sitio, al borde del cañón, del que hoy quedan la iglesia y algunas ruinas.</p><div class="guide__legend"><h3>⚔️ La Cuchillada</h3><p>Antes de llegar a la ermita, una grieta corta la roca: <strong>La Cuchillada</strong>. Cuenta la leyenda que San Frutos, perseguido por un grupo de musulmanes, trazó una raya en el suelo con su cayado y la roca se abrió, dejando a sus perseguidores al otro lado. Hoy se cruza por un puente de piedra.</p></div><div class="guide__legend"><h3>👏 El eco de San Frutos</h3><p>Una curiosidad que te recomiendo probar: al final de la iglesia de San Frutos, junto al cementerio, <strong>da una palmada</strong> y escucha cómo el sonido rebota en las paredes del cañón y vuelve en forma de eco. Hazlo con respeto, sin gritar: es un lugar tranquilo y lleno de buitres.</p></div>
 
@@ -90,7 +83,6 @@ A una hora y media de Madrid, es uno de los paisajes más bestias del centro de 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/hoces-del-duraton/kayak.webp" alt="Kayak en el río Duratón" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>En kayak</h3><p>Remar por el fondo del cañón es otra forma de verlo. Se hace con empresas autorizadas y fuera de la época de cría.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/hoces-del-duraton/sepulveda-aire.webp" alt="Sepúlveda desde el aire" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Sepúlveda</h3><p>Pueblo medieval colgado sobre el río, con la Casa del Parque y fama por su cordero asado.</p></div></li>
 </ol>
-
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Casa del Parque y datos prácticos</h2></div>
 <div class="guide__tips">

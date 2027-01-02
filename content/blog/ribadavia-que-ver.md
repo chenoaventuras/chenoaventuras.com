@@ -47,13 +47,6 @@ Además, en la Navidad de 2024 fue el **pueblo ganador de Ferrero Rocher**. Te c
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✡️</b><span>Barrio judío</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🍷</b><span>Vino del Ribeiro</span></div><div><b>⛪</b><span>Románico</span></div><div><b>⚔️</b><span>Fiesta medieval</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ribadavia</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de <strong>Ourense</strong>, donde el río Avia se une al Miño, a medio camino entre Ourense y Vigo.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el casco histórico. Un día entero si visitas alguna bodega.</p></div>
-<div class="guide__tip"><h3>📅 Cuándo ir</h3><p>En otoño, con la vendimia y las viñas rojas, o el último fin de semana de agosto para la <strong>Festa da Istoria</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Ribadavia</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ribadavia-que-ver/portada.webp" alt="Praza Maior de Ribadavia con soportales" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La Praza Maior</h3><p>El corazón de la villa, con <strong>soportales</strong> de piedra, galerías acristaladas y el Ayuntamiento. Es el sitio para tomar un vino del Ribeiro.</p></div></li>

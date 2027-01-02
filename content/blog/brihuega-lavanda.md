@@ -59,13 +59,6 @@ Te cuento cuándo ir para pillar la floración, dónde ver los campos, cómo sac
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💜</b><span>Campos de lavanda</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🏭</b><span>Real Fábrica de Paños</span></div><div><b>🎉</b><span>Festival de la Lavanda</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Alcarria de Guadalajara</strong>, a unos <strong>90 km de Madrid</strong>, en el valle del río Tajuña.</p></div>
-<div class="guide__tip"><h3>📅 Cuándo</h3><p>Floración en la <strong>primera quincena de julio</strong> (varía cada año). A finales de julio empiezan a segar.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Ver los campos es <strong>gratis</strong>. El Festival y algunos monumentos se pagan.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La lavanda</span><h2>Los campos de lavanda</h2></div>
 <p><img src="/assets/img/blog/brihuega-lavanda/campo.webp" alt="Hileras de lavanda en flor en Brihuega con dos árboles al fondo" loading="lazy" decoding="async" /></p>
 <p>Lo que se cultiva en Brihuega es sobre todo <strong>lavandín</strong>, una variedad híbrida de lavanda muy aromática que se usa para extraer aceite esencial para perfumes y cosmética. Según cuentan en el pueblo, el cultivo llegó hace unas décadas de la mano de un agricultor que lo había visto en la Provenza francesa, y el suelo y el clima de la Alcarria resultaron perfectos. Hoy supera las <strong>mil hectáreas</strong> en el término municipal.</p>

@@ -67,12 +67,10 @@ Y la tierra sigue caliente: a pocos metros de profundidad hay cientos de grados.
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Timanfaya</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el suroeste de Lanzarote, entre Yaiza y Tinajo. La entrada a las Montañas del Fuego está en la carretera LZ-67.</p></div>
 <div class="guide__tip"><h3>🎟️ Entrada</h3><p>La entrada incluye la <strong>Ruta de los Volcanes</strong> en autobús y las demostraciones en el Islote de Hilario. <strong>30 €</strong>, solo online y con hora.</p></div>
 <div class="guide__tip"><h3>⏰ Mi consejo</h3><p>Llega <strong>a primera hora</strong>: a media mañana se forman colas de coches para entrar al aparcamiento.</p></div>
 </div>
 <div class="guide__howto"><h3>🎟️ Precio y horario de las Montañas del Fuego</h3><p>Según los Centros Turísticos de Lanzarote (CACT): entrada <strong>30 €</strong> por adulto (niños de 0 a 6 años, gratis), con la <strong>Ruta de los Volcanes en guagua</strong> incluida (sale cada 20 minutos, unos 35-40 minutos de recorrido con audio). Abre <strong>todos los días de 9:00 a 15:45</strong>. La <strong>reserva con hora es obligatoria</strong> y no hay venta en taquilla: llega 15 minutos antes. Para residentes hay tarifa reducida en taquilla con documentación.</p></div>
-
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un restaurante que cocina con el volcán</h2></div>
 <p>En el <strong>Islote de Hilario</strong>, la temperatura a pocos metros bajo el suelo supera los <strong>400 °C</strong>. Los guías echan agua por un tubo y sale disparada en forma de géiser, o meten ramas secas en un agujero y arden solas. Y en el restaurante El Diablo, diseñado por César Manrique, <strong>asan la carne sobre un pozo</strong> que sale directamente del volcán.</p><div class="guide__legend"><h3>🍗 Comer pollo hecho con el calor del volcán</h3><p>La idea es muy curiosa: la carne se asa en una parrilla colocada encima del pozo, solo con el calor que sale del volcán. Yo al final no lo probé porque me pareció <strong>carísimo</strong>: en la carta actual el <strong>medio pollo cuesta 21 €</strong>, los muslos 18 €, la brocheta de cerdo y pollo 20 €, el entrecot 26 € y las papas con mojo 7,50 €. Y eso sin contar la entrada al parque. Si te apetece darte el capricho, adelante; si no, ver la parrilla ya merece la pena.</p></div><div class="guide__legend"><h3>🚌 No se puede ir por libre</h3><p>Para proteger el parque, la Ruta de los Volcanes solo se hace en el autobús oficial. Si quieres caminar entre volcanes, hay rutas guiadas gratuitas del Parque Nacional con reserva previa.</p></div>
@@ -92,7 +90,6 @@ Y la tierra sigue caliente: a pocos metros de profundidad hay cientos de grados.
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/timanfaya/charco-clicos.webp" alt="Charco de los Clicos en El Golfo, Lanzarote" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El Golfo y el Charco Verde</h3><p>Un lago verde esmeralda dentro de un cráter partido por el mar, a 15 minutos del parque. Gratis.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/timanfaya/hervideros-olas.webp" alt="El mar entrando entre la lava en Los Hervideros" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Los Hervideros</h3><p>Cuevas y túneles de lava donde rompen las olas con fuerza. Está en la carretera de la costa, junto a El Golfo.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

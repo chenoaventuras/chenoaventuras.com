@@ -45,12 +45,7 @@ Te cuento qué ver, qué comprar y cómo organizarlo 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦇</b><span>Gruta de las Maravillas</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>⛪</b><span>Iglesia prioral</span></div><div><b>🥓</b><span>Jamón ibérico</span></div><div><b>🌳</b><span>Sierra</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Aracena: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🎟️ Reserva la gruta</h3><p>La <strong>Gruta de las Maravillas</strong> es lo más visitado y en temporada alta las entradas se agotan. Reserva online. Hay una tarjeta turística que reúne gruta, castillo y Museo del Jamón y puede salir más barata: <strong>confirma precios en la web oficial</strong>.</p></div>
-<div class="guide__tip"><h3>🧥 Lleva abrigo</h3><p>Dentro de la gruta la temperatura es estable todo el año y fresca. Lleva una chaqueta ligera.</p></div>
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>Aracena queda a unas 1 hora y 20 minutos de Sevilla y a algo más de 1 hora de Huelva. Lo cómodo es el coche.</p></div>
-</div>
+<p><strong>🧥 Lleva abrigo:</strong> Dentro de la gruta la temperatura es estable todo el año y fresca. Lleva una chaqueta ligera.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un pueblo con una cueva debajo</h2></div>
 <p>La <strong>Gruta de las Maravillas</strong> se formó por la erosión del agua en la roca caliza del <strong>Cerro del Castillo</strong>. Se descubrió a finales del siglo XIX y se abrió al público en 1914. El recorrido es circular y pasa por salas con estalactitas, estalagmitas y lagos de agua cristalina.</p><p>Encima de la gruta, el <strong>Castillo de Aracena</strong>, del siglo XIII, domina la villa, con la <strong>iglesia prioral de Nuestra Señora del Mayor Dolor</strong> a su lado. Y en la plaza del Marqués de Aracena está el <strong>Casino Arias Montano</strong>, un edificio modernista obra de Aníbal González.</p><div class="guide__legend"><h3>🐷 Mi consejo</h3><p>Prueba el <strong>jamón ibérico de bellota</strong> de la zona (D.O. Jabugo) y visita el <strong>Museo del Jamón</strong>, que explica la vida del cerdo ibérico.</p></div>

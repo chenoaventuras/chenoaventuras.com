@@ -63,7 +63,6 @@ Te cuento qué ver, su papel en la historia de Castilla, la curiosa mosca de un 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Toro</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Sobre un cerro junto al <strong>Duero</strong>, a 33 km de Zamora y 60 de Valladolid.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong>, con visita a una bodega.</p></div>
 <div class="guide__tip"><h3>🍷 Lo típico</h3><p>Los <strong>tintos de la D.O. Toro</strong>, de uva tinta de Toro.</p></div>
 </div>

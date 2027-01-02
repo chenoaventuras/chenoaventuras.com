@@ -81,13 +81,6 @@ Te cuento cómo lo consiguió, sus curiosidades y cómo visitarla sin quedarte s
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Iglesia más alta del mundo</span></div><div><b>🌲</b><span>Bosque de piedra</span></div><div><b>🌅</b><span>Fachada del Nacimiento</span></div><div><b>🗼</b><span>Torres</span></div><div><b>🎟️</b><span>Entradas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Sagrada Familia</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el barrio del Eixample de Barcelona, con parada de metro propia: <strong>Sagrada Família</strong> (líneas 2 y 5).</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Entre <strong>1,5 y 2 horas</strong> dentro. Más si subes a las torres.</p></div>
-<div class="guide__tip"><h3>🎟️ Entradas</h3><p>Cómpralas <strong>online y con antelación</strong>: es el monumento más visitado de España y se agotan.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Entradas</span><h2>Precio de las entradas y horario</h2></div>
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>⛪ Basílica</h3><p><strong>26 €</strong> con app audioguía; <strong>30 €</strong> con visita guiada. Menores de 11 años, <strong>gratis</strong>.</p></div>
@@ -107,7 +100,6 @@ Te cuento cómo lo consiguió, sus curiosidades y cómo visitarla sin quedarte s
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/sagrada-familia/nave.webp" alt="Interior de la Sagrada Familia con columnas como árboles" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El interior</h3><p>El bosque de columnas y las vidrieras. Ve por la tarde para la luz más cálida.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/sagrada-familia/portada.webp" style="object-position:50% 0%" alt="Torres de la Sagrada Familia" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las torres</h3><p>Se puede subir a algunas con entrada especial. Vistas de toda Barcelona.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

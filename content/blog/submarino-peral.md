@@ -66,12 +66,7 @@ Te cuento su historia, por qué no siguió adelante y dónde verlo hoy en Cartag
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌊</b><span>Primer submarino eléctrico</span></div><div><b>🏛️</b><span>Cartagena</span></div><div><b>🔧</b><span>Interior</span></div><div><b>🗼</b><span>Torreta</span></div><div><b>🏠</b><span>Su antigua casa</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Submarino Peral</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Museo Naval de Cartagena</strong>, junto al puerto.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>una hora</strong> ves el submarino y lo principal del museo.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>, con una aportación voluntaria de 3 €.</p></div>
-</div>
+<p><strong>🎟️ Precio:</strong> <strong>Gratis</strong>, con una aportación voluntaria de 3 €.</p>
 
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>Un invento adelantado a su época</h2></div>
 <p>Su inventor, <strong>Isaac Peral</strong>, era un marino nacido en Cartagena. Propuso un torpedero que navegara bajo el agua movido por <strong>electricidad</strong>, cuando los demás proyectos usaban vapor o fuerza humana. Se botó el <strong>8 de septiembre de 1888</strong> y en las pruebas navegó sumergido y lanzó torpedos.</p><p>Tenía casco de acero en forma de huso, podía bajar hasta unos <strong>30 metros</strong> y llevaba un tubo lanzatorpedos en la proa, algo que no se volvería a ver hasta años después en otros países.</p><div class="guide__legend"><h3>😞 Un final injusto</h3><p>A pesar de las buenas pruebas, el proyecto se abandonó por desconfianza y luchas políticas. Peral dejó la Armada y el submarino quedó olvidado durante décadas.</p></div><div class="guide__legend"><h3>🚶 Estuvo en la calle</h3><p>Durante años el submarino estuvo expuesto al aire libre en el paseo del puerto de Cartagena. Desde <strong>2013</strong> está restaurado y protegido dentro del Museo Naval.</p></div>
@@ -82,7 +77,6 @@ Te cuento su historia, por qué no siguió adelante y dónde verlo hoy en Cartag
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/submarino-peral/interior.webp" alt="Interior del Submarino Peral" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El interior</h3><p>Baterías, motores y poco espacio: así navegaba la tripulación.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/submarino-peral/portada.webp" alt="Submarino Peral expuesto en el puerto de Cartagena" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Su antigua casa</h3><p>Así se veía en el paseo del puerto, antes de entrar al museo.</p></div></li>
 </ol>
-
 
 <div class="guide__head"><span class="eyebrow">Horario</span><h2>Cuándo se puede ver el submarino Peral</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Museo Naval</th><th>Horario</th></tr></thead><tbody><tr><td>Sala Isaac Peral (el submarino)</td><td>Martes a sábado, 10:00 – 14:00</td></tr><tr><td>Resto del museo</td><td>Martes a viernes, 9:00 – 14:00; sábados, 10:00 – 14:00</td></tr><tr><td>Lunes, domingos y festivos</td><td>Cerrado</td></tr></tbody></table></div>

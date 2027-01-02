@@ -68,7 +68,6 @@ Te dejo **12 planes imprescindibles**, con los accesos y reservas actualizados, 
 <div class="guide__tips">
 <div class="guide__tip"><h3>✈️ Cómo llegar</h3><p>Vuelos directos desde la península y desde Tenerife Norte, o ferry desde Tenerife.</p></div>
 <div class="guide__tip"><h3>🚗 Moverse</h3><p>Imprescindible <strong>coche</strong>: las carreteras tienen muchas curvas, calcula tiempos largos.</p></div>
-<div class="guide__tip"><h3>📅 Reservas</h3><p>El parking del mirador de <strong>La Cumbrecita</strong> se <strong>reserva</strong> en la web del Parque Nacional.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">12 planes</span><h2>Qué hacer en La Palma</h2><p>Naturaleza, volcanes, piscinas y estrellas.</p></div>
@@ -96,7 +95,6 @@ Te dejo **12 planes imprescindibles**, con los accesos y reservas actualizados, 
 <div class="guide__head"><span class="eyebrow">Ruta</span><h2>La Palma en 5 o 7 días</h2></div>
 <p><strong>5 días:</strong> 1) Santa Cruz y Playa de Nogales. 2) Caldera de Taburiente (ruta Los Brecitos). 3) Roque de los Muchachos y atardecer. 4) Fuencaliente: volcanes, salinas y faros. 5) Los Tilos y el Charco Azul.</p><p><strong>7 días:</strong> añade la Ruta de los Volcanes, una excursión guiada al Tajogaite y una noche de estrellas con telescopio.</p>
 
-
 <!--actividades-->
 
 <p>🚌 ¿Vas sin coche o quieres ir con guía? Aquí comparo las <a href="/blog/excursiones-en-la-palma.html">excursiones en La Palma</a>: precio, duración y para quién es cada una.</p>
@@ -113,7 +111,6 @@ Te dejo **12 planes imprescindibles**, con los accesos y reservas actualizados, 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué hacer en La Palma en 5 días?", "acceptedAnswer": {"@type": "Answer", "text": "Santa Cruz, Caldera de Taburiente, Roque de los Muchachos, Fuencaliente (volcanes y salinas) y Los Tilos con el Charco Azul."}}, {"@type": "Question", "name": "¿Hay que reservar para ir a La Cumbrecita?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, el parking del mirador se reserva en la web del Parque Nacional de la Caldera de Taburiente."}}, {"@type": "Question", "name": "¿Está abierto Marcos y Cordero?", "acceptedAnswer": {"@type": "Answer", "text": "Solo un tramo: entre Los Tilos y el mirador del Espigón Atravesado, según la tabla del Cabildo del 26 de noviembre de 2026. La zona de los túneles y los nacientes está cerrada."}}, {"@type": "Question", "name": "¿Se puede visitar el volcán de 2021?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, con rutas guiadas autorizadas."}}, {"@type": "Question", "name": "¿Dónde ver estrellas en La Palma?", "acceptedAnswer": {"@type": "Answer", "text": "En el Roque de los Muchachos y en los miradores astronómicos de la isla."}}]}</script>
 
 <p>🪨 En el este de la isla tienes <a href="/blog/villa-de-mazo-que-ver.html">Villa de Mazo</a>, con los petroglifos de Belmaco y participante en el concurso de Ferrero Rocher 2026.</p>
-
 
 <p>¿Te gustan los charcos? Aquí tienes <a href="/blog/piscinas-naturales-canarias.html">las mejores piscinas naturales de Canarias</a>, isla por isla y con las que van bien con niños.</p>
 

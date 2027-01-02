@@ -59,12 +59,7 @@ Te cuento su historia y qué se puede visitar hoy 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛰️</b><span>Estación de la NASA</span></div><div><b>🌕</b><span>Apolo 11</span></div><div><b>📡</b><span>Antenas</span></div><div><b>📍</b><span>Fresnedillas de la Oliva</span></div><div><b>📜</b><span>Historia</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el oeste de la Comunidad de Madrid, a unos <strong>50 km de la capital</strong>, cerca de Robledo de Chavela.</p></div>
-<div class="guide__tip"><h3>🛰️ Qué ver</h3><p>El <strong>Centro de Visitantes</strong> del complejo de la NASA en Robledo de Chavela, con una roca lunar.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El centro de visitantes es <strong>gratis</strong>. Consulta horarios.</p></div>
-</div>
+<p><strong>🛰️ Qué ver:</strong> El <strong>Centro de Visitantes</strong> del complejo de la NASA en Robledo de Chavela, con una roca lunar.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un pueblo en la carrera espacial</h2></div>
 <p>La NASA necesitaba <strong>tres estaciones</strong> repartidas por el mundo para tener siempre contacto con la Luna: una en California, otra en Australia y otra en <strong>España</strong>. La española se instaló junto a Fresnedillas y empezó a funcionar en <strong>1967</strong>, con una antena de 26 metros.</p><p>Dio apoyo a las misiones <strong>Apolo 7 a Apolo 17</strong>, incluida la del <strong>Apolo 11</strong>, la de la llegada a la Luna, y después al Skylab y a los primeros transbordadores espaciales.</p><div class="guide__legend"><h3>🌍 Robledo de Chavela</h3><p>Cerca está el <strong>Complejo de Comunicaciones de Espacio Profundo de Madrid</strong>, en Robledo de Chavela, que todavía hoy habla con sondas como las Voyager. Tiene un centro de visitantes con una <strong>roca lunar del Apolo 15</strong>.</p></div>

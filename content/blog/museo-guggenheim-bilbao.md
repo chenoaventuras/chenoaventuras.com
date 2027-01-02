@@ -101,7 +101,6 @@ Te cuento cuánto cuesta, el horario, qué ver gratis y cómo llegar 👇
 <div class="guide__tip"><h3>🚇 En metro</h3><p>Parada <strong>Moyua</strong>, salida Ercilla-Guggenheim.</p></div>
 <div class="guide__tip"><h3>🚋 En tranvía</h3><p>Parada <strong>Guggenheim</strong>, junto al museo.</p></div>
 <div class="guide__tip"><h3>🚌 En autobús</h3><p>Líneas 01, 10, 13, 18 y A7 (parada Museo 1 / Henao).</p></div>
-<div class="guide__tip"><h3>🅿️ Aparcar</h3><p>No tiene parking propio: los más cercanos están en la plaza Pío Baroja y la plaza Euskadi.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>El museo que cambió Bilbao</h2></div>

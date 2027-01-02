@@ -59,13 +59,6 @@ Se visita gratis y en coche llegas a casi todos los miradores. Te cuento cómo a
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦅</b><span>Buitres</span></div><div><b>🪨</b><span>Salto del Gitano</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🎨</b><span>Pinturas rupestres</span></div><div><b>🏞️</b><span>Río Tajo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Monfragüe</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el norte de Cáceres, entre <strong>Plasencia</strong> y <strong>Trujillo</strong>. La carretera EX-208 cruza el parque y pasa por los miradores.</p></div>
-<div class="guide__tip"><h3>💶 Precio</h3><p><strong>Gratis</strong>. El centro de visitantes está en <strong>Villarreal de San Carlos</strong>, la pequeña aldea dentro del parque.</p></div>
-<div class="guide__tip"><h3>📅 Cuándo ir</h3><p>De <strong>febrero a junio</strong>, en plena época de cría, hay más aves. Lleva prismáticos.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un paraíso para las aves</h2></div>
 <p>Monfragüe es <strong>Parque Nacional</strong> desde 2007 y Reserva de la Biosfera. En sus roquedos crían el <strong>buitre leonado</strong>, el <strong>buitre negro</strong> (con una de las colonias más grandes del mundo), el <strong>águila imperial ibérica</strong> y la cigüeña negra. Por eso viene gente de toda Europa a fotografiarlos.</p><div class="guide__legend"><h3>🎨 Pinturas de hace miles de años</h3><p>Junto al castillo hay un abrigo con <strong>pinturas rupestres</strong> esquemáticas. Se llega por una escalera metálica desde el camino del castillo.</p></div>
 
@@ -82,7 +75,6 @@ Se visita gratis y en coche llegas a casi todos los miradores. Te cuento cómo a
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monfrague/pinturas.webp" alt="Pinturas rupestres en el abrigo del Castillo de Monfragüe" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El castillo y sus pinturas</h3><p>Sube al castillo árabe para tener la mejor vista del parque, y para en el abrigo con pinturas rupestres.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monfrague/vuelo.webp" alt="Buitre volando en el Parque Nacional de Monfragüe" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Los miradores</h3><p>Además del Salto del Gitano, hay miradores como La Tajadilla o la Portilla del Tiétar, donde se ven otras especies.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

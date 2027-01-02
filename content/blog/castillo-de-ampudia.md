@@ -45,12 +45,7 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del XV</span></div><div><b>🏺</b><span>Colección Fontaneda</span></div><div><b>🪵</b><span>Soportales</span></div><div><b>⛪</b><span>Giralda de Campos</span></div><div><b>🌾</b><span>Tierra de Campos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ampudia</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de <strong>Palencia</strong>, a unos 25 km de Palencia y 40 de Valladolid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día: <strong>una hora y media</strong> para el castillo y otro rato para el pueblo.</p></div>
-<div class="guide__tip"><h3>🎟️ Visita</h3><p>El castillo se visita <strong>por libre</strong>, con entrada. El horario cambia según la temporada.</p></div>
-</div>
+<p><strong>🎟️ Visita:</strong> El castillo se visita <strong>por libre</strong>, con entrada. El horario cambia según la temporada.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Ampudia</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

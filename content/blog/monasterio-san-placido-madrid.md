@@ -43,9 +43,7 @@ Estuvo cerrada al público durante mucho tiempo y ahora se puede visitar. Te cue
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de San Plácido</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Calle de San Roque, 9, en <strong>Malasaña</strong>. Metro Noviciado, Santo Domingo o Callao.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><ul class="guide__prices"><li><span>Visita guiada</span><b>10 €</b></li><li><span>Con San Antonio de los Alemanes</span><b>12 €</b></li><li><span>Domingos 15:00 (con reserva)</span><b>Gratis</b></li></ul></div>
-<div class="guide__tip"><h3>🕐 Horario</h3><p>Martes a sábado, 10:30-14:00 y 15:00-17:30. Domingo, 13:00-16:00. <strong>Lunes cerrado</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en San Plácido</h2></div>

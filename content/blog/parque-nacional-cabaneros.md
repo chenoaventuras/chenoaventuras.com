@@ -55,12 +55,7 @@ Te cuento qué ver, las mejores rutas, cuándo ir para escuchar la berrea y la c
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦌</b><span>Ciervos</span></div><div><b>🌾</b><span>La raña</span></div><div><b>🎶</b><span>Berrea</span></div><div><b>🌳</b><span>Bosque mediterráneo</span></div><div><b>🥾</b><span>Boquerón del Estena</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cabañeros</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En los <strong>Montes de Toledo</strong>, a unos 75 km de Ciudad Real y 100 de Toledo.</p></div>
-<div class="guide__tip"><h3>🦌 Lo mejor</h3><p>Ver <strong>ciervos en la raña</strong> y escuchar la berrea en otoño.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis.</strong> Las visitas en todoterreno son de pago.</p></div>
-</div>
+<p><strong>🦌 Lo mejor:</strong> Ver <strong>ciervos en la raña</strong> y escuchar la berrea en otoño.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El parque que iba a ser un campo de tiro</h2></div>
 <p>Durante siglos, Cabañeros fue una gran finca de caza y pastoreo, con carboneros y colmeneros que vivían en chozas, las <strong>cabañas</strong> que, según se cuenta, dieron nombre a la zona. En <strong>1987</strong>, el Ministerio de Defensa compró parte de la finca para instalar un <strong>campo de tiro</strong> para aviones. Los vecinos y las organizaciones ecologistas se movilizaron, y en <strong>1988</strong> la Junta de Castilla-La Mancha lo declaró parque natural para protegerlo. En <strong>1995</strong> se convirtió en <strong>parque nacional</strong>, con unas 40.800 hectáreas. Hoy es un refugio para especies tan amenazadas como el águila imperial y el buitre negro.</p>

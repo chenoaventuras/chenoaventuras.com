@@ -58,13 +58,6 @@ Te cuento cómo funciona, a qué hora ir y qué ver al lado 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Grifo de vino</span></div><div><b>💧</b><span>Grifo de agua</span></div><div><b>🥾</b><span>Camino de Santiago</span></div><div><b>🆓</b><span>Gratis</span></div><div><b>📍</b><span>Irache</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Fuente del vino</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Ayegui (Navarra)</strong>, junto al Monasterio de Irache, a unos <strong>3 km de Estella</strong> y 45 km de Pamplona.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La parada son <strong>10 minutos</strong>. Con el monasterio y Estella, medio día.</p></div>
-<div class="guide__tip"><h3>🍷 Precio</h3><p><strong>Gratis</strong>. Cada día se llena con una cantidad limitada de vino: cuando se acaba, hasta el día siguiente.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Por qué hay una fuente de vino en el Camino</h2></div>
 <p>Los monjes benedictinos del <strong>Monasterio de Irache</strong> ya daban pan y vino a los peregrinos en la Edad Media: aquí funcionó uno de los primeros hospitales de peregrinos del Camino. Siglos después, en <strong>1991</strong>, <strong>Bodegas Irache</strong> recuperó la tradición y puso la fuente en la pared de la bodega.</p><p>Cada día la llenan con unos <strong>100 litros</strong> de su vino. Al principio estaba abierta día y noche, pero hubo quien llegaba con garrafas, así que ahora solo funciona <strong>de día</strong>.</p><div class="guide__legend"><h3>📹 La webcam de la fuente</h3><p>La bodega tiene una <strong>cámara en directo</strong> en su web que enfoca la fuente. Mucha gente avisa a la familia para que la vea brindar desde casa. Por eso Google se llena de búsquedas de «Irache webcam».</p></div><div class="guide__legend"><h3>📜 La inscripción</h3><p>En la pared hay un mensaje para los peregrinos: que si quieren llegar a Santiago con fuerza, echen un trago y brinden por la felicidad.</p></div>
 

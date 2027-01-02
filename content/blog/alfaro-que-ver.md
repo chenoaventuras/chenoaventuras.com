@@ -47,13 +47,7 @@ Te cuento qué ver, cuándo ir y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪺</b><span>Colonia de cigüeñas</span></div><div><b>⛪</b><span>Barroco en ladrillo</span></div><div><b>🌳</b><span>Sotos del Ebro</span></div><div><b>🏛️</b><span>Ninfeo romano</span></div><div><b>🎄</b><span>Concurso Ferrero 2026</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Alfaro</h2></div>
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Rioja Baja</strong>, junto al Ebro, a 20 km de Tudela y 72 km de Logroño.</p></div>
-<div class="guide__tip"><h3>🪺 Cuándo ir</h3><p>En <strong>primavera y verano</strong> para ver las cigüeñas en los nidos.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el casco y un paseo por los sotos.</p></div>
-<div class="guide__tip"><h3>ℹ️ Turismo</h3><p>Oficina en el Centro Cultural de la Plaza de España. Tel. 941 18 00 32.</p></div>
-</div>
+<p><strong>ℹ️ Turismo:</strong> Oficina en el Centro Cultural de la Plaza de España. Tel. 941 18 00 32.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Alfaro</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

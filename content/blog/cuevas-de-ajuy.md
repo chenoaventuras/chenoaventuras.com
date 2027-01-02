@@ -51,13 +51,7 @@ Te cuento cómo llegar, el sendero y lo que no debes hacer 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cuevas marinas</span></div><div><b>🪨</b><span>Rocas de 100 millones de años</span></div><div><b>🖤</b><span>Playa de arena negra</span></div><div><b>🥾</b><span>Sendero corto</span></div><div><b>💶</b><span>Gratis</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de las cuevas de Ajuy</h2></div>
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>costa oeste de Fuerteventura</strong>, en el pueblo de <strong>Ajuy</strong> (municipio de Pájara). Es un <strong>Monumento Natural</strong>.</p></div>
-<div class="guide__tip"><h3>💶 Precio</h3><p><strong>Gratis</strong> y sin horario: es un espacio natural abierto.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>una hora</strong> ves el sendero y las cuevas sin prisas; añade un rato para comer pescado en el pueblo.</p></div>
-<div class="guide__tip"><h3>⚠️ Ojo con el mar</h3><p>Es costa de oleaje: <strong>no bajes a las cuevas con mala mar</strong> y no te salgas del sendero.</p></div>
-</div>
+<p><strong>⚠️ Ojo con el mar:</strong> Es costa de oleaje: <strong>no bajes a las cuevas con mala mar</strong> y no te salgas del sendero.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en las cuevas de Ajuy</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

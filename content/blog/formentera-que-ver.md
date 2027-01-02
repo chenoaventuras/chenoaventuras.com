@@ -62,12 +62,7 @@ Se llega en ferry desde Ibiza y se recorre en bici o moto. Te cuento qué ver �
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Ses Illetes</span></div><div><b>🏝️</b><span>Espalmador</span></div><div><b>🗼</b><span>Far de la Mola</span></div><div><b>🌅</b><span>Cap de Barbaria</span></div><div><b>🚲</b><span>En bici</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Formentera</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>⛴️ Cómo llegar</h3><p>En <strong>ferry desde el puerto de Ibiza</strong> hasta La Savina, en unos 30-60 minutos según el barco.</p></div>
-<div class="guide__tip"><h3>🚲 Moverte</h3><p>En <strong>bici, moto o coche</strong> de alquiler en La Savina. En verano hay un límite de vehículos que pueden entrar en la isla: infórmate antes.</p></div>
-<div class="guide__tip"><h3>📅 Cuándo ir</h3><p>En <strong>junio o septiembre</strong>. En agosto está muy lleno y los precios se disparan.</p></div>
-</div>
+<p><strong>🚲 Moverte:</strong> En <strong>bici, moto o coche</strong> de alquiler en La Savina. En verano hay un límite de vehículos que pueden entrar en la isla: infórmate antes.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>El secreto del agua transparente</h2></div>
 <p>El agua de Formentera es tan clara gracias a las praderas de <strong>posidonia</strong>, una planta marina que filtra el agua y produce oxígeno. Sus praderas entre Ibiza y Formentera son <strong>Patrimonio de la Humanidad</strong>. Por eso está prohibido fondear encima de ellas.</p><div class="guide__legend"><h3>📚 El faro de Julio Verne</h3><p>Julio Verne mencionó el <strong>Far de la Mola</strong> en una de sus novelas, y junto al faro hay un monumento en su honor.</p></div>
@@ -90,7 +85,6 @@ Se llega en ferry desde Ibiza y se recorre en bici o moto. Te cuento qué ver �
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/formentera-que-ver/santfrancesc.webp" alt="Iglesia fortificada de Sant Francesc Xavier" loading="lazy" decoding="async" /><span class="gcard__n">09</span></div><div class="gcard__body"><h3>Sant Francesc Xavier</h3><p>La capital de la isla: una iglesia fortificada del siglo XVIII, plaza con terrazas y mercadillo de artesanía.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/formentera-que-ver/escalo.webp" alt="Es Caló de Sant Agustí en Formentera" loading="lazy" decoding="async" /><span class="gcard__n">10</span></div><div class="gcard__body"><h3>Es Caló de Sant Agustí</h3><p>Un antiguo puerto de pescadores con casetas de madera y rocas, al pie de La Mola. Ideal para comer pescado frente al mar.</p></div></li>
 </ol>
-
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/faro-de-la-mola-formentera.html">Faro de la Mola</a>, <a href="/blog/ferry-ibiza-formentera.html">ferry de Ibiza a Formentera</a> y <a href="/blog/isla-de-espalmador.html">la isla de Espalmador</a>.</p>
 

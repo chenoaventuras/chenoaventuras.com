@@ -62,13 +62,6 @@ Te cuento qué ver, cómo recorrer el camino del encierro (con o sin toros), tod
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐂</b><span>Encierro</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🏘️</b><span>Plaza del Castillo</span></div><div><b>🍢</b><span>Pinchos</span></div><div><b>⛪</b><span>Catedral</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Pamplona</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el centro de <strong>Navarra</strong>, a 90 km de San Sebastián y a unos 400 km de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para el casco antiguo. En San Fermín, lo que aguantes.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La ciudad, las murallas y la Ciudadela son <strong>gratis</strong>. La catedral tiene entrada.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">El encierro</span><h2>El recorrido del encierro</h2></div>
 <p>Los <strong>encierros</strong> se celebran del 7 al 14 de julio a las <strong>8:00</strong>: los toros recorren unos <strong>850 metros</strong> por las calles del Casco Viejo, desde los corrales de Santo Domingo hasta la plaza de toros, en unos pocos minutos. Fuera de fiestas puedes hacer el recorrido andando, siguiendo las placas del suelo:</p>
 <ol>

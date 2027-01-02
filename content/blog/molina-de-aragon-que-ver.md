@@ -53,12 +53,7 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo gigante</span></div><div><b>🗼</b><span>Torre de Aragón</span></div><div><b>🌉</b><span>Puente viejo</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🪨</b><span>Geoparque</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Molina</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el este de <strong>Guadalajara</strong>, cerca del límite con Teruel.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el castillo y el pueblo. Un día si sumas el entorno.</p></div>
-<div class="guide__tip"><h3>🎟️ Visitas</h3><p>Libres o guiadas, con entrada. En invierno, <strong>menos horarios</strong>: llama antes.</p></div>
-</div>
+<p><strong>🎟️ Visitas:</strong> Libres o guiadas, con entrada. En invierno, <strong>menos horarios</strong>: llama antes.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Molina de Aragón</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

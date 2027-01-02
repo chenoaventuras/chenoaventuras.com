@@ -49,10 +49,7 @@ Te cuento qué ver y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla con 4 puertas</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🌳</b><span>Sierra de Francia</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Miranda del Castañar: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>A unos 70 km de Salamanca (algo más de una hora). Aparca fuera del recinto y recorre la villa a pie.</p></div><div class="guide__tip"><h3>🏰 Castillo</h3><p>Se ve por fuera desde el casco histórico. Si quieres entrar, confirma en el Ayuntamiento: las fuentes no coinciden sobre la visita.</p></div><div class="guide__tip"><h3>📅 Cuándo ir</h3><p>Primavera y otoño. El pueblo está especialmente bonito con luz de tarde.</p></div>
-</div>
+<p><strong>🏰 Castillo:</strong> Se ve por fuera desde el casco histórico. Si quieres entrar, confirma en el Ayuntamiento: las fuentes no coinciden sobre la visita.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Miranda del Castañar: los imprescindibles</h2><p>Una o dos horas entre murallas, castillo y calles medievales.</p></div>
 <ol class="guide__grid guide__grid--cuenca">

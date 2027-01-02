@@ -56,13 +56,6 @@ Te cuento cómo pasó, por qué ya no puede llamarse «pueblo pitufo» y qué ve
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔵</b><span>Pueblo azul</span></div><div><b>🍄</b><span>Pitufos</span></div><div><b>🏭</b><span>Fábrica de hojalata</span></div><div><b>🌰</b><span>Castaños</span></div><div><b>🏘️</b><span>Calles azules</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Júzcar</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Valle del Genal</strong>, a unos 25 km de Ronda (Málaga).</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>una o dos horas</strong> lo recorres entero. Es muy pequeño.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>De blanco a azul</h2></div>
 <p>El <strong>16 de junio de 2011</strong> se celebró aquí el estreno mundial de la película de Los Pitufos. La productora pintó todas las fachadas, la iglesia incluida, de <strong>azul pitufo</strong>. El trato era volver a pintarlas de blanco después.</p><p>Pero llegaron miles de turistas. En diciembre de 2011 los vecinos votaron en una consulta y decidieron <strong>mantener el azul</strong>.</p><div class="guide__legend"><h3>©️ Adiós a los Pitufos</h3><p>Años después el pueblo dejó de poder usar a los Pitufos por temas de <strong>derechos de autor</strong>. Ahora se presenta como la <strong>Aldea Azul</strong>, con sus propios personajes y murales de la fauna y flora del valle.</p></div><div class="guide__legend"><h3>🏭 La primera fábrica de hojalata</h3><p>Antes de ser azul, Júzcar ya tenía un récord: aquí se instaló en el siglo XVIII la <strong>primera fábrica de hojalata de España</strong>.</p></div>
 
@@ -72,7 +65,6 @@ Te cuento cómo pasó, por qué ya no puede llamarse «pueblo pitufo» y qué ve
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/juzcar-pueblo-pitufo/portada.webp" alt="Júzcar entre castaños" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Entre castaños</h3><p>El pueblo está rodeado del bosque de castaños del Genal. En otoño se pone dorado.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/juzcar-pueblo-pitufo/a.webp" alt="Vista de Júzcar en el valle del Genal" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Desde la carretera</h3><p>La mancha azul entre el verde del valle se ve desde lejos.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

@@ -63,9 +63,6 @@ Está pegado al País Vasco, a 30 km de Bilbao, y es perfecto para una escapada 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Castro Urdiales</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el extremo oriental de Cantabria, a <strong>75 km de Santander</strong> y unos <strong>30 km de Bilbao</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el casco antiguo y el puerto.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>.</p></div>
 <div class="guide__tip"><h3>🎉 Coso Blanco</h3><p>Desfile nocturno de carrozas de flores el <strong>primer viernes de julio</strong>, de Interés Turístico Regional.</p></div>
 <div class="guide__tip"><h3>🍽️ Qué comer</h3><p>Pescado y marisco del puerto; en primavera, el besugo y el bonito.</p></div>
 <div class="guide__tip"><h3>🏖️ Playas</h3><p>Brazomar y Ostende, en la propia villa.</p></div>

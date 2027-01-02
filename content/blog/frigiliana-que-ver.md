@@ -62,13 +62,6 @@ En sus paredes, unos azulejos cuentan la batalla en la que los moriscos se hicie
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Barrio morisco</span></div><div><b>🖼️</b><span>Azulejos de historia</span></div><div><b>⚔️</b><span>Batalla del Peñón</span></div><div><b>🍯</b><span>Miel de caña</span></div><div><b>🌄</b><span>Vistas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Frigiliana</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Axarquía</strong>, a solo <strong>6 km de Nerja</strong> y una hora de Málaga.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El pueblo se ve en <strong>2-3 horas</strong>. Combínalo con Nerja y tienes el día completo.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. Solo pagarás el aparcamiento si lo dejas en el parking municipal.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>La batalla del Peñón</h2></div>
 <p>En <strong>1569</strong>, en plena rebelión de los moriscos de las Alpujarras, cientos de moriscos de la comarca se refugiaron en el <strong>Peñón de Frigiliana</strong>, la parte más alta del pueblo. Con piedras, ruedas de molino y lo que tenían a mano, resistieron los primeros ataques de las tropas cristianas. En junio llegaron refuerzos por mar y la resistencia cayó. Los supervivientes fueron expulsados y el pueblo se repobló con cristianos viejos.</p><div class="guide__legend"><h3>🎨 La historia en azulejos</h3><p>Por el barrio morisco hay <strong>doce paneles de cerámica</strong> que cuentan la batalla paso a paso. Seguirlos es la mejor forma de recorrer el pueblo: cada uno está en una esquina distinta y te lleva de calle en calle.</p></div>
 

@@ -65,7 +65,6 @@ Te cuento qué hay de verdad y cómo llegar andando 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ochate</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Condado de Treviño</strong> (Burgos), un enclave rodeado por Álava, a unos <strong>20 minutos en coche de Vitoria</strong>.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Desde <strong>Imíruri</strong>, media hora de ida. Desde San Vicentejo, unas <strong>2 horas</strong> entre ida y vuelta.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Es un paseo por el monte.</p></div>
 </div>

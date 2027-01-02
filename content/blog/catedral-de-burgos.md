@@ -60,9 +60,7 @@ Te cuento cuánto cuesta, cuándo no pagar, el horario y qué no te puedes perde
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la catedral</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>11 €</strong>; reducidas de 10, 6, 5 y 3 €. Menores de 8 años, gratis (en taquilla).</p></div>
 <div class="guide__tip"><h3>🆓 Gratis</h3><p><strong>Martes de 9:30 a 11:25</strong>, solo en taquilla y hasta las 11:15. Sin reserva previa.</p></div>
-<div class="guide__tip"><h3>🕙 Horario</h3><p>Invierno (1 nov-18 mar) <strong>9:30-18:00</strong>; verano (19 mar-31 oct) <strong>9:30-18:30</strong>.</p></div>
 <div class="guide__tip"><h3>🚪 Entrada</h3><p>Por la <strong>Puerta del Sarmental</strong>, en la plaza del Rey San Fernando.</p></div>
 </div>
 

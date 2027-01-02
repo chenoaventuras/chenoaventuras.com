@@ -58,13 +58,6 @@ Te cuento qué ver en Lugo, cómo recorrer la muralla, dónde tapear, sus fiesta
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla romana</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🌉</b><span>Puente romano</span></div><div><b>🏘️</b><span>Praza Maior</span></div><div><b>🚶</b><span>Paseo gratis</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Lugo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el interior de Galicia, junto al río <strong>Miño</strong>. A unos 100 km de Santiago y de A Coruña.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para la ciudad y una tarde de tapas. <strong>Dos</strong> con escapada a la Ribeira Sacra.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La muralla es <strong>gratis</strong> y está abierta siempre. La catedral también se visita sin pagar (salvo algunas zonas).</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La joya</span><h2>La muralla romana de Lugo</h2></div>
 <p><img src="/assets/img/blog/lugo-que-ver/muralla.webp" alt="Torres de la muralla romana de Lugo" loading="lazy" decoding="async" /></p>
 <p>Los romanos fundaron aquí <strong>Lucus Augusti</strong> hacia el año 15 antes de Cristo, y a finales del <strong>siglo III</strong>, ante la amenaza de invasiones, la rodearon con una muralla formidable: más de <strong>2 kilómetros</strong> de perímetro, entre <strong>8 y 12 metros</strong> de altura y muros de varios metros de grosor. Tuvo <strong>85 torres</strong>, de las que se conservan <strong>71</strong>, y hoy tiene <strong>10 puertas</strong>, cinco antiguas y cinco abiertas en épocas posteriores.</p>

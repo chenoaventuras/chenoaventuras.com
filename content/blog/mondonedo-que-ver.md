@@ -51,12 +51,7 @@ Te cuento qué ver, su historia, el dulce que no puedes dejar de probar y cuánd
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral arrodillada</span></div><div><b>🖋️</b><span>Cunqueiro</span></div><div><b>⛲</b><span>Fonte Vella</span></div><div><b>🏘️</b><span>Barrio dos Muíños</span></div><div><b>🌉</b><span>Pasatempo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Mondoñedo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el norte de <strong>Lugo</strong>, a unos 60 km de la capital y a media hora de la costa.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong>. Combínalo con la costa de A Mariña.</p></div>
-<div class="guide__tip"><h3>🍰 Lo típico</h3><p>La <strong>tarta de Mondoñedo</strong>, de hojaldre y frutas escarchadas.</p></div>
-</div>
+<p><strong>🍰 Lo típico:</strong> La <strong>tarta de Mondoñedo</strong>, de hojaldre y frutas escarchadas.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Sede de obispos y capital de provincia</h2></div>
 <p>Mondoñedo fue <strong>sede episcopal</strong> desde el siglo XII, y eso marcó su historia: en el siglo XIII se empezó la catedral, y alrededor creció una ciudad de clérigos, artesanos y comerciantes. Durante siglos fue una de las <strong>siete capitales de provincia del Reino de Galicia</strong>, hasta la reforma de 1833. Frente a su catedral fue ejecutado en 1483 el <strong>mariscal Pardo de Cela</strong>, un noble gallego que se enfrentó a los Reyes Católicos, y su historia sigue viva en las leyendas locales. Aquí nació en 1911 <strong>Álvaro Cunqueiro</strong>, uno de los grandes escritores gallegos, que llenó sus libros de la atmósfera de su pueblo natal.</p>

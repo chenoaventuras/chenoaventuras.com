@@ -64,9 +64,6 @@ La cueva original está cerrada para protegerla, pero puedes ver una **réplica 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Altamira</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A <strong>2 km de Santillana del Mar</strong> y unos 30 km de Santander.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Entre <strong>1,5 y 2 horas</strong> para la Neocueva y las salas del museo.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>3 €</strong> la entrada general y 1,50 € la reducida. No pagan los menores de 18, mayores de 65 y estudiantes hasta 25 años.</p></div>
 <div class="guide__tip"><h3>🆓 Días gratis</h3><p><strong>Sábados desde las 14:00 y domingos todo el día</strong>, además del 18 de abril, el 12 de octubre y el 6 de diciembre.</p></div>
 <div class="guide__tip"><h3>🕘 Horario</h3><p>De martes a sábado de 9:30 a <strong>18:00</strong> (noviembre a abril) o <strong>20:00</strong> (mayo a octubre). Domingos y festivos, hasta las 15:00. <strong>Cierra los lunes</strong>.</p></div>
 <div class="guide__tip"><h3>📸 Fotos</h3><p>En la Neocueva y el museo se pueden hacer fotos sin flash.</p></div>

@@ -54,13 +54,6 @@ Te cuento qué ver, la historia del castillo y su preso más famoso, César Borg
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>⛪</b><span>Santa María del Salvador</span></div><div><b>🌄</b><span>Vistas</span></div><div><b>🕳️</b><span>Cuevas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Chinchilla</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A <strong>15 km de Albacete</strong>, junto a la autovía hacia Valencia y Murcia.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Entre <strong>dos y tres horas</strong>. Ideal para combinar con Albacete.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear por el pueblo y el entorno del castillo es <strong>gratis</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un cerro habitado desde hace milenios</h2></div>
 <p>El cerro de Chinchilla, en mitad de la llanura, es un mirador natural, y por eso estuvo habitado por <strong>íberos y romanos</strong> y fue una plaza fuerte musulmana. Fue conquistado por los cristianos a mediados del <strong>siglo XIII</strong>, y durante la Edad Media se convirtió en la cabeza de la <strong>Mancha de Montearagón</strong>, una comarca enorme. A mediados del siglo XV, <strong>Juan Pacheco, marqués de Villena</strong>, se hizo con el castillo y lo reconstruyó casi por completo, dándole la forma que tiene hoy. Tras la guerra entre el marquesado y los <strong>Reyes Católicos</strong>, la fortaleza pasó a la Corona. Del siglo XVII al XX funcionó como <strong>prisión</strong>, y no pasó al municipio hasta los años sesenta. Mientras tanto, la vecina Albacete fue creciendo hasta quitarle el protagonismo y convertirse en capital de la provincia.</p>
 

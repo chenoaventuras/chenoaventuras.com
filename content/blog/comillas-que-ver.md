@@ -71,7 +71,6 @@ Te cuento qué ver, cuánto cuesta El Capricho y algunas curiosidades 👇
 <ul class="guide__prices"><li><span>Visita libre, con audio</span><b>8 €</b></li><li><span>Visita guiada</span><b>10 €</b></li><li><span>Entrada flexible (libre)</span><b>12 €</b></li><li><span>Entrada flexible (guiada)</span><b>15 €</b></li></ul>
 </div>
 <div class="guide__tip"><h3>🕒 Horario</h3><p>Abre todos los días desde las <strong>10:00</strong>: hasta las <strong>17:30</strong> de noviembre a febrero, hasta las <strong>20:00</strong> en primavera y otoño y hasta las <strong>21:00</strong> en julio y agosto. Cierra el 24, 25 y 31 de diciembre y el 1 y 6 de enero.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita a El Capricho dura unos <strong>45 minutos</strong>. El pueblo se ve bien en <strong>medio día</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>La casa de los girasoles</h2></div>
@@ -87,12 +86,10 @@ Te cuento qué ver, cuánto cuesta El Capricho y algunas curiosidades 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/comillas-que-ver/seminario.webp" alt="Antiguo Seminario Pontificio de Comillas" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La Universidad Pontificia</h3><p>El antiguo seminario domina el pueblo desde la colina: un edificio enorme que parece un castillo.</p></div></li>
 </ol>
 
-
 <div class="guide__head"><span class="eyebrow">Planes</span><h2>Fiestas y atardeceres en Comillas</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🕯️ El Cristo del Amparo</h3><p>Las fiestas grandes, a mediados de <strong>julio</strong>. La noche del <strong>15</strong> bajan al Cristo con velas hasta el muelle y sale en <strong>procesión marítima</strong>; el <strong>16</strong> es el día grande. Hay verbenas y fuegos: consulta el programa en la web del Ayuntamiento.</p></div>
 <div class="guide__tip"><h3>⚓ San Pedro</h3><p>El <strong>29 de junio</strong>, fiesta del patrón de los marineros, con varios días de ambiente en el pueblo.</p></div>
-<div class="guide__tip"><h3>🌅 Dónde ver el atardecer</h3><p>Desde lo alto del <strong>cementerio</strong>, con el ángel a contraluz; en el <strong>paseo de la playa y el puerto</strong>, con el sol cayendo al mar; o en el <strong>mirador de Trasvía</strong>, con el pueblo a tus pies.</p></div>
 </div>
 
 <!--actividades-->

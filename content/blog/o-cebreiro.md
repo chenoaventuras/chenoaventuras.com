@@ -53,12 +53,7 @@ Te cuento qué ver, cuándo ir y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛖</b><span>Pallozas</span></div><div><b>⛪</b><span>Iglesia del s. IX</span></div><div><b>🏆</b><span>El cáliz del milagro</span></div><div><b>❄️</b><span>Nieve en invierno</span></div><div><b>🧀</b><span>Queso do Cebreiro</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de O Cebreiro</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el municipio de <strong>Pedrafita do Cebreiro</strong> (Lugo), en la sierra entre los Ancares y O Courel, junto al límite con León.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un par de horas para la aldea. Si haces alguna ruta corta por los alrededores, medio día.</p></div>
-<div class="guide__tip"><h3>❄️ En invierno</h3><p>Nieva a menudo y hace mucho frío. Es cuando está más bonita, pero <strong>mira el estado de la carretera</strong> y lleva cadenas.</p></div>
-</div>
+<p><strong>❄️ En invierno:</strong> Nieva a menudo y hace mucho frío. Es cuando está más bonita, pero <strong>mira el estado de la carretera</strong> y lleva cadenas.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en O Cebreiro</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

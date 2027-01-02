@@ -67,12 +67,7 @@ Te cuento su curiosa historia y qué ver en uno de los pueblos más bonitos de E
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🇵🇹</b><span>Pasado portugués</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>⛪</b><span>Santa María Magdalena</span></div><div><b>🖼️</b><span>Azulejos</span></div><div><b>🍊</b><span>Naranjas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Olivenza</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la frontera con Portugal, a unos <strong>25 minutos de Badajoz</strong> y a 25 km de Elvas, ya en Portugal.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>medio día</strong> ves lo principal. Combínalo con Badajoz o con Elvas para hacer un día completo.</p></div>
-<div class="guide__tip"><h3>🗣️ Dos culturas</h3><p>Muchas calles tienen el nombre en <strong>castellano y portugués</strong>, y algunos vecinos mayores aún hablan el portugués oliventino.</p></div>
-</div>
+<p><strong>🗣️ Dos culturas:</strong> Muchas calles tienen el nombre en <strong>castellano y portugués</strong>, y algunos vecinos mayores aún hablan el portugués oliventino.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Portugal… hasta 1801</h2></div>
 <p>Olivenza perteneció a Portugal desde finales del siglo XIII. En <strong>1801</strong>, durante la breve <strong>Guerra de las Naranjas</strong>, pasó a manos españolas, y así sigue hoy. Portugal nunca ha reconocido del todo esa soberanía, así que Olivenza es una pequeña <strong>cuestión diplomática</strong> entre los dos países.</p><div class="guide__legend"><h3>🍊 ¿Por qué «de las Naranjas»?</h3><p>Cuenta la anécdota que, tras tomar la cercana Elvas, Godoy envió a la reina María Luisa unas ramas de naranjo cogidas allí. De ese gesto viene el curioso nombre de la guerra.</p></div>
@@ -86,7 +81,6 @@ Te cuento su curiosa historia y qué ver en uno de los pueblos más bonitos de E
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/olivenza-que-ver/calle.webp" alt="Antigua panadería del rey en Olivenza" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Los edificios históricos</h3><p>Antiguos cuarteles, la panadería real y casas señoriales encaladas.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/olivenza-que-ver/muralla.webp" alt="Maqueta de la muralla abaluartada de Olivenza" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La muralla abaluartada</h3><p>Olivenza estuvo rodeada por una muralla en forma de estrella. Aún se conservan tramos y la Puerta del Calvario.</p></div></li>
 </ol>
-
 
 <div class="guide__head"><span class="eyebrow">Horarios y precios</span><h2>Cuánto cuesta y cuándo abre cada sitio</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Sitio</th><th>Precio</th><th>De octubre a abril</th></tr></thead><tbody><tr><td><strong>Castillo, torre y museo</strong></td><td>2,50 €</td><td>Mar-vie 10:30-14:00 y 16:00-19:00. Sáb desde las 10:00. Dom 10:00-14:15</td></tr><tr><td><strong>La Magdalena</strong></td><td>2 €</td><td>Mar-sáb 10:00-13:00 y 16:00-18:00. Dom 10:00-13:00</td></tr><tr><td><strong>Santa María del Castillo</strong></td><td>2 €</td><td>Igual que la Magdalena</td></tr><tr><td><strong>Abono tres iglesias</strong></td><td>5 €</td><td>Igual</td></tr></tbody></table></div>

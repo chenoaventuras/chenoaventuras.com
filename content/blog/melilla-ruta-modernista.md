@@ -50,13 +50,6 @@ Te propongo una ruta a pie por el llamado **Triángulo de Oro**, edificio a edif
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio de la Asamblea</span></div><div><b>🏘️</b><span>Plaza de España</span></div><div><b>🏠</b><span>Casa Melul</span></div><div><b>🏗️</b><span>Enrique Nieto</span></div><div><b>🥾</b><span>Ruta a pie</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la ruta</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde empieza</h3><p>En la <strong>Plaza de España</strong>, junto al puerto y a Melilla la Vieja.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Entre <strong>hora y media y dos horas</strong>, a pie y en llano.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>: casi todo se ve desde la calle. También hay tours guiados.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Una ciudad que se construyó de golpe</h2></div>
 <p>Durante siglos, Melilla fue solo una fortaleza sobre una roca: lo que hoy es <strong>Melilla la Vieja</strong>. A finales del siglo XIX y principios del XX, la ciudad salió de sus murallas y creció a gran velocidad. El comercio del puerto, la condición de <strong>puerto franco</strong> y las <strong>minas de hierro del Rif</strong> trajeron mucho dinero, y una burguesía comercial, en buena parte judía, empezó a encargar casas para lucir su riqueza. Era el momento del modernismo, y en la ciudad se instaló un joven arquitecto catalán, <strong>Enrique Nieto</strong>, que diseñó decenas de edificios, desde casas particulares hasta la sinagoga Or Zaruah, la Mezquita Central y el Palacio de la Asamblea. Fue arquitecto municipal y murió en Melilla en 1954. Hoy el centro conserva cientos de edificios modernistas y art déco, protegidos como conjunto histórico.</p>
 

@@ -52,8 +52,6 @@ Te cuento qué ver en el pueblo 👇 (y si buscas rutas, aquí tienes la guía d
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cazorla</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el este de la provincia de <strong>Jaén</strong>, a una hora en coche de la capital.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el pueblo; añade la sierra para un fin de semana.</p></div>
 <div class="guide__tip"><h3>🏰 Museo</h3><p>En el castillo de la Yedra. Tel. <strong>953 101 402</strong> para confirmar el horario.</p></div>
 <div class="guide__tip"><h3>🎭 Otoño</h3><p><strong>Festival Internacional de Teatro</strong>, del 15 de octubre al 15 de diciembre de 2026.</p></div>
 </div>

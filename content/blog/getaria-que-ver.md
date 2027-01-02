@@ -46,12 +46,7 @@ Te cuento qué ver y dónde comer 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐭</b><span>El Ratón</span></div><div><b>⛵</b><span>Cuna de Elcano</span></div><div><b>👗</b><span>Museo Balenciaga</span></div><div><b>🐟</b><span>Pescado a la brasa</span></div><div><b>🍇</b><span>Txakoli</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Getaria</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa de <strong>Gipuzkoa</strong>, a 30 minutos de San Sebastián, entre Zarautz y Zumaia.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el pueblo y el Ratón. Un día entero con comida larga y museo.</p></div>
-<div class="guide__tip"><h3>⛵ Elcano</h3><p>De aquí era <strong>Juan Sebastián Elcano</strong>, el primero que completó la vuelta al mundo. En 2026 se cumplieron 500 años de su muerte.</p></div>
-</div>
+<p><strong>⛵ Elcano:</strong> De aquí era <strong>Juan Sebastián Elcano</strong>, el primero que completó la vuelta al mundo. En 2026 se cumplieron 500 años de su muerte.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Getaria</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

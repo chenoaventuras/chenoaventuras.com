@@ -51,13 +51,6 @@ Te cuento cuáles son las mejores, cómo llegar a cada una, qué servicios tiene
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Charco Azul</span></div><div><b>🏊</b><span>Pozo de las Calcosas</span></div><div><b>🌊</b><span>Charco Manso</span></div><div><b>🏘️</b><span>Tamaduste</span></div><div><b>📅</b><span>Cuándo ir</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde están</h3><p>Repartidas por toda la costa: en el valle de <strong>El Golfo</strong> (norte-oeste), en el <strong>noreste</strong> cerca de Valverde y en el <strong>sur</strong>, en el Mar de las Calmas.</p></div>
-<div class="guide__tip"><h3>🌊 Cuándo ir</h3><p>Con <strong>mar en calma</strong>, sobre todo de junio a octubre. Mira siempre el estado del mar antes de ir.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Lleva escarpines: la roca volcánica corta y resbala.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Las mejores</span><h2>Las piscinas naturales de El Hierro, una a una</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/piscinas-naturales-el-hierro/portada.webp" alt="Arco de lava sobre el Charco Azul de El Hierro" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El Charco Azul</h3><p>En la costa de <strong>Frontera</strong> (El Golfo). Una piscina de agua turquesa bajo un enorme <strong>arco de lava</strong>, como una cueva abierta al mar. Se baja por escaleras talladas en la roca. No tiene servicios: lleva agua y comida.</p></div></li>

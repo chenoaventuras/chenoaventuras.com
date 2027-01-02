@@ -44,13 +44,6 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦢</b><span>Miles de gansos</span></div><div><b>🦃</b><span>Avutardas</span></div><div><b>💧</b><span>Lagunas saladas</span></div><div><b>🏠</b><span>Casa del Parque</span></div><div><b>🔭</b><span>Observatorios</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Villafáfila</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el norte de <strong>Zamora</strong>, a unos 45 minutos de la capital y media hora de Benavente.</p></div>
-<div class="guide__tip"><h3>📅 Cuándo ir</h3><p>De <strong>noviembre a febrero</strong> para los gansos; en primavera, para las avutardas.</p></div>
-<div class="guide__tip"><h3>🆓 Precio</h3><p>Ver las lagunas es <strong>gratis</strong>. La Casa del Parque abre solo algunos días: confírmalo.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en las Lagunas de Villafáfila</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/lagunas-de-villafafila/laguna.webp" alt="Laguna de Villafáfila con islas de vegetación y cielo azul" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las lagunas</h3><p>Lagunas de agua <strong>salada</strong>, poco profundas, que cambian mucho según lo que haya llovido. La mayor es la Laguna Grande.</p></div></li>

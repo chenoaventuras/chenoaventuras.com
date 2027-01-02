@@ -45,12 +45,7 @@ Te cuento qué ver y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo a 1.100 m</span></div><div><b>🛁</b><span>Baños árabes</span></div><div><b>🐂</b><span>Plaza de toros</span></div><div><b>📜</b><span>Jorge Manrique</span></div><div><b>🌄</b><span>Miradores</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Segura</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el noreste de <strong>Jaén</strong>, en la Sierra de Segura, al norte del Parque Natural de Cazorla.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el pueblo y el castillo. Combínalo con otros pueblos de la sierra.</p></div>
-<div class="guide__tip"><h3>🎟️ Castillo</h3><p>Unos <strong>4 €</strong>, con centro de interpretación. En invierno, de martes a domingo: 10:00–14:00 y 16:00–18:30.</p></div>
-</div>
+<p><strong>🎟️ Castillo:</strong> Unos <strong>4 €</strong>, con centro de interpretación. En invierno, de martes a domingo: 10:00–14:00 y 16:00–18:30.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Segura de la Sierra</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

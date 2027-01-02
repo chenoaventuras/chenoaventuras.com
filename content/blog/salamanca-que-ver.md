@@ -55,13 +55,6 @@ Te cuento qué ver, dónde buscar la rana, las mejores vistas desde las torres, 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🐸</b><span>Rana de la Universidad</span></div><div><b>⛪</b><span>Dos catedrales</span></div><div><b>🐚</b><span>Casa de las Conchas</span></div><div><b>⛪</b><span>La Clerecía</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Salamanca</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A orillas del <strong>Tormes</strong>, a unos 210 km de Madrid y 100 de Ávila y Zamora.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo esencial. <strong>Dos</strong> para entrar en todo y vivir su noche.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es gratis. Universidad unos <strong>10 €</strong>, catedrales unos <strong>10 €</strong>, torres <strong>6 €</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La ciudad del saber</h2></div>
 <p>La <strong>Universidad de Salamanca</strong> se fundó en <strong>1218</strong> y es la más antigua de España en funcionamiento. En sus aulas enseñaron Fray Luis de León, Nebrija (autor de la primera gramática del castellano) y, siglos después, Miguel de Unamuno, que fue su rector. Aquí se debatió el proyecto de Colón y nació la Escuela de Salamanca, que sentó bases del derecho internacional. En 1988 la ciudad vieja fue declarada <strong>Patrimonio de la Humanidad</strong>.</p>
 

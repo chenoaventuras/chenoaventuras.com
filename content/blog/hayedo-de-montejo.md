@@ -68,13 +68,6 @@ Eso sí: no se entra por libre. Te cuento cómo reservar y qué hacer por la zon
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍂</b><span>Hayedo</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>🌳</b><span>Árboles centenarios</span></div><div><b>🏞️</b><span>Río Jarama</span></div><div><b>🏘️</b><span>Montejo de la Sierra</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Hayedo de Montejo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Montejo de la Sierra</strong>, en la Sierra del Rincón, a unos <strong>100 km de Madrid</strong> por la A-1.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Las rutas guiadas duran <strong>entre 1 y 3 horas</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>, pero solo con visita guiada. La mitad de las plazas se sortean por internet y la otra mitad se dan en persona el mismo día.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Paso a paso</span><h2>Cómo reservar en el Hayedo de Montejo</h2></div>
 <ul class="checklist"><li><strong>Por internet:</strong> el formulario se abre los días <strong>1 y 16 de cada mes</strong> en la <a href="https://www.sierradelrincon.org/visitas-hayedo-de-montejo/" target="_blank" rel="noopener">web de la Sierra del Rincón</a>. Da igual ser el primero: se reparten por <strong>sorteo</strong>.</li><li><strong>En persona:</strong> el mismo día, desde las 9:30, en el Centro de Información de Montejo de la Sierra (calle Real, 64).</li><li><strong>Lleva el DNI:</strong> las plazas son nominativas.</li><li><strong>Cierra</strong> los lunes, y también el 24, 25 y 31 de diciembre y el 1 y 6 de enero.</li></ul>
 <p>Los turnos cambian según la época. Para confirmarlos, el teléfono es el 91 869 70 58.</p>

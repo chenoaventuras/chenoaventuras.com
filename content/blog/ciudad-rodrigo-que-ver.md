@@ -65,13 +65,7 @@ Te cuento qué ver y por qué su carnaval es de los más especiales de España �
 
 <div class="guide__legend"><h3>🏆 Pueblo ganador de Ferrero Rocher 2026</h3><p><strong>Ciudad Rodrigo</strong> ha ganado «Juntos Brillamos Más» en la final contra Cazorla, según se anunció el 14 de diciembre. Sus luces se encendieron el <strong>16 de diciembre</strong> en la Plaza Mayor y siguen puestas estas fiestas; la cabalgata de Reyes es el <strong>5 de enero a las 18:30</strong>. <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo fue el concurso</a> y <a href="/blog/ciudad-rodrigo-pueblo-ferrero-rocher-2026.html">sus luces y el programa de Navidad</a>.</p></div>
 
-
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ciudad Rodrigo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el oeste de <strong>Salamanca</strong>, a una hora de la capital por la A-62 y a menos de media hora de Portugal.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para la muralla, la catedral y la Plaza Mayor. Un día si entras en los museos y paseas junto al río Águeda.</p></div>
-<div class="guide__tip"><h3>🎭 Carnaval del Toro 2027</h3><p><strong>Del 5 al 9 de febrero de 2027</strong>, la Plaza Mayor se cierra con talanqueras de madera para los encierros y capeas del <strong>Carnaval del Toro</strong>, de Interés Turístico Nacional. <a href="/blog/carnaval-del-toro-ciudad-rodrigo-2027.html">Fechas y guía del Carnaval del Toro 2027 →</a></p></div>
-</div>
+<p><strong>🎭 Carnaval del Toro 2027:</strong> <strong>Del 5 al 9 de febrero de 2027</strong>, la Plaza Mayor se cierra con talanqueras de madera para los encierros y capeas del <strong>Carnaval del Toro</strong>, de Interés Turístico Nacional. <a href="/blog/carnaval-del-toro-ciudad-rodrigo-2027.html">Fechas y guía del Carnaval del Toro 2027 →</a></p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Una ciudad que resistió dos asedios</h2></div>
 <p>Durante la <strong>Guerra de la Independencia</strong>, Ciudad Rodrigo fue asediada primero por los franceses (1810) y después reconquistada por las tropas de <strong>Wellington</strong> (1812). Los cañones dejaron huella: en la torre de la catedral todavía se ven los <strong>impactos de los proyectiles</strong>.</p><div class="guide__legend"><h3>🧱 Una muralla para pasear</h3><p>La muralla medieval se reforzó en el siglo XVIII con baluartes en forma de estrella. Su <strong>adarve</strong> mide unos 2 km y se puede recorrer casi entero: es la mejor forma de ver la ciudad.</p></div>
@@ -86,7 +80,6 @@ Te cuento qué ver y por qué su carnaval es de los más especiales de España �
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ciudad-rodrigo-que-ver/palacio.webp" alt="Fachada de un palacio en Ciudad Rodrigo" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Los palacios</h3><p>Casas nobles y palacios renacentistas por todo el casco histórico.</p></div></li>
 </ol>
 <div class="guide__howto"><h3>🎟️ Visitar la catedral</h3><p><strong>Entrada:</strong> 8 € (catedral y museo, con audioguía gratis); 7 € para mayores de 65 y pensionistas y 6 € para jóvenes y estudiantes de 12 a 18 años. <strong>Gratis de lunes a jueves de 11:00 a 11:30</strong> (excepto festivos).</p><p><strong>Horario:</strong> de lunes a sábado, de 11 a 14 h y de 17 a 20 h; domingos, de 11 a 14 h y de 17 a 19 h. La venta de entradas cierra media hora antes.</p><p><strong>Visitas guiadas</strong> (mínimo 5 personas): subida a la torre 5,50 €, catedral 10 € y catedral con torre 12 €. Se reservan en el 923 48 14 24.</p></div>
-
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-castilla-y-leon-2027.html">carnavales de Castilla y León</a> en 2027.</p>
 

@@ -80,7 +80,6 @@ El truco está en la marea. Te cuento cuándo ir para verla con agua 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Entre <strong>Naves y San Antolín</strong>, en el concejo de <strong>Llanes</strong> (Asturias).</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita en <strong>30-60 minutos</strong>. Combínala con otras playas de Llanes.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Se llega andando en unos 10 minutos.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La marea</span><h2>A qué hora ir: lo que cambia con la marea</h2></div>

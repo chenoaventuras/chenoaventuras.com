@@ -58,12 +58,7 @@ Te cuento cómo hacerla y qué ver en **Alquézar** antes o después 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Pasarelas</span></div><div><b>🏞️</b><span>Río Vero</span></div><div><b>🥾</b><span>Ruta circular</span></div><div><b>⛪</b><span>Colegiata</span></div><div><b>🧗</b><span>Barranquismo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Alquézar</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Alquézar</strong>, en el Somontano (Huesca), a unos <strong>25 minutos de Barbastro</strong> y 45 de Huesca.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La ruta circular dura <strong>1 h 30-2 horas</strong>. El pueblo, otra hora.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Unos <strong>5-6 €</strong> los adultos. Mejor <strong>comprarla online</strong>: la venta se abre un mes antes. Son 3 km en un solo sentido.</p></div>
-</div>
+<p><strong>🎟️ Precio:</strong> Unos <strong>5-6 €</strong> los adultos. Mejor <strong>comprarla online</strong>: la venta se abre un mes antes. Son 3 km en un solo sentido.</p>
 
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>La cuna del barranquismo</h2></div>
 <p>Alquézar nació alrededor de un <strong>castillo musulmán</strong> del siglo IX, levantado en lo alto de una roca sobre el cañón del Vero. Cuando los cristianos lo conquistaron, construyeron dentro una <strong>colegiata</strong>, y hoy el conjunto castillo-colegiata es la silueta inconfundible del pueblo.</p><div class="guide__legend"><h3>🧗 Barranquismo</h3><p>La Sierra de Guara, que rodea Alquézar, es considerada <strong>la cuna del barranquismo en Europa</strong>. Cada verano llegan aventureros de medio continente para bajar sus cañones, y el pueblo está lleno de empresas de guías.</p></div>
@@ -77,7 +72,6 @@ Te cuento cómo hacerla y qué ver en **Alquézar** antes o después 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/pasarelas-de-alquezar/calle-escaleras.webp" alt="Calle empedrada con escaleras en Alquézar" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El pueblo</h3><p>Calles empedradas, casas de piedra y soportales. Considerado uno de los pueblos más bonitos de España.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/pasarelas-de-alquezar/barranquismo.webp" alt="Barranquismo en la Sierra de Guara" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Barranquismo en Guara</h3><p>Si quieres más aventura, contrata un descenso de barranco con guía. Hay para principiantes.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

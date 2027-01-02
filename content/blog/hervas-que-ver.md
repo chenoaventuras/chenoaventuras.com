@@ -74,13 +74,6 @@ Te cuento qué ver y qué rutas hacer por el Valle del Ambroz 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕍</b><span>Barrio judío</span></div><div><b>🏠</b><span>Casas de castaño</span></div><div><b>🏍️</b><span>Museo de motos</span></div><div><b>🥾</b><span>Entorno</span></div><div><b>🌳</b><span>Castaños</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Hervás</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Valle del Ambroz</strong>, al norte de Cáceres, junto a la A-66 (Ruta de la Plata), casi en el límite con Salamanca.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El barrio judío se ve en un par de horas. Quédate un día o un fin de semana para hacer rutas y visitar los valles vecinos.</p></div>
-<div class="guide__tip"><h3>📅 Cuándo ir</h3><p>En <strong>otoño</strong>, cuando los castaños se ponen dorados, o en primavera. En invierno, con nieve en la sierra, es precioso.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Casas pegadas para no ocupar sitio</h2></div>
 <p>El barrio judío de Hervás creció a partir del siglo XV junto al río Ambroz. Las casas se construyeron con <strong>adobe, piedra y entramado de madera de castaño</strong>, con los pisos de arriba volando sobre la calle para ganar espacio. Por eso hay calles tan estrechas que, en la <strong>Travesía del Moral</strong>, casi tocas las dos paredes con los brazos.</p><div class="guide__legend"><h3>🏍️ Un museo de motos</h3><p>Hervás tiene uno de los museos de motos y coches clásicos más grandes de España, con cientos de vehículos históricos. Un plan curioso si viajas con niños o si te gustan los motores.</p></div><div class="guide__legend"><h3>🎭 Los Conversos</h3><p>Cada verano, el pueblo celebra <strong>Los Conversos</strong>, una fiesta con teatro en la calle, mercado y comidas sefardíes que recuerda la historia de la comunidad judía.</p></div>
 
@@ -98,7 +91,6 @@ Te cuento qué ver y qué rutas hacer por el Valle del Ambroz 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/hervas-que-ver/rio.webp" alt="Río Ambroz a su paso por Hervás" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El río Ambroz</h3><p>El río cruza el pueblo con puentes de piedra y paseos junto al agua. En verano hay piscina natural.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/hervas-que-ver/portada.webp" alt="Tejados de Hervás con la sierra nevada" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Las vistas</h3><p>Sube a la iglesia de Santa María, en lo alto del pueblo, para ver los tejados y la sierra.</p></div></li>
 </ol>
-
 
 <p>🌸 Muy cerca, en el Valle del Jerte: <a href="/blog/cerezo-en-flor-valle-del-jerte-2027.html">el Cerezo en Flor 2027</a>.</p>
 

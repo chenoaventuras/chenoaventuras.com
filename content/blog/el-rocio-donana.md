@@ -61,13 +61,6 @@ Te cuento qué ver en la aldea, cómo visitar el Parque Nacional (que no se pued
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Ermita del Rocío</span></div><div><b>🏜️</b><span>Calles de arena</span></div><div><b>🦆</b><span>Marisma</span></div><div><b>🐎</b><span>Romería</span></div><div><b>🌿</b><span>Doñana</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el término de <strong>Almonte (Huelva)</strong>, a unos 85 km de Sevilla y 15 km de la playa de Matalascañas.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para la aldea y la marisma. <strong>Un día</strong> con la ruta en 4x4 por el Parque Nacional.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La aldea y los senderos son <strong>gratis</strong>. Las rutas guiadas por el interior del parque se pagan.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La aldea</span><h2>Qué ver en El Rocío</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/el-rocio-donana/portada.webp" alt="Ermita del Rocío con su fachada blanca" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La ermita del Rocío</h3><p>El santuario de la <strong>Virgen del Rocío</strong>, la «Blanca Paloma», con su fachada blanca de torres y espadañas. Dentro, la Virgen en su camarín. Es uno de los centros de devoción más importantes de Andalucía.</p></div></li>

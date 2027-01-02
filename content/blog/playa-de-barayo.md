@@ -52,7 +52,6 @@ Te cuento cómo llegar, qué ver y las normas del lugar 👇
 <div class="guide__tip"><h3>🏖️ Cómo es</h3><p>Unos 670 m de longitud y una anchura media de unos 85 m, con arena fina de color oscuro.</p></div>
 <div class="guide__tip"><h3>🛡️ Protección</h3><p>Reserva Natural Parcial, ZEPA y LIC, y parte del Paisaje Protegido de la Costa Occidental.</p></div>
 <div class="guide__tip"><h3>🚗 Acceso</h3><p>Se llega por carretera desde Puerto de Vega y desde Sabugo (Otur). Hay aparcamiento cerca del pueblo y un camino señalizado a la playa.</p></div>
-<div class="guide__tip"><h3>⚠️ Normas</h3><p>El acceso de vehículos al valle está prohibido.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>

@@ -64,13 +64,6 @@ En este post te cuento todo lo que ver en Córdoba además de la Mezquita (que t
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌺</b><span>Patios de San Basilio</span></div><div><b>🏛️</b><span>Palacio de Viana</span></div><div><b>🏘️</b><span>Calleja de las Flores</span></div><div><b>🕍</b><span>Sinagoga</span></div><div><b>🎉</b><span>Festival de los Patios</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>La judería rodea la Mezquita, junto al Guadalquivir. A <strong>menos de 2 horas de Madrid en AVE</strong> y a 45 minutos de Sevilla.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Dos días</strong> para ver Córdoba con calma. En mayo, súmale uno más para los patios.</p></div>
-<div class="guide__tip"><h3>🌸 Cuándo</h3><p><strong>Primera quincena de mayo</strong> para los patios. Evita julio y agosto: Córdoba roza los 45 grados.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Los patios</span><h2>La Fiesta de los Patios</h2></div>
 <p>Mira también el post del <a href="/blog/festival-patios-cordoba-2027.html">Festival de los Patios de Córdoba 2027</a>.</p>
 <p><img src="/assets/img/blog/cordoba-patios-juderia/patio.webp" alt="Patio cordobés con fuente y macetas de flores" loading="lazy" decoding="async" /></p>

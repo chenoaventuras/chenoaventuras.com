@@ -61,12 +61,7 @@ Te cuento qué ver, la leyenda de los templarios, la historia de sus conquistado
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Fortaleza templaria</span></div><div><b>🗼</b><span>Torre Sangrienta</span></div><div><b>⛪</b><span>San Bartolomé</span></div><div><b>⛪</b><span>San Miguel</span></div><div><b>🧭</b><span>Ciudad de las torres</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Jerez de los Caballeros</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>sur de Badajoz</strong>, a unos 40 km de Zafra y 75 de Badajoz.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el casco antiguo; un día si visitas iglesias y museo.</p></div>
-<div class="guide__tip"><h3>🐖 Lo mejor</h3><p>El <strong>jamón ibérico</strong> de las dehesas que lo rodean.</p></div>
-</div>
+<p><strong>🐖 Lo mejor:</strong> El <strong>jamón ibérico</strong> de las dehesas que lo rodean.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>De los templarios a los conquistadores</h2></div>
 <p>En el siglo XIII, el rey <strong>Alfonso IX de León</strong> conquistó la ciudad a los musulmanes con la ayuda de la <strong>Orden del Temple</strong>, que recibió Jerez y su comarca. Los templarios reforzaron la fortaleza y la convirtieron en una de sus principales encomiendas. A principios del siglo XIV, el papa disolvió la orden y sus bienes pasaron a la Corona; según la tradición, los últimos caballeros se negaron a rendirse y resistieron en la torre del homenaje hasta morir. Después, Jerez pasó a la <strong>Orden de Santiago</strong>. En los siglos XV y XVI salieron de aquí hombres que marcaron la historia de América, como <strong>Vasco Núñez de Balboa</strong>, y en los siglos XVII y XVIII, la prosperidad llenó el pueblo de iglesias y torres barrocas. Hoy su casco antiguo es conjunto histórico-artístico.</p>

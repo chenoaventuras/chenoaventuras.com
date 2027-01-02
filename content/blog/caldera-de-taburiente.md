@@ -57,13 +57,6 @@ Te cuento cómo es la ruta clásica (con el truco del taxi), la Cascada de Color
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥾</b><span>Ruta de Los Brecitos</span></div><div><b>🚙</b><span>Taxi</span></div><div><b>🌈</b><span>Cascada de Colores</span></div><div><b>🪨</b><span>Roque Idafe</span></div><div><b>🌄</b><span>La Cumbrecita</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Caldera</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el centro-norte de <strong>La Palma</strong>. El centro de visitantes está en <strong>El Paso</strong>; la ruta clásica termina cerca de <strong>Los Llanos de Aridane</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un día para la ruta de Los Brecitos. <strong>Medio día</strong> para La Cumbrecita o el Roque de los Muchachos.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El parque es <strong>gratis</strong>. Pagas el taxi a Los Brecitos y, en su caso, reservas el aparcamiento de La Cumbrecita.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un cráter que no es un cráter</h2></div>
 <p>Aunque lo parezca, la Caldera no es el cráter de un volcán. Es el resultado de la <strong>erosión</strong> de un enorme edificio volcánico durante cientos de miles de años, ayudada por grandes deslizamientos de ladera. Los arroyos fueron excavando el interior hasta dejar este gran circo abierto al suroeste por un único desagüe: el <strong>Barranco de las Angustias</strong>.</p>
 <p>Para los <strong>benahoaritas</strong>, los antiguos habitantes de La Palma, la Caldera era su último refugio y un lugar sagrado: aquí resistieron a los conquistadores castellanos hasta 1493. El parque fue declarado <strong>Parque Nacional en 1954</strong>.</p>

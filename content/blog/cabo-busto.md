@@ -62,7 +62,6 @@ Te cuento qué ver, cómo llegar y qué sendero pasa cerca 👇
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la localidad de Busto, concejo de Valdés.</p></div>
 <div class="guide__tip"><h3>💡 El faro</h3><p>Altura focal de 86 m, torre de 9 m adosada a la cara norte y alcance de 25 millas náuticas.</p></div>
 <div class="guide__tip"><h3>🥾 Sendero</h3><p>El <strong>PR-AS 4</strong>, circular y fácil, recorre los miradores del cabo.</p></div>
-<div class="guide__tip"><h3>⚠️ Seguridad</h3><p>Los acantilados son altos: no te acerques al borde.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>

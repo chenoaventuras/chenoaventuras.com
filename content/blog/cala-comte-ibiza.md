@@ -56,7 +56,6 @@ Te cuento cómo es, cómo llegar, cuándo ir para evitar el agobio y qué ver al
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>oeste de Ibiza</strong>, a unos 20 minutos de Sant Antoni.</p></div>
 <div class="guide__tip"><h3>🌅 Lo mejor</h3><p>El <strong>atardecer</strong> sobre los islotes.</p></div>
-<div class="guide__tip"><h3>🚗 Ojo</h3><p>En verano el aparcamiento se llena: <strong>llega pronto</strong> o ve en bus o barco.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">El lugar</span><h2>Varias calas en una</h2></div>

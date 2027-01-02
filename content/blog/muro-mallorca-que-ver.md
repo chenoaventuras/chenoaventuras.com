@@ -47,8 +47,6 @@ Te cuento qué ver y cuándo ir 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Muro</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>norte de Mallorca</strong>, junto a la bahía de Alcúdia.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el pueblo y la Albufera; añade la playa en verano.</p></div>
 <div class="guide__tip"><h3>🔥 Mejor fecha</h3><p>El <strong>16 y 17 de enero</strong>, por Sant Antoni.</p></div>
 <div class="guide__tip"><h3>🥟 Para comer</h3><p>La <strong>espinagada</strong> de anguila, típica de Muro.</p></div>
 </div>

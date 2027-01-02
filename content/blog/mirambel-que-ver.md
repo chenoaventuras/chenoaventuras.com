@@ -42,12 +42,7 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Muralla del XIII</span></div><div><b>🪟</b><span>Celosías de yeso</span></div><div><b>🪨</b><span>Calles de piedra</span></div><div><b>🎬</b><span>Tierra y libertad</span></div><div><b>⛰️</b><span>Maestrazgo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Mirambel</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Maestrazgo</strong> de Teruel, a media hora de Morella.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Unas <strong>dos horas</strong> para recorrerlo con calma.</p></div>
-<div class="guide__tip"><h3>🚗 Aparcar</h3><p><strong>Fuera de la muralla</strong>. Dentro se va a pie.</p></div>
-</div>
+<p><strong>🚗 Aparcar:</strong> <strong>Fuera de la muralla</strong>. Dentro se va a pie.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Mirambel</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

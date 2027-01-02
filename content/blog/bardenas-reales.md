@@ -88,11 +88,9 @@ Se pueden recorrer en coche, en bici o a pie, pero tienen sus normas (y un polí
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/bardenas-reales/blanca.webp" alt="Llanura de la Bardena Blanca" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Las llanuras</h3><p>Kilómetros de tierra agrietada donde el horizonte parece no acabar nunca.</p></div></li>
 </ol>
 
-
 <div class="guide__head"><span class="eyebrow">Normas oficiales</span><h2>Lo que dice la normativa del parque</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🚗 Velocidad</h3><p>Máximo <strong>40 km/h</strong> por las pistas, y no se puede circular en grupos de cinco o más vehículos.</p></div>
-<div class="guide__tip"><h3>🕗 Horario del parque</h3><p>Desde las <strong>8:00</strong> hasta <strong>una hora antes del anochecer</strong>.</p></div>
 <div class="guide__tip"><h3>ℹ️ Centro de Información</h3><p>Del 1 de septiembre al 19 de marzo: de <strong>9:00 a 14:00 y de 15:00 a 17:00</strong>. Del 20 de marzo al 31 de agosto, hasta las 18:00 por la tarde. Teléfono 948 830 308. En Semana Santa 2027 (del 25 al 29 de marzo) abre sin interrupción.</p></div>
 <div class="guide__tip"><h3>🚫 Prohibido</h3><p><strong>Acampar o pernoctar</strong> (también en autocaravana), usar <strong>drones</strong> con fines turísticos, hacer fuego, escalar y salirse de los caminos. Los perros, con correa de máximo 3 metros.</p></div>
 <div class="guide__tip"><h3>🌧️ Con lluvia</h3><p>La entrada se desaconseja si ha llovido mucho: las pistas de arcilla se embarran. Hay <strong>cortes puntuales</strong> por el polígono de tiro y por las batidas de caza mayor; míralos en la sección de avisos de bardenasreales.es antes de ir.</p></div>

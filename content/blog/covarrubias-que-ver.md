@@ -35,13 +35,6 @@ La llaman la **cuna de Castilla** porque aquí está enterrado Fernán González
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Torreón de Fernán González</span></div><div><b>⛪</b><span>Colegiata</span></div><div><b>🏘️</b><span>Plazas y soportales</span></div><div><b>📜</b><span>Doña Urraca</span></div><div><b>🕊️</b><span>Cuna de Castilla</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Covarrubias</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>valle del Arlanza (Burgos)</strong>, a unos <strong>40 km al sur de Burgos</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el pueblo; un día entero si sumas Santo Domingo de Silos o Lerma.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. La colegiata y el torreón tienen entrada.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La cuna de Castilla y una princesa de Noruega</h2></div>
 <p>En la colegiata de San Cosme y San Damián descansan el conde <strong>Fernán González</strong>, el que en el siglo X separó Castilla del reino de León, su esposa doña Sancha y su hija doña Urraca. Por eso a Covarrubias la llaman la cuna de Castilla.</p><p>Pero la historia que más engancha es la de <strong>Kristina de Noruega</strong>. En 1257 llegó desde el norte para casarse con el infante don Felipe, hermano de Alfonso X el Sabio, que había sido abad de la colegiata. Murió joven, lejos de su tierra, y su sarcófago está en el claustro. Junto a la colegiata hay una estatua suya.</p><div class="guide__legend"><h3>🔔 La leyenda de doña Urraca</h3><p>Dicen que el conde encerró a su hija <strong>doña Urraca</strong> en el torreón por sus amores con un pastor, y que allí acabó sus días. Por eso a la torre también se la llama Torreón de doña Urraca.</p></div>
 

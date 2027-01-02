@@ -50,12 +50,7 @@ Te cuento por qué las sabinas tienen esas formas, cómo llegar, qué más ver e
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌳</b><span>Sabinas retorcidas</span></div><div><b>🌬️</b><span>Viento</span></div><div><b>🌊</b><span>Vistas al mar</span></div><div><b>⛪</b><span>Ermita</span></div><div><b>📸</b><span>Fotos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de El Sabinar</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>oeste de El Hierro</strong>, en la meseta de La Dehesa, sobre el valle de El Golfo.</p></div>
-<div class="guide__tip"><h3>🚗 Cómo ir</h3><p>En <strong>coche</strong>, con un último tramo de pista de tierra. No hay transporte público.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis.</strong> Es un espacio protegido: no salgas de los senderos.</p></div>
-</div>
+<p><strong>🚗 Cómo ir:</strong> En <strong>coche</strong>, con un último tramo de pista de tierra. No hay transporte público.</p>
 
 <div class="guide__head"><span class="eyebrow">La naturaleza</span><h2>Esculturas hechas por el viento</h2></div>
 <p>La sabina canaria es un árbol de crecimiento muy lento, de madera dura y hojas pequeñas como escamas, capaz de vivir en suelos pobres y secos. En esta parte de la isla, los <strong>vientos alisios</strong> soplan del noreste casi todo el año, y durante siglos han ido doblando los troncos y las ramas hacia el suroeste, hasta dejarlos casi en horizontal. El Hierro tiene los <strong>sabinares más extensos de Canarias</strong>, y este es el mejor conservado: forma parte del Parque Rural de Frontera y tiene protección especial desde los años setenta. Aunque los sabinares ocupan poca superficie, en ellos vive una parte muy importante de la flora de la isla, con muchas especies endémicas. Toda la isla es además <strong>Reserva de la Biosfera</strong> desde el año 2000.</p>

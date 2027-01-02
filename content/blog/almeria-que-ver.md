@@ -61,12 +61,7 @@ Te cuento qué ver, su historia, dónde tapear y cómo combinarla con Cabo de Ga
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Alcazaba</span></div><div><b>⛪</b><span>Catedral-fortaleza</span></div><div><b>🕳️</b><span>Refugios guerra civil</span></div><div><b>🍤</b><span>Tapas</span></div><div><b>🎬</b><span>Plató de cine</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Almería</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sureste de <strong>Andalucía</strong>, junto al Mediterráneo, a unos 165 km de Granada.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para la ciudad. Dos o tres más para Cabo de Gata y Tabernas.</p></div>
-<div class="guide__tip"><h3>☀️ Clima</h3><p>Una de las ciudades más soleadas de Europa: <strong>invierno suave</strong> y verano caluroso.</p></div>
-</div>
+<p><strong>☀️ Clima:</strong> Una de las ciudades más soleadas de Europa: <strong>invierno suave</strong> y verano caluroso.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>De gran puerto andalusí a ciudad olvidada</h2></div>
 <p>Almería nació como puerto y fortaleza. En el siglo X, el califa <strong>Abderramán III</strong> ordenó construir la Alcazaba, y la ciudad se convirtió en uno de los puertos más ricos de al-Ándalus, famosa por sus telas de seda. Tras la conquista cristiana en 1489, vino la decadencia: un fuerte <strong>terremoto en 1522</strong> y los continuos ataques de <strong>piratas berberiscos</strong> la dejaron muy tocada. Volvió a crecer en el siglo XIX gracias a la uva de mesa y a las minas de hierro de la sierra, que se exportaban por su puerto. Durante la <strong>Guerra Civil</strong> fue bombardeada muchas veces, y en el siglo XX el sol y el desierto la convirtieron en un plató de cine.</p>

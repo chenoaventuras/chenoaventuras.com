@@ -63,9 +63,6 @@ Se descubrió excavando una **mina de plomo y zinc**, y hoy la visita empieza su
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de El Soplao</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Entre <strong>Celis y Rábago</strong>, en la sierra de Arnero, a unos 45 minutos de Santander y 20 de San Vicente de la Barquera.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita turística dura <strong>alrededor de una hora</strong>. Suma media hora más para el centro de visitantes y el mirador.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Visita turística: <strong>15 €</strong> adulto, 12,50 € niños de 4 a 16 años y 12 € reducida. Menores de 4, gratis. Visita espeleológica (aventura), <strong>36 €</strong>.</p></div>
 <div class="guide__tip"><h3>🌡️ Temperatura</h3><p>Dentro hay <strong>12-13 ºC</strong> todo el año: lleva una chaqueta aunque fuera haga calor.</p></div>
 <div class="guide__tip"><h3>♿ Accesibilidad</h3><p>La visita turística es accesible para personas con movilidad reducida.</p></div>
 <div class="guide__tip"><h3>🕘 Horario</h3><p>Cierra los <strong>lunes de octubre a junio</strong> y del 14 al 28 de enero por parada técnica. Último pase a las 17:00 en invierno, 18:00 en primavera y otoño, 19:00 en julio y 21:00 en agosto.</p></div>

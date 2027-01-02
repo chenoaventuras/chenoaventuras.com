@@ -53,13 +53,7 @@ Te cuento el horario, cuánto cuesta, cuándo es gratis y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>24 salas</span></div><div><b>🥚</b><span>Torre Galatea</span></div><div><b>🔮</b><span>La cúpula</span></div><div><b>💎</b><span>Dalí·Joyas</span></div><div><b>🆓</b><span>Gratis el 6 de enero</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Teatro-Museo Dalí</h2></div>
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>desde 19 €</strong>, reducida desde 16 €. Con visita guiada, 27 €. Menores de 9 años, gratis.</p></div>
-<div class="guide__tip"><h3>🕙 Horario de invierno</h3><p>Noviembre a mediados de marzo: <strong>martes a domingo, 10:00-17:30</strong>. Último acceso, 45 minutos antes. <strong>Lunes, cerrado</strong> (salvo festivos señalados).</p></div>
-<div class="guide__tip"><h3>☀️ Verano</h3><p>Julio y agosto: <strong>todos los días, 9:00-20:00</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Duración</h3><p><strong>1 h 30 - 2 h</strong>. Visita libre, sin audioguía y sin cafetería dentro.</p></div>
-</div>
+<p><strong>☀️ Verano:</strong> Julio y agosto: <strong>todos los días, 9:00-20:00</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Entradas</span><h2>Precio de las entradas del Museo Dalí de Figueres</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Entrada</th><th>Precio</th></tr></thead><tbody><tr><td>General</td><td>Desde <strong>19 €</strong></td></tr><tr><td>Reducida</td><td>Desde <strong>16 €</strong></td></tr><tr><td>General con visita guiada</td><td>27 €</td></tr><tr><td>Reducida con visita guiada</td><td>24 €</td></tr><tr><td>Menores de 9 años</td><td><strong>Gratis</strong></td></tr><tr><td>Grupos de 25 o más</td><td>14,50 € por internet, 15,50 € en taquilla</td></tr></tbody></table></div>
@@ -81,7 +75,6 @@ Te cuento el horario, cuánto cuesta, cuándo es gratis y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario del Museo Dalí</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>❄️ 1 enero - 14 marzo</h3><p>Martes a domingo, 10:00-17:30.</p></div>
 <div class="guide__tip"><h3>🌸 15 marzo - 31 mayo</h3><p>Martes a domingo, 9:30-18:00.</p></div>
 <div class="guide__tip"><h3>☀️ Junio y septiembre</h3><p>Junio, 10:00-18:00; septiembre, 9:30-18:00. Martes a domingo.</p></div>
 <div class="guide__tip"><h3>🍂 Octubre - diciembre</h3><p>Octubre, 10:00-18:00; noviembre y diciembre, 10:00-17:30. Martes a domingo. Abre también algún lunes festivo.</p></div>

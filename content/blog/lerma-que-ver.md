@@ -50,13 +50,6 @@ Te cuento qué ver, sus curiosidades más llamativas (incluida una boda real con
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio Ducal</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>⛪</b><span>Colegiata de San Pedro</span></div><div><b>🌉</b><span>Arco de la Cárcel</span></div><div><b>🌄</b><span>Mirador de los Arcos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Lerma</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Junto a la <strong>A-1</strong>, a unos <strong>39 km de Burgos</strong> y 2 horas de Madrid, sobre un cerro que domina el río Arlanza.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>medio día</strong> ves lo principal. Si sumas Covarrubias y Santo Domingo de Silos, un día completo.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear por la villa es <strong>gratis</strong>. Hay visitas guiadas y algunos monumentos con entrada.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La villa que se inventó un duque</h2></div>
 <p>A principios del siglo XVII, <strong>Francisco de Sandoval y Rojas</strong>, primer <strong>duque de Lerma</strong> y valido del rey <strong>Felipe III</strong>, decidió convertir su villa en una pequeña corte. Mientras la capital estuvo en <strong>Valladolid</strong> (1601-1606), Lerma fue para la corte lo que El Escorial era para Madrid: el lugar de descanso y fiesta de los reyes.</p><p>En pocos años levantó un <strong>palacio</strong>, una <strong>colegiata</strong>, varios <strong>conventos</strong> y una <strong>plaza</strong> enorme, con el arquitecto real <strong>Francisco de Mora</strong> y el carmelita <strong>fray Alberto de la Madre de Dios</strong>. Por eso Lerma es uno de los conjuntos del siglo XVII mejor conservados de España, y su casco histórico es Conjunto Histórico desde 1965.</p>
 

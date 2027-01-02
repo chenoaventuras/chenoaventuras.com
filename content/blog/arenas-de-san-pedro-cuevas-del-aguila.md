@@ -51,12 +51,7 @@ Te cuento cómo es la visita a la cueva, qué ver en Arenas y cómo organizar el
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦅</b><span>Cuevas del Águila</span></div><div><b>💎</b><span>Formaciones</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🏛️</b><span>Palacio de la Mosquera</span></div><div><b>🌉</b><span>Puente medieval</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>sur de Ávila</strong>, en el valle del Tiétar, a unos 150 km de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong>: la cueva por la mañana y Arenas por la tarde.</p></div>
-<div class="guide__tip"><h3>🌡️ En la cueva</h3><p>Unos <strong>17 grados</strong> todo el año. Lleva una chaqueta fina.</p></div>
-</div>
+<p><strong>🌡️ En la cueva:</strong> Unos <strong>17 grados</strong> todo el año. Lleva una chaqueta fina.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Una Nochebuena bajo tierra</h2></div>
 <p>La tarde del <strong>24 de diciembre de 1963</strong>, cinco chavales de la zona vieron salir vapor de un agujero en un cerro de encinas junto a <strong>Ramacastañas</strong>. Al asomarse descubrieron una enorme cavidad kárstica, formada durante miles de años por el agua al disolver la roca caliza. Al año siguiente se abrió al público, y hoy las <strong>Cuevas del Águila</strong> reciben decenas de miles de visitantes al año, siendo uno de los lugares más visitados de la provincia de Ávila después de su muralla.</p>

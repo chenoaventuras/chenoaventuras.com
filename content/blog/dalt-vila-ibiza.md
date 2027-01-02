@@ -57,13 +57,6 @@ Te cuento cómo recorrerla paso a paso, qué no perderte, su historia fenicia y 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Murallas</span></div><div><b>🚪</b><span>Portal de ses Taules</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🏛️</b><span>Patrimonio de la Humanidad</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Dalt Vila</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En lo alto de un cerro sobre el puerto de <strong>Eivissa</strong>, la capital de Ibiza. A 10 minutos del aeropuerto.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Dos o tres horas</strong> para el recinto. <strong>Medio día</strong> con Puig des Molins y la Marina.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear y recorrer las murallas es <strong>gratis</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>2.500 años sobre la misma colina</h2></div>
 <p>Los <strong>fenicios</strong> fundaron aquí una ciudad en el siglo VII antes de Cristo y la llamaron <em>Ibossim</em>, de donde viene «Ibiza». Después llegaron cartagineses, romanos, árabes (que la llamaron <em>Yabisa</em>) y, en 1235, los catalanes. Cada uno dejó su capa sobre la colina.</p>
 <p>Las murallas que ves hoy son del <strong>siglo XVI</strong>: Felipe II mandó construirlas para defender la ciudad de los ataques de piratas berberiscos y de la flota otomana. Las diseñó el ingeniero italiano <strong>Giovanni Battista Calvi</strong> según las técnicas más modernas de la época, con <strong>siete baluartes</strong> en forma de punta de flecha para que los cañones cubrieran todos los ángulos. Son de las fortificaciones renacentistas mejor conservadas del mundo.</p>

@@ -69,12 +69,7 @@ Te cuento qué tiene de especial, qué ver y cómo exprimir una escapada al «sa
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏜️</b><span>Único desierto de Europa</span></div><div><b>🤠</b><span>Salvaje oeste</span></div><div><b>🎬</b><span>Plató de cine</span></div><div><b>🪨</b><span>Cárcavas</span></div><div><b>🎭</b><span>Espectáculos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del desierto</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el interior de <strong>Almería</strong>, alrededor del pueblo de Tabernas, a unos <strong>30 km de la capital</strong>.</p></div>
-<div class="guide__tip"><h3>☀️ Cuándo ir</h3><p><strong>Otoño, invierno y primavera</strong>. En verano el calor es extremo: si vas, evita las horas centrales y lleva mucha agua.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Recorrer el paraje es <strong>gratis</strong>. Los poblados se pagan: <strong>Fort Bravo</strong>, 22,90 €; <strong>Oasys MiniHollywood</strong>, 30 € (precios de finales de 2026).</p></div>
-</div>
+<p><strong>🎟️ Precio:</strong> Recorrer el paraje es <strong>gratis</strong>. Los poblados se pagan: <strong>Fort Bravo</strong>, 22,90 €; <strong>Oasys MiniHollywood</strong>, 30 € (precios de finales de 2026).</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>¿Es de verdad el único desierto de Europa?</h2></div>
 <p>Así se le conoce. Es una de las zonas <strong>más secas de Europa</strong>: llueve muy poco y la sierra que lo rodea frena las nubes del mar. El resultado es un paisaje de <em>badlands</em>, cárcavas de arcilla y yeso que la poca lluvia que cae ha ido arañando. Está protegido como <strong>Paraje Natural desde 1989</strong>.</p><div class="guide__legend"><h3>🎬 Un plató de cine</h3><p>Desde los años 60 se han rodado aquí <strong>cientos de películas y series</strong>: la trilogía del dólar de Sergio Leone con Clint Eastwood («Por un puñado de dólares», «La muerte tenía un precio» y «El bueno, el feo y el malo»), escenas de «Lawrence de Arabia» o «Indiana Jones y la última cruzada», y también «Juego de Tronos».</p></div>
@@ -93,7 +88,6 @@ Te cuento qué tiene de especial, qué ver y cómo exprimir una escapada al «sa
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/desierto-de-tabernas/rambla.webp" alt="Rambla en el Desierto de Tabernas" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Las ramblas</h3><p>Cauces secos que solo llevan agua tras las tormentas. Son los caminos naturales para recorrer el desierto.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/desierto-de-tabernas/atardecer.webp" alt="Atardecer en el Desierto de Tabernas" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El atardecer</h3><p>Cuando baja el sol, las rocas se vuelven doradas. El mejor momento para hacer fotos.</p></div></li>
 </ol>
-
 
 <p>🚧 <strong>¿Vas en enero o febrero?</strong> Según su calendario oficial, Oasys MiniHollywood cierra del 31 de diciembre de 2026 al 26 de febrero de 2027. Tienes todos los días de apertura en <a href="/blog/oasys-minihollywood.html">nuestra guía del parque</a>.</p>
 

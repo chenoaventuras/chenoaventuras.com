@@ -55,7 +55,6 @@ Te cuento qué ver, cómo llegar con las restricciones del verano y qué rutas h
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>costa noreste de Menorca</strong>, a unos 20 km de Maó.</p></div>
 <div class="guide__tip"><h3>🚌 En verano</h3><p>El acceso en coche a Favàritx suele <strong>restringirse</strong>: mira si hay autobús.</p></div>
-<div class="guide__tip"><h3>🎒 Lleva</h3><p>Agua, calzado cómodo y cortavientos: <strong>no hay servicios</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">El lugar</span><h2>El corazón de la Reserva de la Biosfera</h2></div>

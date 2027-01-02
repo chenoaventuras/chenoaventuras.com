@@ -59,13 +59,6 @@ Te cuento su historia, la pelea entre pueblos por tener el hórreo más largo y 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏚️</b><span>Hórreo de 35 m</span></div><div><b>🪨</b><span>Piedra</span></div><div><b>🌊</b><span>Costa da Morte</span></div><div><b>🕊️</b><span>Palomar</span></div><div><b>🧭</b><span>Más largo de Galicia</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del hórreo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Carnota</strong> (A Coruña), junto a la iglesia de Santa Comba, en plena Costa da Morte.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>media hora</strong> lo ves. Suma el hórreo de Lira, a 5 km.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>: está al aire libre.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>La guerra de los hórreos</h2></div>
 <p>Se terminó en <strong>1768</strong> y servía para guardar el grano que los vecinos pagaban a la Iglesia como diezmo. Por eso es tan grande y está junto a la casa rectoral.</p><div class="guide__legend"><h3>🏆 ¿Cuál es el más largo?</h3><p>Durante años hubo pique entre <strong>Carnota</strong> y <strong>Lira</strong>, el pueblo vecino, por ver cuál era más largo. Cuentan que en Lira lo alargaron para no quedarse atrás. Pero el récord de Galicia lo tiene hoy el hórreo de <strong>Araño</strong> (Rianxo), con unos <strong>37 metros</strong>.</p></div><div class="guide__legend"><h3>🌾 Para qué sirve un hórreo</h3><p>Los hórreos se levantan sobre patas para que no entren la humedad ni los ratones. Las piedras planas de arriba de cada pata, las <em>tornarratos</em>, impiden que los roedores suban.</p></div>
 

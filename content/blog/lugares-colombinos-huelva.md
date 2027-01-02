@@ -50,13 +50,6 @@ Te cuento qué ver en el Muelle de las Carabelas, La Rábida, Palos de la Fronte
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Muelle de las Carabelas</span></div><div><b>⛪</b><span>Monasterio de La Rábida</span></div><div><b>🏘️</b><span>Palos de la Frontera</span></div><div><b>🏛️</b><span>Museo</span></div><div><b>🌍</b><span>Descubrimiento de América</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la ruta</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Junto a la <strong>ría del Tinto</strong>, a 10-20 minutos de Huelva capital.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para La Rábida, el muelle, Palos y Moguer.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Muelle de las Carabelas, unos <strong>3,60 €</strong>. Cierra los lunes.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Cómo empezó todo en Huelva</h2></div>
 <p>Hacia <strong>1485</strong>, Cristóbal Colón llegó al monasterio franciscano de <strong>La Rábida</strong> con su hijo Diego. Llevaba años intentando que algún rey financiara su idea de llegar a Asia navegando hacia el oeste. En La Rábida encontró a frailes como <strong>Juan Pérez</strong>, antiguo confesor de la reina Isabel, que le ayudaron a llegar hasta los Reyes Católicos. En 1492, tras la toma de Granada, los reyes firmaron las <strong>Capitulaciones de Santa Fe</strong>, y una orden real obligó a <strong>Palos</strong> a aportar dos carabelas. Los marinos de la familia <strong>Pinzón</strong>, de Palos, y los <strong>Niño</strong>, de Moguer, se unieron al proyecto y convencieron a los marineros de la zona. El <strong>3 de agosto de 1492</strong>, la Santa María, la Pinta y la Niña zarparon del puerto de Palos. El 12 de octubre llegaron a América.</p>
 

@@ -39,13 +39,6 @@ Así que mejor ir ahora, que además el paisaje es de los más bestias de Españ
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Santuario</span></div><div><b>🌄</b><span>Garita de Herbeira</span></div><div><b>🌊</b><span>Acantilados</span></div><div><b>✝️</b><span>Rituales</span></div><div><b>🏘️</b><span>Aldea</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de San Andrés de Teixido</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la Serra da Capelada, a unos <strong>12 km de Cedeira</strong> y una hora de Ferrol (A Coruña).</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El santuario en <strong>1 hora</strong>. Con los miradores de Herbeira y Cedeira, <strong>medio día</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. El aparcamiento está en la parte alta de la aldea.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>El santo que se quedó sin peregrinos</h2></div>
 <p>Cuenta la leyenda que San Andrés llegó a estas costas en barca y naufragó. Mientras Santiago recibía peregrinos sin parar en Compostela, a él no lo visitaba nadie. Dios le prometió entonces que <strong>todo el mundo pasaría por su santuario</strong>: quien no fuera en vida, iría después de muerto, reencarnado en un animalillo. Por eso, en el camino a Teixido no se pisa ni se mata a ningún bicho: podría ser un alma cumpliendo su visita.</p><div class="guide__legend"><h3>🌿 Los rituales</h3><p>Bebe de la <strong>fuente de los tres caños</strong> y, según la tradición, echa una miga de pan pidiendo un deseo: si flota, se cumple. Compra un <strong>sanandresiño</strong>, figuritas de miga de pan pintadas que dan suerte, y busca la <strong>herba de namorar</strong>, una flor de los acantilados que, metida en el bolsillo de quien te gusta, lo enamora. Y por el camino, deja una piedra en los <strong>milladoiros</strong>: te servirá para la otra vida.</p></div>
 

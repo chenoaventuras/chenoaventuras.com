@@ -63,8 +63,6 @@ Te cuento qué ver, desde qué miradores sacar la mejor foto y cómo combinarlo 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cudillero</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa occidental de <strong>Asturias</strong>, a unos <strong>45 minutos de Oviedo</strong> y a media hora de Avilés.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El pueblo se ve en <strong>2-3 horas</strong>. Sumando la Playa del Silencio y una buena comida, sale un día redondo.</p></div>
 <div class="guide__tip"><h3>🚗 Aparcar</h3><p>El centro es estrechísimo. Deja el coche en los <strong>aparcamientos del puerto</strong> o a la entrada del pueblo y sube andando.</p></div>
 <div class="guide__tip"><h3>🎄 Navidad y puentes</h3><p>Es de los planes favoritos de las Navidades y de los puentes: hay mucha más gente. Llega por la mañana para aparcar y reserva mesa si quieres comer pescado en el puerto.</p></div>
 </div>
@@ -81,7 +79,6 @@ Te cuento qué ver, desde qué miradores sacar la mejor foto y cómo combinarlo 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cudillero-que-ver/puerto.webp" alt="Puerto y faro de Cudillero" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El puerto y el faro</h3><p>Pasea por el espigón hasta la bocana: desde allí ves el faro y el pueblo entero.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cudillero-que-ver/silencio.webp" alt="Playa del Silencio en Asturias" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La Playa del Silencio</h3><p>A unos 20 minutos en coche, una cala de cantos rodados entre acantilados. Una de las playas más bonitas del norte.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

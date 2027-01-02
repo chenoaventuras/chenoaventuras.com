@@ -72,14 +72,7 @@ Están a 1 km uno del otro, así que mejor verlos juntos 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦀</b><span>Cangrejos ciegos</span></div><div><b>🏊</b><span>Piscina de Manrique</span></div><div><b>🕳️</b><span>Cueva de los Verdes</span></div><div><b>💧</b><span>Lago de los Jameos</span></div><div><b>🌋</b><span>Lanzarote volcánico</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de los Jameos y la Cueva de los Verdes</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el norte de Lanzarote, en el municipio de <strong>Haría</strong>, a unos <strong>30 km de Arrecife</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>1 hora cada uno. Con los dos, <strong>media jornada</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Los dos son de pago (Centros Turísticos del Cabildo). Cada centro tiene su entrada: 17 € cada uno (niños de 0 a 6, gratis).</p></div>
-</div>
 <div class="guide__howto"><h3>🎟️ Precios y horarios oficiales</h3><p>Según el CACT: <strong>Jameos del Agua</strong>, desde <strong>17 €</strong>, todos los días de 10:00 a 18:00 (último acceso 17:15), a tu ritmo y sin reservar hora. <strong>Cueva de los Verdes</strong>, <strong>17 €</strong>, todos los días de 9:30 a 16:45, con <strong>visita guiada de unos 50 minutos</strong> y entrada solo online con hora. Niños de 0 a 6 años, gratis en los dos. Los viernes hay <strong>Noches de Jameos</strong>, con cena y concierto junto al lago (desde 88 €).</p></div>
-
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un túnel de lava que acaba bajo el mar</h2></div>
 <p>La lava del volcán de La Corona se enfrió por fuera y siguió corriendo por dentro, como por una tubería. Así se formó el <strong>tubo volcánico de La Corona</strong>, de varios kilómetros, que incluso continúa <strong>bajo el mar</strong>. Donde el techo se hundió se abrieron los «jameos».</p><p>En los años 60, el artista lanzaroteño <strong>César Manrique</strong> convirtió uno de esos jameos en un espacio de arte con lago, jardines, piscina y un auditorio dentro de la roca.</p><div class="guide__legend"><h3>🦀 Los cangrejos ciegos</h3><p>En el lago de los Jameos viven unos <strong>cangrejitos albinos y ciegos</strong> (<em>Munidopsis polymorpha</em>), de apenas 1 cm, que solo existen aquí. Por eso está prohibido tirar monedas al agua: el metal los mata.</p></div>
@@ -94,7 +87,6 @@ Están a 1 km uno del otro, así que mejor verlos juntos 👇
 </ol>
 
 <div class="guide__howto"><h3>El secreto de la Cueva de los Verdes</h3><p>Al final de la visita hay una <strong>sorpresa</strong> que los guías piden no contar. Solo te digo: no hagas spoilers cuando salgas 😉.</p></div>
-
 
 <!--actividades-->
 

@@ -70,12 +70,7 @@ Se recorren andando, gratis, y al atardecer son espectaculares. Te cuento cómo 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a las Dunas</h2></div>
 <div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Mogán</strong></span><b>24 km · 25 min</b></li><li><span>Desde <strong>el aeropuerto</strong></span><b>36 km · 30 min</b></li><li><span>Desde <strong>Las Palmas</strong></span><b>56 km · 45-50 min</b></li></ul><p><strong>En coche</strong> se llega por la <strong>GC-1</strong> hacia el sur. Hay guaguas frecuentes a Playa del Inglés y Maspalomas.</p><p>Puedes entrar desde el mirador de Playa del Inglés o desde el Faro, y cruzarlas andando por la orilla (alrededor de una hora).</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Dunas+de+Maspalomas" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar a las Dunas de Maspalomas</a></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de las Dunas</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de Gran Canaria, entre <strong>Playa del Inglés</strong> y el <strong>Faro de Maspalomas</strong>.</p></div>
-<div class="guide__tip"><h3>💶 Precio</h3><p><strong>Gratis</strong>. Hay un mirador junto a Playa del Inglés con vistas a todo el campo de dunas.</p></div>
-<div class="guide__tip"><h3>☀️ Ojo</h3><p>La arena quema y no hay sombra: lleva <strong>agua, gorra y calzado</strong>, y evita las horas centrales en verano.</p></div>
-</div>
+<p><strong>☀️ Ojo:</strong> La arena quema y no hay sombra: lleva <strong>agua, gorra y calzado</strong>, y evita las horas centrales en verano.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Unas dunas que caminan</h2></div>
 <p>El viento empuja las dunas de Maspalomas varios metros cada año, así que el paisaje <strong>nunca es igual</strong>. Por eso hay normas: está prohibido salir de los senderos marcados, hacer corralitos de piedras o llevarse arena, para no alterar su equilibrio.</p><div class="guide__legend"><h3>🦆 La Charca</h3><p>Al final de las dunas, junto al faro, hay una laguna de agua salobre donde paran aves migratorias como garzas y limícolas. Un oasis en mitad de la arena.</p></div>
@@ -92,7 +87,6 @@ Se recorren andando, gratis, y al atardecer son espectaculares. Te cuento cómo 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/dunas-de-maspalomas/charca.webp" alt="Charca de Maspalomas con las dunas al fondo" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Charca</h3><p>La laguna junto al faro, con aves y palmeras. Hay un paseo alrededor.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/dunas-de-maspalomas/faro.webp" alt="Faro de Maspalomas" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El Faro de Maspalomas</h3><p>Del siglo XIX y unos 56 metros de alto. Su paseo marítimo es perfecto para terminar el día.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

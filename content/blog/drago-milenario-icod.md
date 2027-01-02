@@ -71,13 +71,6 @@ Te cuento su edad real (no es tan «milenario» como dice el nombre), sus leyend
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌳</b><span>Drago milenario</span></div><div><b>🩸</b><span>Sangre de drago</span></div><div><b>🌴</b><span>Parque del Drago</span></div><div><b>🏘️</b><span>Icod de los Vinos</span></div><div><b>📸</b><span>Fotos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Drago</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Icod de los Vinos</strong>, al norte de Tenerife, a unos 50 minutos de Santa Cruz.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita al <strong>Parque del Drago</strong> lleva entre 30 y 45 minutos.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Se ve <strong>gratis</strong> desde la plaza de la iglesia. Entrar al parque, al pie del árbol, cuesta <strong>5 €</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>¿Cuántos años tiene de verdad?</h2></div>
 <p>Su nombre dice «milenario», pero los dragos no tienen anillos como otros árboles y es muy difícil calcular su edad. Los estudios más serios hablan de <strong>varios siglos</strong>, quizá entre 500 y 800 años. Aun así, es el más viejo que se conoce de su especie.</p><p>Fue declarado <strong>Monumento Nacional en 1917</strong>. Su tronco está hueco por dentro: tiene una cavidad de unos 6 metros de alto, con una puerta, y en los años 80 le instalaron un <strong>ventilador</strong> para que no se pudriera.</p><div class="guide__legend"><h3>🩸 La sangre de drago</h3><p>Si se hace un corte en el tronco, sale una resina roja: la <strong>sangre de drago</strong>. Los guanches, antiguos habitantes de Canarias, ya veneraban el árbol, y la resina se usó durante siglos como medicina y tinte.</p></div>
 
@@ -87,7 +80,6 @@ Te cuento su edad real (no es tan «milenario» como dice el nombre), sus leyend
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/drago-milenario-icod/tronco.webp" alt="Drago Milenario junto a una palmera" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Parque del Drago</h3><p>Un jardín de plantas canarias alrededor del árbol, con un sendero y una cueva.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/drago-milenario-icod/icod.webp" alt="Drago visto desde Icod de los Vinos" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Desde la plaza</h3><p>La foto gratis: desde la plaza de la iglesia de San Marcos se ve entero.</p></div></li>
 </ol>
-
 
 <div class="guide__head"><span class="eyebrow">Horario y entradas</span><h2>Parque del Drago: horario y precios</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Temporada</th><th>Horario</th></tr></thead><tbody><tr><td>Abril a octubre</td><td>Todos los días, 9:00 – 20:00</td></tr><tr><td>Noviembre a marzo</td><td>Todos los días, 9:00 – 18:00</td></tr></tbody></table></div>

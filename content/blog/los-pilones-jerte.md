@@ -67,12 +67,7 @@ Se llega con una ruta corta y fácil, y en verano es una de las mejores piscinas
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Pozas naturales</span></div><div><b>🍒</b><span>Valle de los cerezos</span></div><div><b>🪨</b><span>Granito pulido</span></div><div><b>🥾</b><span>Ruta corta</span></div><div><b>🌊</b><span>Garganta de los Infiernos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>La ruta en datos</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🥾 Distancia</h3><p>Unos <strong>6 km ida y vuelta</strong> desde el Centro de Interpretación, en torno a <strong>2 horas</strong> sin contar el rato en las pozas.</p></div>
-<div class="guide__tip"><h3>📈 Dificultad</h3><p><strong>Fácil</strong>, por un camino señalizado entre robles y castaños. La parte final tiene algo de piedra.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. El aparcamiento está junto al Centro de Interpretación de la Reserva.</p></div>
-</div>
+<p><strong>📈 Dificultad:</strong> <strong>Fácil</strong>, por un camino señalizado entre robles y castaños. La parte final tiene algo de piedra.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Marmitas de gigante</h2></div>
 <p>Las pozas de Los Pilones son <strong>marmitas de gigante</strong>: agujeros que el agua excava en la roca al hacer girar piedras y arena en remolinos durante miles de años. El resultado son pilas de granito liso y redondeado, de ahí el nombre.</p><div class="guide__legend"><h3>🌸 El valle de los cerezos</h3><p>Entre finales de marzo y principios de abril, más de un millón de <strong>cerezos</strong> florecen en el Valle del Jerte y las laderas se vuelven blancas. Es la época más famosa para visitar el valle, aunque el agua de Los Pilones todavía está helada.</p></div>
@@ -84,7 +79,6 @@ Se llega con una ruta corta y fácil, y en verano es una de las mejores piscinas
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/los-pilones-jerte/garganta.webp" alt="Garganta de los Infiernos en el Valle del Jerte" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Garganta de los Infiernos</h3><p>La reserva natural tiene más rutas: si te sabe a poco, hay senderos más largos hacia la cabecera.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/los-pilones-jerte/cerezos.webp" alt="Cerezos en flor en el Valle del Jerte" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Los cerezos en flor</h3><p>En primavera, el valle entero se cubre de blanco. En junio y julio, de cerezas.</p></div></li>
 </ol>
-
 
 <p>🌸 En primavera el valle se llena de flores: <a href="/blog/cerezo-en-flor-valle-del-jerte-2027.html">cuándo ver el Cerezo en Flor del Valle del Jerte</a>. Y en enero, en Piornal, sale <a href="/blog/jarramplas-piornal-2027.html">el Jarramplas</a>.</p>
 

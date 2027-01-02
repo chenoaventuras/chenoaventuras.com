@@ -44,12 +44,7 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Más de 100 m</span></div><div><b>🪨</b><span>Cañón de roca</span></div><div><b>👀</b><span>Mirador gratis</span></div><div><b>🚶</b><span>Paseo corto</span></div><div><b>🍂</b><span>Mejor con lluvia</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Gujuli</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Urkabustaiz</strong> (Álava), junto al pueblo de Goiuri, a unos 30 minutos de Vitoria.</p></div>
-<div class="guide__tip"><h3>🚶 Paseo</h3><p>Menos de un kilómetro, <strong>llano</strong>, desde el aparcamiento al mirador.</p></div>
-<div class="guide__tip"><h3>🆓 Precio</h3><p><strong>Gratis</strong> y sin horario. En verano casi no tiene agua.</p></div>
-</div>
+<p><strong>🚶 Paseo:</strong> Menos de un kilómetro, <strong>llano</strong>, desde el aparcamiento al mirador.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en la cascada de Gujuli</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

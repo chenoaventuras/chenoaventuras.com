@@ -53,13 +53,6 @@ Te cuento qué pueblos ver, en qué orden, la ruta a la cascada de **Despeñalag
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⬛</b><span>Pizarra</span></div><div><b>🏘️</b><span>Tamajón</span></div><div><b>🏘️</b><span>Majaelrayo</span></div><div><b>🏘️</b><span>Campillo de Ranas</span></div><div><b>🏔️</b><span>Sierra</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de los pueblos negros</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde están</h3><p>En la <strong>Sierra Norte de Guadalajara</strong>, a los pies del pico Ocejón. Tamajón está a unos <strong>130 km de Madrid</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para los pueblos principales y la cascada. <strong>Dos</strong> si sumas el hayedo o el Ocejón.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Solo pagas, si quieres, algún pequeño museo etnográfico.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>¿Por qué son negros?</h2></div>
 <p>En esta sierra apenas hay otra piedra que la <strong>pizarra</strong>, y durante siglos la gente construyó con lo que tenía a mano: muros de lajas de pizarra sin argamasa, tejados de grandes losas planas y suelos del mismo material. El resultado son pueblos de color gris oscuro, casi negro, que se funden con el monte.</p>
 <p>Eran aldeas de <strong>pastores y pequeños agricultores</strong>, muy aisladas, y a mediados del siglo XX casi todas se vaciaron. Algunas quedaron abandonadas, pero muchas se han recuperado poco a poco gracias a casas rurales, segundas residencias y a que se protegió su arquitectura. Hoy son uno de los conjuntos rurales mejor conservados del centro de España.</p>

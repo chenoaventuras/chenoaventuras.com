@@ -53,13 +53,6 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔔</b><span>Campanarios blancos</span></div><div><b>⛪</b><span>Ermita</span></div><div><b>🏞️</b><span>Vistas a la sierra</span></div><div><b>🪨</b><span>Rocas y cuevas</span></div><div><b>📚</b><span>Arias Montano</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Peña</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Encima de <strong>Alájar</strong>, a unos 15 minutos en coche de Aracena.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Una hora para los miradores y la ermita. Más si bajas andando al pueblo.</p></div>
-<div class="guide__tip"><h3>🆓 Precio</h3><p>Subir a la peña es <strong>gratis</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en la Peña de Arias Montano</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/pena-de-arias-montano-alajar/campanario.webp" alt="Campanario blanco con tres campanas y templetes en la Peña de Arias Montano" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Los campanarios</h3><p>Una espadaña <strong>blanca con campanas</strong> y pequeños templetes, al borde del mirador. La foto clásica de la peña.</p></div></li>

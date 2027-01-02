@@ -65,13 +65,6 @@ El bosque original murió, pero hay uno nuevo. Te cuento cómo visitarlo 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎨</b><span>Árboles pintados</span></div><div><b>👁️</b><span>Ojos del bosque</span></div><div><b>🌈</b><span>Rayas de colores</span></div><div><b>🗿</b><span>Figuras de Ibarrola</span></div><div><b>🕳️</b><span>Cueva de Santimamiñe</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Bosque de Oma</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Kortezubi (Bizkaia)</strong>, en la Reserva de la Biosfera de Urdaibai, a unos <strong>5 km de Gernika</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita son <strong>1-2 horas</strong>, con un paseo desde el aparcamiento.</p></div>
-<div class="guide__tip"><h3>🎟️ Reserva</h3><p>Se entra con <strong>reserva previa</strong> en la web de la Diputación de Bizkaia.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El bosque que murió y volvió a nacer</h2></div>
 <p>Agustín Ibarrola empezó a pintar los pinos del valle de Oma en los años 80. Su idea: mezclar arte y naturaleza, y que las figuras <strong>cambien según desde dónde mires</strong>. Hay puntos marcados en el suelo para encontrar la perspectiva exacta.</p><p>Pero los pinos se enfermaron, envejecieron y empezaron a caerse: en <strong>2020</strong> se cerró. La Diputación de Bizkaia trasladó y recreó la obra en una parcela cercana del mismo valle, y el <strong>nuevo Bosque de Oma reabrió en octubre de 2023</strong>.</p><div class="guide__legend"><h3>👀 El truco de la perspectiva</h3><p>Muchas pinturas están repartidas entre varios árboles. Solo desde un punto concreto las piezas encajan y aparece la figura completa: un ojo, un arcoíris, una persona... Busca las marcas en el suelo.</p></div>
 
@@ -81,7 +74,6 @@ El bosque original murió, pero hay uno nuevo. Te cuento cómo visitarlo 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/bosque-de-oma/circulo.webp" alt="Círculo blanco pintado en varios troncos del Bosque de Oma, que se completa desde un punto" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Las figuras</h3><p>Colócate en el punto marcado y verás cómo se forman.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/bosque-de-oma/santimamine.webp" alt="Cueva de Santimamiñe en Kortezubi" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Cueva de Santimamiñe</h3><p>Al lado del bosque: arte rupestre de hace más de 13.000 años (se visita con reserva).</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

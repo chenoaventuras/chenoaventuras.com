@@ -70,13 +70,6 @@ El **Barranco del Infierno** es una de las rutas más famosas de la isla, con pl
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Cascada</span></div><div><b>🥾</b><span>Ruta de 6,5 km</span></div><div><b>🎟️</b><span>Reserva obligatoria</span></div><div><b>🌿</b><span>Flora canaria</span></div><div><b>⛰️</b><span>Barranco</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de el Barranco del Infierno</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Adeje</strong>, en el sur de Tenerife. La ruta sale del casco antiguo del pueblo.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Unos <strong>6,5 km ida y vuelta</strong>, en unas <strong>3 horas</strong>. Dificultad baja-media.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Unos 15 €</strong> adultos (mitad de precio para niños), con casco y seguro. <strong>Reserva obligatoria</strong> en la web oficial.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>¿Por qué «del Infierno»?</h2></div>
 <p>No está claro de dónde viene el nombre. Hay quien lo atribuye al calor que hace en el barranco a mediodía, hay quien habla de las <strong>nieblas y los ruidos</strong> que salían de su fondo, y hay quien lo relaciona con los antiguos habitantes de la isla. Lo que sí es real es que en sus paredes hay <strong>cuevas funerarias guanches</strong>: los aborígenes de Tenerife enterraban aquí a sus muertos.</p><div class="guide__legend"><h3>💧 Un oasis en el sur</h3><p>Por el fondo corre uno de los <strong>pocos cursos de agua permanentes</strong> de Tenerife. Gracias a él, al final del barranco hay sauces, helechos y un microclima húmedo que contrasta con los cardones y tabaibas del principio. Es una <strong>Reserva Natural Especial</strong>, y por eso las visitas están tan controladas.</p></div>
 
@@ -93,7 +86,6 @@ El **Barranco del Infierno** es una de las rutas más famosas de la isla, con pl
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/barranco-del-infierno-tenerife/cascada-poza.webp" alt="Cascada del Barranco del Infierno con su poza" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La cascada</h3><p>El premio final: un salto de agua que cae entre las paredes del fondo. El caudal depende de las lluvias del año.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/barranco-del-infierno-tenerife/adeje.webp" style="object-position:50% 0%" alt="Casco antiguo de Adeje" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El casco de Adeje</h3><p>Al acabar, pasea por la calle Grande, la iglesia de Santa Úrsula y la Casa Fuerte. Hay sitios para comer bien.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

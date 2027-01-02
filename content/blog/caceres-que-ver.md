@@ -64,13 +64,6 @@ Tan bien conservada está que Juego de Tronos la eligió para rodar escenas de D
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Ciudad Monumental</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🗼</b><span>Torre de Bujaco</span></div><div><b>🐉</b><span>Juego de Tronos</span></div><div><b>💧</b><span>Aljibe</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cáceres</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el centro de Extremadura, a unas <strong>3 horas de Madrid</strong> por la A-5 y a 45 minutos de Mérida.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La Ciudad Monumental se ve en <strong>medio día</strong>, pero merece la pena dormir: de noche, iluminada, es otra ciudad.</p></div>
-<div class="guide__tip"><h3>💶 Precio</h3><p>Pasear es <strong>gratis</strong>. Subir a la Torre de Bujaco o al campanario de la concatedral tiene entrada (consulta precios antes de ir).</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Una ciudad de torres cortadas</h2></div>
 <p>Fíjate en las torres de los palacios: muchas están <strong>desmochadas</strong>, cortadas por arriba. En el siglo XV, los Reyes Católicos mandaron rebajarlas para acabar con las peleas entre las familias nobles, que las usaban como pequeñas fortalezas. Solo se libraron unas pocas, como la de la Casa de las Cigüeñas.</p><div class="guide__legend"><h3>🐉 Juego de Tronos</h3><p>En 2016 se rodaron en Cáceres escenas de la séptima temporada: la ciudad hizo de <strong>Desembarco del Rey</strong> y de Antigua. Las escaleras de la Plaza de San Jorge y el Arco de la Estrella salen en la serie.</p></div><div class="guide__legend"><h3>💧 El aljibe escondido</h3><p>Bajo el <strong>Museo de Cáceres</strong>, en la Casa de las Veletas, se conserva un aljibe almohade con arcos de herradura sobre el agua. Es de lo más bonito de la ciudad y mucha gente no lo conoce.</p></div>
 
@@ -83,7 +76,6 @@ Tan bien conservada está que Juego de Tronos la eligió para rodar escenas de D
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/caceres-que-ver/murallas.webp" alt="Murallas y Ciudad Monumental de Cáceres" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Las murallas</h3><p>Rodean la ciudad antigua con más de 30 torres. Recórrelas por fuera al atardecer, cuando la piedra se pone dorada.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/caceres-que-ver/tejados.webp" alt="Tejados y torres de la Ciudad Monumental de Cáceres" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Los tejados y las torres</h3><p>Desde lo alto se entiende la ciudad: un mar de tejas rojas salpicado de torres medievales y nidos de cigüeña.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

@@ -49,13 +49,7 @@ Te cuento su historia, qué ver, cómo llegar y qué más hacer en la zona 👇
 
 <div class="etiles"><div><b>🧂</b><span>Salinas artesanales</span></div><div><b>🗼</b><span>Dos faros</span></div><div><b>🌋</b><span>Lava negra</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🐟</b><span>Reserva marina</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de las salinas y los faros</h2></div>
-
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>punta sur de La Palma</strong>, al final de la carretera de Fuencaliente al faro.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>1-2 horas</strong>; media tarde si comes y esperas al atardecer.</p></div>
-<div class="guide__tip"><h3>📸 Mejor luz</h3><p><strong>Mañana o atardecer</strong>: el rosa de los estanques y los faros destacan más.</p></div>
-</div>
+<p><strong>📸 Mejor luz:</strong> <strong>Mañana o atardecer</strong>: el rosa de los estanques y los faros destacan más.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>De Lanzarote al sur de La Palma</h2></div>
 

@@ -59,13 +59,6 @@ Te cuento qué ver, cuándo ir para tener las mejores fotos (la marea importa, y
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏚️</b><span>Más de 30 hórreos</span></div><div><b>🌊</b><span>Junto al mar</span></div><div><b>✝️</b><span>Cruceiros</span></div><div><b>🏘️</b><span>Rúa do Mar</span></div><div><b>🦪</b><span>Marisco</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Combarro</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la orilla norte de la <strong>ría de Pontevedra</strong>, en el concello de Poio, a unos <strong>6 km de Pontevedra</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Dos horas</strong> para el pueblo. <strong>Medio día</strong> con la ruta costera, una comida y el monasterio de Poio.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Es un pueblo abierto, sin entradas.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un pueblo de marineros y labradores</h2></div>
 <p>Combarro fue durante siglos un pueblo de gente que vivía a la vez del <strong>mar y de la tierra</strong>: los hombres salían a pescar y las familias cultivaban maíz en los campos de alrededor. El grano se guardaba en hórreos, y como el poco terreno llano estaba junto a la costa, los hórreos acabaron construyéndose literalmente sobre las rocas de la orilla. Así, en pocos metros tienes los tres símbolos de la Galicia tradicional: <strong>hórreos, cruceiros y casas marineras</strong>.</p>
 <p>En <strong>1972</strong> el casco antiguo fue declarado <strong>Conjunto Histórico-Artístico</strong>, lo que lo ha protegido de construcciones que estropearan la estampa.</p>

@@ -47,8 +47,6 @@ Te cuento qué ver y qué hacer 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Los Molinos</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Sierra de Guadarrama</strong>, junto al río Guadarrama, cerca del límite con Segovia.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el pueblo; un día con una ruta por la sierra.</p></div>
 <div class="guide__tip"><h3>🚆 En tren</h3><p>Estación de <strong>Los Molinos-Guadarrama</strong>: fue el tren, en el siglo XIX, lo que lo convirtió en pueblo de veraneo.</p></div>
 <div class="guide__tip"><h3>✨ De noche</h3><p><a href="https://www.civitatis.com/es/los-molinos/observacion-estrellas-collado-mediano/?aid=110968" target="_blank" rel="noopener sponsored">Observación de estrellas</a> en la sierra, muy cerca.</p></div>
 </div>

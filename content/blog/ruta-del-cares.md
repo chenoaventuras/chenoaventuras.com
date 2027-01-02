@@ -68,13 +68,6 @@ Te cuento cómo hacerla sin morir en el intento (y cómo volver, que es la gran 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥾</b><span>12 km</span></div><div><b>🪨</b><span>Camino en la roca</span></div><div><b>🚇</b><span>Túneles</span></div><div><b>🌉</b><span>Puentes</span></div><div><b>🏞️</b><span>Garganta divina</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Ruta del Cares</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En los <strong>Picos de Europa</strong>, entre <strong>Poncebos</strong> (Asturias) y <strong>Caín</strong> (León).</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Unos <strong>12 km por sentido</strong>: 3-4 horas solo ida, 6-8 horas ida y vuelta.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Solo pagas el aparcamiento o el transporte de vuelta si haces solo ida.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Estado actual</span><h2>¿Está abierta la Ruta del Cares?</h2></div>
 <p><strong>Sí, entera y en los dos sentidos.</strong> A mediados de octubre de 2026 se hundió un trozo del camino junto al <strong>puente de los Rebecos</strong>, en el lado leonés, y la ruta se cortó. Se arregló con una <strong>pasarela metálica de nueve metros</strong> y reabrió el <strong>30 de octubre</strong>.</p>
 <ul class="checklist">
@@ -97,7 +90,6 @@ Te cuento cómo hacerla sin morir en el intento (y cómo volver, que es la gran 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ruta-del-cares/cain.webp" alt="Caín de Valdeón" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Caín</h3><p>Un pueblecito en el lado leonés, al final de la garganta. Ideal para comer antes de volver.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ruta-del-cares/bulnes.webp" alt="Funicular de Bulnes en Poncebos" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Bulnes</h3><p>Desde Poncebos sale el funicular a Bulnes, pueblo sin carretera con vistas al Naranjo de Bulnes.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

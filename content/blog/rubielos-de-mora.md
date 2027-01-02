@@ -44,12 +44,7 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Portales medievales</span></div><div><b>🏛️</b><span>Ayuntamiento y lonja</span></div><div><b>🖼️</b><span>Retablo gótico</span></div><div><b>🎨</b><span>Arte contemporáneo</span></div><div><b>⛷️</b><span>Nieve cerca</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Rubielos</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la comarca de <strong>Gúdar-Javalambre</strong>, a unos 50 minutos de Teruel.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día. Un fin de semana si lo combinas con la sierra y la nieve.</p></div>
-<div class="guide__tip"><h3>❄️ Invierno</h3><p>Hace frío de verdad: a más de 900 metros, lleva abrigo y mira la carretera si ha nevado.</p></div>
-</div>
+<p><strong>❄️ Invierno:</strong> Hace frío de verdad: a más de 900 metros, lleva abrigo y mira la carretera si ha nevado.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Rubielos de Mora</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

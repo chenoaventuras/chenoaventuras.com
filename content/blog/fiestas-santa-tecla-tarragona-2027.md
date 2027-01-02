@@ -80,8 +80,6 @@ En <strong>2027</strong> el 23 de septiembre cae en <strong>jueves</strong>. Te 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva alojamiento con tiempo</b>: la semana del 23 se llena.</li><li><b>Llega pronto a los castells</b> para ver bien la escalinata de la Catedral.</li><li><b>Combínalo con Tarragona romana</b>: <a href="/blog/tarragona-que-ver.html">qué ver en Tarragona</a>.</li><li><b>Mira el programa</b> en santatecla.tarragona.cat cuando se publique.</li></ul></div>
 
-<p>Si te gustan las fiestas catalanas, mira también <a href="/blog/la-merce-barcelona-2027.html">La Mercè de Barcelona 2027</a>.</p>
-
 <p>📅 Más fiestas de 2027: <a href="/blog/la-merce-barcelona-2027.html">La Mercè</a> · <a href="/blog/sant-joan-ciutadella-2027.html">Sant Joan de Ciutadella</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <!--actividades-->

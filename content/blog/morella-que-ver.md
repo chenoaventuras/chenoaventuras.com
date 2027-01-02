@@ -55,13 +55,6 @@ Te cuento qué ver, cómo subir al castillo, la escalera imposible de su basíli
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>⛪</b><span>Basílica de Santa María</span></div><div><b>🏛️</b><span>Acueducto</span></div><div><b>🏘️</b><span>Calles</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Morella</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la comarca de <strong>Els Ports</strong> (Castellón), a unos 100 km de Castellón de la Plana y cerca del límite con Teruel.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para el pueblo y el castillo. <strong>Dos</strong> si quieres pinturas rupestres o rutas por Els Ports.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. Castillo, basílica y museos tienen entradas baratas.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Una fortaleza codiciada</h2></div>
 <p>La roca de Morella ha estado habitada desde la Prehistoria: en los alrededores hay <strong>pinturas rupestres</strong> de arte levantino, Patrimonio de la Humanidad. Íberos, romanos y musulmanes fortificaron la cima, y en 1232 la conquistó Blasco de Alagón para el rey Jaime I de Aragón. Su posición, en la frontera entre Aragón, Cataluña y Valencia, la convirtió en una plaza fuerte disputada hasta las guerras carlistas del siglo XIX, cuando el general Cabrera la hizo su cuartel.</p>
 

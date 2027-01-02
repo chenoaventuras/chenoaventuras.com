@@ -67,12 +67,7 @@ Te cuento su historia y desde dónde verla 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Campanario</span></div><div><b>💧</b><span>Pantano</span></div><div><b>🛶</b><span>Kayak</span></div><div><b>🌄</b><span>Mirador de Tavertet</span></div><div><b>🌵</b><span>Sequía</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Sant Romà</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>pantano de Sau</strong>, en Vilanova de Sau (Osona), a 1 hora y cuarto de Barcelona.</p></div>
-<div class="guide__tip"><h3>💧 Nivel del agua</h3><p>Con el pantano lleno solo asoma la punta del campanario. En sequía, se ve la iglesia entera.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. No entres en el edificio: es inestable.</p></div>
-</div>
+<p><strong>💧 Nivel del agua:</strong> Con el pantano lleno solo asoma la punta del campanario. En sequía, se ve la iglesia entera.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El pueblo bajo el pantano</h2></div>
 <p>La iglesia es <strong>románica, del siglo XI</strong>, y el pueblo de Sau aparece en documentos desde el año 917. Cuando en los años 60 se terminó el <strong>embalse de Sau</strong>, las aguas cubrieron las masías, un puente románico y la iglesia.</p><div class="guide__legend"><h3>🏜️ La sequía de 2024</h3><p>En la gran sequía de 2023-2024 el pantano bajó por debajo del <strong>5%</strong> y se pudo ver la iglesia entera, rodeada de barro seco. Las imágenes dieron la vuelta al mundo.</p></div><div class="guide__legend"><h3>🛶 En kayak</h3><p>Con agua, la mejor forma de acercarse es en <strong>kayak o barca</strong>: en la zona hay alquiler y rutas guiadas.</p></div>

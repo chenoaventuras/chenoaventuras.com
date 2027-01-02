@@ -73,13 +73,6 @@ La **Cueva de Hércules** se puede visitar, y es la puerta de entrada a un Toled
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Cueva de Hércules</span></div><div><b>👑</b><span>Rey Rodrigo</span></div><div><b>🛁</b><span>Baños de la Cava</span></div><div><b>✝️</b><span>Cristo de la Vega</span></div><div><b>🌉</b><span>Puente de San Martín</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de el Toledo de las leyendas</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>casco histórico de Toledo</strong>, en el callejón de San Ginés, a unos 100 metros de la Catedral.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La cueva se ve en <strong>15-20 minutos</strong>. La ruta de leyendas, en <strong>medio día</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La entrada a la Cueva de Hércules es <strong>gratis</strong>, con aforo reducido. El horario es irregular: confírmalo antes.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>El rey que abrió la cueva</h2></div>
 <p>La leyenda cuenta que Hércules construyó en Toledo un palacio encantado y lo cerró con un candado. Cada rey que llegaba debía añadir uno más. A principios del siglo VIII, el rey <strong>don Rodrigo</strong>, convencido de que dentro había un tesoro, mandó abrirlo. Solo encontró una tela pintada con jinetes árabes y una inscripción: quien abriera la cueva perdería su reino. Poco después, en el año 711, llegaron los musulmanes.</p><div class="guide__legend"><h3>🛁 La Cava</h3><p>Otra leyenda culpa también a don Rodrigo: dicen que vio bañarse en el Tajo a <strong>Florinda, la Cava</strong>, hija del conde don Julián, y la deshonró. Su padre, para vengarse, abrió las puertas de la península a los musulmanes. Junto al río aún se conocen como <strong>los Baños de la Cava</strong>.</p></div>
 
@@ -91,7 +84,6 @@ La **Cueva de Hércules** se puede visitar, y es la puerta de entrada a un Toled
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-de-hercules-toledo/san-martin.webp" alt="Puente de San Martín en Toledo" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El Puente de San Martín</h3><p>Su propia leyenda: la mujer del arquitecto prendió fuego al andamio para salvar el honor de su marido.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-de-hercules-toledo/calles.webp" alt="Calles de Toledo de noche" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Toledo de noche</h3><p>Callejuelas estrechas, cobertizos y faroles. Las rutas nocturnas de leyendas son un clásico.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

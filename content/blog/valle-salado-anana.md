@@ -51,13 +51,6 @@ Te cuento cómo se formó, qué se ve en la visita, cuánto cuesta, cómo meter 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧂</b><span>Salinas de interior</span></div><div><b>🌍</b><span>Patrimonio Agrícola Mundial</span></div><div><b>💧</b><span>Manantiales</span></div><div><b>🪵</b><span>Canales de madera</span></div><div><b>🏞️</b><span>Eras</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Valle Salado</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Salinas de Añana (Álava)</strong>, a unos <strong>30 km de Vitoria</strong> y a una hora de Bilbao.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita guiada dura <strong>una hora</strong>. Con taller, cata y paseo por el pueblo, media mañana.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Visita básica <strong>10 €</strong> adultos, 2,50 € niños de 7 a 12 años. <strong>Reserva online.</strong></p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un mar que se evaporó hace 200 millones de años</h2></div>
 <p>Hace más de 200 millones de años, esta zona estaba cubierta por un mar poco profundo. Al evaporarse, dejó en el fondo una gruesa capa de sal que quedó enterrada bajo otros sedimentos. Con el tiempo, como la sal pesa menos que la roca, fue subiendo poco a poco hacia la superficie, como una burbuja: es lo que los geólogos llaman un <strong>diapiro</strong>.</p>
 <p>El agua de lluvia se filtra en el terreno, atraviesa esa masa de sal y vuelve a salir por varios <strong>manantiales</strong> cargada de sal: más de 200 gramos por litro, unas <strong>seis veces más que el agua del mar</strong>. Y aquí la gente lleva miles de años aprovechándola.</p>

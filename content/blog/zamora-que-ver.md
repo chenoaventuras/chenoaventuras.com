@@ -61,7 +61,6 @@ Te cuento qué ver, la historia del cerco que dio lugar a un refrán, su ruta de
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Zamora</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A orillas del <strong>Duero</strong>, a 65 km de Salamanca, 100 de Valladolid y unos 250 de Madrid.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para el casco histórico. <strong>Dos</strong> con una escapada a Toro o los Arribes.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. La catedral con sus museos cuesta <strong>6 €</strong> y es gratis los lunes por la tarde. En invierno abre de 10:00 a 14:00 y de 16:30 a 19:00.</p></div>
 </div>

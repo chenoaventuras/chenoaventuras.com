@@ -52,13 +52,7 @@ Te cuento el horario, cuánto cuesta, cómo entrar gratis y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦇</b><span>Salas gigantes</span></div><div><b>🎧</b><span>Audioguía incluida</span></div><div><b>🏛️</b><span>Museo de Nerja incluido</span></div><div><b>🥽</b><span>Realidad virtual</span></div><div><b>🅿️</b><span>Parking propio</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Cueva de Nerja</h2></div>
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🕘 Horario</h3><p>Casi todo el año, <strong>9:15-16:30</strong> (última entrada 15:30). En verano, Navidad, puentes y Semana Santa, hasta las <strong>17:30</strong>. Cierra el 1 y 6 de enero, 15 de mayo y 25 de diciembre.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>16 € online</strong>, o <strong>18 €</strong> en verano, Navidad, puentes y Semana Santa, con <strong>audioguía</strong>, <strong>Museo de Nerja</strong> (en 10 días) y <strong>Sala de Realidad Virtual</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Duración</h3><p>Unos <strong>45-60 minutos</strong> dentro de la cueva, a tu ritmo.</p></div>
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Maro</strong>, a unos 3 km de Nerja y 58 km de Málaga.</p></div>
-</div>
+<p><strong>📍 Dónde está:</strong> En <strong>Maro</strong>, a unos 3 km de Nerja y 58 km de Málaga.</p>
 
 <div class="guide__head"><span class="eyebrow">Entradas</span><h2>Precio de la Cueva de Nerja según la época</h2><p>Precios comprando online en la web oficial.</p></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Entrada</th><th>Casi todo el año</th><th>Temporada alta</th></tr></thead><tbody><tr><td><strong>General</strong> (desde 14 años)</td><td>16 €</td><td>18 €</td></tr><tr><td>Más de 65, familia numerosa o Carné Joven</td><td>14 €</td><td>15 €</td></tr><tr><td>De 12 a 13 años</td><td>13 €</td><td>14 €</td></tr><tr><td>De 6 a 11 años</td><td>12 €</td><td>13 €</td></tr><tr><td>De 3 a 5 años</td><td>5 €</td><td>6 €</td></tr><tr><td>De 0 a 2 años</td><td>Gratis</td><td>Gratis</td></tr></tbody></table></div>

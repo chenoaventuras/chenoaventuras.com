@@ -57,13 +57,7 @@ Te cuento cómo llegar, qué se ve, qué senderos hay y cómo combinarlo con el 
 
 <div class="etiles"><div><b>🌳</b><span>Laurisilva</span></div><div><b>💧</b><span>Cascadas</span></div><div><b>🌿</b><span>Helechos gigantes</span></div><div><b>🥾</b><span>Senderos</span></div><div><b>🦅</b><span>Palomas endémicas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Los Tilos</h2></div>
-
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>San Andrés y Sauces</strong>, al final de la carretera <strong>LP-105</strong>, a unos 4 km del puente de Los Tilos.</p></div>
-<div class="guide__tip"><h3>🧥 Lleva</h3><p><strong>Chaqueta impermeable</strong> y calzado con buen agarre: es húmedo y resbala.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Una <strong>mañana o tarde</strong> para el bosque y el sendero corto; el día entero si haces rutas largas.</p></div>
-</div>
+<p><strong>🧥 Lleva:</strong> <strong>Chaqueta impermeable</strong> y calzado con buen agarre: es húmedo y resbala.</p>
 
 <div class="guide__head"><span class="eyebrow">El bosque</span><h2>Una reliquia de otra era</h2></div>
 

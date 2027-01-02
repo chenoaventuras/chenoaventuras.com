@@ -77,7 +77,6 @@ Te cuento cómo llegar, qué ver y qué ruta hacer para subir a lo más alto �
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Montserrat</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A unos <strong>60 km de Barcelona</strong>, alrededor de una hora en coche o en tren.</p></div>
 <div class="guide__tip"><h3>🚆 Cómo subir</h3><p>En tren de FGC (línea R5) desde Plaça Espanya y luego <strong>cremallera</strong> o <strong>Aeri</strong> (teleférico). En coche llegas hasta el monasterio: 8 € al día.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>El recinto es <strong>gratis</strong>, y la basílica también <strong>si resides en España o en la UE</strong>. Se pagan los transportes y el museo. Hay billetes combinados desde Barcelona.</p></div>
 </div>

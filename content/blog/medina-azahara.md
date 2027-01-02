@@ -71,13 +71,6 @@ Te cuento su historia y cómo organizar la visita (ojo, que no se llega en coche
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Ciudad palatina</span></div><div><b>👑</b><span>Califato</span></div><div><b>🏛️</b><span>Salón Rico</span></div><div><b>🧱</b><span>Arcos</span></div><div><b>📜</b><span>Leyenda de Azahara</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Medina Azahara</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A unos <strong>8 km de Córdoba</strong>, en las faldas de Sierra Morena.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Calcula <strong>2-3 horas</strong> con el museo y el yacimiento.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis para ciudadanos de la UE</strong>. El autobús lanzadera hasta el yacimiento es de pago.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La ciudad brillante que duró 70 años</h2></div>
 <p>En el año <strong>936</strong> el califa <strong>Abderramán III</strong> mandó construir una ciudad palacio para mostrar su poder. Tenía palacios, mezquita, jardines, baños y salones decorados con mármol y oro, en terrazas mirando al valle del Guadalquivir.</p><p>Pero a principios del siglo XI llegó la guerra civil (la <em>fitna</em>) y Medina Azahara fue <strong>saqueada y destruida</strong>. Sus piedras se usaron durante siglos en otras construcciones, hasta que se redescubrió a principios del siglo XX. En <strong>2018</strong> la UNESCO la declaró Patrimonio de la Humanidad.</p><div class="guide__legend"><h3>🌸 La leyenda de Azahara</h3><p>Dicen que Abderramán III le puso el nombre por su favorita, Azahara, y que mandó plantar almendros en la sierra para que, al florecer, ella recordara la nieve de su tierra.</p></div>
 
@@ -90,7 +83,6 @@ Te cuento su historia y cómo organizar la visita (ojo, que no se llega en coche
 </ol>
 
 <div class="guide__howto"><h3>El Centro de Visitantes</h3><p>La visita empieza en el <strong>Centro de Visitantes</strong>, con un museo y un audiovisual que te ayudan a imaginar cómo era la ciudad. Desde allí sale el autobús lanzadera hasta el yacimiento.</p></div>
-
 
 <!--actividades-->
 

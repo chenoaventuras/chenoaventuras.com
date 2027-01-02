@@ -54,13 +54,6 @@ Pero tiene truco: no siempre lleva agua. Te cuento cuándo ir y cómo llegar al 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>222 metros</span></div><div><b>🏞️</b><span>Cañón de Délica</span></div><div><b>🦅</b><span>Buitres</span></div><div><b>🍂</b><span>Hayedo</span></div><div><b>🌄</b><span>Mirador</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Salto del Nervión</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Monte Santiago</strong> (Burgos), en la frontera con Álava, cerca del puerto de Orduña.</p></div>
-<div class="guide__tip"><h3>💧 Cuándo ir</h3><p>Solo cae agua en <strong>épocas de lluvia o deshielo</strong>: en invierno y primavera. En verano suele estar <strong>seco</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Hay que caminar unos <strong>4 km ida y vuelta</strong> por pista fácil.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>222 metros de caída</h2></div>
 <p>El agua salta desde 790 metros de altitud hasta 578, una caída de <strong>222 metros</strong>. Ninguna cascada de la península es más alta. El problema: el río corre por terreno <strong>kárstico</strong> (calizo), y gran parte del año el agua se filtra bajo tierra y sale más abajo, en el valle.</p><div class="guide__legend"><h3>🦅 Buitres a tus pies</h3><p>Desde el mirador, a menudo verás <strong>buitres leonados</strong> volando por debajo de ti, aprovechando las corrientes del cañón.</p></div>
 
@@ -70,7 +63,6 @@ Pero tiene truco: no siempre lleva agua. Te cuento cuándo ir y cómo llegar al 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/salto-del-nervion/hayedo.webp" alt="Hayedo de Monte Santiago" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El hayedo</h3><p>La ruta pasa por un bosque de hayas precioso, sobre todo en otoño.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/salto-del-nervion/portada.webp" alt="Salto del Nervión con agua" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El mirador</h3><p>Una plataforma que vuela sobre el precipicio. No apta para quien tenga vértigo.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

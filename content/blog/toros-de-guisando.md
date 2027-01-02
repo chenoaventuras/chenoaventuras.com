@@ -53,7 +53,6 @@ Te cuento qué ver 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de los Toros</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde están</h3><p>En <strong>El Tiemblo</strong> (Ávila), a algo más de una hora de Madrid.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Unos <strong>20-30 minutos</strong>. Es una parada perfecta de camino.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>2 €</strong>; gratis para menores de 14 años acompañados y el primer viernes y los tres primeros miércoles de cada mes.</p></div>
 <div class="guide__tip"><h3>🕒 Horario</h3><p>Viernes, sábados, domingos y festivos: <strong>10:00-14:00 y 15:00-18:00</strong> (15 oct-14 abr) o <strong>hasta las 21:00</strong> (15 abr-15 oct). Los viernes, solo por la tarde.</p></div>

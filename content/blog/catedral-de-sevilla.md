@@ -68,8 +68,6 @@ Te cuento sus curiosidades más llamativas: una torre que se sube en rampa, la t
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Catedral</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En pleno centro de Sevilla, junto al Real Alcázar y el Archivo de Indias.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Entre <strong>1,5 y 2 horas</strong> con la subida a la Giralda.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>Entrada general: <strong>13 € online</strong> (14 € en taquilla), con la Giralda incluida. Reducida: 7 € online. Según la web oficial.</p></div>
 <div class="guide__tip"><h3>🕙 Horario</h3><p>De lunes a sábado, <strong>10:45-18:00</strong>; domingos, <strong>14:30-19:00</strong>. Puede cambiar por actos de culto, así que míralo en la web oficial.</p></div>
 </div>
@@ -84,7 +82,6 @@ Te cuento sus curiosidades más llamativas: una torre que se sube en rampa, la t
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/catedral-de-sevilla/giralda.webp" style="object-position:50% 0%" alt="La Giralda desde el Patio de los Naranjos" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Giralda</h3><p>Sube las 35 rampas: arriba tienes Sevilla a tus pies.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/catedral-de-sevilla/pilares.webp" alt="Pilares de la Catedral de Sevilla" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Los pilares</h3><p>Columnas enormes que sostienen bóvedas de más de 30 metros. Aquí entiendes el tamaño del templo.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

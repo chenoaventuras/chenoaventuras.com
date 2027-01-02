@@ -64,13 +64,6 @@ Te cuento qué ver, el prerrománico del Naranco (Patrimonio de la Humanidad), l
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Santa María del Naranco</span></div><div><b>⛪</b><span>San Miguel de Lillo</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏛️</b><span>Cámara Santa</span></div><div><b>🍎</b><span>Sidra</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Oviedo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el centro de <strong>Asturias</strong>, a 30 km de Gijón y de Avilés, y a unos 450 km de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para la ciudad y el Naranco. Úsala de base para la costa y los Picos.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es gratis. Catedral y Naranco tienen entrada (unos 5 € la visita del Naranco).</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La capital del reino de Asturias</h2></div>
 <p>Tras la batalla de Covadonga, el pequeño <strong>reino de Asturias</strong> fue creciendo, y en el siglo IX el rey <strong>Alfonso II el Casto</strong> hizo de Oviedo su capital. Durante ese siglo se construyeron iglesias y palacios en un estilo propio, el <strong>prerrománico asturiano</strong>, que se adelantó al románico europeo. Según la tradición, Alfonso II fue también el <strong>primer peregrino</strong> que viajó a Santiago a ver la tumba del apóstol: por eso Oviedo es el inicio del <strong>Camino Primitivo</strong>.</p>
 

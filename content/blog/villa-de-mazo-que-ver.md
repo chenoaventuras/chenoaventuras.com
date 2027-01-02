@@ -49,8 +49,6 @@ Te cuento qué ver, horarios y cuándo ir 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Villa de Mazo</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa <strong>este de La Palma</strong>, entre Santa Cruz de La Palma y Fuencaliente, junto al aeropuerto.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong>; mejor en sábado para combinar Belmaco, museo y mercadillo.</p></div>
 <div class="guide__tip"><h3>🧺 Mercadillo</h3><p><strong>Sábados y domingos</strong>, de 9:00 a 14:00.</p></div>
 <div class="guide__tip"><h3>🎄 Navidad</h3><p>Programa municipal del <strong>15 de diciembre al 6 de enero</strong>.</p></div>
 </div>

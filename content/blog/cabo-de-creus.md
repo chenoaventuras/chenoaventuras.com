@@ -77,12 +77,7 @@ Te cuento qué ver, cómo llegar desde Cadaqués y el truco para ver el amanecer
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Rocas imposibles</span></div><div><b>🌅</b><span>Primer amanecer</span></div><div><b>🗼</b><span>Faro</span></div><div><b>🏖️</b><span>Calas</span></div><div><b>🎨</b><span>Dalí</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Cap de Creus</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Parque Natural del Cap de Creus</strong>, a unos 8 km de Cadaqués.</p></div>
-<div class="guide__tip"><h3>🚗 Acceso</h3><p>En verano la carretera al faro tiene <strong>acceso restringido</strong>: hay que ir en lanzadera o a pie. Consulta antes.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El parque y el faro: <strong>gratis</strong>. La lanzadera de verano es de pago.</p></div>
-</div>
+<p><strong>🚗 Acceso:</strong> En verano la carretera al faro tiene <strong>acceso restringido</strong>: hay que ir en lanzadera o a pie. Consulta antes.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>El paisaje que pintaba Dalí</h2></div>
 <p>Es parque natural desde <strong>1998</strong>. El viento de la <strong>tramontana</strong> ha esculpido las rocas durante millones de años hasta darles formas de animales y caras. Dalí, que vivía al lado en Portlligat, las metió en muchos de sus cuadros.</p><div class="guide__legend"><h3>🦅 El Paratge de Tudela</h3><p>Junto al cabo está el <strong>Paratge de Tudela</strong>, con una ruta corta por las rocas más famosas: el Camell (camello), el Àliga (águila)... Dalí las llamaba «metamorfosis geológicas».</p></div><div class="guide__legend"><h3>🌅 El primer amanecer</h3><p>Para los amaneceres del 1 de enero mucha gente viene aquí: es el primer sitio de la península donde se ve el sol.</p></div>
@@ -93,7 +88,6 @@ Te cuento qué ver, cómo llegar desde Cadaqués y el truco para ver el amanecer
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cabo-de-creus/tudela.webp" alt="Rocas del Paratge de Tudela en el Cap de Creus" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Paratge de Tudela</h3><p>La ruta de las rocas con formas: busca el camello y el águila.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cabo-de-creus/portada.webp" alt="Vista panorámica del faro del Cap de Creus" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las vistas desde el faro</h3><p>Mar abierto por los dos lados. Abajo se esconden calas de agua transparente que solo se alcanzan a pie o en kayak.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

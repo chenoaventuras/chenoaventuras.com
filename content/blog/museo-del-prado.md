@@ -51,9 +51,7 @@ Te cuento cuánto cuesta, cuándo no pagar, por qué puerta entrar y qué obras 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Prado</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>15 €</strong>; reducida <strong>7,50 €</strong> (+65, carné joven, familia numerosa). Al comprar eliges un pase horario.</p></div>
 <div class="guide__tip"><h3>🆓 Gratis</h3><p>Las <strong>dos últimas horas</strong>: 18:00-20:00 de lunes a sábado y 17:00-19:00 domingos y festivos, en taquilla hasta completar aforo.</p></div>
-<div class="guide__tip"><h3>🕙 Horario</h3><p>Lunes a sábado <strong>10:00-20:00</strong>; domingos y festivos <strong>10:00-19:00</strong>. Último acceso, 30 minutos antes.</p></div>
 <div class="guide__tip"><h3>🚫 Cierra</h3><p><strong>1 de enero, 1 de mayo y 25 de diciembre</strong>. El 6 de enero, 24 y 31 de diciembre, solo de 10:00 a 14:00.</p></div>
 </div>
 

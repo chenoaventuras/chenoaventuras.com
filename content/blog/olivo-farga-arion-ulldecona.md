@@ -60,13 +60,6 @@ Te cuento cómo verlo y por qué esta zona es un museo de olivos milenarios al a
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🫒</b><span>Olivo milenario</span></div><div><b>🪵</b><span>Árbol gigante</span></div><div><b>🌳</b><span>Territorio Sénia</span></div><div><b>🪧</b><span>Placas</span></div><div><b>🌅</b><span>Paseo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Farga</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la finca de <strong>l'Arion</strong>, en Ulldecona (Tarragona), muy cerca del límite con Castellón.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>una hora</strong> recorres la finca y ves los olivos más grandes.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>, con paneles informativos junto a los árboles.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>Un olivo de 1.700 años</h2></div>
 <p>En la finca hay decenas de olivos de la variedad <strong>farga</strong>, una variedad antigua de la zona. Más de <strong>30</strong> están catalogados como árboles destacados. El más famoso, la Farga de l'Arion I, tiene un tronco de casi <strong>8 metros de perímetro</strong> y una base de casi <strong>19 metros</strong>.</p><p>Según los estudios que se hicieron del árbol, se plantó alrededor del <strong>año 314</strong>. Si el cálculo es correcto, este olivo ya estaba aquí antes de la caída del Imperio romano.</p><div class="guide__legend"><h3>🫒 El territorio Sénia</h3><p>Entre Tarragona, Castellón y Teruel hay la <strong>mayor concentración de olivos milenarios del mundo</strong>: miles de ejemplares. Algunos ayuntamientos los han señalizado como rutas para verlos.</p></div>
 

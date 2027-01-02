@@ -80,7 +80,6 @@ Te cuento por qué se llama así, qué queda de la torre romana y si se puede su
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Torre de Hércules</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la península de A Coruña, a unos <strong>2 km del centro</strong>, rodeada por un gran parque junto al mar.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Subir y bajar, <strong>una hora</strong>. Con el paseo por el parque de esculturas, cuenta con dos.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>El parque es <strong>gratis</strong>. La torre, <strong>3 €</strong> (1,50 € reducida); gratis los <strong>lunes</strong> y el tercer sábado de mes de octubre a junio.</p></div>
 </div>
@@ -104,7 +103,6 @@ Te cuento por qué se llama así, qué queda de la torre romana y si se puede su
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/torre-de-hercules/menhires.webp" alt="Los Menhires del parque de la Torre de Hércules" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Los Menhires</h3><p>Piedras con agujeros que enmarcan el mar. Al atardecer son una de las fotos más bonitas de A Coruña.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/torre-de-hercules/portada.webp" alt="Vista de la península de la Torre de Hércules" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El paseo marítimo</h3><p>Rodea la península a pie o en bici: verás la torre desde todos los ángulos y la Rosa de los Vientos en el suelo.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

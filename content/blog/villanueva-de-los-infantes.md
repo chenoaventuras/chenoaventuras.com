@@ -49,12 +49,7 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Plaza mayor</span></div><div><b>✒️</b><span>Quevedo</span></div><div><b>🐴</b><span>El Quijote</span></div><div><b>🛡️</b><span>Casonas con escudo</span></div><div><b>💧</b><span>Ruidera cerca</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Villanueva</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Campo de Montiel</strong>, al sureste de Ciudad Real, cerca de Jaén y Albacete.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el casco histórico. Un día entero si sumas Ruidera.</p></div>
-<div class="guide__tip"><h3>🏛️ Conjunto histórico</h3><p>Todo el centro está protegido. Empieza por la oficina de turismo, en la plaza mayor.</p></div>
-</div>
+<p><strong>🏛️ Conjunto histórico:</strong> Todo el centro está protegido. Empieza por la oficina de turismo, en la plaza mayor.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Villanueva de los Infantes</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

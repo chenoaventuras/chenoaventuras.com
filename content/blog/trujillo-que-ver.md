@@ -68,12 +68,7 @@ Está a 40 minutos de Cáceres y es perfecta para medio día o una noche. Te cue
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏛️</b><span>Palacio de la Conquista</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🧀</b><span>Feria del Queso</span></div><div><b>⚔️</b><span>Conquistadores</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Trujillo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la provincia de Cáceres, junto a la <strong>A-5</strong>: a unas 2 horas y media de Madrid y a 40 minutos de Cáceres.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para la plaza, el castillo y el casco antiguo. Si duermes, verás la plaza iluminada.</p></div>
-<div class="guide__tip"><h3>👟 Ojo</h3><p>El casco antiguo sube en cuesta hasta el castillo, con calles empedradas: lleva <strong>calzado cómodo</strong>.</p></div>
-</div>
+<p><strong>👟 Ojo:</strong> El casco antiguo sube en cuesta hasta el castillo, con calles empedradas: lleva <strong>calzado cómodo</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>El oro de América</h2></div>
 <p>Muchos de los conquistadores que viajaron a América salieron de Trujillo y sus alrededores. Los que volvieron ricos construyeron palacios en la Plaza Mayor. El más famoso es el <strong>Palacio de la Conquista</strong>, de la familia de Pizarro: en su esquina hay un escudo con los bustos de Pizarro, su mujer inca y su hija.</p><div class="guide__legend"><h3>🧀 Feria del Queso</h3><p>Cada primavera, la Plaza Mayor se llena de puestos en la <strong>Feria Nacional del Queso</strong>, una de las más conocidas de España. Consulta las fechas cada año.</p></div>
@@ -92,7 +87,6 @@ Está a 40 minutos de Cáceres y es perfecta para medio día o una noche. Te cue
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/trujillo-que-ver/convento.webp" alt="Convento de Santa Clara de Trujillo" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La villa amurallada</h3><p>Entre la plaza y el castillo hay iglesias, conventos y casas-fuerte. Sube a la torre de Santa María la Mayor.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/trujillo-que-ver/tejados.webp" alt="Panorámica del castillo de Trujillo" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Las murallas</h3><p>Rodea el cerro por fuera para ver la muralla y las puertas antiguas de la villa.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

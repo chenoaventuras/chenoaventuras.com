@@ -49,10 +49,7 @@ Te cuento qué ver, qué hace un cementerio dentro del castillo y cómo llegar �
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del siglo XV</span></div><div><b>🐂</b><span>Plaza de toros en el patio de armas</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>⛪</b><span>Ermita del Socorro</span></div><div><b>🌳</b><span>Sierra de Francia</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>San Martín del Castañar: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>A unos 75 km de Salamanca. Aparca a la entrada y recorre el pueblo a pie.</p></div><div class="guide__tip"><h3>🏰 Castillo</h3><p>Del castillo quedan la torre del homenaje y los muros de la cerca. En el recinto está el cementerio y el centro de interpretación de la Reserva de la Biosfera.</p></div><div class="guide__tip"><h3>📅 Cuándo ir</h3><p>Primavera y otoño; en agosto hay fiestas y mucha gente.</p></div>
-</div>
+<p><strong>🏰 Castillo:</strong> Del castillo quedan la torre del homenaje y los muros de la cerca. En el recinto está el cementerio y el centro de interpretación de la Reserva de la Biosfera.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en San Martín del Castañar: los imprescindibles</h2><p>Una o dos horas entre calles serranas, castillo y plaza de toros.</p></div>
 <ol class="guide__grid guide__grid--cuenca">

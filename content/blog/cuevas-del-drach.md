@@ -54,10 +54,8 @@ Te cuento cuánto cuestan, los horarios, cómo es el concierto y cómo llegar �
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de las Cuevas del Drach</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Adultos <strong>18,50 € online</strong> (19,50 € en taquilla); niños de 3 a 12, <strong>11,50 €</strong>. Concierto y barca incluidos.</p></div>
 <div class="guide__tip"><h3>🕙 Pases en invierno</h3><p>Del 1 de noviembre al 15 de marzo: <strong>10:30, 12:00, 14:00 y 15:30</strong>. Cierra el 25 de diciembre y el 1 de enero.</p></div>
 <div class="guide__tip"><h3>☀️ Pases en verano</h3><p>Del 16 de marzo al 31 de octubre: <strong>10:00, 11:00, 12:00, 14:00, 15:00, 16:00 y 17:00</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Duración</h3><p>Una <strong>hora</strong>. Llega 15 minutos antes: la entrada está a 200 metros del parking.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Cómo es la visita a las Cuevas del Drach</h2></div>

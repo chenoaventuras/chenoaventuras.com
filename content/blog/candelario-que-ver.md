@@ -49,10 +49,7 @@ Te cuento qué ver, qué son las batipuertas y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚪</b><span>Batipuertas</span></div><div><b>💧</b><span>Regaderas</span></div><div><b>🥓</b><span>Casa Chacinera</span></div><div><b>⛪</b><span>Iglesia de la Asunción</span></div><div><b>⛰️</b><span>Sierra de Béjar</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Candelario: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>A unos 75 km de Salamanca, pasando por Béjar. Hay aparcamiento a la entrada: el pueblo es empinado y se recorre a pie.</p></div><div class="guide__tip"><h3>🥾 Calzado</h3><p>Las calles tienen mucha pendiente y están empedradas: lleva calzado cómodo.</p></div><div class="guide__tip"><h3>📅 Cuándo ir</h3><p>Primavera y otoño. En invierno hace frío, pero el pueblo tiene un ambiente especial.</p></div>
-</div>
+<p><strong>🥾 Calzado:</strong> Las calles tienen mucha pendiente y están empedradas: lleva calzado cómodo.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Candelario: los imprescindibles</h2><p>Medio día entre calles de piedra, agua y tradición chacinera.</p></div>
 <ol class="guide__grid guide__grid--cuenca">

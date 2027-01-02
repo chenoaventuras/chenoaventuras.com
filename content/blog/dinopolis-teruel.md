@@ -49,13 +49,6 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦖</b><span>T-rex animatrónico</span></div><div><b>🦴</b><span>Fósiles reales</span></div><div><b>🦕</b><span>Dinosaurios a tamaño real</span></div><div><b>🎭</b><span>Espectáculos</span></div><div><b>👨‍👩‍👧</b><span>Plan con niños</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Dinópolis</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En las afueras de <strong>Teruel</strong> capital, con aparcamiento propio.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Desde <strong>34 € adultos</strong> y desde 27 € niños (4-11) y mayores de 60, según la web oficial. Menores de 3, gratis.</p></div>
-<div class="guide__tip"><h3>📅 Temporada</h3><p>Abre por temporadas y <strong>no todos los días</strong> en invierno. Consulta el calendario.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Dinópolis</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/dinopolis-teruel/entrada.webp" alt="Edificio de entrada de Dinópolis Teruel con banderolas" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El museo paleontológico</h3><p>Salas con <strong>fósiles reales</strong>, muchos encontrados en la provincia de Teruel. Es la parte más «de museo» del parque.</p></div></li>

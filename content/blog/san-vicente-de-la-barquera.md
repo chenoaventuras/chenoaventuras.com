@@ -72,9 +72,6 @@ Una villa marinera con su castillo, una iglesia gótica en lo alto y un puente d
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de San Vicente de la Barquera</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa occidental de Cantabria, a <strong>60 km de Santander</strong> y muy cerca de Asturias.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para la villa; un día si sumas playa o la cueva El Soplao.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. El castillo tiene una entrada simbólica.</p></div>
 <div class="guide__tip"><h3>🏖️ Playas</h3><p>La de <strong>Merón</strong> tiene unos 3,5 km de arena y es muy buena para surfear.</p></div>
 <div class="guide__tip"><h3>🎉 Fiesta</h3><p><strong>La Folía</strong>, de Interés Turístico Nacional, el domingo después de Semana Santa, según las mareas.</p></div>
 <div class="guide__tip"><h3>📸 La foto</h3><p>Desde el puente de la Maza o el mirador del castillo, con la marea alta y los Picos nevados.</p></div>

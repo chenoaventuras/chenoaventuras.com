@@ -54,8 +54,6 @@ Te cuento qué ver, sus fiestas y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cehegín</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Noroeste de la Región de Murcia</strong>, junto a Caravaca de la Cruz.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el casco; un día si sumas Begastri y Caravaca.</p></div>
 <div class="guide__tip"><h3>🏛️ Begastri</h3><p>Visitas guiadas los <strong>fines de semana por la mañana</strong>.</p></div>
 <div class="guide__tip"><h3>🧭 Con guía</h3><p>La <a href="https://www.civitatis.com/es/cehegin/visita-guiada-cehegin/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Cehegín</a> recorre el casco antiguo.</p></div>
 </div>

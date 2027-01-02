@@ -50,13 +50,6 @@ Te cuento su historia (que empieza mucho antes de lo que parece), qué ver en el
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Murallas Reales</span></div><div><b>🌊</b><span>Foso de mar</span></div><div><b>🚪</b><span>Puerta escondida</span></div><div><b>🏛️</b><span>Museo</span></div><div><b>🛡️</b><span>Baluarte</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de las Murallas Reales</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde están</h3><p>En el <strong>istmo</strong> que une el centro de Ceuta con el continente, a unos minutos andando de la estación marítima.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Una hora</strong> para el paseo y el museo; <strong>dos o tres</strong> si sumas la Puerta Califal o el kayak.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Paseo exterior libre. <strong>Museo y visita a la Puerta Califal, gratis</strong> (esta última con inscripción).</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>Mil años defendiendo un istmo</h2></div>
 <p>Ceuta ocupa una península unida a África por una franja de tierra estrecha. Quien controlaba ese istmo controlaba la ciudad, y por eso ahí se ha levantado una muralla tras otra desde hace más de mil años.</p>
 <p>Las primeras de las que quedan restos son <strong>de época califal</strong>: el califa cordobés <strong>Abderramán III</strong> mandó amurallar la ciudad hacia el año 957, y las obras se terminaron en el <strong>962</strong>, ya con Al-Hakam II. Por debajo hay incluso restos de época romana.</p>

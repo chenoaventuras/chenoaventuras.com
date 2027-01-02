@@ -66,9 +66,6 @@ Es también el sitio al que todo el mundo va a comer **cocido montañés**. Te c
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Bárcena Mayor</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el municipio de <strong>Los Tojos</strong>, a unos <strong>60 km de Santander</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un par de horas</strong> para el pueblo; más si haces alguna ruta por el parque.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>.</p></div>
 <div class="guide__tip"><h3>🚶 A pie</h3><p>El casco es peatonal: deja el coche en el aparcamiento de la entrada.</p></div>
 <div class="guide__tip"><h3>🏛️ Conjunto histórico</h3><p>Declarado Conjunto Histórico-Artístico en <strong>1979</strong> por conservar casi intacta la estructura de un pueblo de montaña.</p></div>
 <div class="guide__tip"><h3>🍲 Cocido</h3><p>Reserva para comer en fin de semana: los restaurantes se llenan.</p></div>

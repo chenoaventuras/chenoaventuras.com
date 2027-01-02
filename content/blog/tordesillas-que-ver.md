@@ -54,8 +54,6 @@ Te cuento qué ver 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Tordesillas</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la provincia de <strong>Valladolid</strong>, a 30 minutos de la capital y junto a la A-6.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> es suficiente. Combínalo con Medina del Campo o con Toro.</p></div>
 <div class="guide__tip"><h3>🎟️ Santa Clara</h3><ul class="guide__prices"><li><span>Entrada general 2027</span><b>12 €</b></li><li><span>Visita libre (fines de semana)</span><b>6 €</b></li><li><span>Menores de 18 años</span><b>Gratis</b></li><li><span>Lunes</span><b>Cerrado</b></li></ul></div>
 </div>
 

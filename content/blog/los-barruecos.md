@@ -62,13 +62,6 @@ Y al lado hay un museo de arte contemporáneo con coches enterrados en hormigón
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Bolos de granito</span></div><div><b>🦩</b><span>Cigüeñas</span></div><div><b>💧</b><span>Charcas</span></div><div><b>🎨</b><span>Grabados</span></div><div><b>🏛️</b><span>Museo Vostell</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Los Barruecos</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Malpartida de Cáceres</strong>, a unos 14 km de Cáceres por la N-521.</p></div>
-<div class="guide__tip"><h3>💶 Precio</h3><p>Pasear por el espacio natural es <strong>gratis</strong>. El Museo Vostell tiene una entrada pequeña.</p></div>
-<div class="guide__tip"><h3>📅 Cuándo ir</h3><p>En <strong>primavera</strong>, con las cigüeñas en sus nidos y el campo verde. Al atardecer las rocas se ponen doradas.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Coches en el hormigón</h2></div>
 <p>El artista alemán <strong>Wolf Vostell</strong>, uno de los pioneros del arte Fluxus, se enamoró de este paisaje y creó en un antiguo lavadero de lanas el <strong>Museo Vostell Malpartida</strong>. Fuera tiene obras como coches y un avión integrados en esculturas de hormigón: un contraste muy curioso con las rocas.</p><div class="guide__legend"><h3>🪨 Habitado desde la prehistoria</h3><p>Entre las rocas hay <strong>grabados</strong> y restos de poblados de hace miles de años. Los bolos de granito se formaron por la erosión durante millones de años.</p></div>
 

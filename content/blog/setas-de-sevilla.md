@@ -60,12 +60,7 @@ Te cuento cuánto cuesta, a qué hora subir y lo que hay escondido debajo 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍄</b><span>Madera gigante</span></div><div><b>🌇</b><span>Mirador 360º</span></div><div><b>🌃</b><span>Abierto de noche</span></div><div><b>🏺</b><span>Ruinas romanas</span></div><div><b>🎟️</b><span>Desde 16 €</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Precio y horario</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🎟️ Entrada</h3><p>La general cuesta <strong>desde 16 €</strong> e incluye el <strong>Mirador 360º</strong>, la película <strong>«Feeling Sevilla»</strong> y el espectáculo de luces <strong>«Aurora»</strong>.</p></div>
-<div class="guide__tip"><h3>🕒 Horario</h3><p>En invierno (nov-mar), de <strong>9:30 a 0:30</strong>, con último acceso a las <strong>23:45</strong> y Aurora desde las 17:30. De abril a octubre, hasta la <strong>1:00</strong> y Aurora desde las 21:30.</p></div>
-<div class="guide__tip"><h3>🌅 Mejor hora</h3><p>Sube <strong>una hora antes del atardecer</strong>: verás la ciudad con luz dorada y, después, encendida.</p></div>
-</div>
+<p><strong>🌅 Mejor hora:</strong> Sube <strong>una hora antes del atardecer</strong>: verás la ciudad con luz dorada y, después, encendida.</p>
 
 <div class="guide__head"><span class="eyebrow">Tarifas</span><h2>Cuánto cuesta subir a las Setas</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Entrada</th><th>Precio</th><th>Qué incluye</th></tr></thead><tbody><tr><td><strong>General</strong></td><td>Desde 16 €</td><td>Mirador, película y luces</td></tr><tr><td><strong>Visita guiada</strong></td><td>Desde 26 €</td><td>Lo anterior, con guía</td></tr><tr><td><strong>Con tablao flamenco</strong></td><td>Desde 48 €</td><td>Setas, espectáculo y cóctel</td></tr><tr><td><strong>Antiquarium</strong></td><td>2,10 €</td><td>Las ruinas romanas de debajo</td></tr></tbody></table></div>

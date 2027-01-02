@@ -55,13 +55,6 @@ Te cuento cómo es la ruta, qué es el famoso **reventón**, cuándo ir para ver
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Río que brota de una roca</span></div><div><b>💦</b><span>Cascadas</span></div><div><b>🥾</b><span>Sendero</span></div><div><b>🌄</b><span>Mirador</span></div><div><b>🏘️</b><span>Riópar</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Nacimiento del río Mundo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A unos 6-8 km de <strong>Riópar</strong>, en el suroeste de Albacete, a unos 120 km de la capital.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita a la cascada, <strong>una hora y media</strong>. Medio día si sumas Riópar Viejo.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El sendero es de <strong>acceso libre</strong>. La cueva solo se visita con empresas autorizadas.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">El fenómeno</span><h2>Un río que sale de una montaña</h2></div>
 <p>La sierra donde nace el Mundo es un enorme bloque de <strong>roca caliza</strong> agujereado como un queso. El agua de la lluvia y de la nieve se filtra por las grietas de los calares (las mesetas de piedra de arriba), recorre kilómetros de galerías subterráneas y sale por la boca de la <strong>cueva de los Chorros</strong>, a media altura de una pared vertical. Desde allí cae en un salto principal de unos <strong>80 metros</strong> y luego en una sucesión de cascadas y pozas de agua turquesa entre musgo y bosque.</p>
 <p>Lo que hay detrás de esa boca es uno de los sistemas de cuevas más grandes de España: se han explorado y topografiado <strong>más de 40 kilómetros de galerías</strong>, con ríos subterráneos, lagos y salas enormes. Las primeras exploraciones serias empezaron en los años sesenta y todavía hoy se siguen descubriendo tramos.</p>

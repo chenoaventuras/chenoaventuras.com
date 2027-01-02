@@ -68,13 +68,6 @@ En la playa de **Mónsul** rodaron una escena de *Indiana Jones*, y en el faro h
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Playa de Mónsul</span></div><div><b>🏝️</b><span>Los Genoveses</span></div><div><b>🧜</b><span>Arrecife de las Sirenas</span></div><div><b>🗼</b><span>Faro</span></div><div><b>🏘️</b><span>San José</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cabo de Gata</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Almería</strong>, en el Parque Natural Cabo de Gata-Níjar, a unos <strong>40 minutos de Almería</strong> capital.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Mínimo <strong>un día</strong>. Para ver bien sus calas, <strong>2-3 días</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Las playas son gratis. En <strong>verano</strong>, el acceso en coche a Mónsul y Genoveses está regulado y el aparcamiento es de pago.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>El Arrecife de las Sirenas</h2></div>
 <p>Cabo de Gata es de origen <strong>volcánico</strong>: sus playas de arena oscura, sus calas encajadas entre coladas de lava y sus formas imposibles vienen de volcanes de hace millones de años. Es uno de los pocos parques naturales volcánicos de la península.</p><div class="guide__legend"><h3>🧜 Las sirenas eran focas</h3><p>Junto al faro hay unos islotes de roca llamados el <strong>Arrecife de las Sirenas</strong>. Los marineros oían por la noche unos lamentos y creían que eran sirenas… pero eran <strong>focas monje</strong>, que vivieron aquí hasta mediados del siglo XX.</p></div>
 
@@ -92,7 +85,6 @@ En la playa de **Mónsul** rodaron una escena de *Indiana Jones*, y en el faro h
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cabo-de-gata-que-ver/san-pedro.webp" alt="Cala de San Pedro en Cabo de Gata" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Cala de San Pedro</h3><p>Solo se llega andando o en barco. Una cala escondida con un castillo en ruinas.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cabo-de-gata-que-ver/salinas.webp" alt="Flamencos en las Salinas de Cabo de Gata" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Las Salinas</h3><p>Lagunas donde se ven flamencos casi todo el año, con la iglesia de La Almadraba de fondo.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

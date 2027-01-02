@@ -79,8 +79,6 @@ Así se vive una tarde de termas en plena alta montaña 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Precio y circuito termal</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear por el entorno es <strong>gratis</strong>. El acceso al spa y las termas va <strong>desde 39 €</strong>, según temporada y servicios.</p>
-</div>
 <div class="guide__tip"><h3>♨️ Termas de Tiberio</h3><p>El circuito termal dura <strong>1 hora y 15 minutos</strong>, con aguas que brotan a <strong>más de 50 °C</strong>.</p>
 </div>
 <div class="guide__tip"><h3>🩴 Qué llevar</h3><p>Son obligatorios <strong>gorro de baño y chanclas</strong> (se pueden comprar allí). No se puede grabar dentro sin autorización.</p>
@@ -105,7 +103,6 @@ Así se vive una tarde de termas en plena alta montaña 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/pirineo/balneario-invierno.webp" alt="Balneario de Panticosa en invierno" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>En invierno</h3><p>Todo nevado: buen momento para las <strong>raquetas de nieve</strong> y para las termas.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/instagram/18057693635513557.webp" alt="Termas del Balneario de Panticosa" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las Termas de Tiberio</h3><p>Un circuito de <strong>1 hora y cuarto</strong> con aguas que brotan a más de 50 °C. Desde 39 €.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

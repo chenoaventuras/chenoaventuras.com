@@ -48,12 +48,7 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del XIV</span></div><div><b>🗼</b><span>Torre del homenaje</span></div><div><b>🪨</b><span>Calles de piedra</span></div><div><b>🏞️</b><span>Ribeira Sacra</span></div><div><b>🚤</b><span>Cañones del Sil</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Castro Caldelas</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Ribeira Sacra</strong>, a unos 50 minutos de Ourense.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Unas <strong>dos horas</strong> para el pueblo y el castillo. Un día si sumas el barco.</p></div>
-<div class="guide__tip"><h3>🎟️ Castillo</h3><p>Entrada de <strong>2 €</strong> según la guía oficial de horarios. Confirma antes de ir.</p></div>
-</div>
+<p><strong>🎟️ Castillo:</strong> Entrada de <strong>2 €</strong> según la guía oficial de horarios. Confirma antes de ir.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Castro Caldelas</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

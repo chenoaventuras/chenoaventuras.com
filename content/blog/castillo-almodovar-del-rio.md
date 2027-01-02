@@ -54,8 +54,6 @@ Te cuento sus horarios, qué ver dentro y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del castillo de Almodóvar</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el cerro de <strong>El Redondo</strong>, sobre el pueblo de Almodóvar del Río, a unos <strong>25 km de Córdoba</strong>.</p></div>
-<div class="guide__tip"><h3>🕚 Horario de invierno</h3><p>De octubre a marzo: de lunes a viernes, <strong>11:00-14:30 y 16:00-19:00</strong>; fines de semana y festivos, <strong>11:00-19:00</strong>. Última entrada, una hora antes.</p></div>
 <div class="guide__tip"><h3>🎟️ Entradas</h3><p><strong>11 €</strong> los adultos, 6 € de 5 a 13 años y 8,50 € la reducida. Con guía, 16 €. Se compran en taquilla o con la <a href="https://www.civitatis.com/es/almodovar-del-rio/entrada-castillo-almodovar-rio/?aid=110968" target="_blank" rel="noopener sponsored">entrada online</a>, que incluye todas las estancias y los jardines.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Entre una hora y hora y media por libre. La <strong>visita guiada</strong> dura hora y media.</p></div>
 </div>
@@ -77,7 +75,6 @@ Te cuento sus horarios, qué ver dentro y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Horarios</span><h2>Horario del castillo por temporadas</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>❄️ Enero-marzo y octubre-diciembre</h3><p>Lunes a viernes, 11:00-14:30 y 16:00-19:00. Fines de semana y festivos, 11:00-19:00.</p></div>
 <div class="guide__tip"><h3>🌸 Abril, mayo y septiembre</h3><p>Lunes a viernes, 11:00-14:30 y 16:00-20:00. Fines de semana y festivos, 11:00-20:00.</p></div>
 <div class="guide__tip"><h3>☀️ Junio, julio y 1-15 de agosto</h3><p>Lunes a viernes, 9:00-15:30. Fines de semana y festivos, 11:00-20:00.</p></div>
 <div class="guide__tip"><h3>🌅 16-31 de agosto</h3><p>Lunes a viernes, 11:00-14:30 y 16:00-20:00. Fines de semana y festivos, 11:00-20:00.</p></div>

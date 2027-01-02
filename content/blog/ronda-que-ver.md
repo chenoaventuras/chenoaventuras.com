@@ -65,13 +65,6 @@ Te cuento qué ver, cómo hacer la mejor foto del Puente Nuevo (desde abajo) y a
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente Nuevo</span></div><div><b>🏞️</b><span>El Tajo</span></div><div><b>🏘️</b><span>Casas al borde</span></div><div><b>🐂</b><span>Plaza de toros</span></div><div><b>🛁</b><span>Baños Árabes</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ronda</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Serranía de Ronda</strong>, al oeste de Málaga, a cerca de <strong>hora y media en coche</strong> de la capital o de la Costa del Sol.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>un día</strong> ves lo principal. Si quieres bajar al fondo del Tajo y visitar con calma, quédate a dormir.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear y asomarse a los miradores es <strong>gratis</strong>. El interior del puente, la Mina, los Baños Árabes y la plaza de toros tienen entrada.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Ronda de película</h2></div>
 <p>El <strong>Puente Nuevo</strong> se terminó en <strong>1793</strong>, tras décadas de obras, y une la parte antigua de la ciudad con el barrio del Mercadillo por encima del Tajo, el cañón que ha abierto el río Guadalevín. Dentro de su arco central hay una sala que se usó como <strong>cárcel</strong> y que hoy se puede visitar.</p><div class="guide__legend"><h3>✍️ Hemingway y Orson Welles</h3><p>A Ronda venían a ver toros <strong>Ernest Hemingway</strong> y <strong>Orson Welles</strong>, y los dos tienen un paseo con su nombre junto al Tajo. Welles quería tanto a esta tierra que sus cenizas descansan en una finca cercana a la ciudad.</p></div>
 
@@ -84,7 +77,6 @@ Te cuento qué ver, cómo hacer la mejor foto del Puente Nuevo (desde abajo) y a
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ronda-que-ver/toros.webp" alt="Plaza de toros de Ronda" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La plaza de toros</h3><p>Una de las más antiguas de España y cuna del toreo a pie. Se visita por dentro, con museo incluido.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ronda-que-ver/noche.webp" alt="Puente Nuevo de Ronda iluminado de noche" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Ronda de noche</h3><p>Cuando se iluminan el puente y el Tajo, la ciudad cambia por completo. Si duermes allí, no te lo pierdas.</p></div></li>
 </ol>
-
 
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Fiestas de Ronda</h2></div>
 <div class="guide__legend"><h3>🎨 Feria de Pedro Romero y Corrida Goyesca</h3><p>A <strong>principios de septiembre</strong> se celebra la Feria de Pedro Romero, en honor al torero rondeño. Su acto más famoso es la <strong>Corrida Goyesca</strong>, en la que los toreros visten trajes del siglo XVIII como los que pintó <strong>Goya</strong>. Se celebra desde 1954 en la plaza de toros de Ronda, una de las más antiguas de España. La feria tiene además desfile histórico de carruajes, flamenco y casetas.</p></div>

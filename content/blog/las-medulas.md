@@ -68,13 +68,6 @@ Te cuento cómo llegar, qué ruta hacer y desde dónde se ve mejor 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Las Médulas</h2></div>
 <div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Ponferrada</strong></span><b>25 km · 30 min</b></li><li><span>Desde <strong>Lugo</strong></span><b>117 km · 1 h 30 min</b></li><li><span>Desde <strong>León</strong></span><b>141 km · 1 h 45 min</b></li><li><span>Desde <strong>Ourense</strong></span><b>137 km · 2 h 15 min</b></li><li><span>Desde <strong>Madrid</strong></span><b>417 km · 4 h 45 min</b></li></ul><p><strong>En coche:</strong> desde <strong>Ponferrada</strong>, por la N-536 hacia Carucedo y luego el desvío a Las Médulas (unos 30 minutos). Hay aparcamiento a la entrada del pueblo.</p><p>Al <strong>Mirador de Orellán</strong> se llega en coche desde el pueblo de Orellán, y los últimos metros a pie.</p><p><strong>Sin coche:</strong> no hay autobús hasta el pueblo de Las Médulas. Lo más cerca que llega es <strong>Carucedo</strong>, con la línea que sale de Ponferrada. Desde allí quedan unos <strong>4 km</strong>, a pie o en taxi. Si vais varios, sale a cuenta el taxi desde Ponferrada: pacta también la vuelta.</p><p><strong>Con excursión:</strong> desde León hay una <a href="https://www.civitatis.com/es/leon/excursion-medulas-ponferrada/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Las Médulas y Ponferrada</a> con el transporte incluido.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Las%20M%C3%A9dulas%2C%20Le%C3%B3n" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Las Médulas</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Bierzo (León)</strong>, a unos <strong>25 km de Ponferrada</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día: una ruta a pie y el Mirador de Orellán.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El paraje es <strong>gratis</strong>. Algunas galerías y el aula arqueológica tienen entrada.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Cómo los romanos «derrumbaron» una montaña</h2></div>
 <p>Los romanos usaron una técnica llamada <em>ruina montium</em>: excavaban galerías dentro de la montaña y luego soltaban por ellas enormes cantidades de <strong>agua</strong> traída por canales de decenas de kilómetros. La presión hacía que la montaña se <strong>derrumbara</strong>, y en el barro buscaban el oro.</p><p>Durante unos dos siglos sacaron toneladas de oro. Lo que queda son estos picos rojizos y cuevas, rodeados de castaños que plantaron también los romanos. En <strong>1997</strong> se declaró Patrimonio de la Humanidad.</p>
 
@@ -95,7 +88,6 @@ Te cuento cómo llegar, qué ruta hacer y desde dónde se ve mejor 👇
 </ol>
 
 <div class="guide__howto"><h3>El lago de Carucedo</h3><p>Muy cerca está el <strong>lago de Carucedo</strong>, formado en parte por los restos de la mina. Buen sitio para descansar después de la ruta.</p></div>
-
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Centro de visitantes, visitas guiadas y cierres</h2></div>
 <div class="guide__tips">

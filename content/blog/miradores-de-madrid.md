@@ -35,7 +35,6 @@ Guárdate la lista para tu próxima escapada 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de los miradores de Madrid</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>💸 Gratis</h3><p><strong>Cerro del Tío Pío</strong>, <strong>Templo de Debod</strong> y <strong>Las Vistillas</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ De pago</h3><p><strong>Círculo de Bellas Artes</strong>, <strong>Cibeles</strong>, <strong>Faro de Moncloa</strong> (4 €) y la <strong>cúpula de la Almudena</strong>.</p></div>
 <div class="guide__tip"><h3>🌅 Atardecer</h3><p>El clásico es el <strong>Templo de Debod</strong>; el más espectacular, el <strong>Cerro del Tío Pío</strong>.</p></div>
 </div>
 

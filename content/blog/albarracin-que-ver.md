@@ -86,14 +86,6 @@ Y a 15 minutos tienes los **Pinares de Rodeno**: rocas rojas, pinturas rupestres
 
 <div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p><strong>Albarracín</strong> fue uno de los 17 pueblos que compitieron en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Aquí tienes cómo quedó el concurso</a>.</p></div>
 
-
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Albarracín</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Sierra de Albarracín</strong>, a unos <strong>35-40 minutos de Teruel</strong> en coche.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El pueblo se ve en <strong>medio día</strong>. Si sumas los Pinares de Rodeno o alguna ruta, cuenta un día entero o quédate a dormir.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear y subir a la muralla es <strong>gratis</strong>. Catedral <strong>5,50 €</strong>, castillo <strong>4,50 €</strong> y visita guiada «Albarracín + Catedral» <strong>8,50 €</strong>; menores de 10, gratis.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un reino en miniatura</h2></div>
 <p>El nombre viene de los <strong>Banu Razin</strong>, la familia bereber que gobernó aquí un pequeño reino taifa en el siglo XI. Después, durante más de un siglo, Albarracín fue un <strong>señorío independiente</strong> entre Castilla y Aragón, hasta que pasó definitivamente a la Corona de Aragón a finales del siglo XIII.</p><div class="guide__legend"><h3>🎨 ¿Por qué es rosa?</h3><p>Las casas están revocadas con <strong>yeso rojizo</strong> de la zona, que les da ese color rosado tan característico. Al atardecer, el pueblo entero se vuelve naranja.</p></div>
 
@@ -106,7 +98,6 @@ Y a 15 minutos tienes los **Pinares de Rodeno**: rocas rojas, pinturas rupestres
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/albarracin-que-ver/rio.webp" alt="Paseo junto al río Guadalaviar en Albarracín" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El paseo del río</h3><p>Un sendero rodea el pueblo junto al río Guadalaviar, con pasarelas y un pequeño túnel excavado en la roca.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/albarracin-que-ver/rodeno.webp" alt="Roca con forma de seta en los Pinares de Rodeno" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Los Pinares de Rodeno</h3><p>Rocas rojas entre pinos, abrigos con pinturas rupestres y bloques de arenisca famosos entre escaladores de todo el mundo.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

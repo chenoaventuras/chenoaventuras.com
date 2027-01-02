@@ -90,8 +90,6 @@ Y sol: más de 300 días al año. Te cuento qué ver, precios y cómo organizar 
 
 <p>🎭 <strong>¿Vienes en febrero?</strong> El <a href="/blog/carnaval-de-torrevieja-2027.html">Carnaval de Torrevieja 2027</a> es del 29 de enero al 21 de febrero, con gran desfile el domingo 7.</p>
 
-<p>🎭 <strong>¿Vienes en febrero?</strong> El <a href="/blog/carnaval-de-torrevieja-2027.html">Carnaval de Torrevieja 2027</a> es del 29 de enero al 21 de febrero, con gran desfile el domingo 7.</p>
-
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

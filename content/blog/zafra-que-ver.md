@@ -57,13 +57,6 @@ Te cuento qué ver, la curiosa historia de su vara de medir, cuándo es la Feria
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza Grande</span></div><div><b>🏘️</b><span>Plaza Chica</span></div><div><b>🏰</b><span>Alcázar de los Duques</span></div><div><b>🚪</b><span>Arquillo del Pan</span></div><div><b>🏙️</b><span>Sevilla chica</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Zafra</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de <strong>Badajoz</strong>, a unos 75 km de Badajoz capital, 60 km de Mérida y 140 km de Sevilla.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el casco histórico. <strong>Un día</strong> con museos y una buena comida.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. El museo de Santa Clara y algunas iglesias tienen horarios de visita.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La villa de los duques de Feria</h2></div>
 <p>Zafra fue la capital del señorío de los <strong>Suárez de Figueroa</strong>, después <strong>duques de Feria</strong>, una de las familias más poderosas de Extremadura. En el siglo XV levantaron su alcázar y dieron a la villa privilegios de mercado. Desde entonces, Zafra vive del comercio: su situación en el cruce de caminos entre Sevilla y el norte, en la <strong>Vía de la Plata</strong>, la convirtió en un gran centro de compraventa de ganado, telas y productos de toda la región.</p>
 <p>Ese pasado comercial es el que explica sus dos plazas porticadas, sus calles de tiendas y su feria, que se celebra desde hace más de cinco siglos.</p>

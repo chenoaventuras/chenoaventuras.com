@@ -52,13 +52,6 @@ Te cuento qué ver, de dónde viene el famoso **indalo** y cómo organizar la vi
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Pueblo blanco</span></div><div><b>🌅</b><span>Miradores</span></div><div><b>⛲</b><span>Fuente Mora</span></div><div><b>🧍</b><span>El indalo</span></div><div><b>🏖️</b><span>17 km de playa</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Mojácar</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Levante almeriense</strong>, a unos 2 km del mar. Está dividido en dos: <strong>Mojácar Pueblo</strong>, en el cerro, y <strong>Mojácar Playa</strong>, en la costa.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el pueblo. Un día entero si bajas a la playa.</p></div>
-<div class="guide__tip"><h3>☀️ Cuándo ir</h3><p>Todo el año: en invierno hace buen tiempo y hay muy poca gente. En agosto se llena.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Mojácar</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/mojacar-que-ver/portada.webp" alt="Casas blancas de Mojácar apiladas en lo alto del cerro" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El pueblo blanco</h3><p>Piérdete por el <strong>barrio del Arrabal</strong> y las calles que suben al castillo: casas encaladas, puertas azules y macetas por todas partes.</p></div></li>

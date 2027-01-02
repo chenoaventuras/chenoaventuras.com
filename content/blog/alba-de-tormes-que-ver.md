@@ -49,10 +49,7 @@ Te cuento qué ver, los horarios del convento y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Sepulcro de Santa Teresa</span></div><div><b>🏛️</b><span>Museo CARMUS</span></div><div><b>🏰</b><span>Torre del castillo</span></div><div><b>🌉</b><span>Puente sobre el Tormes</span></div><div><b>🚗</b><span>A 20 km de Salamanca</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Alba de Tormes: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>A unos 20 km de Salamanca (20-25 min en coche). También hay autobús desde la estación.</p></div><div class="guide__tip"><h3>🕘 Horario del convento</h3><p>En invierno, de martes a domingo de 10:30 a 14:00 y de 16:00 a 18:30; lunes cerrado. Reserva online si vas en grupo.</p></div><div class="guide__tip"><h3>📅 Cuándo ir</h3><p>El 15 de octubre, fiesta de la santa, hay más ambiente y más gente; en invierno es más tranquilo.</p></div>
-</div>
+<p><strong>📅 Cuándo ir:</strong> El 15 de octubre, fiesta de la santa, hay más ambiente y más gente; en invierno es más tranquilo.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Alba de Tormes: los imprescindibles</h2><p>Una mañana entre el convento, la basílica y el río.</p></div>
 <ol class="guide__grid guide__grid--cuenca">

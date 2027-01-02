@@ -61,12 +61,7 @@ Te cuento qué ver en Valencia, cómo organizarte, dónde comer una **paella de 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Ciudad de las Artes</span></div><div><b>⛪</b><span>Catedral y Miguelete</span></div><div><b>🏛️</b><span>Lonja de la Seda</span></div><div><b>🛒</b><span>Mercado Central</span></div><div><b>🌳</b><span>Jardín del Turia</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Valencia</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa mediterránea, a <strong>menos de 2 horas de Madrid en AVE</strong> y a unos 350 km de Barcelona.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Dos días</strong> para lo imprescindible. <strong>Tres</strong> si quieres Albufera, playa y algún museo con calma.</p></div>
-<div class="guide__tip"><h3>🚲 Cómo moverse</h3><p>Es <strong>llana</strong>: andando o en bici por el Turia llegas a casi todo. Metro y tranvía para la playa.</p></div>
-</div>
+<p><strong>🚲 Cómo moverse:</strong> Es <strong>llana</strong>: andando o en bici por el Turia llegas a casi todo. Metro y tranvía para la playa.</p>
 
 <div class="guide__head"><span class="eyebrow">Lo moderno</span><h2>La Ciudad de las Artes y las Ciencias</h2></div>
 <p>Es la imagen de la Valencia del siglo XXI: un conjunto de edificios futuristas, casi todos de <strong>Santiago Calatrava</strong>, levantados sobre el antiguo cauce del río. Aunque no entres en ninguno, pasear entre ellos y sus estanques ya merece la pena, y de noche, iluminados, todavía más.</p>

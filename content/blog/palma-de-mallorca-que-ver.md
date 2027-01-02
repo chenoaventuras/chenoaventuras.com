@@ -59,13 +59,6 @@ Te cuento qué ver, el famoso «ocho de luz» de la catedral, el castillo de Bel
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Palacio de la Almudaina</span></div><div><b>🌳</b><span>Parc de la Mar</span></div><div><b>🛁</b><span>Baños árabes</span></div><div><b>🏛️</b><span>La Lonja</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Palma</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la bahía de Palma, en el suroeste de <strong>Mallorca</strong>, a 20 minutos del aeropuerto.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo esencial. <strong>Dos</strong> con museos, Santa Catalina y playa.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Catedral unos <strong>10-11 €</strong>, Almudaina <strong>10 €</strong> en 2027, Bellver unos pocos euros (domingos gratis).</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La joya</span><h2>La catedral de Palma (La Seu)</h2></div>
 <p>El rey <strong>Jaime I</strong> conquistó Mallorca en 1229 y prometió levantar una catedral si salía bien. Se construyó sobre la antigua mezquita, junto al mar, durante siglos. Es una de las catedrales góticas más altas de Europa, con un <strong>rosetón mayor</strong> de los más grandes del gótico.</p>
 <p><img src="/assets/img/blog/palma-de-mallorca-que-ver/catedral-interior.webp" alt="Interior de la catedral de Palma con su rosetón" loading="lazy" decoding="async" /></p>

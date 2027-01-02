@@ -71,12 +71,7 @@ Te cuento cómo pasó, qué es la carretera «neutral» y la farmacia medieval q
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗺️</b><span>Rodeado por Francia</span></div><div><b>💊</b><span>Farmacia antigua</span></div><div><b>🛣️</b><span>Carretera neutral</span></div><div><b>🏛️</b><span>Museo Municipal</span></div><div><b>🏘️</b><span>Pueblo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Llívia</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Cerdanya</strong>, a unos 6 km de Puigcerdà, rodeada por el departamento francés de los Pirineos Orientales.</p></div>
-<div class="guide__tip"><h3>🛂 Frontera</h3><p>No hay controles: se cruza libremente por la carretera que une Puigcerdà con Llívia.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El pueblo es <strong>gratis</strong>. El Museo Municipal, con la farmacia, cuesta <strong>4 €</strong>.</p></div>
-</div>
+<p><strong>🛂 Frontera:</strong> No hay controles: se cruza libremente por la carretera que une Puigcerdà con Llívia.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Por qué Llívia es española</h2></div>
 <p>En el <strong>Tratado de los Pirineos</strong> de 1659, España cedió a Francia los pueblos del norte de la Cerdanya. Según la explicación tradicional, Llívia se libró porque tenía el título de <strong>villa</strong>, no de pueblo, y el tratado hablaba de «pueblos». Así se quedó en España, pero rodeada por Francia.</p><div class="guide__legend"><h3>🛣️ La carretera neutral</h3><p>La carretera que une Puigcerdà con Llívia cruza territorio francés unos kilómetros. Durante mucho tiempo fue una «carretera neutral» y había normas especiales en sus cruces.</p></div><div class="guide__legend"><h3>💊 La farmacia Esteve</h3><p>En el Museo Municipal se guarda la <strong>farmacia Esteve</strong>, considerada una de las más antiguas de Europa, con orígenes en el siglo XV. Tiene botes de cerámica, cajas de remedios y libros de recetas de hace siglos.</p></div>

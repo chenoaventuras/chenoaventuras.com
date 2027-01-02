@@ -47,12 +47,7 @@ Te cuento qué ver y cómo organizarte un domingo en Teguise 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛍️</b><span>Mercadillo del domingo</span></div><div><b>🏘️</b><span>Casas blancas</span></div><div><b>⛪</b><span>Iglesia</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🅿️</b><span>Aparcar</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Teguise: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🛍️ Mercadillo del domingo</h3><p>Se celebra <strong>cada domingo de 9:00 a 14:00</strong> en el casco histórico, con artesanía, cerámica, cestería, vinos y productos de aloe. Es gratis y es el más antiguo y concurrido de la isla.</p></div>
-<div class="guide__tip"><h3>🅿️ Aparcar</h3><p>El centro se peatoniza ese día. Aparca en las <strong>afueras</strong>: los aparcamientos se llenan pronto. Llega temprano.</p></div>
-<div class="guide__tip"><h3>⏱️ Cuánto tiempo</h3><p>El centro histórico es pequeño (1,5 km). Con 2-3 horas ves lo principal; con el castillo, media mañana.</p></div>
-</div>
+<p><strong>🛍️ Mercadillo del domingo:</strong> Se celebra <strong>cada domingo de 9:00 a 14:00</strong> en el casco histórico, con artesanía, cerámica, cestería, vinos y productos de aloe. Es gratis y es el más antiguo y concurrido de la isla.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>La capital que perdió la corona</h2></div>
 <p>El pueblo lo fundó <strong>Maciot de Bethencourt</strong> y fue la capital de Lanzarote desde el siglo XV hasta mediados del XIX, cuando el poder pasó a <strong>Arrecife</strong>. Hoy su casco histórico es <strong>Bien de Interés Cultural</strong> y, aunque ya no es capital civil, sigue siendo la capital eclesiástica de la isla.</p><p>Teguise también presume de ser <strong>cuna del timple</strong>, el pequeño instrumento canario, y de una tradición de cerámica propia. En su municipio se cultiva aún la <strong>cochinilla</strong>, un insecto del que se obtiene un tinte rojo, cerca de Mala y Guatiza.</p>

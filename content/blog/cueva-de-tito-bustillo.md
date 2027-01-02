@@ -57,11 +57,6 @@ Eso sí: se visita **pocos meses al año** y con **muy pocas plazas**. Te cuento
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦌</b><span>Pinturas paleolíticas</span></div><div><b>🌍</b><span>Patrimonio Mundial</span></div><div><b>👥</b><span>15 personas por pase</span></div><div><b>🎟️</b><span>Desde 4,14 €</span></div><div><b>🆓</b><span>Gratis los miércoles</span></div><div><b>🏛️</b><span>Centro de Arte Rupestre</span></div></div>
 
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🕒 Cuándo abre</h3><p><strong>Cueva:</strong> de marzo a octubre, de miércoles a domingo, pases de 10:15 a 17:00. <strong>Centro:</strong> todo el año menos enero; en febrero, noviembre y diciembre, de miércoles a viernes de 10:00 a 14:30 y fines de semana de 10:30 a 18:00.</p></div>
-<div class="guide__tip"><h3>💶 Precios</h3><p><strong>Cueva:</strong> 4,14 € (reducida 2,12 €). <strong>Centro:</strong> 5,45 € (reducida 3,29 €). Son entradas aparte. <strong>Miércoles, gratis</strong> en los dos.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Tito Bustillo</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-de-tito-bustillo/portada.webp" alt="Entrada a la Cueva de Tito Bustillo bajo la roca caliza en Ribadesella" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La cueva y el Panel Principal</h3><p class="gcard__meta"><span class="gcard__price">4,14 €</span><span class="gcard__age">1 hora · desde 7 años</span></p><p>Un recorrido guiado de más de 1,5 km hasta el <strong>Panel Principal</strong>, el único visitable de sus doce conjuntos: casi cien figuras, sobre todo <strong>ciervos, caballos y renos</strong>, pintadas en dos épocas (antes de hace 20.000 años y en el Magdaleniense).</p></div></li>

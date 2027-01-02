@@ -51,10 +51,7 @@ Te cuento cómo subir, horarios y qué ver 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Peña de Francia</h2></div>
 <div class="guide__howto"><p>Se sube <strong>en coche hasta arriba del todo</strong>, por una carretera asfaltada (SA-203) con muchas curvas y miradores.</p><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>La Alberca</td><td>17 km</td><td>25 min</td></tr><tr><td>Mogarraz</td><td>24 km</td><td>30 min</td></tr><tr><td>Ciudad Rodrigo</td><td>47 km</td><td>50 min</td></tr><tr><td>Béjar</td><td>65 km</td><td>1 h 15</td></tr><tr><td>Salamanca</td><td>81 km</td><td>1 h 25</td></tr><tr><td>Madrid</td><td>290 km</td><td>3 h 45</td></tr></tbody></table></div><p>No hay autobús hasta la cima.</p><p><strong>En invierno:</strong> estás a más de 1.700 metros y la carretera puede cerrarse por <strong>nieve o hielo</strong>. Mira el estado en la web de la DGT antes de salir y lleva abrigo aunque abajo haga sol.</p><p><strong>Consejo:</strong> sube por la mañana, con buena luz, y combina la visita con La Alberca o Mogarraz.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Santuario de Nuestra Señora de la Peña de Francia" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Peña de Francia: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>Por la SA-203, cerca de La Alberca. Un desvío sube hasta la cima, con un gran aparcamiento.</p></div><div class="guide__tip"><h3>🕘 Horario</h3><p>Turismo de Castilla y León: L-V 9:00-19:00, S 10:00-19:00, D 10:00-14:00. Confírmalo antes de ir.</p></div><div class="guide__tip"><h3>❄️ Invierno</h3><p>Con nieve o hielo el acceso puede ser difícil. Mira el tiempo y lleva abrigo: arriba hace mucho viento.</p></div>
-</div>
+<p><strong>❄️ Invierno:</strong> Con nieve o hielo el acceso puede ser difícil. Mira el tiempo y lleva abrigo: arriba hace mucho viento.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en la Peña de Francia</h2><p>Una hora arriba, entre el santuario y los miradores.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -65,7 +62,6 @@ Te cuento cómo subir, horarios y qué ver 👇
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Miradores:</strong> el mirador principal tiene vistas a 360º; a veces se para también en el mirador de Lobos.</li><li><strong>Hospedería del Santuario:</strong> alojamiento y comida junto a la cima.</li><li><strong><a href="/blog/la-alberca-que-ver.html">La Alberca</a>:</strong> el pueblo de entramado más famoso, a poca distancia.</li><li><strong><a href="/blog/mogarraz-que-ver.html">Mogarraz</a>:</strong> el pueblo de los retratos en las fachadas.</li></ul>
-
 
 <!--actividades-->
 

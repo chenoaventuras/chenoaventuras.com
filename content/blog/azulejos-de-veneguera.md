@@ -52,7 +52,6 @@ Te cuento cómo llegar y qué esperar 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde están</h3><p>Junto a la carretera <strong>GC-200</strong>, en el municipio de Mogán. Desde Mogán pueblo son unos 10 km, y desde Puerto de Mogán, unos 18.</p></div>
 <div class="guide__tip"><h3>🆓 Acceso libre</h3><p>Es gratis y no hace falta reservar. Hay un aparcamiento pequeño junto a la parada de guagua, y las rocas se ven desde ahí mismo.</p></div>
-<div class="guide__tip"><h3>⏱️ Cuánto tiempo</h3><p>Unos <strong>30 minutos</strong> para verlos con calma desde la carretera, y de <strong>2 a 3 horas</strong> si haces una ruta a pie.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>¿De dónde salen los colores?</h2></div>

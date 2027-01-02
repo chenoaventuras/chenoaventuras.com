@@ -51,12 +51,7 @@ Te cuento qué ver, la historia de su riqueza, sus fiestas y cómo combinarlo co
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛲</b><span>Fuente del Rey</span></div><div><b>💧</b><span>139 caños</span></div><div><b>🏘️</b><span>Barrio de la Villa</span></div><div><b>🌄</b><span>Balcón del Adarve</span></div><div><b>🏰</b><span>Castillo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Priego</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sureste de <strong>Córdoba</strong>, a unos 80 km de Granada.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para verlo con calma, con castillo e iglesias.</p></div>
-<div class="guide__tip"><h3>🫒 Lo típico</h3><p>Su <strong>aceite de oliva</strong>, con Denominación de Origen propia.</p></div>
-</div>
+<p><strong>🫒 Lo típico:</strong> Su <strong>aceite de oliva</strong>, con Denominación de Origen propia.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>De medina árabe a ciudad de la seda</h2></div>
 <p>Priego fue una importante ciudad en época musulmana, y de aquella época conserva el trazado del <strong>Barrio de la Villa</strong> y el origen de su castillo. Tras la conquista cristiana fue durante mucho tiempo tierra de frontera con el reino nazarí de Granada. Su gran época llegó en los siglos <strong>XVII y XVIII</strong>, cuando la industria de la <strong>seda</strong> y los tejidos trajo mucha riqueza. Esa prosperidad se tradujo en iglesias, retablos y fuentes barrocas, levantados por artistas locales, que hoy dan fama al pueblo. En Priego nació además <strong>Niceto Alcalá-Zamora</strong>, primer presidente de la Segunda República.</p>

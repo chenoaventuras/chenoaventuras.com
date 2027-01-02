@@ -60,13 +60,6 @@ Te cuento qué ver en San Martín, la historia del canal, cómo navegarlo en bar
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>San Martín románico</span></div><div><b>🔒</b><span>Esclusa cuádruple</span></div><div><b>🏞️</b><span>Canal de Castilla</span></div><div><b>🥾</b><span>Camino de Santiago</span></div><div><b>🏘️</b><span>Pueblo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Tierra de Campos</strong> (Palencia), a unos 30 km de la capital, en pleno Camino de Santiago.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para San Martín, la esclusa y el barco. <strong>Un día</strong> con bici o pueblos cercanos.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>San Martín tiene una <strong>entrada simbólica</strong>. El barco, unos <strong>5 €</strong> adultos.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Románico</span><h2>San Martín de Frómista</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fromista-canal-de-castilla/portada.webp" alt="Iglesia románica de San Martín de Frómista" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El exterior</h3><p>Una iglesia del siglo XI, de proporciones perfectas, con dos torres cilíndricas en la fachada, un cimborrio octogonal y tres ábsides. Se suele poner como ejemplo del románico «de libro».</p></div></li>

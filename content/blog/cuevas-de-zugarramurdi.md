@@ -65,13 +65,6 @@ Hoy puedes recorrer la cueva donde supuestamente se celebraban los **akelarres**
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧙</b><span>Brujas</span></div><div><b>🕳️</b><span>Cueva</span></div><div><b>🔥</b><span>Auto de fe de 1610</span></div><div><b>🏛️</b><span>Museo de las Brujas</span></div><div><b>🌿</b><span>Prado del akelarre</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Zugarramurdi</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el norte de <strong>Navarra</strong>, junto a la frontera francesa, a unos <strong>80 km de Pamplona</strong> (1 hora y cuarto en coche).</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Cueva y museo en <strong>2-3 horas</strong>. Suma las Cuevas de Urdax, a 10 minutos, y tienes el día hecho.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Cueva y museo tienen <strong>entrada por separado</strong> (unos 6,50 € cada una para adultos, con descuento si compras las dos). Mejor <strong>reservar online</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Akelarres e Inquisición</h2></div>
 <p>La palabra <strong>akelarre</strong> viene del euskera <em>aker</em> (macho cabrío) y <em>larre</em> (prado): el prado del macho cabrío, donde se decía que las brujas se reunían con el diablo. A principios del siglo XVII, una serie de acusaciones entre vecinos de Zugarramurdi y la zona acabó en manos de la <strong>Inquisición de Logroño</strong>.</p><div class="guide__legend"><h3>🔥 El auto de fe de 1610</h3><p>En el <strong>auto de fe de Logroño de 1610</strong> se condenó a decenas de personas de la comarca. Varias murieron en la hoguera y otras habían muerto ya en prisión. Después, el inquisidor <strong>Alonso de Salazar y Frías</strong> investigó a fondo, no encontró pruebas de brujería y su informe hizo que la Inquisición fuera mucho más escéptica en los juicios posteriores. La película <em>Las brujas de Zugarramurdi</em>, de Álex de la Iglesia, se inspira en esta historia.</p></div>
 

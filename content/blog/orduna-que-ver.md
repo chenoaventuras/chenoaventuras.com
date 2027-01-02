@@ -49,8 +49,6 @@ Te cuento qué ver y qué hacer alrededor 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Orduña</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Al sur de Bizkaia, a los pies de la <strong>sierra Salvada</strong>, rodeada por Álava y Burgos.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el casco; un día con el salto del Nervión.</p></div>
 <div class="guide__tip"><h3>💧 El salto</h3><p>Solo lleva agua <strong>tras lluvias o deshielo</strong>: invierno y primavera son la mejor época.</p></div>
 <div class="guide__tip"><h3>🏅 Patrimonio</h3><p>Casco histórico <strong>conjunto histórico-monumental</strong> desde 1997.</p></div>
 </div>

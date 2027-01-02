@@ -59,13 +59,6 @@ Te cuento qué ver, la cámara oscura de la Torre Tavira, cuándo ver el atardec
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>La Caleta</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Castillo de San Sebastián</span></div><div><b>🔭</b><span>Torre Tavira</span></div><div><b>🎭</b><span>Carnaval</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cádiz</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En una península casi isla en la costa atlántica de Andalucía, a 120 km de Sevilla.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para el casco antiguo. <strong>Dos</strong> con playa y alguna escapada.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es gratis. Catedral y torre, unos pocos euros; Torre Tavira, con entrada.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Tres mil años junto al mar</h2></div>
 <p>Los <strong>fenicios</strong> fundaron aquí <strong>Gadir</strong> hace casi tres mil años (la tradición dice que hacia el 1100 a. C.) y por eso Cádiz presume de ser la ciudad más antigua de Occidente. Fue romana (<em>Gades</em>), musulmana y, en el siglo XVIII, la gran puerta del comercio con América, cuando se llenó de casas de comerciantes con <strong>torres vigía</strong> para ver llegar los barcos. Aquí se aprobó en 1812 la primera Constitución española, «La Pepa».</p>
 

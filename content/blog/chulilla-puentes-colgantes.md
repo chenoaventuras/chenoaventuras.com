@@ -54,13 +54,6 @@ Te cuento cómo es la ruta paso a paso, cuánto miden los puentes, el Charco Azu
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puentes colgantes</span></div><div><b>🏞️</b><span>Cañón del Turia</span></div><div><b>💧</b><span>Charco Azul</span></div><div><b>🥾</b><span>Ruta de los Pantaneros</span></div><div><b>🌄</b><span>Mirador</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Chulilla</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la comarca de Los Serranos, a unos <strong>60 km de Valencia</strong>, sobre el cañón del río <strong>Turia</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para la ruta de los puentes y el pueblo. <strong>Un día</strong> con comida y castillo.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La ruta es <strong>gratis</strong>. El aparcamiento puede estar regulado los fines de semana.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El camino de los pantaneros</h2></div>
 <p>La ruta sigue el antiguo camino que usaban los trabajadores del pantano, los <strong>«pantaneros»</strong>, para moverse por el cañón. Los puentes originales desaparecieron con la gran <strong>riada del Turia de 1957</strong>, la misma que inundó Valencia, y en <strong>2013</strong> se reconstruyeron como puentes colgantes para senderistas. Desde entonces, la ruta se ha hecho famosísima.</p>
 <p>El cañón también es conocido en todo el mundo por la <strong>escalada deportiva</strong>: sus paredes de caliza tienen cientos de vías, y es habitual ver escaladores colgados mientras caminas por abajo.</p>

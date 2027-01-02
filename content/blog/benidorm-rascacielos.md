@@ -67,12 +67,7 @@ Te cuento por qué un pueblo de pescadores acabó así y dónde ver su skyline �
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏙️</b><span>Rascacielos</span></div><div><b>🌇</b><span>Skyline</span></div><div><b>🏝️</b><span>Isla</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>🛵</b><span>Vespa y bikini</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Benidorm</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Costa Blanca</strong> (Alicante), a unos 45 minutos del aeropuerto de Alicante.</p></div>
-<div class="guide__tip"><h3>🏙️ Rascacielos</h3><p>Tiene la mayor cantidad de rascacielos de España. El más alto, el <strong>Intempo</strong>, supera los 190 metros.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear y ver el skyline: <strong>gratis</strong>.</p></div>
-</div>
+<p><strong>🏙️ Rascacielos:</strong> Tiene la mayor cantidad de rascacielos de España. El más alto, el <strong>Intempo</strong>, supera los 190 metros.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Por qué Benidorm creció hacia arriba</h2></div>
 <p>En los años 50 era un pueblo de pescadores. Su alcalde, Pedro Zaragoza, apostó por el turismo y por un modelo: <strong>construir en altura</strong> para dejar más espacio libre entre edificios y que todos vieran el mar. Hoy Benidorm tiene unos 77.000 habitantes, pero en verano llega a <strong>400.000</strong>.</p><div class="guide__legend"><h3>👙 El bikini y la Vespa</h3><p>Cuenta la historia que en los años 50 el alcalde se fue <strong>en Vespa hasta Madrid</strong> para defender ante Franco que las turistas pudieran llevar bikini en las playas de Benidorm. Lo consiguió.</p></div><div class="guide__legend"><h3>🏢 El Intempo</h3><p>Su rascacielos más alto, el <strong>Intempo</strong>, son dos torres unidas arriba por una pieza dorada en forma de M. Es uno de los edificios de viviendas más altos de Europa.</p></div>
@@ -83,7 +78,6 @@ Te cuento por qué un pueblo de pescadores acabó así y dónde ver su skyline �
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/benidorm-rascacielos/portada.webp" alt="Skyline de Benidorm al atardecer" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El skyline al atardecer</h3><p>Desde lejos, al caer el sol, parece Manhattan.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/benidorm-que-ver/cruz.webp" alt="La Cruz de Benidorm, en la Serra Gelada" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Cruz de Benidorm</h3><p>Sube a la cruz de la Serra Gelada: la mejor vista de todo el skyline y las playas.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

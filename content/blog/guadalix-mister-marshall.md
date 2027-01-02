@@ -65,13 +65,6 @@ Te cuento la historia de la película y qué queda de ella en el pueblo 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎬</b><span>Bienvenido, Mister Marshall</span></div><div><b>🗿</b><span>Escultura</span></div><div><b>🪧</b><span>Placa de Berlanga</span></div><div><b>🏛️</b><span>El balcón del alcalde</span></div><div><b>🎉</b><span>Fiesta en abril</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Guadalix</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>sierra norte de Madrid</strong>, a unos 50 minutos de la capital.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>una hora</strong> ves el pueblo y los rincones de la película.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Villar del Río era Guadalix</h2></div>
 <p>En la película, el pueblo se llama <strong>Villar del Río</strong>, un pueblo castellano que se disfraza de andaluz para recibir a los americanos del Plan Marshall con la esperanza de que les den ayudas. Al final, la caravana de los americanos pasa a toda velocidad... y no para.</p><p>Se estrenó en <strong>1953</strong> en el cine Callao de Madrid y es una sátira genial de la España de la época. <strong>Pepe Isbert</strong> hacía de alcalde, y <strong>Lolita Sevilla</strong> cantaba la famosa «Coplilla de las divisas».</p><div class="guide__legend"><h3>🎬 El reestreno en el pueblo</h3><p>En <strong>2002</strong>, la película se volvió a estrenar en el propio Guadalix, medio siglo después. Algunos vecinos que hicieron de extras se vieron otra vez en pantalla.</p></div>
 

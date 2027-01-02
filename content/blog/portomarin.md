@@ -65,13 +65,6 @@ Te cuento cómo fue y qué se ve cuando baja el agua 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌊</b><span>Pueblo sumergido</span></div><div><b>⛪</b><span>San Nicolás</span></div><div><b>🏘️</b><span>Pueblo nuevo</span></div><div><b>🥾</b><span>Camino de Santiago</span></div><div><b>🍷</b><span>Fiesta del aguardiente</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Portomarín</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Camino Francés</strong> de Santiago, a unos 35 km de Lugo, junto al río Miño.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>una o dos horas</strong> ves el pueblo con calma.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El traslado del pueblo</h2></div>
 <p>El antiguo Portomarín creció junto a un <strong>puente romano</strong> sobre el Miño, en el Camino de Santiago. En <strong>1962</strong>, al construirse el embalse de Belesar, el pueblo se trasladó al vecino <strong>Monte do Cristo</strong>.</p><p>Los edificios más importantes se reconstruyeron arriba. La joya es la <strong>iglesia de San Nicolás</strong>, una iglesia-fortaleza románica de la Orden de San Juan: sus piedras se <strong>numeraron</strong> y se montaron de nuevo. Aún se ven los números en algunos sillares.</p><div class="guide__legend"><h3>🏚️ Cuando baja el agua</h3><p>En épocas de sequía el embalse baja y aparecen los <strong>restos del pueblo viejo</strong>: muros, calles y el antiguo puente.</p></div><div class="guide__legend"><h3>🥃 La fiesta del aguardiente</h3><p>El Domingo de Resurrección se celebra la <strong>Festa da Augardente</strong> en la plaza de la iglesia.</p></div>
 

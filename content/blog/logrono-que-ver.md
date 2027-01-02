@@ -63,13 +63,6 @@ Te cuento qué ver, cómo ir de pinchos como un local, sus fiestas del vino y la
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Calle Laurel</span></div><div><b>⛪</b><span>Concatedral de la Redonda</span></div><div><b>⛪</b><span>San Bartolomé</span></div><div><b>🌉</b><span>Puente de Piedra</span></div><div><b>🍢</b><span>Pinchos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Logroño</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A orillas del <strong>Ebro</strong>, en La Rioja. A unos 90 km de Pamplona, 140 de Bilbao y 330 de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para la ciudad y una noche de pinchos. <strong>Un fin de semana</strong> con bodegas y escapadas.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Los monumentos principales son <strong>gratis</strong>. Las bodegas cobran la visita con cata.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Lo primero</span><h2>La calle Laurel: cómo ir de pinchos</h2></div>
 <p><img src="/assets/img/blog/logrono-que-ver/laurel.webp" alt="Calle del Laurel de Logroño con sus bares de pinchos" loading="lazy" decoding="async" /></p>
 <p>La <strong>calle del Laurel</strong> es una calle estrecha del casco antiguo con decenas de bares pegados unos a otros. Junto con la <strong>calle San Juan</strong> y la <strong>travesía de Laurel</strong> y <strong>San Agustín</strong>, forma «la senda de los elefantes», como se la llamaba antiguamente porque los que la recorrían acababan con la trompa.</p>

@@ -47,12 +47,7 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo medieval</span></div><div><b>🛖</b><span>Poblado cántabro</span></div><div><b>🐴</b><span>Caballos sueltos</span></div><div><b>⛷️</b><span>Alto Campoo cerca</span></div><div><b>🏞️</b><span>Valle de Campoo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Argüeso</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Hermandad de Campoo de Suso</strong>, a unos 20 minutos de Reinosa.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Entre <strong>1 y 1,5 horas</strong> para el castillo y su entorno. Medio día si sumas el poblado.</p></div>
-<div class="guide__tip"><h3>🎟️ Visitas</h3><p><strong>3 €</strong>. Abre todo el año, a veces con <strong>visitas teatralizadas</strong>. En invierno, de 9:30 a 15:00 (sábados, también de 16:00 a 18:00). Es el <a href="https://www.castillodeargueso.com/horario" target="_blank" rel="noopener">horario oficial</a>.</p></div>
-</div>
+<p><strong>🎟️ Visitas:</strong> <strong>3 €</strong>. Abre todo el año, a veces con <strong>visitas teatralizadas</strong>. En invierno, de 9:30 a 15:00 (sábados, también de 16:00 a 18:00). Es el <a href="https://www.castillodeargueso.com/horario" target="_blank" rel="noopener">horario oficial</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Argüeso</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

@@ -65,13 +65,6 @@ Casonas con escudos, balcones de madera llenos de flores, una colegiata románic
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Colegiata</span></div><div><b>🏘️</b><span>Calles empedradas</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏛️</b><span>Casonas blasonadas</span></div><div><b>🎨</b><span>Altamira</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Santillana del Mar</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el centro de <strong>Cantabria</strong>, a unos <strong>30 km de Santander</strong> (media hora en coche) y muy cerca de Torrelavega.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El pueblo en <strong>2-3 horas</strong>. Con la Neocueva de Altamira, <strong>un día completo</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. La colegiata tiene entrada y el Museo de Altamira cuesta unos <strong>3 €</strong> (gratis sábados por la tarde y domingos).</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Ni santa, ni llana, ni con mar</h2></div>
 <p>El nombre viene de <strong>Sancta Iuliana</strong>, santa Juliana, cuyas reliquias trajeron aquí unos monjes en la Edad Media. Alrededor de su monasterio creció el pueblo, que acabó llenándose de casonas de hidalgos y torres medievales. Lo de la mar tiene trampa: el municipio llega a la costa, pero el pueblo está tierra adentro.</p><div class="guide__legend"><h3>📖 «El pueblo más bonito de España»</h3><p>La frase se le atribuye a <strong>Jean-Paul Sartre</strong>, y el pueblo la lleva con orgullo. Sea o no suya, el casco histórico se conserva tan bien que fue declarado conjunto histórico-artístico ya en 1889.</p></div>
 

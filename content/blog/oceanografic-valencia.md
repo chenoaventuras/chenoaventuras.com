@@ -54,13 +54,7 @@ Te cuento cuánto cuesta, el horario, cómo ahorrar con las combinadas y cómo l
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐳</b><span>Belugas</span></div><div><b>🦈</b><span>Túnel de tiburones</span></div><div><b>🐬</b><span>Delfines incluidos</span></div><div><b>🐧</b><span>Ártico y Antártico</span></div><div><b>🅿️</b><span>Parking 800 plazas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Oceanogràfic</h2></div>
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Cambia según el día: general de <strong>37 a 44,70 €</strong>; infantil (4-12), de <strong>27,45 a 33,20 €</strong>. Menores de 4, gratis.</p></div>
-<div class="guide__tip"><h3>🕙 Horario</h3><p>Desde las <strong>10:00</strong>; el cierre varía según el día. Taquillas, una hora antes.</p></div>
-<div class="guide__tip"><h3>⏱️ Duración</h3><p>De <strong>3 a 4 horas</strong>. Ve con tiempo para los pases de delfines.</p></div>
-<div class="guide__tip"><h3>💡 Ahorra</h3><p>Las <strong>entradas combinadas</strong> con el Hemisfèric o el Museu de les Ciències salen mejor que por separado.</p></div>
-</div>
+<p><strong>💡 Ahorra:</strong> Las <strong>entradas combinadas</strong> con el Hemisfèric o el Museu de les Ciències salen mejor que por separado.</p>
 
 <div class="guide__head"><span class="eyebrow">Precios</span><h2>Entradas del Oceanogràfic en 2027</h2></div>
 <p>El precio depende del día que elijas. Estos son los topes de la tarifa oficial:</p>

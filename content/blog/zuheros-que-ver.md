@@ -49,13 +49,6 @@ Te cuento qué ver y cómo organizar la visita 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo en la roca</span></div><div><b>🏘️</b><span>Pueblo blanco</span></div><div><b>🦇</b><span>Cueva prehistórica</span></div><div><b>🥾</b><span>Cañón del Bailón</span></div><div><b>🧀</b><span>Queso de cabra</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Zuheros</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de <strong>Córdoba</strong>, en las Sierras Subbéticas, a algo más de una hora de la capital.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el pueblo. Un día entero si visitas la cueva y haces la ruta del Bailón.</p></div>
-<div class="guide__tip"><h3>🌸 Cuándo ir</h3><p>A finales de invierno, con los <strong>almendros en flor</strong>, o en primavera y otoño para caminar.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Zuheros</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/zuheros-que-ver/castillo.webp" alt="Castillo de Zuheros sobre la roca junto a la plaza" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El castillo</h3><p>De origen musulmán y reformado tras la conquista cristiana, parece nacer de la propia roca. Se visita con el museo del pueblo.</p></div></li>

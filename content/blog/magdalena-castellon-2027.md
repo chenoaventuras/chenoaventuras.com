@@ -117,7 +117,7 @@ En **2027** van del **27 de febrero al 7 de marzo**. Te cuento las fechas y qué
 
 <p>Si te gustan las fiestas valencianas, mira las <a href="/blog/fallas-valencia-2027.html">Fallas de Valencia 2027</a>, y para el invierno, la <a href="/blog/navidad-en-castellon.html">Navidad en Castellón</a>.</p>
 
-<p>📅 Más fiestas de 2027: <a href="/blog/fallas-valencia-2027.html">Fallas de Valencia</a> · <a href="/blog/la-tomatina-bunol-2027.html">La Tomatina</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+<p>📅 Más fiestas de 2027: <a href="/blog/la-tomatina-bunol-2027.html">La Tomatina</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-peniscola.html">castillo de Peñíscola</a>.</p>
 

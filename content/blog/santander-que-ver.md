@@ -96,13 +96,6 @@ Te cuento qué ver, la historia del gran incendio que cambió la ciudad, sus pla
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio de la Magdalena</span></div><div><b>🏖️</b><span>El Sardinero</span></div><div><b>🎨</b><span>Centro Botín</span></div><div><b>🚶</b><span>Paseo de Pereda</span></div><div><b>⚓</b><span>Bahía</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Santander</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa de <strong>Cantabria</strong>, a unos 100 km de Bilbao y 390 de Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para la ciudad. Con <strong>4 días</strong>, úsala de base para ver los alrededores.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La península y las playas son gratis. Palacio y Centro Botín, con entrada.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>De balneario real a ciudad nueva</h2></div>
 <p>A finales del siglo XIX, Santander se puso de moda como destino de baños de mar para la aristocracia. La ciudad regaló al rey <strong>Alfonso XIII</strong> un palacio en la península de la Magdalena, construido entre 1908 y 1912, y la familia real veraneó aquí durante años. Pero la historia de la ciudad también tiene dos tragedias: en <strong>1893</strong>, el barco <strong>Cabo Machichaco</strong>, cargado de dinamita, explotó en el puerto y causó cientos de muertos; y en <strong>febrero de 1941</strong>, un <strong>incendio</strong> avivado por el viento sur arrasó durante dos días el casco histórico, dejando sin hogar a miles de personas. El centro se reconstruyó por completo, y por eso hoy Santander tiene un aire más moderno.</p>
 

@@ -53,12 +53,7 @@ Te cuento su historia (incluida la erupción submarina de 2011), por qué el mar
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🤿</b><span>Buceo</span></div><div><b>🌋</b><span>Volcán Tagoro</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🪨</b><span>Lavas cordadas</span></div><div><b>🌊</b><span>Mar de las Calmas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de La Restinga</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>punta sur de El Hierro</strong>, municipio de El Pinar, a unos <strong>50 minutos en coche</strong> de Valverde.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el pueblo, Tacorón y las lavas; <strong>dos o tres días</strong> si vienes a bucear.</p></div>
-<div class="guide__tip"><h3>🤿 Lo imprescindible</h3><p>Una inmersión o un bautismo de buceo en la <strong>reserva marina</strong>. Si no buceas, snorkel con el mar en calma.</p></div>
-</div>
+<p><strong>🤿 Lo imprescindible:</strong> Una inmersión o un bautismo de buceo en la <strong>reserva marina</strong>. Si no buceas, snorkel con el mar en calma.</p>
 
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>De caserío de pescadores a capital del buceo</h2></div>
 <p>La Restinga es un pueblo joven. Empezó a formarse en la <strong>década de 1960</strong> como un pequeño caserío de pescadores alrededor del puerto, con familias llegadas en buena parte desde <strong>La Gomera</strong>. La pesca artesanal, con barquillos y caña, fue durante décadas su forma de vida, y en el muelle todavía se ve cómo llegan las capturas del día.</p>

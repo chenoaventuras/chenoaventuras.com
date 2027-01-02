@@ -62,9 +62,6 @@ Es la leyenda del **Hombre Pez**, y el pueblo donde nació es uno de los más bo
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Liérganes</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el valle del río Miera, a <strong>25 km de Santander</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un par de horas</strong> para el casco histórico.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>.</p></div>
 <div class="guide__tip"><h3>🏛️ Conjunto histórico</h3><p>Su casco antiguo está declarado Conjunto Histórico-Artístico, lleno de casonas de los siglos XVII y XVIII.</p></div>
 <div class="guide__tip"><h3>⛰️ Las Tetas</h3><p>Los montes gemelos <strong>Marimón y Cotillamón</strong>, que todo el mundo llama «las Tetas de Liérganes».</p></div>
 <div class="guide__tip"><h3>♨️ Balneario</h3><p>Liérganes tiene un balneario histórico de aguas sulfurosas.</p></div>

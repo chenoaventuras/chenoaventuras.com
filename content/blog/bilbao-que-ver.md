@@ -64,13 +64,6 @@ Te cuento qué ver, cuánto cuesta el Guggenheim, dónde comer pintxos, cómo su
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎨</b><span>Guggenheim</span></div><div><b>🏘️</b><span>Casco Viejo</span></div><div><b>🍢</b><span>Pintxos</span></div><div><b>🌉</b><span>Paseo de la ría</span></div><div><b>🛒</b><span>Mercado de la Ribera</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Bilbao</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Bizkaia</strong>, a orillas de la ría del Nervión, a unos 14 km del mar.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> con museos, Getxo o Gaztelugatxe.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Guggenheim <strong>17 €</strong>; funicular unos <strong>3 €</strong>. Pasear la ría y el Casco Viejo, gratis.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El «efecto Guggenheim»</h2></div>
 <p>Bilbao creció con el hierro, la siderurgia y los astilleros. Cuando la industria entró en crisis en los años ochenta, la ría estaba contaminada y la ciudad, deprimida. La apuesta fue transformarla: limpiar la ría, construir el metro de Norman Foster y, sobre todo, el <strong>Museo Guggenheim</strong> de Frank Gehry, inaugurado en <strong>1997</strong>. El éxito fue tan grande que se acuñó un término: el <strong>«efecto Guggenheim»</strong>, que estudian urbanistas de todo el mundo.</p>
 

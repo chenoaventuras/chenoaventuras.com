@@ -49,13 +49,7 @@ Te cuento cuánto cuestan las entradas, el horario, la visita nocturna y qué ve
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐉</b><span>Tejado del dragón</span></div><div><b>💙</b><span>Patio de luces</span></div><div><b>🎧</b><span>Audioguía incluida</span></div><div><b>🌙</b><span>Visita nocturna</span></div><div><b>👶</b><span>Niños gratis</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Casa Batlló</h2></div>
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Visita general <strong>desde 29 €</strong>; nocturna <strong>desde 39 €</strong>. Niños de 0 a 12 años, <strong>gratis</strong>.</p></div>
-<div class="guide__tip"><h3>🕙 Horario</h3><p>Todos los días, de unas <strong>9:00 a 22:30</strong>. Última admisión, 21:30.</p></div>
-<div class="guide__tip"><h3>⏱️ Duración</h3><p>Unos <strong>75 minutos</strong>, con audioguía en 15 idiomas y tableta con realidad aumentada.</p></div>
-<div class="guide__tip"><h3>💡 Ahorra</h3><p>Comprando con antelación hay descuentos de hasta <strong>16 € por persona</strong>, según la web oficial.</p></div>
-</div>
+<p><strong>💡 Ahorra:</strong> Comprando con antelación hay descuentos de hasta <strong>16 € por persona</strong>, según la web oficial.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en la Casa Batlló</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

@@ -53,12 +53,7 @@ Te cuento su historia y cómo disfrutar de la península de Formentor aunque no 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏨</b><span>Hotel histórico</span></div><div><b>🌊</b><span>Playa</span></div><div><b>🏖️</b><span>Terraza</span></div><div><b>🌄</b><span>Mirador del Colomer</span></div><div><b>📚</b><span>Premios Formentor</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Formentor</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>península de Formentor</strong>, a unos 20 minutos de Port de Pollença.</p></div>
-<div class="guide__tip"><h3>🚗 Acceso</h3><p>En verano la carretera al faro tiene <strong>restricciones para coches</strong> y hay autobús lanzadera. Consulta antes.</p></div>
-<div class="guide__tip"><h3>🏖️ Playa</h3><p>La <strong>playa de Formentor</strong> es pública aunque esté junto al hotel.</p></div>
-</div>
+<p><strong>📍 Dónde está:</strong> En la <strong>península de Formentor</strong>, a unos 20 minutos de Port de Pollença.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un hotel de leyenda</h2></div>
 <p>Lo construyó el argentino <strong>Adan Diehl</strong>, amante del arte, en terrenos que habían sido del poeta mallorquín Miquel Costa i Llobera. Desde su apertura en 1929 fue punto de encuentro de artistas, escritores, políticos y estrellas de Hollywood. Se dice que <strong>Grace Kelly y Rainiero</strong> pasaron aquí parte de su luna de miel.</p><div class="guide__legend"><h3>📚 Los premios Formentor</h3><p>En los años 60 el hotel acogió los <strong>Coloquios de Formentor</strong>, reuniones de grandes escritores y editores europeos que crearon un premio literario internacional.</p></div><div class="guide__legend"><h3>✨ Nueva etapa</h3><p>Tras una larga reforma, reabrió en <strong>2025</strong> como hotel de lujo de la cadena Four Seasons.</p></div>
@@ -69,7 +64,6 @@ Te cuento su historia y cómo disfrutar de la península de Formentor aunque no 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/hotel-formentor/terraza.webp" alt="Terraza histórica del Hotel Formentor" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La terraza</h3><p>Donde se tomaban el café las celebridades de la época.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/hotel-formentor/colomer.webp" alt="Mirador del Mal Pas e islote del Colomer" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Mirador del Colomer</h3><p>Acantilados de 200 metros y el islote del Colomer. Imprescindible.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

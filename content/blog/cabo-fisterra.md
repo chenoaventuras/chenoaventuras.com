@@ -52,13 +52,7 @@ Te cuento qué ver, cómo llegar desde Santiago y cuándo ir 👇
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Cabo de Fisterra</h2></div>
 <div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Muxía</strong></span><b>31 km · 45 min</b></li><li><span>Desde <strong>Santiago</strong></span><b>85 km · casi 1 h 30 min</b></li><li><span>Desde <strong>A Coruña</strong></span><b>107 km · 1 h 30 min</b></li><li><span>Desde <strong>Vigo</strong></span><b>162 km · 2 h 15 min</b></li></ul><p>En coche desde <strong>Santiago</strong>, algo menos de hora y media hasta el pueblo de Fisterra; desde allí una carretera estrecha sube al faro. En verano y al atardecer el aparcamiento de arriba se llena: puedes dejar el coche antes y caminar.</p><p><strong>Sin coche:</strong> la forma más cómoda es una excursión desde Santiago, como la de <a href="https://www.civitatis.com/es/santiago-de-compostela/excursion-finisterre-costa-morte/?aid=110968" target="_blank" rel="noopener sponsored">Finisterre, Muxía y la Costa da Morte</a> o la versión <a href="https://www.civitatis.com/es/santiago-de-compostela/excursion-finisterre-costa-morte-grupo-reducido/?aid=110968" target="_blank" rel="noopener sponsored">en grupo reducido</a>. Hay otra con <a href="https://www.civitatis.com/es/santiago-de-compostela/finisterre-mugia-cabo-vilan-barco/?aid=110968" target="_blank" rel="noopener sponsored">paseo en barco y Cabo Vilán</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Faro+de+Fisterra" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al faro de Fisterra</a></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Cabo de Fisterra</h2></div>
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Costa da Morte</strong> (A Coruña), a unos <strong>89 km de Santiago</strong> por el Camino.</p></div>
-<div class="guide__tip"><h3>💶 Precio</h3><p><strong>Gratis</strong>: el cabo y el entorno del faro son de acceso libre.</p></div>
-<div class="guide__tip"><h3>🌅 Cuándo ir</h3><p>Al <strong>atardecer</strong>, aunque con niebla o temporal el cabo también impresiona.</p></div>
-<div class="guide__tip"><h3>🧥 Qué llevar</h3><p>Algo de <strong>abrigo</strong>: el viento del Atlántico sopla fuerte casi todo el año.</p></div>
-</div>
+<p><strong>🧥 Qué llevar:</strong> Algo de <strong>abrigo</strong>: el viento del Atlántico sopla fuerte casi todo el año.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en el Cabo de Fisterra</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

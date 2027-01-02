@@ -57,13 +57,6 @@ Te cuento qué ver en Ávila, cómo subir a la muralla (y cuándo es gratis), el
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla</span></div><div><b>⛪</b><span>Catedral-fortaleza</span></div><div><b>⛪</b><span>San Vicente</span></div><div><b>✝️</b><span>Santa Teresa</span></div><div><b>🥩</b><span>Chuletón</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ávila</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A unos <strong>110 km de Madrid</strong>, a más de 1.100 metros de altitud: es la capital de provincia más alta de España.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> si quieres sumar Gredos o ir con calma.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Muralla: <strong>8 €</strong> (5 € reducida). <strong>Gratis los martes de 14:00 a 16:00</strong>, salvo festivos.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La joya</span><h2>La muralla de Ávila</h2></div>
 <p><img src="/assets/img/blog/avila-que-ver/muralla.webp" alt="Murallas de Ávila con sus torres" loading="lazy" decoding="async" /></p>
 <p>Se levantó sobre todo en el <strong>siglo XII</strong>, tras la repoblación cristiana de la ciudad, aprovechando restos de murallas anteriores y hasta piedras de tumbas romanas, que todavía se ven encajadas en algunos tramos. Sus torres, llamadas <strong>cubos</strong>, están tan juntas que desde lejos la muralla parece un peine de piedra. En <strong>1985</strong> la ciudad vieja fue declarada <strong>Patrimonio de la Humanidad</strong>.</p>

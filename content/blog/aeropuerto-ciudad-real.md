@@ -47,12 +47,7 @@ Te cuento su historia y en qué se ha convertido 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✈️</b><span>Aeropuerto sin vuelos</span></div><div><b>💶</b><span>1.100 millones</span></div><div><b>📏</b><span>Pista larguísima</span></div><div><b>🏗️</b><span>Obra gigante</span></div><div><b>📉</b><span>Poco uso</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del aeropuerto</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Entre <strong>Ciudad Real y Puertollano</strong>, junto a la A-41.</p></div>
-<div class="guide__tip"><h3>🚫 ¿Se puede visitar?</h3><p>Es un recinto <strong>privado</strong>. Se ve desde las carreteras de alrededor.</p></div>
-<div class="guide__tip"><h3>✈️ Hoy</h3><p>Se usa para <strong>mantenimiento y aparcamiento de aviones</strong>, carga y vuelos privados.</p></div>
-</div>
+<p><strong>✈️ Hoy:</strong> Se usa para <strong>mantenimiento y aparcamiento de aviones</strong>, carga y vuelos privados.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Del sueño al aeropuerto fantasma</h2></div>
 <p>Fue el <strong>primer aeropuerto internacional privado</strong> construido en España. Se llamó «Aeropuerto Don Quijote» y luego «Madrid Sur», porque la idea era atraer a pasajeros de Madrid con el AVE. Abrió en <strong>diciembre de 2008</strong>, pero las aerolíneas se fueron marchando y en <strong>abril de 2012</strong> cerró.</p><p>Tras años de juicios, se llegó a subastar y en una de las pujas alguien ofreció solo <strong>10.000 euros</strong>. Volvió a abrir en <strong>2019</strong> con otro plan de negocio.</p><div class="guide__legend"><h3>🛬 Un aparcamiento de aviones</h3><p>Durante la pandemia, muchas aerolíneas dejaron aquí sus aviones parados. Ver decenas de aviones juntos en medio de La Mancha es de lo más surrealista.</p></div><div class="guide__legend"><h3>🚄 La estación que nunca se hizo</h3><p>Iba a ser el primer aeropuerto de España con estación de AVE propia. La estación nunca llegó a funcionar.</p></div>

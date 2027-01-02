@@ -56,13 +56,6 @@ Hoy la **Villa Romana La Olmeda** es uno de los yacimientos romanos más especta
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🖼️</b><span>Mosaicos romanos</span></div><div><b>🏛️</b><span>Peristilo</span></div><div><b>🔥</b><span>Hipocausto</span></div><div><b>🛁</b><span>Termas</span></div><div><b>🏺</b><span>Museo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de La Olmeda</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Pedrosa de la Vega</strong>, en el norte de <strong>Palencia</strong>, a 5 km de Saldaña y unos 60 km de la capital.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Hora y media</strong> para la villa. <strong>Medio día</strong> si sumas el museo de Saldaña.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>5 €</strong> (3 € reducida, gratis hasta los 12 años), con el museo de Saldaña incluido, y <strong>gratis los martes</strong> desde las 15:00. <strong>Horario:</strong> de martes a domingo, de 10:30 a 18:30.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un palacio en el campo palentino</h2></div>
 <p>No era una simple casa de campo: era la residencia de un gran terrateniente romano, con casi <strong>3.000 m²</strong> de vivienda organizada alrededor de un gran patio con galerías (el peristilo), torres en las esquinas y unas termas privadas.</p>
 <p>Hubo una primera villa desde finales del siglo I, pero lo que ves hoy es sobre todo la gran reforma del <strong>siglo IV</strong>, cuando sus dueños la llenaron de mosaicos. Se abandonó probablemente en el siglo VI y la tierra la tapó durante casi 1.500 años, lo que la protegió de saqueos.</p>

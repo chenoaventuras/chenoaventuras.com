@@ -53,12 +53,7 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Teatro romano</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🌉</b><span>Puente sobre el Guadiana</span></div><div><b>🗿</b><span>Hernán Cortés</span></div><div><b>🌅</b><span>Vistas a la vega</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Medellín</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>vega del Guadiana</strong>, a unos 40 km de Mérida y junto a Don Benito.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Unas <strong>dos o tres horas</strong> para el teatro, el castillo y el puente.</p></div>
-<div class="guide__tip"><h3>🎟️ Visita</h3><p>Entrada de <strong>pocos euros</strong>. En invierno abre de <strong>10:00 a 14:00</strong> y de <strong>15:30 a 18:00</strong>, y suele cerrar los lunes.</p></div>
-</div>
+<p><strong>🎟️ Visita:</strong> Entrada de <strong>pocos euros</strong>. En invierno abre de <strong>10:00 a 14:00</strong> y de <strong>15:30 a 18:00</strong>, y suele cerrar los lunes.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Medellín</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

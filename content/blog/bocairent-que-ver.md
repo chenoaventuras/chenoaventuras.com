@@ -51,8 +51,6 @@ Te cuento qué ver, cuánto cuestan las visitas y qué tener en cuenta 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Bocairent</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la comarca de la <strong>Vall d'Albaida</strong>, en el interior de la provincia de Valencia, cerca de Ontinyent.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para el casco, las Covetes y la plaza de toros sin prisas.</p></div>
 <div class="guide__tip"><h3>🎟️ Visitas</h3><p>Covetes dels Moros <strong>4 €</strong>, plaza de toros <strong>3 €</strong>, iglesia <strong>3 €</strong> y Cava de Sant Blai <strong>2,50 €</strong>.</p></div>
 <div class="guide__tip"><h3>ℹ️ Oficina de turismo</h3><p>Plaça de l'Ajuntament, 2. Tel. 96 290 50 62.</p></div>
 </div>

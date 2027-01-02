@@ -56,12 +56,7 @@ Te cuento qué ver, la historia de la ciudad, sus leyendas y cómo combinarla co
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral de Vandelvira</span></div><div><b>🏰</b><span>Castillo de Santa Catalina</span></div><div><b>🛁</b><span>Baños árabes</span></div><div><b>🏛️</b><span>Palacio de Villardompardo</span></div><div><b>🫒</b><span>Aceite de oliva</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Jaén</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el norte de <strong>Andalucía</strong>, a unos 95 km de Granada y 110 de Córdoba.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para la ciudad; dos con Úbeda y Baeza.</p></div>
-<div class="guide__tip"><h3>🫒 Lo típico</h3><p><strong>Aceite de oliva</strong> y tapas gratis con la bebida en muchos bares.</p></div>
-</div>
+<p><strong>🫒 Lo típico:</strong> <strong>Aceite de oliva</strong> y tapas gratis con la bebida en muchos bares.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>De fortaleza de frontera a capital del olivo</h2></div>
 <p>Jaén fue una ciudad importante en época musulmana, <strong>Yayyan</strong>, protegida por su castillo en el cerro de Santa Catalina. En <strong>1246</strong>, el rey <strong>Fernando III</strong> la conquistó tras un largo asedio, y durante dos siglos fue la gran fortaleza de frontera frente al reino nazarí de Granada: de ahí su apodo de «Santo Reino». En el siglo XVI se levantó su gran catedral, y a partir del siglo XIX el cultivo del olivo se extendió por toda la provincia hasta convertirla en la <strong>mayor productora de aceite de oliva del mundo</strong>.</p>

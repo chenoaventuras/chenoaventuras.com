@@ -60,12 +60,7 @@ Te cuento qué ver y qué ruta hacer 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Murallas</span></div><div><b>🏰</b><span>Castillo de Carlos V</span></div><div><b>🏘️</b><span>La Marina</span></div><div><b>🌈</b><span>Casas de colores</span></div><div><b>🍢</b><span>Pintxos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Hondarribia</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la desembocadura del <strong>Bidasoa</strong>, frente a Hendaya (Francia), a unos 25 minutos de San Sebastián.</p></div>
-<div class="guide__tip"><h3>⛴️ Cruzar a Francia</h3><p>Una pequeña <strong>lancha</strong> cruza la bahía de Txingudi hasta Hendaya en pocos minutos. Un plan muy curioso.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el casco y La Marina. Un día si subes a Jaizkibel o al faro de Higer.</p></div>
-</div>
+<p><strong>⛴️ Cruzar a Francia:</strong> Una pequeña <strong>lancha</strong> cruza la bahía de Txingudi hasta Hendaya en pocos minutos. Un plan muy curioso.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Una ciudad de frontera</h2></div>
 <p>Por su posición junto a Francia, Hondarribia fue durante siglos una <strong>plaza fuerte</strong> y sufrió varios asedios. El más famoso fue el de <strong>1638</strong>, cuando resistió más de dos meses a las tropas francesas. Cada 8 de septiembre lo recuerda con su gran fiesta, el <strong>Alarde</strong>.</p><div class="guide__legend"><h3>🏰 El castillo de Carlos V</h3><p>En la Plaza de Armas se levanta el castillo que se suele llamar <strong>de Carlos V</strong>, una fortaleza de origen medieval que hoy es Parador de Turismo.</p></div><div class="guide__legend"><h3>🎨 El barrio de La Marina</h3><p>El antiguo barrio de pescadores tiene casas con <strong>balcones de madera pintados de colores</strong> y es la zona de pintxos por excelencia del pueblo.</p></div>
@@ -79,7 +74,6 @@ Te cuento qué ver y qué ruta hacer 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/hondarribia-que-ver/faro.webp" alt="Faro de Higer en Hondarribia" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El faro de Higer</h3><p>En el Cabo de Higer, el punto más al norte de Gipuzkoa. Desde aquí empiezan rutas por la costa de Jaizkibel.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/hondarribia-que-ver/plaza.webp" alt="Plaza de Armas de Hondarribia con el castillo" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La Plaza de Armas</h3><p>Con el castillo-parador a un lado y casas con balcones de colores al otro.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

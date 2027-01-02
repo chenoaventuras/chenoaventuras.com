@@ -61,12 +61,7 @@ Te cuento cómo es, cuánto se tarda en salir y por qué es un plan perfecto par
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌿</b><span>Laberinto de setos</span></div><div><b>📏</b><span>5 km de pasillos</span></div><div><b>🗼</b><span>Mirador</span></div><div><b>🧭</b><span>Truco de la mano</span></div><div><b>🎟️</b><span>Precio</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del laberinto</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Villapresente</strong> (Reocín), a unos 10 minutos de Santillana del Mar y de Torrelavega.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Encontrar el centro y salir lleva entre <strong>45 minutos y más de una hora</strong>, según la suerte.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>5 €</strong> desde los 13 años, 4 € de 7 a 12 y gratis hasta los 6. En 2026 abría de 10:30 a 19:30. <strong>Cerrado hasta Semana Santa de 2027.</strong></p></div>
-</div>
+<p><strong>🎟️ Precio:</strong> <strong>5 €</strong> desde los 13 años, 4 € de 7 a 12 y gratis hasta los 6. En 2026 abría de 10:30 a 19:30. <strong>Cerrado hasta Semana Santa de 2027.</strong></p>
 
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>Cómo es el laberinto</h2></div>
 <p>Lo inauguraron en <strong>2017</strong>. Lo creó Emilio Pérez, un empresario dedicado a los árboles, inspirándose en los laberintos de los jardines ingleses de los siglos XVIII y XIX.</p><p>Ocupa <strong>5.625 m²</strong> de terreno llano y los pasillos miden alrededor de <strong>1 metro de ancho</strong>. Los muros son cipreses de Leyland, tan altos que <strong>no ves nada por encima</strong>.</p><div class="guide__legend"><h3>🧭 El truco de la mano</h3><p>Un truco clásico para salir de muchos laberintos: pon la mano en un muro y no la separes nunca. Tardarás más, pero acabarás saliendo. Aunque aquí lo divertido es perderse.</p></div>

@@ -51,9 +51,7 @@ Te cuento cómo llegar (ojo con el verano), cómo pasar a Macarelleta y cómo di
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cala Macarella</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>costa sur de Menorca</strong>, en el término de Ciutadella, entre Cala en Turqueta y Cala Galdana.</p></div>
 <div class="guide__tip"><h3>🚌 En verano</h3><p>Desde 2018 el acceso en coche se <strong>restringe en temporada alta</strong>: lo normal es ir en el <strong>bus desde Ciutadella</strong>.</p></div>
-<div class="guide__tip"><h3>🚗 Fuera de temporada</h3><p>Se puede llegar en coche al <strong>aparcamiento</strong> (unas 160 plazas) y bajar andando unos minutos por el pinar.</p></div>
 <div class="guide__tip"><h3>⏰ Cuándo ir</h3><p><strong>Primera hora</strong> o <strong>última de la tarde</strong>. En junio y septiembre el agua ya está buena y hay mucha menos gente.</p></div>
 </div>
 

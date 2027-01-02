@@ -85,7 +85,6 @@ Te cuento qué pasó, cómo está ahora y cómo verlo con respeto 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Cumbre Vieja</strong>, en el municipio de El Paso, en el oeste de La Palma (Canarias), a unos 5 km de Los Llanos de Aridane. Lo ves en el <strong>mapa</strong> de abajo.</p></div>
 <div class="guide__tip"><h3>🥾 Visitas</h3><p>Por libre, solo desde los <strong>miradores</strong>. Al cono se llega únicamente con <strong>ruta guiada autorizada</strong> (te lo explico abajo).</p></div>
-<div class="guide__tip"><h3>🙏 Respeto</h3><p>Bajo la lava quedaron casas y fincas. Respeta los accesos cerrados y las zonas privadas.</p></div>
 </div>
 
 <!--seo-->
@@ -142,7 +141,6 @@ Te cuento qué pasó, cómo está ahora y cómo verlo con respeto 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/volcan-tajogaite-la-palma/erupcion.webp" alt="Erupción del volcán de La Palma en 2021" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La erupción</h3><p>Durante semanas, la columna de humo y ceniza se vio desde toda la isla.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/volcan-tajogaite-la-palma/casas.webp" alt="Casas en el campo de lava de La Palma" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El mar de lava</h3><p>Kilómetros de lava negra donde antes había casas, plataneras y carreteras.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

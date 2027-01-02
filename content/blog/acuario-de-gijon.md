@@ -64,9 +64,6 @@ Te cuento qué ver, cuánto dura la visita y qué hacer cerca 👇
 <div class="guide__tip"><h3>🐠 Qué es</h3><p>El <strong>BIOPARC Acuario de Gijón</strong>, inaugurado el 9 de junio de 2006 y abierto al público el día siguiente.</p></div>
 <div class="guide__tip"><h3>🦈 Qué tiene</h3><p>60 tanques de agua dulce y salada, unas 250 especies y 8 tiburones de entre 1,5 y 3 m.</p></div>
 <div class="guide__tip"><h3>🗺️ Visita</h3><p>12 zonas visitables. El acuario calcula <strong>una hora y media</strong> de visita, y todo el recorrido es accesible con rampas y ascensores.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>21,50 €</strong> de 15 a 64 años, <strong>13 €</strong> de 3 a 14, <strong>14 €</strong> para mayores de 65 y gratis para menores de 3. No hace falta reservar.</p></div>
-<div class="guide__tip"><h3>🕙 Horario</h3><p>Abre todos los días a las <strong>10:30</strong>. El cierre cambia según la temporada y la taquilla cierra una hora antes: mira el calendario de su web.</p></div>
-<div class="guide__tip"><h3>📍 Dónde</h3><p>En el paseo de la playa de Poniente, en los antiguos Astilleros del Cantábrico.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>

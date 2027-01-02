@@ -66,9 +66,6 @@ Está a solo 17 km de Santander y es, con diferencia, el plan más famoso de Can
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Parque de Cabárceno</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el municipio de <strong>Penagos</strong>, a unos <strong>17 km de Santander</strong> y 25-30 minutos de Santillana del Mar.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un <strong>día entero</strong>. Hay más de 20 km de carreteras dentro del parque y conviene parar en cada recinto.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio 2026</h3><p>Adulto <strong>25 € / 35 € / 45 €</strong> según temporada (baja, media, alta). Niños de 4 a 12 años, 15 € / 20 € / 25 €. Menores de 4, gratis. La <strong>telecabina va incluida</strong>.</p></div>
 <div class="guide__tip"><h3>🥪 Comida</h3><p><strong>Sí</strong>: puedes entrar con tu comida y hay <strong>zonas de picnic</strong>. También hay restaurantes y cafeterías dentro.</p></div>
 <div class="guide__tip"><h3>🚗 Cómo se visita</h3><p><strong>En tu propio coche</strong>: recorres el parque por carreteras interiores y aparcas junto a cada recinto.</p></div>
 <div class="guide__tip"><h3>🕘 Horario</h3><p>Taquillas de <strong>9:30 a 18:00</strong> de marzo a octubre (9:00 en julio y agosto). En invierno, entre semana hasta las 17:00. Cierra el 24, 25 y 31 de diciembre y el 1 de enero.</p></div>

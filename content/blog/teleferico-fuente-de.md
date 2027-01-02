@@ -65,12 +65,7 @@ Te cuento si está abierto, cuánto cuesta, cuándo ir para no hacer horas de co
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚠</b><span>753 metros</span></div><div><b>⏱️</b><span>Menos de 4 minutos</span></div><div><b>🪨</b><span>Pared</span></div><div><b>🌄</b><span>Mirador del Cable</span></div><div><b>🥾</b><span>Rutas por arriba</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del teleférico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Al final del valle de <strong>Liébana</strong> (Cantabria), a unos 25 km de Potes.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La subida dura <strong>3 minutos y 40 segundos</strong>. Arriba, entre una hora y el día entero.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Ida y vuelta, <strong>20 €</strong> en temporada baja y <strong>30 €</strong> en alta (2026).</p></div>
-</div>
+<p><strong>🎟️ Precio:</strong> Ida y vuelta, <strong>20 €</strong> en temporada baja y <strong>30 €</strong> en alta (2026).</p>
 
 <div class="guide__head"><span class="eyebrow">Precio</span><h2>Precio del teleférico de Fuente Dé</h2></div>
 <div class="guide__howto"><ul class="guide__prices">
@@ -89,7 +84,6 @@ Te cuento si está abierto, cuánto cuesta, cuándo ir para no hacer horas de co
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/teleferico-fuente-de/mirador.webp" alt="Mar de nubes desde el Mirador del Cable" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Mirador del Cable</h3><p>Una plataforma volada sobre el valle. Con mar de nubes, espectacular.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/teleferico-fuente-de/portada.webp" alt="Paisaje de Picos de Europa sobre Fuente Dé" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Rutas por arriba</h3><p>Desde arriba salen rutas fáciles hacia los Puertos de Áliva o hacia Peña Vieja.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

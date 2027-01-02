@@ -55,12 +55,7 @@ Pocos sitios de España juntan tanta leyenda en tan poco espacio 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Monasterio bajo la roca</span></div><div><b>🍷</b><span>Santo Grial</span></div><div><b>⛪</b><span>Monasterio Viejo</span></div><div><b>👑</b><span>Panteón Real</span></div><div><b>🏞️</b><span>Claustro</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de San Juan de la Peña</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la sierra de San Juan de la Peña, a unos <strong>25 km de Jaca</strong>, por Santa Cruz de la Serós.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Monasterio Viejo y Monasterio Nuevo en <strong>2-3 horas</strong>. Suma Santa Cruz de la Serós y Jaca para un día completo.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>12 €</strong>, y 7,50 € la reducida. Incluye los dos monasterios y la iglesia de Santa María. La visita guiada al Viejo es gratis con la entrada.</p></div>
-</div>
+<p><strong>🎟️ Precio:</strong> <strong>12 €</strong>, y 7,50 € la reducida. Incluye los dos monasterios y la iglesia de Santa María. La visita guiada al Viejo es gratis con la entrada.</p>
 
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>El ciervo de Voto y el Santo Grial</h2></div>
 <p>Cuenta la leyenda que un noble llamado <strong>Voto</strong> perseguía a caballo a un ciervo cuando el animal se despeñó y su caballo fue detrás. En plena caída, Voto se encomendó a <strong>San Juan Bautista</strong> y el caballo se detuvo al borde del precipicio. Al bajar encontró una pequeña ermita bajo la roca con el cuerpo de un ermitaño. Voto y su hermano Félix lo dejaron todo para vivir allí, y así empezó el monasterio.</p><div class="guide__legend"><h3>🏆 El Santo Grial</h3><p>La tradición dice que el <strong>cáliz de la Última Cena</strong> llegó a la península y se custodió en San Juan de la Peña durante la Edad Media. En 1399 el rey Martín el Humano se lo llevó a Zaragoza, y hoy se venera en la <strong>catedral de Valencia</strong>. En el monasterio hay una réplica.</p></div>

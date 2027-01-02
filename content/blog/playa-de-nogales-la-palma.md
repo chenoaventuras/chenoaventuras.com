@@ -50,13 +50,7 @@ Te cuento cómo llegar, qué riesgos tiene y qué ver por la zona 👇
 
 <div class="etiles"><div><b>🖤</b><span>Arena negra</span></div><div><b>🌊</b><span>Oleaje fuerte</span></div><div><b>⛰️</b><span>Acantilado verde</span></div><div><b>🚶</b><span>Sendero de 500 m</span></div><div><b>⚠️</b><span>Playa peligrosa</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Nogales</h2></div>
-
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Puntallana</strong>, costa noreste de La Palma.</p></div>
-<div class="guide__tip"><h3>🚶 Acceso</h3><p>Unos <strong>500 m a pie</strong> desde el aparcamiento, con escaleras.</p></div>
-<div class="guide__tip"><h3>⚠️ Mar</h3><p>Oleaje y corrientes fuertes: <strong>mejor desde la orilla</strong>.</p></div>
-</div>
+<p><strong>📍 Dónde está:</strong> En <strong>Puntallana</strong>, costa noreste de La Palma.</p>
 
 <div class="guide__head"><span class="eyebrow">El sitio</span><h2>Una playa salvaje</h2></div>
 

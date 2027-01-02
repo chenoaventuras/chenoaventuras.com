@@ -60,14 +60,6 @@ Y no es lo único. Este pueblo de Ciudad Real tiene una de las plazas mayores m�
 
 <div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p><strong>Almagro</strong> fue uno de los 17 pueblos que compitieron en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Aquí tienes cómo quedó el concurso</a>.</p></div>
 
-
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Almagro</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Campo de Calatrava</strong>, a 23 km de Ciudad Real y a unos <strong>200 km de Madrid</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el pueblo. Un día entero si sumas Calatrava la Nueva o las Tablas de Daimiel.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. Corral de Comedias <strong>8 €</strong>, visita teatralizada <strong>10,50 €</strong> y bono de 3 espacios <strong>9,50 €</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La joya</span><h2>El Corral de Comedias</h2></div>
 <p><img src="/assets/img/blog/almagro-que-ver/corral2.webp" alt="Patio y galerías de madera del Corral de Comedias de Almagro" loading="lazy" decoding="async" /></p>
 <p>Se construyó en <strong>1628</strong>, en pleno Siglo de Oro, cuando las obras de Lope de Vega, Calderón y Tirso de Molina llenaban los patios de toda España. Es un patio rectangular rodeado de galerías de madera pintadas de rojo, con el escenario al fondo y un pozo en medio.</p>

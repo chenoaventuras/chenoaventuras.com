@@ -60,12 +60,7 @@ Te cuento qué ver en los dos pueblos, cómo es el Mirador de Abrante y qué rut
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌄</b><span>Mirador de Abrante</span></div><div><b>🌴</b><span>Bancales</span></div><div><b>🏘️</b><span>Agulo</span></div><div><b>🌊</b><span>Costa norte</span></div><div><b>🏞️</b><span>Valle de Hermigua</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del norte de La Gomera</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>costa norte</strong>, a media hora de San Sebastián de La Gomera.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día o un día</strong>, con una ruta a pie.</p></div>
-<div class="guide__tip"><h3>🌊 Ojo</h3><p>El mar del norte es <strong>bravo</strong>: báñate solo en sitios protegidos.</p></div>
-</div>
+<p><strong>🌊 Ojo:</strong> El mar del norte es <strong>bravo</strong>: báñate solo en sitios protegidos.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Valles de plátanos y caminos de piedra</h2></div>
 <p>El norte de La Gomera recibe la humedad de los alisios y por eso es la parte más verde de la isla. Durante siglos, sus valles se llenaron de cultivos en bancales: primero caña de azúcar y viña, y después <strong>plátanos</strong>. Como la costa es abrupta y no había puertos, se construyeron <strong>pescantes</strong>, grandes estructuras sobre el mar desde las que se cargaban los barcos con grúas. Agulo fue fundado a principios del siglo XVII por colonos llegados de Tenerife, y durante mucho tiempo los pueblos del norte vivieron muy aislados, comunicados por caminos de piedra y por el mar. Por eso aquí se conservó tan vivo el <strong>silbo gomero</strong>, el lenguaje silbado que la UNESCO declaró Patrimonio Inmaterial de la Humanidad.</p>

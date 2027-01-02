@@ -61,12 +61,7 @@ Te cuento qué ver, los mejores miradores, cómo ir de pintxos sin agobiarte, su
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>La Concha</span></div><div><b>🏘️</b><span>Parte Vieja</span></div><div><b>🌊</b><span>Peine del Viento</span></div><div><b>🏛️</b><span>Kursaal</span></div><div><b>🍢</b><span>Pintxos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de San Sebastián</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa de <strong>Gipuzkoa</strong>, a 20 km de Francia y 100 km de Bilbao.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo esencial. <strong>Dos o tres</strong> para disfrutarla con calma y comer bien.</p></div>
-<div class="guide__tip"><h3>💶 Ojo</h3><p>No es barata: alojamiento y pintxos tienen precios altos, sobre todo en verano.</p></div>
-</div>
+<p><strong>💶 Ojo:</strong> No es barata: alojamiento y pintxos tienen precios altos, sobre todo en verano.</p>
 
 <div class="guide__head"><span class="eyebrow">La bahía</span><h2>La Concha y sus playas</h2></div>
 <p>La <strong>playa de la Concha</strong> es el emblema de la ciudad: una curva perfecta de arena dorada, con la barandilla blanca del paseo (la famosa <strong>barandilla de la Concha</strong>), el antiguo balneario de La Perla y la <strong>isla de Santa Clara</strong> en el centro de la bahía. A continuación está <strong>Ondarreta</strong>, más tranquila, y al otro lado del río Urumea, la <strong>Zurriola</strong>, en el barrio de Gros, la playa de los surfistas.</p>

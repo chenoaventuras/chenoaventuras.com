@@ -73,12 +73,7 @@ Es gratis, no hay que reservar y es apta para casi todo el mundo. Te cuento cóm
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puentes colgantes</span></div><div><b>🥾</b><span>Ruta circular</span></div><div><b>🧗</b><span>Escalada</span></div><div><b>🏞️</b><span>Desfiladero</span></div><div><b>💧</b><span>Acequia</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>La ruta en datos</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Es un sendero público: no hay entrada, ni reserva, ni permiso.</p></div>
-<div class="guide__tip"><h3>🥾 Distancia y tiempo</h3><p>La vuelta circular más habitual ronda los <strong>9-10 km</strong> y se hace en unas <strong>4 horas</strong> con paradas. Si solo quieres ver los puentes, puedes hacer ida y vuelta por el mismo camino.</p></div>
-<div class="guide__tip"><h3>📈 Dificultad</h3><p><strong>Baja-media</strong>. El tramo del cañón es llano y lo hacen familias; la vuelta por la parte alta tiene algo más de subida.</p></div>
-</div>
+<p><strong>📈 Dificultad:</strong> <strong>Baja-media</strong>. El tramo del cañón es llano y lo hacen familias; la vuelta por la parte alta tiene algo más de subida.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué es</span><h2>¿Qué son Los Cahorros?</h2></div>
 <p>«Cahorros» es como se llama en la zona a las gargantas estrechas que abre un río en la roca. Los de Monachil están en el borde del <strong>Parque Natural de Sierra Nevada</strong>, a unos 2 km del pueblo, y son uno de los paseos más populares de la provincia de Granada.</p><div class="guide__legend"><h3>🧗 Paraíso de escaladores</h3><p>Las paredes de Los Cahorros son una de las escuelas de escalada más conocidas de Andalucía. Mientras cruzas los puentes es muy normal ver cuerdas y escaladores colgados encima de tu cabeza.</p></div>
@@ -92,7 +87,6 @@ Es gratis, no hay que reservar y es apta para casi todo el mundo. Te cuento cóm
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/los-cahorros-de-monachil/roca.webp" alt="Grandes paredes de roca caliza en Los Cahorros" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Las paredes de caliza</h3><p>Bloques enormes y techos de roca que el agua ha ido tallando durante miles de años.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/los-cahorros-de-monachil/vistas.webp" alt="Vistas del cañón del río Monachil" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Las vistas desde arriba</h3><p>En la vuelta circular, el camino sube por la ladera y ves el cañón entero desde arriba.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

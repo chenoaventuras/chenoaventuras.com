@@ -58,13 +58,6 @@ Ojo, que mucha gente lo busca en Zaragoza: está en **Huesca**, cerca de Graus. 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>☸️</b><span>Templo budista</span></div><div><b>🗼</b><span>Estupa</span></div><div><b>🔄</b><span>Ruedas de oración</span></div><div><b>🏔️</b><span>Pirineo</span></div><div><b>🧘</b><span>Monasterio tibetano</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Dag Shang Kagyu</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Panillo</strong> (municipio de Graus, Huesca), a unos <strong>90 km de Huesca</strong> y 40 de Barbastro.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Calcula <strong>1 o 2 horas</strong> para recorrerlo con calma.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La entrada a los jardines es libre y se agradece un <strong>donativo</strong>. Hay visitas guiadas en fechas concretas.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un monasterio tibetano en la Ribagorza</h2></div>
 <p>Dag Shang Kagyu lo fundó en <strong>1984</strong> el maestro tibetano <strong>Kalu Rinpoche</strong>, que buscaba un sitio tranquilo en Europa. Su nombre significa algo así como «lugar de la práctica del linaje Shangpa Kagyu».</p><p>Hoy viven monjes y laicos, se hacen retiros largos y el centro está abierto a visitantes que quieran conocerlo, sean budistas o no.</p><div class="guide__legend"><h3>🙏 Cómo comportarse</h3><p>Habla bajo, rodea la estupa y las ruedas de oración <strong>en el sentido de las agujas del reloj</strong> y pregunta antes de hacer fotos dentro del templo. Quítate el calzado si te lo piden.</p></div>
 

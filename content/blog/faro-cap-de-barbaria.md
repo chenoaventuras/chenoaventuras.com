@@ -50,12 +50,7 @@ Te cuento cómo llegar con la restricción de coches del verano, qué ver alrede
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>Faro</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🪨</b><span>Acantilados</span></div><div><b>🏰</b><span>Torre des Garroveret</span></div><div><b>🏝️</b><span>Sur de Formentera</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cap de Barbaria</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>extremo suroeste de Formentera</strong>, a unos 8-9 km de Sant Francesc Xavier.</p></div>
-<div class="guide__tip"><h3>🚲 En verano</h3><p>Del <strong>15 de mayo al 15 de octubre</strong>, el último tramo es solo a pie o en bici.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis.</strong> El faro no se visita por dentro.</p></div>
-</div>
+<p><strong>🚲 En verano:</strong> Del <strong>15 de mayo al 15 de octubre</strong>, el último tramo es solo a pie o en bici.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El cabo que mira a Berbería</h2></div>
 <p>El nombre viene de <strong>Berbería</strong>, como se llamaba antiguamente a la costa del norte de África, que queda justo enfrente, más allá del horizonte. Durante siglos, por este mar llegaban los <strong>piratas berberiscos</strong>, y por eso en el siglo XVIII se levantó aquí la <strong>Torre des Garroveret</strong>, una torre de vigilancia que avisaba con fuego y humo de la llegada de barcos enemigos. El faro es mucho más reciente: hubo proyectos desde principios del siglo XX, pero no se construyó hasta <strong>1971</strong>. Está a unos 78 metros sobre el mar, sobre unos acantilados de roca caliza. En 2001, el director <strong>Julio Medem</strong> lo eligió para su película <strong>«Lucía y el sexo»</strong>, y la imagen del faro, también en el cartel, lo hizo famoso.</p>

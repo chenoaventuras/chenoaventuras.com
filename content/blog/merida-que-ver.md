@@ -72,13 +72,6 @@ El teatro romano, con su escena de columnas, es de esos sitios que te dejan sin 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Teatro romano</span></div><div><b>🏟️</b><span>Anfiteatro</span></div><div><b>⛩️</b><span>Templo de Diana</span></div><div><b>🌉</b><span>Puente romano</span></div><div><b>🏰</b><span>Alcazaba</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Mérida</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la provincia de Badajoz, junto al río Guadiana: a 45 minutos de Cáceres y unas 3 horas y media de Madrid.</p></div>
-<div class="guide__tip"><h3>🎟️ Entradas</h3><p>Hay una <strong>entrada conjunta</strong> que incluye el teatro, el anfiteatro y otros monumentos. Sale más a cuenta que pagar uno a uno.</p></div>
-<div class="guide__tip"><h3>☀️ Cuándo ir</h3><p>En <strong>primavera y otoño</strong>. En verano hace muchísimo calor: visita los monumentos a primera hora.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un teatro que sigue en uso</h2></div>
 <p>El teatro romano de Mérida se construyó hace unos 2.000 años y <strong>todavía se usa</strong>: cada verano acoge el <strong>Festival Internacional de Teatro Clásico</strong>, que se celebra desde 1933. Ver una obra sentado en sus gradas de piedra, de noche, es una experiencia única.</p><div class="guide__legend"><h3>🏛️ El Museo Nacional de Arte Romano</h3><p>Justo enfrente del teatro, en un edificio de ladrillo de Rafael Moneo, guarda mosaicos, estatuas y objetos de la ciudad romana. Imprescindible si te gusta la historia.</p></div>
 
@@ -95,7 +88,6 @@ El teatro romano, con su escena de columnas, es de esos sitios que te dejan sin 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/merida-que-ver/alcazaba.webp" alt="Alcazaba árabe y puente romano de Mérida" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La Alcazaba</h3><p>Fortaleza árabe del siglo IX junto al puente. Dentro tiene un aljibe al que se baja por unas escaleras.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/merida-que-ver/milagros.webp" alt="Acueducto de los Milagros en Mérida" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El Acueducto de los Milagros</h3><p>Sus arcos de granito y ladrillo, llenos de nidos de cigüeña, llevaban el agua a la ciudad. Al atardecer es precioso.</p></div></li>
 </ol>
-
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/medellin-badajoz-que-ver.html">Medellín</a>, <a href="/blog/teatro-romano-de-merida.html">teatro romano de Mérida</a> y <a href="/blog/museo-romano-merida.html">el Museo Nacional de Arte Romano</a>.</p>
 

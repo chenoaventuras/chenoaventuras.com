@@ -52,13 +52,6 @@ Te cuento qué ver, cómo recorrerlo y lo que conviene saber antes de ir 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Fortaleza del Hacho</span></div><div><b>⛪</b><span>Ermita de San Antonio</span></div><div><b>🏖️</b><span>Cala del Desnarigado</span></div><div><b>🌊</b><span>Vuelta al monte</span></div><div><b>🏛️</b><span>Columna de Hércules</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Monte Hacho</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>extremo este de Ceuta</strong>, a continuación del centro. Una carretera lo rodea por completo.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Una o dos horas</strong> en coche con paradas; <strong>medio día</strong> a pie o si visitas el museo del Desnarigado.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La vuelta y los miradores son <strong>gratis</strong>. El museo del Desnarigado también, en su horario.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Historia</span><h2>El monte que vigila el Estrecho</h2></div>
 <p>El Hacho mide unos <strong>200 metros</strong> de altura y ocupa la península de la Almina, unida al resto de Ceuta por el istmo donde están las <a href="/blog/murallas-reales-ceuta.html">Murallas Reales</a>. Su posición, dominando la entrada del Mediterráneo, lo convirtió desde la Antigüedad en un puesto de vigilancia: su propio nombre se relaciona con las <strong>hachas o almenaras</strong>, las hogueras que se encendían en lo alto para avisar de la llegada de barcos.</p>
 <p>La <strong>fortaleza</strong> de la cima tiene un origen muy antiguo, que las fuentes sitúan en época romana o bizantina, y fue reformada por árabes, portugueses y españoles. Cuando los portugueses tomaron Ceuta en 1415 estaba medio arruinada, y su aspecto actual se debe sobre todo a un proyecto de <strong>1773</strong>. Fue cuartel y también prisión militar, y todavía hoy la ocupa el <strong>Ejército</strong>.</p>

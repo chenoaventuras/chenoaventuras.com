@@ -62,13 +62,6 @@ Te cuento qué ver, cuándo entrar gratis en la Alcazaba, cómo subir a las cubi
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Alcazaba</span></div><div><b>🏰</b><span>Gibralfaro</span></div><div><b>⛪</b><span>La Manquita</span></div><div><b>🎭</b><span>Teatro romano</span></div><div><b>🍤</b><span>Pescaíto</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Málaga</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Costa del Sol</strong>, a 8 km del aeropuerto y a 2 horas y media de Madrid en AVE.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo imprescindible. <strong>Dos o tres</strong> con museos, playa y escapadas.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Alcazaba + Gibralfaro unos <strong>10 €</strong> (gratis domingos desde las 14:00). Catedral unos 12 €.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>La colina de la Alcazaba</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/malaga-que-ver/alcazaba.webp" alt="Cheno en la Puerta de las Columnas de la Alcazaba de Málaga" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La Alcazaba</h3><p>Un palacio fortaleza musulmán del siglo XI, con patios, fuentes, jardines y arcos que recuerdan a la Alhambra, en la ladera del monte Gibralfaro. Te lo cuento todo en el post de la <a href="/blog/alcazaba-de-malaga.html">Alcazaba de Málaga</a>.</p></div></li>

@@ -55,8 +55,6 @@ Te cuento qué ver, cuándo se puede entrar y cómo llegar 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>⛪ Qué es</h3><p>Una iglesia prerrománica de mediados del siglo IX (hacia 852, en tiempos de Ramiro I), de estilo ramirense.</p></div>
 <div class="guide__tip"><h3>🌍 Patrimonio</h3><p>Declarada Patrimonio de la Humanidad por la UNESCO en diciembre de 1985.</p></div>
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En una colina de Felgueras, cerca de Vega del Rey, a 3,5 km de Pola de Lena.</p></div>
-<div class="guide__tip"><h3>🕒 Horario y precio</h3><p>De martes a domingo, de 11:00 a 13:00 (y de abril a octubre también de 16:30 a 18:30). Cierra los lunes y todo noviembre. Entrada: 2 € adultos, 1 € de 12 a 17 años; <strong>gratis los martes</strong> y para menores de 12. Mejor llamar antes.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>

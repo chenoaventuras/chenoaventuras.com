@@ -64,12 +64,7 @@ Te cuento qué ver en una escapada 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Melilla la Vieja</span></div><div><b>🕳️</b><span>Cuevas del Conventico</span></div><div><b>🏛️</b><span>Ruta modernista</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🚪</b><span>Túneles</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Melilla</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>✈️ Cómo llegar</h3><p>En <strong>avión</strong> desde Málaga, Madrid, Almería y otras ciudades, o en <strong>ferry</strong> desde Málaga, Almería o Motril.</p></div>
-<div class="guide__tip"><h3>🪪 Documentación</h3><p>Desde la península basta con el <strong>DNI</strong>. Para cruzar a Marruecos necesitas pasaporte.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Uno o dos días para recorrer Melilla la Vieja, las cuevas y la ruta modernista con calma.</p></div>
-</div>
+<p><strong>🪪 Documentación:</strong> Desde la península basta con el <strong>DNI</strong>. Para cruzar a Marruecos necesitas pasaporte.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>La otra capital del modernismo</h2></div>
 <p>A principios del siglo XX, Melilla creció muy rápido fuera de sus murallas, y el arquitecto <strong>Enrique Nieto</strong>, que había trabajado con Gaudí en Barcelona, llenó el ensanche de edificios modernistas. Por eso se dice que Melilla tiene una de las <strong>mayores colecciones de arquitectura modernista de España</strong> después de Barcelona.</p><div class="guide__legend"><h3>🕳️ Túneles hasta el mar</h3><p>Bajo Melilla la Vieja se excavaron galerías para resistir los asedios. En las <strong>Cuevas del Conventico</strong> bajas por pasadizos en la roca hasta asomarte a la cala de Trápana.</p></div>
@@ -83,7 +78,6 @@ Te cuento qué ver en una escapada 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/melilla-que-ver/modernismo.webp" alt="Edificio modernista en el ensanche de Melilla" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Los detalles</h3><p>Miradores, cúpulas, relieves florales… cada edificio tiene algo que mirar.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/melilla-que-ver/acantilado.webp" alt="Muralla de Melilla la Vieja sobre la playa" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Las murallas sobre el mar</h3><p>Los acantilados y las murallas forman una de las imágenes más bonitas de la ciudad.</p></div></li>
 </ol>
-
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/melilla-ruta-modernista.html">Ruta modernista de Melilla</a>, <a href="/blog/cuevas-del-conventico-melilla.html">Cuevas del Conventico</a> y <a href="/blog/melilla-la-vieja.html">Melilla la Vieja</a>.</p>
 

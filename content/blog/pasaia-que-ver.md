@@ -49,10 +49,8 @@ Te cuento qué ver, cómo cruzar en barca y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Pasaia</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Pegado a <strong>San Sebastián</strong>, en una bahía cerrada. Tiene varios barrios: <strong>Donibane</strong> (San Juan), <strong>San Pedro</strong>, Trintxerpe y Antxo.</p></div>
 <div class="guide__tip"><h3>🚤 La barca</h3><p>Une <strong>San Pedro y Donibane</strong> todos los días del año: la forma más bonita de pasar de una orilla a otra.</p></div>
 <div class="guide__tip"><h3>⛵ Albaola</h3><p>Visita libre <strong>10 €</strong>, guiada <strong>14 €</strong>. Cierra los lunes.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong>: paseo por Donibane, barca, Albaola y comida en el puerto.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Pasaia</h2></div>
@@ -71,7 +69,6 @@ Te cuento qué ver, cómo cruzar en barca y cómo llegar 👇
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>❄️ Invierno</h3><p>De finales de septiembre a finales de junio: martes y domingos, <strong>10:00-14:00</strong>; de miércoles a sábado, <strong>10:00-14:00 y 15:00-18:00</strong>. Lunes cerrado.</p></div>
 <div class="guide__tip"><h3>☀️ Verano</h3><p>De martes a domingo, <strong>10:00-14:00 y 15:00-19:00</strong>. Lunes cerrado.</p></div>
-<div class="guide__tip"><h3>🎟️ Precios</h3><p>Libre <strong>10 €</strong> (reducida 7 €); guiada <strong>14 €</strong> (reducida 11 €). Menores de 6 años, gratis.</p></div>
 <div class="guide__tip"><h3>🚫 Cierra</h3><p>El 24, 25 y 31 de diciembre y el 1 y 6 de enero. No tiene aparcamiento propio.</p></div>
 </div>
 

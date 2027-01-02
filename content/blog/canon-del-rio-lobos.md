@@ -56,13 +56,6 @@ El **Cañón del Río Lobos** es uno de los rincones más mágicos de Soria 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Ermita templaria</span></div><div><b>🕳️</b><span>Cueva Grande</span></div><div><b>🦅</b><span>Buitres</span></div><div><b>🥾</b><span>Senda</span></div><div><b>🏞️</b><span>Cañón</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de el Cañón del Río Lobos</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Entre <strong>Soria y Burgos</strong>. La entrada más usada es <strong>Ucero</strong>, a 15 minutos de El Burgo de Osma.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Ir y volver a la ermita, <strong>1-2 horas</strong>. Si recorres más cañón, <strong>medio día</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. La ermita solo abre por dentro en fechas concretas.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>El centro del mundo</h2></div>
 <p>La <strong>ermita de San Bartolomé</strong> es del siglo XIII y perteneció a un antiguo monasterio que se relaciona con los <strong>templarios</strong>. Sus rosetones tienen forma de estrella y han alimentado durante décadas todo tipo de teorías esotéricas.</p><div class="guide__legend"><h3>🧭 A medio camino</h3><p>La leyenda más repetida dice que la ermita está a la misma distancia del <strong>cabo de Creus</strong> y del <strong>cabo de Finisterre</strong>, los dos extremos de la península, y que por eso los templarios la consideraban un <strong>centro del mundo</strong>. Si es verdad o no, da igual: al llegar se respira algo especial.</p></div>
 
@@ -79,7 +72,6 @@ El **Cañón del Río Lobos** es uno de los rincones más mágicos de Soria 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/canon-del-rio-lobos/buitres.webp" alt="Buitres leonados en el Cañón del Río Lobos" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Los buitres</h3><p>Hay una gran colonia de buitres leonados. Mira hacia arriba: siempre hay alguno planeando.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/canon-del-rio-lobos/ucero.webp" alt="Castillo de Ucero" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Ucero y su castillo</h3><p>La puerta del parque, con un castillo en lo alto. Desde el mirador ves la entrada del cañón.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

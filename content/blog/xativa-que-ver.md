@@ -63,12 +63,7 @@ Te cuento qué ver y cómo organizar la subida al castillo 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo</span></div><div><b>🏛️</b><span>Los Borja</span></div><div><b>📜</b><span>Primer papel de Europa</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>⛪</b><span>Capilla de Sant Jordi</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>El castillo de Xàtiva: precio y reserva</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🎟️ Entrada</h3><p>La entrada general cuesta unos <strong>6 €</strong> (reducida para jubilados y Carnet Jove). Hay aforo diario limitado: <strong>compra online</strong> en la web de turismo de Xàtiva, porque en taquilla solo sale una parte de las entradas.</p></div>
-<div class="guide__tip"><h3>⛰️ La subida</h3><p>Se puede subir <strong>andando</strong> desde el casco antiguo (una cuesta seria), en coche hasta un aparcamiento cercano o en el <strong>trenecito turístico</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Cuenta <strong>dos horas</strong> para el castillo. Con el casco antiguo y los museos, un día completo.</p></div>
-</div>
+<p><strong>⛰️ La subida:</strong> Se puede subir <strong>andando</strong> desde el casco antiguo (una cuesta seria), en coche hasta un aparcamiento cercano o en el <strong>trenecito turístico</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un rey boca abajo</h2></div>
 <p>En 1707, durante la Guerra de Sucesión, Xàtiva se puso del lado del archiduque Carlos. Cuando ganó <strong>Felipe V</strong>, mandó incendiar la ciudad y le cambió el nombre por «Colonia Nueva de San Felipe». Los setabenses no lo olvidaron: en el <strong>Museo de Bellas Artes</strong>, su retrato cuelga <strong>boca abajo</strong> desde 1957 como desagravio.</p><div class="guide__legend"><h3>⛪ La ciudad de los Borja</h3><p>En Xàtiva nacieron dos papas: <strong>Calixto III</strong> y su sobrino <strong>Alejandro VI</strong>, el famoso papa Borja. La Seu (la colegiata) guarda piezas relacionadas con ellos.</p></div><div class="guide__legend"><h3>📜 El primer papel de Europa</h3><p>En la época andalusí, Xàtiva fue uno de los primeros lugares de Europa donde se fabricó <strong>papel</strong>, una técnica que llegó desde Oriente.</p></div>
@@ -87,7 +82,6 @@ Te cuento qué ver y cómo organizar la subida al castillo 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/xativa-que-ver/subida.webp" alt="Subida al castillo mayor de Xàtiva" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La subida</h3><p>Escaleras, rampas y jardines: la subida ya es parte de la aventura.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/xativa-que-ver/vistas.webp" alt="Vista de Xàtiva y el castillo" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La ciudad a sus pies</h3><p>Desde arriba ves la Seu, el casco antiguo y la huerta valenciana.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

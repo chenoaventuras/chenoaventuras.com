@@ -50,13 +50,6 @@ Te cuento los pueblos imprescindibles, las mejores pozas, cómo reservar el **Pa
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Valderrobres</span></div><div><b>🏘️</b><span>Calaceite</span></div><div><b>🏘️</b><span>Beceite</span></div><div><b>💧</b><span>Parrizal</span></div><div><b>🌿</b><span>Pasarelas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Matarraña</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el noreste de <strong>Teruel</strong>, junto a Tarragona y Castellón. A 2 horas de Zaragoza y unas 2 h 15 min de Valencia o Barcelona.</p></div>
-<div class="guide__tip"><h3>⏱️ Cuántos días</h3><p>Con <strong>2 días</strong> ves lo esencial. Con <strong>3-4</strong> sumas pozas y rutas con calma.</p></div>
-<div class="guide__tip"><h3>🎟️ Reservas</h3><p>El <strong>Parrizal</strong> necesita <strong>reserva</strong> (parking unos 10 €). La Pesquera tiene parking obligatorio de pago en verano.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>9 imprescindibles del Matarraña</h2><p>Pueblos, pozas y rutas, de norte a sur.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/que-ver-en-matarrana/v1.webp" alt="Calle medieval de Valderrobres" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Valderrobres</h3><p>La capital: entra por el puente gótico, sube por calles empedradas hasta el castillo-palacio y la iglesia. La foto del puente sobre el río es la postal del Matarraña.</p></div></li>
@@ -69,7 +62,6 @@ Te cuento los pueblos imprescindibles, las mejores pozas, cómo reservar el **Pa
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/que-ver-en-matarrana/fresneda.webp" alt="Vista de La Fresneda" loading="lazy" decoding="async" /><span class="gcard__n">08</span></div><div class="gcard__body"><h3>La Fresneda</h3><p>Plaza mayor con ayuntamiento renacentista, cárcel medieval y el Palacio de la Encomienda.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/que-ver-en-matarrana/penarroya.webp" alt="Santuario de la Virgen de la Fuente en Peñarroya de Tastavins" loading="lazy" decoding="async" /><span class="gcard__n">09</span></div><div class="gcard__body"><h3>Peñarroya de Tastavins</h3><p>Pueblo de montaña con el santuario de la Virgen de la Fuente junto al río. Desde aquí se sube al Tossal dels Tres Reis.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

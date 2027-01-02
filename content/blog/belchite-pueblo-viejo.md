@@ -58,13 +58,6 @@ Es uno de los lugares más impactantes de España, con fama de **pueblo fantasma
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏚️</b><span>Ruinas de 1937</span></div><div><b>👻</b><span>Leyendas</span></div><div><b>🎬</b><span>Plató de cine</span></div><div><b>🧭</b><span>Visita guiada</span></div><div><b>⛪</b><span>San Agustín</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Belchite</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A unos <strong>45 km de Zaragoza</strong>, unos 40 minutos en coche.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita guiada dura unos <strong>90 minutos</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Solo se entra con <strong>visita guiada</strong> (de día o de noche). Las entradas se compran en <strong>belchite.es</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Un pueblo que se quedó en 1937</h2></div>
 <p>Entre agosto y septiembre de <strong>1937</strong>, Belchite fue escenario de una de las batallas más duras de la <strong>Guerra Civil</strong>. El pueblo quedó destrozado. Tras la guerra, se decidió no reconstruirlo y levantar uno nuevo justo al lado, mientras el viejo quedaba en ruinas como recuerdo.</p><div class="guide__legend"><h3>👻 Psicofonías y cine</h3><p>Su aspecto fantasmal lo ha convertido en un imán del misterio: programas de televisión han grabado aquí <strong>psicofonías</strong> y mucha gente asegura oír ruidos de batalla por la noche. También ha sido plató de cine, como <em>Las aventuras del barón Munchausen</em>, de Terry Gilliam.</p></div>
 

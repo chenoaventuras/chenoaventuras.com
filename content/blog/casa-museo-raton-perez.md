@@ -69,7 +69,6 @@ Te cuento de dónde sale el cuento y cómo visitar su casita-museo 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>calle del Arenal, 8</strong>, entre Sol y Ópera.</p></div>
 <div class="guide__tip"><h3>👧 Para quién</h3><p>Pensado para <strong>niños</strong>, pero a los mayores les encanta la historia.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>8 €</strong> por persona desde los 2 años. Se compra en su web, eligiendo día y hora.</p></div>
 </div>
@@ -91,7 +90,6 @@ Te cuento de dónde sale el cuento y cómo visitar su casita-museo 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/casa-museo-raton-perez/portada.webp" alt="Entrada de la Casita Museo del Ratón Pérez" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La casita-museo</h3><p>Una pequeña casa con la familia Pérez, cartas de niños y la historia del cuento.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/casa-museo-raton-perez/arenal2.webp" alt="Calle del Arenal de Madrid" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La calle del Arenal</h3><p>Busca la placa en el número 8: el ratón vive aquí.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

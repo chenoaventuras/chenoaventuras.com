@@ -50,13 +50,7 @@ Te cuento qué ver, cuánto se tarda y cómo combinarlo con las salinas y los fa
 
 <div class="etiles"><div><b>🌋</b><span>Dos volcanes históricos</span></div><div><b>🕳️</b><span>Cráter del San Antonio</span></div><div><b>🥾</b><span>Sendero al Teneguía</span></div><div><b>🏛️</b><span>Centro de visitantes</span></div><div><b>🍇</b><span>Malvasía volcánica</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de los volcanes de Fuencaliente</h2></div>
-
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Fuencaliente</strong>, al sur de La Palma, junto a la carretera que baja al faro.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>1 hora</strong> para centro y cráter; media mañana si sigues al Teneguía.</p></div>
-<div class="guide__tip"><h3>🧢 Lleva</h3><p><strong>Gorra, agua y calzado cerrado</strong>: ceniza suelta, sol y viento.</p></div>
-</div>
+<p><strong>🧢 Lleva:</strong> <strong>Gorra, agua y calzado cerrado</strong>: ceniza suelta, sol y viento.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Tres siglos entre uno y otro</h2></div>
 

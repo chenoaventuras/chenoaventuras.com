@@ -74,13 +74,6 @@ Además, puedes cruzarlo por arriba, a 45 metros de altura. Te cuento precios y 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente colgante</span></div><div><b>🚠</b><span>Barquilla</span></div><div><b>🚶</b><span>Pasarela superior</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>🏘️</b><span>Portugalete y Getxo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Puente de Vizcaya</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Une <strong>Portugalete</strong> y <strong>Getxo</strong> (Las Arenas), en la ría de Bilbao.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La barquilla tarda <strong>minuto y medio</strong>. Con la pasarela, 1 hora.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Barquilla: <strong>menos de 1 €</strong> por persona. Pasarela superior: unos <strong>11 €</strong> ida y vuelta.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un invento vasco que copió medio mundo</h2></div>
 <p>En el siglo XIX la ría tenía mucho tráfico de barcos con mástiles altos, y un puente normal les cortaba el paso. El arquitecto <strong>Alberto de Palacio</strong> tuvo una idea: un puente muy alto del que <strong>cuelga una barquilla</strong> que va y viene.</p><p>Se inauguró en <strong>1893</strong> y se copió en Francia, Inglaterra o Argentina. Funciona todo el día y todos los días del año, y en <strong>2006</strong> la UNESCO lo declaró Patrimonio de la Humanidad.</p>
 
@@ -90,7 +83,6 @@ Además, puedes cruzarlo por arriba, a 45 metros de altura. Te cuento precios y 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/puente-de-vizcaya/portugalete.webp" alt="Portugalete desde el Puente de Vizcaya" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Portugalete</h3><p>Casco histórico en cuesta con la basílica de Santa María.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/puente-de-vizcaya/ria.webp" alt="Puente de Vizcaya sobre la ría" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las Arenas y Getxo</h3><p>Al otro lado, paseo marítimo y casas señoriales hasta el Puerto Viejo de Algorta.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

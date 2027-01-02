@@ -60,13 +60,6 @@ Te cuento qué ver en uno de los pueblos más bonitos de Castilla 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Arco romano</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏘️</b><span>Calles</span></div><div><b>🏰</b><span>Pueblo en lo alto</span></div><div><b>🌄</b><span>Vistas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Medinaceli</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de <strong>Soria</strong>, junto a la A-2, a algo más de hora y media de Madrid y a dos de Zaragoza.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>dos o tres horas</strong> recorres el pueblo con calma. Ideal para parar en una ruta por la A-2.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear por el pueblo y ver el arco es <strong>gratis</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>El arco de las señales de tráfico</h2></div>
 <p>El arco romano se construyó probablemente a finales del siglo I y marcaba la entrada a la antigua ciudad de <strong>Occilis</strong>. Tiene un gran vano central y dos pequeños a los lados, algo único en España. Su silueta es la que se usa en las señales de tráfico que indican monumentos histórico-artísticos.</p><div class="guide__legend"><h3>🏰 Un pueblo en lo alto</h3><p>Medinaceli está a más de <strong>1.200 metros</strong> de altura, dominando el valle del Jalón. Por eso fue un punto estratégico para romanos, musulmanes y cristianos, y conserva restos de murallas y de un castillo.</p></div>
 

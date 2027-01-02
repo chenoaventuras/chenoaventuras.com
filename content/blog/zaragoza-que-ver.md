@@ -63,13 +63,6 @@ Te cuento qué ver, cuánto cuesta (y cuándo es gratis), dónde ir de tapas y c
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Basílica del Pilar</span></div><div><b>🏰</b><span>Aljafería</span></div><div><b>⛪</b><span>La Seo</span></div><div><b>🏘️</b><span>Plaza del Pilar</span></div><div><b>🆓</b><span>Días gratis</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Zaragoza</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A orillas del <strong>Ebro</strong>, a mitad de camino entre Madrid y Barcelona: <strong>1 hora y cuarto en AVE</strong> desde Madrid.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo esencial. <strong>Dos</strong> para la Zaragoza romana y los museos.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El Pilar es <strong>gratis</strong>. Torre, 6 €, La Seo, 10 € (las dos, 12 €), Aljafería unos 7 €.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La joya</span><h2>La basílica del Pilar</h2></div>
 <p><img src="/assets/img/blog/zaragoza-que-ver/ebro.webp" alt="Basílica del Pilar junto al río Ebro en Zaragoza" loading="lazy" decoding="async" /></p>
 <p>Según la tradición, en el año 40 la Virgen se apareció al apóstol Santiago a orillas del Ebro sobre un pilar de jaspe, y ese pilar se conserva dentro de la basílica, en la Santa Capilla. El templo actual, barroco, de los siglos XVII y XVIII, tiene <strong>cuatro torres</strong> y once cúpulas cubiertas de tejas de colores. La entrada es gratuita.</p>

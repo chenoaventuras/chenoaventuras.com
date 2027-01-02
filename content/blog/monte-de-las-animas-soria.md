@@ -45,13 +45,6 @@ Y el monte existe: está al otro lado del Duero, y cada año la ciudad celebra *
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👻</b><span>Leyenda de Bécquer</span></div><div><b>🏔️</b><span>Monte</span></div><div><b>⛪</b><span>San Juan de Duero</span></div><div><b>🏞️</b><span>Río Duero</span></div><div><b>🌳</b><span>Paseo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Soria</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Soria</strong>, en la orilla izquierda del Duero, frente a la ciudad, junto a San Juan de Duero y San Polo.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El paseo por la orilla del Duero, de San Juan de Duero a San Saturio, en <strong>2-3 horas</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>El paseo es <strong>gratis</strong>. Los Arcos de San Juan de Duero tienen una entrada simbólica.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Alonso, Beatriz y la banda azul</h2></div>
 <p>En el monte, según Bécquer, se enfrentaron en una batalla los <strong>templarios</strong> y los nobles de Soria, y murieron tantos que el rey abandonó el lugar. Desde entonces, la <strong>noche de Difuntos</strong> las ánimas de los caídos salen a recorrerlo. Esa noche, la joven <strong>Beatriz</strong> le cuenta a su primo <strong>Alonso</strong>, enamorado de ella, que ha perdido en el monte una banda azul. Para demostrar su valor, Alonso va a buscarla.</p><div class="guide__legend"><h3>🩸 Lo que encontró Beatriz</h3><p>Alonso no vuelve. Por la mañana, Beatriz encuentra la banda azul en su reclinatorio, <strong>ensangrentada</strong>, y muere de espanto. Dicen que, desde entonces, en la noche de Difuntos se ve a una mujer corriendo por el monte perseguida por los lobos y los esqueletos de los templarios.</p></div>
 
@@ -63,7 +56,6 @@ Y el monte existe: está al otro lado del Duero, y cada año la ciudad celebra *
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monte-de-las-animas-soria/paseo.webp" alt="Paseo de San Saturio junto al Duero" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El paseo del Duero</h3><p>El camino junto al río que tanto paseaban Bécquer y Machado, entre chopos que en otoño se vuelven amarillos.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monte-de-las-animas-soria/san-saturio.webp" alt="Ermita de San Saturio en Soria" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La ermita de San Saturio</h3><p>Colgada en la roca sobre el río y construida sobre una cueva donde vivió el santo patrón de Soria.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

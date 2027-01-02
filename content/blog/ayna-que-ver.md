@@ -44,13 +44,6 @@ Te cuento qué ver, los miradores imprescindibles y cómo llegar 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛰️</b><span>Cañón del río Mundo</span></div><div><b>👹</b><span>Mirador del Diablo</span></div><div><b>🎬</b><span>Amanece, que no es poco</span></div><div><b>🎨</b><span>Arte rupestre</span></div><div><b>🍂</b><span>Otoño</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Aýna</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Sierra del Segura</strong>, al sur de Albacete, a algo más de una hora de la capital.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el pueblo y los miradores. Un fin de semana si quieres hacer rutas por la sierra.</p></div>
-<div class="guide__tip"><h3>🍂 Cuándo ir</h3><p>En <strong>otoño</strong>, con los álamos amarillos junto al río, y en primavera. En verano el río invita al baño.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Aýna</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ayna-que-ver/portada.webp" alt="Aýna en el cañón del río Mundo visto desde lo alto" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El Mirador del Diablo</h3><p>A 1,5 km del pueblo, en la carretera CM-3203. Desde aquí ves Aýna entera, el cañón y la vega del río Mundo. Es la foto más famosa del pueblo.</p></div></li>

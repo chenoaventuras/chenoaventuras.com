@@ -70,8 +70,6 @@ En <strong>2027</strong> el 15 de agosto cae en <strong>domingo</strong>. Te cue
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve a pie</b>: La Latina tiene muchas calles cortadas durante las fiestas.</li><li><b>Evita el mediodía</b>: en agosto hace mucho calor; las verbenas son de tarde-noche.</li><li><b>Cena de tapas</b> por la calle de la Cava Baja y alrededores.</li><li><b>Combina con Madrid</b>: <a href="/blog/madrid-que-ver.html">qué ver en Madrid</a> y las <a href="/blog/san-isidro-madrid-2027.html">Fiestas de San Isidro 2027</a>, en mayo.</li></ul></div>
 
-<p>Si te gustan las fiestas castizas, mira también las <a href="/blog/san-isidro-madrid-2027.html">Fiestas de San Isidro</a>.</p>
-
 <p>📅 Más fiestas de 2027: <a href="/blog/san-isidro-madrid-2027.html">San Isidro</a> · <a href="/blog/fiestas-del-pilar-zaragoza-2027.html">Fiestas del Pilar</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <!--actividades-->

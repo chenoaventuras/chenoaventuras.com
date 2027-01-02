@@ -51,7 +51,6 @@ Te cuento qué ver, cómo llegar y qué tener en cuenta 👇
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la localidad de Oviñana, concejo de Cudillero.</p></div>
 <div class="guide__tip"><h3>💡 El faro</h3><p>Se inauguró en 1950. Las guías dan alturas focales y alcances distintos, así que no las cito: el dato que se repite es que es un faro automatizado, de torre baja y muy visible.</p></div>
 <div class="guide__tip"><h3>⛰️ Los acantilados</h3><p>Más de 100 m de altura, según el Ayuntamiento de Cudillero.</p></div>
-<div class="guide__tip"><h3>⚠️ Seguridad</h3><p>El borde es peligroso: no te acerques y vigila a los niños.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>

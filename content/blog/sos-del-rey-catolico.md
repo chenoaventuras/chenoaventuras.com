@@ -46,13 +46,6 @@ Te cuento qué ver y cómo organizar la visita 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Cuna del Rey Católico</span></div><div><b>⛪</b><span>Cripta románica</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🕍</b><span>Judería</span></div><div><b>🎬</b><span>La vaquilla</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Sos</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el norte de <strong>Zaragoza</strong>, en la comarca de las Cinco Villas, a una hora de Pamplona.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el pueblo, el Palacio de Sada y la iglesia de San Esteban.</p></div>
-<div class="guide__tip"><h3>🕒 Horarios</h3><p>El Palacio de Sada y las iglesias tienen horarios de visita que cambian según la temporada: consúltalos en la oficina de turismo, que está en el propio palacio.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Sos del Rey Católico</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/sos-del-rey-catolico/vista.webp" alt="Tejados de piedra y torres de Sos del Rey Católico" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El Palacio de Sada</h3><p>La casa noble donde nació <strong>Fernando el Católico</strong> el 10 de marzo de 1452. Dentro está el centro de interpretación sobre el rey y la oficina de turismo.</p></div></li>

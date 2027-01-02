@@ -62,12 +62,7 @@ Te cuento qué ver, cómo son las cuevas por dentro, por qué la gente vive en e
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕳️</b><span>Barrio de Cuevas</span></div><div><b>🏠</b><span>2.000 cuevas</span></div><div><b>🔥</b><span>Chimeneas</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏰</b><span>Alcazaba</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Guadix</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A unos <strong>60 km de Granada</strong>, al pie de Sierra Nevada.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong>, y mejor con una noche en una cueva.</p></div>
-<div class="guide__tip"><h3>🌡️ Curiosidad</h3><p>Dentro de las cuevas, la temperatura ronda los <strong>18-20 grados</strong> todo el año.</p></div>
-</div>
+<p><strong>🌡️ Curiosidad:</strong> Dentro de las cuevas, la temperatura ronda los <strong>18-20 grados</strong> todo el año.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Una ciudad romana, árabe y troglodita</h2></div>
 <p>Guadix es una de las ciudades más antiguas de la península: los romanos fundaron aquí la colonia de <strong>Acci</strong>, y según la tradición fue una de las primeras sedes episcopales de Hispania. En época musulmana, <strong>Wadi Ash</strong> fue una ciudad importante del reino de Granada, protegida por su <strong>alcazaba</strong>. Tras la conquista cristiana en 1489, muchos moriscos y familias humildes empezaron a excavar viviendas en las colinas de arcilla de las afueras: así nació el <strong>Barrio de Cuevas</strong>, que creció sobre todo a partir del siglo XVI. Durante mucho tiempo fueron casas de gente pobre; hoy son viviendas codiciadas, y muchas se han convertido en alojamientos turísticos.</p>

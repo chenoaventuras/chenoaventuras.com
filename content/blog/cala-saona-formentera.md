@@ -55,13 +55,6 @@ Te cuento cómo es, cómo llegar y dónde aparcar, los rincones de alrededor par
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Arena blanca</span></div><div><b>🪨</b><span>Acantilados rojizos</span></div><div><b>🛶</b><span>Varaderos</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🤿</b><span>Agua turquesa</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cala Saona</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>costa oeste de Formentera</strong>, a unos 4-6 km de <strong>Sant Francesc Xavier</strong> por la carretera del Cap de Barbaria.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Una tarde</strong> de playa terminando con el atardecer, o un día completo si sumas Punta Rasa y Barbaria.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Solo pagas hamacas, sombrillas o el chiringuito si los usas.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Cómo es</span><h2>Una concha entre acantilados</h2></div>
 <p>Cala Saona es una bahía en forma de herradura, de unos <strong>140 metros de largo</strong>, abierta al oeste y protegida a ambos lados por <strong>acantilados bajos de roca rojiza</strong> coronados de sabinas y pinos. En el centro, una franja ancha de arena clara que entra suavemente en el agua: hace pie durante bastantes metros, por lo que es una playa muy cómoda para ir con niños.</p>
 <p>El agua tiene ese color turquesa típico de las Pitiusas gracias a las <strong>praderas de posidonia</strong> del fondo, que la filtran y oxigenan. Como está bastante resguardada, la mayoría de los días está en calma; con viento fuerte del oeste, en cambio, entra algo de oleaje y es mejor irse a la costa norte.</p>

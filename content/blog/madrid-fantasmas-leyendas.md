@@ -59,13 +59,6 @@ Te propongo una **ruta de fantasmas por el centro de Madrid**, perfecta para Hal
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👻</b><span>Palacio de Linares</span></div><div><b>🕯️</b><span>Siete Chimeneas</span></div><div><b>🏘️</b><span>Calle de la Cabeza</span></div><div><b>📜</b><span>Leyendas</span></div><div><b>🌙</b><span>Ruta nocturna</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de el Madrid de los fantasmas</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>centro de Madrid</strong>: de Cibeles a la plaza del Rey y Lavapiés, todo a pie.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La ruta en <strong>2-3 horas</strong>. La visita al Palacio de Linares dura <strong>1 hora</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La ruta por fuera es <strong>gratis</strong>. El Palacio de Linares se visita con <strong>visita guiada</strong> de pago (unos 8 €).</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>La niña del Palacio de Linares</h2></div>
 <p>Cuenta la leyenda que el <strong>marqués de Linares</strong> se casó con Raimunda, y que después descubrieron que eran <strong>hermanos de padre</strong>. Tuvieron una hija, <strong>Raimundita</strong>, a la que, según la versión más siniestra, emparedaron en el palacio para ocultar el escándalo. Cuando el edificio se rehabilitó a finales del siglo XX para convertirse en la <strong>Casa de América</strong>, se habló de psicofonías con la voz de una niña.</p><div class="guide__legend"><h3>👻 La dama de las Siete Chimeneas</h3><p>En la <strong>Casa de las Siete Chimeneas</strong>, una de las casas más antiguas de Madrid, se cuenta que vivió una joven que murió en extrañas circunstancias poco después de que su marido cayera en la guerra. Desde entonces, dicen, se la ve de blanco caminando por el tejado entre las chimeneas, con una antorcha en la mano.</p></div>
 
@@ -77,7 +70,6 @@ Te propongo una **ruta de fantasmas por el centro de Madrid**, perfecta para Hal
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/madrid-fantasmas-leyendas/cabeza.webp" alt="Calle de la Cabeza en Madrid" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La calle de la Cabeza</h3><p>En Lavapiés. Su nombre viene de la leyenda de un criminal que compró una cabeza de cordero… y al llegar a casa era la cabeza de su víctima.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/madrid-fantasmas-leyendas/ruta.webp" style="object-position:50% 85%" alt="Ruta nocturna de fantasmas por Madrid" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Las rutas nocturnas</h3><p>Hay rutas guiadas de leyendas y fantasmas por el Madrid de los Austrias. En Halloween, con más ambiente que nunca.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

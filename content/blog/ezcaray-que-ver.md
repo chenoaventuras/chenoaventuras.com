@@ -45,12 +45,7 @@ Te cuento qué ver, qué comprar y cómo combinarlo con la nieve 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plazas</span></div><div><b>🧶</b><span>Mantas</span></div><div><b>🏭</b><span>Real Fábrica</span></div><div><b>🌉</b><span>Puente</span></div><div><b>⛷️</b><span>Valdezcaray</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Ezcaray: lo básico</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>🍂 Cuándo ir</h3><p>En <strong>otoño</strong> el paisaje se llena de colores y en <strong>invierno</strong> puedes combinarlo con esquí en Valdezcaray. En verano es más tranquilo.</p></div>
-<div class="guide__tip"><h3>🧣 Compras</h3><p>Las <strong>mantas de Ezcaray</strong> son el producto típico. Se hacen con mohair, cachemira, alpaca y lana. Confirma la dirección de la tienda antes de ir.</p></div>
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>Queda a unos 60 km de Logroño por carretera. Valdezcaray está a pocos kilómetros del pueblo.</p></div>
-</div>
+<p><strong>🧣 Compras:</strong> Las <strong>mantas de Ezcaray</strong> son el producto típico. Se hacen con mohair, cachemira, alpaca y lana. Confirma la dirección de la tienda antes de ir.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Una fábrica de 1752</h2></div>
 <p>La <strong>Real Fábrica de Santa Bárbara</strong>, conocida como «<strong>El Fuerte</strong>», se fundó en <strong>1752</strong> bajo Fernando VI. Es un edificio neoclásico que hoy alberga el Ayuntamiento, un teatro y un albergue. La tradición textil sigue viva: desde 1930, la familia Valgañón produce las <strong>mantas de Ezcaray</strong>.</p><p>El pueblo también es famoso por su gastronomía, con restaurantes con estrellas Michelin como <strong>El Portal de Echaurren</strong>.</p><div class="guide__legend"><h3>🏔️ Mi consejo</h3><p>Si vas en invierno, combina <strong>Ezcaray y Valdezcaray</strong>: esquí por la mañana y paseo y comida por el pueblo por la tarde.</p></div>

@@ -65,7 +65,6 @@ Te cuento cómo hacer el paseo en barca, dónde ver el atardecer, qué comer en 
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Albufera</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A unos <strong>15-20 km al sur de Valencia</strong>, entre la ciudad y Sueca.</p></div>
 <div class="guide__tip"><h3>⛵ Lo mejor</h3><p>Un <strong>paseo en barca</strong> al atardecer y una paella en El Palmar.</p></div>
 <div class="guide__tip"><h3>🕐 Tiempo</h3><p><strong>Medio día</strong>: barca, comida o atardecer.</p></div>
 </div>

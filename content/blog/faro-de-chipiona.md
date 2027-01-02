@@ -61,12 +61,7 @@ Te cuento por qué está aquí, su curiosa conexión con los romanos y qué hace
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗼</b><span>62 metros</span></div><div><b>🏛️</b><span>Torre romana</span></div><div><b>🏖️</b><span>Playa de Regla</span></div><div><b>🪜</b><span>Subida</span></div><div><b>🌊</b><span>Costa de Cádiz</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del faro</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Punta del Perro</strong>, en Chipiona (Cádiz), a unos 30 minutos de Jerez y 15 de Sanlúcar.</p></div>
-<div class="guide__tip"><h3>🧗 ¿Se puede subir?</h3><p>El Ayuntamiento organiza <strong>visitas guiadas</strong> en algunas épocas. Pregunta en la oficina de turismo: suben cientos de escalones.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Verlo desde fuera es <strong>gratis</strong>. Las visitas guiadas rondan los <strong>5 €</strong> y se reservan en la oficina de turismo (956 92 90 65).</p></div>
-</div>
+<p><strong>🧗 ¿Se puede subir?</strong> El Ayuntamiento organiza <strong>visitas guiadas</strong> en algunas épocas. Pregunta en la oficina de turismo: suben cientos de escalones.</p>
 
 <div class="guide__head"><span class="eyebrow">El récord</span><h2>El faro más alto de España</h2></div>
 <p>Se encendió por primera vez en <strong>1867</strong> para guiar a los barcos que subían el Guadalquivir hacia Sevilla y esquivaban las rocas de <strong>Salmedina</strong>. Mide <strong>62 metros</strong> sobre el suelo, lo que lo convierte en el más alto de España y en uno de los veinte más altos del mundo.</p><div class="guide__legend"><h3>🏛️ El nombre de Chipiona viene de un faro</h3><p>Hace más de 2.000 años, el romano <strong>Quinto Servilio Cepión</strong> mandó construir aquí una torre faro, la <em>Turris Caepionis</em>. De «Caepionis» viene el nombre de <strong>Chipiona</strong>. El pueblo literalmente se llama como un faro.</p></div>
@@ -77,7 +72,6 @@ Te cuento por qué está aquí, su curiosa conexión con los romanos y qué hace
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/faro-de-chipiona/atardecer.webp" alt="Playa y faro de Chipiona" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Las playas</h3><p>Chipiona tiene kilómetros de arena. Desde la playa el faro sale en todas las fotos.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/faro-de-chipiona/regla.webp" alt="Playa de Regla en Chipiona" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Playa de Regla</h3><p>La más famosa del pueblo, junto al santuario de la Virgen de Regla.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

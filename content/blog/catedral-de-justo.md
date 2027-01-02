@@ -62,12 +62,7 @@ Esta es su historia, y lo que tienes que saber antes de ir 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🧱</b><span>Obra de un solo hombre</span></div><div><b>⏳</b><span>60 años</span></div><div><b>📍</b><span>Mejorada del Campo</span></div><div><b>📸</b><span>Fotos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Catedral de Justo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Mejorada del Campo</strong> (Madrid), a unos <strong>20 km</strong> del centro de la capital.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Verla por fuera lleva <strong>media hora</strong>.</p></div>
-<div class="guide__tip"><h3>⚠️ Ojo</h3><p>Desde <strong>febrero de 2026</strong> está <strong>cerrada por dentro</strong> hasta que se arreglen las licencias. Por fuera se puede ver.</p></div>
-</div>
+<p><strong>⚠️ Ojo:</strong> Desde <strong>febrero de 2026</strong> está <strong>cerrada por dentro</strong> hasta que se arreglen las licencias. Por fuera se puede ver.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Justo Gallego, el constructor de una catedral</h2></div>
 <p>Justo Gallego (1925-2021) quería ser monje, pero tuvo que dejar el monasterio de Santa María de Huerta (Soria) por una tuberculosis. Prometió levantar un templo si se curaba, y el <strong>12 de octubre de 1961</strong> empezó a construirlo en un terreno de su familia.</p><p>No tenía estudios de arquitectura ni planos. Usó lo que encontraba: <strong>bidones de gasolina</strong> como moldes para las columnas, botes de plástico rellenos de cemento y una <strong>rueda de bicicleta</strong> como polea. Así levantó una iglesia de más de 4.700 m² y una cúpula que llega a unos <strong>35 metros</strong>.</p><div class="guide__legend"><h3>📺 Famosa en todo el mundo</h3><p>En 2005 salió en un anuncio de Aquarius y el MoMA de Nueva York expuso fotos de su obra. Justo murió en 2021 y dejó la catedral a la ONG <strong>Mensajeros de la Paz</strong>, que se encarga de terminarla.</p></div>

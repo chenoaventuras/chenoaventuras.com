@@ -64,12 +64,7 @@ Es **Reserva de la Biosfera** y uno de los mejores sitios de Europa para bucear.
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌲</b><span>El Sabinar</span></div><div><b>🪨</b><span>Roque de la Bonanza</span></div><div><b>💧</b><span>Charco Azul</span></div><div><b>🌄</b><span>Mirador de la Peña</span></div><div><b>🌬️</b><span>Energía del viento</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de El Hierro</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>⛴️ Cómo llegar</h3><p>En <strong>ferry desde Los Cristianos</strong> (Tenerife) o en avión desde Tenerife Norte o Gran Canaria.</p></div>
-<div class="guide__tip"><h3>🚗 Moverte</h3><p>Con <strong>coche de alquiler</strong>: el transporte público es escaso y las carreteras son de curvas.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Mínimo <strong>3 días</strong>. La isla es pequeña, pero cada carretera tiene un mirador donde parar.</p></div>
-</div>
+<p><strong>🚗 Moverte:</strong> Con <strong>coche de alquiler</strong>: el transporte público es escaso y las carreteras son de curvas.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>El meridiano cero</h2></div>
 <p>Antes de Greenwich, muchos mapas europeos situaban el <strong>meridiano cero</strong> en El Hierro, el punto más occidental del mundo conocido. Junto al <strong>Faro de Orchilla</strong> hay un monumento que lo recuerda.</p><div class="guide__legend"><h3>🌬️ Energía del viento y del agua</h3><p>La central de <strong>Gorona del Viento</strong> combina molinos y agua bombeada entre dos embalses para que la isla funcione con energía renovable buena parte del año. Un proyecto pionero en el mundo.</p></div>
@@ -93,7 +88,6 @@ Es **Reserva de la Biosfera** y uno de los mejores sitios de Europa para bucear.
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/el-hierro-que-ver/tacoron.webp" alt="Costa volcánica de Tacorón en El Hierro" loading="lazy" decoding="async" /><span class="gcard__n">11</span></div><div class="gcard__body"><h3>Tacorón</h3><p>Una cala de lava con zonas de baño de agua cristalina, cerca de La Restinga. Ideal para snorkel con el mar en calma.</p></div></li>
 </ol>
 
-
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/la-restinga-el-hierro.html">La Restinga</a>, <a href="/blog/faro-de-orchilla-el-hierro.html">Faro de Orchilla</a>, <a href="/blog/ecomuseo-de-guinea-el-hierro.html">el Ecomuseo de Guinea y sus lagartos gigantes</a> y <a href="/blog/arbol-garoe-el-hierro.html">el Garoé, el árbol que daba agua</a>.</p>
 
 <!--actividades-->
@@ -102,7 +96,6 @@ Es **Reserva de la Biosfera** y uno de los mejores sitios de Europa para bucear.
 <div class="guide__howto"><p>En <strong>ferry</strong> desde Los Cristianos (Tenerife) hasta el puerto de La Estaca, o en <strong>avión</strong> desde Tenerife Norte y Gran Canaria.</p><p>Alquila coche en el puerto o el aeropuerto: es imprescindible para recorrer la isla.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=El+Hierro" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> El Hierro en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>El Hierro en 3 días</h2><ul><li><b>Día 1 · Norte</b>: Valverde, Árbol Garoé, Mirador de la Peña y baño en Charco Manso.</li><li><b>Día 2 · El Golfo y oeste</b>: Frontera, Charco Azul, El Sabinar al atardecer y el Faro de Orchilla.</li><li><b>Día 3 · Sur</b>: La Restinga (buceo o snorkel), Tacorón y el Mirador de Isora con el Roque de la Bonanza.</li><li><b>Mi consejo</b>: lleva siempre una chaqueta: en las zonas altas hay niebla y fresco.</li></ul></div>
-
 
 <!--faq-->
 

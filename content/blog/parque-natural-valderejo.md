@@ -51,12 +51,7 @@ Te cuento qué ver, la ruta del desfiladero del Purón, la historia de sus puebl
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦅</b><span>Buitres</span></div><div><b>🏞️</b><span>Desfiladero del Purón</span></div><div><b>🏚️</b><span>Ribera abandonado</span></div><div><b>🎨</b><span>Pinturas de la iglesia</span></div><div><b>🥾</b><span>Rutas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Valderejo</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Valdegovía (Álava)</strong>, junto a Burgos, a unos 55 km de Vitoria.</p></div>
-<div class="guide__tip"><h3>🥾 Qué hacer</h3><p><strong>Rutas a pie</strong>, ver buitres y visitar pueblos abandonados.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis.</strong> Empieza en la Casa del Parque, en Lalastra.</p></div>
-</div>
+<p><strong>🥾 Qué hacer:</strong> <strong>Rutas a pie</strong>, ver buitres y visitar pueblos abandonados.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un valle que se quedó vacío</h2></div>
 <p>Valderejo es un valle alto rodeado de sierras, con cumbres como Vallegrull, de más de 1.200 metros. Durante siglos vivieron aquí pequeñas comunidades de pastores y agricultores, en cuatro aldeas: <strong>Lalastra</strong>, <strong>Lahoz</strong>, <strong>Ribera</strong> y <strong>Villamardones</strong>. La vida era dura y el aislamiento, enorme, y en los <strong>años sesenta</strong> Villamardones y Ribera se quedaron vacíos. Hoy solo Lalastra y Lahoz siguen habitados. Esa despoblación permitió que la naturaleza recuperara el valle, y en <strong>1992</strong> se declaró parque natural, el primero de Álava. Tiene unas 3.500 hectáreas de pinares, hayedos, quejigos, pastos y roquedos.</p>

@@ -59,12 +59,7 @@ Te cuento qué ver, su historia, cuándo es la Fiesta del Albariño y dónde com
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Albariño</span></div><div><b>🏛️</b><span>Pazo de Fefiñáns</span></div><div><b>⛪</b><span>Ruinas de Santa Mariña</span></div><div><b>🏘️</b><span>Plaza</span></div><div><b>🦪</b><span>Marisco</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cambados</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la comarca de <strong>O Salnés</strong>, a orillas de la ría de Arousa, a unos 30 km de Pontevedra.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día o un día</strong>, con visita a una bodega.</p></div>
-<div class="guide__tip"><h3>🍷 Lo típico</h3><p>El <strong>vino Albariño</strong> y el marisco de la ría.</p></div>
-</div>
+<p><strong>🍷 Lo típico:</strong> El <strong>vino Albariño</strong> y el marisco de la ría.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Tres barrios, nobles y vino</h2></div>
 <p>Cambados nació de la unión de tres núcleos: <strong>Fefiñáns</strong>, el barrio señorial; <strong>Santa Mariña</strong>, alrededor de la antigua iglesia; y <strong>San Tomé</strong>, el barrio de pescadores. En los siglos XVI y XVII, familias nobles levantaron aquí sus pazos, y el más importante, el de <strong>Fefiñáns</strong>, fue iniciado por Juan Sarmiento de Valladares, consejero de Felipe II. Durante siglos, la villa vivió del mar y del campo, y en el siglo XX el <strong>Albariño</strong>, una uva blanca adaptada al clima atlántico, la hizo famosa. En <strong>2017</strong> fue Ciudad Europea del Vino. Aquí nació el poeta <strong>Ramón Cabanillas</strong>, uno de los grandes de la literatura gallega.</p>

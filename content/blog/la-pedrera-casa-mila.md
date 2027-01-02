@@ -49,13 +49,7 @@ Te cuento cuánto cuesta, el horario de invierno (ojo al cierre de enero) y qué
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗿</b><span>Azotea de los guerreros</span></div><div><b>🐋</b><span>Ático de la ballena</span></div><div><b>🌙</b><span>Visita nocturna</span></div><div><b>📱</b><span>Videoguía incluida</span></div><div><b>👶</b><span>Niños gratis</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de La Pedrera</h2></div>
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Visita de día <strong>desde 29 €</strong>; nocturna <strong>desde 39,50 €</strong>. Niños de 0 a 11 años, <strong>gratis</strong>.</p></div>
-<div class="guide__tip"><h3>🕙 Horario de invierno</h3><p>Hasta el 25 de febrero: <strong>9:00-18:30</strong> todos los días; nocturnas de 19:00 a 23:00.</p></div>
-<div class="guide__tip"><h3>⚠️ Cierres</h3><p><strong>25 de diciembre</strong> y del <strong>11 al 17 de enero de 2027</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Duración</h3><p>De <strong>1 a 1,5 horas</strong> la visita libre, con videoguía en 11 idiomas.</p></div>
-</div>
+<p><strong>⚠️ Cierres:</strong> <strong>25 de diciembre</strong> y del <strong>11 al 17 de enero de 2027</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en La Pedrera</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

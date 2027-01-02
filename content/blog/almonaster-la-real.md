@@ -46,12 +46,7 @@ Te cuento qué ver 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕌</b><span>Mezquita del siglo X</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🐂</b><span>Plaza de toros</span></div><div><b>🌳</b><span>Sierra de Aracena</span></div><div><b>🆓</b><span>Visita gratis</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Almonaster</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Sierra de Aracena</strong>, al norte de Huelva, a 30 minutos de Aracena.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Dos o tres horas para el pueblo y la mezquita. Un día si añades una ruta.</p></div>
-<div class="guide__tip"><h3>🆓 Mezquita</h3><p>La visita es <strong>gratis</strong>. Se sube a pie desde la plaza en unos minutos.</p></div>
-</div>
+<p><strong>🆓 Mezquita:</strong> La visita es <strong>gratis</strong>. Se sube a pie desde la plaza en unos minutos.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Almonaster la Real</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

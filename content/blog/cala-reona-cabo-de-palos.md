@@ -50,7 +50,6 @@ Te cuento cómo llegar y qué hacer 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el extremo <strong>suroeste de Cabo de Palos</strong> (Cartagena), junto a Calblanque.</p></div>
 <div class="guide__tip"><h3>📏 Cómo es</h3><p>Unos <strong>200 metros</strong> de arena fina, con agua potable y aseos.</p></div>
-<div class="guide__tip"><h3>🅿️ Aparcamiento</h3><p>Gratuito, pero en verano <strong>se llena pronto</strong>. Llega temprano.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Cala Reona</h2></div>

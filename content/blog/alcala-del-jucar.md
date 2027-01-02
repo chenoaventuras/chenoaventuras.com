@@ -64,13 +64,6 @@ Y lo mejor está dentro de la roca: **cuevas que atraviesan la montaña de lado 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo almohade</span></div><div><b>🕳️</b><span>Casas-cueva</span></div><div><b>🌉</b><span>Puente</span></div><div><b>🏞️</b><span>Río Júcar</span></div><div><b>📸</b><span>Miradores</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Alcalá del Júcar</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el noreste de <strong>Albacete</strong>, a unos <strong>50 minutos de la capital</strong> y a hora y media de Valencia.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para recorrer el pueblo, entrar en una cueva y subir al castillo. Un día si sumas la playa fluvial o una ruta por la hoz.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear es <strong>gratis</strong>. El castillo y las cuevas-museo tienen una entrada pequeña (en algunas incluye consumición).</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un pueblo excavado en la roca</h2></div>
 <p>Durante siglos, los vecinos de Alcalá ampliaron sus casas <strong>excavando la montaña</strong>. Algunas cuevas crecieron tanto que acabaron atravesando la roca de un lado a otro, con balcones abiertos en la pared opuesta. Hoy varias se pueden visitar, como la <strong>Cueva del Diablo</strong>, con una curiosa colección de objetos antiguos, o la de <strong>Masagó</strong>, convertida en bar.</p><div class="guide__legend"><h3>🏰 Un castillo almohade</h3><p>En lo alto se levanta un <strong>castillo almohade</strong> de origen medieval, con una torre de planta pentagonal. Desde arriba ves toda la hoz del Júcar.</p></div>
 
@@ -88,7 +81,6 @@ Y lo mejor está dentro de la roca: **cuevas que atraviesan la montaña de lado 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/alcala-del-jucar/hoz.webp" alt="La hoz del Júcar vista desde lo alto" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La hoz del Júcar</h3><p>El río ha excavado un cañón de paredes calizas que se puede recorrer en coche o a pie entre Alcalá y otros pueblos de la zona.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/alcala-del-jucar/noche.webp" alt="Alcalá del Júcar iluminado de noche" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>De noche</h3><p>Con el castillo y las casas iluminadas, el pueblo parece un belén.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

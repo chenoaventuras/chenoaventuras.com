@@ -64,14 +64,6 @@ Una muralla medieval casi intacta, torres, portales y un casco antiguo que parec
 
 <div class="guide__legend"><h3>🎄 Participó en el concurso de Ferrero Rocher 2026</h3><p><strong>Montblanc</strong> fue uno de los 17 pueblos que compitieron en el concurso «Juntos Brillamos Más» de Ferrero Rocher por la iluminación navideña de 2026, pero no llegó a la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Aquí tienes cómo quedó el concurso</a>.</p></div>
 
-
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Montblanc</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la Conca de Barberà (<strong>Tarragona</strong>), a unos <strong>40 minutos de Tarragona</strong> y una hora y cuarto de Barcelona.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>El pueblo en <strong>2-3 horas</strong>. Con el Monasterio de Poblet, <strong>un día completo</strong>.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear por el casco es <strong>gratis</strong>. Subir a la muralla, <strong>3 €</strong>; visita guiada monumental, <strong>10 €</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La leyenda</span><h2>Sant Jordi y el dragón</h2></div>
 <p>Cuenta la leyenda que un <strong>dragón</strong> aterrorizaba Montblanc y que los vecinos tenían que entregarle una persona cada día. Cuando le tocó a la <strong>princesa</strong>, apareció un caballero, <strong>Sant Jordi</strong>, que mató al dragón con su lanza. De la sangre del animal brotó un rosal, y de ahí viene la tradición de regalar rosas cada 23 de abril.</p><div class="guide__legend"><h3>🐉 ¿Por qué aquí?</h3><p>El folclorista <strong>Joan Amades</strong> situó la lucha delante de las murallas de Montblanc, y uno de sus portales se llama precisamente <strong>Portal de Sant Jordi</strong>. Desde entonces, el pueblo se considera el escenario de la leyenda.</p></div>
 

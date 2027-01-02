@@ -52,7 +52,6 @@ Te cuento qué ver, qué molinos se visitan y cuándo ir 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>🌬️ Los molinos</h3><p>El pueblo conserva <strong>diez molinos</strong>, y tres (<strong>Burleta, Infanto y Sardinero</strong>) se remontan al siglo XVI. Según las guías, algunos se pueden visitar por dentro, pero las fuentes no coinciden en cuáles: <strong>pregunta en la oficina de turismo</strong> (en el molino Poyatos).</p></div>
 <div class="guide__tip"><h3>🕙 Horarios</h3><p>Invierno: <strong>10:00–14:00 y 15:30–18:30</strong>. Verano: 10:00–14:00 y 16:00–19:00, según la web de Castilla-La Mancha. Se pide <strong>reserva previa</strong> en el 926 56 39 31.</p></div>
-<div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>Queda a unos 150 km de Madrid. Desde Madrid hay también excursiones en el «Tren de los Molinos», con visitas guiadas.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Los gigantes de Don Quijote</h2></div>

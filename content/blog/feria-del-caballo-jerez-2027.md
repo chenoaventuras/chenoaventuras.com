@@ -98,7 +98,7 @@ En **2027** la Mesa del Turismo de Jerez acordó celebrarla del **24 de abril al
 
 <p>🍷 Muy cerca, <a href="/blog/el-puerto-de-santa-maria-que-ver.html">El Puerto de Santa María</a> celebra su Feria del Vino Fino <strong>del 2 al 7 de junio de 2027</strong>. La han movido a junio para no coincidir con esta.</p>
 
-<p>📅 Más fiestas de 2027: <a href="/blog/feria-de-cordoba-2027.html">Feria de Córdoba</a> · <a href="/blog/feria-de-malaga-2027.html">Feria de Málaga</a> · <a href="/blog/feria-de-abril-sevilla-2027.html">Feria de Abril</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
+<p>📅 Más fiestas de 2027: <a href="/blog/feria-de-cordoba-2027.html">Feria de Córdoba</a> · <a href="/blog/feria-de-malaga-2027.html">Feria de Málaga</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <!--actividades-->
 

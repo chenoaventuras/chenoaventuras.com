@@ -68,12 +68,7 @@ Te cuento su historia y dónde hacer la mejor foto del «barco fantasma» 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚢</b><span>Barco encallado</span></div><div><b>🕰️</b><span>Desde 1981</span></div><div><b>🌊</b><span>Costa de Teguise</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🚶</b><span>Paseo</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Telamon</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Frente a la costa de <strong>Las Caletas</strong>, entre Arrecife y Costa Teguise.</p></div>
-<div class="guide__tip"><h3>👀 Cómo verlo</h3><p>Desde la orilla, en la <strong>Avenida de los Corales</strong>. No te acerques nadando: es peligroso.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>.</p></div>
-</div>
+<p><strong>👀 Cómo verlo:</strong> Desde la orilla, en la <strong>Avenida de los Corales</strong>. No te acerques nadando: es peligroso.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Cómo acabó aquí</h2></div>
 <p>Se construyó en <strong>Escocia en 1953</strong> con el nombre de <strong>Temple Hall</strong>. Era un carguero de <strong>139 metros</strong>. Lo compraron armadores griegos, y en 1977 pasó a llamarse <strong>Telamon</strong>.</p><p>En 1981, cargado de troncos de madera desde Costa de Marfil hacia Grecia, se le abrió una vía de agua cerca de Lanzarote. Lo remolcaron hasta esta bahía para que no bloqueara el puerto de Arrecife, y el <strong>31 de octubre de 1981</strong> quedó varado. Desde entonces nadie lo ha retirado.</p><div class="guide__legend"><h3>⏳ Se va deshaciendo</h3><p>El mar lo ha ido partiendo con los años y se ha hablado varias veces de <strong>desguazarlo</strong>. Si quieres verlo, mejor no esperar mucho.</p></div>
@@ -84,7 +79,6 @@ Te cuento su historia y dónde hacer la mejor foto del «barco fantasma» 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/barco-telamon-lanzarote/c.webp" alt="Casco oxidado del Telamon" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El óxido</h3><p>De cerca se ven las capas de óxido y la cubierta rota.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/barco-telamon-lanzarote/a.webp" alt="Telamon con el mar en calma" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Con mar en calma</h3><p>Con poco oleaje se refleja en el agua.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

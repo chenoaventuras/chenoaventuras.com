@@ -56,7 +56,6 @@ Te cuento la ruta paso a paso, las playas, la subida al volcán y todo lo que ne
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Recorrido</h3><p>De <strong>Caleta de Sebo</strong> a Montaña Amarilla por la costa, unos 4 km.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> con baños; algo más si subes al volcán.</p></div>
-<div class="guide__tip"><h3>🎒 Lleva</h3><p>Agua, comida, crema y gorra: <strong>no hay servicios</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">El paisaje</span><h2>Un volcán pintado de colores</h2></div>

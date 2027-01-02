@@ -53,7 +53,6 @@ Te cuento qué ver, qué hacer en el puerto y cómo combinarlo con el mirador de
 
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>oeste de La Palma</strong>, a unos 5 minutos de Los Llanos de Aridane.</p></div>
-<div class="guide__tip"><h3>☀️ Clima</h3><p>De los sitios <strong>más soleados</strong> de la isla: lleva crema y gorra.</p></div>
 <div class="guide__tip"><h3>⛵ Barco</h3><p>Salen <strong>paseos para ver cetáceos</strong>. Reserva con tiempo.</p></div>
 </div>
 

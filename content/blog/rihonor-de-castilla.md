@@ -61,7 +61,6 @@ Te cuento cómo es, cómo se llaman las dos mitades y qué ver allí 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Al norte de la <strong>Sierra de la Culebra</strong> (Zamora), a unos 26 km de Bragança (Portugal).</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con <strong>un par de horas</strong> recorres las dos partes con calma.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Ojo: en Portugal es <strong>una hora menos</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Un pueblo, dos países</h2></div>

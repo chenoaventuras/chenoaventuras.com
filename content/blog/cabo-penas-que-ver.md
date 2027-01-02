@@ -54,9 +54,7 @@ Te cuento qué ver, qué hay en el faro y qué otros sitios visitar cerca 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Cabo Peñas: lo básico</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>💡 El faro</h3><p>Funciona desde 1852 y está a unos 100 m sobre el mar, a unos 60 m del borde del acantilado.</p></div>
-<div class="guide__tip"><h3>🧭 Alcance</h3><p>Es la luz de mayor alcance de la costa asturiana.</p></div>
 <div class="guide__tip"><h3>👨‍✈️ Farero</h3><p>Es uno de los pocos faros de España que aún tienen farero residente.</p></div>
-<div class="guide__tip"><h3>🏛️ Interior</h3><p>La planta baja alberga un centro de recepción y un museo de interpretación marina (confirma horarios).</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Datos y curiosidades</h2></div>

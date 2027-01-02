@@ -65,13 +65,6 @@ En este post te cuento todo lo que necesitas: cómo conseguir entradas para la A
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕌</b><span>Alhambra</span></div><div><b>🏘️</b><span>Albaicín</span></div><div><b>🌄</b><span>Mirador de San Nicolás</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🍢</b><span>Tapas gratis</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Granada</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Al pie de <strong>Sierra Nevada</strong>, en Andalucía oriental. A unos <strong>420 km de Madrid</strong> y a hora y media de la costa.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Dos días</strong> para verla bien: uno entero para la Alhambra y otro para el Albaicín, el Sacromonte y el centro.</p></div>
-<div class="guide__tip"><h3>🎟️ Entradas</h3><p>La Alhambra general cuesta <strong>21 € en taquilla</strong> (22,08 € online). Cómprala con <strong>semanas de antelación</strong>.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La joya</span><h2>La Alhambra: lo que tienes que saber antes de ir</h2></div>
 <p>La <strong>Alhambra</strong> fue la ciudad palatina de la dinastía nazarí, el último reino musulmán de la península. Se construyó sobre todo entre los siglos XIII y XIV y en 1492, cuando Boabdil entregó Granada a los Reyes Católicos, pasó a manos cristianas. Hoy es Patrimonio de la Humanidad y uno de los monumentos más visitados de España.</p>
 <p>No es un solo edificio, sino un recinto enorme con cuatro partes:</p>

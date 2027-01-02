@@ -61,12 +61,7 @@ Te cuento qué ver en la catedral (y qué se paga), cuándo puedes ver volar el 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🔥</b><span>Botafumeiro</span></div><div><b>🏛️</b><span>Plaza del Obradoiro</span></div><div><b>🍢</b><span>Rúa do Franco</span></div><div><b>🥾</b><span>Peregrinos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Santiago</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el centro de <strong>Galicia</strong>, a 65 km de A Coruña y 90 de Vigo. Tiene aeropuerto propio.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para la catedral y el casco. <strong>Dos</strong> con cubiertas, museos y una escapada.</p></div>
-<div class="guide__tip"><h3>☔ Clima</h3><p>Llueve a menudo: dicen que en Santiago «la lluvia es arte». Lleva paraguas.</p></div>
-</div>
+<p><strong>☔ Clima:</strong> Llueve a menudo: dicen que en Santiago «la lluvia es arte». Lleva paraguas.</p>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La tumba del apóstol</h2></div>
 <p>Cuenta la tradición que en el siglo IX un ermitaño vio unas luces en un bosque y allí se descubrió la tumba del apóstol <strong>Santiago</strong>. El rey Alfonso II mandó levantar una iglesia y, desde entonces, peregrinos de toda Europa empezaron a caminar hasta aquí: así nació el <strong>Camino de Santiago</strong>. La catedral románica actual se empezó en 1075 y su fachada barroca del Obradoiro es del siglo XVIII. El casco histórico es <strong>Patrimonio de la Humanidad</strong> desde 1985.</p>

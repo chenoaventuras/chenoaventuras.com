@@ -69,7 +69,6 @@ Está en **Las Hurdes**, en la frontera con Salamanca, y se ve desde un mirador 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Meandro</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Junto a <strong>Riomalo de Abajo</strong> (Caminomorisco), en el norte de Cáceres, en el límite con la provincia de Salamanca.</p></div>
-<div class="guide__tip"><h3>💶 Precio</h3><p><strong>Gratis</strong>. El mirador más famoso es el de <strong>La Antigua</strong>, al que se sube por una pista desde Riomalo.</p></div>
 <div class="guide__tip"><h3>📅 Cuándo ir</h3><p>En <strong>primavera</strong>, con el embalse lleno y todo verde. En verano, el nivel del agua baja y se ve la orilla.</p></div>
 </div>
 

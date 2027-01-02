@@ -79,7 +79,6 @@ Te cuento por qué pasa esto y qué ver allí 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Condado de Treviño</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>sur de Álava</strong>, a unos <strong>15 km de Vitoria-Gasteiz</strong>. Pertenece a Burgos.</p></div>
-<div class="guide__tip"><h3>🗺️ Qué incluye</h3><p>Dos municipios: <strong>Condado de Treviño</strong> y <strong>La Puebla de Arganzón</strong>.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un día para ver Treviño, su cerro y Ochate.</p></div>
 </div>
 

@@ -48,13 +48,7 @@ Te cuento cuáles son, cuánto cuestan, sus horarios y un aviso importante para 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>9 iglesias románicas</span></div><div><b>🌍</b><span>Patrimonio Mundial</span></div><div><b>🎨</b><span>Pantocrátor de Taüll</span></div><div><b>🏔️</b><span>Pirineo de Lleida</span></div><div><b>🎟️</b><span>Entrada conjunta</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Vall de Boí</h2></div>
-<div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Pirineo de Lleida</strong> (Alta Ribagorça), a unos <strong>140 km de Lleida</strong> y <strong>300 km de Barcelona</strong>, a las puertas del Parque Nacional de Aigüestortes.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Sant Climent, <strong>5 €</strong>; casi todas las demás, <strong>3 €</strong>; Santa Maria de Taüll, <strong>gratis</strong>. Conjuntas: 3 iglesias <strong>8 €</strong>, 5 <strong>12 €</strong> y 7 <strong>15 €</strong>.</p></div>
-<div class="guide__tip"><h3>⚠️ Obras en Sant Climent</h3><p>Desde el <strong>30 de noviembre de 2026</strong> cierra por obras en la cubierta, previsiblemente hasta <strong>finales de la primavera de 2027</strong>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un <strong>día</strong> da para las más importantes. Hay visitas guiadas de unos 45 minutos (3 € más la entrada) en las fechas de más gente.</p></div>
-</div>
+<p><strong>⚠️ Obras en Sant Climent:</strong> Desde el <strong>30 de noviembre de 2026</strong> cierra por obras en la cubierta, previsiblemente hasta <strong>finales de la primavera de 2027</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Las iglesias imprescindibles de la Vall de Boí</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

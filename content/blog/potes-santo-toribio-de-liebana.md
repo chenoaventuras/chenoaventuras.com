@@ -66,12 +66,8 @@ A solo 3 km está el **Monasterio de Santo Toribio**, uno de los cinco lugares s
 
 <div class="guide__legend"><h3>🎄 Semifinalista del pueblo de Ferrero Rocher 2026</h3><p><strong>Potes</strong> representó a <strong>Cantabria</strong> y fue uno de los 5 semifinalistas de «Juntos Brillamos Más», aunque se quedó a las puertas de la final (los finalistas fueron Ciudad Rodrigo y Cazorla, y ganó Ciudad Rodrigo). <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">Mira cómo va el concurso</a>.</p></div>
 
-
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Potes y Liébana</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de Cantabria, en el valle de Liébana, a unos <strong>115 km de Santander</strong> (1 h 45 min).</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para Potes y Santo Toribio. Un fin de semana si sumas Fuente Dé y el Desfiladero de La Hermida.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Pasear por Potes y entrar en el monasterio es <strong>gratis</strong>.</p></div>
 <div class="guide__tip"><h3>🛐 Año Jubilar</h3><p>Se celebra cuando el 16 de abril cae en domingo. El último fue en 2023-2024 y <strong>el próximo será en 2028</strong>.</p></div>
 <div class="guide__tip"><h3>🍇 Orujo</h3><p>Potes es la capital del orujo. Su fiesta, de Interés Turístico Nacional, es el <strong>segundo fin de semana de noviembre</strong>.</p></div>
 <div class="guide__tip"><h3>🅿️ Aparcar</h3><p>En verano el centro se llena: deja el coche en los aparcamientos de la entrada del pueblo.</p></div>

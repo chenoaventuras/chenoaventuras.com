@@ -49,10 +49,8 @@ Te cuento cómo llegar (ojo con el coche en verano), cómo pasar a Saladeta y cu
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Cala Salada</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa oeste de Ibiza, a pocos kilómetros al norte de <strong>Sant Antoni de Portmany</strong>.</p></div>
 <div class="guide__tip"><h3>🚗 Acceso en coche</h3><p>En temporada (en 2026, desde el <strong>1 de mayo</strong>) el Ayuntamiento <strong>controla el acceso</strong>, y el parking de la cala tiene solo unas <strong>65 plazas</strong>.</p></div>
 <div class="guide__tip"><h3>🚌 Alternativas</h3><p><strong>Bus</strong> desde la estación de Sant Antoni (parada en el parking de Can Coix) o <strong>barco</strong> desde el puerto de Sant Antoni.</p></div>
-<div class="guide__tip"><h3>⏰ Cuándo ir</h3><p>A primera hora o al <strong>atardecer</strong>. En junio y septiembre el agua está buena y hay menos gente.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Cala Salada y Saladeta</h2></div>

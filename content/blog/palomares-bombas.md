@@ -63,7 +63,6 @@ Te cuento qué pasó, la búsqueda de la bomba perdida y el baño más famoso de
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Palomares</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el municipio de <strong>Cuevas del Almanzora</strong> (Almería), cerca de Vera y Mojácar.</p></div>
-<div class="guide__tip"><h3>⚠️ Ojo</h3><p>Algunos terrenos siguen <strong>vallados</strong> por la contaminación de plutonio. Respeta las vallas.</p></div>
 <div class="guide__tip"><h3>🏖️ Playa</h3><p>La playa de <strong>Quitapellejos</strong>, la del baño de Fraga, es de uso normal.</p></div>
 </div>
 

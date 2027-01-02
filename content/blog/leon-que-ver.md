@@ -63,13 +63,6 @@ Te cuento qué ver, cuánto cuestan los monumentos (y cuándo son gratis), cómo
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🌈</b><span>Vidrieras</span></div><div><b>⚰️</b><span>Panteón de los Reyes</span></div><div><b>🏛️</b><span>Casa Botines</span></div><div><b>🍢</b><span>Tapas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de León</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el noroeste de Castilla y León, a unos <strong>330 km de Madrid</strong> (2 horas en AVE). Es parada del Camino de Santiago.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> con museos y una escapada.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Catedral, <strong>8 €</strong>, San Isidoro unos <strong>6 €</strong>, Casa Botines, <strong>10 €</strong>. Hay franjas gratuitas.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>La capital de un reino</h2></div>
 <p>León nació como campamento de la <strong>Legio VII Gemina</strong> romana (de ahí su nombre, de «legión», no de «león»). En la Edad Media fue la capital del <strong>reino de León</strong>, uno de los grandes reinos cristianos de la península. En <strong>1188</strong>, el rey Alfonso IX convocó aquí unas Cortes en las que por primera vez participaron representantes de las ciudades junto a nobles y clérigos, y por eso León presume de ser la <strong>cuna del parlamentarismo</strong>, algo que la UNESCO reconoció en 2013.</p>
 

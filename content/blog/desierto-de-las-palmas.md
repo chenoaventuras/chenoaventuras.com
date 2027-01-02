@@ -47,12 +47,7 @@ Te cuento qué ver y qué rutas hacer 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛰️</b><span>El Bartolo, 729 m</span></div><div><b>⛪</b><span>Monasterio carmelita</span></div><div><b>🌊</b><span>Vistas al mar</span></div><div><b>🥾</b><span>Rutas</span></div><div><b>🔴</b><span>Rocas rojas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Desierto</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Entre <strong>Benicàssim</strong> y Castellón, a 20 minutos de la playa.</p></div>
-<div class="guide__tip"><h3>☀️ Cuándo ir</h3><p>Otoño, invierno y primavera. En verano hace mucho calor y hay riesgo de incendios.</p></div>
-<div class="guide__tip"><h3>💧 Agua</h3><p>Lleva agua: en las rutas casi no hay fuentes que se puedan usar.</p></div>
-</div>
+<p><strong>💧 Agua:</strong> Lleva agua: en las rutas casi no hay fuentes que se puedan usar.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en el Desierto de las Palmas</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

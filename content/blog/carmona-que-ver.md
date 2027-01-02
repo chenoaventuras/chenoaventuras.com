@@ -54,13 +54,6 @@ Te cuento qué ver, su larguísima historia, la visita a la necrópolis romana y
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚰️</b><span>Necrópolis romana</span></div><div><b>🏰</b><span>Alcázar</span></div><div><b>🐘</b><span>Tumba del Elefante</span></div><div><b>🏘️</b><span>Plaza de San Fernando</span></div><div><b>🌅</b><span>Vistas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Carmona</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>A unos <strong>35 km de Sevilla</strong>, sobre una colina que domina la vega.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> sin prisas, o medio día desde Sevilla.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>La necrópolis es <strong>gratis</strong> para ciudadanos de la UE.</p></div>
-</div>
-
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Cinco mil años sobre una colina</h2></div>
 <p>La colina de Carmona está habitada desde la prehistoria. Fue una ciudad tartésica, después cartaginesa y, con los romanos, <strong>Carmo</strong>, una de las ciudades más importantes de la Bética: <strong>Julio César</strong> la describió como, con mucho, la ciudad más fuerte de la provincia. De esa época quedan su necrópolis, restos de murallas y la base de la Puerta de Sevilla. Después fue una importante plaza musulmana, y tras la conquista cristiana en el siglo XIII, el rey <strong>Pedro I</strong> la convirtió en una de sus residencias favoritas. Su escudo luce un lema que la compara con el lucero de la mañana: «Sicut Lucifer lucet in Aurora, sic in Wandalia Carmona».</p>
 

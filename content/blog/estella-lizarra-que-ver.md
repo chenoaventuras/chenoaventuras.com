@@ -56,8 +56,6 @@ Te cuento qué ver, su historia y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Estella</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En la <strong>Tierra Estella</strong>, a unos 44 km de Pamplona y 47 km de Logroño.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para el casco; un día si subes al Puy y paseas junto al Ega.</p></div>
 <div class="guide__tip"><h3>🥾 Camino</h3><p>Final de etapa del <strong>Camino Francés</strong>, a 22 km de Puente la Reina.</p></div>
 <div class="guide__tip"><h3>🎪 Fiestas</h3><p>Las patronales empiezan el viernes anterior al primer domingo de agosto: en 2027 sería el <strong>30 de julio</strong>. Las Ferias de San Andrés, a finales de noviembre.</p></div>
 </div>

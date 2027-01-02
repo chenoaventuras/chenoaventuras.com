@@ -71,7 +71,6 @@ Se llega en un ferry de unos 25 minutos y se recorre en bici o andando. Te cuent
 <div class="guide__tips">
 <div class="guide__tip"><h3>⛴️ Cómo llegar</h3><p>En <strong>ferry desde Órzola</strong>, en el norte de Lanzarote. El trayecto dura unos 25 minutos.</p></div>
 <div class="guide__tip"><h3>🚲 Moverte</h3><p>En <strong>bici</strong> (se alquilan en el puerto), andando o en los taxis 4x4 que llevan a las playas.</p></div>
-<div class="guide__tip"><h3>🎒 Lleva</h3><p>Agua, comida, gorra y protector: fuera de Caleta de Sebo <strong>no hay sombra ni tiendas</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Una reserva marina enorme</h2></div>
@@ -89,7 +88,6 @@ Se llega en un ferry de unos 25 minutos y se recorre en bici o andando. Te cuent
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/la-graciosa/bermeja.webp" alt="Montaña Bermeja en La Graciosa" loading="lazy" decoding="async" /><span class="gcard__n">08</span></div><div class="gcard__body"><h3>Montaña Bermeja</h3><p>El volcán rojizo junto a la Playa de las Conchas. Sube a la cima para ver la playa y los islotes desde arriba.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/la-graciosa/vistabermeja.webp" alt="Vista de la Playa de las Conchas desde Montaña Bermeja" loading="lazy" decoding="async" /><span class="gcard__n">09</span></div><div class="gcard__body"><h3>Las vistas del norte</h3><p>Desde lo alto se ven Montaña Clara y Alegranza, los islotes del archipiélago Chinijo.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

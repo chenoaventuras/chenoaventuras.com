@@ -65,12 +65,7 @@ Te cuento qué ver y cuándo ir 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✝️</b><span>Vera Cruz</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🐎</b><span>Caballos del Vino</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🎉</b><span>Fiestas</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Caravaca</h2></div>
-<div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>noroeste de la Región de Murcia</strong>, a una hora de la capital.</p></div>
-<div class="guide__tip"><h3>🐎 Las fiestas</h3><p>Del <strong>1 al 5 de mayo</strong>, con la carrera de los <strong>Caballos del Vino</strong> el día 2. En 2027 cae en domingo: <a href="/blog/caballos-del-vino-2027.html">horarios y dónde verlos</a>.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Un día para el castillo, la basílica, el casco y las Fuentes del Marqués.</p></div>
-</div>
+<p><strong>🐎 Las fiestas:</strong> Del <strong>1 al 5 de mayo</strong>, con la carrera de los <strong>Caballos del Vino</strong> el día 2. En 2027 cae en domingo: <a href="/blog/caballos-del-vino-2027.html">horarios y dónde verlos</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Una ciudad santa con Año Jubilar</h2></div>
 <p>En la basílica se guarda un relicario con un fragmento que, según la tradición, pertenece a la cruz de Cristo (el <strong>lignum crucis</strong>), y que apareció en la ciudad en el siglo XIII. Por eso Caravaca es una de las <strong>ciudades santas</strong> que celebran <strong>Año Jubilar</strong>, que aquí se repite cada siete años y atrae a peregrinos de todo el mundo.</p><div class="guide__legend"><h3>🐎 Los Caballos del Vino</h3><p>Cada 2 de mayo, caballos cubiertos con mantos bordados a mano suben la cuesta del castillo a la carrera, acompañados de cuatro corredores que no pueden soltarlos. Según la leyenda, recuerda a los caballeros que rompieron un asedio para llevar vino al castillo. La fiesta es <strong>Patrimonio Cultural Inmaterial de la Humanidad</strong>.</p></div>
@@ -89,7 +84,6 @@ Te cuento qué ver y cuándo ir 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/caravaca-de-la-cruz/caballo.webp" alt="Manto bordado de los Caballos del Vino en el museo" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El museo de los Caballos del Vino</h3><p>Mantos bordados con miles de piezas: auténticas obras de arte que tardan años en hacerse.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/caravaca-de-la-cruz/toros.webp" alt="Plaza de toros de Caravaca de la Cruz" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La plaza de toros</h3><p>De estilo neomudéjar y color rojo intenso, una de las más llamativas de España.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 

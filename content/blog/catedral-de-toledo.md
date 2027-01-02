@@ -51,8 +51,6 @@ Te cuento cuánto cuesta, quién entra gratis, el horario y qué no perderte �
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Catedral de Toledo</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>12 €</strong> la básica, <strong>8 €</strong> reducida, <strong>6 €</strong> de 8 a 14 años. Menores de 8, gratis.</p></div>
-<div class="guide__tip"><h3>🕙 Horario</h3><p>Lunes a sábado, <strong>10:00-18:30</strong>; domingos, <strong>14:00-18:30</strong>. Acceso hasta 30 minutos antes.</p></div>
 <div class="guide__tip"><h3>🚪 Entrada</h3><p>Por la <strong>Puerta Llana</strong> (calle Cardenal Cisneros). Entradas online o en la tienda de enfrente.</p></div>
 <div class="guide__tip"><h3>📵 Normas</h3><p><strong>No se permiten fotos</strong> dentro, ni comida o bebida. No se puede volver a entrar con la misma entrada.</p></div>
 </div>

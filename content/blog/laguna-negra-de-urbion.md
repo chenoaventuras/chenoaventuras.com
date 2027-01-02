@@ -63,8 +63,6 @@ Fui a principios de noviembre, con el bosque en plena explosión de otoño, y te
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Laguna Negra</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Parque Natural de la Laguna Negra y Circos Glaciares de Urbión</strong>, a unos <strong>18 km de Vinuesa</strong> y menos de una hora de Soria.</p></div>
-<div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Con la Senda del Bosque, la laguna, la cascada y el mirador, cuenta <strong>2,5-3 horas</strong>. Si subes a los Picos de Urbión, <strong>medio día largo</strong>.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio (2026)</h3><p>Ver la laguna es <strong>gratis</strong>. Cuando el acceso está regulado se paga el aparcamiento del Paso de la Serrá:</p><ul class="guide__prices"><li><span>Coche (incluye Casa del Parque, hasta 5 pers.)</span><b>5 €</b></li><li><span>Moto</span><b>2 €</b></li><li><span>Autocaravana</span><b>10 €</b></li><li><span>Bus lanzadera (ida y vuelta)</span><b>1,80 €</b></li></ul></div>
 </div>
 
@@ -90,7 +88,6 @@ Fui a principios de noviembre, con el bosque en plena explosión de otoño, y te
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/laguna-negra-de-urbion/urbion.webp" alt="Picos de Urbión" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Los Picos de Urbión</h3><p>Desde la laguna sale la ruta a los <strong>Picos de Urbión</strong> (2.228 m), pasando por la Laguna Larga. Allí cerca nace el <strong>río Duero</strong>. Unos 8,6 km ida y vuelta y casi 500 m de desnivel.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/laguna-negra-de-urbion/vinuesa.webp" alt="Vinuesa, pueblo serrano de Soria" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Vinuesa</h3><p>El pueblo de la puerta del parque: casonas de piedra, la Casa del Parque y el embalse de la Cuerda del Pozo muy cerca.</p></div></li>
 </ol>
-
 
 <!--actividades-->
 
