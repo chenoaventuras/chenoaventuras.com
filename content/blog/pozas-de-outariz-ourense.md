@@ -84,6 +84,8 @@ Te cuento cómo llegar, cuándo ir y cómo evitar sorpresas 👇
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a>, <a href="/blog/monforte-de-lemos-que-ver.html">qué ver en Monforte de Lemos</a> y <a href="/blog/monasterio-de-oseira.html">el monasterio de Oseira</a>.</p>
 
+<p>👺 ¿Vienes entre el 16 de enero y el 14 de febrero? A media hora de Ourense tienes el <a href="/blog/entroido-xinzo-de-limia-2027.html">Entroido de Xinzo de Limia 2027</a>, un carnaval que dura un mes.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

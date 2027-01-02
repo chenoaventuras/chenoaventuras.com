@@ -3,7 +3,7 @@ title: 'Entroido en Ourense 2027: Laza, Xinzo y Verín (fechas y qué ver)'
 seoTitle: 'Entroido 2027 en Xinzo, Verín y Laza: programa y fechas'
 seoDescription: 'Entroido 2027 en Ourense: Xinzo, del 16 de enero al 14 de febrero, con Gran Desfile el día 9 a las 16:30. Fechas de Verín y Laza.'
 date: 2026-12-19T12:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Entroido de Ourense'
 provincia: 'Ourense'
 lat: 42.0586
@@ -68,6 +68,8 @@ En **2027** el Martes de Carnaval es el **9 de febrero**. Te cuento qué hay en 
 
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Cuándo</th><th>Qué pasa</th></tr></thead><tbody><tr><td>Sáb 16 ene</td><td><strong>Petardazo</strong>, con el petardo de bienvenida a las 00:00</td></tr><tr><td>Dom 17 ene · 17:00</td><td><strong>Domingo Fareleiro</strong>: se reparten farelos (salvado) y empieza la batalla</td></tr><tr><td>Sáb 23 ene · al anochecer</td><td><strong>Colgamento do Meco</strong> en la Praza Maior</td></tr><tr><td>Dom 24 ene · 16:30</td><td><strong>Domingo Oleiro</strong>: las ollas de barro vuelan de mano en mano (la infantil, a las 12:30)</td></tr><tr><td>Dom 31 ene · 12:00</td><td><strong>Corredoiro</strong>: primera salida de las pantallas</td></tr><tr><td>Vie 5 feb · 22:00</td><td>Festa GLAM en la Praza Maior (de día, desfile de los colegios)</td></tr><tr><td>Dom 7 feb</td><td><strong>Domingo de Entroido</strong>: charangas todo el día y orquesta a las 19:00</td></tr><tr><td>Lun 8 feb · 18:00</td><td>Fiesta infantil y, a medianoche, concierto de Lamatumbá</td></tr><tr><td>Mar 9 feb · 16:30</td><td><strong>Gran Desfile</strong></td></tr><tr><td>Mié 10 feb · 20:00</td><td>Entierro de la Sardina; la quema, a las 22:30</td></tr><tr><td>Dom 14 feb · 17:00</td><td><strong>Piñata</strong> y fin de fiesta</td></tr></tbody></table></div>
 
+<p>👉 El programa entero, hora a hora, y qué hacer si te rodea una pantalla: <a href="/blog/entroido-xinzo-de-limia-2027.html">guía del Entroido de Xinzo de Limia 2027</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Programa</span><h2>Entroido de Verín 2027: fechas</h2><p>Nueve jornadas con fecha confirmada. Casi todas las horas están por publicar.</p></div>
 
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Cuándo</th><th>Qué pasa</th></tr></thead><tbody><tr><td>Jue 28 ene</td><td><strong>Xoves de Compadres</strong>, con la quema del Maragato</td></tr><tr><td>Dom 31 ene</td><td><strong>Corredoiro</strong>: salen los cigarróns y se lee el pregón</td></tr><tr><td>Jue 4 feb</td><td><strong>Xoves de Comadres</strong></td></tr><tr><td>Vie 5 feb</td><td>Venres de Compadreo: vino y cerdo asado en la calle</td></tr><tr><td>Sáb 6 feb</td><td>Charangas y cigarróns por el centro</td></tr><tr><td>Dom 7 feb · mañana</td><td><strong>Gran desfile</strong>: el día con más público</td></tr><tr><td>Lun 8 feb · 17:00</td><td>Entroido infantil</td></tr><tr><td>Mar 9 feb</td><td><strong>Último desfile</strong></td></tr></tbody></table></div>
@@ -92,7 +94,7 @@ En **2027** el Martes de Carnaval es el **9 de febrero**. Te cuento qué hay en 
 <p><strong>Laza</strong> es el más conocido fuera de Galicia por la farrapada y sus peliqueiros. Aparece en el listado de Turismo de Galicia entre las fiestas de interés turístico. <strong>Verín</strong> es Fiesta de Interés Turístico Nacional, según las fuentes consultadas, y su figura es el cigarrón. <strong>Xinzo de Limia</strong> está declarado de Interés Turístico Internacional y destaca por durar varias semanas.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar y dónde dormir</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> es la mejor opción. Laza y Verín quedan a algo más de una hora de la ciudad de Ourense; Xinzo de Limia, algo menos. Los días fuertes hay cortes y poco aparcamiento: aparca a las afueras y camina.</p><p><strong>Alojamiento:</strong> reserva con mucha antelación. En los pueblos hay poca oferta; lo normal es dormir en Ourense o en Verín y desplazarse.</p></div>
+<div class="guide__howto"><p><strong>En coche:</strong> es la mejor opción. desde la ciudad de Ourense, Xinzo de Limia queda a media hora (40 km), Verín a unos 50 minutos y Laza a algo más de una hora. Los días fuertes hay cortes y poco aparcamiento: aparca a las afueras y camina.</p><p><strong>Alojamiento:</strong> reserva con mucha antelación. En los pueblos hay poca oferta; lo normal es dormir en Ourense o en Verín y desplazarse.</p></div>
 
 <p>🔔 Otra fiesta de máscaras del norte: <a href="/blog/vijanera-silio-2027.html">La Vijanera de Silió</a>, el 3 de enero en Cantabria.</p>
 
