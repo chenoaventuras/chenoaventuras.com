@@ -1,9 +1,9 @@
 ---
 title: 'Setas de Sevilla: el mirador sobre la estructura de madera más grande del mundo'
 seoTitle: 'Setas de Sevilla: precio, horario y mejor hora para subir'
-seoDescription: 'Setas de Sevilla: entrada desde 16 € con el mirador, la película y el espectáculo de luces Aurora. Horario de invierno y verano y el Antiquarium.'
+seoDescription: 'Cuánto cuesta subir a las Setas de Sevilla: desde 16 €. A qué hora se encienden, horario de invierno y verano y precio del Antiquarium (2,10 €).'
 date: 2026-11-18T14:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Setas de Sevilla'
 provincia: 'Sevilla'
 lat: 37.3934
@@ -38,6 +38,10 @@ faq:
     a: "Al atardecer: ves la puesta de sol sobre los tejados con la Giralda al fondo y, al anochecer, empiezan las luces. Por la mañana temprano hay menos gente."
   - q: "¿Qué hay debajo de las Setas de Sevilla?"
     a: "En el nivel inferior está el Antiquarium, con restos romanos y andalusíes que aparecieron al excavar la plaza. A pie de calle está el Mercado de la Encarnación. El Antiquarium se visita con una entrada aparte."
+  - q: "¿A qué hora se encienden las Setas de Sevilla?"
+    a: "De noviembre a marzo, a las 17:30. De abril a octubre, a las 21:30. El espectáculo de luces dura hasta el cierre."
+  - q: "¿Cuánto cuesta el Antiquarium de Sevilla?"
+    a: "2,10 €. Gratis para menores de 16 años y residentes en Sevilla. No va incluido en la entrada de las Setas."
   - q: "¿Cuánto se tarda en ver las Setas?"
     a: "Entre 45 minutos y una hora para la pasarela y el mirador. Si añades el Antiquarium, cuenta una hora y media."
   - q: "¿Por qué se llaman Setas?"
@@ -62,6 +66,10 @@ Te cuento cuánto cuesta, a qué hora subir y lo que hay escondido debajo 👇
 <div class="guide__tip"><h3>🕒 Horario</h3><p>En invierno (nov-mar), de <strong>9:30 a 0:30</strong>, con último acceso a las <strong>23:45</strong> y Aurora desde las 17:30. De abril a octubre, hasta la <strong>1:00</strong> y Aurora desde las 21:30.</p></div>
 <div class="guide__tip"><h3>🌅 Mejor hora</h3><p>Sube <strong>una hora antes del atardecer</strong>: verás la ciudad con luz dorada y, después, encendida.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Tarifas</span><h2>Cuánto cuesta subir a las Setas</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Entrada</th><th>Precio</th><th>Qué incluye</th></tr></thead><tbody><tr><td><strong>General</strong></td><td>Desde 16 €</td><td>Mirador, película y luces</td></tr><tr><td><strong>Visita guiada</strong></td><td>Desde 26 €</td><td>Lo anterior, con guía</td></tr><tr><td><strong>Con tablao flamenco</strong></td><td>Desde 48 €</td><td>Setas, espectáculo y cóctel</td></tr><tr><td><strong>Antiquarium</strong></td><td>2,10 €</td><td>Las ruinas romanas de debajo</td></tr></tbody></table></div>
+<p>🏺 <strong>El Antiquarium va aparte:</strong> abre de martes a sábado de 10:00 a 20:30 y los domingos y festivos de 10:00 a 14:30. Cierra los lunes. Si vas al <a href="/blog/real-alcazar-sevilla.html">Real Alcázar</a>, guarda la entrada: incluye el Antiquarium durante las dos semanas siguientes.</p>
 
 <div class="guide__head"><span class="eyebrow">La visita</span><h2>Qué ver en las Setas de Sevilla</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -94,4 +102,4 @@ Te cuento cuánto cuesta, a qué hora subir y lo que hay escondido debajo 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Precio y horario consultados el 28 de diciembre de 2026 en la web oficial, setasdesevilla.com. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_2019_(3).jpg" target="_blank" rel="noopener">Gzzz</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_5.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_9.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_11.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg" target="_blank" rel="noopener">Benjamin Smith</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Parasol_Metropol_Sevilla.JPG" target="_blank" rel="noopener">Michimaya</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_2019_(7).jpg" target="_blank" rel="noopener">Gzzz</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Precio y horario de las Setas, de la web oficial, setasdesevilla.com. Los del Antiquarium, de <a href="https://turismosevilla.com/guia/lugares-de-interes-en-sevilla/antiquarium" target="_blank" rel="noopener">TurismoSevilla.com</a>. Consultados el 2 de enero de 2027. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_2019_(3).jpg" target="_blank" rel="noopener">Gzzz</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_5.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_9.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_Sevilla_2018_11.jpg" target="_blank" rel="noopener">Steven Lek</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg" target="_blank" rel="noopener">Benjamin Smith</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Parasol_Metropol_Sevilla.JPG" target="_blank" rel="noopener">Michimaya</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Metropol_Parasol_2019_(7).jpg" target="_blank" rel="noopener">Gzzz</a> (CC BY-SA 4.0).</p>
