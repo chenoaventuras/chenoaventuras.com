@@ -50,7 +50,7 @@ faq:
   - q: "¿Qué es la Factoria dels Reixos?"
     a: "El espectáculo infantil de Navidad de Lleida, con 15 representaciones (antes, 12) los días 30 de diciembre y 2, 3 y 4 de enero en el Palau de Congressos de la Llotja. La entrada cuesta 6 euros."
   - q: "¿Cuándo es la Cabalgata de Reyes de Lleida?"
-    a: "El 5 de enero. Durante el Cucalòcum (del 27 de diciembre al 4 de enero) los niños pueden visitar las carrozas de los Reyes de Oriente."
+    a: "El 5 de enero, a las 18:00, desde la plaza de Ramon Berenguer IV. Antes, a las 17:00, hay espectáculo en la plaza de la Estación. Durante el Cucalòcum (del 27 de diciembre al 4 de enero) los niños pueden visitar las carrozas de los Reyes de Oriente."
 relacionados:
   - navidad-en-tarragona
   - navidad-en-huesca
