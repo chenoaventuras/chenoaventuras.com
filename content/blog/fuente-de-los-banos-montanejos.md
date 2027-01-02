@@ -32,8 +32,8 @@ faq:
     a: "De 9:00 a 18:00 h."
   - q: "¿Es peligroso bañarse en la Fuente de los Baños?"
     a: "La visita es fácil, pero hay zonas de unos 2,5 metros de profundidad con pocos apoyos: si te alejas de la orilla, tienes que saber nadar. Lleva escarpines, el fondo es de piedra."
-  - q: "¿Cuánto cuesta la entrada a la Fuente de los Baños en 2026?"
-    a: "En Semana Santa y verano, 3 euros online o 4,50 en taquilla entre las 10:00 y las 18:00. Fuera de ese horario y en otoño e invierno, es gratis."
+  - q: "¿Cuánto cuesta la entrada a la Fuente de los Baños?"
+    a: "En Semana Santa y verano, 3 euros online o 4,50 en taquilla entre las 10:00 y las 18:00. Fuera de ese horario y en otoño e invierno, es gratis. Son datos de 2026."
 comer:
   - n: "Restaurante San Jaime 35"
     r: 4.5

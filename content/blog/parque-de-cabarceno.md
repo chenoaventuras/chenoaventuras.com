@@ -14,8 +14,8 @@ tags:
   - Cantabria
 wide: true
 faq:
-  - q: '¿Cuánto cuesta la entrada a Cabárceno en 2026?'
-    a: 'Depende de la temporada: el adulto paga 25 € en temporada baja, 35 € en media y 45 € en alta. Los niños de 4 a 12 años, 15, 20 o 25 €. Los menores de 4 años entran gratis. La telecabina está incluida.'
+  - q: '¿Cuánto cuesta la entrada a Cabárceno?'
+    a: 'Depende de la temporada: el adulto paga 25 € en temporada baja, 35 € en media y 45 € en alta. Los niños de 4 a 12 años, 15, 20 o 25 €. Los menores de 4 años entran gratis. La telecabina está incluida. Son datos de 2026.'
   - q: '¿Se puede llevar comida a Cabárceno?'
     a: 'Sí. Puedes entrar con tu comida y bebida y hay zonas de picnic dentro del parque. Lo que está prohibido es dar de comer a los animales.'
   - q: '¿Cuánto tiempo se necesita para ver Cabárceno?'

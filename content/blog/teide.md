@@ -21,7 +21,7 @@ faq:
     a: "Desde el 22 de enero de 1954."
   - q: "¿Hace falta permiso para subir al Teide?"
     a: "Para llegar al pico (el último tramo desde el teleférico, por el sendero Telesforo Bravo) sí: hay que reservar con antelación. Para subir en teleférico hasta la estación superior no hace falta permiso."
-  - q: "¿Cuánto cuesta subir al Teide en 2026?"
+  - q: "¿Cuánto cuesta subir al Teide?"
     a: "Desde 2026 el acceso al pico tiene tasa: 15 € para no residentes, 6 € para residentes en Canarias y gratis para residentes en Tenerife y menores de 14 años. El teleférico se paga aparte (unos 42 € ida y vuelta para no residentes)."
   - q: "¿Qué senderos del Teide necesitan reserva?"
     a: "Telesforo Bravo (el del pico), Montaña Blanca-La Rambleta y, desde octubre de 2026, Pico Viejo-Narices del Teide, Los Regatones Negros y Chafarí. Se reservan en Tenerife ON. Los tres últimos son gratis."

@@ -23,7 +23,7 @@ faq:
     a: "La familia Muntadas: Pablo Muntadas compró el monasterio en 1843 y su hijo Juan Federico lo convirtió en un jardín paisajista con hotel e hidroterapia."
   - q: "¿Es verdad que aquí se tomó el primer chocolate de Europa?"
     a: "Es la tradición que cuenta el monasterio: en 1534 un monje que estuvo en México habría enviado el cacao y la receta. No hay un documento de la época que lo confirme."
-  - q: "¿Cuánto cuesta la entrada al Monasterio de Piedra en 2026?"
+  - q: "¿Cuánto cuesta la entrada al Monasterio de Piedra?"
     a: "En taquilla, 20 € los adultos y 14,20 € los niños de 4 a 11 años y mayores de 65. Comprando online en la web oficial hay un 5 % de descuento: 19 € y 13,50 €. Los menores de 4 años entran gratis y la entrada incluye parque y monasterio (precios revisados en diciembre de 2026)."
   - q: "¿Qué horario tiene el Monasterio de Piedra?"
     a: "En invierno, el parque abre de 9:00 a 17:30 (último acceso a las 16:00) y el monasterio de 10:00 a 18:00 (último acceso a las 17:30). El 31 de diciembre el último acceso a los dos es a las 15:00. Con más horas de luz el parque amplía horario: consulta el del día en la web oficial."
