@@ -20,7 +20,7 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
   - t: "Excursión a Covadonga y Cangas de Onís en grupo reducido"
     u: "https://www.civitatis.com/es/gijon/excursion-covadonga-grupo-reducido/"
-updated: 2026-12-28
+updated: 2027-01-02
 faqTitulo: "Dudas sobre los Lagos de Covadonga"
 faq:
   - q: "¿Cuál fue el primer parque nacional de España?"
@@ -92,7 +92,6 @@ Te cuento cómo llegar (hay restricciones de tráfico en temporada alta), qué v
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/lagos-de-covadonga/ercina2.webp" alt="Lago Ercina con la montaña reflejada" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El Ercina con luz de mañana</h3><p>Si llegas pronto, hay menos gente y más calma.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/lagos-de-covadonga/mirador.webp" alt="Vistas de los Lagos de Covadonga desde el mirador" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Miradores</h3><p>En la subida hay paradas con vistas, como el Mirador de la Reina.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/lagos-de-covadonga/vacas.webp" alt="Vaca pastando en los Lagos de Covadonga" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El ganado</h3><p>Es normal cruzarse con vacas y caballos sueltos: respeta su espacio y no les des de comer.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/lagos-de-covadonga/vistas.webp" alt="Panorámica de los Lagos de Covadonga y las cumbres" loading="lazy" decoding="async" /><span class="gcard__n">07</span></div><div class="gcard__body"><h3>Las cumbres</h3><p>Un paisaje que cambia con la luz y las nubes.</p></div></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Ruta</span><h2>Un paseo fácil por los lagos</h2></div>

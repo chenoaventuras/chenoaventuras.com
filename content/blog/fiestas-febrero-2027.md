@@ -34,6 +34,7 @@ faq:
     a: "Llum BCN y Umbra Light Festival: son de luces, en la calle y gratis. También gustan mucho los desfiles de Carnaval de día, como el de Badajoz, el domingo 7 a las 12:00."
   - q: "¿Cuáles son gratis?"
     a: "Casi todas: los desfiles, los festivales de luz, Los Indianos y La Endiablada se ven en la calle sin pagar. Sí se compra entrada para ver la final del Falla en el teatro, aunque por la tele es gratis."
+updated: 2027-01-02
 ---
 Febrero es corto, pero no para. Hay <strong>carnavales</strong> por todas partes, diablos con cencerros, ciudades llenas de luces y hasta una boda medieval.
 
@@ -80,7 +81,7 @@ Aquí tienes el <strong>calendario de febrero de 2027</strong> y las fiestas que
 
 <!--faq-->
 
-<p>📅 ¿Otro mes? Mira las <a href="/blog/fiestas-enero-2027.html">fiestas de enero</a>, el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a> y los <a href="/blog/puentes-y-festivos-2027.html">puentes y festivos del año</a>.</p>
+<p>📅 ¿Otro mes? Mira las <a href="/blog/fiestas-enero-2027.html">fiestas de enero</a>, las <a href="/blog/fiestas-marzo-2027.html">fiestas de marzo</a>, el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a> y los <a href="/blog/puentes-y-festivos-2027.html">puentes y festivos del año</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

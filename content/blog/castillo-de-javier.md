@@ -77,6 +77,8 @@ Más Navarra: [Olite](/blog/olite-que-ver.html), [la Selva de Irati](/blog/selva
 
 <!--faq-->
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-marzo-2027.html">las fiestas de marzo de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Datos consultados el 29 de diciembre de 2026: la organización de las Javieradas y el Monasterio de Leyre. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_Javier_Spain_2021-08-09.jpg" target="_blank" rel="noopener">Sneecs</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Javierada_2020_10.jpg" target="_blank" rel="noopener">Jialxv</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Castillo_de_Javier_Aircraft_Turismo_de_Navarra.jpg" target="_blank" rel="noopener">Aircraft</a> (CC BY 4.0).</p>

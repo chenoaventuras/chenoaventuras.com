@@ -95,6 +95,8 @@ La **Semana Santa de 2027** cae pronto: del **21 al 28 de marzo**. Si quieres es
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-marzo-2027.html">las fiestas de marzo de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas según el calendario litúrgico de 2027. Reservas, horarios y precios según lo indicado en cada guía enlazada; confírmalos en las webs oficiales, porque cambian cada año.</p>
