@@ -3,7 +3,7 @@ title: 'Cueva del Tesoro (Málaga): la cueva que se formó bajo el mar'
 seoTitle: 'Cueva del Tesoro: entradas, horario y la leyenda del tesoro'
 seoDescription: 'Cueva del Tesoro (Rincón de la Victoria): entrada 6 €, reducida desde 2 €, cuándo es gratis, horario y por qué casi no hay cuevas marinas como esta.'
 date: 2026-11-11T13:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Cueva del Tesoro'
 provincia: 'Málaga'
 lat: 36.7198
@@ -43,7 +43,7 @@ faq:
   - q: "¿Es accesible?"
     a: "Solo en parte: hay un ascensor hasta la primera sala, pero el resto del recorrido tiene varios tramos de escaleras."
   - q: "¿Cuánto dura la visita?"
-    a: "Cuenta con una hora entre la exposición de la entrada y el recorrido por la cueva. Se hace por libre, con una audioguía gratis en tu móvil."
+    a: "Entre 40 minutos y una hora, contando la exposición de la entrada. Se hace por libre, con una audioguía gratis en tu móvil."
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
 ---
@@ -68,6 +68,8 @@ Está en **Rincón de la Victoria**, a 15 minutos de Málaga. Te cuento cómo es
 <div class="guide__head"><span class="eyebrow">Entradas</span><h2>Entradas para la Cueva del Tesoro: precios y dónde comprarlas</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Quién</th><th>Precio</th></tr></thead><tbody><tr><td><b>Adultos</b> (15 a 64 años)</td><td>6 €</td></tr><tr><td><b>Niños</b> (4 a 14 años)</td><td>4 €</td></tr><tr><td><b>Jubilados, estudiantes, carné joven y personas con discapacidad</b></td><td>4 €</td></tr><tr><td><b>Empadronados en Rincón de la Victoria</b></td><td>3 €</td></tr><tr><td><b>Personas en paro y familias numerosas</b></td><td>2 €</td></tr><tr><td><b>Menores de 4 años</b></td><td>Gratis</td></tr></tbody></table></div>
 <p>Se compran en la <a href="https://entradas.turismoenrincon.es/" target="_blank" rel="noopener">tienda oficial de Turismo de Rincón de la Victoria</a>. Ahí eliges el tipo de visita: la <strong>general</strong>, la <strong>gratuita</strong> de primera hora (10:00 en invierno, 10:30 en verano, de lunes a viernes) o la <strong>teatralizada</strong>. No devuelven el dinero, pero sí dejan cambiar la entrada.</p>
+
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> entrada a la Cueva del Tesoro con audioguía en español, unos 40 minutos. Se puede reservar hasta un día antes si quedan plazas. <a class="btn" href="https://www.civitatis.com/es/rincon-de-la-victoria/entrada-cueva-tesoro/?aid=110968" target="_blank" rel="noopener sponsored">Ver días disponibles</a></div>
 
 <div class="guide__head"><span class="eyebrow">La visita</span><h2>Qué vas a ver dentro</h2><p>La visita es por libre, con una audioguía gratis que escuchas en tu móvil. Lleva auriculares.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -103,4 +105,4 @@ Está en **Rincón de la Victoria**, a 15 minutos de Málaga. Te cuento cómo es
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Precios, horarios y datos de la cueva consultados en noviembre de 2026 y revisados el 29 de diciembre en la <a href="https://turismoenrincon.es/cuevas/cueva-del-tesoro" target="_blank" rel="noopener">web de turismo de Rincón de la Victoria</a>; la leyenda y la historia de Laza y De la Nari, en Andalucía.org y Directo al Paladar. Pueden cambiar, así que confírmalos antes de ir. Fotos de @chenoaventuras (noviembre de 2026).</p>
+<p class="guide__note">Precios, horarios y datos de la cueva consultados en noviembre de 2026 y revisados el 2 de enero de 2027 en la <a href="https://turismoenrincon.es/cuevas/cueva-del-tesoro" target="_blank" rel="noopener">web de turismo de Rincón de la Victoria</a>; la leyenda y la historia de Laza y De la Nari, en Andalucía.org y Directo al Paladar. Pueden cambiar, así que confírmalos antes de ir. Fotos de @chenoaventuras (noviembre de 2026).</p>
