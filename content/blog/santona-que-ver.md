@@ -41,6 +41,7 @@ faq:
     a: "En coche dando la vuelta a la bahía o, en temporada, en barca desde el Puntal."
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
+updated: 2027-01-02
 ---
 Todo el mundo conoce **Santoña** por dos cosas: las **anchoas** y el **Faro del Caballo**. Y el faro, ahora mismo, tiene las escaleras cerradas.
 
@@ -76,7 +77,7 @@ Todo el mundo conoce **Santoña** por dos cosas: las **anchoas** y el **Faro del
 <ol class="guide__timeline"><li><b>10:00</b><span><strong>Puerto</strong> y lonja, o visita a una conservera.</span></li><li><b>12:00</b><span><strong>Santa María del Puerto</strong> y casco antiguo.</span></li><li><b>13:00</b><span>Paseo marítimo hasta el <strong>fuerte de San Martín</strong> y el de San Carlos.</span></li><li><b>14:30</b><span>Comer: <strong>anchoas</strong>, bocartes y pescado del día.</span></li><li><b>16:30</b><span><strong>Marismas</strong> o un trozo del monte Buciero.</span></li><li><b>Atardecer</b><span><strong>Playa de Berria.</strong></span></li></ol>
 
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>El carnaval del besugo</h2></div>
-<p>El <strong>carnaval de Santoña</strong> juzga a un besugo en el fondo del mar por raptar a una sirena. Lo condenan, muere de amor y lo entierran. Es de los más originales del norte, y en 2027 cae por <strong>febrero</strong>. Aquí tienes los <a href="/blog/carnavales-espana-2027.html">carnavales de España 2027</a>.</p>
+<p>El <strong>carnaval de Santoña</strong> juzga a un besugo en el fondo del mar por raptar a una sirena. Lo absuelven, pero muere de amor y lo entierran. En 2027, el desfile es el <strong>6 de febrero</strong> y el juicio, el <strong>13</strong>. Aquí tienes el <a href="/blog/carnaval-de-santona-2027.html">Carnaval de Santoña 2027</a>, día a día.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Santoña</h2></div>
 <div class="guide__howto"><p><strong>En coche:</strong> unos 45 km desde Santander y algo más de 70 desde Bilbao, por la A-8. <strong>En autobús:</strong> hay línea directa desde Santander, de algo más de una hora. <strong>En barca:</strong> en temporada puedes cruzar la bahía desde el <strong>Puntal de Laredo</strong> en unos minutos. Es la forma más bonita de llegar.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Santoña" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>

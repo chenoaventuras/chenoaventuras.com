@@ -43,12 +43,15 @@ faq:
     a: "El domingo 7 de febrero a las 17:00, desde la avenida Juan Carlos I hasta la plaza de España."
   - q: "¿Cuándo es la final del COAM 2027?"
     a: "El jueves 4 de febrero, en el Teatro María Luisa."
+  - q: "¿Qué agrupación abre el COAM 2027?"
+    a: "La chirigota Las Justinas, el miércoles 27 de enero a las 21:30 en el Teatro María Luisa."
   - q: "¿Por qué se llama Carnaval Romano?"
     a: "Porque se celebra entre los monumentos romanos de la ciudad. El concurso de copla se canta en el Templo de Diana."
   - q: "¿Hay que pagar entrada?"
     a: "En la calle no. Para el concurso del teatro sí hace falta entrada."
 guia: /assets/guias/guia-badajoz-chenoaventuras.pdf
 guiaTitulo: 'Guía Badajoz en PDF'
+updated: 2027-01-02
 ---
 Cantar una chirigota con un **templo romano** detrás. Eso solo pasa en **Mérida**.
 
@@ -63,10 +66,15 @@ El **Carnaval Romano** mezcla murgas, tamborada, drag queens y un gran desfile p
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Qué hay</th></tr></thead><tbody><tr><td>Dom 24 ene, 18:00</td><td>Final juvenil del concurso</td></tr><tr><td>27 al 30 ene</td><td>Semifinales de adultos</td></tr><tr><td>Dom 31 ene</td><td>Tamborada en el Templo de Diana</td></tr><tr><td>Jue 4 feb</td><td><strong>Final del concurso</strong> (COAM)</td></tr><tr><td>Vie 5 feb</td><td>Empieza el Carnaval en la calle</td></tr><tr><td>Sáb 6 feb</td><td>Copla Monumental y Coplas por la Igualdad</td></tr><tr><td>Dom 7 feb, 17:00</td><td><strong>Gran Desfile</strong></td></tr><tr><td>Lun 8 feb</td><td>Concurso Drag Queen «Tomás Bravo»</td></tr><tr><td>Mar 9 feb</td><td><strong>Entierro de la Sardina</strong></td></tr></tbody></table></div>
 <p>Las semifinales son a las 21:30 el 27 y el 28, y a las 21:00 el 29 y el 30. El <strong>programa completo</strong> con los horarios de la calle aún no está publicado.</p>
 
+<div data-sin-enlaces><div class="guide__head"><span class="eyebrow">El concurso</span><h2>Quién actúa cada noche en el COAM 2027</h2></div>
+<p>El sorteo fue el 22 de noviembre. Son <strong>19 agrupaciones adultas</strong> y seis juveniles, en el <strong>Teatro María Luisa</strong>:</p>
+<div class="guide__tips guide__tips--2"><div class="guide__tip"><h3>Miércoles 27 de enero</h3><p>A las <strong>21:30</strong>.</p><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Las Justinas</li><li>Los Pejigueras</li><li>El Viajero</li><li>Tenemos Mucha Calle</li></ol></div><div class="guide__tip"><h3>Jueves 28 de enero</h3><p>A las <strong>21:30</strong>.</p><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Las Iguales</li><li>Vamos Viendo</li><li>Las Fanáticas</li><li>Las Marujas</li><li>Los Paveras</li></ol></div><div class="guide__tip"><h3>Viernes 29 de enero</h3><p>A las <strong>21:00</strong>.</p><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Los Sureños</li><li>Lokacostao</li><li>Los Que Sobraban</li><li>El Principiante</li><li>La Marara</li></ol></div><div class="guide__tip"><h3>Sábado 30 de enero</h3><p>A las <strong>21:00</strong>.</p><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>El Coleccionista</li><li>Cuarteto Low-Cost</li><li>Mi Cabeza me va a estallar</li><li>Los que Faltaban</li><li>Tagorichi</li></ol></div></div>
+<p><strong>Final juvenil</strong> (domingo 24 de enero, 18:00), por orden: En Peligro de Extinción, Los de la Sindi, el cuarteto Los Farraguas, Taratarachero, La Reina de las Palomas y la chirigota Los Farraguas. Lo publicó el <a href="https://merida.es/las-justinas-abriran-el-coam-2027-el-miercoles-27-de-enero/" target="_blank" rel="noopener">Ayuntamiento de Mérida</a>.</p></div>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Lo imprescindible</span><h2>Qué no te puedes perder</h2></div>
-<div class="guide__tips"><div class="guide__tip"><h3>El Gran Desfile</h3><p>El domingo, comparsas y grupos cruzan la ciudad hasta la <strong>plaza de España</strong>. Coge sitio con media hora de margen.</p></div><div class="guide__tip"><h3>La Copla Monumental</h3><p>Las agrupaciones cantan ante el <strong>Templo de Diana</strong>. Es la foto del carnaval.</p></div><div class="guide__tip"><h3>El concurso drag</h3><p>El lunes, en la carpa municipal. Va por la <strong>edición XIX</strong>.</p></div><div class="guide__tip"><h3>Disfraces en bici</h3><p>El domingo 7 hay un concurso de <strong>disfraces deportivos</strong>: unos cinco kilómetros pedaleando vestido de lo que quieras.</p></div></div>
+<div class="guide__tips"><div class="guide__tip"><h3>El Gran Desfile</h3><p>El domingo, comparsas y grupos cruzan la ciudad hasta la <strong>plaza de España</strong>. Coge sitio con media hora de margen.</p></div><div class="guide__tip"><h3>La Copla Monumental</h3><p>Las agrupaciones cantan ante el <strong>Templo de Diana</strong>. Es la foto del carnaval.</p></div><div class="guide__tip"><h3>El concurso drag</h3><p>El lunes, en la carpa municipal. Es un concurso <strong>nacional</strong>.</p></div><div class="guide__tip"><h3>Disfraces en bici</h3><p>El domingo 7 hay un concurso de <strong>disfraces deportivos</strong>: unos cinco kilómetros pedaleando vestido de lo que quieras.</p></div></div>
 <figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/merida-que-ver/portada.webp" alt="Escenario y gradas del Teatro Romano de Mérida" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">El Teatro Romano. De día, monumentos; de noche, carnaval.</figcaption></figure>
 
 <div class="guide__head"><span class="eyebrow">Plan de fin de semana</span><h2>Mérida en Carnaval: qué hacer</h2></div>

@@ -484,6 +484,9 @@
   "carnaval-de-malaga-2027": [
     "Carnaval de Málaga"
   ],
+  "carnaval-de-santona-2027": [
+    "Carnaval de Santoña"
+  ],
   "carnaval-de-tenerife-2027": [
     "Carnaval de Santa Cruz de Tenerife",
     "Carnaval de Tenerife"
@@ -907,6 +910,10 @@
   ],
   "enclaves-de-espana": [
     "enclaves de España"
+  ],
+  "entroido-xinzo-de-limia-2027": [
+    "Entroido de Xinzo",
+    "pantallas de Xinzo"
   ],
   "es-vedra-ibiza": [
     "Es Vedrà",
@@ -2595,6 +2602,9 @@
   "trasmoz-pueblo-maldito": [
     "Trasmoz"
   ],
+  "tres-tombs-barcelona-2027": [
+    "Tres Tombs"
+  ],
   "triana-sevilla-que-ver": [
     "puente de Triana",
     "mercado de Triana",
@@ -2712,12 +2722,5 @@
   ],
   "zumaia-juego-de-tronos": [
     "Zumaia"
-  ],
-  "tres-tombs-barcelona-2027": [
-    "Tres Tombs"
-  ],
-  "entroido-xinzo-de-limia-2027": [
-    "Entroido de Xinzo",
-    "pantallas de Xinzo"
   ]
 }

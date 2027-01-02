@@ -150,6 +150,7 @@ export const POST_GUIDES = {
   "carmona-que-ver": {"title":"Guía Sevilla","file":"/assets/guias/guia-sevilla-chenoaventuras.pdf"},
   "carnaval-de-cordoba-2027": {"title":"Guía Córdoba","file":"/assets/guias/guia-cordoba-chenoaventuras.pdf"},
   "carnaval-de-isla-cristina-2027": {"title":"Guía Huelva","file":"/assets/guias/guia-huelva-chenoaventuras.pdf"},
+  "carnaval-de-santona-2027": {"title":"Guía Santander y alrededores","file":"/assets/guias/guia-santander-chenoaventuras.pdf"},
   "carnaval-del-toro-ciudad-rodrigo-2027": {"title":"Guía Salamanca","file":"/assets/guias/guia-salamanca-chenoaventuras.pdf"},
   "carnaval-romano-merida-2027": {"title":"Guía Badajoz","file":"/assets/guias/guia-badajoz-chenoaventuras.pdf"},
   "carnavales-andalucia-2027": {"title":"Guía Cádiz","file":"/assets/guias/guia-cadiz-chenoaventuras.pdf"},
