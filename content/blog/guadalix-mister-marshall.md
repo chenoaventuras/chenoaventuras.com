@@ -29,7 +29,7 @@ faq:
   - q: "¿Hay algo de la película en Guadalix?"
     a: "Sí, una escultura homenaje con el cartel de bienvenida y una placa dedicada a Berlanga."
   - q: "¿Cómo llegar a Guadalix de la Sierra desde Madrid?"
-    a: "En coche por la A-1, en unos 45 minutos (unos 50 km)."
+    a: "En coche, en algo menos de una hora: unos 55 km por la M-607 o unos 60 por la A-1."
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:
@@ -49,7 +49,7 @@ comer:
     d: "Av. Alejandro Rubio, 14"
 comerFecha: "diciembre de 2026"
 ---
-«Americanos, os recibimos con alegría...». La canción más famosa del cine español sonó por primera vez en las calles de **Guadalix de la Sierra**, a 50 km de Madrid. Aquí rodó **Luis García Berlanga** en 1952 *¡Bienvenido, Mister Marshall!*, una de las mejores películas españolas de la historia.
+«Americanos, os recibimos con alegría...». La canción más famosa del cine español sonó por primera vez en las calles de **Guadalix de la Sierra**, a unos 55 km de Madrid. Aquí rodó **Luis García Berlanga** en 1952 *¡Bienvenido, Mister Marshall!*, una de las mejores películas españolas de la historia.
 
 Te cuento la historia de la película y qué queda de ella en el pueblo 👇
 

@@ -67,7 +67,7 @@ El **Belén Viviente de Valdepiélagos**, un pueblo de la sierra norte de Madrid
 <div class="guide__head"><span class="eyebrow">Dulce final</span><h2>El roscón de Valdepiélagos</h2></div>
 <p>Al terminar, se puede degustar el <strong>roscón tradicional del pueblo</strong>, famoso en la zona. Con la fecha del 2 de enero, es un buen plan para alargar la Navidad antes de Reyes.</p>
 
-<div class="guide__howto"><h3>Cómo llegar</h3><p>Valdepiélagos está a unos 40 km de Madrid capital, cerca de Algete y El Molar. Lo más cómodo es ir <strong>en coche</strong>. En estos belenes el aparcamiento se llena y suele haber que dejar el coche a las afueras; ve con tiempo.</p></div>
+<div class="guide__howto"><h3>Cómo llegar</h3><p>Valdepiélagos está a unos 55 km de Madrid capital (una hora), cerca de Algete y El Molar. Lo más cómodo es ir <strong>en coche</strong>. En estos belenes el aparcamiento se llena y suele haber que dejar el coche a las afueras; ve con tiempo.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo</h2><ul><li><b>Sigue el Instagram del belén</b> (@belenvaldepielagos) por si hay cambios.</li><li><b>Abrígate</b>: es de noche y al aire libre, y en enero hace frío.</li><li><b>Mira el tiempo</b>: ya se aplazó una vez por la meteorología.</li><li><b>Lleva efectivo</b> por si quieres comprar roscón.</li></ul></div>
 

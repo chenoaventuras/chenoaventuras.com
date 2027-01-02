@@ -3,7 +3,7 @@ title: 'Castillo de Ampudia: el castillo de cuento de Tierra de Campos (Palencia
 seoTitle: 'Castillo de Ampudia (Palencia): visita, qué ver y cómo llegar'
 seoDescription: 'Castillo de Ampudia (Palencia): cómo visitarlo, la colección Fontaneda, los soportales de la calle Corredera y la «Giralda de Campos».'
 date: 2026-11-19T14:00:00.000Z
-updated: 2026-12-11
+updated: 2027-01-02
 lugar: 'Ampudia'
 provincia: 'Palencia'
 lat: 41.9168
@@ -32,7 +32,7 @@ faq:
   - q: "¿Qué es la Giralda de Campos?"
     a: "Así llaman a la torre de la colegiata de San Miguel de Ampudia, que se ve desde muy lejos en la llanura."
   - q: "¿Dónde está Ampudia?"
-    a: "En el sur de la provincia de Palencia, en Tierra de Campos, a unos 25 km de Valladolid y otros tantos de Palencia."
+    a: "En el sur de la provincia de Palencia, en Tierra de Campos, a unos 25 km de Palencia y 40 de Valladolid."
 guia: /assets/guias/guia-palencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Palencia en PDF'
 ---
@@ -40,14 +40,14 @@ En mitad de la llanura de **Tierra de Campos** aparece un castillo de torres y a
 
 Te cuento qué ver 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Palencia</strong>, a unos 25 km de Valladolid y de Palencia. <strong>Tiempo:</strong> Medio día: <strong>una hora y media</strong> para el castillo y otro rato para el pueblo.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Palencia</strong>, a unos 25 km de Palencia y 40 de Valladolid. <strong>Tiempo:</strong> Medio día: <strong>una hora y media</strong> para el castillo y otro rato para el pueblo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del XV</span></div><div><b>🏺</b><span>Colección Fontaneda</span></div><div><b>🪵</b><span>Soportales</span></div><div><b>⛪</b><span>Giralda de Campos</span></div><div><b>🌾</b><span>Tierra de Campos</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ampudia</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de <strong>Palencia</strong>, a unos 25 km de Valladolid y de Palencia.</p></div>
+<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el sur de <strong>Palencia</strong>, a unos 25 km de Palencia y 40 de Valladolid.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día: <strong>una hora y media</strong> para el castillo y otro rato para el pueblo.</p></div>
 <div class="guide__tip"><h3>🎟️ Visita</h3><p>El castillo se visita <strong>por libre</strong>, con entrada. El horario cambia según la temporada.</p></div>
 </div>

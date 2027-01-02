@@ -3,7 +3,7 @@ title: 'El Rocío y Doñana: la aldea de arena, la marisma de los flamencos y c�
 seoTitle: 'El Rocío y Doñana: qué ver y cómo visitar el parque'
 seoDescription: 'El Rocío y Doñana: la aldea y la marisma son gratis; al interior del parque se entra en 4x4 con guía. Cuándo ver flamencos, Cuesta Maneli y cómo llegar.'
 date: 2026-10-12T13:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'El Rocío'
 provincia: Huelva
 lat: 37.1309
@@ -52,7 +52,7 @@ Un pueblo blanco donde las calles no tienen asfalto sino arena, donde los caball
 
 Te cuento qué ver en la aldea, cómo visitar el Parque Nacional (que no se puede recorrer por libre), cuándo ir para ver aves y qué más hacer por la zona 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el término de <strong>Almonte (Huelva)</strong>, a unos 65 km de Sevilla y 15 km de la playa de Matalascañas. <strong>Tiempo:</strong> <strong>Medio día</strong> para la aldea y la marisma. <strong>Un día</strong> con la ruta en 4x4 por el Parque Nacional. <strong>Precio:</strong> La aldea y los senderos son <strong>gratis</strong>. Las rutas guiadas por el interior del parque se pagan.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el término de <strong>Almonte (Huelva)</strong>, a unos 85 km de Sevilla y 15 km de la playa de Matalascañas. <strong>Tiempo:</strong> <strong>Medio día</strong> para la aldea y la marisma. <strong>Un día</strong> con la ruta en 4x4 por el Parque Nacional. <strong>Precio:</strong> La aldea y los senderos son <strong>gratis</strong>. Las rutas guiadas por el interior del parque se pagan.</div>
 
 <div class="article__callout"><strong>⚠️ Ojo si vas antes de mayo de 2027:</strong> la <strong>Virgen del Rocío no está en la aldea</strong>. Desde el 20 de agosto de 2026 está en <strong>Almonte</strong>, en la parroquia de la Asunción, a unos 15 km. Se puede visitar todos los días, más o menos de 7:30 a 21:30. Vuelve antes de la romería; el día aún no es oficial, pero las dos últimas veces fue el domingo anterior a Pentecostés, que en 2027 sería el 9 de mayo.</div>
 
@@ -61,7 +61,7 @@ Te cuento qué ver en la aldea, cómo visitar el Parque Nacional (que no se pued
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el término de <strong>Almonte (Huelva)</strong>, a unos 65 km de Sevilla y 15 km de la playa de Matalascañas.</p></div>
+<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el término de <strong>Almonte (Huelva)</strong>, a unos 85 km de Sevilla y 15 km de la playa de Matalascañas.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para la aldea y la marisma. <strong>Un día</strong> con la ruta en 4x4 por el Parque Nacional.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>La aldea y los senderos son <strong>gratis</strong>. Las rutas guiadas por el interior del parque se pagan.</p></div>
 </div>
@@ -104,7 +104,7 @@ Te cuento qué ver en la aldea, cómo visitar el Parque Nacional (que no se pued
 <p>La <strong>romería</strong> se celebra en <strong>Pentecostés</strong>: miles de peregrinos llegan en carretas, a caballo y a pie desde toda Andalucía y más allá, atraviesan Doñana y, de madrugada, los almonteños «saltan la reja» para sacar a la Virgen en procesión. Es de las romerías más multitudinarias de España y fue declarada de Interés Turístico Internacional.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a El Rocío</h2></div>
-<div class="guide__howto"><p><strong>Desde Sevilla:</strong> unos 65 km por la A-49 hasta Bollullos o Almonte y la A-483 (unos 50 minutos).</p><p><strong>Desde Huelva:</strong> unos 70 km. El centro de El Acebuche está en la misma A-483, entre El Rocío y Matalascañas.</p><p><strong>Dónde aparcar:</strong> en los aparcamientos de las afueras de la aldea y junto a la ermita. Fuera de fiestas, no hay problema.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Ermita%20del%20Roc%C3%ADo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p><strong>Desde Sevilla:</strong> unos 85 km por la A-49 hasta Bollullos o Almonte y la A-483 (algo más de una hora).</p><p><strong>Desde Huelva:</strong> unos 70 km. El centro de El Acebuche está en la misma A-483, entre El Rocío y Matalascañas.</p><p><strong>Dónde aparcar:</strong> en los aparcamientos de las afueras de la aldea y junto a la ermita. Fuera de fiestas, no hay problema.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Ermita%20del%20Roc%C3%ADo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>Y si haces ruta por Huelva, no te pierdas el paisaje marciano de <a href="/blog/rio-tinto.html">Río Tinto</a> ni la <a href="/blog/gruta-de-las-maravillas-aracena.html">Gruta de las Maravillas</a> de Aracena. Al otro lado del Guadalquivir te espera <a href="/blog/faro-de-chipiona.html">Chipiona</a>.</p>
 

@@ -4,8 +4,8 @@ seoTitle: 'Jardín Botánico Atlántico (Gijón): qué ver y cómo llegar'
 seoDescription: 'Jardín Botánico Atlántico de Gijón: horario de invierno (10:00 a 18:00, lunes cerrado), qué ver en sus 25 hectáreas, consejos y cómo llegar.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Jardín Botánico Atlántico'
-lat: 43.5167
-lng: -5.6167
+lat: 43.5199
+lng: -5.6216
 provincia: 'Asturias'
 excerpt: 'Jardín Botánico Atlántico de Gijón: unas 2.000 especies, la Quintana de Rionda, El Llagar, cascadas y paseos. Qué ver, consejos y cómo llegar.'
 cover: /assets/img/blog/jardin-botanico-atlantico/portada.webp

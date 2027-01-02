@@ -3,7 +3,7 @@ title: 'Illán de Vacas y los pueblos con menos habitantes de España (INE 2026)
 seoTitle: 'Pueblos con menos habitantes de España: lista 2026'
 seoDescription: 'El pueblo con menos habitantes de España ya no es Illán de Vacas (6): es Torremontalbo, con 4. Lista con datos del INE de 2026 y qué ver.'
 date: 2026-10-10T08:50:00.000Z
-updated: 2027-01-01
+updated: 2027-01-02
 lugar: 'Illán de Vacas'
 lat: 39.9694
 lng: -4.5575
@@ -21,7 +21,7 @@ faq:
   - q: "¿Cuál es el pueblo más pequeño de España en tamaño?"
     a: "Por superficie, Llocnou de la Corona, junto a València: 0,0128 km² y seis calles. Viven allí más de cien personas."
   - q: "¿Dónde está Illán de Vacas?"
-    a: "En la provincia de Toledo, a 23 km de Talavera de la Reina y 88 km de Madrid."
+    a: "En la provincia de Toledo, a 23 km de Talavera de la Reina y unos 100 km de Madrid por carretera."
   - q: "¿Qué ver en Illán de Vacas?"
     a: "La iglesia de la Asunción, sus calles, el cementerio y el cartel de entrada."
   - q: "¿Illán de Vacas tiene alcalde?"

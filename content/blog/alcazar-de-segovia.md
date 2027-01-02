@@ -3,7 +3,7 @@ title: 'Alcázar de Segovia: precio, horario, cuándo es gratis y qué ver dentr
 seoTitle: 'Alcázar de Segovia: precio, horario, entrada gratis y torre'
 seoDescription: 'Alcázar de Segovia: entrada 10 € con torre y 7 € sin ella, cuándo es gratis, horario, los 152 escalones de la torre y cómo llegar desde Madrid.'
 date: 2026-11-22T22:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Alcázar de Segovia'
 lat: 40.9529
 lng: -4.1323
@@ -84,7 +84,7 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y lo que no te puedes pe
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>🚄 En AVE</h3><p>De Madrid-Chamartín a <strong>Segovia-Guiomar</strong> en menos de 30 minutos. La estación está a 6 km: buses urbanos 11 y 12 al centro.</p></div>
 <div class="guide__tip"><h3>🚌 En autobús</h3><p>Desde Moncloa (Madrid), una hora. La estación de Segovia está a 5 minutos del Acueducto.</p></div>
-<div class="guide__tip"><h3>🚗 En coche</h3><p>Unos 80 km desde Madrid. Aparca en el parking <strong>Catedral-Oblatas</strong> o en las zonas gratuitas del paseo Ezequiel González y San Marcos.</p></div>
+<div class="guide__tip"><h3>🚗 En coche</h3><p>Unos 95 km desde Madrid, hora y cuarto o algo más. Aparca en el parking <strong>Catedral-Oblatas</strong> o en las zonas gratuitas del paseo Ezequiel González y San Marcos.</p></div>
 <div class="guide__tip"><h3>🧭 Con excursión</h3><p>La <a href="https://www.civitatis.com/es/madrid/excursion-segovia/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Segovia desde Madrid</a> o, ya allí, la <a href="https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada con Catedral y Alcázar</a>.</p></div>
 </div>
 
