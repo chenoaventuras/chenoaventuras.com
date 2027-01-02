@@ -3,7 +3,7 @@ title: 'Carnaval de Las Palmas de Gran Canaria 2027: fechas, galas y qué ver'
 seoTitle: 'Carnaval de Las Palmas 2027: fechas, galas y programa'
 seoDescription: 'Carnaval de Las Palmas 2027, «La música»: del 22 de enero al 28 de febrero. Gala de la Reina el 8 de febrero y Entierro de la Sardina el 28.'
 date: 2026-12-18T09:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Carnaval de Las Palmas de Gran Canaria'
 provincia: 'Las Palmas'
 lat: 28.1425
@@ -52,6 +52,8 @@ faq:
     a: "El viernes 19 de febrero de 2027 a las 21:00. La preselección es una semana antes, el viernes 12."
   - q: "¿Cuándo es la final de murgas de Las Palmas 2027?"
     a: "El sábado 30 de enero de 2027 a las 21:00, después de cuatro fases del lunes 25 al jueves 28. El concurso de comparsas adultas es el viernes 29."
+  - q: "¿Qué murgas actúan cada noche en Las Palmas en 2027?"
+    a: "Lunes 25 de enero: Los Twitty's, Gambusinos, Las Despistadas, Los Trapasones y Los Chacho Tú. Martes 26: Ni Más Ni Menos, Las Legañosas, Las Crazy Trotas, Las Quisquillosas y Las Traviesas. Miércoles 27: Los Chismosos, Majaderos, Los Serenquenquenes, Kikirinietas y Los Nietos de Sarymanchez. Jueves 28: Los Stars, Lady's Chancletas, Trabalonas, Los Chancletas y Los Legañosos."
   - q: "¿Qué días hay carnaval de día en Las Palmas?"
     a: "El Martes de Carnaval, 9 de febrero, y el domingo 28 de febrero, los dos desde las 13:00. El avance del programa pone también carnaval de día el sábado 13 y el sábado 27: confírmalos en la web oficial."
   - q: "¿El Martes de Carnaval es festivo en Las Palmas?"
@@ -100,6 +102,18 @@ En **2027** va del **22 de enero al 28 de febrero** y su tema es **«La música�
 
 <div class="guide__legend"><h3>🎤 Quevedo en el Carnaval de Las Palmas</h3><p>El propio cantante lo anunció el 25 de diciembre: estará el <strong>sábado 27 de febrero</strong>. El sitio y la hora aún no se han publicado. El lunes 22 canta en el <a href="/blog/carnaval-de-tenerife-2027.html">Carnaval de Tenerife</a>.</p></div>
 
+<div class="guide__head"><span class="eyebrow">Murgas y comparsas</span><h2>Orden de actuación de las murgas de Las Palmas 2027</h2></div>
+<p>Compiten <strong>19 murgas adultas</strong> en el <strong>parque Santa Catalina</strong>, en cuatro noches desde las <strong>21:00</strong>. El orden salió del sorteo del 20 de diciembre.</p>
+<div class="guide__tips" data-sin-enlaces>
+<div class="guide__tip"><h3>🎤 Lunes 25 de enero</h3><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Los Twitty's</li><li>Gambusinos</li><li>Las Despistadas</li><li>Los Trapasones</li><li>Los Chacho Tú</li></ol></div>
+<div class="guide__tip"><h3>🎤 Martes 26 de enero</h3><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Ni Más Ni Menos</li><li>Las Legañosas</li><li>Las Crazy Trotas</li><li>Las Quisquillosas</li><li>Las Traviesas</li></ol></div>
+<div class="guide__tip"><h3>🎤 Miércoles 27 de enero</h3><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Los Chismosos</li><li>Majaderos</li><li>Los Serenquenquenes</li><li>Kikirinietas</li><li>Los Nietos de Sarymanchez</li></ol></div>
+<div class="guide__tip"><h3>🎤 Jueves 28 de enero</h3><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Los Stars <em>(solo vestuario)</em></li><li>Lady's Chancletas</li><li>Trabalonas</li><li>Los Chancletas</li><li>Los Legañosos</li></ol></div>
+<div class="guide__tip"><h3>💃 Viernes 29: las comparsas</h3><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Yoruba</li><li>Lianceiros</li><li>Nasáu</li><li>Guajira Canarias</li><li>Cayo Mambí</li><li>Kisamba</li><li>Baracoa</li><li>Cumbacheros</li><li>Chiramay</li></ol></div>
+<div class="guide__tip"><h3>🏆 Sábado 30: la final</h3><p>A las <strong>21:00</strong>, con las murgas clasificadas.</p></div>
+</div>
+<p>Si lees que la cuarta fase es «el 28 de febrero», es una errata que se coló en varias noticias: el programa oficial la pone el <strong>28 de enero</strong>.</p>
+
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/carnaval-de-las-palmas-2027/escenario.webp" alt="Escenario del Carnaval de Las Palmas de Gran Canaria en el parque de Santa Catalina" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El parque de Santa Catalina</h3><p>Es el corazón del carnaval: cada año se monta allí un gran escenario, entre el Puerto y la playa de Las Canteras, donde se celebran los concursos y las galas.</p></div></li>
@@ -132,4 +146,4 @@ En **2027** va del **22 de enero al 28 de febrero** y su tema es **«La música�
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas y horas según el programa oficial de lpacarnaval.com y su avance en PDF (consultados el 28 de diciembre de 2026); la organización puede ajustarlas. Historia según la web de turismo de Gran Canaria. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Escenario_Carnaval_de_las_Palmas_2023.jpg" target="_blank" rel="noopener">Erick050522</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Concurso_de_Maquillaje_Corporal_2015_Carnaval_Las_Palmas_de_Gran_Canaria_(16429122228).jpg" target="_blank" rel="noopener">El Coleccionista de Instantes  Fotografía &amp; Video</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Concurso_de_Maquillaje_Corporal_2015_Carnaval_Las_Palmas_de_Gran_Canaria_(16590248486).jpg" target="_blank" rel="noopener">El Coleccionista de Instantes  Fotografía &amp; Video</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Las_Palmas_1928.jpg" target="_blank" rel="noopener">PRIETO, LEOPOLDO</a> (Public domain), <a href="https://commons.wikimedia.org/wiki/File:Martes_de_carnaval_Las_Palmas_de_Gran_Canaria_1918.jpg" target="_blank" rel="noopener">AnonymousUnknown author</a> (Public domain), <a href="https://commons.wikimedia.org/wiki/File:Cabalgata_carnaval_LPGC_1933_-_an%C3%B3nimo.jpg" target="_blank" rel="noopener">AnonymousUnknown author</a> (Public domain).</p>
+<p class="guide__note">Orden de murgas y comparsas, del sorteo municipal del 20 de diciembre de 2026, según <a href="https://www.eldiario.es/canariasahora/sociedad/participantes-orden-concursos-carnaval-las-palmas-gran-canaria-salida_1_13749929.html" target="_blank" rel="noopener">Canarias Ahora</a>. Fechas y horas según el programa oficial de lpacarnaval.com y su avance en PDF (consultados el 28 de diciembre de 2026); la organización puede ajustarlas. Historia según la web de turismo de Gran Canaria. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Escenario_Carnaval_de_las_Palmas_2023.jpg" target="_blank" rel="noopener">Erick050522</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Concurso_de_Maquillaje_Corporal_2015_Carnaval_Las_Palmas_de_Gran_Canaria_(16429122228).jpg" target="_blank" rel="noopener">El Coleccionista de Instantes  Fotografía &amp; Video</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Concurso_de_Maquillaje_Corporal_2015_Carnaval_Las_Palmas_de_Gran_Canaria_(16590248486).jpg" target="_blank" rel="noopener">El Coleccionista de Instantes  Fotografía &amp; Video</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Las_Palmas_1928.jpg" target="_blank" rel="noopener">PRIETO, LEOPOLDO</a> (Public domain), <a href="https://commons.wikimedia.org/wiki/File:Martes_de_carnaval_Las_Palmas_de_Gran_Canaria_1918.jpg" target="_blank" rel="noopener">AnonymousUnknown author</a> (Public domain), <a href="https://commons.wikimedia.org/wiki/File:Cabalgata_carnaval_LPGC_1933_-_an%C3%B3nimo.jpg" target="_blank" rel="noopener">AnonymousUnknown author</a> (Public domain).</p>
