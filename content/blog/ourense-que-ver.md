@@ -1,108 +1,105 @@
 ---
-title: 'Qué ver en Ourense en un día: Puente Romano, As Burgas, Catedral y termas'
-seoTitle: 'Qué ver en Ourense en un día: imprescindibles, termas y tapas'
-seoDescription: 'Qué ver en Ourense en un día: el Puente Romano, la Catedral, As Burgas, la Praza do Trigo y las termas del Miño. Qué comer y cómo llegar.'
+title: 'Qué ver en Ourense en un día: la ciudad del agua a más de 60 grados'
+seoTitle: 'Qué ver en Ourense en uno o dos días: ruta y precios'
+seoDescription: 'Qué ver en Ourense: catedral (10 €), As Burgas, Puente Romano y las termas que abren ahora. Ruta de un día, plan de dos, distancias y la provincia.'
 date: 2026-10-20T10:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Ourense'
 lat: 42.3358
 lng: -7.8639
 provincia: 'Ourense'
-excerpt: 'Qué ver en Ourense en un día: el Puente Romano, la Catedral, As Burgas, la Praza do Trigo y las termas del Miño. Qué comer y cómo llegar.'
+excerpt: 'Agua a más de 60 grados en plena calle, un puente de siete arcos y tapas. Ruta de un día, plan de dos y qué termas abren.'
 cover: /assets/img/blog/ourense-que-ver/portada.webp
 tags:
   - Spots
   - Galicia
 wide: true
 actividades:
-  - t: "Free tour por Ourense termal"
+  - t: "🚶 Free tour por Ourense"
+    u: "https://www.civitatis.com/es/orense/free-tour-orense/"
+  - t: "⛪ Visita guiada por Ourense y su catedral"
+    u: "https://www.civitatis.com/es/orense/visita-guiada-orense-catedral/"
+  - t: "🔔 Tour por la catedral con subida a la torre"
+    u: "https://www.civitatis.com/es/orense/tour-catedral-orense/"
+  - t: "🛶 Excursión a la Ribeira Sacra"
+    u: "https://www.civitatis.com/es/orense/excursion-ribeira-sacra/"
+  - t: "♨️ Free tour por el Ourense termal"
     u: "https://www.civitatis.com/es/orense/free-tour-orense-termal/"
-  - t: "Visita guiada por Ribadavia"
-    u: "https://www.civitatis.com/es/ribadavia/visita-guiada-ribadavia/"
-  - t: "Free tour de los misterios y leyendas de Ourense"
+  - t: "👻 Free tour de misterios y leyendas"
     u: "https://www.civitatis.com/es/orense/free-tour-misterios-leyendas-orense/"
-  - t: "Paseo en barco por los cañones del Sil"
-    u: "https://www.civitatis.com/es/castro-caldelas/paseo-barco-canones-sil/"
 actividadesTitulo: 'Actividades en Ourense'
 faqTitulo: "Dudas sobre Ourense"
 faq:
-  - q: "¿Cuál es la temperatura de las Burgas de Ourense?"
-    a: "Unos 67 °C, lo que las convierte en una de las fuentes termales más calientes de la península."
   - q: "¿Qué ver en Ourense en un día?"
-    a: "El Puente Romano, la catedral, As Burgas, la Praza do Trigo, la Praza Maior y las termas del río Miño."
-  - q: "¿Qué son As Burgas?"
-    a: "Manantiales de agua caliente en plena calle, en el casco histórico, declarados conjunto histórico-artístico en 1975."
+    a: "La catedral, la Praza Maior, As Burgas y el claustro de San Francisco por la mañana; tapas a mediodía; el Puente Romano, el del Milenio y unas termas por la tarde."
+  - q: "¿Cuánto cuesta entrar en la catedral de Ourense?"
+    a: "10 € la entrada general, con audioguía. 9 € para mayores de 65, jóvenes de 13 a 18 y universitarios hasta 25. 7 € para peregrinos."
+  - q: "¿Cuántos días hacen falta para ver Ourense?"
+    a: "Uno para la ciudad. Dos si quieres ver también la Ribeira Sacra y el Cañón del Sil, que es lo más recomendable."
+  - q: "¿Qué hacer en la provincia de Ourense?"
+    a: "El Cañón del Sil, Allariz, Ribadavia, San Pedro de Rocas, el monasterio de Oseira, Castro Caldelas y, en carnaval, Xinzo, Verín y Laza."
   - q: "¿Hay termas gratis en Ourense?"
-    a: "En invierno, muy pocas. Según el parte municipal del 1 de diciembre de 2026 solo abre Burga de Canedo, en parte, de 10:00 a 19:00. Las pozas gratuitas de A Chavasqueira, Outariz y Muíño da Veiga están cerradas. De pago abren A Chavasqueira y Outariz (6,95 €)."
+    a: "En invierno, muy pocas. Según el parte municipal del 1 de diciembre de 2026 solo abre Burga de Canedo, en parte, de 10:00 a 19:00. De pago abren A Chavasqueira y Outariz (6,95 € por dos horas)."
+  - q: "¿Cuál es la temperatura de las Burgas de Ourense?"
+    a: "Entre 64 y 68 °C. Quema: no metas la mano bajo el caño."
   - q: "¿Cómo se llega a Ourense desde Madrid?"
-    a: "En AVE, en unas dos horas y media."
+    a: "Lo más rápido es el tren de alta velocidad, unas dos horas y media. En coche son unos 500 km."
   - q: "¿Qué comer en Ourense?"
-    a: "Tapas en Os Viños, pulpo, empanada y vinos de Ribeiro o Valdeorras."
+    a: "Pulpo á feira, empanada, carne ao caldeiro y, de postre, cañas de crema. Para beber, vinos de Ribeiro, Valdeorras o Monterrei."
 guia: /assets/guias/guia-lugo-ourense-chenoaventuras.pdf
 guiaTitulo: 'Guía Lugo y Ourense en PDF'
 ---
-Un **puente romano** con cinco arcos, una catedral con un pórtico que recuerda al de Santiago, **fuentes de agua hirviendo en plena calle** y la mejor zona de tapas de Galicia. **Ourense** es la capital de las termas y se ve bien en **un día**, con un baño en aguas termales para terminar. Te lo cuento **por franjas del día**, con qué ver, curiosidades, dónde comer y **actividades para reservar**.
+Aquí el agua sale de la pared **a más de 60 grados**, en plena calle y desde hace siglos. Antes, los vecinos la usaban en casa y hasta en los hornos de pan.
 
-<div style="clear:both"></div><div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ourense</strong> se ve en <strong>un día</strong>: Puente Romano, catedral y termas. Este invierno casi todas las pozas gratuitas están <strong>cerradas</strong>: queda <strong>Burga de Canedo</strong>, en parte, y las de pago de A Chavasqueira y Outariz (6,95 €).</div>
+Eso es **Ourense**: termas, una catedral con secretos y de las mejores zonas de tapas de Galicia. Te dejo la ruta de un día, el plan para dos y **qué termas abren de verdad** 👇
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>un día</strong> ves la <strong>catedral</strong> (10 €), la Praza Maior, <strong>As Burgas</strong>, el claustro de San Francisco y el <strong>Puente Romano</strong>, y acabas en unas termas. Si tienes <strong>dos días</strong>, dedica el segundo a la <strong>Ribeira Sacra</strong>. Ojo en invierno: casi todas las pozas gratuitas están cerradas.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🌉</b><span>Puente Romano</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>♨️</b><span>Termas</span></div><div><b>🏘️</b><span>As Burgas</span></div><div><b>🥖</b><span>Praza do Trigo</span></div></div>
+<div class="etiles"><div><b>♨️</b><span>Agua a más de 60 °C</span></div><div><b>⛪</b><span>Un pórtico a todo color</span></div><div><b>🌉</b><span>Puente de siete arcos</span></div><div><b>🍷</b><span>Calle de tapas</span></div><div><b>🛶</b><span>El Sil al lado</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Ourense: lo básico</h2></div>
-<p>Antes de meter el bañador, mira <a href="/blog/pozas-de-outariz-ourense.html">qué termas de Ourense están abiertas</a>: en invierno el Miño inunda las pozas de la orilla y cierran casi todas las gratuitas. La catedral tiene horario y visitas guiadas que varían según la época y las celebraciones: reserva con antelación y confirma en la web oficial. Hay AVE desde Madrid y tren desde Vigo y Santiago; el centro histórico se recorre a pie y la estación queda a unos 15 minutos.</p>
+<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Precios y horarios</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Qué</th><th>Precio</th><th>Horario</th></tr></thead><tbody><tr><td><strong>Catedral</strong></td><td>10 € · 9 € mayores de 65 y de 13 a 18</td><td>Lun-jue 10:00-14:30 y 15:30-19:00. Vie-sáb 10:00-19:00. Dom 13:30-19:00</td></tr><tr><td><strong>As Burgas</strong></td><td>Gratis</td><td>Siempre: están en la calle</td></tr><tr><td><strong>Claustro de San Francisco</strong></td><td>Gratis</td><td>Suele cerrar los lunes; confírmalo</td></tr><tr><td><strong>Termas de Outariz</strong></td><td>6,95 € (2 horas)</td><td>Desde las 10:00; fin de semana, 9:00. Martes cerrado</td></tr><tr><td><strong>Burga de Canedo</strong></td><td>Gratis</td><td>En parte, 10:00-19:00</td></tr></tbody></table></div>
+<p>La entrada de la catedral incluye <strong>audioguía</strong>. El último acceso es 45 minutos antes de cerrar. El estado de cada terma, al día, lo tienes en <a href="/blog/pozas-de-outariz-ourense.html">qué termas de Ourense están abiertas</a>.</p>
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Mañana</span><h2>Puente Romano y Catedral</h2></div>
-<p>Empieza por el <strong>Puente Romano</strong>, el símbolo de Ourense, con cinco arcos sobre el río Miño. Se cruza a pie y ofrece vistas de la ciudad; fue reformado en siglos posteriores y tiene una cabeza de caballo en uno de sus lados, según las guías (las fuentes no coinciden en si es del siglo I a. C. o del I d. C.). Después, la <strong>Catedral</strong>, con el <strong>Pórtico del Paraíso</strong>, el retablo mayor y el cimborrio: mira con calma cada capitel. Hay una <a href="https://www.civitatis.com/es/orense/visita-guiada-orense-catedral/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por Orense y su Catedral</a> y un <a href="https://www.civitatis.com/es/orense/tour-catedral-orense/?aid=110968" target="_blank" rel="noopener sponsored">tour por la Catedral con subida a la torre</a>, además de un <a href="https://www.civitatis.com/es/orense/free-tour-orense/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Orense</a>.</p>
+<div class="guide__head"><span class="eyebrow">Imprescindibles</span><h2>Qué ver en Ourense</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/portada.webp" alt="Puente Romano de Ourense" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Puente Romano</h3><p>El símbolo de Ourense: <strong>cinco arcos</strong> sobre el Miño, reformado en siglos posteriores. Crúzalo a pie para ver la ciudad.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/catedral.webp" alt="Pórtico del Paraíso" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La Catedral</h3><p>Con el <strong>Pórtico del Paraíso</strong>, una joya del gótico gallego, el retablo mayor y el cimborrio. Mira con calma cada capitel.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/portico.webp" alt="Pórtico del Paraíso de la catedral de Ourense" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La catedral</h3><p>Busca el <strong>Pórtico del Paraíso</strong>: es como el de la Gloria de Santiago, pero con <strong>los colores puestos</strong>. Aquí te paras delante sin tanta cola.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/praza-maior.webp" alt="Praza Maior de Ourense con sus soportales" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Praza Maior</h3><p>Fíjate en el suelo: <strong>está en cuesta</strong>. Siéntate en los soportales y mira las galerías.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/burgas.webp" alt="Fonte das Burgas de Ourense" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>As Burgas</h3><p>Tres fuentes de agua termal. En un día frío <strong>echan humo</strong>. La piscina de al lado está cerrada ahora.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/san-francisco.webp" alt="Claustro del convento de San Francisco de Ourense" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Claustro de San Francisco</h3><p>Más de <strong>60 arcos</strong> del siglo XIV y cada capitel, distinto. Busca los animales y las caras.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/puente.webp" alt="Puente Romano de Ourense sobre el Miño" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Puente Romano</h3><p>Tiene <strong>siete arcos</strong>. El nombre engaña: romana es la base; lo que pisas es medieval, con arreglos del siglo XVII.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/milenio.webp" alt="Puente del Milenio de Ourense con su pasarela ondulada" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Puente del Milenio</h3><p>Parece una montaña rusa. La <strong>pasarela sube unos 22 metros</strong> sobre la calzada. Si tienes vértigo, míralo desde abajo.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/termas.webp" alt="Poza termal humeante de las Termas de Outariz, en Ourense" loading="lazy" decoding="async" /><span class="gcard__n">07</span></div><div class="gcard__body"><h3>Las termas del Miño</h3><p>Un baño caliente <strong>al aire libre</strong>, con el río al lado. Lleva bañador, toalla y chanclas.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/catedral.webp" alt="Puerta sur de la catedral, en la Praza do Trigo de Ourense" loading="lazy" decoding="async" /><span class="gcard__n">08</span></div><div class="gcard__body"><h3>Praza do Trigo</h3><p>Pegada a la catedral. Mira la <strong>puerta sur</strong>: está llena de figuras de piedra.</p></div></li>
 </ol>
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Mediodía</span><h2>As Burgas y las tapas de Os Viños</h2></div>
-<p><strong>As Burgas</strong> son manantiales de agua que brota a unos 60 grados en pleno casco histórico, un conjunto histórico-artístico declarado en 1975: es una de las pocas ciudades de Europa con agua caliente saliendo de las calles (se ve el humo los días fríos). Hay fuentes y un centro de interpretación (la poza de baño de As Burgas está cerrada ahora mismo). Para comer, ve a <strong>Os Viños</strong>, la zona de bares entre la Plaza del Hierro y la catedral, famosa por las tapas.</p>
-<ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/burgas.webp" alt="Fonte das Burgas" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>As Burgas</h3><p>Manantiales de agua que brota a unos <strong>60 grados</strong> en pleno casco histórico. Los días fríos se ve el humo en la calle.</p></div></li>
-</ol>
+<!--actividades-->
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Tarde</span><h2>Praza Maior y el paseo por el río</h2></div>
-<p>Pasea por la <strong>Praza Maior</strong>, amplia y con soportales y suelo ligeramente inclinado, por la Praza do Trigo y por el río. Si te interesa lo termal, hay un <a href="https://www.civitatis.com/es/orense/free-tour-orense-termal/?aid=110968" target="_blank" rel="noopener sponsored">free tour por el Orense termal</a>.</p>
+<div class="guide__head"><span class="eyebrow">La ruta</span><h2>Qué ver en Ourense en un día</h2></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Un día, hora a hora</h2><ul><li><b>10:00</b>: catedral, recién abierta (el domingo abre a las 13:30).</li><li><b>11:30</b>: Praza do Trigo, Praza Maior y As Burgas. Todo a pocos minutos andando.</li><li><b>12:30</b>: claustro de San Francisco.</li><li><b>13:30</b>: tapas en Os Viños, las calles junto a la catedral.</li><li><b>16:30</b>: Puente Romano y Puente del Milenio, por el paseo del río.</li><li><b>18:00</b>: termas de Outariz o A Chavasqueira, con el atardecer.</li></ul></div>
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Atardecer</span><h2>Un baño en las termas del Miño</h2></div>
-<p>Termina con un baño en las <strong>termas del Miño</strong>, como la Burga de Canedo (gratis, abierta en parte) o las de pago de A Chavasqueira y Outariz. Lleva bañador y toalla.</p>
-<ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ourense-que-ver/burga.webp" alt="Zona termal de la Burga de Canedo" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Termas del Miño</h3><p>Termina el día con un baño en la <strong>Burga de Canedo</strong>, gratis, o en las de pago de A Chavasqueira y Outariz. Lleva bañador y toalla.</p></div></li>
-</ol>
-<p style="margin:1.2rem 0 .5rem;font-weight:700">🎟️ Actividades para reservar</p><ul class="actbox" style="margin-bottom:2rem"><li><a href="https://www.civitatis.com/es/orense/free-tour-orense/?aid=110968" target="_blank" rel="sponsored noopener"><span class="actbox__plat actbox__plat--civ">Civitatis</span><span class="actbox__name">Free tour por Orense</span><span class="actbox__go" aria-hidden="true">Ver &rarr;</span></a></li><li><a href="https://www.civitatis.com/es/orense/visita-guiada-orense-catedral/?aid=110968" target="_blank" rel="sponsored noopener"><span class="actbox__plat actbox__plat--civ">Civitatis</span><span class="actbox__name">Visita guiada por Orense y su Catedral</span><span class="actbox__go" aria-hidden="true">Ver &rarr;</span></a></li><li><a href="https://www.civitatis.com/es/orense/tour-catedral-orense/?aid=110968" target="_blank" rel="sponsored noopener"><span class="actbox__plat actbox__plat--civ">Civitatis</span><span class="actbox__name">Tour por la Catedral de Orense con subida a la torre</span><span class="actbox__go" aria-hidden="true">Ver &rarr;</span></a></li><li><a href="https://www.civitatis.com/es/orense/free-tour-orense-termal/?aid=110968" target="_blank" rel="sponsored noopener"><span class="actbox__plat actbox__plat--civ">Civitatis</span><span class="actbox__name">Free tour por el Orense termal</span><span class="actbox__go" aria-hidden="true">Ver &rarr;</span></a></li></ul>
+<div class="guide__head"><span class="eyebrow">Con más tiempo</span><h2>Ourense en dos o tres días</h2></div>
+<div class="guide__tips guide__tips--2">
+<div class="guide__tip"><h3>2️⃣ Segundo día: el Sil</h3><p><a href="/blog/canon-del-sil.html">El Cañón del Sil</a> en <a href="/blog/catamaran-canones-del-sil.html">catamarán</a> y los <a href="/blog/miradores-del-sil.html">miradores</a>. Sin coche, hay <a href="https://www.civitatis.com/es/orense/excursion-ribeira-sacra/?aid=110968" target="_blank" rel="noopener sponsored">excursión desde la ciudad</a>.</p></div>
+<div class="guide__tip"><h3>3️⃣ Tercer día: pueblos</h3><p><a href="/blog/allariz-que-ver.html">Allariz</a> por la mañana y <a href="/blog/ribadavia-que-ver.html">Ribadavia</a>, con su judería y su vino, por la tarde.</p></div>
+</div>
 
-<div style="clear:both"></div><div class="guide__head"><span class="eyebrow">Si tienes más días</span><h2>Ribeira Sacra, Outariz y Sil</h2></div>
-<p>Las <a href="/blog/pozas-de-outariz-ourense.html">Pozas de Outariz</a> y el <a href="/blog/canon-del-sil.html">Cañón del Sil</a> están muy cerca, y a media hora tienes <a href="/blog/ribadavia-que-ver.html">Ribadavia</a>, la villa judía del vino del Ribeiro; hay una excursión a la Ribeira Sacra.</p>
+<div class="guide__head"><span class="eyebrow">La provincia</span><h2>Qué hacer en la provincia de Ourense</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Lugar</th><th>Coche desde Ourense</th><th>Para qué ir</th></tr></thead><tbody><tr><td><a href="/blog/allariz-que-ver.html">Allariz</a></td><td>22 km · 20 min</td><td>Un pueblo de piedra junto al río</td></tr><tr><td><a href="/blog/ribadavia-que-ver.html">Ribadavia</a></td><td>29 km · 25 min</td><td>Judería y vino del Ribeiro</td></tr><tr><td><a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a></td><td>25 km · 40 min</td><td>Un monasterio excavado en la roca</td></tr><tr><td><a href="/blog/monasterio-de-oseira.html">Oseira</a></td><td>34 km · 40 min</td><td>Un monasterio enorme en medio del monte</td></tr><tr><td>Parada de Sil</td><td>46 km · 55 min</td><td>Los grandes miradores del cañón</td></tr><tr><td><a href="/blog/castro-caldelas-que-ver.html">Castro Caldelas</a></td><td>50 km · 50 min</td><td>Castillo y Ribeira Sacra</td></tr><tr><td><a href="/blog/monforte-de-lemos-que-ver.html">Monforte de Lemos</a></td><td>47 km · 50 min</td><td>Ya en Lugo: dos cuadros de El Greco</td></tr><tr><td><a href="/blog/entroido-xinzo-de-limia-2027.html">Xinzo de Limia</a></td><td>40 km · 30 min</td><td>Un carnaval que dura un mes</td></tr></tbody></table></div>
+<p>🎭 <strong>¿Vienes en carnaval?</strong> Mira las fechas de 2027 del <a href="/blog/entroido-ourense-2027.html">Entroido de Xinzo, Verín y Laza</a>.</p>
 
-<div style="clear:both"></div><!--enr-->
-<div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>La ciudad de las aguas calientes</h2></div>
-<p>Ourense debe su fama a las <strong>aguas termales</strong>: los romanos la fundaron junto a unas fuentes de agua caliente que brotan a unos <strong>67 °C</strong>, las <strong>Burgas</strong>, y la llamaron <em>Aquae Urentes</em> («aguas ardientes»). Su <strong>Puente Romano</strong> es de origen romano, aunque se reconstruyó en la Edad Media. En la <strong>catedral de San Martiño</strong> está el <strong>Pórtico del Paraíso</strong>, una joya del gótico gallego.</p>
-<p>Las aguas siguen siendo un símbolo de la ciudad: este invierno solo queda gratis, y en parte, Burga de Canedo. Aquí tienes qué pozas del Miño están abiertas y cuáles no: <a href="/blog/pozas-de-outariz-ourense.html">pozas de Outariz</a>.</p>
+<div class="guide__head"><span class="eyebrow">La historia</span><h2>Una ciudad nacida del agua caliente</h2></div>
+<p>Los romanos se quedaron aquí por dos cosas: el agua caliente y el paso del Miño. En As Burgas hay copias de las <strong>aras que dejaban a las ninfas</strong>. Una la encargó <strong>Calpurnia Abana</strong>: es el primer nombre conocido de un vecino de Ourense, y es el de una mujer.</p>
+<p>El puente dio más guerra. En la Edad Media se hundió su arco principal, y las reparaciones no acabaron hasta el siglo XVII. Ese arco mide unos <strong>38 metros</strong> de lado a lado: una barbaridad para estar hecho en piedra.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Ourense</h2></div>
-<div class="guide__howto"><p><strong>En tren:</strong> hay AVE desde Madrid y trenes regionales desde Vigo, Santiago y Lugo. La estación queda a unos 15 minutos andando del centro.</p><p><strong>En coche:</strong> el casco histórico es peatonal en gran parte: aparca en un parking y recorre el centro andando.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Ourense" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Lugo</td><td>94 km</td><td>1 h 20</td></tr><tr><td>Vigo</td><td>100 km</td><td>1 h 15</td></tr><tr><td>Santiago</td><td>104 km</td><td>1 h 20</td></tr><tr><td>A Coruña</td><td>174 km</td><td>2 h</td></tr><tr><td>Madrid</td><td>499 km</td><td>5 h 30</td></tr></tbody></table></div><p><strong>En tren:</strong> desde Madrid, en alta velocidad, unas dos horas y media. También hay trenes desde Santiago, Vigo y A Coruña. La estación está al otro lado del río: cruza por el Puente Romano y ya vas viendo la ciudad.</p><p><strong>En coche:</strong> gran parte del casco es peatonal. Aparca en un parking y sigue a pie.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Ourense" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
-<p>🎭 ¿Vienes en Carnaval? El <a href="/blog/entroido-ourense-2027.html">Entroido de Xinzo, Verín y Laza</a> ya tiene fechas para 2027: en Xinzo dura del 16 de enero al 14 de febrero.</p>
-
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Ourense en un día</h2><ul><li><b>Mañana</b>: Puente Romano, catedral y casco antiguo.</li><li><b>Mediodía</b>: As Burgas y comida en Os Viños.</li><li><b>Tarde</b>: Praza Maior, Praza do Trigo y paseo por el río.</li><li><b>Atardecer</b>: Baño en unas termas del Miño.</li><li><b>Si tienes más días</b>: Pozas de Outariz y Cañón del Sil.</li></ul></div>
-
-<p>📍 <strong>Cerca:</strong> A unos 46 km tienes <a href="/blog/monforte-de-lemos-que-ver.html">Monforte de Lemos</a>, con su «Escorial gallego» y dos cuadros de El Greco.</p>
-
-<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:1.2rem 0 1.8rem"><figure style="margin:0"><img src="/assets/img/blog/ourense-que-ver/catedral2.webp" alt="Capiteles de la Catedral" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Capiteles de la Catedral</figcaption></figure><figure style="margin:0"><img src="/assets/img/blog/ourense-que-ver/puente.webp" alt="Puente Romano" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;margin:0" /><figcaption style="font-size:.78em;opacity:.75;margin:.3rem 0 0;line-height:1.25">Puente Romano</figcaption></figure></div>
-
-<p>♨️ Más pozas calientes sin pagar: <a href="/blog/aguas-termales-gratis-espana.html">aguas termales gratis de España</a>.</p>
-
-<p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-pedro-de-rocas.html">San Pedro de Rocas</a> y <a href="/blog/monasterio-de-oseira.html">el monasterio de Oseira</a>.</p>
-
-<p>⛴️ Desde aquí tienes cerca el <a href="/blog/catamaran-canones-del-sil.html">catamarán por los Cañones del Sil</a>. Te comparo los cuatro embarcaderos.</p>
-
-<p>📸 ¿Tienes coche? Haz la ruta por los <a href="/blog/miradores-del-sil.html">miradores del Cañón del Sil</a>: gratis y con muy poca caminata.</p>
+<p>♨️ ¿Te gusta el agua caliente? Mira también las <a href="/blog/aguas-termales-gratis-espana.html">aguas termales gratis de España</a>.</p>
 
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026; estado de las termas, el 29 de diciembre. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Puente_Romano,_Ourense_03.jpg" target="_blank" rel="noopener">Simon Burchell</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Puente_Romano,_Ourense_05.jpg" target="_blank" rel="noopener">Simon Burchell</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:2017_Catedral_de_Ourense._Ourense._Galiza-2.jpg" target="_blank" rel="noopener">Luis Miguel Bugallo Sánchez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ourense,_catedral_09-05b.jpg" target="_blank" rel="noopener">Lameiro</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Fonte_das_Burgas._Ourense._Galiza._Eue.jpg" target="_blank" rel="noopener">Luis Miguel Bugallo Sánchez</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Burga_de_Canedo._Ourense._Galiza-40.jpg" target="_blank" rel="noopener">Luis Miguel Bugallo Sánchez</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Precios de la <a href="https://catedralourense.com/tarifas-y-horarios-de-la-visita/" target="_blank" rel="noopener">catedral</a> y de las <a href="https://termasoutariz.com/" target="_blank" rel="noopener">Termas de Outariz</a> consultados el 2 de enero de 2027; estado de las termas gratuitas, según el parte municipal del 1 de diciembre. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons, recortadas: rene boulay (CC BY-SA 3.0), JT Curses, Mentxuwiki y Luis Miguel Bugallo Sánchez (CC BY-SA 4.0), Victor Hermida Prada y José Antonio Gil Martínez (CC BY 2.0), y Piotr Przybyszewski (CC BY 3.0).</p>
