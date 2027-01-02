@@ -3,7 +3,7 @@ title: 'Casa Museo del Ratón Pérez: el ratón tiene casa en Madrid'
 seoTitle: 'Casa del Ratón Pérez en Madrid: precio, horario y entradas'
 seoDescription: 'Casa del Ratón Pérez en Madrid: entrada 8 €, abierta todos los días en la calle del Arenal, 8. Horario, cómo comprar la entrada y qué se ve en 45 minutos.'
 date: 2026-10-10T09:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Casita Museo del Ratón Pérez'
 lat: 40.4175
 lng: -3.7062
@@ -84,7 +84,7 @@ Te cuento de dónde sale el cuento y cómo visitar su casita-museo 👇
 </ul><p>Horario y precios de su <a href="https://casamuseoratonperez.es/en/visits" target="_blank" rel="noopener">web oficial</a>, consultada el 29 de diciembre de 2026. En festivos puede cambiar. Llega unos 15 minutos antes: no se puede entrar con carritos, maletas ni mochilas grandes.</p></div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>Un cuento para un rey niño</h2></div>
-<p>A finales del <strong>siglo XIX</strong>, al pequeño rey <strong>Alfonso XIII</strong>, de 8 años, se le cayó un diente. La reina pidió al escritor jesuita <strong>Luis Coloma</strong> que le escribiera un cuento, y así nació el <strong>Ratón Pérez</strong>, que en el cuento llevaba al rey («Buby») a recorrer Madrid.</p><p>Coloma situó la casa del ratón <strong>dentro de una caja de galletas</strong> en la confitería Prast, en la calle del Arenal, 8. Por eso el Ayuntamiento puso allí una placa.</p><div class="guide__legend"><h3>🦷 Una tradición muy española</h3><p>En otros países el diente lo recoge un hada. En España y en buena parte de Latinoamérica, es el ratón Pérez quien deja un regalo bajo la almohada.</p></div>
+<p>A finales del <strong>siglo XIX</strong>, al pequeño rey <strong>Alfonso XIII</strong>, de 8 años, se le cayó un diente. La reina pidió al escritor jesuita <strong>Luis Coloma</strong> (1851-1915) que le escribiera un cuento, y así nació el <strong>Ratón Pérez</strong>, que en el cuento llevaba al rey («Buby») a recorrer Madrid.</p><p>Coloma situó la casa del ratón <strong>dentro de una caja de galletas</strong> en la confitería Prast, en la calle del Arenal, 8. Por eso el Ayuntamiento puso allí una placa.</p><div class="guide__legend"><h3>🦷 Una tradición muy española</h3><p>En los países anglosajones el diente lo recoge un hada, y en Francia, una ratita. En España y en buena parte de Latinoamérica, es el ratón Pérez quien deja un regalo bajo la almohada.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>La casa del Ratón Pérez</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -94,11 +94,6 @@ Te cuento de dónde sale el cuento y cómo visitar su casita-museo 👇
 
 
 <!--actividades-->
-
-<!--enr-->
-<div class="guide__head"><span class="eyebrow">Más historia</span><h2>Quién fue Luis Coloma y por qué existe el Ratón Pérez</h2></div>
-<p><strong>Luis Coloma</strong> (1851-1915) era un jesuita y escritor muy conocido en su tiempo, autor de la novela <em>Pequeñeces</em>. Hacia <strong>1894</strong> escribió <em>Ratón Pérez</em> para entretener al pequeño <strong>Alfonso XIII</strong>, que acababa de perder un diente. En el cuento, el ratón vive en una caja de galletas de la <strong>confitería Prast</strong>, que estaba precisamente en el número 8 de la calle del Arenal, y se lleva el diente a cambio de un regalo.</p>
-<p>La figura se extendió a muchos países de habla hispana y hoy el «Ratoncito Pérez» es una <strong>tradición familiar</strong> en España y buena parte de América. En otras culturas ocupa su lugar el <em>Hada de los dientes</em> (en el mundo anglosajón) o la <em>petite souris</em> (en Francia). En la casa-museo se ven la <strong>casita del ratón</strong>, objetos y dioramas de la historia, y es una visita muy recomendable con niños.</p>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la casa del Ratón Pérez</h2></div>
 <div class="guide__howto"><p>En metro, paradas <strong>Sol</strong> u <strong>Ópera</strong>, a dos minutos andando.</p><p>Está en pleno centro, ideal para combinar con un paseo por el Madrid de los Austrias.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Calle%20del%20Arenal%208%2C%20Madrid" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>

@@ -1,8 +1,9 @@
 ---
 title: 'Fiestas del Pilar 2027 en Zaragoza: fechas, Ofrenda de Flores y qué hacer'
 seoTitle: 'Fiestas del Pilar 2027 en Zaragoza: fechas y programa'
-seoDescription: 'Fiestas del Pilar 2027 en Zaragoza: alrededor del 12 de octubre. Ofrenda de Flores, Ofrenda de Frutos, Rosario de Cristal y consejos.'
+seoDescription: 'Fiestas del Pilar 2027 en Zaragoza: previsiblemente del 9 al 17 de octubre. El día del Pilar es martes 12. Horarios de la Ofrenda y cómo participar.'
 date: 2026-12-24T17:00:00.000Z
+updated: 2027-01-02
 lugar: 'Zaragoza'
 provincia: 'Zaragoza'
 lat: 41.6561
@@ -38,11 +39,17 @@ actividades:
 faqTitulo: "Dudas sobre las Fiestas del Pilar"
 faq:
   - q: "¿Cuándo son las Fiestas del Pilar 2027?"
-    a: "Alrededor del 12 de octubre (martes). Los días exactos los fija el Ayuntamiento y aún no están publicados."
+    a: "Previsiblemente, del sábado 9 al domingo 17 de octubre. El Ayuntamiento aún no lo ha confirmado. Lo seguro es que el día del Pilar es el martes 12 de octubre."
+  - q: "¿Cuándo se publica el programa del Pilar 2027?"
+    a: "No hay fecha anunciada. El de 2026 se presentó en septiembre, y antes se fueron conociendo los conciertos."
+  - q: "¿A qué hora empieza la Ofrenda de Flores?"
+    a: "En 2026 empezó a las 6:30. Quien iba por libre pudo pasar de 6:45 a 20:00."
+  - q: "¿Hay que apuntarse para llevar flores a la Virgen?"
+    a: "Si vas por libre, no. Los grupos sí se apuntan, normalmente en verano."
   - q: "¿Qué es la Ofrenda de Flores?"
     a: "Un acto multitudinario en el que miles de personas, con trajes regionales, llevan flores a la Virgen del Pilar en la Plaza del Pilar. Es el 12 de octubre."
   - q: "¿Qué es el Rosario de Cristal?"
-    a: "Una procesión nocturna con faroles de cristal iluminados por el casco histórico."
+    a: "Una procesión con faroles de cristal iluminados por el casco histórico, la tarde-noche del 13 de octubre. En 2026 salió a las 19:00 de la iglesia del Sagrado Corazón."
   - q: "¿Es gratis?"
     a: "La mayoría de actos en la calle son gratuitos; algunos conciertos y espectáculos pueden requerir entrada."
   - q: "¿Hay que reservar alojamiento?"
@@ -52,17 +59,24 @@ Las <strong>Fiestas del Pilar</strong> de <strong>Zaragoza</strong> son las más
 
 En <strong>2027</strong>, el 12 de octubre cae en <strong>martes</strong>. Te cuento qué esperar 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Fiestas del Pilar 2027</strong> se celebrarán alrededor del <strong>12 de octubre (martes)</strong>. El Ayuntamiento fija cada año los días exactos según en qué día de la semana cae el 12; en 2026 fueron del 10 al 18 de octubre. <em>El programa de 2027 no está publicado: confirma fechas y horarios con el Ayuntamiento de Zaragoza.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Fiestas del Pilar 2027</strong> serán <strong>previsiblemente del 9 al 17 de octubre</strong>, de sábado a domingo. Lo seguro es que el <strong>día del Pilar es el martes 12</strong>, con la Ofrenda de Flores. <em>El Ayuntamiento de Zaragoza aún no ha confirmado las fechas ni el programa.</em></div>
+
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la Basílica del Pilar. <a class="btn" href="https://www.civitatis.com/es/zaragoza/visita-guiada-basilica-pilar/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌸</b><span>Ofrenda de Flores</span></div><div><b>🍎</b><span>Ofrenda de Frutos</span></div><div><b>🕯️</b><span>Rosario de Cristal</span></div><div><b>🎶</b><span>Jotas y conciertos</span></div><div><b>👹</b><span>Gigantes y cabezudos</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Fechas</span><h2>Los días clave</h2><p>Según la edición de 2026; los días de 2027 pueden cambiar.</p></div>
-<ol class="guide__timeline">
-<li><b>12 de octubre</b><span>Día del Pilar y Ofrenda de Flores a la Virgen del Pilar, en la Plaza del Pilar</span></li>
-<li><b>13 de octubre</b><span>Ofrenda de Frutos y Rosario de Cristal, con la procesión nocturna de faroles</span></li>
-<li><b>Toda la semana</b><span>Conciertos, gigantes y cabezudos, actividades en la calle y espectáculos</span></li>
-</ol>
+<div class="guide__head"><span class="eyebrow">Fechas</span><h2>Los días clave del Pilar 2027</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día en 2027</th><th>Acto</th><th>Hora en 2026</th></tr></thead><tbody><tr><td><strong>Sáb 9</strong> (previsto)</td><td>Pregón desde el Ayuntamiento y fuegos</td><td>21:00</td></tr><tr><td><strong>Mar 12</strong></td><td>Ofrenda de Flores</td><td>Desde las 6:30</td></tr><tr><td><strong>Mié 13</strong></td><td>Ofrenda de Frutos</td><td>10:30</td></tr><tr><td><strong>Mié 13</strong></td><td>Rosario de Cristal</td><td>19:00</td></tr><tr><td><strong>Dom 17</strong> (previsto)</td><td>Último día, con traca final</td><td>Por la noche</td></tr></tbody></table></div>
+<p>Las horas son las del programa de 2026 y sirven de orientación. La previsión sale de repetir lo de 2026, cuando fueron del sábado 10 al domingo 18, con el 12 en medio.</p>
+
+<div class="guide__head"><span class="eyebrow">La Ofrenda</span><h2>Cómo participar en la Ofrenda de Flores</h2></div>
+<div class="guide__tips">
+<div class="guide__tip"><h3>💐 Por libre</h3><p>No hace falta apuntarse. En 2026 se entraba por <strong>San Vicente de Paúl y Arcedianos</strong>, de 6:45 a 20:00.</p></div>
+<div class="guide__tip"><h3>👥 En grupo</h3><p>Los grupos se apuntan <strong>en verano</strong> y tienen hora de salida. En 2026 salían de la plaza de Aragón y de la de Santa Engracia.</p></div>
+<div class="guide__tip"><h3>👀 Solo mirar</h3><p>Evita la media mañana, que es cuando hay más gente. Ve muy temprano o <strong>al final del día</strong>, con el manto de flores ya completo.</p></div>
+</div>
+<p>Lleva las flores <strong>sin celofán ni plásticos</strong>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo que no te puedes perder</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -91,4 +105,4 @@ En <strong>2027</strong>, el 12 de octubre cae en <strong>martes</strong>. Te cu
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información según el Ayuntamiento de Zaragoza y prensa local sobre la edición de 2026 (consultada el 23 de diciembre de 2026). Las fechas y el programa de 2027 no están publicados. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:FIESTAS_DEL_PILAR_DE_ZARAGOZA_Ofrenda_de_frutos_13.jpg" target="_blank" rel="noopener">Turol Jones</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:FIESTAS_DEL_PILAR_DE_ZARAGOZA_Ofrenda_de_frutos_09.jpg" target="_blank" rel="noopener">Turol Jones</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Farol_Rosario_de_Cristal_2.jpg" target="_blank" rel="noopener">SimónK</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Farol_Rosario_de_Cristal_3.jpg" target="_blank" rel="noopener">SimónK</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Don_Quijote,_Gigantes_de_Zaragoza.jpg" target="_blank" rel="noopener">Brett Lees-Smith</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Barrio_de_la_Seo_de_Zaragoza_2012-10-15_21-48-07.jpg" target="_blank" rel="noopener">Kosturika</a> (CC BY-SA 3.0 es). Resto de fotos: archivo de Chenoaventuras.</p>
+<p class="guide__note">Información según el Ayuntamiento de Zaragoza y prensa local sobre la edición de 2026 (consultada el 23 de diciembre de 2026). Las fechas y el programa de 2027 no están publicados: la previsión del 9 al 17 es de <a href="https://vivezaragoza.es/fiestas-del-pilar" target="_blank" rel="noopener">Vive Zaragoza</a> y los horarios de 2026, de <a href="https://unbuendiaenzaragoza.com/fiestas-del-pilar-zaragoza/" target="_blank" rel="noopener">Un buen día en Zaragoza</a> y <a href="https://diariodezaragoza.es/programa-completo-de-las-fiestas-del-pilar-2026/" target="_blank" rel="noopener">Diario de Zaragoza</a>. Revisado el 2 de enero de 2027. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:FIESTAS_DEL_PILAR_DE_ZARAGOZA_Ofrenda_de_frutos_13.jpg" target="_blank" rel="noopener">Turol Jones</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:FIESTAS_DEL_PILAR_DE_ZARAGOZA_Ofrenda_de_frutos_09.jpg" target="_blank" rel="noopener">Turol Jones</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Farol_Rosario_de_Cristal_2.jpg" target="_blank" rel="noopener">SimónK</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Farol_Rosario_de_Cristal_3.jpg" target="_blank" rel="noopener">SimónK</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Don_Quijote,_Gigantes_de_Zaragoza.jpg" target="_blank" rel="noopener">Brett Lees-Smith</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Barrio_de_la_Seo_de_Zaragoza_2012-10-15_21-48-07.jpg" target="_blank" rel="noopener">Kosturika</a> (CC BY-SA 3.0 es). Resto de fotos: archivo de Chenoaventuras.</p>
