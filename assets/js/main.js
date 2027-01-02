@@ -679,6 +679,13 @@
     });
   });
 
+  // Enlace directo a una guía (p. ej. desde el mapa): /guias.html#guia-segovia-que-ver la abre
+  if (/^#guia-/.test(location.hash)) {
+    var laGuia = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var abrirGuia = laGuia && laGuia.querySelector("[data-guide-open]");
+    if (abrirGuia) setTimeout(function () { abrirGuia.click(); laGuia.scrollIntoView({ block: "center" }); }, 60);
+  }
+
   /* ---------- Descarga de guía en PDF a cambio del email ---------- */
   document.querySelectorAll("form[data-guide-source]").forEach(function (f) {
     addTrap(f);

@@ -1125,7 +1125,19 @@ const PROVINCIAS = (() => {
   }
 })();
 
-function renderMap(posts, destinos = []) {
+// Posición de un lugar en el mapa ilustrado (assets/data/mapa-espana.svg). La fórmula de la península
+// y Marruecos va guardada en el propio SVG; Canarias está en un recuadro aparte, con su propia escala.
+const MAPA_PROY = (() => {
+  const svg = readFileSync(join(ROOT, "assets", "data", "mapa-espana.svg"), "utf8");
+  const [px, py] = ["px", "py"].map((k) => svg.match(new RegExp(`data-${k}="([^"]+)"`))[1].split(",").map(Number));
+  return (la, ln, region) => {
+    if (region === "Canarias") return [592.7 + 46.4 * ln, 504 + (29.24 - la) * 53].map((v) => +v.toFixed(1));
+    const f = [1, ln, la, ln * ln, la * la, ln * la];
+    return [px, py].map((c) => +f.reduce((a, v, i) => a + v * c[i], 0).toFixed(1));
+  };
+})();
+
+async function renderMap(posts, destinos = []) {
   const located = posts.filter((p) => p.lat !== null && p.lng !== null && p.tags.length && !p.tags.includes("Descuentos"));
   const data = located.map((p) => ({
     slug: p.slug,
@@ -1141,9 +1153,13 @@ function renderMap(posts, destinos = []) {
     destinoNombre: (destinos.find((d) => d.slug === p.destino) || {}).nombre || "",
     lat: p.lat,
     lng: p.lng,
+    xy: MAPA_PROY(p.lat, p.lng, regionOf(p)),
   }));
+  const guias = (await listaGuias(posts)).map((g) => ({ k: g.key, t: g.title, r: g.region, p: g.provs }));
+  const jsonSafe = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
   const json = JSON.stringify(data).replace(/</g, "\\u003c");
   const regions = [...new Set(data.map((d) => d.region))].sort((a, b) => (REGION_LABEL[a] || a).localeCompare(REGION_LABEL[b] || b, "es"));
+  const zonas = regions.filter((r) => r !== "Otros destinos"); // los posts de toda España no tienen un punto en el mapa
   const types = MAP_TYPES.filter((t) => data.some((d) => d.type === t));
 
   // Lista visual: una tarjeta por comunidad con su bandera y puntos con el nombre corto del lugar.
@@ -1192,7 +1208,7 @@ function renderMap(posts, destinos = []) {
       <div class="pagehead__inner">
         <div class="mapahead__card">
           <h1>Mapa de <span class="accent">aventuras</span></h1>
-          <p>Todos los lugares de los que te he hablado, en un solo mapa.<span class="mapahead__l2">Toca un punto y descubre el artículo.</span></p>
+          <p>Todos los lugares de los que te he hablado, en un solo mapa.<span class="mapahead__l2">Elige una zona y te enseño los planes que hay.</span></p>
         </div>
       </div>
     </section>
@@ -1211,15 +1227,23 @@ ${types.map((t) => `            <button type="button" class="mapchip" data-map-t
             <label for="map-region" class="sr-only">Comunidad o zona</label>
             <select id="map-region" aria-label="Comunidad o zona">
               <option value="">Todas las zonas</option>
-${regions.map((r) => `              <option value="${esc(r)}">${esc(REGION_LABEL[r] || r)}</option>`).join("\n")}
+              <optgroup label="Ciudades y destinos">
+${CIUDADES.filter(([, c, pv]) => data.some((d) => d.region === c && d.prov === pv)).map(([l, c, pv]) => `                <option value="${esc(c)}" data-prov="${esc(pv)}" data-ciudad>${esc(l)}</option>`).join("\n")}
+              </optgroup>
+              <optgroup label="Comunidades">
+${zonas.map((r) => `                <option value="${esc(r)}">${esc(REGION_LABEL[r] || r)}</option>`).join("\n")}
+              </optgroup>
             </select>
             <label for="map-prov" class="sr-only">Provincia o isla</label>
-            <select id="map-prov" aria-label="Provincia o isla" hidden><option value="">Toda la zona</option></select>
-            <span class="mapbar__count" id="map-count" aria-live="polite"></span>
+            <select id="map-prov" aria-label="Provincia o isla" disabled><option value="">Provincia o isla</option></select>
+            <span class="mapbar__count sr-only" id="map-count" aria-live="polite"></span>
           </div>
         </div>
         <p class="mapnotice" id="map-notice" hidden></p>
-        <div id="mapa" class="mapa" role="region" aria-label="Mapa interactivo de aventuras"></div>
+        <div class="mapaview">
+          <div id="mapa" class="mapa" role="region" aria-label="Mapa interactivo de aventuras"></div>
+          <div class="mapapanel" id="mapa-panel" aria-label="Planes de la zona"></div>
+        </div>
         </div>
         <!-- Las manos van encima, con el pulgar sobre el marco de la tableta -->
         <img class="tablet__mano tablet__mano--izq" src="/assets/img/mapa/mano-izq.webp" alt="" aria-hidden="true" width="350" height="700" />
@@ -1227,6 +1251,7 @@ ${regions.map((r) => `              <option value="${esc(r)}">${esc(REGION_LABEL
         </div>
         <noscript><p class="lead">El mapa necesita JavaScript. Mientras tanto, aquí tienes todos los lugares en la lista de abajo.</p></noscript>
         <script type="application/json" id="mapa-data">${json}</script>
+        <script type="application/json" id="mapa-extra">${jsonSafe({ guias, flags: Object.fromEntries(zonas.map((z) => [z, flagOf(z)])), labels: REGION_LABEL })}</script>
 
         <div class="mapbottom">
         <div class="mapguias">
@@ -1242,8 +1267,7 @@ ${byRegion}
         </div>
       </div>
     </section>
-    <script src="/assets/vendor/leaflet/leaflet.js"></script>
-    <script src="/assets/js/mapa.js?v=20261103a"></script>`;
+    <script src="/assets/js/mapa.js?v=20270102a"></script>`;
 
   return shell({
     title: "Mapa de aventuras por España y Marruecos | Chenoaventuras",
@@ -1265,7 +1289,6 @@ ${byRegion}
       null,
       2
     ),
-    extraHead: `\n  <link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css" />`,
     current: "mapa",
     body,
   });
@@ -1273,21 +1296,24 @@ ${byRegion}
 
 /* ---------- página de guías gratis ---------- */
 // Guías hechas a mano (no salen de scripts/guias/zonas.py): clave del formulario, título y comunidad.
+// "provs": provincias o islas que cubre (para enlazarlas desde el mapa).
 const GUIAS_MANUALES = [
-  { key: "guia-cuenca", title: "Guía de Cuenca (la ciudad)", region: "Castilla-La Mancha" },
-  { key: "guia-cantabria", title: "Guía Cantabria", region: "Cantabria" },
-  { key: "pirineo-aragones-que-ver", title: "Guía del Pirineo Aragonés", region: "Aragón" },
-  { key: "guia-monte-igueldo", title: "Guía del Monte Igueldo", region: "País Vasco" },
+  { key: "guia-cuenca", title: "Guía de Cuenca (la ciudad)", region: "Castilla-La Mancha", provs: ["Cuenca"] },
+  { key: "guia-cantabria", title: "Guía Cantabria", region: "Cantabria", provs: ["Cantabria"] },
+  { key: "pirineo-aragones-que-ver", title: "Guía del Pirineo Aragonés", region: "Aragón", provs: ["Huesca"] },
+  { key: "guia-monte-igueldo", title: "Guía del Monte Igueldo", region: "País Vasco", provs: ["Gipuzkoa"] },
 ];
 
-async function renderGuias(posts) {
+async function listaGuias(posts) {
   const { ZONE_GUIDES } = await import(pathToFileURL(join(ROOT, "api", "_guias-zonas.mjs")).href);
-  const regionBySlug = Object.fromEntries(posts.map((p) => [p.slug, regionOf(p)]));
+  const postBySlug = Object.fromEntries(posts.map((p) => [p.slug, p]));
   // una guía por PDF; su comunidad es la más frecuente entre los posts que incluye
   const byFile = new Map();
   for (const [slug, g] of Object.entries(ZONE_GUIDES)) {
-    const e = byFile.get(g.file) || { key: slug, title: g.title, regions: {} };
-    const r = regionBySlug[slug];
+    const e = byFile.get(g.file) || { key: slug, title: g.title, regions: {}, provs: {}, n: 0 };
+    const r = postBySlug[slug] && regionOf(postBySlug[slug]);
+    const pv = postBySlug[slug] && provOf(postBySlug[slug]);
+    if (pv) { e.provs[pv] = (e.provs[pv] || 0) + 1; e.n++; }
     if (r) e.regions[r] = (e.regions[r] || 0) + 1;
     byFile.set(g.file, e);
   }
@@ -1295,8 +1321,13 @@ async function renderGuias(posts) {
     key: e.key,
     title: e.title,
     region: Object.entries(e.regions).sort((a, b) => b[1] - a[1])[0]?.[0] || "Otros destinos",
+    provs: Object.entries(e.provs).filter(([, n]) => n / e.n >= 0.2).sort((a, b) => b[1] - a[1]).map(([pv]) => pv),
   }));
-  for (const m of GUIAS_MANUALES) guides.push(m);
+  return [...guides, ...GUIAS_MANUALES];
+}
+
+async function renderGuias(posts) {
+  const guides = await listaGuias(posts);
 
   const regionSlug = (r) => norm(r).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const flagOf = (r) => {
@@ -1308,7 +1339,7 @@ async function renderGuias(posts) {
     if (ea !== eb) return ea ? -1 : 1;
     return (REGION_LABEL[a] || a).localeCompare(REGION_LABEL[b] || b, "es");
   });
-  const item = (g) => `<li class="guideitem">
+  const item = (g) => `<li class="guideitem" id="guia-${esc(g.key)}">
               <div class="guideitem__row"><span class="guideitem__name">${esc(g.title)}</span><button type="button" class="btn guideitem__btn" data-guide-open aria-expanded="false">¡La quiero!</button></div>
               <div class="guideitem__panel" data-guide-box hidden>
                 <form class="guideform" data-guide-source="${esc(g.key)}">
@@ -1589,7 +1620,7 @@ mkdirSync(join(ROOT, "assets", "data"), { recursive: true });
   }
   writeFileSync(join(ROOT, "assets", "data", "cobertura.json"), JSON.stringify(cobertura, null, 1));
 }
-writeFileSync(join(ROOT, "mapa.html"), renderMap(posts, destinos));
+writeFileSync(join(ROOT, "mapa.html"), await renderMap(posts, destinos));
 writeFileSync(join(ROOT, "guias.html"), await renderGuias(posts));
 writeFileSync(join(ROOT, "sitemap.xml"), renderSitemap(posts, destinos));
 writeFileSync(join(ROOT, "llms.txt"), renderLlms(posts));
