@@ -33,6 +33,7 @@ faq:
     a: "En coche, en poco más de una hora."
 guia: /assets/guias/guia-jaen-chenoaventuras.pdf
 guiaTitulo: 'Guía Jaén en PDF'
+updated: 2027-01-02
 ---
 Una **ciudad-fortaleza medieval** de la frontera entre musulmanes y cristianos, con una alcazaba sobre el punto más alto, una iglesia incendiada por los franceses y unas vistas que llegan a Sierra Nevada. La **Fortaleza de la Mota**, en Alcalá la Real (Jaén), es una de las visitas más completas de Andalucía y requiere **un par de horas**.
 
@@ -60,7 +61,7 @@ Te cuento qué ver, horarios (orientativos) y consejos 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/alcala-la-real-fortaleza-de-la-mota/fortaleza2.webp" alt="Bóveda de ladrillo con claraboya en una sala de la Fortaleza de la Mota" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Una sala abovedada</h3><p>Dentro del recinto hay salas con bóvedas que se visitan con audioguía.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/alcala-la-real-fortaleza-de-la-mota/homenaje.webp" alt="Torre del Homenaje de la Fortaleza de la Mota de Alcalá la Real" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La Torre del Homenaje</h3><p>El símbolo de la fortaleza. Su estructura domina el cerro.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/alcala-la-real-fortaleza-de-la-mota/iglesia.webp" alt="Iglesia Mayor Abacial de la Fortaleza de la Mota" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La Iglesia Mayor Abacial</h3><p>Un templo parcialmente en ruinas tras el incendio de 1812. Hoy se proyecta un espectáculo audiovisual en su interior.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/alcala-la-real-fortaleza-de-la-mota/iglesia2.webp" alt="Interior de la Iglesia Mayor Abacial de la Mota con arcos" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El interior de la iglesia</h3><p>Arcos y muros que cuentan la historia de la ciudad.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/alcala-la-real-fortaleza-de-la-mota/iglesia2.webp" alt="Lateral de la Iglesia Mayor Abacial de la Mota con su torre" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La iglesia, de lado</h3><p>Desde aquí se aprecia lo larga que es la nave y lo alta que queda la torre.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/alcala-la-real-fortaleza-de-la-mota/plaza.webp" alt="Plaza Alta de la Mota con restos de edificios y murallas" loading="lazy" decoding="async" /><span class="gcard__n">07</span></div><div class="gcard__body"><h3>La plaza alta</h3><p>Una plaza en la parte alta del cerro, con vistas del entorno.</p></div></li>
 </ol>
 

@@ -36,6 +36,7 @@ faq:
     a: "Portacos y Peñadrada, accesibles con marea baja."
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
+updated: 2027-01-02
 ---
 Una playa de **500 metros** en un paisaje verde, con un acceso estrecho solo a pie y una fama bien ganada: es una de las **playas nudistas más emblemáticas del litoral cantábrico**. **Torimbia** está en Niembro, en el concejo de Llanes.
 
@@ -63,7 +64,7 @@ Te cuento cómo llegar, cómo se comporta con la marea y qué ver cerca 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-torimbia/playa.webp" alt="Playa de Torimbia con mar bravo" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El mar</h3><p>El Cantábrico se ve aquí abierto y limpio.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-torimbia/cerca.webp" alt="Costa cercana a la playa de Torimbia" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La costa</h3><p>Acantilados y calas cercanas.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-torimbia/niembro.webp" alt="Niembro en Llanes" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Niembro</h3><p>El pueblo desde el que parte el camino.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-torimbia/niembro2.webp" alt="Playa de Niembro en Llanes" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Playa de Niembro</h3><p>Otra playa del entorno.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-torimbia/niembro2.webp" alt="La playa de Torimbia vista desde el camino de bajada" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La media luna desde arriba</h3><p>La forma de Torimbia se ve mejor desde la ladera, antes de bajar.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-torimbia/iglesia.webp" alt="Iglesia de Niembro" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La iglesia</h3><p>Un símbolo del pueblo.</p></div></li>
 </ol>
 
