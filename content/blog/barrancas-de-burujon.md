@@ -1,7 +1,7 @@
 ---
 title: 'Barrancas de Burujón: el «Gran Cañón del Tajo» a una hora de Madrid (cómo llegar y senda)'
 seoTitle: 'Barrancas de Burujón (Toledo): cómo llegar, senda y miradores'
-seoDescription: 'Cómo llegar a las Barrancas de Burujón (Toledo), dónde aparcar, la senda ecológica y los miradores del Cambrón y los Enebros sobre el Tajo.'
+seoDescription: 'Cómo llegar a las Barrancas de Burujón (Toledo), cuánto cuesta aparcar (5 €), la senda de 4,4 km y los miradores del Cambrón y los Enebros.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Barrancas de Burujón'
 lat: 39.8723
@@ -30,33 +30,34 @@ faq:
   - q: "¿Dónde están las Barrancas de Burujón?"
     a: "Junto al pueblo de Burujón, en la provincia de Toledo, a unos 30 km de Toledo capital. Se llega por la CM-4000."
   - q: "¿Cuánto dura la ruta?"
-    a: "La Senda Ecológica de las Barrancas mide entre 2 y unos 4,5 km según el punto de partida y se hace en una o dos horas, con los miradores incluidos."
+    a: "La Senda Ecológica mide 4,4 km y se hace en hora y media o dos horas, con los miradores del Cambrón y los Enebros incluidos."
   - q: "¿Se puede ir en coche hasta los miradores?"
     a: "Hay una pista de tierra y aparcamientos cerca, pero las normas pueden cambiar. Lo más recomendable es hacer la senda a pie y confirmar la normativa con el Ayuntamiento."
   - q: "¿Cuándo es mejor ir?"
     a: "Al atardecer, cuando las paredes se ponen rojizas, y en primavera por el verde del campo. En verano hace mucho calor y hay poca sombra."
   - q: "¿Hay que pagar por aparcar?"
-    a: "Depende del día y la afluencia: algunas fuentes indican tasa en fines de semana y festivos y otras acceso libre. Compruébalo antes."
+    a: "La senda es gratis. El aparcamiento municipal cuesta 5 € por coche y 2 € por moto y día, según la última tarifa publicada, de diciembre de 2023. Se anunció para fines de semana y festivos."
 guia: /assets/guias/guia-toledo-chenoaventuras.pdf
 guiaTitulo: 'Guía Toledo en PDF'
+updated: 2027-01-02
 ---
 Paredes de arcilla rojiza, cárcavas y un embalse a los pies que recuerdan al **Oeste americano** a una hora y media de Madrid. Las **Barrancas de Burujón**, en la provincia de Toledo, son uno de los paisajes más sorprendentes de Castilla-La Mancha y se recorren en una **senda corta y fácil**, con miradores accesibles.
 
 Te cuento cómo llegar, dónde aparcar y qué esperar 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> Las <strong>Barrancas de Burujón</strong> (Toledo) están a unos 30 km de Toledo y a hora y media de Madrid, por la CM-4000. La senda es corta y fácil (de 2 a unos 4,5 km) y el primer mirador queda a unos 15 min andando. Comprueba si ese día hay tasa de aparcamiento.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> Las <strong>Barrancas de Burujón</strong> (Toledo) están a unos 30 km de Toledo y a hora y media de Madrid, por la CM-4000. La senda es gratis y fácil: <strong>4,4 km</strong>, hora y media o dos horas. Aparcar cuesta <strong>5 € por coche</strong>, sobre todo en fines de semana y festivos.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
-<div class="etiles"><div><b>🔴</b><span>Cárcavas rojizas</span></div><div><b>🌊</b><span>Embalse del Tajo</span></div><div><b>🥾</b><span>Senda</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🚗</b><span>Cerca de Toledo</span></div></div>
+<div class="etiles"><div><b>🔴</b><span>Cárcavas rojizas</span></div><div><b>🌊</b><span>Embalse del Tajo</span></div><div><b>🥾</b><span>Senda</span></div><div><b>🅿️</b><span>Aparcar, 5 €</span></div><div><b>♿</b><span>Miradores adaptados</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a las Barrancas de Burujón</h2></div>
-<div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Toledo</strong></span><b>27 km · 35 min</b></li><li><span>Desde <strong>Talavera de la Reina</strong></span><b>53 km · 1 h</b></li><li><span>Desde <strong>Madrid</strong></span><b>98 km · 1 h 30 min</b></li></ul><p>Desde <strong>Toledo</strong> son unos 30 km por la CM-4000 hasta Burujón. Desde <strong>Madrid</strong> hay que tomar la dirección de Puebla de Montalbán y desviarse a la altura del km 26. <strong>No hay transporte público directo</strong>, así que conviene ir en coche.</p><p>Deja el coche en las zonas indicadas y haz la senda a pie. Hay quien llega con el coche por la pista de tierra hasta los primeros miradores, pero la normativa puede cambiar: confírmala con el Ayuntamiento de Burujón.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Barrancas+de+Burujón" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Toledo</strong></span><b>27 km · 35 min</b></li><li><span>Desde <strong>Talavera de la Reina</strong></span><b>53 km · 1 h</b></li><li><span>Desde <strong>Madrid</strong></span><b>98 km · 1 h 30 min</b></li></ul><ol><li>Desde Toledo, coge la <strong>CM-4000</strong> hacia Talavera y La Puebla de Montalbán.</li><li>Ve atento al <strong>kilómetro 26</strong>: el desvío está poco señalizado.</li><li>Aparca y sigue a pie hasta el <strong>mirador del Cambrón</strong> y el de los <strong>Enebros</strong>.</li></ol><p><strong>No hay transporte público</strong> hasta las barrancas: hace falta coche.</p><p>Deja el coche en las zonas indicadas y haz la senda a pie. Hay quien llega con el coche por la pista de tierra hasta los primeros miradores, pero la normativa puede cambiar: confírmala con el Ayuntamiento de Burujón.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Barrancas+de+Burujón" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Las Barrancas de Burujón: lo esencial</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde están</h3><p>Junto al pueblo de <strong>Burujón</strong>, a unos 30 km de Toledo capital y a una hora y media de Madrid. Se llega por la <strong>CM-4000</strong>, y a la altura del km 26 sale una pista de tierra hacia los miradores.</p></div>
 <div class="guide__tip"><h3>🥾 La senda</h3><p>La <strong>Senda Ecológica de las Barrancas</strong> es corta y sencilla: entre 2 y unos 4,5 km según el punto de partida. Desde el bar El Refugio de las Barrancas, el primer mirador queda a unos 15 minutos.</p></div>
-<div class="guide__tip"><h3>🅿️ Aparcamiento</h3><p>Hay zonas para aparcar junto al bar y al empezar la pista de tierra, y otra junto al Mirador de los Enebros. <strong>Comprueba si ese día hay tasa de aparcamiento</strong>, porque las fuentes no coinciden.</p></div>
+<div class="guide__tip"><h3>🅿️ Aparcamiento</h3><p>Hay zonas para aparcar junto al bar y al empezar la pista de tierra, y otra junto al Mirador de los Enebros. El municipal cuesta <strong>5 € por coche y 2 € por moto</strong> al día. Se anunció para fines de semana y festivos, de 10:00 a 18:00.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>El Gran Cañón del Tajo</h2></div>
@@ -82,4 +83,4 @@ Te cuento cómo llegar, dónde aparcar y qué esperar 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. El aparcamiento, las tasas y el acceso en coche pueden cambiar: consúltalos antes de ir. Fotos propias.</p>
+<p class="guide__note">Ruta y acceso según <a href="https://www.turismocastillalamancha.es/es/naturaleza/rutas/senderismo/senda-ecologica-de-las-barrancas-de-burujon" target="_blank" rel="noopener">Turismo de Castilla-La Mancha</a>, consultado el 2 de enero de 2027. Tarifa de aparcamiento, según la ordenanza de 2023 que recoge guiarutas.es. El aparcamiento, las tasas y el acceso en coche pueden cambiar: consúltalos antes de ir. Fotos propias.</p>

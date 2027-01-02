@@ -20,7 +20,7 @@ faq:
   - q: "¿Se puede llegar en coche a Ochate?"
     a: "No hasta las ruinas. El último tramo es a pie: unos 30 minutos desde Imíruri."
   - q: "¿Dónde está Ochate?"
-    a: "En el Condado de Treviño, un enclave de Burgos rodeado por Álava, a unos 25-30 minutos de Vitoria."
+    a: "En el Condado de Treviño, un enclave de Burgos rodeado por Álava, a unos 20 minutos en coche de Vitoria."
   - q: "¿Cómo se llega a Ochate?"
     a: "En coche hasta Imíruri, por la A-2124 y el desvío pasado Uzquiano. Desde allí son entre 1,5 y 2 km a pie. También se puede ir andando desde San Vicentejo, en unas 2 horas ida y vuelta."
   - q: "¿Se puede entrar en las ruinas de Ochate?"
@@ -58,14 +58,14 @@ Una torre de iglesia sola en mitad del monte, historias de **epidemias** y déca
 
 Te cuento qué hay de verdad y cómo llegar andando 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Condado de Treviño</strong> (Burgos), un enclave rodeado por Álava, a unos <strong>25-30 minutos de Vitoria</strong>. <strong>Tiempo:</strong> <strong>30 minutos</strong> a pie desde Imíruri, o unas 2 horas ida y vuelta desde San Vicentejo. <strong>Precio:</strong> gratis. <strong>¿Está maldito?</strong> No hay pruebas: las epidemias de la leyenda no constan en ningún archivo.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Condado de Treviño</strong> (Burgos), un enclave rodeado por Álava, a unos <strong>20 minutos en coche de Vitoria</strong>. <strong>Tiempo:</strong> <strong>30 minutos</strong> a pie desde Imíruri, o unas 2 horas ida y vuelta desde San Vicentejo. <strong>Precio:</strong> gratis. <strong>¿Está maldito?</strong> No hay pruebas: las epidemias de la leyenda no constan en ningún archivo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏚️</b><span>Pueblo abandonado</span></div><div><b>⛪</b><span>Torre de la iglesia</span></div><div><b>🔎</b><span>Leyenda y verdad</span></div><div><b>⛪</b><span>Ermita de Burgondo</span></div><div><b>🌿</b><span>Ruinas</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Ochate</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Condado de Treviño</strong> (Burgos), un enclave rodeado por Álava, a unos <strong>25-30 minutos de Vitoria</strong>.</p></div>
+<div class="guide__tip"><h3>📍 Dónde está</h3><p>En el <strong>Condado de Treviño</strong> (Burgos), un enclave rodeado por Álava, a unos <strong>20 minutos en coche de Vitoria</strong>.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Desde <strong>Imíruri</strong>, media hora de ida. Desde San Vicentejo, unas <strong>2 horas</strong> entre ida y vuelta.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>. Es un paseo por el monte.</p></div>
 </div>
@@ -86,7 +86,7 @@ Te cuento qué hay de verdad y cómo llegar andando 👇
 <div class="guide__howto"><h3>El bosque camino de Ochate</h3><p>Parte del encanto de Ochate está en llegar. El camino desde <strong>San Vicentejo</strong> va por un <strong>bosque de robles y quejigos</strong> del Condado de Treviño, en silencio y sin apenas gente. En otoño, con las hojas en el suelo y la niebla entre los árboles, el paseo hasta el pueblo maldito tiene una atmósfera perfecta.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Ochate</h2></div>
-<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hasta Imíruri</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Vitoria</td><td>21 km</td><td>30 min</td></tr><tr><td>Laguardia</td><td>38 km</td><td>45 min</td></tr><tr><td>Logroño</td><td>57 km</td><td>1 h</td></tr><tr><td>Bilbao</td><td>85 km</td><td>1 h 20</td></tr><tr><td>Burgos</td><td>119 km</td><td>1 h 35</td></tr></tbody></table></div><p><strong>Lo más corto, desde Imíruri:</strong></p><ol><li>Ve por la <strong>A-2124</strong> hasta Uzquiano y, pasado el pueblo, coge el desvío a <strong>Imíruri</strong>.</li><li>Cruza el pueblo y aparca donde no cortes el paso a los vecinos ni a los tractores.</li><li>Sigue a pie la pista que cruza el arroyo por un pequeño puente. Son entre <strong>1,5 y 2 km</strong>, según la guía, y unos 30 minutos. La torre te sirve de referencia.</li></ol><p><strong>La más bonita, desde San Vicentejo:</strong> unas 2 horas ida y vuelta por el bosque, y de paso ves su ermita románica.</p><p>Casi no hay señales: lleva el <strong>track descargado</strong> y calzado de montaña. No hay servicios en la ruta.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Im%C3%ADruri%2C%20Trevi%C3%B1o" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Hasta Imíruri</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Vitoria</td><td>15 km</td><td>20 min</td></tr><tr><td>Laguardia</td><td>32 km</td><td>35 min</td></tr><tr><td>Logroño</td><td>50 km</td><td>50 min</td></tr><tr><td>Bilbao</td><td>80 km</td><td>1 h 10</td></tr><tr><td>Burgos</td><td>113 km</td><td>1 h 25</td></tr></tbody></table></div><p><strong>Lo más corto, desde Imíruri:</strong></p><ol><li>Ve por la <strong>A-2124</strong> hasta Uzquiano y, pasado el pueblo, coge el desvío a <strong>Imíruri</strong>.</li><li>Cruza el pueblo y aparca donde no cortes el paso a los vecinos ni a los tractores.</li><li>Sigue a pie la pista que cruza el arroyo por un pequeño puente. Son entre <strong>1,5 y 2 km</strong>, según la guía, y unos 30 minutos. La torre te sirve de referencia.</li></ol><p><strong>La más bonita, desde San Vicentejo:</strong> unas 2 horas ida y vuelta por el bosque, y de paso ves su ermita románica.</p><p>Casi no hay señales: lleva el <strong>track descargado</strong> y calzado de montaña. No hay servicios en la ruta.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Im%C3%ADruri%2C%20Trevi%C3%B1o" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>👉 Ochate está en un lugar raro de por sí: el <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>, tierra de Burgos dentro de Álava.</p>
 
