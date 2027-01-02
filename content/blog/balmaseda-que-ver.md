@@ -81,6 +81,8 @@ Te cuento qué ver, qué comer y cuándo ir 👇
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/castillo-de-butron.html">Castillo de Butrón</a>, <a href="/blog/san-juan-de-gaztelugatxe.html">San Juan de Gaztelugatxe</a> y <a href="/blog/museo-guggenheim-bilbao.html">Museo Guggenheim Bilbao</a>.</p>
 
+<p>🎎 Si vienes en agosto, del 21 al 29 tienes en Bilbao la <a href="/blog/aste-nagusia-bilbao-2027.html">Aste Nagusia 2027, la Semana Grande de Bilbao</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

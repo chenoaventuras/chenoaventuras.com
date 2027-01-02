@@ -48,6 +48,7 @@ actividades:
     u: "https://www.civitatis.com/es/santona/tren-turistico-anchoa/"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
+updated: 2027-01-02
 ---
 Una iglesia gótica que parece una catedral, un castillo que hace de faro y un puente medieval sobre las rocas, todo junto al mar. El conjunto del puerto de **Castro Urdiales** es una de las postales más bonitas del Cantábrico.
 
@@ -95,6 +96,8 @@ Está pegado al País Vasco, a 30 km de Bilbao, y es perfecto para una escapada 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Atardecer en el puerto</b>: la luz sobre la iglesia y el castillo es la mejor del día.</li><li><b>Sube a la Atalaya</b>: por detrás de la iglesia, para ver el puerto desde arriba.</li><li><b>Ven el primer viernes de julio</b>: para ver el Coso Blanco, con carrozas de flores y fuegos.</li><li><b>Combínalo</b>: con Laredo y Santoña, a unos 25 minutos.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/santona-que-ver.html">qué ver en Santoña</a>.</p>
+
+<p>🎎 Si vienes en agosto, a media hora tienes, del 21 al 29, la <a href="/blog/aste-nagusia-bilbao-2027.html">Aste Nagusia 2027, la Semana Grande de Bilbao</a>.</p>
 
 <!--faq-->
 

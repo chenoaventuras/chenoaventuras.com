@@ -39,6 +39,7 @@ faq:
     a: "Por la devoción de su afición y su historia, desde 1913."
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
+updated: 2027-01-02
 ---
 En **Bilbao** le llaman **la Catedral**, y no es una exageración de aficionado: aquí hay gente que viene en peregrinación. **San Mamés** es el estadio del **Athletic Club**, y puedes recorrerlo por dentro, sentarte en el banquillo y bajar por el túnel.
 
@@ -75,6 +76,8 @@ Precios, horario y qué pasa si hay partido 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Compra por internet</b>: te aseguras la hora, sobre todo en puentes.</li><li><b>Última entrada</b>: ve al menos hora y media antes del cierre.</li><li><b>De noche</b>: la fachada se ilumina por fuera. Se ve gratis desde la ría.</li><li><b>Días sin visita</b>: cierra el 25 de diciembre y el 1 y 6 de enero.</li><li><b>Después</b>: pintxos por la calle Licenciado Poza, la ruta de siempre antes del partido.</li></ul></div>
 
 Completa Bilbao con el [Guggenheim](/blog/museo-guggenheim-bilbao.html), el [Puente de Vizcaya](/blog/puente-de-vizcaya.html) y [qué ver en Bilbao](/blog/bilbao-que-ver.html).
+
+<p>🎎 ¿Vienes en agosto? Del 21 al 29 de agosto de 2027 Bilbao celebra la <a href="/blog/aste-nagusia-bilbao-2027.html">Aste Nagusia 2027, la Semana Grande de Bilbao</a>.</p>
 
 <!--faq-->
 

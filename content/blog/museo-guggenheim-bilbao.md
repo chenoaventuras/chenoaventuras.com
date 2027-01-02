@@ -98,6 +98,8 @@ Te cuento cuánto cuesta, el horario, qué ver gratis y cómo llegar 👇
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-mames-bilbao.html">San Mamés por dentro</a>.</p>
 
+<p>🎎 ¿Vienes en agosto? Del 21 al 29 de agosto de 2027 es la <a href="/blog/aste-nagusia-bilbao-2027.html">Aste Nagusia 2027, la Semana Grande de Bilbao</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

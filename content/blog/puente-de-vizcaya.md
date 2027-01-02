@@ -61,6 +61,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
+updated: 2027-01-02
 ---
 Ni se levanta ni tiene carretera: el **Puente de Vizcaya** cruza la ría con una **barquilla colgada** que lleva coches y personas de una orilla a otra. Fue el **primer puente transbordador del mundo** y es Patrimonio de la Humanidad.
 
@@ -108,6 +109,8 @@ Además, puedes cruzarlo por arriba, a 45 metros de altura. Te cuento precios y 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Haz las dos</b>: cruza abajo en barquilla y vuelve por arriba en la pasarela.</li><li><b>Día despejado</b>: desde la pasarela se ve hasta el mar Cantábrico.</li><li><b>Si te da vértigo</b>: el suelo de la pasarela es de rejilla: lo verás todo bajo tus pies.</li><li><b>Pintxos en Portugalete</b>: termina en el casco viejo.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/san-mames-bilbao.html">San Mamés por dentro</a>.</p>
+
+<p>🎎 Si vienes en agosto, del 21 al 29 tienes en Bilbao la <a href="/blog/aste-nagusia-bilbao-2027.html">Aste Nagusia 2027, la Semana Grande de Bilbao</a>.</p>
 
 <!--faq-->
 

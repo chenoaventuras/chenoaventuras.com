@@ -3,7 +3,7 @@ title: 'Aste Nagusia 2027: fechas de la Semana Grande de Bilbao, horarios y qué
 seoTitle: 'Aste Nagusia 2027: fechas, Marijaia y fuegos de Bilbao'
 seoDescription: 'Aste Nagusia 2027: del 21 al 29 de agosto en Bilbao. Qué se hace cada día, a qué hora son los fuegos, dónde están los conciertos y cuándo es festivo.'
 date: 2026-12-24T18:00:00.000Z
-updated: 2027-01-01
+updated: 2027-01-02
 lugar: 'Bilbao'
 provincia: 'Bizkaia'
 lat: 43.2630
@@ -48,6 +48,8 @@ faq:
     a: "Suelen ser cada noche a las 22:30, desde el parque Etxebarria. Se ven bien desde el Arenal, el teatro Arriaga y el paseo de la ría."
   - q: "¿Cuándo es la Aste Nagusia 2027?"
     a: "Del sábado 21 al domingo 29 de agosto de 2027, según la agenda de Turismo Euskadi. El programa con los actos se publica en verano."
+  - q: "¿Es lo mismo la Semana Grande que la Aste Nagusia?"
+    a: "Sí. Aste Nagusia es Semana Grande en euskera. También verás Bilboko Jaiak, que significa fiestas de Bilbao."
   - q: "¿Cuántos días dura?"
     a: "Nueve. Empieza siempre el primer sábado después del 15 de agosto."
   - q: "¿Qué es Marijaia?"
@@ -84,6 +86,11 @@ En **2027** será del **sábado 21 al domingo 29 de agosto**. Te cuento cómo es
 <li><b>Vie 27<small>agosto</small></b><span>El viernes grande, <strong>fiesta local</strong> en la ciudad (por confirmar)</span></li>
 <li><b>Dom 29<small>agosto</small></b><span><strong>Despedida de Marijaia</strong>: fuegos y quema del muñeco, por la noche</span></li>
 </ol>
+
+<div class="guide__head"><span class="eyebrow">Fechas</span><h2>Cuándo son las fiestas de Bilbao cada año</h2></div>
+<p>La regla es siempre la misma: empiezan el <strong>primer sábado después del 15 de agosto</strong> y duran nueve días.</p>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Año</th><th>Empieza</th><th>Termina</th></tr></thead><tbody><tr><td>2026</td><td>22 de agosto</td><td>30 de agosto</td></tr><tr><td><strong>2027</strong></td><td><strong>21 de agosto</strong></td><td><strong>29 de agosto</strong></td></tr><tr><td>2028*</td><td>19 de agosto</td><td>27 de agosto</td></tr></tbody></table></div>
+<p>*Calculado con la regla; falta la confirmación oficial.</p>
 
 <div class="guide__head"><span class="eyebrow">Horas y sitios</span><h2>Dónde pasa cada cosa</h2></div>
 <p>Este fue el reparto en 2026. Sirve para hacerte una idea:</p>
