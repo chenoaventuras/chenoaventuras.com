@@ -5,8 +5,8 @@ seoDescription: 'Hoz de Pelegrina, en el Barranco del Río Dulce (Guadalajara): 
 date: 2026-12-28T21:20:00.000Z
 lugar: 'Pelegrina, Guadalajara'
 provincia: 'Guadalajara'
-lat: 41.0085
-lng: -2.615
+lat: 41.0147
+lng: -2.6372
 excerpt: 'La ruta fácil del cañón donde grababa Félix Rodríguez de la Fuente: buitres, un castillo en ruinas y un mirador de escándalo.'
 cover: /assets/img/blog/barranco-del-rio-dulce/portada.webp
 tags:

@@ -6,8 +6,8 @@ date: 2026-11-20T10:00:00.000Z
 updated: 2027-01-02
 lugar: 'Dinópolis'
 provincia: 'Teruel'
-lat: 40.33
-lng: -1.098
+lat: 40.3335
+lng: -1.0809
 coche: true
 excerpt: 'Un parque temático de dinosaurios en Teruel con museo de fósiles reales, réplicas a tamaño real por los jardines y un tiranosaurio animatrónico. Entradas, temporada y consejos para ir con niños.'
 cover: /assets/img/blog/dinopolis-teruel/portada.webp

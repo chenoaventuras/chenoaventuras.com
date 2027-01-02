@@ -5,8 +5,8 @@ seoDescription: 'Qué ver en Bárcena Mayor (Cantabria) y dónde comer el mejor 
 date: 2026-10-17T10:00:00.000Z
 lugar: 'Bárcena Mayor'
 provincia: Cantabria
-lat: 43.1427
-lng: -4.2286
+lat: 43.1430
+lng: -4.1933
 excerpt: 'Qué ver en Bárcena Mayor, el pueblo más bonito de Cantabria para muchos: casas de piedra con balcones de madera, el puente sobre el Argoza, el Parque Natural Saja-Besaya y el mejor cocido montañés.'
 cover: /assets/img/blog/barcena-mayor-que-ver/portada.webp
 tags:

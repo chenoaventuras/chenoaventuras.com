@@ -4,8 +4,8 @@ seoTitle: 'Geoda de Pulpí: entradas, precio (25 €) y cómo reservar'
 seoDescription: 'Geoda de Pulpí: cómo comprar las entradas online (25 € adultos), qué incluye la visita a la mina, cuánto dura y consejos para ir.'
 date: 2026-10-10T11:20:00.000Z
 lugar: 'Geoda de Pulpí'
-lat: 37.387
-lng: -1.7454
+lat: 37.3822
+lng: -1.7015
 excerpt: 'La Geoda de Pulpí (Almería): una cueva de cristales gigantes dentro de una mina. Entradas online, precio, duración de la visita y consejos para ir.'
 cover: /assets/img/blog/geoda-de-pulpi/portada.webp
 tags:

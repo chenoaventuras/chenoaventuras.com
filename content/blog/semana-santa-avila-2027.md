@@ -5,8 +5,8 @@ seoDescription: 'Semana Santa de Ávila 2027: del 19 al 28 de marzo. Vía Crucis
 date: 2026-12-27T23:00:00.000Z
 lugar: 'Ávila'
 provincia: 'Ávila'
-lat: 40.6564
-lng: -4.6818
+lat: 40.6562
+lng: -4.6967
 evento: true
 eventoInfo:
   nombre: 'Semana Santa de Ávila 2027'

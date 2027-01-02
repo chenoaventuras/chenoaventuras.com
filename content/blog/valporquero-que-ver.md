@@ -4,8 +4,8 @@ seoTitle: 'Cuevas de Valporquero: cómo llegar en coche, horarios y precio'
 seoDescription: 'Cuevas de Valporquero (León): cómo llegar en coche desde León, los recorridos normal, largo e Insólito, cuánto duran, precio, reserva y temperatura dentro.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Cueva de Valporquero'
-lat: 42.9347
-lng: -5.5617
+lat: 42.9072
+lng: -5.5611
 provincia: 'León'
 excerpt: 'Cueva de Valporquero (León): recorridos normal, largo e Insólito, horarios, precios orientativos, qué llevar y cómo llegar desde León.'
 cover: /assets/img/blog/valporquero-que-ver/portada.webp

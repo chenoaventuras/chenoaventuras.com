@@ -4,8 +4,8 @@ seoTitle: 'Valdediós: monasterio, Conventín y cómo llegar'
 seoDescription: 'Valdediós (Asturias): un monasterio cisterciense y el Conventín prerrománico en el mismo valle, a 8 km de Villaviciosa. Qué ver y cómo visitarlos.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Valdediós'
-lat: 43.4372
-lng: -5.3969
+lat: 43.4364
+lng: -5.5071
 provincia: 'Asturias'
 excerpt: 'Valdediós (Villaviciosa): el monasterio cisterciense de Santa María, el Conventín de San Salvador (prerrománico), historia, cómo llegar y qué ver cerca.'
 cover: /assets/img/blog/valdedios-que-ver/portada.webp

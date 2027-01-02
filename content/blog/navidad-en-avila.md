@@ -16,8 +16,8 @@ eventoInfo:
   web: 'https://www.avila.es/'
   precioMin: 0
 lugar: 'Ávila'
-lat: 40.6565
-lng: -4.6818
+lat: 40.6562
+lng: -4.6967
 provincia: Ávila
 excerpt: 'Navidad en Ávila 2026: el encendido del 27 de noviembre en el Mercado Chico, la pista de hielo y el mercado de Navidad de la plaza de Santa Teresa con sus horarios, la Casa de la Navidad, el Belén Municipal y Papá Noel.'
 cover: /assets/img/blog/avila-que-ver/muralla.webp

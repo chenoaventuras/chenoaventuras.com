@@ -5,8 +5,8 @@ seoDescription: 'El Soplao: visita turística 15 € (niños 12,50 €) y de ave
 date: 2026-10-17T10:00:00.000Z
 lugar: 'El Soplao'
 provincia: Cantabria
-lat: 43.2964
-lng: -4.4272
+lat: 43.2965
+lng: -4.4101
 excerpt: 'Todo sobre la Cueva El Soplao (Cantabria): sus helictitas imposibles, el tren minero, precios, horarios, la visita turística y la de aventura con casco y frontal, y consejos para ir.'
 cover: /assets/img/blog/cueva-el-soplao/portada.webp
 tags:

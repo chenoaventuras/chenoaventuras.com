@@ -5,8 +5,8 @@ seoDescription: 'El Laberinto de Villapresente está cerrado y reabre en Semana 
 date: 2026-10-10T09:00:00.000Z
 updated: 2026-12-29
 lugar: 'Laberinto de Villapresente'
-lat: 43.377
-lng: -4.086
+lat: 43.3653
+lng: -4.1175
 excerpt: 'El Laberinto de Villapresente (Cantabria) tiene más de 5 km de pasillos entre cipreses: el laberinto vegetal más grande de España. Cómo es, cuánto se tarda y qué ver cerca.'
 cover: /assets/img/blog/laberinto-de-villapresente/portada.webp
 tags:

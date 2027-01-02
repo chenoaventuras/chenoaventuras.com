@@ -6,8 +6,8 @@ date: 2026-11-19T11:00:00.000Z
 updated: 2026-12-29
 lugar: 'Argüeso'
 provincia: 'Cantabria'
-lat: 43.0105
-lng: -4.2372
+lat: 43.0335
+lng: -4.2040
 coche: true
 excerpt: 'Un castillo medieval de torres almenadas sobre un cerro de Campoo, en el sur de Cantabria, con un poblado cántabro reconstruido al lado y la nieve de Alto Campoo a pocos kilómetros.'
 cover: /assets/img/blog/castillo-de-argueso/portada.webp

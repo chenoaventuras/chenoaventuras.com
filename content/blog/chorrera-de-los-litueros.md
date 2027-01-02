@@ -4,8 +4,8 @@ date: 2026-03-01T18:59:11.000Z
 lugar: 'Chorrera de los Litueros'
 seoTitle: 'Chorrera de los Litueros: cascada de 40 m en Somosierra'
 seoDescription: 'La Chorrera de los Litueros: una cascada de 40 metros en Somosierra, a un paso de la A-1. Paseo fácil y gratis: cómo llegar y cuándo lleva agua.'
-lat: 41.1331
-lng: -3.5812
+lat: 41.1466
+lng: -3.5727
 excerpt: 'La Chorrera de los Litueros, en Somosierra, es una cascada escalonada de unos 40 metros y nacimiento del río Duratón. Cómo llegar y cuándo tiene más caudal.'
 cover: /assets/img/instagram/18106273666642264.webp
 tags:

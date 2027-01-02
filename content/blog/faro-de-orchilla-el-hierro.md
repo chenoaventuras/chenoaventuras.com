@@ -4,8 +4,8 @@ seoTitle: 'Faro de Orchilla (El Hierro): cómo llegar, meridiano cero y miradore
 seoDescription: 'Faro de Orchilla (El Hierro), donde acababa el mundo: cómo llegar por carretera, el sendero al meridiano cero y los miradores de La Peña y Jinama.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Faro de Orchilla'
-lat: 27.7569
-lng: -18.1486
+lat: 27.7067
+lng: -18.1475
 excerpt: 'Faro de Orchilla en El Hierro: cómo llegar, el antiguo meridiano cero, la Cruz de los Navegantes y los miradores de La Peña y Jinama.'
 cover: /assets/img/blog/faro-de-orchilla-el-hierro/portada.webp
 tags:

@@ -4,8 +4,8 @@ seoTitle: 'Binibeca Vell (Menorca): qué ver, horario y aparcamiento'
 seoDescription: 'Qué ver en Binibeca Vell, el pueblo blanco de Menorca: horario de visita, dónde aparcar, cómo llegar desde Mahón, la mejor hora y su curiosa historia.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Binibeca Vell'
-lat: 39.8333
-lng: 4.2594
+lat: 39.8232
+lng: 4.2322
 excerpt: 'Binibeca Vell (Menorca): el pueblo blanco de pescadores, horarios, aparcamiento, cuándo ir y normas de respeto. Playas y calas cercanas.'
 cover: /assets/img/blog/binibeca-vell-que-ver/portada.webp
 tags:

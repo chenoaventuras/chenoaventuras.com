@@ -5,8 +5,8 @@ seoDescription: 'Ciudad Encantada de Cuenca: entrada 7 € (6 € la reducida), 
 date: 2026-10-08T12:00:00.000Z
 destino: cuenca
 lugar: 'Ciudad Encantada'
-lat: 40.2010
-lng: -1.9870
+lat: 40.2065
+lng: -2.0061
 excerpt: 'Ciudad Encantada de Cuenca: precio de la entrada, horario, la ruta de 3 km con sus formaciones más famosas (Tormo Alto, Tobogán, Mar de Piedra) y cómo llegar.'
 cover: /assets/img/blog/cuenca/ciudad-encantada-cheno.webp
 coverPosition: center 40%

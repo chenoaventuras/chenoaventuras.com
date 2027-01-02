@@ -4,8 +4,8 @@ seoTitle: 'Congost de Mont-rebei: ruta, parking, kayak y pasarelas de Montfalcó
 seoDescription: 'Mont-rebei: parking de La Masieta (unos 5 €, con reserva), ruta de 8-10 km y puente colgante. Las pasarelas de Montfalcó siguen cerradas.'
 date: 2026-10-10T12:00:00.000Z
 lugar: 'Congost de Mont-rebei'
-lat: 42.095
-lng: 0.695
+lat: 42.0806
+lng: 0.6824
 excerpt: 'Guía para visitar el Congost de Mont-rebei: la ruta desde La Masieta, el puente colgante, cómo reservar parking, kayak y el cierre de las pasarelas de Montfalcó en 2026.'
 cover: /assets/img/blog/congost-de-mont-rebei/c2.webp
 tags:

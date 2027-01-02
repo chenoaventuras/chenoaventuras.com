@@ -18,8 +18,8 @@ eventoInfo:
   web: 'https://www.valdepielagos.es/'
 lugar: 'Valdepiélagos'
 provincia: 'Madrid'
-lat: 40.7867
-lng: -3.5167
+lat: 40.7603
+lng: -3.4659
 coche: true
 excerpt: 'El Belén Viviente de Valdepiélagos, previsto el 19 de diciembre, se aplaza por el tiempo al 2 de enero. 25 escenas con oficios antiguos, entrada gratuita y roscón al final.'
 cover: /assets/img/blog/belen-viviente-valdepielagos/portada.webp

@@ -5,8 +5,8 @@ seoDescription: 'Hayedo de Montejo: la visita es gratis, pero con reserva. Cómo
 updated: 2026-12-29
 date: 2026-10-20T08:00:00.000Z
 lugar: 'Hayedo de Montejo'
-lat: 41.1033
-lng: -3.4898
+lat: 41.1205
+lng: -3.5040
 excerpt: 'Hayedo de Montejo (Madrid): el hayedo Patrimonio de la Humanidad de la Sierra del Rincón. Cómo reservar las rutas, cuándo ir en otoño y qué ver cerca.'
 cover: /assets/img/blog/hayedo-de-montejo/portada.webp
 tags:

@@ -5,8 +5,8 @@ seoDescription: 'Castillo de Colomares (Benalmádena): entrada 3,50 € sin rese
 date: 2026-10-10T11:10:00.000Z
 updated: 2027-01-02
 lugar: 'Castillo de Colomares'
-lat: 36.5932
-lng: -4.5507
+lat: 36.5905
+lng: -4.5726
 excerpt: 'El Castillo de Colomares (Benalmádena): un castillo dedicado a Cristóbal Colón construido a mano por un médico y dos albañiles. Entradas, horario y curiosidades.'
 cover: /assets/img/blog/castillo-de-colomares/portada.webp
 tags:

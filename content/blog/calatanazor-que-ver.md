@@ -4,8 +4,8 @@ seoTitle: 'Calatañazor: qué ver y la leyenda de Almanzor'
 seoDescription: 'Qué ver en Calatañazor (Soria): su calle empedrada, el castillo, el sabinar y la leyenda de Almanzor. Cómo llegar desde Soria y plan para una mañana.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Calatañazor'
-lat: 41.7058
-lng: -2.8381
+lat: 41.6988
+lng: -2.8187
 provincia: 'Soria'
 excerpt: 'Qué ver en Calatañazor: calles medievales, casas de entramado, el castillo, la muralla y la leyenda de Almanzor. Cómo llegar desde Soria y qué ver cerca.'
 cover: /assets/img/blog/calatanazor-que-ver/portada.webp

@@ -5,8 +5,8 @@ seoDescription: 'Qué ver en Colombres (Asturias): la Quinta Guadalupe y las cas
 date: 2026-10-24T10:00:00.000Z
 updated: 2026-12-15
 lugar: 'Colombres'
-lat: 43.3918
-lng: -4.5239
+lat: 43.3749
+lng: -4.5409
 provincia: 'Asturias'
 excerpt: 'Qué ver en Colombres (Ribadedeva): la Quinta Guadalupe, sede del Archivo de Indianos, la historia de la emigración a América y cómo llegar.'
 cover: /assets/img/blog/colombres-que-ver/portada.webp

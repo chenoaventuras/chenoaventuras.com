@@ -6,8 +6,8 @@ date: 2026-11-20T12:00:00.000Z
 updated: 2026-12-15
 lugar: 'El Tiemblo'
 provincia: 'Ávila'
-lat: 40.3545
-lng: -4.4016
+lat: 40.3607
+lng: -4.4416
 coche: true
 excerpt: 'Cuatro animales de granito tallados hace más de dos mil años, en fila en un prado de Ávila. Aquí se firmó en 1468 el pacto que convirtió a Isabel en heredera de Castilla. A una hora de Madrid. Con horarios, precio y días gratis.'
 cover: /assets/img/blog/toros-de-guisando/portada.webp

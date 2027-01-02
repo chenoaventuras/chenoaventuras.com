@@ -5,8 +5,8 @@ seoDescription: 'Santa María del Naranco y San Miguel de Lillo (Oviedo): visita
 updated: 2026-12-28
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Santa María del Naranco'
-lat: 43.379
-lng: -5.85
+lat: 43.3790
+lng: -5.8660
 provincia: 'Asturias'
 excerpt: 'Santa María del Naranco y San Miguel de Lillo en Oviedo: historia del prerrománico, Patrimonio de la Humanidad, cómo visitarlos y cómo llegar.'
 cover: /assets/img/blog/santa-maria-del-naranco/portada.webp

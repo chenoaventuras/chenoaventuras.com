@@ -5,8 +5,8 @@ seoDescription: 'Qué ver en Ávila en un día: subir a la muralla (8 €, grati
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Ávila'
 provincia: Ávila
-lat: 40.6565
-lng: -4.6818
+lat: 40.6562
+lng: -4.6967
 excerpt: 'Qué ver en Ávila: subir a la muralla (8 €, gratis los martes de 14 a 16 h), la catedral-fortaleza, San Vicente, los lugares de Santa Teresa, los Cuatro Postes, chuletón y yemas.'
 cover: /assets/img/blog/avila-que-ver/portada.webp
 tags:
