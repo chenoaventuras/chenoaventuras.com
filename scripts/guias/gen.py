@@ -649,6 +649,8 @@ def sync_site(posts):
             m = re.search(r"^guia: *(\S+)", fm, re.M)
             if s in api or (m and m.group(1) in HANDMADE):
                 continue  # ya asignado o con su propia guía hecha a mano (Cuenca, Pirineo…)
+            if m and m.group(1) != file and (ROOT / m.group(1).lstrip("/")).exists():
+                continue  # el post ya ofrece otra guía más concreta: se respeta
             api[s] = {"title": title, "file": file}
             if not m or m.group(1) != file:
                 fm = re.sub(r"\nguia: .*", "", fm)

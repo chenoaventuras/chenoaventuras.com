@@ -1622,6 +1622,19 @@ mkdirSync(join(ROOT, "assets", "data"), { recursive: true });
 }
 writeFileSync(join(ROOT, "mapa.html"), await renderMap(posts, destinos));
 writeFileSync(join(ROOT, "guias.html"), await renderGuias(posts));
+{
+  // Post -> guía PDF que manda el formulario (api/subscribe.mjs): la misma que anuncia el post en su campo "guia".
+  const { ZONE_GUIDES } = await import(pathToFileURL(join(ROOT, "api", "_guias-zonas.mjs")).href);
+  const titulos = Object.fromEntries(Object.values(ZONE_GUIDES).map((g) => [g.file, g.title]));
+  const mapa = {};
+  for (const p of [...posts].sort((a, b) => (a.slug < b.slug ? -1 : 1))) {
+    if (!p.guia) continue;
+    if (!existsSync(join(ROOT, p.guia.slice(1)))) { console.warn(`[blog] AVISO: ${p.slug} ofrece una guía que no existe: ${p.guia}`); continue; }
+    mapa[p.slug] = { title: titulos[p.guia] || p.guiaTitulo.replace(/ en PDF$/, "") || "Guía Chenoaventuras", file: p.guia };
+  }
+  const filas = Object.entries(mapa).map(([s, g]) => `  ${JSON.stringify(s)}: ${JSON.stringify(g)}`).join(",\n");
+  writeFileSync(join(ROOT, "api", "_guias-posts.mjs"), `// Generado por scripts/build-blog.mjs a partir del campo "guia" de cada post. No editar a mano.\nexport const POST_GUIDES = {\n${filas}\n};\n`);
+}
 writeFileSync(join(ROOT, "sitemap.xml"), renderSitemap(posts, destinos));
 writeFileSync(join(ROOT, "llms.txt"), renderLlms(posts));
 

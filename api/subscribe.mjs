@@ -6,6 +6,7 @@
  *   BREVO_API_KEY
  */
 import { ZONE_GUIDES } from "./_guias-zonas.mjs";
+import { POST_GUIDES } from "./_guias-posts.mjs";
 import { originOk, looksLikeBot, rateLimiter, validEmail } from "./_proteccion.mjs";
 
 const LIST_ID = 3; // "Newsletter Web" en Brevo
@@ -23,6 +24,7 @@ const DOI_TEMPLATE_ID = Number(process.env.BREVO_DOI_TEMPLATE_ID) || 0;
 // "extra" (opcional): más PDFs que se envían en el mismo correo.
 const GUIDES = {
   ...ZONE_GUIDES, // guías por zonas (scripts/guias/gen.py)
+  ...POST_GUIDES, // la guía que anuncia cada post (se rehace en cada build)
   "carnaval-del-toro-ciudad-rodrigo-2027": { title: "Guía Salamanca", file: "/assets/guias/guia-salamanca-chenoaventuras.pdf" },
   "pueblo-navidad-ferrero-rocher-2026": { title: "Guía Salamanca (Ciudad Rodrigo)", file: "/assets/guias/guia-salamanca-chenoaventuras.pdf", extra: [{ title: "Guía Jaén (Cazorla)", file: "/assets/guias/guia-jaen-chenoaventuras.pdf" }] },
   "guia-monte-igueldo": { title: "Guía del Monte Igueldo", file: "/assets/guias/guia-monte-igueldo-chenoaventuras.pdf" },
