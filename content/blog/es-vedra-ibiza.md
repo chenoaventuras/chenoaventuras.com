@@ -71,8 +71,6 @@ Ojo, que muchas guías no lo cuentan: **el mirador de siempre está cerrado**. A
 
 <div class="guide__head"><span class="eyebrow">La isla</span><h2>Una reserva natural que no se puede pisar</h2></div>
 <p>Es Vedrà mide unos <strong>382 metros</strong> de altura y tiene al lado un islote más pequeño, <strong>Es Vedranell</strong>. Desde 2002 forman parte de las <strong>Reservas Naturales des Vedrà, es Vedranell i els Illots de Ponent</strong>, y no se puede desembarcar sin autorización. El motivo no es ningún secreto: allí anidan colonias de aves marinas como el halcón de Eleonora, y viven especies de plantas y lagartijas únicas.</p>
-<p><img src="/assets/img/blog/es-vedra-ibiza/aerea.webp" alt="Vista aérea de Es Vedrà y Es Vedranell en el mar" loading="lazy" decoding="async" /></p>
-
 <div class="guide__head"><span class="eyebrow">Leyendas</span><h2>Las leyendas de Es Vedrà</h2></div>
 <p>Pocas rocas tienen tantas historias encima:</p>
 <ul>

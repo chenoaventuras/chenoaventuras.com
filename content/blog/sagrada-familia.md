@@ -103,9 +103,9 @@ Te cuento cómo lo consiguió, sus curiosidades y cómo visitarla sin quedarte s
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué no perderte</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/sagrada-familia/nacimiento.webp" alt="Fachada del Nacimiento de la Sagrada Familia" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Fachada del Nacimiento</h3><p>La que hizo el propio Gaudí. Llena de animales, plantas y escenas del nacimiento de Jesús.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/sagrada-familia/nacimiento.webp" style="object-position:50% 5%" alt="Fachada del Nacimiento de la Sagrada Familia" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Fachada del Nacimiento</h3><p>La que hizo el propio Gaudí. Llena de animales, plantas y escenas del nacimiento de Jesús.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/sagrada-familia/nave.webp" alt="Interior de la Sagrada Familia con columnas como árboles" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El interior</h3><p>El bosque de columnas y las vidrieras. Ve por la tarde para la luz más cálida.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/sagrada-familia/portada.webp" alt="Torres de la Sagrada Familia" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las torres</h3><p>Se puede subir a algunas con entrada especial. Vistas de toda Barcelona.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/sagrada-familia/portada.webp" style="object-position:50% 0%" alt="Torres de la Sagrada Familia" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las torres</h3><p>Se puede subir a algunas con entrada especial. Vistas de toda Barcelona.</p></div></li>
 </ol>
 
 

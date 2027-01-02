@@ -74,7 +74,7 @@ Te cuento cómo fue aquella noche y cómo visitar hoy la plaza 👇
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Las Ventas</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/beatles-las-ventas/beatles.webp" alt="Los Beatles en 1965" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Los Beatles en 1965</h3><p>El año de Help! y de su única gira por España.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/beatles-las-ventas/portada.webp" alt="Puerta Grande de Las Ventas" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La fachada neomudéjar</h3><p>Ladrillo y azulejos: una de las fachadas más fotografiadas de Madrid.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/beatles-las-ventas/portada.webp" style="object-position:50% 25%" alt="Puerta Grande de Las Ventas" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La fachada neomudéjar</h3><p>Ladrillo y azulejos: una de las fachadas más fotografiadas de Madrid.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/beatles-las-ventas/ventas2.webp" alt="Interior de la plaza de Las Ventas" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El ruedo</h3><p>Donde en 1965 se montó el escenario de los Beatles.</p></div></li>
 </ol>
 

@@ -39,6 +39,7 @@ faq:
     a: "Sí, desde Plaza de España o Poble-sec, pero hay bastante cuesta. Es mejor subir en transporte y bajar a pie."
 guia: /assets/guias/guia-barcelona-chenoaventuras.pdf
 guiaTitulo: 'Guía Barcelona en PDF'
+updated: 2027-01-02
 ---
 Barcelona tiene una montaña con un castillo, un estadio olímpico, un palacio lleno de arte románico y hasta un pueblo falso dentro. Y se llega **en metro**.
 
@@ -75,7 +76,6 @@ Barcelona tiene una montaña con un castillo, un estadio olímpico, un palacio l
 </ul>
 
 <div class="guide__head"><span class="eyebrow">De noche</span><h2>Cuándo funciona la Font Màgica</h2></div>
-<figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/montjuic-barcelona/cascada.webp" alt="Cascadas de Montjuïc con el Palau Nacional detrás" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Las cascadas, camino del MNAC. La fuente grande está justo debajo</figcaption></figure>
 <p>La fuente es de la <strong>Exposición de 1929</strong> y estrena espectáculo este invierno. Hasta el <strong>9 de enero de 2027</strong> funciona de jueves a sábado, de <strong>20:00 a 21:00</strong>, con música de Navidad.</p>
 <p>En verano de 2026 fue de miércoles a domingo, de 21:30 a 22:30. El calendario del resto de 2027 <strong>puede cambiar</strong>, así que míralo en la web del Ayuntamiento el mismo día.</p>
 

@@ -88,7 +88,7 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Yuste</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monasterio-de-yuste/jardin.webp" alt="Jardín y estanque del Monasterio de Yuste" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El estanque y los jardines</h3><p>El emperador pescaba en el estanque junto a su casa.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monasterio-de-yuste/m12.webp" alt="Entrada al Monasterio de Yuste entre árboles" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La casa del emperador</h3><p>Su dormitorio (ahora cerrado por obras), el comedor y la silla con la que le trasladaban por la gota.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monasterio-de-yuste/m12.webp" style="object-position:50% 100%" alt="Entrada al Monasterio de Yuste entre árboles" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La casa del emperador</h3><p>Su dormitorio (ahora cerrado por obras), el comedor y la silla con la que le trasladaban por la gota.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monasterio-de-yuste/cuacos.webp" alt="Plaza Mayor de Cuacos de Yuste" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Cuacos de Yuste</h3><p>Un pueblo con soportales y casas de entramado de madera.</p></div></li>
 </ol>
 

@@ -85,7 +85,7 @@ Te cuento su historia, cómo conseguir entrada (se agotan) y qué ver 👇
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Portlligat</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/casa-dali-portlligat/portada.webp" alt="Casa de Dalí en Portlligat desde la bahía" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Desde la bahía</h3><p>Las casitas blancas unidas, frente al mar, con las barcas de pescadores.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/casa-dali-portlligat/barca.webp" alt="Barca con un ciprés en Portlligat" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La barca con ciprés</h3><p>Una barca vieja con un ciprés plantado dentro. Puro Dalí.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/casa-dali-portlligat/barca.webp" style="object-position:50% 100%" alt="Barca con un ciprés en Portlligat" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La barca con ciprés</h3><p>Una barca vieja con un ciprés plantado dentro. Puro Dalí.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/casa-dali-portlligat/bahia.webp" alt="Bahía de Portlligat" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La bahía</h3><p>Aguas tranquilas que aparecen en muchos de sus cuadros.</p></div></li>
 </ol>
 

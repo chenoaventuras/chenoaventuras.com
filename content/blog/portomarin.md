@@ -77,7 +77,7 @@ Te cuento cómo fue y qué se ve cuando baja el agua 👇
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Portomarín</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/portomarin/iglesia.webp" alt="Iglesia de San Nicolás de Portomarín" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Iglesia de San Nicolás</h3><p>Busca los números grabados en las piedras de la fachada.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/portomarin/iglesia.webp" style="object-position:50% 35%" alt="Iglesia de San Nicolás de Portomarín" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Iglesia de San Nicolás</h3><p>Busca los números grabados en las piedras de la fachada.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/portomarin/rio.webp" alt="Restos del Portomarín antiguo en el río Miño" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El pueblo sumergido</h3><p>Con el agua baja aparecen los cimientos del antiguo Portomarín.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/portomarin/calle.webp" alt="Letras de Portomarín en el pueblo" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El pueblo nuevo</h3><p>Calles con soportales llenas de peregrinos.</p></div></li>
 </ol>
