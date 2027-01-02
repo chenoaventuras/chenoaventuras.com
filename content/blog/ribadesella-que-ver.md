@@ -31,7 +31,7 @@ faq:
     a: "A unos 83 km."
   - q: "¿Cuánto tiempo hace falta?"
     a: "Un día completo si incluyes la cueva."
-updated: 2026-12-29
+updated: 2027-01-02
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 actividades:
@@ -79,8 +79,8 @@ Te cuento qué ver, cómo visitar la cueva y cuándo ir 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ribadesella-que-ver/playa.webp" alt="Final del paseo de la playa de Santa Marina en Ribadesella" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El paseo de la playa</h3><p>Un paseo largo junto al mar, muy agradable al atardecer.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ribadesella-que-ver/playa2.webp" alt="Playa de Ribadesella con barcos" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La playa y la ría</h3><p>El Sella llega aquí al mar.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ribadesella-que-ver/tito.webp" alt="Entrada a la cueva de Tito Bustillo en Ribadesella" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Cueva de Tito Bustillo</h3><p>Una de las cuevas con arte paleolítico más importantes del norte. Horarios, entradas y temporada en mi post de la <a href="/blog/cueva-de-tito-bustillo.html">Cueva de Tito Bustillo</a>.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ribadesella-que-ver/tito2.webp" alt="Interior de la cueva de Tito Bustillo" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Dentro de la cueva</h3><p>Pinturas y formaciones en un recorrido guiado.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ribadesella-que-ver/tito3.webp" alt="Pinturas en la cueva de Tito Bustillo" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Pinturas rupestres</h3><p>Lo que se ve es muy frágil: no se puede tocar ni fotografiar con flash.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ribadesella-que-ver/tito2.webp" alt="Piedras con restos de ocre de la cueva de Tito Bustillo" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Los colores de la prehistoria</h3><p>Piedras con ocre, el pigmento rojo con el que se pintaba en la cueva.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/ribadesella-que-ver/tito3.webp" alt="Herramientas de piedra halladas en Tito Bustillo" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Herramientas de piedra</h3><p>Puntas y útiles de quienes vivieron aquí. Las pinturas solo se ven en la visita guiada a la cueva.</p></div></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Más cosas que ver</h2></div>

@@ -3,7 +3,7 @@ title: 'Carnaval de Cádiz 2027: fechas, el concurso del Falla y cómo vivirlo e
 seoTitle: 'Carnaval de Cádiz 2027: fechas, final del COAC y qué ver'
 seoDescription: 'Carnaval de Cádiz 2027: del 4 al 14 de febrero, con la Gran Final del Falla el día 5. Qué son chirigotas y comparsas y dónde verlas gratis.'
 date: 2026-11-18T11:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Carnaval de Cádiz'
 provincia: 'Cádiz'
 lat: 36.5326
@@ -52,7 +52,7 @@ En febrero, **Cádiz** entera se disfraza. Durante diez días, cientos de agrupa
 
 Te cuento las fechas de 2027, cómo funciona el famoso concurso del Falla y cómo vivirlo en la calle sin gastar un euro 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Carnaval de Cádiz 2027</strong> en la calle es del <strong>4 al 14 de febrero</strong>; la Gran Final del concurso del Gran Teatro Falla es el viernes 5 de febrero. En la calle, las citas grandes son el <strong>pregón</strong> (sábado 6), la <strong>Gran Cabalgata</strong> (domingo 7) y el <strong>Lunes de Coros</strong> (8, festivo local). Los preliminares son del 8 al 21 de enero, y en la calle se escuchan gratis cientos de agrupaciones.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Carnaval de Cádiz 2027</strong> en la calle es del <strong>4 al 14 de febrero</strong>; la <a href="/blog/final-falla-coac-2027.html">final del Falla 2027</a> es el <strong>viernes 5 de febrero a las 20:00</strong>. En la calle, las citas grandes son el <strong>pregón</strong> (sábado 6), la <strong>Gran Cabalgata</strong> (domingo 7) y el <strong>Lunes de Coros</strong> (8, festivo local). Los preliminares son del 8 al 21 de enero, y en la calle se escuchan gratis cientos de agrupaciones.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Disfraces</span></div><div><b>🎶</b><span>Chirigotas y comparsas</span></div><div><b>🏛️</b><span>Concurso del Falla</span></div><div><b>🆓</b><span>Calle gratis</span></div><div><b>📅</b><span>4-14 feb 2027</span></div></div>

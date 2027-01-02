@@ -3,7 +3,7 @@ title: 'Senda del Oso: ruta en bici o a pie por el antiguo tren minero entre Pro
 seoTitle: 'Senda del Oso (Ruta del Oso, Asturias): tramos y cómo hacerla'
 seoDescription: 'Ruta de la Senda del Oso (Asturias): 25 km por el antiguo tren minero, tramos, túneles, cómo hacerla a pie o en bici y qué ver en Proaza, Teverga y Quirós.'
 date: 2026-10-24T10:00:00.000Z
-updated: 2026-12-15
+updated: 2027-01-02
 lugar: 'Senda del Oso'
 lat: 43.2406
 lng: -6.0125
@@ -27,6 +27,8 @@ faqTitulo: "Dudas sobre la Senda del Oso"
 faq:
   - q: "¿Es lo mismo la Senda del Oso que la Ruta del Oso?"
     a: "Sí. Mucha gente la llama Ruta del Oso, pero su nombre es Senda del Oso: la vía verde que sigue el trazado del antiguo tren minero entre Tuñón y Entrago, en Asturias."
+  - q: "¿Hay otra Senda del Oso en Palencia?"
+    a: "Sí, y no tiene nada que ver. Es una ruta a pie junto al embalse de Requejada, en Cervera de Pisuerga. Esta guía es la de Asturias, la vía verde entre Tuñón, Teverga y Quirós."
   - q: "¿Qué es la Senda del Oso?"
     a: "Una vía verde sobre un antiguo tren minero."
   - q: "¿Cuánto mide?"
@@ -68,11 +70,11 @@ Te cuento el trazado, los tramos y cómo organizarla 👇
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en la Senda del Oso</h2><p>Paisaje, túneles y pueblos.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/senda-del-oso/portada.webp" alt="Senda del Oso en Requejada" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La senda</h3><p>Un camino llano entre árboles y roca.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/senda-del-oso/senda2.webp" alt="Tramo de la Senda del Oso" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Otro tramo</h3><p>Zonas abiertas con prados y vistas.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/senda-del-oso/portada.webp" alt="Senda del Oso, camino llano con valla de madera junto a Buyera" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La senda</h3><p>Un camino <strong>ancho y casi llano</strong>, sin coches, con valla de madera en muchos tramos.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/senda-del-oso/teverga.webp" alt="Macizo de caliza cerca de Entrago, en Teverga" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Las peñas de Teverga</h3><p>Paredes de <strong>caliza</strong> enormes junto a Entrago, donde empieza la bajada más popular en bici.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/senda-del-oso/valdemurio.webp" alt="Lago de Valdemurio en la Senda del Oso" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Embalse de Valdemurio</h3><p>Un final de ruta junto al agua.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/senda-del-oso/vacas.webp" alt="Vacas en la Senda del Oso" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El ganado</h3><p>Es normal encontrar vacas cerca del camino.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/senda-del-oso/tremedal.webp" alt="El Tremedal en la Senda del Oso" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El Tremedal</h3><p>Zona de ribera y bosque.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/senda-del-oso/prados.webp" alt="Prados y casas de Proaza vistos desde la Senda del Oso" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Los prados de Proaza</h3><p>Así se ve el valle desde la propia senda, entre prados y casas de pueblo.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/senda-del-oso/proaza.webp" alt="Proaza en Asturias" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Proaza</h3><p>Un pueblo base para la ruta.</p></div></li>
 </ol>
 
@@ -102,4 +104,4 @@ Te cuento el trazado, los tramos y cómo organizarla 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Requejada._Senda_del_Oso_01.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Requejada._Senda_del_Oso_02.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Senda_del_Oso_Lago_de_Valdemurio.jpg" target="_blank" rel="noopener">Sammy pompon</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Vacas_Senda_del_Oso.jpg" target="_blank" rel="noopener">Sammy pompon</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:El_Tremedal_02.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Proaza_(Proaza,_Asturias).jpg" target="_blank" rel="noopener">Carmenmoran</a> (CC BY 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026. Los precios, horarios y accesos cambian: consúltalos en las webs oficiales. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Senda_del_Oso.jpg" target="_blank" rel="noopener">Joaquinceb</a> (dominio público) · <a href="https://commons.wikimedia.org/wiki/File:Teverga_02_by-dpc.jpg" target="_blank" rel="noopener">David Perez</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Senda_del_Oso_Lago_de_Valdemurio.jpg" target="_blank" rel="noopener">Sammy pompon</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Vacas_Senda_del_Oso.jpg" target="_blank" rel="noopener">Sammy pompon</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Proaza_01_by-dpc.jpg" target="_blank" rel="noopener">David Perez</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Proaza_(Proaza,_Asturias).jpg" target="_blank" rel="noopener">Carmenmoran</a> (CC BY 4.0).</p>

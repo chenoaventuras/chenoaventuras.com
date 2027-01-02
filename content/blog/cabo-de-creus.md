@@ -66,6 +66,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-girona-chenoaventuras.pdf
 guiaTitulo: 'Guía Girona en PDF'
+updated: 2027-01-02
 ---
 Es el primer sitio de la península donde sale el sol. El **Cabo de Creus**, en Girona, es el **punto más oriental de la península ibérica**: un paisaje de rocas retorcidas por el viento que obsesionaba a **Salvador Dalí**.
 
@@ -90,7 +91,7 @@ Te cuento qué ver, cómo llegar desde Cadaqués y el truco para ver el amanecer
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cabo-de-creus/far.webp" alt="Faro del Cap de Creus" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El faro</h3><p>Del siglo XIX, sobre las rocas. Al lado hay un restaurante con vistas.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cabo-de-creus/tudela.webp" alt="Rocas del Paratge de Tudela en el Cap de Creus" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Paratge de Tudela</h3><p>La ruta de las rocas con formas: busca el camello y el águila.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cabo-de-creus/portada.webp" alt="Vista panorámica del faro del Cap de Creus" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las calas</h3><p>Calas de agua transparente que solo se alcanzan a pie o en kayak.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cabo-de-creus/portada.webp" alt="Vista panorámica del faro del Cap de Creus" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las vistas desde el faro</h3><p>Mar abierto por los dos lados. Abajo se esconden calas de agua transparente que solo se alcanzan a pie o en kayak.</p></div></li>
 </ol>
 
 
