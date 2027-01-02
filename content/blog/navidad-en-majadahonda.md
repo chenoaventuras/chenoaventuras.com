@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Majadahonda 2026: pista de hielo, Villa de la Navidad, Santa Claus y Cabalgata de Reyes'
 seoTitle: 'Navidad en Majadahonda 2026: pista de hielo, Villa y Cabalgata'
-seoDescription: 'Navidad en Majadahonda: pista de hielo en los Jardinillos hasta el 5 de enero, Villa de la Navidad y Cabalgata de Reyes el 5 a las 18:00.'
+seoDescription: 'Cabalgata de Reyes de Majadahonda: 5 de enero a las 18:00, salida y final. Pista de hielo de los Jardinillos y Villa de la Navidad, hasta ese día.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:
@@ -68,6 +68,11 @@ Te dejo lo más importante del programa oficial del Ayuntamiento 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Villa de la Navidad</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🎄</b><span>Belén municipal</span></div><div><b>🎅</b><span>Santa Claus 22 dic</span></div><div><b>🚂</b><span>Tren navideño</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Majadahonda 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><td><b>Cuándo</b></td><td><b>Martes 5 de enero, 18:00</b></td></tr><tr><td><b>Salida</b></td><td>Avenida de los Reyes Católicos</td></tr><tr><td><b>Final</b></td><td>Parque de Colón</td></tr></tbody></table></div>
+<p>💡 Las cartas a los Reyes se entregan el 2, 3 y 4 de enero en la Plaza Mayor.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué hacer en Majadahonda esta Navidad</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

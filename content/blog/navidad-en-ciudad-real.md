@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Ciudad Real 2026: árbol de 24 m, mercado navideño, belenes y Jugarama'
 seoTitle: 'Navidad en Ciudad Real 2026: luces, mercado, belenes y Jugarama'
-seoDescription: 'Navidad en Ciudad Real: árbol de 24 m en la Plaza Mayor, mercado navideño con horarios, belén monumental, Jugarama y Cabalgata de Reyes.'
+seoDescription: 'Cabalgata de Reyes de Ciudad Real: 5 de enero a las 18:30, con recorrido. Árbol de 24 m, mercado navideño con horarios, belén y Jugarama.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:
@@ -66,12 +66,16 @@ Te dejo horarios y qué ver en la ciudad 👇
 
 <div class="article__callout">💡 <strong>Lo esencial:</strong> <strong>Gran Mercado Navideño</strong> del 4 de diciembre al 6 de enero (11:00-15:00 y 17:00-23:00); <strong>belén monumental «La sombra de Herodes»</strong> del 2 de diciembre al 10 de enero; <strong>Cabalgata de Reyes</strong> el 5 de enero.</div>
 
-<div class="article__callout">👑 <strong>Cabalgata de Reyes, martes 5 de enero a las 18:30.</strong> Del Parque de Gasset a la Plaza Mayor (llega hacia las 20:00), por Alarcos, plaza del Pilar, Ramón y Cajal, General Rey, Mata, Pozo Concejo, avenida del Torreón, Palma, San Francisco y Ruiz Morote. Desde ahí, los Reyes van a pie. Más ciudades, en la <a href="/blog/cabalgata-de-reyes-2027.html">guía de cabalgatas 2027</a>.</div>
 
 <div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> los actos con fecha anterior ya se han celebrado y aparecen solo como referencia para el calendario. Lo que sigue hasta Reyes: luces y mercados (mira las fechas de cada apartado) y la <strong>Cabalgata de Reyes del 5 de enero</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 27 nov</span></div><div><b>🎄</b><span>Árbol de 24 m</span></div><div><b>🛍️</b><span>Mercado ampliado</span></div><div><b>🕊️</b><span>3 belenes</span></div><div><b>🎠</b><span>Jugarama</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Ciudad Real 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><td><b>Cuándo</b></td><td><b>Martes 5 de enero, 18:30</b></td></tr><tr><td><b>Salida</b></td><td>Parque de Gasset</td></tr><tr><td><b>Final</b></td><td>Plaza Mayor, hacia las 20:00</td></tr><tr><td><b>Pasa por</b></td><td>Puerta de Alarcos, Alarcos, plaza del Pilar, Ramón y Cajal, General Rey, Mata, Pozo Concejo, avenida del Torreón, Palma, plaza de San Francisco, Ruiz Morote y Carlos Vázquez.</td></tr></tbody></table></div>
+<p>💡 En <strong>Ruiz Morote</strong> los Reyes se bajan y siguen a pie: es donde mejor se les ve.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en Ciudad Real</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

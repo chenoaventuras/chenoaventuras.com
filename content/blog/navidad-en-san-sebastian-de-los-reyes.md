@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en San Sebastián de los Reyes 2026: Mercado de Navidad, espectáculos, preúvas y Cabalgata de Reyes'
 seoTitle: 'Navidad en Sanse 2026: mercado, preúvas y Cabalgata de Reyes'
-seoDescription: 'Navidad en San Sebastián de los Reyes (Sanse): Cabalgata de Reyes el 5 de enero a las 17:30, preúvas el 31 y el resto del programa.'
+seoDescription: 'Cabalgata de Reyes de San Sebastián de los Reyes (Sanse): 5 de enero a las 17:30 desde Tempranales. Carrozas del 2 al 4 en el Recinto Ferial.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:
@@ -66,6 +66,11 @@ Te dejo lo más importante del programa oficial 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛍️</b><span>Mercado 11-22 dic</span></div><div><b>✨</b><span>Luminalia</span></div><div><b>🏃</b><span>Sanselvestre 27 dic</span></div><div><b>🍇</b><span>Preúvas 31 dic</span></div><div><b>🎭</b><span>Teatro Marsillach</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de San Sebastián de los Reyes 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><td><b>Cuándo</b></td><td><b>Martes 5 de enero, 17:30</b></td></tr><tr><td><b>Salida</b></td><td>Barrio de Tempranales (bulevar Sierra de Albarracín)</td></tr><tr><td><b>Final</b></td><td>Plaza de la Constitución, hacia las 20:30</td></tr></tbody></table></div>
+<p>💡 Del 2 al 4 de enero se pueden ver las carrozas quietas en una carpa del Recinto Ferial del Parque de la Marina.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué hacer en Sanse esta Navidad</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

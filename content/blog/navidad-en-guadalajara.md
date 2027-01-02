@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Guadalajara 2026: 1,5 millones de luces, 300 drones y Cabalgata con animales'
 seoTitle: 'Navidad en Guadalajara 2026: luces, drones y cabalgata'
-seoDescription: 'Navidad en Guadalajara: 300 drones el 2 y el 3 de enero, Paseo de la Navidad con pista de hielo, Belén Monumental y Cabalgata de Reyes el 5 de enero.'
+seoDescription: 'Cabalgata de Reyes de Guadalajara: 5 de enero a las 17:30, con recorrido. 300 drones el 2 y el 3, pista de hielo y Belén Monumental.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:
@@ -68,6 +68,11 @@ Te cuento fechas, qué ver y cómo es la Cabalgata 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 4 dic</span></div><div><b>💡</b><span>1,5 millones de LED</span></div><div><b>🚁</b><span>300 drones</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🕊️</b><span>Belén Monumental</span></div><div><b>👑</b><span>Cabalgata con animales</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Guadalajara 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><td><b>Cuándo</b></td><td><b>Martes 5 de enero, 17:30</b></td></tr><tr><td><b>Salida</b></td><td>Paseo de la Estación</td></tr><tr><td><b>Final</b></td><td>Plaza de Santo Domingo, con la adoración en el misterio viviente</td></tr><tr><td><b>Pasa por</b></td><td>Calle Madrid, plaza de España, Miguel Fluiters y calle Mayor.</td></tr></tbody></table></div>
+<p>💡 Este año vuelven los animales: ocas y bueyes, además de caballos y camellos.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en Guadalajara</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

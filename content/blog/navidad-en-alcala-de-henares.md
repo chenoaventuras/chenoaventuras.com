@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Alcalá de Henares 2026: mercado de la Plaza de Cervantes, pista de hielo, belenes y Cabalgata'
 seoTitle: 'Navidad en Alcalá de Henares 2026: mercado, belenes y Cabalgata'
-seoDescription: 'Navidad en Alcalá de Henares 2026: mercado navideño en la plaza de Cervantes (27 nov-6 ene), pista de hielo, Gran Belén Monumental de la Fábrica Gal, Casa de la Navidad y Cabalgata de Reyes el 5 de enero.'
+seoDescription: 'Cabalgata de Reyes de Alcalá de Henares: 5 de enero a las 17:30, con recorrido. Mercado de la plaza de Cervantes, pista de hielo y belén.'
 date: 2026-12-06T12:00:00.000Z
 evento: true
 eventoInfo:
@@ -64,6 +64,10 @@ Te dejo fechas, horarios y qué ver 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛍️</b><span>Mercado de Cervantes</span></div><div><b>⛸️</b><span>Pista de hielo</span></div><div><b>🕊️</b><span>Belén Monumental</span></div><div><b>🏠</b><span>Casa de la Navidad</span></div><div><b>🚂</b><span>Tren Navideño</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Alcalá de Henares 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><td><b>Cuándo</b></td><td><b>Martes 5 de enero, 17:30</b></td></tr><tr><td><b>Salida</b></td><td>Rotonda de la calle Luis de Medina con Vía Complutense</td></tr><tr><td><b>Final</b></td><td>Puerta de Madrid</td></tr><tr><td><b>Pasa por</b></td><td>Zona del Camino del Cementerio, avenida de la Manigua y calle Andrés Saborit.</td></tr></tbody></table></div>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en Alcalá de Henares</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

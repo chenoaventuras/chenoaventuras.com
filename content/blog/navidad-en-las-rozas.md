@@ -69,6 +69,11 @@ Te dejo lo más importante del programa oficial 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛸️</b><span>Pistas de hielo</span></div><div><b>🛍️</b><span>Mercado calle Real</span></div><div><b>🎡</b><span>Navilandia</span></div><div><b>💃</b><span>Vals 18 dic</span></div><div><b>🏃</b><span>San Silvestre 31 dic</span></div><div><b>👑</b><span>Cabalgata 5 ene</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Las Rozas 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><td><b>Cuándo</b></td><td><b>Martes 5 de enero, 18:00 (centro) y 17:00 (Las Matas)</b></td></tr><tr><td><b>Cómo es</b></td><td>Dos cabalgatas: una en Las Matas y otra en el centro</td></tr><tr><td><b>Final</b></td><td>Recepción Real en el Auditorio del Parque de París</td></tr></tbody></table></div>
+<p>💡 Puedes seguir la cabalgata con GPS en tiempo real, así no esperas de más en la calle.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué hacer en Las Rozas esta Navidad</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/navidad-en-las-rozas/portada.webp" alt="Ayuntamiento de Las Rozas de Madrid" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Plaza Mayor</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Luces y Vals</span></p><p>En la Plaza Mayor se encendieron las luces el 20 de noviembre; el Vals de la Navidad es en la cercana Plaza de España. (Foto de otra época del año).</p></div></li>

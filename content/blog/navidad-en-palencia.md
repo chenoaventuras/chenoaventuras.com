@@ -69,6 +69,10 @@ Te cuento las fechas, lo nuevo de 2026 y qué ver en la ciudad 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Encendido 3 dic</span></div><div><b>🧚</b><span>Bosque Mágico</span></div><div><b>🎪</b><span>Circo</span></div><div><b>🎅</b><span>Cabalgata de Papá Noel</span></div><div><b>👑</b><span>Cabalgata de Reyes</span></div><div><b>🕊️</b><span>Bautizo del Niño</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Palencia 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><td><b>Cuándo</b></td><td><b>Martes 5 de enero, 18:30</b></td></tr><tr><td><b>Salida</b></td><td>Calle Isaac Peral</td></tr><tr><td><b>Final</b></td><td>Plaza Mayor</td></tr></tbody></table></div>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Lo mejor de la Navidad en Palencia</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/palencia-que-ver/plaza.webp" alt="Plaza Mayor de Palencia" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Plaza Mayor</h3><p class="gcard__meta"><span class="gcard__price">Gratis</span><span class="gcard__age">Desde el 3 dic</span></p><p>El escenario del encendido, junto al Mercado Navideño. (Foto de otra época del año).</p></div></li>

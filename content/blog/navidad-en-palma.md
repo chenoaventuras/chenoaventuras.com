@@ -1,7 +1,7 @@
 ---
 title: 'Navidad en Palma 2026: luces, mercados, belenes y Cabalgata'
 seoTitle: 'Navidad en Palma 2026: mercados, Belén de Cort, Nochevieja y Reyes'
-seoDescription: 'Navidad en Palma: Nochevieja en Cort, Cabalgata de Reyes el 5 de enero a las 18:00 desde el Moll Vell, luces, mercados y el Belén de Cort.'
+seoDescription: 'Cabalgata de Reyes de Palma: 5 de enero a las 18:00 desde el Moll Vell, con recorrido. Mercados, luces hasta el 6 y Belén de Cort.'
 date: 2026-11-24T13:00:00.000Z
 evento: true
 lugar: 'Navidad en Palma'
@@ -64,6 +64,11 @@ Te cuento las fechas y horarios oficiales y qué no perderte 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Luces hasta el 6 de enero</span></div><div><b>🛍️</b><span>3 mercados navideños</span></div><div><b>🌟</b><span>Belén de Cort</span></div><div><b>🥂</b><span>Nochevieja en Cort</span></div><div><b>👑</b><span>Cabalgata el 5 de enero</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">5 de enero</span><h2>Cabalgata de Reyes de Palma 2027: hora y recorrido</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><tbody><tr><td><b>Cuándo</b></td><td><b>Martes 5 de enero, 18:00</b></td></tr><tr><td><b>Salida</b></td><td>Moll Vell</td></tr><tr><td><b>Final</b></td><td>Plaza de la Reina; saludo desde el balcón de Cort a las 21:00</td></tr><tr><td><b>Pasa por</b></td><td>Antoni Maura, paseo del Born, la Rambla, las avenidas, paseo de Mallorca, Jaume III y otra vez el Born.</td></tr></tbody></table></div>
+<p>💡 El 3 de enero a las 11:30 llegan los Pajes Reales a la plaza de Cort.</p>
+<p>¿Vas a otra ciudad? Tienes todas las horas en la <a href="/blog/cabalgata-de-reyes-2027.html">Cabalgata de Reyes 2027 por ciudades</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Navidad en Palma</h2></div>
 <div class="guide__tips guide__tips--2">
