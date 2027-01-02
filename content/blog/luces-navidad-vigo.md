@@ -45,7 +45,7 @@ faq:
     a: "Cerca de Porta do Sol es casi imposible en las horas punta. Lo más práctico es dejar el coche en Samil o en Vialia y moverte en los autobuses urbanos de Vitrasa, que refuerzan el servicio en Navidad."
   - q: "¿Cuántas luces tiene Vigo en Navidad?"
     a: "Unos 12 millones de luces LED repartidas por cerca de 500 calles, con más de 7.000 motivos ornamentales, según el Concello."
-updated: 2026-12-29
+updated: 2027-01-02
 relacionados:
   - navidad-en-pontevedra
   - navidad-en-ourense
@@ -86,6 +86,8 @@ Te cuento la fecha del encendido, los horarios, qué ver y cómo organizarte �
 <li><span>Laborables</span><b>17:00 a 22:30</b></li>
 <li><span>Fines de semana y festivos</span><b>desde las 11:00</b></li>
 </ul><p><strong>Cómo llegar a la noria:</strong> en tren es lo más fácil, porque Vialia es la propia estación de Vigo-Urzáiz. En autobús urbano, baja en la zona de Vialia o Urzáiz. En coche tienes el aparcamiento del centro comercial. Desde Porta do Sol son unos 10-15 minutos andando.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Vialia%20Vigo" target="_blank" rel="noopener">📍 Cómo llegar a la noria</a></div></div>
+
+<div class="article__callout">👑 <strong>Cabalgata de Reyes de Vigo:</strong> el martes 5 de enero a las <strong>18:00</strong>, de Praza América a la plaza del Bicentenario, con saludo de los Reyes en la Porta do Sol hacia las 20:00. Por la mañana, de 11:00 a 14:00, las carrozas se ven quietas en Coia. Son horas adelantadas por el alcalde y pueden cambiar. <a href="/blog/cabalgata-de-reyes-2027.html">Más cabalgatas</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">Con niños</span><h2>Pistas de hielo, trenes y más</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Pista de hielo y karting:</strong> en <strong>Samil</strong>, junto a la playa. Precios y fechas de 2026 por confirmar.</li><li><strong>Trenes navideños:</strong> tres trenes turísticos, dos por el centro y uno por la zona de Traviesas, además del <strong>Nadal Bus</strong>, un autobús de dos pisos que recorre las luces en unos 40 minutos.</li><li><strong>Atracciones en el centro y en Vialia:</strong> el tren de Papá Noel, tiovivos y castillos hinchables.</li><li><strong>Circo de Navidad:</strong> en Coia.</li><li><strong>Belén Monumental:</strong> exposición en la Casa das Artes.</li></ul>
