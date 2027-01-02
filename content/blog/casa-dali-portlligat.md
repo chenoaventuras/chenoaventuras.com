@@ -1,7 +1,7 @@
 ---
 title: 'Casa de Dalí en Portlligat: huevos gigantes en el tejado'
 seoTitle: 'Casa Museo Dalí en Portlligat: entradas, reserva y curiosidades'
-seoDescription: 'Casa de Dalí en Portlligat: entrada 15,50 € (18,50 € en verano), solo con reserva y hora. Con cuánto tiempo comprarla, horario por meses y qué se ve.'
+seoDescription: 'Casa de Dalí en Portlligat: entrada 16 € (18,50 € en verano), solo con reserva y hora. Con cuánto tiempo comprarla, horario por meses y qué se ve.'
 date: 2026-10-10T09:00:00.000Z
 lugar: 'Casa-Museo Salvador Dalí, Portlligat'
 lat: 42.2931
@@ -12,7 +12,7 @@ tags:
   - Spots
   - Cataluña
 wide: true
-updated: 2026-11-24
+updated: 2027-01-02
 faqTitulo: "Dudas sobre la Casa de Dalí"
 faq:
   - q: "¿Dónde murió Salvador Dalí?"
@@ -20,9 +20,9 @@ faq:
   - q: "¿Qué es el triángulo daliniano?"
     a: "El recorrido por Figueres (Teatro-Museo), Púbol (castillo de Gala) y Portlligat (la casa-taller)."
   - q: "¿Cuánto cuesta la entrada a la Casa de Dalí en Portlligat?"
-    a: "Según la Fundació Gala-Salvador Dalí, la general (casa y olivar) cuesta 15,50 € y la reducida 12 €; en julio y agosto, 18,50 € y 14 €. Solo el olivar, 8 € (reducida 6 €). Menores de 9 años, gratis."
+    a: "Según la Fundació Gala-Salvador Dalí, la general (casa y olivar) cuesta 16 € por internet y la reducida 12 €; en julio y agosto, 18,50 € y 14 €. Solo el olivar, 8 € (reducida 6 €). Menores de 9 años, gratis."
   - q: "¿Qué horario tiene la Casa de Dalí?"
-    a: "De noviembre a marzo, de martes a domingo de 10:30 a 18:00; de abril a octubre, todos los días (de 9:30 a 20:00 del 15 de junio al 13 de septiembre). Cierra el 1 de enero, el 25 de diciembre y unas semanas en invierno (en 2026, del 7 de enero al 11 de febrero)."
+    a: "En 2027 cierra del 7 de enero al 11 de febrero. Del 12 de febrero al 21 de marzo y desde noviembre abre de martes a domingo de 10:30 a 18:00. Del 22 de marzo al 31 de octubre abre todos los días, y del 14 de junio al 12 de septiembre alarga: de 9:30 a 20:00. También cierra el 1 de enero, el 7 de junio, el 4 de octubre y el 25 de diciembre."
   - q: "¿Hay que reservar para la Casa de Dalí en Portlligat?"
     a: "Sí, las visitas son en grupos reducidos con hora. Reserva online."
   - q: "¿Por qué hay huevos en el tejado?"
@@ -64,7 +64,9 @@ Unos **huevos gigantes** sobre el tejado, un **oso disecado** en la entrada y un
 
 Te cuento su historia, cómo conseguir entrada (se agotan) y qué ver 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la cala de <strong>Portlligat</strong>, a 15 minutos andando de Cadaqués (Girona). <strong>Reserva:</strong> Solo se visita en <strong>grupos pequeños con hora</strong>. Reserva online con días o semanas de antelación. <strong>Horario:</strong> Nov-mar: <strong>martes a domingo, 10:30-18:00</strong>. Abr-oct: todos los días (9:30-20:00 del 15 de junio al 13 de septiembre). Cierre de invierno (en 2026, 7 ene-11 feb).</div>
+<div class="article__callout">🔒 <strong>Ojo con las fechas:</strong> la casa <strong>cierra del 7 de enero al 11 de febrero de 2027</strong> y reabre el <strong>12 de febrero</strong>. Mientras tanto sigue abierto el <a href="/blog/teatro-museo-dali-figueres.html">Teatro-Museo Dalí de Figueres</a>, que el 6 de enero es gratis con reserva. Fechas de la <a href="https://www.salvador-dali.org/es/visita/casa-salvador-dali/" target="_blank" rel="noopener">web oficial</a>.</div>
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la cala de <strong>Portlligat</strong>, a 15 minutos andando de Cadaqués (Girona). <strong>Reserva:</strong> Solo se visita en <strong>grupos pequeños con hora</strong>. Reserva online con días o semanas de antelación. <strong>Horario:</strong> Nov-21 mar: <strong>martes a domingo, 10:30-18:00</strong>. 22 mar-oct: todos los días (9:30-20:00 del 14 de junio al 12 de septiembre). Cierre de invierno (en 2027, del 7 de enero al 11 de febrero).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥚</b><span>Huevos gigantes</span></div><div><b>🐻</b><span>Oso</span></div><div><b>🏠</b><span>Casa de pescadores</span></div><div><b>🌅</b><span>Ventana del amanecer</span></div><div><b>🎟️</b><span>Reserva</span></div></div>
@@ -73,8 +75,8 @@ Te cuento su historia, cómo conseguir entrada (se agotan) y qué ver 👇
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la cala de <strong>Portlligat</strong>, a 15 minutos andando de Cadaqués (Girona).</p></div>
 <div class="guide__tip"><h3>📅 Reserva</h3><p>Solo se visita en <strong>grupos pequeños con hora</strong>. Reserva online con días o semanas de antelación.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>15,50 €</strong> (18,50 € en julio y agosto); reducida 12 €. Solo el olivar, 8 €. Menores de 9 años, gratis.</p></div>
-<div class="guide__tip"><h3>🕙 Horario</h3><p>Nov-mar: <strong>martes a domingo, 10:30-18:00</strong>. Abr-oct: todos los días (9:30-20:00 del 15 de junio al 13 de septiembre). Cierre de invierno (en 2026, 7 ene-11 feb).</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>General <strong>16 €</strong> (18,50 € en julio y agosto); reducida 12 €. Solo el olivar, 8 €. Menores de 9 años, gratis.</p></div>
+<div class="guide__tip"><h3>🕙 Horario</h3><p>Nov-21 mar: <strong>martes a domingo, 10:30-18:00</strong>. 22 mar-oct: todos los días (9:30-20:00 del 14 de junio al 12 de septiembre). Cierre de invierno (en 2027, del 7 de enero al 11 de febrero).</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El refugio de Dalí y Gala</h2></div>
@@ -106,4 +108,4 @@ Te cuento su historia, cómo conseguir entrada (se agotan) y qué ver 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Precios y horarios consultados en noviembre de 2026 en la web oficial de la Fundació Gala-Salvador Dalí. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ACasa_Salvador_Dal%C3%AD_Portlligat.JPG" target="_blank" rel="noopener">CGE</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACasa_Salvador_Dal%C3%AD_de_Portlligat_%28Cadaqu%C3%A9s%29_-_1.jpg" target="_blank" rel="noopener">ferran pestaña</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3APortlligat_-_Dali_-_Zypresse_im_Boot.jpg" target="_blank" rel="noopener">Genet (Diskussion)</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APort_Lligat%2C_Cadaqu%C3%A9s_%28Gerona%29_-_panoramio_%282%29.jpg" target="_blank" rel="noopener">velomartinez</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Precios y horarios de 2027 consultados el 2 de enero en la web oficial de la Fundació Gala-Salvador Dalí. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ACasa_Salvador_Dal%C3%AD_Portlligat.JPG" target="_blank" rel="noopener">CGE</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACasa_Salvador_Dal%C3%AD_de_Portlligat_%28Cadaqu%C3%A9s%29_-_1.jpg" target="_blank" rel="noopener">ferran pestaña</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File%3APortlligat_-_Dali_-_Zypresse_im_Boot.jpg" target="_blank" rel="noopener">Genet (Diskussion)</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APort_Lligat%2C_Cadaqu%C3%A9s_%28Gerona%29_-_panoramio_%282%29.jpg" target="_blank" rel="noopener">velomartinez</a> (CC BY-SA 3.0).</p>

@@ -1,7 +1,7 @@
 ---
 title: 'Qué ver en Cadaqués: el pueblo blanco de Dalí junto al Cap de Creus'
 seoTitle: 'Qué ver en Cadaqués: casco antiguo, Portlligat y Cap de Creus'
-seoDescription: 'Qué ver en Cadaqués (Girona): casco antiguo, Casa de Dalí en Portlligat (15,50 €, con reserva), Cap de Creus, cómo llegar y excursiones.'
+seoDescription: 'Qué ver en Cadaqués (Girona): casco antiguo, Casa de Dalí en Portlligat (16 €, con reserva), Cap de Creus, cómo llegar y excursiones.'
 date: 2026-11-24T11:00:00.000Z
 lugar: 'Cadaqués'
 lat: 42.2886
@@ -28,7 +28,7 @@ faq:
   - q: "¿Qué ver en Cadaqués?"
     a: "El casco antiguo de calles empedradas y casas blancas, la iglesia de Santa Maria en lo alto, el paseo marítimo con sus playas de piedra, la Casa de Salvador Dalí en Portlligat (a unos 15-20 minutos andando) y el faro del Cap de Creus, el punto más oriental de la península."
   - q: "¿Cuánto cuesta la Casa de Dalí en Portlligat?"
-    a: "Según la Fundació Gala-Salvador Dalí, la entrada general (casa y olivar) cuesta 15,50 € y la reducida 12 €; en julio y agosto, 18,50 € y 14 €. Solo el olivar, 8 € (reducida 6 €). Los menores de 9 años entran gratis. Hay que reservar siempre."
+    a: "Según la Fundació Gala-Salvador Dalí, la entrada general (casa y olivar) cuesta 16 € y la reducida 12 €; en julio y agosto, 18,50 € y 14 €. Solo el olivar, 8 € (reducida 6 €). Los menores de 9 años entran gratis. Hay que reservar siempre."
   - q: "¿La Casa de Dalí abre en invierno?"
     a: "En noviembre y diciembre abre de martes a domingo, de 10:30 a 18:00 (cierra el 25 de diciembre y el 24 el último acceso es a las 13:30). En 2026 cerró del 7 de enero al 11 de febrero por el descanso de invierno: consulta las fechas de 2027 en la web oficial."
   - q: "¿Cómo llegar a Cadaqués?"
@@ -51,7 +51,7 @@ Te cuento qué ver, cómo llegar y cómo visitar la casa de Dalí 👇
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el extremo noreste de <strong>Girona</strong>, dentro del Parque Natural del Cap de Creus.</p></div>
 <div class="guide__tip"><h3>🚗 Cómo llegar</h3><p>Por la <strong>GI-614</strong> desde Roses, con curvas. Aparca a la entrada del pueblo: el centro es peatonal y estrecho.</p></div>
-<div class="guide__tip"><h3>🥚 Casa de Dalí</h3><p><strong>Reserva obligatoria</strong>. General 15,50 € (18,50 € en julio y agosto).</p></div>
+<div class="guide__tip"><h3>🥚 Casa de Dalí</h3><p><strong>Reserva obligatoria</strong>. General 16 € (18,50 € en julio y agosto).</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para el pueblo, Portlligat y el Cap de Creus.</p></div>
 </div>
 
@@ -68,7 +68,7 @@ Te cuento qué ver, cómo llegar y cómo visitar la casa de Dalí 👇
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Dalí</span><h2>Visitar la Casa de Dalí: precios y horario</h2></div>
-<div class="guide__howto"><ul class="guide__prices"><li><strong>General (casa y olivar):</strong> 15,50 €; en julio y agosto, 18,50 €</li><li><strong>Reducida:</strong> 12 €; en julio y agosto, 14 €</li><li><strong>Solo el olivar:</strong> 8 € (reducida 6 €)</li><li><strong>Gratis:</strong> menores de 9 años</li></ul><p><strong>Horario:</strong> de noviembre a marzo, de martes a domingo de 10:30 a 18:00; de abril a mediados de junio y de mediados de septiembre a octubre, todos los días de 10:30 a 18:00; en pleno verano (15 de junio-13 de septiembre), todos los días de 9:30 a 20:00. Cierra unas semanas en invierno (en 2026, del 7 de enero al 11 de febrero).</p><p>Si vienes desde Barcelona, el <a href="https://www.civitatis.com/es/barcelona/tour-dali-cadaques-figueras-portlligat/?aid=110968" target="_blank" rel="noopener sponsored">tour de Dalí por Cadaqués, Figueras y Portlligat</a> lo junta todo en un día.</p></div>
+<div class="guide__howto"><ul class="guide__prices"><li><strong>General (casa y olivar):</strong> 16 €; en julio y agosto, 18,50 €</li><li><strong>Reducida:</strong> 12 €; en julio y agosto, 14 €</li><li><strong>Solo el olivar:</strong> 8 € (reducida 6 €)</li><li><strong>Gratis:</strong> menores de 9 años</li></ul><p><strong>Horario:</strong> de noviembre a marzo, de martes a domingo de 10:30 a 18:00; de abril a mediados de junio y de mediados de septiembre a octubre, todos los días de 10:30 a 18:00; en pleno verano (15 de junio-13 de septiembre), todos los días de 9:30 a 20:00. Cierra unas semanas en invierno (en 2026, del 7 de enero al 11 de febrero).</p><p>Si vienes desde Barcelona, el <a href="https://www.civitatis.com/es/barcelona/tour-dali-cadaques-figueras-portlligat/?aid=110968" target="_blank" rel="noopener sponsored">tour de Dalí por Cadaqués, Figueras y Portlligat</a> lo junta todo en un día.</p></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva la Casa de Dalí</b> antes de ir: no se puede entrar sin hora.</li><li><b>Deja el coche</b> en el aparcamiento de la entrada y baja andando.</li><li><b>Calzado cómodo</b>: el suelo de pizarra resbala y todo son cuestas.</li><li><b>Ve al Cap de Creus</b> al atardecer.</li><li><b>Completa el triángulo daliniano</b> con el <a href="/blog/teatro-museo-dali-figueres.html">Teatro-Museo Dalí de Figueres</a>, y sigue por <a href="/blog/girona-que-ver.html">Girona</a> o <a href="/blog/besalu-que-ver.html">Besalú</a>.</li></ul></div>
 

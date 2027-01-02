@@ -3,7 +3,7 @@ title: 'Dinópolis Teruel: el parque de dinosaurios que encanta a niños y mayor
 seoTitle: 'Dinópolis Teruel: entradas, precio y qué ver con niños'
 seoDescription: 'Dinópolis (Teruel): entradas y precio aproximado, cuándo abre, cuánto tiempo dedicarle, el T-rex animatrónico y los fósiles de verdad.'
 date: 2026-11-20T10:00:00.000Z
-updated: 2026-12-11
+updated: 2027-01-02
 lugar: 'Dinópolis'
 provincia: 'Teruel'
 lat: 40.33
@@ -41,6 +41,8 @@ guiaTitulo: 'Guía Teruel en PDF'
 Teruel es una de las provincias de Europa con más **fósiles de dinosaurio**, y en la capital tienen un parque entero dedicado a ellos: **Dinópolis**. Hay un **museo paleontológico** con huesos reales encontrados en la provincia, réplicas a **tamaño real** por los jardines y un **tiranosaurio animatrónico** que impresiona a cualquiera. Es un plan de día completo, sobre todo con niños.
 
 Te cuento qué ver 👇
+
+<div class="article__callout">🔒 <strong>Antes de ir en enero:</strong> la temporada 2026 terminó el <strong>30 de diciembre</strong> y no he encontrado la fecha de reapertura de 2027. La web avisa de que los días que no salen en su calendario, el parque cierra. Mira el <a href="https://www.dinopolis.com/" target="_blank" rel="noopener">calendario oficial</a> antes de hacer planes.</div>
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En las afueras de <strong>Teruel</strong> capital, con aparcamiento propio. <strong>Precio:</strong> Desde <strong>34 € adultos</strong> y desde 27 € niños (4-11) y mayores de 60, según la web oficial. Menores de 3, gratis. <strong>Temporada:</strong> Abre por temporadas y <strong>no todos los días</strong> en invierno. Consulta el calendario.</div>
 
