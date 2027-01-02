@@ -26,9 +26,9 @@ actividades:
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuándo es gratis el Thyssen?"
-    a: "Los lunes de 12:00 a 16:00 y los sábados de 21:00 a 23:00. No hace falta entrada."
+    a: "Los lunes de 12:00 a 16:00, la colección. Los sábados de 21:00 a 23:00, solo las exposiciones temporales. No hace falta entrada."
   - q: "¿Cuánto cuesta?"
-    a: "14 € la general y 10 € la reducida. Los menores de 18 años entran gratis."
+    a: "15 € la general y 11 € la reducida (mayores de 65, pensionistas y estudiantes). Gratis para menores de 18, desempleados y personas con discapacidad desde el 33 %."
   - q: "¿Cuánto se tarda en verlo?"
     a: "Unas dos horas y media. Con la exposición temporal, casi una hora más."
   - q: "¿Hay que reservar?"
@@ -37,18 +37,20 @@ faq:
     a: "Si quieres un repaso de todo, el Thyssen. Si vienes por Velázquez y Goya, el Prado."
 guia: /assets/guias/guia-madrid-curioso-chenoaventuras.pdf
 guiaTitulo: 'Guía Madrid curioso en PDF'
+updated: 2027-01-02
 ---
 Si solo vas a entrar en un museo de **Madrid** y no eres muy de museos, que sea este. En el **Thyssen** pasas de un santo medieval con fondo de oro a Van Gogh, Dalí y Hopper en un paseo de dos horas y media.
 
 Y hay dos ratos a la semana en los que entras gratis, sin sacar entrada 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Museo Thyssen</strong> es <strong>gratis los lunes de 12:00 a 16:00</strong> y <strong>los sábados de 21:00 a 23:00</strong>, sin necesidad de entrada. El resto cuesta <strong>14 €</strong> (10 € la reducida). Abre de martes a viernes y domingos <strong>de 10:00 a 19:00</strong>, y los <strong>sábados hasta las 23:00</strong>. Los menores de 18 no pagan. Metro Banco de España.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Museo Thyssen</strong> es <strong>gratis los lunes de 12:00 a 16:00</strong>. Los <strong>sábados de 21:00 a 23:00</strong> también, pero <strong>solo las exposiciones temporales</strong>. El resto cuesta <strong>15 €</strong> (11 € la reducida). Abre de martes a viernes y domingos <strong>de 10:00 a 19:00</strong>, y los <strong>sábados hasta las 23:00</strong>. Los menores de 18 no pagan. Metro Banco de España.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌻</b><span>Van Gogh y Monet</span></div><div><b>🎨</b><span>Siete siglos</span></div><div><b>🕯️</b><span>Caravaggio</span></div><div><b>🌃</b><span>Sábados de noche</span></div><div><b>🆓</b><span>Lunes gratis</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Horario y entradas</span><h2>Cuándo es gratis</h2></div>
-<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Horario</th><th>Gratis</th></tr></thead><tbody><tr><td>Lunes</td><td>12:00-16:00</td><td>Todo el rato</td></tr><tr><td>Martes a viernes</td><td>10:00-19:00</td><td>—</td></tr><tr><td>Sábado</td><td>10:00-23:00</td><td>21:00-23:00</td></tr><tr><td>Domingo</td><td>10:00-19:00</td><td>—</td></tr></tbody></table></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Horario</th><th>Gratis</th></tr></thead><tbody><tr><td>Lunes</td><td>12:00-16:00</td><td>Todo el rato, la colección</td></tr><tr><td>Martes a viernes</td><td>10:00-19:00</td><td>—</td></tr><tr><td>Sábado</td><td>10:00-23:00</td><td>21:00-23:00, solo temporales</td></tr><tr><td>Domingo</td><td>10:00-19:00</td><td>—</td></tr></tbody></table></div>
+<p><strong>Ojo:</strong> si quieres ver los cuadros famosos sin pagar, tu día es el <strong>lunes</strong>. El sábado por la noche solo abren las plantas baja y -1.</p>
 <p>Es el horario de invierno, <strong>del 1 de septiembre al 30 de junio</strong>. Cierra el 1 de enero, el 1 de mayo y el 25 de diciembre. El 24 y el 31 de diciembre, solo hasta las 15:00.</p>
 <p>Puedes comprar la <a href="https://www.civitatis.com/es/madrid/entrada-museo-thyssen/?aid=110968" target="_blank" rel="sponsored noopener">entrada al Thyssen</a> o el <a href="https://www.civitatis.com/es/madrid/abono-paseo-arte/?aid=110968" target="_blank" rel="sponsored noopener">abono Paseo del Arte</a>, que junta Prado, Reina Sofía y Thyssen con un <strong>20 % menos</strong> y vale un año.</p>
 <figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/museo-thyssen-madrid/fachada.webp" alt="Fachada del palacio de Villahermosa, sede del Museo Thyssen" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">El palacio de Villahermosa, sede del museo.</figcaption></figure>
@@ -92,4 +94,4 @@ Para seguir: [qué ver en Madrid](/blog/madrid-que-ver.html), [miradores de Madr
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Datos consultados el 29 de diciembre de 2026: Museo Nacional Thyssen-Bornemisza (horarios, gratuidad y tarifas) y Madrid Authority. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Madrid,_museo_thyssen_bornemisza,_prima_sala_di_pittura_01.jpg" target="_blank" rel="noopener">Francesco Bini</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Museo_Thyssen_(25579981860).jpg" target="_blank" rel="noopener">Emilio</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Museo_Thyssen_(25251888913).jpg" target="_blank" rel="noopener">Emilio</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Madrid_-_Museo_Thyssen_Bornemisza_en_2018_(03).jpg" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>
+<p class="guide__note">Datos consultados el 2 de enero de 2027: Museo Nacional Thyssen-Bornemisza (horarios, gratuidad y tarifas) y Madrid Authority. Pueden cambiar: confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Madrid,_museo_thyssen_bornemisza,_prima_sala_di_pittura_01.jpg" target="_blank" rel="noopener">Francesco Bini</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Museo_Thyssen_(25579981860).jpg" target="_blank" rel="noopener">Emilio</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Museo_Thyssen_(25251888913).jpg" target="_blank" rel="noopener">Emilio</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Madrid_-_Museo_Thyssen_Bornemisza_en_2018_(03).jpg" target="_blank" rel="noopener">Zarateman</a> (CC0).</p>

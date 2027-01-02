@@ -18,7 +18,7 @@ faq:
   - q: "¿Cuándo se entregó Granada a los Reyes Católicos?"
     a: "El 2 de enero de 1492."
   - q: "¿Cuánto cuesta la entrada a la Alhambra?"
-    a: "La entrada general (Palacios Nazaríes, Alcazaba y Generalife) cuesta 21 € en taquilla y unos 22,27 € online. Los menores de 12 años entran gratis, pero necesitan su entrada."
+    a: "La entrada general (Palacios Nazaríes, Alcazaba y Generalife) cuesta 21 € en taquilla y 22,08 € online. Los menores de 12 años entran gratis, pero necesitan su entrada."
   - q: "¿Con cuánta antelación hay que comprar las entradas de la Alhambra?"
     a: "Cuanto antes mejor: en primavera, puentes y verano se agotan con semanas de antelación. Cómpralas en la web oficial del Patronato y desconfía de reventas."
   - q: "¿Se puede ver la Alhambra sin entrada?"
@@ -50,6 +50,7 @@ actividades:
     u: "https://www.civitatis.com/es/granada/free-tour-lorca/"
 guia: /assets/guias/guia-granada-chenoaventuras.pdf
 guiaTitulo: 'Guía Granada en PDF'
+updated: 2027-01-02
 ---
 Hay ciudades bonitas y luego está **Granada**: un palacio nazarí colgado sobre la colina, un barrio árabe de calles blancas enfrente, gente viviendo en cuevas en el Sacromonte, Sierra Nevada nevada de fondo y, encima, **tapa gratis con cada caña**. Es de esos sitios a los que vas una vez y ya estás pensando en volver.
 
@@ -57,7 +58,7 @@ En este post te cuento todo lo que necesitas: cómo conseguir entradas para la A
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Las luces se encendieron el 2 de diciembre en Puerta Real. Horarios, el abeto de Plaza Nueva y los belenes en mi post de <a href="/blog/navidad-en-granada.html">Navidad en Granada 2026</a>.</div>
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Al pie de <strong>Sierra Nevada</strong>, en Andalucía oriental. A unos <strong>420 km de Madrid</strong> y a hora y media de la costa. <strong>Tiempo:</strong> <strong>Dos días</strong> para verla bien: uno entero para la Alhambra y otro para el Albaicín, el Sacromonte y el centro. <strong>Entradas:</strong> La Alhambra general cuesta <strong>21 € en taquilla</strong> (unos 22,27 € online). Cómprala con <strong>semanas de antelación</strong>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Al pie de <strong>Sierra Nevada</strong>, en Andalucía oriental. A unos <strong>420 km de Madrid</strong> y a hora y media de la costa. <strong>Tiempo:</strong> <strong>Dos días</strong> para verla bien: uno entero para la Alhambra y otro para el Albaicín, el Sacromonte y el centro. <strong>Entradas:</strong> La Alhambra general cuesta <strong>21 € en taquilla</strong> (22,08 € online). Cómprala con <strong>semanas de antelación</strong>.</div>
 
 <p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-granada.html">qué reservar en Granada</a> antes de ir.</p>
 
@@ -68,7 +69,7 @@ En este post te cuento todo lo que necesitas: cómo conseguir entradas para la A
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Al pie de <strong>Sierra Nevada</strong>, en Andalucía oriental. A unos <strong>420 km de Madrid</strong> y a hora y media de la costa.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Dos días</strong> para verla bien: uno entero para la Alhambra y otro para el Albaicín, el Sacromonte y el centro.</p></div>
-<div class="guide__tip"><h3>🎟️ Entradas</h3><p>La Alhambra general cuesta <strong>21 € en taquilla</strong> (unos 22,27 € online). Cómprala con <strong>semanas de antelación</strong>.</p></div>
+<div class="guide__tip"><h3>🎟️ Entradas</h3><p>La Alhambra general cuesta <strong>21 € en taquilla</strong> (22,08 € online). Cómprala con <strong>semanas de antelación</strong>.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La joya</span><h2>La Alhambra: lo que tienes que saber antes de ir</h2></div>
@@ -80,7 +81,7 @@ En este post te cuento todo lo que necesitas: cómo conseguir entradas para la A
 <li><strong>Generalife</strong>: la finca de recreo de los sultanes, con jardines, acequias y el famoso Patio de la Acequia.</li>
 <li><strong>Palacio de Carlos V</strong>: un palacio renacentista de planta cuadrada con un patio circular en medio. Se puede ver <strong>sin entrada</strong>, y dentro están el Museo de la Alhambra y el Museo de Bellas Artes.</li>
 </ul>
-<div class="guide__legend"><h3>🎫 Cómo conseguir entradas (y no quedarte fuera)</h3><p>Se venden en la <strong>web oficial del Patronato de la Alhambra</strong> y salen con meses de antelación. En primavera, puentes y verano vuelan, así que en cuanto tengas fechas, cómpralas. Son <strong>nominativas</strong>: te pedirán el DNI o pasaporte en la entrada.</p><p>La <strong>entrada general</strong> (21 € en taquilla, unos 22,27 € online) incluye Palacios Nazaríes, Alcazaba y Generalife. Si no quedan, hay otras opciones: <strong>Jardines, Generalife y Alcazaba</strong> (12 €, sin Palacios Nazaríes), la <strong>visita nocturna a los Palacios Nazaríes</strong> (12 €) o una <strong>visita guiada</strong>, que suele tener cupo propio. Los menores de 12 años entran gratis, pero también necesitan su entrada.</p></div>
+<div class="guide__legend"><h3>🎫 Cómo conseguir entradas (y no quedarte fuera)</h3><p>Se venden en la <strong>web oficial del Patronato de la Alhambra</strong> y salen con meses de antelación. En primavera, puentes y verano vuelan, así que en cuanto tengas fechas, cómpralas. Son <strong>nominativas</strong>: te pedirán el DNI o pasaporte en la entrada.</p><p>La <strong>entrada general</strong> (21 € en taquilla, 22,08 € online) incluye Palacios Nazaríes, Alcazaba y Generalife. Si no quedan, hay otras opciones: <strong>Jardines, Generalife y Alcazaba</strong> (12 €, sin Palacios Nazaríes), la <strong>visita nocturna a los Palacios Nazaríes</strong> (12 €) o una <strong>visita guiada</strong>, que suele tener cupo propio. Los menores de 12 años entran gratis, pero también necesitan su entrada.</p></div>
 <div class="guide__howto"><h3>⚠️ El detalle que más gente pasa por alto</h3><p>En la entrada a los Palacios Nazaríes hay una <strong>hora fija</strong> y si llegas tarde <strong>no te dejan entrar</strong>. La entrada al recinto está lejos de los palacios (unos 15-20 minutos andando), así que planifica la visita alrededor de esa hora: por ejemplo, Generalife antes y Alcazaba después.</p><p>El horario de día suele ser de <strong>8:30 a 20:00</strong> del 1 de abril al 14 de octubre y de <strong>8:30 a 18:00</strong> el resto del año. Calcula unas <strong>3-4 horas</strong> para verlo todo sin prisas.</p></div>
 <p><img src="/assets/img/blog/granada-que-ver/leones.webp" alt="Patio de los Leones de la Alhambra de Granada con su fuente" loading="lazy" decoding="async" /></p>
 <div class="guide__legend"><h3>🩸 La leyenda de la Sala de los Abencerrajes</h3><p>Junto al Patio de los Leones está la sala con el techo de mocárabes más espectacular de la Alhambra. Cuenta la leyenda que aquí el sultán mandó degollar a los caballeros de la familia de los Abencerrajes, y que las manchas rojizas de la fuente son su sangre. En realidad es óxido, pero cuando estás allí dentro, la historia impone.</p></div>

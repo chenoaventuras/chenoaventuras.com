@@ -1,7 +1,7 @@
 ---
 title: 'Alhambra de Granada: cómo conseguir entradas, qué incluye cada ticket y qué ver'
 seoTitle: 'Alhambra de Granada: entradas, precio, horario y qué ver'
-seoDescription: 'Alhambra de Granada: entrada 22,27 €, horario de invierno y verano, visita nocturna, qué es gratis y cómo conseguir entradas.'
+seoDescription: 'Alhambra de Granada: entrada 22,08 €, horario de invierno y verano, visita nocturna, qué es gratis y cómo conseguir entradas.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Alhambra de Granada'
 lat: 37.1761
@@ -29,13 +29,13 @@ faq:
   - q: "¿Quién fundó la Alhambra?"
     a: "Muhammad I, fundador de la dinastía nazarí, que la convirtió en ciudad palatina hacia 1238 sobre una fortaleza anterior."
   - q: "¿Cuánto cuesta la entrada a la Alhambra?"
-    a: "Según la tabla oficial del Patronato, la visita diurna general cuesta 22,27 €; si compras por internet se suma una comisión de servicio. Solo jardines del Generalife: 12,73 €. Visita nocturna a los Palacios Nazaríes: 12,73 €. Los menores de 12 años entran gratis, pero su entrada se saca a la vez que las demás."
+    a: "La visita general cuesta 22,08 € en la web oficial, gastos incluidos, y 21 € en taquilla. Jardines, Generalife y Alcazaba, sin los Palacios: 12,62 €. Visita nocturna a los Palacios Nazaríes: 12,62 €. Los menores de 12 años entran gratis, pero su entrada se saca a la vez que las demás."
   - q: "¿Qué incluye la entrada general?"
     a: "Los Palacios Nazaríes, el Generalife y la Alcazaba, en visita diurna."
   - q: "¿Qué horario tiene la Alhambra?"
     a: "Del 15 de octubre al 31 de marzo, de 8:30 a 18:00 todos los días; del 1 de abril al 14 de octubre, de 8:30 a 20:00. Cierra el 25 de diciembre y el 1 de enero."
   - q: "¿Hay visita nocturna a la Alhambra?"
-    a: "Sí, a los Palacios Nazaríes. En invierno (15 de octubre-31 de marzo), viernes y sábados de 20:00 a 21:30; en verano (1 de abril-14 de octubre), de martes a sábado de 22:00 a 23:30. Cuesta 12,73 €."
+    a: "Sí, a los Palacios Nazaríes. En invierno (15 de octubre-31 de marzo), viernes y sábados de 20:00 a 21:30; en verano (1 de abril-14 de octubre), de martes a sábado de 22:00 a 23:30. Cuesta 12,62 € en la web oficial."
   - q: "¿Qué se puede ver gratis en la Alhambra?"
     a: "La Silla del Moro y las Torres Bermejas son de visita gratuita los fines de semana, y los monumentos andalusíes del Albaicín (Corral del Carbón, Bañuelo, Casa Horno de Oro y Dar al-Horra) son gratis los domingos. El Mirador de San Nicolás, con la vista clásica de la Alhambra, siempre es gratis."
   - q: "¿Hasta cuándo se pueden comprar entradas?"
@@ -48,18 +48,18 @@ faq:
     a: "Entre 3 y 4 horas para verlo con calma; dos horas es el mínimo."
 guia: /assets/guias/guia-granada-chenoaventuras.pdf
 guiaTitulo: 'Guía Granada en PDF'
-updated: 2026-12-15
+updated: 2027-01-02
 ---
 Palacios de yeserías y mármol, jardines con acequias, una fortaleza con vistas a toda Granada y la **Sierra Nevada** al fondo. La **Alhambra** es el monumento más visitado de España y también uno de los que **más cuesta conseguir entrada**: aquí te cuento cómo hacerlo bien, qué incluye cada ticket y cómo recorrerla.
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada general de la <strong>Alhambra</strong> (Palacios Nazaríes, Generalife y Alcazaba) cuesta 22,27 € según la tabla oficial del Patronato (online se suma una comisión); menores de 12 años, gratis, pero su entrada se saca a la vez. Los Palacios tienen aforo limitado y franja horaria de 30 minutos: <strong>reserva con antelación</strong> y compra solo en la web oficial o en vendedores autorizados.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la entrada general de la <strong>Alhambra</strong> (Palacios Nazaríes, Generalife y Alcazaba) cuesta <strong>22,08 €</strong> en la web oficial, gastos incluidos (21 € en taquilla); menores de 12 años, gratis, pero su entrada se saca a la vez. Los Palacios tienen aforo limitado y franja horaria de 30 minutos: <strong>reserva con antelación</strong> y compra solo en la web oficial o en vendedores autorizados.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎟️</b><span>Entradas</span></div><div><b>🕌</b><span>Palacios Nazaríes</span></div><div><b>🦁</b><span>Patio de los Leones</span></div><div><b>🌿</b><span>Generalife</span></div><div><b>🏰</b><span>Alcazaba</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Alhambra: cómo conseguir entradas</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>🎟️ Entrada general</h3><p>La <strong>Alhambra General</strong> (diurna) incluye los <strong>Palacios Nazaríes, el Generalife y la Alcazaba</strong>. Según el Patronato, cuesta <strong>22,27 €</strong> según la tabla oficial (por internet se suma una comisión de servicio); los menores de 12 años entran gratis, pero hay que sacar su entrada a la vez.</p></div>
+<div class="guide__tip"><h3>🎟️ Entrada general</h3><p>La <strong>Alhambra General</strong> (diurna) incluye los <strong>Palacios Nazaríes, el Generalife y la Alcazaba</strong>. Cuesta <strong>22,08 €</strong> en la web oficial, gastos incluidos; los menores de 12 años entran gratis, pero hay que sacar su entrada a la vez.</p></div>
 <div class="guide__tip"><h3>📅 Reserva con antelación</h3><p>Los Palacios Nazaríes tienen aforo limitado: el Patronato habla de unas <strong>300 personas cada media hora</strong>. En temporada alta las entradas se agotan con mucha antelación, así que reserva online cuanto antes. Compra solo en la <strong>web oficial</strong> o en vendedores autorizados.</p></div>
 <div class="guide__tip"><h3>⏰ La hora de los Palacios</h3><p>Los Palacios Nazaríes tienen <strong>franja horaria</strong> de 30 minutos impresa en la entrada: si llegas tarde, pierdes tu plaza. El resto del recinto se puede visitar hasta el cierre.</p></div>
 </div>
@@ -68,10 +68,10 @@ Palacios de yeserías y mármol, jardines con acequias, una fortaleza con vistas
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>❄️ Invierno</h3><p>Del <strong>15 de octubre al 31 de marzo</strong>, todos los días de <strong>8:30 a 18:00</strong>.</p></div>
 <div class="guide__tip"><h3>☀️ Verano</h3><p>Del <strong>1 de abril al 14 de octubre</strong>, todos los días de <strong>8:30 a 20:00</strong>.</p></div>
-<div class="guide__tip"><h3>🌙 Nocturna</h3><p>Palacios Nazaríes, <strong>12,73 €</strong>. En invierno, viernes y sábados de <strong>20:00 a 21:30</strong>; en verano, de martes a sábado de <strong>22:00 a 23:30</strong>.</p></div>
+<div class="guide__tip"><h3>🌙 Nocturna</h3><p>Palacios Nazaríes, <strong>12,62 €</strong>. En invierno, viernes y sábados de <strong>20:00 a 21:30</strong>; en verano, de martes a sábado de <strong>22:00 a 23:30</strong>.</p></div>
 <div class="guide__tip"><h3>🚫 Cierra</h3><p>El <strong>25 de diciembre y el 1 de enero</strong>.</p></div>
 </div>
-<div class="guide__howto"><ul class="guide__prices"><li><span>Visita diurna general</span><b>22,27 €</b></li><li><span>Jardines y palacio del Generalife</span><b>12,73 €</b></li><li><span>Nocturna Palacios Nazaríes</span><b>12,73 €</b></li><li><span>Nocturna jardines Generalife</span><b>8,48 €</b></li><li><span>Menores de 12</span><b>Gratis</b></li></ul>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Visita diurna general</span><b>22,08 €</b></li><li><span>Jardines, Generalife y Alcazaba</span><b>12,62 €</b></li><li><span>Nocturna Palacios Nazaríes</span><b>12,62 €</b></li><li><span>Nocturna jardines y Generalife</span><b>8,41 €</b></li><li><span>Dobla de Oro (Alhambra + monumentos del Albaicín)</span><b>30,22 €</b></li><li><span>Menores de 12</span><b>Gratis</b></li></ul>
 <p>Hay entrada reducida para <strong>mayores de 65 de la UE, Carnet Joven y discapacidad del 33 % o más</strong>, enseñando el justificante en taquilla. Se compra hasta las <strong>23:59 del día anterior</strong>. Gratis: la <strong>Silla del Moro</strong> y las <strong>Torres Bermejas</strong> (fines de semana) y los monumentos andalusíes del Albaicín los <strong>domingos</strong>.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Una ciudad palatina dentro de una colina</h2></div>
@@ -107,4 +107,4 @@ Palacios de yeserías y mármol, jardines con acequias, una fortaleza con vistas
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en noviembre de 2026 en la web oficial del Patronato de la Alhambra y Generalife (horarios y tarifas). Los precios, los horarios y la disponibilidad de entradas cambian: confírmalos siempre en la web oficial de la Alhambra. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Granada_-_Alhambra_-_Palacios_nazar%C3%ADes_-_Patio_de_los_Leones_-_1.jpg" target="_blank" rel="noopener">Benjamin Smith</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Fountain_patio_de_los_Leones_Alhambra_Granada_Spain.jpg" target="_blank" rel="noopener">Jebulon</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Fountain_Generalife_gardens,_Granada,_Spain.jpg" target="_blank" rel="noopener">Jebulon</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Alcazaba_remparts_Alhambra_Grenade.jpg" target="_blank" rel="noopener">Jebulon</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Granada_-_El_Albaic%C3%ADn_desde_el_Partal_de_la_Alhambra_2.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Granada_-_Alhambra_-_Palacio_de_Carlos_V.jpg" target="_blank" rel="noopener">Benjamin Smith</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Precios por internet, consultados el 2 de enero de 2027 en la <a href="https://tickets.alhambra-patronato.es/" target="_blank" rel="noopener">web oficial de venta de la Alhambra</a>. Los precios, los horarios y la disponibilidad de entradas cambian: confírmalos siempre en la web oficial de la Alhambra. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Granada_-_Alhambra_-_Palacios_nazar%C3%ADes_-_Patio_de_los_Leones_-_1.jpg" target="_blank" rel="noopener">Benjamin Smith</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Fountain_patio_de_los_Leones_Alhambra_Granada_Spain.jpg" target="_blank" rel="noopener">Jebulon</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Fountain_Generalife_gardens,_Granada,_Spain.jpg" target="_blank" rel="noopener">Jebulon</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Alcazaba_remparts_Alhambra_Grenade.jpg" target="_blank" rel="noopener">Jebulon</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Granada_-_El_Albaic%C3%ADn_desde_el_Partal_de_la_Alhambra_2.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:Granada_-_Alhambra_-_Palacio_de_Carlos_V.jpg" target="_blank" rel="noopener">Benjamin Smith</a> (CC BY-SA 4.0).</p>

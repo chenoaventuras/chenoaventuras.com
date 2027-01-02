@@ -19,7 +19,7 @@ faq:
   - q: "¿Qué hay que reservar antes de ir a Granada?"
     a: "La entrada de la Alhambra, sobre todo en temporada alta y puentes."
   - q: "¿Cuánto cuesta la Alhambra?"
-    a: "La visita diurna general cuesta 22,27 € según la tabla oficial del Patronato; online se suma una comisión."
+    a: "La visita general cuesta 22,08 € en la web oficial, gastos incluidos."
   - q: "¿Hasta cuándo se puede comprar la entrada de la Alhambra?"
     a: "Según el Patronato, hasta las 23:59 del día anterior a la visita."
   - q: "¿Cuánta antelación necesito para la Alhambra?"
@@ -27,7 +27,7 @@ faq:
 guia: /assets/guias/guia-granada-chenoaventuras.pdf
 guiaTitulo: 'Guía Granada en PDF'
 ---
-<div class="article__callout"><strong>Respuesta rápida:</strong> en Granada lo que hay que comprar antes de ir es la entrada de la <strong>Alhambra</strong>: la general cuesta <strong>22,27 €</strong> según la tabla oficial del Patronato y se puede comprar hasta las 23:59 del día anterior, aunque en temporada alta conviene hacerlo con tiempo. Para el resto, tienes free tours y excursiones fáciles de reservar.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> en Granada lo que hay que comprar antes de ir es la entrada de la <strong>Alhambra</strong>: la general cuesta <strong>22,08 €</strong> en la web oficial, gastos incluidos, y se puede comprar hasta las 23:59 del día anterior, aunque en temporada alta conviene hacerlo con tiempo. Para el resto, tienes free tours y excursiones fáciles de reservar.</div>
 
 Granada tiene una regla de oro: la Alhambra se reserva con mucha antelación. Se agotan las entradas, sobre todo en temporada alta, y no hay forma fiable de improvisar. El resto de la ciudad (Albaicín, Sacromonte, catedral) se ve mejor sin prisas.
 
@@ -37,7 +37,7 @@ Granada gira alrededor de la Alhambra, pero tiene más planes buenos. Esto es lo
 
 <div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Granada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
-<li><strong>Alhambra:</strong> la entrada general (Palacios Nazaríes, Generalife y Alcazaba) cuesta 22,27 € según la tabla oficial del Patronato; online se suma una comisión. Los menores de 12 años entran gratis, pero su entrada se saca a la vez</li>
+<li><strong>Alhambra:</strong> la entrada general (Palacios Nazaríes, Generalife y Alcazaba) cuesta 22,08 € en la web oficial, gastos incluidos. Los menores de 12 años entran gratis, pero su entrada se saca a la vez</li>
 <li><strong>Palacios Nazaríes:</strong> tienen aforo limitado y franja horaria de 30 minutos, así que reserva con antelación y compra solo en la web oficial o en vendedores autorizados</li>
 <li><strong>Sierra Nevada:</strong> a 45 minutos de Granada, con pistas hasta unos 3.300 m; el forfait de un día cuesta entre 50 y 70 € según la fecha y el esquí depende de la nieve. Cierre previsto: 18 de abril de 2027</li>
 </ul>

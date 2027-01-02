@@ -14,7 +14,7 @@ tags:
 wide: true
 faq:
   - q: "¿Cuánto cuesta entrar en El Capricho de Gaudí?"
-    a: "La visita libre cuesta 7 € y la visita guiada 10 €. También hay entradas flexibles, sin hora fija, de 10 € (libre) y 15 € (guiada)."
+    a: "La visita libre con audio cuesta 8 € y la guiada, 10 €. Sin hora fija, 12 € la libre y 15 € la guiada."
   - q: "¿Qué horario tiene El Capricho de Gaudí?"
     a: "Abre todos los días desde las 10:00 y cierra a las 17:30 en invierno, a las 20:00 en primavera y otoño y a las 21:00 en julio y agosto. Cierra el 24, 25 y 31 de diciembre y el 1 y 6 de enero."
   - q: "¿Cuánto dura la visita a El Capricho?"
@@ -52,13 +52,13 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cantabria-occidental-chenoaventuras.pdf
 guiaTitulo: 'Guía Comillas, San Vicente y El Soplao en PDF'
-updated: 2026-12-15
+updated: 2027-01-02
 ---
 Un pueblo marinero de Cantabria con una **casa de Gaudí** cubierta de girasoles, un palacio neogótico, un ángel gigante vigilando un cementerio en ruinas y una universidad que parece un castillo. **Comillas** es el pueblo modernista por excelencia del norte, y además tiene playa.
 
 Te cuento qué ver, cuánto cuesta El Capricho y algunas curiosidades 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Tiempo:</strong> La visita a El Capricho dura unos <strong>45 minutos</strong>. El pueblo se ve bien en <strong>medio día</strong>. <strong>Dónde ver el atardecer:</strong> Desde lo alto del <strong>cementerio</strong>, con el ángel a contraluz; en el <strong>paseo de la playa y el puerto</strong>, con el sol cayendo al mar; o en el <strong>mirador de Trasvía</strong>, con el pueblo a tus pies.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>El Capricho:</strong> <strong>8 €</strong> por libre y <strong>10 €</strong> con guía; abre a las 10:00 casi todo el año. <strong>Tiempo:</strong> La visita a El Capricho dura unos <strong>45 minutos</strong>. El pueblo se ve bien en <strong>medio día</strong>. <strong>Dónde ver el atardecer:</strong> Desde lo alto del <strong>cementerio</strong>, con el ángel a contraluz; en el <strong>paseo de la playa y el puerto</strong>, con el sol cayendo al mar; o en el <strong>mirador de Trasvía</strong>, con el pueblo a tus pies.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Comillas + Capricho de Gaudí. <a class="btn" href="https://www.civitatis.com/es/comillas/visita-guiada-comillas-capricho-gaudi/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
 
@@ -68,7 +68,7 @@ Te cuento qué ver, cuánto cuesta El Capricho y algunas curiosidades 👇
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>El Capricho de Gaudí: precio y horario</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Entradas</h3><p>Se compran online o en taquilla. El aforo es limitado: reserva si vas en verano o en puente.</p>
-<ul class="guide__prices"><li><span>Visita libre</span><b>7 €</b></li><li><span>Visita guiada</span><b>10 €</b></li><li><span>Entrada flexible (libre)</span><b>10 €</b></li><li><span>Entrada flexible (guiada)</span><b>15 €</b></li></ul>
+<ul class="guide__prices"><li><span>Visita libre, con audio</span><b>8 €</b></li><li><span>Visita guiada</span><b>10 €</b></li><li><span>Entrada flexible (libre)</span><b>12 €</b></li><li><span>Entrada flexible (guiada)</span><b>15 €</b></li></ul>
 </div>
 <div class="guide__tip"><h3>🕒 Horario</h3><p>Abre todos los días desde las <strong>10:00</strong>: hasta las <strong>17:30</strong> de noviembre a febrero, hasta las <strong>20:00</strong> en primavera y otoño y hasta las <strong>21:00</strong> en julio y agosto. Cierra el 24, 25 y 31 de diciembre y el 1 y 6 de enero.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>La visita a El Capricho dura unos <strong>45 minutos</strong>. El pueblo se ve bien en <strong>medio día</strong>.</p></div>
@@ -114,4 +114,4 @@ Te cuento qué ver, cuánto cuesta El Capricho y algunas curiosidades 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Precios y horarios de El Capricho consultados en octubre de 2026 en su web oficial, y fechas de fiestas en la web del Ayuntamiento; pueden cambiar, así que confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ACapricho_Gaud%C3%AD_Comillas_exterior.jpg" target="_blank" rel="noopener">Respinya</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACapricho_de_Gaud%C3%AD_%28Comillas-Cantabria%29_-_Fachada_del_Balc%C3%B3n.jpg" target="_blank" rel="noopener">JnCrlsMG</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AVista_exterior_de_El_Capricho_de_Gaud%C3%AD_%28Cantabria%29.jpg" target="_blank" rel="noopener">Emilio Gómez Fernández</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APalacio_de_Sobrellano_2021.jpg" target="_blank" rel="noopener">Fernando</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACementerio_Comillas.JPG" target="_blank" rel="noopener">Robles Aurora</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3ASeminario_Pontificio._Comillas.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Capricho_de_Gaud%C3%AD_(Comillas-Cantabria)_-_Invernadero.jpg" target="_blank" rel="noopener">JnCrlsMG</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Precios de El Capricho consultados el 2 de enero de 2027 en su <a href="https://www.elcaprichodegaudi.com/horarios-tarifas" target="_blank" rel="noopener">web oficial</a>, y fechas de fiestas en la web del Ayuntamiento; pueden cambiar, así que confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ACapricho_Gaud%C3%AD_Comillas_exterior.jpg" target="_blank" rel="noopener">Respinya</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACapricho_de_Gaud%C3%AD_%28Comillas-Cantabria%29_-_Fachada_del_Balc%C3%B3n.jpg" target="_blank" rel="noopener">JnCrlsMG</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AVista_exterior_de_El_Capricho_de_Gaud%C3%AD_%28Cantabria%29.jpg" target="_blank" rel="noopener">Emilio Gómez Fernández</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3APalacio_de_Sobrellano_2021.jpg" target="_blank" rel="noopener">Fernando</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACementerio_Comillas.JPG" target="_blank" rel="noopener">Robles Aurora</a> (CC BY-SA 3.0 es) · <a href="https://commons.wikimedia.org/wiki/File%3ASeminario_Pontificio._Comillas.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Capricho_de_Gaud%C3%AD_(Comillas-Cantabria)_-_Invernadero.jpg" target="_blank" rel="noopener">JnCrlsMG</a> (CC BY-SA 4.0).</p>
