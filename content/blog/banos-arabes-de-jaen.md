@@ -42,6 +42,8 @@ Y no cuesta nada entrar 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> los Baños Árabes de Jaén son <strong>gratis</strong>. Abren de <strong>martes a sábado de 9:00 a 21:00</strong> y los <strong>domingos de 9:00 a 15:00</strong>. Los <strong>lunes cierran</strong>, salvo algunos festivos. Se entra hasta una hora antes del cierre y con <strong>45 minutos</strong> ves los baños; con los dos museos del palacio, dos horas.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Baños Árabes y palacio de Villardompardo. <a class="btn" href="https://www.civitatis.com/es/jaen/banos-arabes-palacio-villardompardo/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛁</b><span>450 m² de baños</span></div><div><b>⭐</b><span>Techo de estrellas</span></div><div><b>🆓</b><span>Gratis siempre</span></div><div><b>🏛️</b><span>Palacio encima</span></div><div><b>🎨</b><span>Museo de arte naíf</span></div></div>
 

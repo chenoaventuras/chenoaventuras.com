@@ -46,6 +46,8 @@ Cómo visitarlo por dentro y qué ver alrededor 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> pasear por la <strong>península es gratis</strong>. El palacio se ve con <strong>visita guiada: 7 €</strong> (reducida, 5 €), en pases a hora fija. Del <strong>15 de junio al 15 de septiembre</strong> solo hay visitas los <strong>fines de semana</strong>. Las entradas salen a la venta como mucho <strong>14 días antes</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por el palacio de la Magdalena. <a class="btn" href="https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Palacio de verano</span></div><div><b>🌊</b><span>Acantilados</span></div><div><b>🏖️</b><span>Tres playas</span></div><div><b>🚂</b><span>Trenecito</span></div><div><b>📺</b><span>«Gran Hotel»</span></div></div>
 

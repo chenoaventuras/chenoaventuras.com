@@ -52,6 +52,8 @@ Te cuento qué bodegas se pueden visitar, cuánto cuestan y qué ver arriba, que
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> Con <strong>un día</strong> tienes tiempo para una bodega subterránea, la fachada de <strong>Santa María la Real</strong>, el paseo hasta los puentes y una buena comida. Se conservan <strong>135 bodegas</strong> de las más de 300 que hubo. Casi todas las visitas son <strong>guiadas y con hora</strong>, así que reserva. Está a 160 km de Madrid y a 84 de Burgos, por la A-1.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita a las bodegas subterráneas de Aranda de Duero con vino. <a class="btn" href="https://www.civitatis.com/es/aranda-de-duero/visita-bodegas-subterraneas-aranda-duero/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Bodegas bajo tierra</span></div><div><b>⛪</b><span>Santa María la Real</span></div><div><b>🎭</b><span>Visitas teatralizadas</span></div><div><b>🍖</b><span>Lechazo asado</span></div><div><b>🌉</b><span>Puentes medievales</span></div><div><b>🗺️</b><span>Un plano de 1503</span></div></div>
 

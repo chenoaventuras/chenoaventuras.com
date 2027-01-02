@@ -44,6 +44,8 @@ A **Formentera** no se llega en avión: no tiene aeropuerto. Se llega en **barco
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> los ferris salen del <strong>puerto de Ibiza</strong> y llegan a <strong>La Savina</strong>. El rápido tarda unos <strong>30 minutos</strong> y el lento, <strong>alrededor de una hora</strong>. Hay barcos <strong>todos los días del año</strong>. Los billetes a pie parten de unos <strong>30 €</strong>, según la naviera y la hora. El coche, <strong>mejor déjalo en Ibiza</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Ferry de Ibiza a Formentera. <a class="btn" href="https://www.civitatis.com/es/ibiza-ciudad/barco-ibiza-formentera/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que tienes que saber</h2></div>
 <div class="etiles"><div><b>⛴️</b><span>Desde 30 minutos</span></div><div><b>📅</b><span>Todos los días</span></div><div><b>🎫</b><span>Mejor comprar antes</span></div><div><b>🚲</b><span>Bici o moto allí</span></div><div><b>🚗</b><span>Coche, casi nunca</span></div></div>
 

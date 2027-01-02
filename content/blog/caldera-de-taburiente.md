@@ -52,6 +52,8 @@ Te cuento cómo es la ruta clásica (con el truco del taxi), la Cascada de Color
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el centro-norte de <strong>La Palma</strong>. El centro de visitantes está en <strong>El Paso</strong>; la ruta clásica termina cerca de <strong>Los Llanos de Aridane</strong>. <strong>Tiempo:</strong> Un día para la ruta de Los Brecitos. <strong>Medio día</strong> para La Cumbrecita o el Roque de los Muchachos. <strong>Precio:</strong> El parque es <strong>gratis</strong>. Pagas el taxi a Los Brecitos y, en su caso, reservas el aparcamiento de La Cumbrecita.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Senderismo por la Caldera de Taburiente. <a class="btn" href="https://www.civitatis.com/es/los-llanos-de-aridane/senderismo-caldera-taburiente/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥾</b><span>Ruta de Los Brecitos</span></div><div><b>🚙</b><span>Taxi</span></div><div><b>🌈</b><span>Cascada de Colores</span></div><div><b>🪨</b><span>Roque Idafe</span></div><div><b>🌄</b><span>La Cumbrecita</span></div></div>
 

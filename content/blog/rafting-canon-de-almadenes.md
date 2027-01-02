@@ -46,6 +46,8 @@ Entre **Cieza y Calasparra**, el río **Segura** se abre paso entre paredes de r
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde:</strong> en el <strong>Cañón de Almadenes</strong>, entre Cieza y Calasparra (Murcia). <strong>Precio:</strong> el rafting turístico parte de unos <strong>18-24 € por persona</strong> según la empresa. Hay combinados con cueva. <strong>Dificultad:</strong> <strong>muy baja</strong>, apta para familias con niños.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Rafting en el Cañón de Almadenes + Cueva del Puerto. <a class="btn" href="https://www.getyourguide.es/calasparra-l178427/calasparra-tour-de-rafting-en-el-canon-de-almadenes-y-cueva-del-puerto-t425787/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛶</b><span>Rafting</span></div><div><b>🪨</b><span>Paredes de 150 m</span></div><div><b>🏞️</b><span>Río Segura</span></div><div><b>🦺</b><span>Equipo incluido</span></div><div><b>📸</b><span>Fotos</span></div></div>
 

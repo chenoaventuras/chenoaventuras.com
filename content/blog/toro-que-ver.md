@@ -56,6 +56,8 @@ Te cuento qué ver, su papel en la historia de Castilla, la curiosa mosca de un 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Toro</strong> está sobre un cerro junto al Duero, a 33 km de Zamora y 60 de Valladolid. Con un día lo ves, incluida una bodega de la D.O. Toro. Aquí se libró la batalla de Toro (1 de marzo de 1476) y se celebraron las Cortes de 1505, con las Leyes de Toro.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Toro y una bodega tradicional. <a class="btn" href="https://www.civitatis.com/es/toro/visita-guiada-toro-bodega-historica/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Colegiata</span></div><div><b>🎨</b><span>Pórtico de la Majestad</span></div><div><b>🏰</b><span>Alcázar</span></div><div><b>🕰️</b><span>Torre del Reloj</span></div><div><b>🍷</b><span>Vinos de Toro</span></div></div>
 

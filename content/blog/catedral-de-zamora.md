@@ -42,6 +42,8 @@ Dentro guarda unos tapices que quitan el hipo 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>6 €</strong> (4 € la reducida) e incluye catedral, museo, iglesia de Santo Tomé y Museo Diocesano. Es <strong>gratis los lunes por la tarde</strong>. En invierno abre todos los días de <strong>10:00 a 14:00 y de 16:30 a 19:00</strong>. La mejor vista de la cúpula es <strong>gratis</strong>, desde los jardines del castillo. Calcula <strong>una hora</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Zamora. <a class="btn" href="https://www.civitatis.com/es/zamora/visita-guiada-zamora/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐉</b><span>Cúpula de escamas</span></div><div><b>⛪</b><span>Siglo XII</span></div><div><b>🧵</b><span>Tapices flamencos</span></div><div><b>🏰</b><span>Castillo al lado</span></div><div><b>🆓</b><span>Gratis lunes tarde</span></div></div>
 

@@ -62,6 +62,8 @@ Se llega en un ferry de unos 25 minutos y se recorre en bici o andando. Te cuent
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>La Graciosa</strong>: ferry desde Órzola (Lanzarote), unos <strong>25 minutos</strong> y <strong>29 €</strong> ida y vuelta. En la isla te mueves en bici (se alquilan en el puerto), andando o en taxi 4x4. Fuera de Caleta de Sebo no hay sombra ni tiendas: lleva agua, comida, gorra y protector.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour en 4x4 por la isla de La Graciosa. <a class="btn" href="https://www.civitatis.com/es/la-graciosa/tour-4x4-graciosa/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛴️</b><span>Ferry desde Órzola</span></div><div><b>🏖️</b><span>Playa de las Conchas</span></div><div><b>🌋</b><span>Montaña Amarilla</span></div><div><b>🏘️</b><span>Caleta de Sebo</span></div><div><b>🚲</b><span>Sin asfalto</span></div></div>
 

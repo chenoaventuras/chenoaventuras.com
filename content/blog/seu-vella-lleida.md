@@ -40,6 +40,8 @@ Precio, horarios y cómo subir sin cansarte 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>7 €</strong> (reducida, 5 €) y los menores de 7 años no pagan. En invierno abre de martes a viernes de <strong>10:00 a 13:30</strong> y de <strong>15:00 a 17:30</strong>, los sábados seguido y los domingos hasta las 15:00. Cierra los <strong>lunes</strong>. Es gratis el <strong>primer martes de cada mes</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Lleida. <a class="btn" href="https://www.civitatis.com/es/lerida/visita-guiada-lerida/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral en una colina</span></div><div><b>🪟</b><span>Claustro mirador</span></div><div><b>🔔</b><span>Campanario</span></div><div><b>🏰</b><span>Castillo del Rey</span></div><div><b>🪖</b><span>Fue cuartel</span></div></div>
 

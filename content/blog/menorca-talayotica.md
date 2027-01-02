@@ -44,6 +44,8 @@ Menorca tiene **1.586 yacimientos** en una isla que cruzas en una hora. Desde **
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> si solo tienes un día, ve a la <strong>Naveta des Tudons</strong> (Ciutadella), <strong>Torralba d'en Salort</strong> (Alaior) y <strong>Talatí de Dalt</strong> (Mahón). Muchos yacimientos son de <strong>acceso libre</strong>; los más preparados cobran una entrada pequeña, de unos <strong>3 €</strong> en Torre d'en Galmés. En invierno abren menos días.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour por la Menorca talayótica. <a class="btn" href="https://www.civitatis.com/es/ciudadela/tour-menorca-talayotica/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗿</b><span>Taulas gigantes</span></div><div><b>🚢</b><span>Una tumba con forma de barco</span></div><div><b>🏘️</b><span>Poblados enteros</span></div><div><b>🌍</b><span>Patrimonio Mundial</span></div><div><b>📖</b><span>Leyendas de gigantes</span></div></div>
 

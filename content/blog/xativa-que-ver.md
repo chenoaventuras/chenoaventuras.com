@@ -57,6 +57,8 @@ Te cuento qué ver y cómo organizar la subida al castillo 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Entrada:</strong> La entrada general cuesta unos <strong>6 €</strong> (reducida para jubilados y Carnet Jove). Hay aforo diario limitado: <strong>compra online</strong> en la web de turismo de Xàtiva, porque en taquilla solo sale una parte de las entradas. <strong>Tiempo:</strong> Cuenta <strong>dos horas</strong> para el castillo. Con el casco antiguo y los museos, un día completo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita al castillo de Xàtiva. <a class="btn" href="https://www.getyourguide.es/valencia-l49/visita-al-castell-de-xativa-t1192801/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo</span></div><div><b>🏛️</b><span>Los Borja</span></div><div><b>📜</b><span>Primer papel de Europa</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>⛪</b><span>Capilla de Sant Jordi</span></div></div>
 

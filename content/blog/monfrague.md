@@ -54,6 +54,8 @@ Se visita gratis y en coche llegas a casi todos los miradores. Te cuento cómo a
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el norte de Cáceres, entre <strong>Plasencia</strong> y <strong>Trujillo</strong>. La carretera EX-208 cruza el parque y pasa por los miradores. <strong>Precio:</strong> <strong>Gratis</strong>. El centro de visitantes está en <strong>Villarreal de San Carlos</strong>, la pequeña aldea dentro del parque. <strong>Cuándo ir:</strong> De <strong>febrero a junio</strong>, en plena época de cría, hay más aves. Lleva prismáticos.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Avistamiento de aves en Monfragüe. <a class="btn" href="https://www.civitatis.com/es/villarreal-de-san-carlos/avistamiento-aves-monfrague/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦅</b><span>Buitres</span></div><div><b>🪨</b><span>Salto del Gitano</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🎨</b><span>Pinturas rupestres</span></div><div><b>🏞️</b><span>Río Tajo</span></div></div>
 

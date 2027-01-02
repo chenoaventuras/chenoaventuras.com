@@ -50,6 +50,8 @@ Ruta a pie, miradores y cuevas del **Sacromonte** 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Albaicín</strong> es el barrio árabe de Granada, enfrente de la Alhambra, y se recorre <strong>gratis y a pie</strong> en unas <strong>tres horas</strong>. Lo imprescindible: la <strong>Carrera del Darro</strong>, el <strong>mirador de San Nicolás</strong> y las cuevas del <strong>Sacromonte</strong>, cuyo museo cuesta unos <strong>6 €</strong>. Si no quieres cuestas, sube en los minibuses <strong>C31</strong> (Albaicín) y <strong>C34</strong> (Sacromonte).</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por el Albaicín y el Sacromonte. <a class="btn" href="https://www.civitatis.com/es/granada/visita-albaicin-sacromonte/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌅</b><span>La Alhambra al atardecer</span></div><div><b>🏘️</b><span>Casas blancas y cuestas</span></div><div><b>🛁</b><span>Baños árabes</span></div><div><b>🕳️</b><span>Cuevas habitadas</span></div><div><b>💃</b><span>Flamenco</span></div></div>
 

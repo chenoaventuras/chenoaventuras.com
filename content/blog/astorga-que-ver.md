@@ -62,6 +62,8 @@ Te cuento qué ver, qué comer (spoiler: el cocido se come al revés) y qué pue
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la provincia de <strong>León</strong>, a unos <strong>45 minutos de la capital</strong> por la autovía, a las puertas de la comarca de la Maragatería. <strong>Tiempo:</strong> Un <strong>día</strong> es perfecto: palacio, catedral, murallas, chocolate y un cocido maragato para comer. <strong>Entradas:</strong> El Palacio de Gaudí, la catedral y los museos tienen entrada. El palacio, <strong>10 €</strong> (8 € reducida); de noviembre a abril abre de 10:30 a 14:00 y de 16:00 a 18:30.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour de Astorga al completo con entradas. <a class="btn" href="https://www.civitatis.com/es/astorga/tour-astorga-completo-entradas/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio de Gaudí</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🧱</b><span>Murallas romanas</span></div><div><b>🍫</b><span>Chocolate</span></div><div><b>🥘</b><span>Cocido maragato</span></div></div>
 

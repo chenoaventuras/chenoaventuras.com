@@ -50,6 +50,8 @@ Te cuento qué ver dentro, en qué orden, cuánto cuesta, quién entra gratis y 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En pleno centro de <strong>Sevilla</strong>, junto a la catedral y el barrio de Santa Cruz. Se entra por la <strong>Puerta del León</strong>. <strong>Tiempo:</strong> <strong>Dos o tres horas</strong> para palacios y jardines. Una más con el Cuarto Real Alto. <strong>Precio:</strong> General <strong>15,50 €</strong>; reducida <strong>8 €</strong>; Cuarto Real Alto, 5,50 € más. Gratis para residentes en Sevilla y menores de 13.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por el Real Alcázar de Sevilla. <a class="btn" href="https://www.civitatis.com/es/sevilla/visita-guiada-alcazar/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Puerta del León</span></div><div><b>🏛️</b><span>Patio de las Doncellas</span></div><div><b>👑</b><span>Salón de Embajadores</span></div><div><b>🌿</b><span>Jardines</span></div><div><b>🛁</b><span>Baños de María de Padilla</span></div></div>
 

@@ -87,6 +87,8 @@ Una bahía considerada de las más bonitas del mundo, un palacio inglés en una 
 Te cuento qué ver, la historia del gran incendio que cambió la ciudad, sus playas, dónde comer rabas y qué escapadas hacer por Cantabria 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Luces, pista de hielo en la Porticada y mercado navideño en mi post de <a href="/blog/navidad-en-santander.html">Navidad en Santander 2026</a>.</div>
+
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la catedral de Santander. <a class="btn" href="https://www.civitatis.com/es/santander/visita-guiada-catedral-santander/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa de <strong>Cantabria</strong>, a unos 100 km de Bilbao y 390 de Madrid. <strong>Tiempo:</strong> <strong>Un día</strong> para la ciudad. Con <strong>4 días</strong>, úsala de base para ver los alrededores. <strong>Precio:</strong> La península y las playas son gratis. Palacio y Centro Botín, con entrada.</div>
 
 <p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-santander.html">qué reservar en Santander</a> antes de ir.</p>

@@ -42,6 +42,8 @@ Precio, horario y qué mirar en cada sala 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la visita cuesta <strong>5 €</strong> y el horario habitual es de <strong>10:30 a 19:00</strong>. En <strong>agosto</strong> recorta horas. Está en la <strong>calle Trapería</strong>, a dos minutos de la catedral. Se ve en <strong>45 minutos</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Murcia y el Real Casino. <a class="btn" href="https://www.civitatis.com/es/murcia/visita-guiada-murcia-real-casino/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕌</b><span>Patio de pan de oro</span></div><div><b>💃</b><span>Salón de baile</span></div><div><b>📚</b><span>Biblioteca inglesa</span></div><div><b>👁️</b><span>El tocador</span></div><div><b>🎰</b><span>Ni una ruleta</span></div></div>
 

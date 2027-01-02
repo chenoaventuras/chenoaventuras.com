@@ -67,6 +67,8 @@ Están a 1 km uno del otro, así que mejor verlos juntos 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el norte de Lanzarote, en el municipio de <strong>Haría</strong>, a unos <strong>30 km de Arrecife</strong>. <strong>Tiempo:</strong> 1 hora cada uno. Con los dos, <strong>media jornada</strong>. <strong>Precio:</strong> Los dos son de pago (Centros Turísticos del Cabildo). Cada centro tiene su entrada: 17 € cada uno (niños de 0 a 6, gratis).</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Lanzarote: Timanfaya, Jameos del Agua y Cueva de los Verdes. <a class="btn" href="https://www.getyourguide.es/lanzarote-l421/tour-por-lanzarote-parque-de-timanfaya-jameos-del-agua-y-cueva-de-los-verdes-t49779/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦀</b><span>Cangrejos ciegos</span></div><div><b>🏊</b><span>Piscina de Manrique</span></div><div><b>🕳️</b><span>Cueva de los Verdes</span></div><div><b>💧</b><span>Lago de los Jameos</span></div><div><b>🌋</b><span>Lanzarote volcánico</span></div></div>
 

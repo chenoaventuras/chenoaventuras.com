@@ -44,6 +44,8 @@ guiaTitulo: 'Guía Huelva en PDF'
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>Niebla</strong> hay que ver la <strong>muralla</strong> con sus <strong>cinco puertas</strong>, el <strong>castillo de los Guzmanes</strong> (unos <strong>5 €</strong>), la iglesia de <strong>Santa María de la Granada</strong> y el <strong>puente romano</strong> sobre el río Tinto. Se ve en <strong>dos o tres horas</strong>. Está a 25 minutos de Huelva y a 45 de Sevilla. <em>El castillo tiene obras previstas hasta 2028: pregunta qué se puede ver.</em></div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Niebla. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/niebla/free-tour-niebla/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>2 km de muralla</span></div><div><b>🏰</b><span>Castillo y mazmorras</span></div><div><b>🌉</b><span>Puente romano</span></div><div><b>🩸</b><span>Un río rojo</span></div><div><b>🎭</b><span>Teatro en verano</span></div></div>
 

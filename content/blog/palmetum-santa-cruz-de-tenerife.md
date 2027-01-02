@@ -44,6 +44,8 @@ Se llama **Palmetum**, cuesta muy poco y mucha gente que pasa por delante ni sab
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Palmetum</strong> abre todos los días de <strong>10:00 a 18:00</strong>, con última entrada a las 17:00. Cuesta <strong>6 €</strong> para adultos no residentes, <strong>2,80 €</strong> para niños y <strong>3 €</strong> para residentes. Los menores de 3 años entran gratis. Se ve en <strong>una hora u hora y media</strong>, y está al lado del Auditorio y del Parque Marítimo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada al Palmetum. <a class="btn" href="https://www.civitatis.com/es/santa-cruz-de-tenerife/entrada-palmetum/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌴</b><span>Cientos de palmeras</span></div><div><b>💦</b><span>Cascadas y lagos</span></div><div><b>🌊</b><span>Vistas al Auditorio</span></div><div><b>♻️</b><span>Un antiguo vertedero</span></div><div><b>💶</b><span>6 € la entrada</span></div></div>
 

@@ -44,6 +44,8 @@ Un castillo enorme en lo alto de un cerro, a **936 metros**, y dentro… un conv
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>castillo de Calatrava la Nueva</strong> está en <strong>Aldea del Rey (Ciudad Real)</strong>, a unos 30 km de Almagro. La entrada cuesta <strong>4 €</strong> (2,50 € la reducida), se compra en la taquilla y <strong>solo en efectivo</strong>. Los fines de semana hay visita guiada incluida. Calcula <strong>unas 2 horas</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Calatrava la Nueva. <a class="btn" href="https://www.civitatis.com/es/aldea-del-rey/visita-guiada-castillo-calatrava-nueva/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo y convento</span></div><div><b>⛪</b><span>Iglesia del siglo XIII</span></div><div><b>🌹</b><span>Un rosetón gigante</span></div><div><b>⚔️</b><span>Otro castillo enfrente</span></div><div><b>👀</b><span>Vistas a Sierra Morena</span></div></div>
 

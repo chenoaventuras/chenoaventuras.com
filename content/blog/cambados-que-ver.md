@@ -53,6 +53,8 @@ Te cuento qué ver, su historia, cuándo es la Fiesta del Albariño y dónde com
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la comarca de <strong>O Salnés</strong>, a orillas de la ría de Arousa, a unos 30 km de Pontevedra. <strong>Tiempo:</strong> <strong>Medio día o un día</strong>, con visita a una bodega.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Cambados. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/cambados/free-tour-cambados/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Albariño</span></div><div><b>🏛️</b><span>Pazo de Fefiñáns</span></div><div><b>⛪</b><span>Ruinas de Santa Mariña</span></div><div><b>🏘️</b><span>Plaza</span></div><div><b>🦪</b><span>Marisco</span></div></div>
 

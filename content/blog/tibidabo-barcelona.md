@@ -44,6 +44,8 @@ Abrió en **1901**: es el parque de atracciones en funcionamiento más antiguo d
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada del <strong>Tibidabo</strong> cuesta <strong>39 €</strong> (15,50 € si mides entre 90 y 120 cm) e incluye el funicular. ¿Solo quieres las vistas? El <strong>Área Panorámica es de acceso libre</strong> y abre casi todos los días. Cada atracción histórica suelta cuesta 4 €.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada al parque de atracciones Tibidabo. <a class="btn" href="https://www.civitatis.com/es/barcelona/entrada-parque-atracciones-tibidabo/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎡</b><span>Una noria con vistas</span></div><div><b>✈️</b><span>El Avió</span></div><div><b>⛪</b><span>El templo</span></div><div><b>🚞</b><span>La Cuca de Llum</span></div><div><b>🌇</b><span>El atardecer</span></div></div>
 

@@ -66,6 +66,8 @@ Te cuento su historia y cómo organizar la visita (ojo, que no se llega en coche
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos <strong>8 km de Córdoba</strong>, en las faldas de Sierra Morena. <strong>Tiempo:</strong> Calcula <strong>2-3 horas</strong> con el museo y el yacimiento. <strong>Precio:</strong> <strong>Gratis para ciudadanos de la UE</strong>. El autobús lanzadera hasta el yacimiento es de pago.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Medina Azahara. <a class="btn" href="https://www.civitatis.com/es/cordoba/visita-guiada-medina-azahara/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Ciudad palatina</span></div><div><b>👑</b><span>Califato</span></div><div><b>🏛️</b><span>Salón Rico</span></div><div><b>🧱</b><span>Arcos</span></div><div><b>📜</b><span>Leyenda de Azahara</span></div></div>
 

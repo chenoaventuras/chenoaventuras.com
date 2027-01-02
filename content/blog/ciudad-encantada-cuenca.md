@@ -57,6 +57,8 @@ Es una de las visitas imprescindibles de la **Serranía de Cuenca** y se hace en
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Ciudad Encantada</strong> cuesta <strong>7 €</strong> (adultos) y <strong>6 €</strong> (niños de 8 a 12 años, jubilados y familia numerosa); los más pequeños, gratis. La entrada se compra solo en taquilla, sin venta online, y conviene llevar <strong>efectivo</strong>. Abre todos los días a las 10:00. La ruta circular es de 3 km, unos 90 minutos, y no es apta para carritos ni sillas de ruedas.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la Ciudad Encantada. <a class="btn" href="https://www.civitatis.com/es/cuenca/visita-guiada-ciudad-encantada/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Formaciones de roca</span></div><div><b>🥾</b><span>Ruta de 3 km</span></div><div><b>🐘</b><span>Tormo Alto</span></div><div><b>🛝</b><span>El Tobogán</span></div><div><b>🌲</b><span>Pinares</span></div></div>
 

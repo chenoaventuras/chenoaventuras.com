@@ -68,6 +68,8 @@ Además, puedes cruzarlo por arriba, a 45 metros de altura. Te cuento precios y 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Une <strong>Portugalete</strong> y <strong>Getxo</strong> (Las Arenas), en la ría de Bilbao. <strong>Tiempo:</strong> La barquilla tarda <strong>minuto y medio</strong>. Con la pasarela, 1 hora. <strong>Precio:</strong> Barquilla: <strong>menos de 1 €</strong> por persona. Pasarela superior: unos <strong>11 €</strong> ida y vuelta.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Puente de Vizcaya: tour en grupo reducido por Getxo. <a class="btn" href="https://www.getyourguide.es/bilbao-l93/bilbao-tour-en-grupo-reducido-por-getxo-y-el-puente-de-vizcaya-t350176/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente colgante</span></div><div><b>🚠</b><span>Barquilla</span></div><div><b>🚶</b><span>Pasarela superior</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>🏘️</b><span>Portugalete y Getxo</span></div></div>
 

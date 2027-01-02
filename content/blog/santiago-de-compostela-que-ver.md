@@ -53,6 +53,8 @@ Te cuento qué ver en la catedral (y qué se paga), cuándo puedes ver volar el 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el centro de <strong>Galicia</strong>, a 65 km de A Coruña y 90 de Vigo. Tiene aeropuerto propio. <strong>Tiempo:</strong> <strong>Un día</strong> para la catedral y el casco. <strong>Dos</strong> con cubiertas, museos y una escapada.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Santiago de Compostela. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-santiago-compostela/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-santiago-de-compostela.html">qué reservar en Santiago de Compostela</a> antes de ir.</p>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

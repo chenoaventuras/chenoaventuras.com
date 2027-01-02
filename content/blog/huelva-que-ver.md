@@ -46,6 +46,8 @@ Qué ver en un día, dónde comer choco y qué hay cerca 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en un día ves el <strong>Muelle del Tinto</strong>, el <strong>Barrio Reina Victoria</strong>, la <strong>Casa Colón</strong>, el <strong>Museo de Huelva</strong> y el <strong>santuario de la Cinta</strong>. Casi todo es <strong>gratis</strong>. Guarda el muelle para el <strong>atardecer</strong>. Con otro día, los <strong>lugares colombinos</strong>, a 15 minutos, o las playas de Punta Umbría.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Huelva. <a class="btn" href="https://www.civitatis.com/es/huelva/visita-guiada-huelva/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌅</b><span>Muelle del Tinto</span></div><div><b>🏘️</b><span>Barrio inglés</span></div><div><b>🏺</b><span>Tartessos</span></div><div><b>⛵</b><span>Las tres carabelas</span></div><div><b>🦑</b><span>Choco y gamba</span></div></div>
 

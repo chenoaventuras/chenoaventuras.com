@@ -48,6 +48,8 @@ Te cuento su historia (incluida la erupción submarina de 2011), por qué el mar
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>punta sur de El Hierro</strong>, municipio de El Pinar, a unos <strong>50 minutos en coche</strong> de Valverde. <strong>Tiempo:</strong> <strong>Medio día</strong> para el pueblo, Tacorón y las lavas; <strong>dos o tres días</strong> si vienes a bucear.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Avistamiento de cetáceos en La Restinga. <a class="btn" href="https://www.civitatis.com/es/la-restinga/avistamiento-cetaceos-restinga/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🤿</b><span>Buceo</span></div><div><b>🌋</b><span>Volcán Tagoro</span></div><div><b>⚓</b><span>Puerto</span></div><div><b>🪨</b><span>Lavas cordadas</span></div><div><b>🌊</b><span>Mar de las Calmas</span></div></div>
 

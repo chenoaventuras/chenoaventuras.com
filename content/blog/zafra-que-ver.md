@@ -52,6 +52,8 @@ Te cuento qué ver, la curiosa historia de su vara de medir, cuándo es la Feria
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Badajoz</strong>, a unos 75 km de Badajoz capital, 60 km de Mérida y 140 km de Sevilla. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco histórico. <strong>Un día</strong> con museos y una buena comida. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. El museo de Santa Clara y algunas iglesias tienen horarios de visita.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Zafra. <a class="btn" href="https://www.civitatis.com/es/zafra/visita-guiada-zafra/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza Grande</span></div><div><b>🏘️</b><span>Plaza Chica</span></div><div><b>🏰</b><span>Alcázar de los Duques</span></div><div><b>🚪</b><span>Arquillo del Pan</span></div><div><b>🏙️</b><span>Sevilla chica</span></div></div>
 

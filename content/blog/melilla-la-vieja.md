@@ -40,6 +40,8 @@ Qué ver, en qué orden y cuánto se tarda 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> por las calles y murallas se pasea <strong>gratis</strong>. Dedícale <strong>media mañana</strong>. Lo imprescindible son la puerta y la <strong>capilla de Santiago</strong>, los <strong>aljibes</strong>, las <strong>Cuevas del Conventico</strong> y la vista desde la muralla. Los sitios de interior cierran los lunes y los domingos por la tarde.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Melilla la Vieja. <a class="btn" href="https://www.civitatis.com/es/melilla/visita-guiada-melilla-vieja/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Cuatro recintos</span></div><div><b>⛪</b><span>Capilla gótica</span></div><div><b>💧</b><span>Aljibes de 1571</span></div><div><b>🕳️</b><span>Cuevas</span></div><div><b>🏖️</b><span>Cala de Trápana</span></div></div>
 

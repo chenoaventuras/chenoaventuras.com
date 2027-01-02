@@ -44,6 +44,8 @@ Qué ver, cuándo es el mercado y qué playas hay cerca 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> pasea <strong>por encima de la muralla</strong> (gratis), entra por la <strong>Porta del Moll</strong> y visita la ciudad romana de <strong>Pollentia</strong> (4 €), con su teatro excavado en la roca. El <strong>mercado</strong> es los <strong>martes y domingos por la mañana</strong>. Con medio día te da para todo; con uno entero, añade playa.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Kayak, snorkel y coasteering en la bahía. <a class="btn" href="https://www.civitatis.com/es/alcudia/kayak-snorkel-coasteering-bahia-alcudia/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Muralla que se camina</span></div><div><b>🏛️</b><span>Ciudad romana</span></div><div><b>🧺</b><span>Mercado dos días</span></div><div><b>🏖️</b><span>Dos bahías</span></div><div><b>🥾</b><span>Rutas con vistas</span></div></div>
 

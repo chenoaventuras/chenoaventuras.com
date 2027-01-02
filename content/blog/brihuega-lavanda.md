@@ -54,6 +54,8 @@ Te cuento cuándo ir para pillar la floración, dónde ver los campos, cómo sac
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Alcarria de Guadalajara</strong>, a unos <strong>90 km de Madrid</strong>, en el valle del río Tajuña. <strong>Cuándo:</strong> Floración en la <strong>primera quincena de julio</strong> (varía cada año). A finales de julio empiezan a segar. <strong>Precio:</strong> Ver los campos es <strong>gratis</strong>. El Festival y algunos monumentos se pagan.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Brihuega. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/brihuega/free-tour-brihuega/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💜</b><span>Campos de lavanda</span></div><div><b>📸</b><span>Fotos</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🏭</b><span>Real Fábrica de Paños</span></div><div><b>🎉</b><span>Festival de la Lavanda</span></div></div>
 

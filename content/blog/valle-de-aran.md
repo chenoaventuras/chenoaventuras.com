@@ -63,6 +63,8 @@ Te cuento los rincones imprescindibles y qué aventuras hacer según la época �
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Valle de Arán</strong> está en el noroeste de Lleida, pegado a Francia; se entra por el túnel de Vielha o por el puerto de la Bonaigua. Es el único valle de Cataluña de vertiente atlántica y aquí se habla aranés. Verano y otoño son buenos para senderismo y cascadas; el invierno, para esquí y raquetas.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour en 4x4 por el Valle de Arán: fauna, flora y paisajes. <a class="btn" href="https://www.getyourguide.es/vielha-l218675/4x4-sightseeing-tour-in-valle-d-aran-wildlife-flora-and-alpine-landscapes-t838426/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💦</b><span>Saut deth Pish</span></div><div><b>💧</b><span>Uelhs deth Joèu</span></div><div><b>🏘️</b><span>Vielha</span></div><div><b>🏘️</b><span>Salardú y Arties</span></div><div><b>🗣️</b><span>Aranés</span></div></div>
 

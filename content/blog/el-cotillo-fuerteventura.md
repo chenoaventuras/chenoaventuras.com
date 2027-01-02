@@ -42,6 +42,8 @@ Al sur del pueblo, olas. Al norte, **lagunas de agua quieta y turquesa** entre r
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>El Cotillo</strong> se ven el puerto viejo, la <strong>torre del Tostón</strong> (hacia 1700), las playas de <strong>La Concha y Los Lagos</strong> y el <strong>faro del Tostón</strong>, a unos 5 km. Para bañarse con calma, al norte; para surf, la playa del Castillo, al sur. Está a unos <strong>20-25 minutos</strong> en coche de Corralejo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour por Corralejo, El Cotillo y Piedra Playa. <a class="btn" href="https://www.civitatis.com/es/corralejo/tour-corralejo-cotillo-piedra-playa/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🩵</b><span>Lagunas turquesas</span></div><div><b>🏄</b><span>Olas para surfear</span></div><div><b>🏰</b><span>Una torre antipiratas</span></div><div><b>🔴</b><span>Un faro de rayas rojas</span></div><div><b>🌅</b><span>El mejor atardecer</span></div></div>
 

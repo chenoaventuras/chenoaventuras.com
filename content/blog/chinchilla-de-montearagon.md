@@ -49,6 +49,8 @@ Te cuento qué ver, la historia del castillo y su preso más famoso, César Borg
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A <strong>15 km de Albacete</strong>, junto a la autovía hacia Valencia y Murcia. <strong>Tiempo:</strong> Entre <strong>dos y tres horas</strong>. Ideal para combinar con Albacete. <strong>Precio:</strong> Pasear por el pueblo y el entorno del castillo es <strong>gratis</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Chinchilla de Montearagón. <a class="btn" href="https://www.civitatis.com/es/chinchilla-de-montearagon/visita-guiada-chinchilla-montearagon/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>⛪</b><span>Santa María del Salvador</span></div><div><b>🌄</b><span>Vistas</span></div><div><b>🕳️</b><span>Cuevas</span></div></div>
 

@@ -44,6 +44,8 @@ Qué cuesta, a qué hora son las exhibiciones y cómo ir sin coche 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> abre de <strong>martes a domingo</strong> hasta las <strong>18:00</strong> y <strong>cierra los lunes</strong>. La entrada general ronda los <strong>41,50 €</strong> (niños de 4 a 11 años, 27,50 €), y los <strong>residentes canarios</strong> pagan unos 23 €. Hay autobuses del propio parque desde el norte y el sur de la isla. Dedícale <strong>el día entero</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada a Oasis Wildlife. <a class="btn" href="https://www.civitatis.com/es/la-lajita/entrada-oasis-park/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦒</b><span>Jirafas y elefantes</span></div><div><b>🐪</b><span>Paseo en camello</span></div><div><b>🐒</b><span>Lémures de cerca</span></div><div><b>🦅</b><span>Vuelo de rapaces</span></div><div><b>🌵</b><span>Jardín de cactus</span></div></div>
 

@@ -50,6 +50,8 @@ Te cuento qué se visita, a qué hora y cuánto cuesta 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> Con <strong>un día</strong> ves el castillo, la Plaza de España, la excolegiata y los pasadizos. Lo más interesante se enseña en <strong>visitas guiadas con hora</strong>, de 3,50 a 5,50 €, que se reservan en la oficina de turismo (<strong>978 83 12 13</strong>). Está a unos 105 km de Zaragoza y a 36 de Valderrobres.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Alcañiz con degustación. <a class="btn" href="https://www.civitatis.com/es/alcaniz/visita-guiada-alcaniz/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo calatravo</span></div><div><b>🏛️</b><span>Lonja gótica</span></div><div><b>🕳️</b><span>Pasadizos</span></div><div><b>⛪</b><span>Excolegiata barroca</span></div><div><b>🗼</b><span>Torre de 172 escalones</span></div><div><b>🥁</b><span>Semana Santa</span></div></div>
 

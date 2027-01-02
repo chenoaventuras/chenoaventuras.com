@@ -46,6 +46,8 @@ Está dentro de uno de los jardines más bonitos y menos conocidos de la ciudad.
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Palacio del Capricho</strong> es <strong>gratis</strong> y abre de <strong>martes a domingo, de 10:00 a 20:00</strong>. De <strong>martes a viernes hay que reservar</strong>; los <strong>sábados y domingos se entra sin reserva</strong>. Los dos <strong>Goyas</strong> estarán cuatro meses, hasta principios de abril de 2027. Metro <strong>El Capricho</strong> (línea 5).</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por el parque de El Capricho. <a class="btn" href="https://www.civitatis.com/es/madrid/visita-guiada-parque-capricho/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio nuevo museo</span></div><div><b>🎨</b><span>Dos Goyas</span></div><div><b>🌳</b><span>Jardín histórico</span></div><div><b>🌀</b><span>Laberinto</span></div><div><b>🪖</b><span>Búnker</span></div></div>
 

@@ -63,6 +63,8 @@ Está a 40 minutos de Cáceres y es perfecta para medio día o una noche. Te cue
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la provincia de Cáceres, junto a la <strong>A-5</strong>: a unas 2 horas y media de Madrid y a 40 minutos de Cáceres. <strong>Tiempo:</strong> Medio día para la plaza, el castillo y el casco antiguo. Si duermes, verás la plaza iluminada.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por el Trujillo de las 3 culturas. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/trujillo/visita-trujillo-tres-culturas/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏛️</b><span>Palacio de la Conquista</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🧀</b><span>Feria del Queso</span></div><div><b>⚔️</b><span>Conquistadores</span></div></div>
 

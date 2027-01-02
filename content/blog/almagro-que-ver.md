@@ -53,6 +53,8 @@ Y no es lo único. Este pueblo de Ciudad Real tiene una de las plazas mayores m�
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Campo de Calatrava</strong>, a 23 km de Ciudad Real y a unos <strong>200 km de Madrid</strong>. <strong>Tiempo:</strong> <strong>Medio día</strong> para el pueblo. Un día entero si sumas Calatrava la Nueva o las Tablas de Daimiel. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. Corral de Comedias <strong>8 €</strong>, visita teatralizada <strong>10,50 €</strong> y bono de 3 espacios <strong>9,50 €</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Almagro. <a class="btn" href="https://www.civitatis.com/es/almagro/visita-guiada-almagro/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Corral de Comedias</span></div><div><b>🟩</b><span>Plaza Mayor verde</span></div><div><b>🍆</b><span>Berenjenas</span></div><div><b>🎪</b><span>Festival de Teatro</span></div><div><b>🏛️</b><span>Palacios</span></div></div>
 

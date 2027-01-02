@@ -42,6 +42,8 @@ Cuánto cuesta, qué ver primero y cuándo ir para no pillar cola 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada de adulto cuesta <strong>30,50 €</strong> y la de peques de 3 a 12 años, <strong>19,50 €</strong>. Menores de 3, gratis. Del 2 de noviembre al 21 de marzo abre de <strong>10:00 a 15:30</strong> entre semana y hasta las <strong>17:30</strong> los fines de semana. Calcula <strong>dos horas y media</strong>. Está a 8 km de Palma, cerca del aeropuerto.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada al Palma Aquarium. <a class="btn" href="https://www.civitatis.com/es/palma-mallorca/entrada-palma-aquarium/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦈</b><span>Túnel de tiburones</span></div><div><b>🪼</b><span>Sala de medusas</span></div><div><b>🖐️</b><span>Rayas para tocar</span></div><div><b>🌿</b><span>Jungla</span></div><div><b>☔</b><span>Plan de lluvia</span></div></div>
 

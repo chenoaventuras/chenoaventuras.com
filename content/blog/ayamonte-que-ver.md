@@ -44,6 +44,8 @@ Pueblo de pescadores, plazas de azulejos, marismas y kilómetros de playa. Lo ti
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>Ayamonte</strong> no te pierdas la <strong>plaza de la Laguna</strong>, el barrio de <strong>La Villa</strong>, el <strong>paseo de la Ribera</strong>, el <strong>barco a Vila Real de Santo António</strong> y la playa de <strong>Isla Canela</strong>. El pueblo se ve en una mañana; con Portugal y playa, <strong>dos días</strong>.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Ayamonte. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/ayamonte/free-tour-ayamonte/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛴️</b><span>Portugal en 15 minutos</span></div><div><b>🎨</b><span>Azulejos y Sorolla</span></div><div><b>🏖️</b><span>Isla Canela</span></div><div><b>🐟</b><span>Pescado de la lonja</span></div><div><b>🌅</b><span>Atardecer en el Guadiana</span></div></div>
 

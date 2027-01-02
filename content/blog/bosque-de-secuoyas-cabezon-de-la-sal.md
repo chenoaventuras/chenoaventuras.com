@@ -68,6 +68,8 @@ Es gratis, fácil de visitar y está al lado de la autovía. Te cuento todo 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Cabezón de la Sal (Cantabria)</strong>, junto a la autovía A-8, a unos <strong>45 km de Santander</strong>. <strong>Tiempo:</strong> El paseo por el bosque son <strong>30-45 minutos</strong>. <strong>Precio:</strong> <strong>Gratis</strong> y abierto todo el año.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> San Vicente de la Barquera y bosque de secuoyas. <a class="btn" href="https://www.civitatis.com/es/santander/san-vicente-barquera-bosque-secuoyas/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌲</b><span>848 secuoyas</span></div><div><b>📏</b><span>35 metros</span></div><div><b>🥾</b><span>Senderos</span></div><div><b>🎟️</b><span>Entrada</span></div><div><b>🚫</b><span>No abrazarlas</span></div></div>
 

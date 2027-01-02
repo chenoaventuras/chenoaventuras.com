@@ -47,6 +47,8 @@ Bajo tierra, a pocos kilómetros de **Calasparra**, se esconde un tesoro que ha 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde:</strong> a unos <strong>9 km de Calasparra</strong> (Región de Murcia). <strong>Duración:</strong> la visita turística dura <strong>algo más de una hora</strong>. <strong>Precio:</strong> a octubre de 2026, <strong>16 €</strong> por persona (desde 12 años), <strong>14 €</strong> niños y pensionistas y gratis los menores de 4 años; incluye la sala de minerales luminiscentes. Los precios cambian: confírmalos al reservar. <strong>Horario:</strong> de <strong>martes a domingo</strong> (los lunes cierra, salvo grupos). De martes a viernes hay visitas a las 10:00, 11:30, 13:00 y 17:00; sábados y domingos, a las 10:00, 11:00, 11:30, 12:30, 13:00 y 17:00.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Calasparra: entrada a la Cueva del Puerto con visita guiada. <a class="btn" href="https://www.getyourguide.es/calasparra-l178427/calasparra-entrada-a-la-cueva-del-puerto-con-visita-guiada-t429157/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Minerales luminiscentes</span></div><div><b>🕳️</b><span>Dos salas</span></div><div><b>🔦</b><span>Visita guiada</span></div><div><b>🏞️</b><span>Cañón</span></div><div><b>🌡️</b><span>Temperatura</span></div></div>
 

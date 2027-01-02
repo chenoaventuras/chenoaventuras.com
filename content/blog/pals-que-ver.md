@@ -44,6 +44,8 @@ Un pueblo de piedra dorada en lo alto de una colina. Abajo, **campos de arroz**.
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en <strong>Pals</strong> hay que ver la <strong>Torre de las Horas</strong>, la <strong>iglesia de Sant Pere</strong>, la <strong>calle Mayor</strong> con sus tumbas en la roca, la <strong>muralla</strong> y el <strong>mirador Josep Pla</strong>. Es <strong>gratis</strong> y se ve en <strong>hora y media o dos horas</strong>. Está a <strong>45 minutos de Girona</strong> y a 10 minutos de la playa. No te vayas sin probar el <strong>arroz</strong>.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Pals. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/pals/free-tour-pals/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Casco medieval</span></div><div><b>⏰</b><span>Torre de las Horas</span></div><div><b>🌾</b><span>Arrozales</span></div><div><b>🏖️</b><span>Playa enorme</span></div><div><b>📸</b><span>Mirador a las Medas</span></div></div>
 

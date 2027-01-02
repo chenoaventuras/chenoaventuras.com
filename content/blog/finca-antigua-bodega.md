@@ -31,6 +31,8 @@ Te cuento cómo fue la visita y cómo reservarla 👇 (y si quieres verla en ví
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Los Hinojosos (Cuenca)</strong>, en la carretera de Quintanar a Los Hinojosos, km 11,5, entre las provincias de Cuenca y Toledo. <strong>Tiempo:</strong> La visita con cata dura <strong>alrededor de 2 horas</strong>. <strong>Reservas:</strong> Con <strong>cita previa</strong>, de lunes a sábado (domingos, consultando). Tel. <a href="tel:+34608583776">608 583 776</a>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita a la bodega Finca Antigua. <a class="btn" href="https://www.civitatis.com/es/los-hinojosos/visita-bodega-finca-antigua/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Cata de vinos</span></div><div><b>🍇</b><span>Viñedos</span></div><div><b>🏛️</b><span>Sala de catas</span></div><div><b>🗝️</b><span>Vino de la llave</span></div><div><b>📅</b><span>Reservas</span></div></div>
 

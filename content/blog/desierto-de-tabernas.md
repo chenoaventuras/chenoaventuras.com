@@ -64,6 +64,8 @@ Te cuento qué tiene de especial, qué ver y cómo exprimir una escapada al «sa
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el interior de <strong>Almería</strong>, alrededor del pueblo de Tabernas, a unos <strong>30 km de la capital</strong>. <strong>Cuándo ir:</strong> <strong>Otoño, invierno y primavera</strong>. En verano el calor es extremo: si vas, evita las horas centrales y lleva mucha agua. <strong>Precio:</strong> Recorrer el paraje es <strong>gratis</strong>. Los poblados del oeste son parques privados con entrada: mira precios y horarios en su web antes de ir.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Observación de estrellas en el desierto de Tabernas. <a class="btn" href="https://www.civitatis.com/es/tabernas/observacion-estrellas-desierto-tabernas/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏜️</b><span>Único desierto de Europa</span></div><div><b>🤠</b><span>Salvaje oeste</span></div><div><b>🎬</b><span>Plató de cine</span></div><div><b>🪨</b><span>Cárcavas</span></div><div><b>🎭</b><span>Espectáculos</span></div></div>
 

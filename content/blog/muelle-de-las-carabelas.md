@@ -42,6 +42,8 @@ Cuesta menos que un café con tostada 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>3,60 €</strong> (1,50 € estudiantes y jubilados, <strong>7,50 € la familia</strong> y gratis hasta 4 años). Abre de <strong>martes a domingo desde las 9:30</strong> en invierno y desde las 10:00 en verano; los <strong>lunes cierra</strong>. Se sube a las réplicas de las naves. Con <strong>hora y media</strong> va bien, y se combina con <strong>La Rábida</strong>, a 10 minutos andando.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Paseo en barco al Muelle de las Carabelas. <a class="btn" href="https://www.civitatis.com/es/huelva/paseo-barco-muelle-carabelas/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛵</b><span>Tres naves a tamaño real</span></div><div><b>🧭</b><span>Subes a bordo</span></div><div><b>🏘️</b><span>Barrio del siglo XV</span></div><div><b>🛖</b><span>Aldea taína</span></div><div><b>👨‍👩‍👧</b><span>Perfecto con niños</span></div></div>
 

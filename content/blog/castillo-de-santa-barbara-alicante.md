@@ -46,6 +46,8 @@ Entrar es gratis. Lo que hay que decidir es cómo subir 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el castillo es <strong>gratis</strong>. El <strong>ascensor</strong> desde la playa cuesta <strong>2,70 €</strong> y el <strong>microbús</strong> desde la Puerta del Mar, <strong>1,50 €</strong> por trayecto. En invierno (15 nov-27 feb) abre de <strong>10:00 a 18:00</strong>; el resto del año, hasta las <strong>20:00</strong>, y en verano, hasta las <strong>23:00</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por el castillo de Santa Bárbara. <a class="btn" href="https://www.civitatis.com/es/alicante/visita-guiada-castillo-santa-barbara/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Entrada gratis</span></div><div><b>🛗</b><span>Ascensor en la roca</span></div><div><b>🌅</b><span>Vista de 360º</span></div><div><b>😮</b><span>La Cara del Moro</span></div><div><b>🌙</b><span>Noches de verano</span></div></div>
 

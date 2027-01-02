@@ -47,6 +47,8 @@ Te cuento qué ver, sus curiosidades, como la gárgola del fotógrafo, y qué es
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el centro de <strong>Castilla y León</strong>, a orillas del río Carrión, a 50 km de Valladolid. <strong>Tiempo:</strong> <strong>Un día</strong> para la ciudad. Más días para el románico de la provincia.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la catedral de Palencia. <a class="btn" href="https://www.civitatis.com/es/palencia/visita-guiada-catedral/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral</span></div><div><b>🕳️</b><span>Cripta de San Antolín</span></div><div><b>✝️</b><span>Cristo del Otero</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🥘</b><span>Gastronomía</span></div></div>
 

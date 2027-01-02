@@ -48,6 +48,8 @@ Hay ciudades doradas y luego está **Salamanca**, donde la piedra de Villamayor 
 Te cuento qué ver, dónde buscar la rana, las mejores vistas desde las torres, cuánto cuesta entrar en cada sitio y qué comer 👇
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Árbol de 23 metros, videomapping de la rana y jardines de luz gratis en mi post de <a href="/blog/navidad-en-salamanca.html">Navidad en Salamanca 2026</a>.</div>
+
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la Universidad de Salamanca. <a class="btn" href="https://www.civitatis.com/es/salamanca/visita-guiada-universidad-salamanca/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A orillas del <strong>Tormes</strong>, a unos 210 km de Madrid y 100 de Ávila y Zamora. <strong>Tiempo:</strong> <strong>Un día</strong> para lo esencial. <strong>Dos</strong> para entrar en todo y vivir su noche. <strong>Precio:</strong> Pasear es gratis. Universidad unos <strong>10 €</strong>, catedrales unos <strong>10 €</strong>, torres <strong>6 €</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

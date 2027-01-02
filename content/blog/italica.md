@@ -46,6 +46,8 @@ Lo mejor: si eres ciudadano de la Unión Europea, **entras gratis**. Te cuento q
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Itálica</strong> (a 9 km de Sevilla): entrada <strong>gratis para ciudadanos de la UE</strong> y <strong>1,50 €</strong> para el resto. Abre de martes a domingo; cierra los lunes. Casi no hay sombra: en verano, a primera hora. Su anfiteatro tenía capacidad para unas 25.000 personas.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Itálica. <a class="btn" href="https://www.civitatis.com/es/santiponce/visita-guiada-italica/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Anfiteatro</span></div><div><b>🐉</b><span>Juego de Tronos</span></div><div><b>🧩</b><span>Mosaicos</span></div><div><b>👑</b><span>Cuna de Trajano</span></div><div><b>🆓</b><span>Gratis UE</span></div></div>
 

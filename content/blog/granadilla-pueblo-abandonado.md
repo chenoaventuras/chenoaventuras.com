@@ -69,6 +69,8 @@ Te cuento su historia, cómo lo están recuperando y cómo visitarlo 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la comarca de <strong>Tierras de Granadilla</strong>, junto al embalse de Gabriel y Galán, a unos 40 minutos de Plasencia. <strong>Horario:</strong> de <strong>martes a domingo</strong>, por turnos; en invierno, a las <strong>10:00, 12:00 y 16:00</strong>. <strong>Precio:</strong> <strong>gratis</strong> y sin reserva si vas por libre.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Granadilla. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/granadilla/free-tour-granadilla/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏚️</b><span>Pueblo abandonado</span></div><div><b>🧱</b><span>Muralla</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>🌊</b><span>Embalse</span></div><div><b>🏫</b><span>Pueblo-escuela</span></div></div>
 

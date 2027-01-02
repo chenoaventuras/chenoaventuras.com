@@ -58,6 +58,8 @@ Brujas, un castillo en ruinas y un poeta que se inspiró en todo ello. Te cuento
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Trasmoz</strong> está en las faldas del Moncayo (Zaragoza), a unos 20 km de Tarazona y una hora de Zaragoza. El pueblo y el castillo se ven en 1-2 horas; suma el Monasterio de Veruela y Tarazona para un día completo. Pasear es gratis; el castillo abre en invierno sábados, domingos y festivos de 11:00 a 14:30.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Trasmoz: el pueblo excomulgado, con brujas y comida. <a class="btn" href="https://www.getyourguide.es/zaragoza-l1630/zaragoza-unico-pueblo-excomulgado-y-maldito-con-brujas-en-espana-y-comida-t815164/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧙</b><span>Tía Casca</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>⛪</b><span>Excomunión</span></div><div><b>🏔️</b><span>Moncayo</span></div><div><b>📖</b><span>Bécquer</span></div></div>
 

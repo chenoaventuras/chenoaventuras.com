@@ -44,6 +44,8 @@ Y desde este mes, un estreno: el **Museo Arqueológico de Tárraco**, reabierto 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Tarragona romana</strong> se ve andando en <strong>un día</strong>. Cada recinto cuesta <strong>5 €</strong> y la entrada conjunta a cinco, <strong>15 €</strong>. Imprescindibles: <strong>anfiteatro</strong>, <strong>circo y Pretorio</strong>, <strong>murallas</strong> y el <strong>Pont del Diable</strong>, a 4 km y gratis. Los <strong>lunes cierra casi todo</strong>. En invierno, los domingos solo abren hasta las 14:30.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la Tarragona romana. <a class="btn" href="https://www.civitatis.com/es/tarragona/visita-guiada-tarragona-romana/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏟️</b><span>Anfiteatro al mar</span></div><div><b>🐎</b><span>Circo de cuadrigas</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🌉</b><span>Pont del Diable</span></div><div><b>🏛️</b><span>Museo nuevo</span></div></div>
 

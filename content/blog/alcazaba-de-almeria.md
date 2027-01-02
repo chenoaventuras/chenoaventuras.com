@@ -46,6 +46,8 @@ Lo mejor es el precio 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>gratis</strong> para ciudadanos de la Unión Europea; el resto paga <strong>1,50 €</strong>. En otoño e invierno abre de <strong>martes a sábado de 9:00 a 18:00</strong> y los <strong>domingos y festivos hasta las 15:00</strong>. El <strong>lunes cierra</strong>, salvo víspera de festivo. Calcula <strong>dos horas</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la Alcazaba. <a class="btn" href="https://www.civitatis.com/es/almeria/visita-guiada-alcazaba/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Tres recintos</span></div><div><b>💧</b><span>Jardines y acequias</span></div><div><b>🎬</b><span>Dorne</span></div><div><b>🌊</b><span>Vistas al mar</span></div><div><b>🆓</b><span>Entrada gratis</span></div></div>
 

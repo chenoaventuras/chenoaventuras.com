@@ -42,6 +42,8 @@ Está en **Becerril de Campos**, un pueblo de unos 750 vecinos cerca de Palencia
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>San Pedro Cultural</strong> está en <strong>Becerril de Campos</strong>, a unos 15 km de Palencia. La entrada cuesta <strong>5 €</strong> (3 € la reducida). Abre de <strong>martes a domingo, de 9:30 a 15:00</strong>, y los sábados también por la tarde. Ve <strong>un día de sol y al mediodía</strong>: es cuando la luz cruza la línea del suelo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada y visita a San Pedro Cultural. <a class="btn" href="https://www.civitatis.com/es/becerril-de-campos/visita-guiada-san-pedro-cultural/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✨</b><span>Un techo de estrellas</span></div><div><b>🌍</b><span>El péndulo de Foucault</span></div><div><b>☀️</b><span>Un reloj hecho de sol</span></div><div><b>☄️</b><span>Un meteorito</span></div><div><b>🏚️</b><span>Una ruina rescatada</span></div></div>
 

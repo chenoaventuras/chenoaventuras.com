@@ -66,6 +66,8 @@ Te cuento su edad real (no es tan «milenario» como dice el nombre), sus leyend
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Icod de los Vinos</strong>, al norte de Tenerife, a unos 50 minutos de Santa Cruz. <strong>Tiempo:</strong> La visita al <strong>Parque del Drago</strong> lleva entre 30 y 45 minutos. <strong>Precio:</strong> Se ve <strong>gratis</strong> desde la plaza de la iglesia. Entrar al parque, al pie del árbol, cuesta <strong>5 €</strong>. <strong>Horario:</strong> todos los días de 9:00 a 20:00 (hasta las 18:00 de noviembre a marzo).</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Drago Milenario de Icod: entrada y Jardín Botánico. <a class="btn" href="https://www.getyourguide.es/tenerife-l350/icod-de-los-vinos-entrada-para-el-drago-milenario-y-el-jardin-botanico-t406096/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌳</b><span>Drago milenario</span></div><div><b>🩸</b><span>Sangre de drago</span></div><div><b>🌴</b><span>Parque del Drago</span></div><div><b>🏘️</b><span>Icod de los Vinos</span></div><div><b>📸</b><span>Fotos</span></div></div>
 

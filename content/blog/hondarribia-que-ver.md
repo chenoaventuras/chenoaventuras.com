@@ -55,6 +55,8 @@ Te cuento qué ver y qué ruta hacer 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la desembocadura del <strong>Bidasoa</strong>, frente a Hendaya (Francia), a unos 25 minutos de San Sebastián. <strong>Tiempo:</strong> Medio día para el casco y La Marina. Un día si subes a Jaizkibel o al faro de Higer.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Hondarribia. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/hondarribia/free-tour-hondarribia/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Murallas</span></div><div><b>🏰</b><span>Castillo de Carlos V</span></div><div><b>🏘️</b><span>La Marina</span></div><div><b>🌈</b><span>Casas de colores</span></div><div><b>🍢</b><span>Pintxos</span></div></div>
 

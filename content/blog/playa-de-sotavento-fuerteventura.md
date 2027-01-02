@@ -46,6 +46,8 @@ Es la **playa de Sotavento**, en el sur de Fuerteventura. La foto que has visto 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Sotavento</strong> son varias playas seguidas entre <strong>Costa Calma y Morro Jable</strong>. La <strong>laguna</strong> se llena con la <strong>marea alta</strong>, sobre todo los días cercanos a luna llena y luna nueva. Entrar y aparcar es gratis. El acceso más fácil es el de <strong>Playa Barca</strong>, junto al hotel Meliá; la mejor vista, el mirador de <strong>Risco del Paso</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Cuevas de Ajuy y playa de Sotavento. <a class="btn" href="https://www.civitatis.com/es/corralejo/excursion-cuevas-ajuy-playa-sotavento/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🩵</b><span>Una laguna que aparece</span></div><div><b>👣</b><span>Agua por la rodilla</span></div><div><b>🪁</b><span>Kitesurf y windsurf</span></div><div><b>📸</b><span>Un mirador de postal</span></div><div><b>💨</b><span>Viento, bastante</span></div></div>
 

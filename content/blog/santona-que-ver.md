@@ -48,6 +48,8 @@ Todo el mundo conoce **Santoña** por dos cosas: las **anchoas** y el **Faro del
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> lo imprescindible de <strong>Santoña</strong> es el <strong>puerto</strong>, la iglesia de <strong>Santa María del Puerto</strong>, los fuertes de <strong>San Martín y San Carlos</strong>, el <strong>monte Buciero</strong>, la <strong>playa de Berria</strong> y las <strong>marismas</strong>. Y visitar una <strong>conservera</strong> para ver cómo se hace la anchoa. Las escaleras del <strong>Faro del Caballo</strong> están <strong>cerradas</strong>. Necesitas <strong>un día</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Conservera y marismas de Santoña. <a class="btn" href="https://www.civitatis.com/es/santona/visita-fabrica-conservera-marismas-santona/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐟</b><span>La capital de la anchoa</span></div><div><b>⛰️</b><span>Monte Buciero</span></div><div><b>🏖️</b><span>Playa de Berria</span></div><div><b>🏰</b><span>Fuertes junto al mar</span></div><div><b>🦆</b><span>Marismas con aves</span></div></div>
 

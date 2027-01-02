@@ -66,6 +66,8 @@ Te cuento qué ver, sus curiosidades y una ruta de costa salvaje a pocos minutos
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Peñíscola</strong> está a hora y media de Valencia. El castillo se visita con entrada (unos <strong>5 €</strong>) y el casco antiguo es peatonal: aparca en los parkings del puerto o del paseo y sube andando.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Peñíscola. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/peniscola/free-tour-peniscola/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del Papa Luna</span></div><div><b>🐉</b><span>Juego de Tronos</span></div><div><b>🌊</b><span>Bufador</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>🏘️</b><span>Casco antiguo</span></div></div>
 

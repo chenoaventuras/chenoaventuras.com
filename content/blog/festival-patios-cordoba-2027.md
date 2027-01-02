@@ -59,6 +59,8 @@ En **2027** es del **lunes 3 al domingo 16 de mayo**. Te cuento cómo es y cómo
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el Festival de los Patios de Córdoba 2027 es del <strong>3 al 16 de mayo</strong>, según el calendario aprobado por el Ayuntamiento. <strong>Entrar es gratis</strong>. En 2026 abrieron 53 patios en cinco rutas, de <strong>11:00 a 14:00 y de 18:00 a 22:00</strong>; el horario de 2027 sale en primavera. Ve entre semana: un solo sábado de 2026 sumó 95.000 visitas.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por los patios de Córdoba. <a class="btn" href="https://www.civitatis.com/es/cordoba/visita-guiada-patios-cordoba/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌸</b><span>Patios con flores</span></div><div><b>🏆</b><span>Concurso</span></div><div><b>🆓</b><span>Entrada gratuita</span></div><div><b>🏘️</b><span>Judería</span></div><div><b>🕌</b><span>Mezquita</span></div></div>
 

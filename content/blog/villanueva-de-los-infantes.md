@@ -43,6 +43,8 @@ Te cuento qué ver 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Campo de Montiel</strong>, al sureste de Ciudad Real, cerca de Jaén y Albacete. <strong>Tiempo:</strong> <strong>Medio día</strong> para el casco histórico. Un día entero si sumas Ruidera.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour por Villanueva de los Infantes al completo. <a class="btn" href="https://www.civitatis.com/es/villanueva-de-los-infantes/visita-guiada-villanueva-infantes/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Plaza mayor</span></div><div><b>✒️</b><span>Quevedo</span></div><div><b>🐴</b><span>El Quijote</span></div><div><b>🛡️</b><span>Casonas con escudo</span></div><div><b>💧</b><span>Ruidera cerca</span></div></div>
 

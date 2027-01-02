@@ -68,6 +68,8 @@ Es gratis, no hay que reservar y es apta para casi todo el mundo. Te cuento cóm
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> <strong>Gratis</strong>. Es un sendero público: no hay entrada, ni reserva, ni permiso. <strong>Distancia y tiempo:</strong> La vuelta circular más habitual ronda los <strong>9-10 km</strong> y se hace en unas <strong>4 horas</strong> con paradas. Si solo quieres ver los puentes, puedes hacer ida y vuelta por el mismo camino.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Senderismo por los Cahorros de Monachil. <a class="btn" href="https://www.civitatis.com/es/granada/senderismo-cahorros-monachil/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puentes colgantes</span></div><div><b>🥾</b><span>Ruta circular</span></div><div><b>🧗</b><span>Escalada</span></div><div><b>🏞️</b><span>Desfiladero</span></div><div><b>💧</b><span>Acequia</span></div></div>
 

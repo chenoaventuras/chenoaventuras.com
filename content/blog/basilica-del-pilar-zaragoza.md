@@ -46,6 +46,8 @@ Qué ver dentro, cuánto cuesta la torre y dos bombas que nunca explotaron 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la basílica es <strong>gratis</strong>. Subir a la <strong>torre mirador</strong> cuesta <strong>6 €</strong>, y con la catedral de <strong>La Seo</strong>, <strong>12 €</strong>. La torre abre de <strong>viernes a domingo de 10:00 a 19:30</strong> y de <strong>lunes a jueves</strong> de 10:30 a 14:00 y de 15:00 a 19:30.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la basílica del Pilar. <a class="btn" href="https://www.civitatis.com/es/zaragoza/visita-guiada-basilica-pilar/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🙏</b><span>La Virgen</span></div><div><b>🎨</b><span>Goya en el techo</span></div><div><b>💣</b><span>Dos bombas</span></div><div><b>🛗</b><span>Torre mirador</span></div><div><b>🌉</b><span>El Ebro</span></div></div>
 

@@ -44,6 +44,8 @@ El **Retiro** se puede pasear sin más. Pero si sabes dónde mirar, es otra cosa
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>parque del Retiro</strong> abre todos los días desde las <strong>6:00</strong>, hasta las <strong>22:00</strong> de octubre a marzo y hasta las <strong>24:00</strong> de abril a septiembre. Entrar es <strong>gratis</strong>. Las <strong>barcas</strong> cuestan <strong>6 €</strong> de lunes a viernes y <strong>8 €</strong> en fin de semana, por 45 minutos y hasta 4 personas. El <strong>Palacio de Cristal</strong> está <strong>cerrado por obras</strong> hasta 2027.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por el Retiro. <a class="btn" href="https://www.civitatis.com/es/madrid/visita-guiada-parque-retiro/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚣</b><span>Barcas en el estanque</span></div><div><b>😈</b><span>El Ángel Caído</span></div><div><b>🌹</b><span>La Rosaleda</span></div><div><b>🐒</b><span>Foso de los monos</span></div><div><b>🌳</b><span>Más de 15.000 árboles</span></div></div>
 

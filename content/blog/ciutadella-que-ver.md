@@ -53,6 +53,8 @@ Además, es la mejor base para las calas del sur más famosas de Menorca y la ci
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>extremo oeste de Menorca</strong>, a unos 45 km de Mahón (unos 45 minutos en coche). <strong>Tiempo:</strong> <strong>Medio día</strong> para la ciudad. Úsala de base <strong>varios días</strong> para las calas del sur y del oeste. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. La catedral y algunos palacios y museos tienen entrada.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Observación de estrellas en Ciutadella. <a class="btn" href="https://www.civitatis.com/es/ciudadela/observacion-estrellas-ciudadela/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⚓</b><span>Puerto</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏘️</b><span>Ses Voltes</span></div><div><b>🛒</b><span>Mercado</span></div><div><b>🏰</b><span>Castillo de San Nicolás</span></div></div>
 

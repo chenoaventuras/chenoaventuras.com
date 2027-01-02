@@ -59,6 +59,8 @@ Mucha gente lo atraviesa solo de paso hacia Potes y Fuente Dé, pero merece para
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Desfiladero de La Hermida</strong> va de Panes (Asturias) a Potes (Cantabria) por la N-621 y se recorre en coche en unos 30 minutos (medio día con paradas). Es gratis, con carretera estrecha y muchas curvas: para solo en apartaderos y miradores. En La Hermida brotan aguas a unos 60 ºC que aprovecha un balneario.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Vía ferrata en el desfiladero de La Hermida. <a class="btn" href="https://www.civitatis.com/es/san-vicente-de-la-barquera/via-ferrata-desfiladero-hermida/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏞️</b><span>21 km de cañón</span></div><div><b>🚗</b><span>Carretera</span></div><div><b>♨️</b><span>Aguas termales</span></div><div><b>🌄</b><span>Mirador de Santa Catalina</span></div><div><b>🏔️</b><span>Picos de Europa</span></div></div>
 

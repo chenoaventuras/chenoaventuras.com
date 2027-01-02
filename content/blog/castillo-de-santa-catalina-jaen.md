@@ -42,6 +42,8 @@ Precio, horario, cuándo es gratis y cómo subir sin dejarte las piernas 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>3,50 €</strong> (1,50 € la reducida) y los <strong>miércoles por la tarde es gratis con reserva</strong>. En invierno abre de lunes a sábado de 10:00 a 18:00 y los domingos hasta las 15:00. El <strong>mirador de la Cruz es gratis y no cierra</strong>: es el mejor atardecer de la ciudad. Con <strong>hora y media</strong> lo ves todo.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Jaén. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/jaen/free-tour-jaen/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del siglo XIII</span></div><div><b>✝️</b><span>Mirador de la Cruz</span></div><div><b>🌅</b><span>El mejor atardecer</span></div><div><b>🫒</b><span>Mar de olivos</span></div><div><b>🆓</b><span>Gratis el miércoles</span></div></div>
 

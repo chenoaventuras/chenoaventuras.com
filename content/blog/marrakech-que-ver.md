@@ -49,6 +49,8 @@ También agobia un poco si llegas sin saber cómo funciona. Aquí tienes **qué 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> lo imprescindible de <strong>Marrakech</strong> es la plaza <strong>Jemaa el-Fna</strong>, los <strong>zocos</strong>, la <strong>madraza Ben Youssef</strong> (50 dírhams), el <strong>palacio de la Bahía</strong> (100), las <strong>Tumbas Saadíes</strong> (100) y el <strong>Jardín Majorelle</strong> (170, solo con entrada por internet). Con <strong>dos días</strong> ves la ciudad, y con tres o cuatro añades el desierto de Agafay o Essaouira. Necesitas <strong>pasaporte</strong>: con el DNI no entras.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Marrakech. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/marrakech/free-tour-marrakech/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐍</b><span>La plaza Jemaa el-Fna</span></div><div><b>🧺</b><span>Zocos por oficios</span></div><div><b>🕌</b><span>Palacios y madrazas</span></div><div><b>💙</b><span>Jardín Majorelle</span></div><div><b>🏜️</b><span>Desierto a 45 min</span></div></div>
 

@@ -44,6 +44,8 @@ Está a diez minutos andando de la Sagrada Família y tiene **mucha menos cola**
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Recinto Modernista de Sant Pau</strong> cuesta <strong>18 o 19 € por internet</strong> desde el 1 de enero de 2027. Abre todos los días a las <strong>9:30</strong> (cierra a las 17:00 en invierno y a las 18:30 de abril a octubre). Los menores de 12 años entran gratis. Calcula <strong>hora y media</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada al Recinto Modernista de Sant Pau. <a class="btn" href="https://www.civitatis.com/es/barcelona/entrada-recinto-modernista-sant-pau/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏥</b><span>Un hospital de cuento</span></div><div><b>🌈</b><span>Cúpulas de cerámica</span></div><div><b>🚇</b><span>Túneles bajo tierra</span></div><div><b>🌳</b><span>Jardines</span></div><div><b>🏅</b><span>Patrimonio de la Humanidad</span></div></div>
 

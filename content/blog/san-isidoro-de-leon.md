@@ -44,6 +44,8 @@ Al lado, en una vitrina, una copa que ha dado la vuelta al mundo. Te lo cuento t
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>basílica es gratis</strong>; el <strong>museo</strong> (Panteón, tesoro, cáliz de doña Urraca y claustro) se paga: unos <strong>5 o 6 €</strong> por libre y unos <strong>8 €</strong> con guía. Abre de martes a sábado mañana y tarde, y los domingos solo por la mañana. <strong>Los lunes cierra.</strong> Dedícale entre <strong>una hora y hora y media</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada a San Isidoro. <a class="btn" href="https://www.civitatis.com/es/leon/visita-museo-san-isidoro-leon/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Panteón real</span></div><div><b>🎨</b><span>Frescos del siglo XII</span></div><div><b>🏆</b><span>Cáliz de Urraca</span></div><div><b>📜</b><span>Cortes de 1188</span></div><div><b>⛪</b><span>Basílica gratis</span></div></div>
 

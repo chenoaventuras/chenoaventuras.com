@@ -42,6 +42,8 @@ Las de **2027 ya tienen fecha**. Te cuento cuándo son, qué se ve dentro del ca
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>Javieradas 2027</strong> son el <strong>domingo 7 de marzo</strong> y el <strong>sábado 13 de marzo</strong>. El castillo se visita todo el año, salvo Navidad y Año Nuevo; la entrada ronda los <strong>3,50 o 4 €</strong> y se tarda <strong>una hora</strong>. Está a <strong>52 km de Pamplona</strong> y a 8 de Sangüesa.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Olite, Leyre, Javier y Ujué en un día. <a class="btn" href="https://www.civitatis.com/es/pamplona/olite-leyre-castillo-javier-ujue/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del siglo X</span></div><div><b>🚶</b><span>Javieradas en marzo</span></div><div><b>💀</b><span>Danza de la muerte</span></div><div><b>🅿️</b><span>Aparcamiento gratis</span></div><div><b>⛰️</b><span>Prepirineo navarro</span></div></div>
 

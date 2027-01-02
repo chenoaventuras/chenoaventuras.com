@@ -50,6 +50,8 @@ Lo mejor es que la puedes adaptar: desde un paseo de un par de horas hasta un d�
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ruta del río Borosa</strong>: <strong>gratis</strong> y sin reserva. Opción corta hasta la Cerrada de Elías: 8-10 km ida y vuelta (2-3 h), casi llana. Opción completa hasta la laguna de Aguas Negras: 21-24 km ida y vuelta, un día entero.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour por el Parque Natural de las Sierras de Cazorla (río Borosa). <a class="btn" href="https://www.civitatis.com/es/cazorla/tour-sierras-cazorla/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="article__callout">🚧 <strong>Ojo con la Cerrada de Elías</strong>, el tramo de las pasarelas. Los temporales de principios de 2026 lo destrozaron y se han colocado pasarelas nuevas <strong>en helicóptero</strong>. Mientras duran las obras se <strong>rodea por la pista forestal</strong> y el resto se puede hacer. La reapertura completa estaba prevista antes de acabar 2026: pregunta en el <strong>centro de visitantes Torre del Vinagre</strong> si ya se pasa.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

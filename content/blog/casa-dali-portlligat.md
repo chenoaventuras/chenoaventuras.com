@@ -66,6 +66,8 @@ Te cuento su historia, cómo conseguir entrada (se agotan) y qué ver 👇
 
 <div class="article__callout">🔒 <strong>Ojo con las fechas:</strong> la casa <strong>cierra del 7 de enero al 11 de febrero de 2027</strong> y reabre el <strong>12 de febrero</strong>. Mientras tanto sigue abierto el <a href="/blog/teatro-museo-dali-figueres.html">Teatro-Museo Dalí de Figueres</a>, que el 6 de enero es gratis con reserva. Fechas de la <a href="https://www.salvador-dali.org/es/visita/casa-salvador-dali/" target="_blank" rel="noopener">web oficial</a>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Cadaqués: paseo en el barco de Dalí con baño. <a class="btn" href="https://www.getyourguide.es/port-lligat-l150580/cadaques-salvador-dali-boat-tour-with-swimming-stop-t1394437/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la cala de <strong>Portlligat</strong>, a 15 minutos andando de Cadaqués (Girona). <strong>Reserva:</strong> Solo se visita en <strong>grupos pequeños con hora</strong>. Reserva online con días o semanas de antelación. <strong>Horario:</strong> Nov-21 mar: <strong>martes a domingo, 10:30-18:00</strong>. 22 mar-oct: todos los días (9:30-20:00 del 14 de junio al 12 de septiembre). Cierre de invierno (en 2027, del 7 de enero al 11 de febrero).</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

@@ -46,6 +46,8 @@ Cómo reservar y por qué la ciudad está llena de torres 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> cuesta <strong>8 €</strong> (reducida, 6 €) e incluye la cámara oscura con guía, dos salas y la terraza. Dura <strong>45 minutos</strong> y hay que <strong>reservar</strong>. Abre todos los días de <strong>10:00 a 18:00</strong>, y hasta las <strong>20:00</strong> de mayo a septiembre.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la catedral y la Torre Tavira. <a class="btn" href="https://www.civitatis.com/es/cadiz/visita-catedral-torre-tavira/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔭</b><span>Cámara oscura</span></div><div><b>🗼</b><span>45 m sobre el mar</span></div><div><b>🌊</b><span>Mar por tres lados</span></div><div><b>⛵</b><span>Torres de mercaderes</span></div><div><b>⏱️</b><span>45 minutos</span></div></div>
 

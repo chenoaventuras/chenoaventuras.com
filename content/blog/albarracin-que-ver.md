@@ -79,6 +79,8 @@ Y a 15 minutos tienes los **Pinares de Rodeno**: rocas rojas, pinturas rupestres
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>Sierra de Albarracín</strong>, a unos <strong>35-40 minutos de Teruel</strong> en coche. <strong>Tiempo:</strong> El pueblo se ve en <strong>medio día</strong>. Si sumas los Pinares de Rodeno o alguna ruta, cuenta un día entero o quédate a dormir. <strong>Precio:</strong> Pasear y subir a la muralla es <strong>gratis</strong>. Catedral <strong>5,50 €</strong>, castillo <strong>4,50 €</strong> y visita guiada «Albarracín + Catedral» <strong>8,50 €</strong>; menores de 10, gratis.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Albarracín. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/albarracin/free-tour-albarracin/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla</span></div><div><b>🏘️</b><span>Casas rosadas</span></div><div><b>🌉</b><span>Río Guadalaviar</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🏔️</b><span>Pinares</span></div></div>
 

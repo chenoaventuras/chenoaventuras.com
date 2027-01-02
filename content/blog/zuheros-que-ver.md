@@ -44,6 +44,8 @@ Te cuento qué ver y cómo organizar la visita 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de <strong>Córdoba</strong>, en las Sierras Subbéticas, a algo más de una hora de la capital. <strong>Tiempo:</strong> Medio día para el pueblo. Un día entero si visitas la cueva y haces la ruta del Bailón. <strong>Cuándo ir:</strong> A finales de invierno, con los <strong>almendros en flor</strong>, o en primavera y otoño para caminar.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour privado por Zuheros. <a class="btn" href="https://www.civitatis.com/es/zuheros/tour-privado-zuheros/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo en la roca</span></div><div><b>🏘️</b><span>Pueblo blanco</span></div><div><b>🦇</b><span>Cueva prehistórica</span></div><div><b>🥾</b><span>Cañón del Bailón</span></div><div><b>🧀</b><span>Queso de cabra</span></div></div>
 

@@ -53,6 +53,8 @@ Te cuento qué ver en el pueblo de Cazorla, las rutas imprescindibles, los puebl
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Sierra de Cazorla</strong> está en el este de Jaén, a unos 100 km de la capital, y Cazorla es la puerta de entrada. Es el mayor parque natural de España (más de 200.000 hectáreas, declarado en 1986). Entrar al parque y hacer sus rutas es gratis; algunos monumentos y visitas guiadas se pagan. Cuenta un fin de semana como mínimo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Cazorla + cata de aceite. <a class="btn" href="https://www.civitatis.com/es/cazorla/visita-guiada-cazorla-cata-aceite/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Nacimiento del Guadalquivir</span></div><div><b>🏰</b><span>Castillo de la Yedra</span></div><div><b>⛪</b><span>Ruinas de Santa María</span></div><div><b>💦</b><span>Cerrada del Utrero</span></div><div><b>🏘️</b><span>La Iruela</span></div></div>
 

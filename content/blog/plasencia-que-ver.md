@@ -50,6 +50,8 @@ Pero la ciudad tiene mucho más: una muralla que se recorre gratis, una plaza ll
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> Con <strong>un día</strong> ves lo principal andando. La entrada a las <strong>catedrales cuesta 10 €</strong> y los lunes están cerradas; la <strong>Torre Lucía y la muralla son gratis</strong>. Está a 79 km de Cáceres, 128 de Salamanca y unos 250 de Madrid. Es la mejor base para combinar con el Jerte y Monfragüe.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Plasencia con entrada a la catedral. <a class="btn" href="https://www.civitatis.com/es/plasencia/visita-guiada-plasencia/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Dos catedrales en una</span></div><div><b>🏰</b><span>Muralla y Torre Lucía</span></div><div><b>🕰️</b><span>El Abuelo Mayorga</span></div><div><b>✡️</b><span>Barrio judío</span></div><div><b>🌸</b><span>Puerta del Jerte</span></div><div><b>🌶️</b><span>Pimentón de La Vera</span></div></div>
 

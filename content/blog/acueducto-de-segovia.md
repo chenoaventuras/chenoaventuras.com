@@ -72,6 +72,8 @@ guiaTitulo: 'Guía Segovia en PDF'
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Acueducto de Segovia</strong> es <strong>gratis</strong> y se ve a cualquier hora. Su punto más alto está en la <strong>plaza del Azoguejo</strong>; para verlo desde arriba, sube por las <strong>escaleras del Postigo</strong>. ¿Buscas la ruta por toda la ciudad? Está en <a href="/blog/segovia-que-ver.html">qué ver en Segovia en un día</a>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Acueducto y desarenador de San Gabriel, con guía. <a class="btn" href="https://www.civitatis.com/es/segovia/acueducto-segovia-desarenador-san-gabriel/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>167 arcos</span></div><div><b>📏</b><span>28 metros de alto</span></div><div><b>🪨</b><span>Sin cemento</span></div><div><b>😈</b><span>La leyenda del diablo</span></div><div><b>🆓</b><span>Gratis</span></div></div>
 

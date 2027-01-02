@@ -46,6 +46,8 @@ Te cuento cómo llegar, qué ver y cómo organizar el día 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Baelo Claudia</strong> (Bolonia, Tarifa): cierra los lunes; entrada <strong>gratis para ciudadanos de la UE</strong> y 1,50 € para el resto. Calcula de 1,5 a 2 h. Del 21 de septiembre al 20 de marzo abre de martes a sábado de 9:00 a 18:00 (según la web oficial; confirma el calendario).</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por las ruinas de Baelo Claudia. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/tarifa/free-tour-bolonia-baelo-claudia/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Baelo Claudia</span></div><div><b>🏜️</b><span>Duna de Bolonia</span></div><div><b>🏖️</b><span>Playa</span></div><div><b>🎟️</b><span>Entrada</span></div><div><b>🅿️</b><span>Aparcamiento</span></div></div>
 

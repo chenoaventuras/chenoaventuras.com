@@ -42,6 +42,8 @@ Te cuento qué ver y cómo organizarte un domingo en Teguise 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Aparcar:</strong> El centro se peatoniza ese día. Aparca en las <strong>afueras</strong>: los aparcamientos se llenan pronto. Llega temprano. <strong>Cuánto tiempo:</strong> El centro histórico es pequeño (1,5 km). Con 2-3 horas ves lo principal; con el castillo, media mañana.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Teguise. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/teguise/free-tour-teguise/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛍️</b><span>Mercadillo del domingo</span></div><div><b>🏘️</b><span>Casas blancas</span></div><div><b>⛪</b><span>Iglesia</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🅿️</b><span>Aparcar</span></div></div>
 

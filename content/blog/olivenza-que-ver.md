@@ -58,6 +58,8 @@ Te cuento su curiosa historia y qué ver en uno de los pueblos más bonitos de E
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la frontera con Portugal, a unos <strong>25 minutos de Badajoz</strong> y a menos de una hora de Elvas, ya en Portugal. <strong>Tiempo:</strong> Con <strong>medio día</strong> ves lo principal. Combínalo con Badajoz o con Elvas para hacer un día completo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Olivenza. <a class="btn" href="https://www.civitatis.com/es/olivenza/visita-guiada-olivenza/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🇵🇹</b><span>Pasado portugués</span></div><div><b>🏰</b><span>Castillo</span></div><div><b>⛪</b><span>Santa María Magdalena</span></div><div><b>🖼️</b><span>Azulejos</span></div><div><b>🍊</b><span>Naranjas</span></div></div>
 

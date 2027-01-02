@@ -62,6 +62,8 @@ Se llega con una ruta corta y fácil, y en verano es una de las mejores piscinas
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Distancia:</strong> Unos <strong>6 km ida y vuelta</strong> desde el Centro de Interpretación, en torno a <strong>2 horas</strong> sin contar el rato en las pozas. <strong>Precio:</strong> <strong>Gratis</strong>. El aparcamiento está junto al Centro de Interpretación de la Reserva.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour en 4x4 por Los Pilones y cascadas del Jerte. <a class="btn" href="https://www.civitatis.com/es/jerte/tour-valle-jerte/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💧</b><span>Pozas naturales</span></div><div><b>🍒</b><span>Valle de los cerezos</span></div><div><b>🪨</b><span>Granito pulido</span></div><div><b>🥾</b><span>Ruta corta</span></div><div><b>🌊</b><span>Garganta de los Infiernos</span></div></div>
 

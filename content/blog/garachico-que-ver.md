@@ -50,6 +50,8 @@ Qué ver, cuándo bañarse y cómo montarte el día por el noroeste 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> báñate en las piscinas naturales de <strong>El Caletón</strong> (gratis), sube al <strong>castillo de San Miguel</strong>, pasea por la <strong>plaza de la Libertad</strong> y busca la <strong>Puerta de Tierra</strong>, la entrada a un puerto que ya no existe. Con <strong>3 horas</strong> lo ves; con baño y comida, medio día. Si hay <strong>bandera roja</strong>, no te metas.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Garachico. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/garachico/free-tour-garachico/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏊</b><span>Piscinas de lava</span></div><div><b>🆓</b><span>Baño gratis</span></div><div><b>🌋</b><span>Erupción de 1706</span></div><div><b>🏰</b><span>Castillo del XVI</span></div><div><b>🪨</b><span>Roque en el mar</span></div></div>
 

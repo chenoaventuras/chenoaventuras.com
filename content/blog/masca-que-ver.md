@@ -44,6 +44,8 @@ Aquí tienes las dos cosas bien separadas: el caserío, que es gratis, y el barr
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> ver el <strong>caserío de Masca es gratis</strong> y no se reserva. Bajar el <strong>barranco</strong> sí: hace falta entrada (<strong>40,66 €</strong> para no residentes), casco, llegar en la <strong>guagua 355</strong> y volver <strong>en barco</strong> hasta Los Gigantes, que se paga aparte. Abre de <strong>miércoles a sábado</strong> y la edad mínima son <strong>8 años</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Barranco de Masca con guía, entrada y barco. <a class="btn" href="https://www.civitatis.com/es/los-gigantes/senderismo-masca-barco-gigantes/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Caserío de 86 vecinos</span></div><div><b>🥾</b><span>Barranco con reserva</span></div><div><b>⛴️</b><span>Vuelta en barco</span></div><div><b>🛣️</b><span>Carretera de curvas</span></div><div><b>🌴</b><span>Palmeras y roca</span></div></div>
 

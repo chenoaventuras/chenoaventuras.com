@@ -53,6 +53,8 @@ Te cuento qué ver, la historia del castillo y sus presos, la de las ferias y c�
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> A unos <strong>50 km de Valladolid</strong> y 155 de Madrid. <strong>Tiempo:</strong> <strong>Medio día</strong> para el castillo, la plaza y el palacio. <strong>Castillo de la Mota:</strong> abre de lunes a sábado de 11:00 a 14:00 y de 16:00 a 18:00 (19:00 en verano); domingos, solo por la mañana.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Medina del Campo. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/medina-del-campo/free-tour-medina-campo/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo de la Mota</span></div><div><b>🗼</b><span>Torre del homenaje</span></div><div><b>🧱</b><span>Murallas de ladrillo</span></div><div><b>🏘️</b><span>Plaza Mayor</span></div><div><b>🏛️</b><span>Palacio Dueñas</span></div></div>
 

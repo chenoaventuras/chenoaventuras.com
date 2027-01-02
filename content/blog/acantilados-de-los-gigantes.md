@@ -44,6 +44,8 @@ Los **acantilados de Los Gigantes** se ven gratis desde tierra. Pero donde impre
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el mejor sitio para verlos <strong>gratis</strong> es el <strong>mirador de Archipenque</strong>, con aparcamiento al lado. Para verlos de cerca, un <strong>barco</strong> desde el puerto de Los Gigantes, y de paso es fácil cruzarse con <strong>calderones y delfines</strong>. Mejor hora desde tierra: <strong>a última de la tarde</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Kayak y snorkel en Los Gigantes. <a class="btn" href="https://www.civitatis.com/es/los-gigantes/tour-kayak-los-gigantes/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>600 m en vertical</span></div><div><b>🐬</b><span>Calderones y delfines</span></div><div><b>🆓</b><span>Mirador gratis</span></div><div><b>🛶</b><span>Kayak al pie</span></div><div><b>🌅</b><span>Atardecer</span></div></div>
 

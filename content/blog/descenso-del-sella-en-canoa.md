@@ -47,6 +47,8 @@ Es el plan estrella de Asturias: remas un rato, paras en una playita, te comes e
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>descenso del Sella en canoa</strong> sale de <strong>Arriondas</strong> y cuesta <strong>unos 35 €</strong> por adulto y <strong>25 €</strong> por niño, con canoa, chaleco, bidón estanco y vuelta incluida. Eliges sobre la marcha dónde acabar: <strong>8, 13 o 15-17 km</strong> (de 2 a 6 horas). Se sale entre las <strong>11:00 y las 14:00</strong>. Desde los <strong>5 o 6 años</strong>, sabiendo nadar.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Descenso del Sella en canoa. <a class="btn" href="https://www.civitatis.com/es/cangas-onis/descenso-sella/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🛶</b><span>Sin experiencia</span></div><div><b>💶</b><span>Unos 35 €</span></div><div><b>⏱️</b><span>De 2 a 6 horas</span></div><div><b>👨‍👩‍👧</b><span>Desde 5-6 años</span></div><div><b>🐶</b><span>Algunas, con perro</span></div></div>
 <figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/descenso-del-sella-en-canoa/orilla.webp" alt="Río Sella con una playa de cantos rodados y montañas al fondo" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Una de las playitas donde se para a comer.</figcaption></figure>

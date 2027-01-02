@@ -50,6 +50,8 @@ Además, Ponferrada es la puerta de entrada a **Las Médulas**, otro de los pais
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Castillo de los Templarios de Ponferrada</strong> (León) cuesta <strong>6 €</strong> (reducida 4 €) y es <strong>gratis los miércoles</strong>. Abre de martes a domingo de <strong>10:00 a 14:00</strong> y por la tarde desde las <strong>16:00</strong> (16:30 de abril a septiembre); <strong>cierra los lunes</strong>. Se ve en unos 90 minutos.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour de los misterios y leyendas de Ponferrada. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/ponferrada/free-tour-misterios-leyendas/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo templario</span></div><div><b>🧱</b><span>Murallas</span></div><div><b>⛪</b><span>Basílica de la Encina</span></div><div><b>🌙</b><span>Noche Templaria</span></div><div><b>⛏️</b><span>Las Médulas</span></div></div>
 

@@ -44,6 +44,8 @@ Tranquilidad: también hay piscinas para flotar sin más. Precios y fechas de **
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Aqualandia</strong> abre en 2027 del <strong>22 de mayo al 26 de septiembre</strong>, desde las <strong>10:00</strong>. La entrada de adulto cuesta <strong>41 €</strong> en temporada baja y <strong>43 €</strong> en alta, y por internet, <strong>desde 35 €</strong>. Los <strong>menores de 4 años</strong> entran gratis. El <strong>aparcamiento es gratis</strong> y puedes <strong>llevar tu comida</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada a Aqualandia. <a class="btn" href="https://www.civitatis.com/es/benidorm/entrada-aqualandia/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎢</b><span>Toboganes de vértigo</span></div><div><b>🌊</b><span>Piscina de olas</span></div><div><b>👶</b><span>Zona infantil</span></div><div><b>🧺</b><span>Picnic permitido</span></div><div><b>🅿️</b><span>Parking gratis</span></div></div>
 

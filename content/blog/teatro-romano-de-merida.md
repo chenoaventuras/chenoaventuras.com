@@ -48,6 +48,8 @@ Qué entrada coger, qué horario tiene y cómo ver también lo demás 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el teatro y el anfiteatro van en la misma entrada: <strong>13 €</strong> (reducida, 6 €). Por <strong>17 €</strong> (reducida, 8 €) tienes el <strong>conjunto completo</strong>, con la Alcazaba, el Circo y más, y <strong>no caduca</strong>. En invierno abre de <strong>9:00 a 18:30</strong> y de abril a septiembre, hasta las <strong>21:00</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour de los fantasmas romanos de Mérida. <a class="btn" href="https://www.civitatis.com/es/merida/tour-fantasmas-romanos-merida/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>El teatro</span></div><div><b>🏟️</b><span>El anfiteatro</span></div><div><b>🏺</b><span>El museo romano</span></div><div><b>🏛️</b><span>Más monumentos</span></div><div><b>🌙</b><span>Teatro de noche</span></div></div>
 

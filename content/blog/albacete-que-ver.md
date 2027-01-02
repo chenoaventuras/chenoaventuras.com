@@ -42,6 +42,8 @@ Te cuento cómo verla en un día y qué puertas son gratis 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> lo imprescindible es el <strong>Pasaje de Lodares</strong> (gratis), la <strong>catedral</strong> con sus pinturas, el <strong>Museo de la Cuchillería</strong> (3 €) y el <strong>refugio antiaéreo del Altozano</strong> (gratis, con cita previa). Con <strong>un día</strong> tienes de sobra. En tren rápido estás a hora y media de Madrid. Si puedes elegir fecha, ve en la <strong>Feria: del 7 al 17 de septiembre</strong>.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Albacete. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/albacete/free-tour-albacete/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Pasaje de Lodares</span></div><div><b>🔪</b><span>Museo de navajas</span></div><div><b>⛪</b><span>Catedral pintada</span></div><div><b>💣</b><span>Refugio bajo la plaza</span></div><div><b>🍢</b><span>Tapeo del bueno</span></div></div>
 

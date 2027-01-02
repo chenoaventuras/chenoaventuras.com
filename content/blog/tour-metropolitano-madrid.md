@@ -44,6 +44,8 @@ Así es la visita al estadio del Atlético de Madrid 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada al <strong>museo y al estadio</strong> cuesta unos <strong>25 €</strong> (niños de 4 a 13 años, menos). Abre <strong>todos los días desde las 11:00</strong>, hasta las <strong>19:00</strong> en invierno y las <strong>20:00</strong> en primavera y verano. Los <strong>días de partido</strong> cambia. Metro <strong>Estadio Metropolitano</strong> (línea 7). Calcula <strong>dos horas</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada al estadio y museo del Atleti. <a class="btn" href="https://www.civitatis.com/es/madrid/tour-estadio-metropolitano/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏟️</b><span>Un estadio de 70.000</span></div><div><b>👕</b><span>El vestuario</span></div><div><b>🚪</b><span>El túnel al campo</span></div><div><b>🥽</b><span>Realidad virtual</span></div><div><b>🏆</b><span>El museo</span></div></div>
 

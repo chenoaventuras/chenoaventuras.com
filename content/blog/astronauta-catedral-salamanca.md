@@ -67,6 +67,8 @@ Te cuento dónde está cada uno y su historia 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>astronauta</strong> está en la Puerta de Ramos de la Catedral Nueva de Salamanca (se añadió en la restauración de 1992) y la <strong>rana</strong>, en la fachada de la Universidad, a 3 minutos andando. Los dos se ven gratis desde la calle y encontrarlos lleva media hora; entrar a la catedral o a la Universidad es de pago.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Salamanca. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/salamanca/free-tour-salamanca/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧑‍🚀</b><span>Astronauta</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🐸</b><span>Rana de la Universidad</span></div><div><b>🔎</b><span>Cómo encontrarlos</span></div><div><b>📸</b><span>Fotos</span></div></div>
 

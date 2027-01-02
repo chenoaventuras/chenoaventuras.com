@@ -63,6 +63,8 @@ Te cuento **cuándo es en 2027**, a qué hora pasa cada cosa y dónde ponerte pa
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Descenso del Sella 2027</strong> será, previsiblemente, el <strong>sábado 7 de agosto</strong>. Sale a las <strong>12:00</strong> del puente de <strong>Arriondas</strong> y acaba en <strong>Ribadesella</strong>, tras unos <strong>20 km</strong>. Los primeros llegan poco después de las 13:00. Verlo es <strong>gratis</strong>. La organización aún no ha publicado la fecha oficial.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Descenso del Sella en canoa. <a class="btn" href="https://www.civitatis.com/es/cangas-onis/descenso-sella/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="article__callout">🛶 <strong>¿Lo que quieres es remar tú?</strong> No hace falta que sea agosto ni que compitas. Tienes precios, recorridos y horarios en <a href="/blog/descenso-del-sella-en-canoa.html">bajar el Sella en canoa</a>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

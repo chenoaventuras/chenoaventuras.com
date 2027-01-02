@@ -46,6 +46,8 @@ Qué entrada coger, cómo subir a las torres y dónde está el astronauta 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>10 €</strong> e incluye las <strong>dos catedrales</strong>, el claustro y la audioguía. Abre todos los días de <strong>10:00 a 18:00</strong>, con último acceso a las 17:15. Las <strong>torres (Ieronimus)</strong> se pagan aparte: <strong>6 €</strong>. El <strong>astronauta</strong> está fuera y es gratis.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la catedral de Salamanca. <a class="btn" href="https://www.civitatis.com/es/salamanca/visita-guiada-catedral-salamanca/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Dos catedrales</span></div><div><b>🐓</b><span>Torre del Gallo</span></div><div><b>🗼</b><span>Pasarelas y torres</span></div><div><b>👨‍🚀</b><span>El astronauta</span></div><div><b>🎧</b><span>Audioguía incluida</span></div></div>
 

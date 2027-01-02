@@ -45,6 +45,8 @@ Te cuento cuánto cuesta en 2027, qué ver dentro y cómo organizarte para no qu
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Park Güell</strong>: la Zona Monumental cuesta <strong>18 €</strong> (7-12 años y mayores de 65, 13,50 €; menores de 7 gratis) y se entra con <strong>hora reservada</strong>: compra online, que se agota. Abre desde las 9:30. Los jardines y el bosque que la rodean son gratis.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por el Park Güell. <a class="btn" href="https://www.civitatis.com/es/barcelona/visita-guiada-parque-guell/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦎</b><span>El dragón</span></div><div><b>🪑</b><span>Banco ondulante</span></div><div><b>🏛️</b><span>86 columnas</span></div><div><b>🏙️</b><span>Vistas de Barcelona</span></div><div><b>🎟️</b><span>18 €</span></div></div>
 

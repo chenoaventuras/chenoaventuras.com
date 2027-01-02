@@ -46,6 +46,8 @@ Cuánto cuesta, por dónde se sube y la hora en la que es gratis 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> subir cuesta <strong>8 €</strong> (reducida, 5 €) y es <strong>gratis los martes de 14:00 a 16:00</strong>. En invierno abre de martes a domingo de <strong>10:00 a 18:00</strong> y cierra los lunes. Se recorren <strong>1.400 metros</strong> en dos tramos, con la misma entrada. Calcula hora y media.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Ávila. <a class="btn" href="https://www.civitatis.com/es/avila/visita-guiada-avila/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>87 torreones</span></div><div><b>🚶</b><span>1.400 m por arriba</span></div><div><b>🚪</b><span>9 puertas</span></div><div><b>🌙</b><span>Visitas de noche</span></div><div><b>📸</b><span>Los Cuatro Postes</span></div></div>
 

@@ -59,6 +59,8 @@ Aquí tienes la **hora y la duración exactas en 105 municipios**, los mejores s
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el eclipse <strong>total</strong> del <strong>2 de agosto de 2027</strong> se verá en <strong>Ceuta</strong> (4 min 49 s), <strong>Tarifa</strong> (4 min 38 s), <strong>Melilla</strong> (4 min 34 s), <strong>Marbella</strong> (3 min 17 s), <strong>Cádiz</strong> (2 min 55 s) y <strong>Málaga</strong> (1 min 49 s), entre las <strong>10:45 y las 10:52</strong>. En <strong>Sevilla, Granada capital y el resto de España</strong> será <strong>parcial</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Eclipse solar 2027 en Vejer con flamenco y tapas. <a class="btn" href="https://www.civitatis.com/es/vejer-de-la-frontera/eclipse-solar-2027-vejer/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌑</b><span>Noche a las 10:45</span></div><div><b>⏱️</b><span>Casi 5 min en Ceuta</span></div><div><b>🗺️</b><span>105 municipios</span></div><div><b>🏖️</b><span>Playas y pueblos</span></div><div><b>🚆</b><span>Cómo moverte</span></div><div><b>🕶️</b><span>Gafas sin riesgo</span></div></div>
 

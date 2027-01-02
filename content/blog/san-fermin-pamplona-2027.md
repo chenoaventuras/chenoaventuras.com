@@ -63,6 +63,8 @@ En **2027** son del **martes 6 al miércoles 14 de julio**. Esto es lo que neces
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>San Fermín 2027 es del martes 6 al miércoles 14 de julio</strong>. El <strong>chupinazo</strong> es el <strong>6 a las 12:00</strong> y hay <strong>encierro</strong> cada mañana a las <strong>8:00</strong>, del 7 al 14. <em>El programa completo sale en junio.</em></div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour de los Sanfermines. <a class="btn" href="https://www.civitatis.com/es/pamplona/tour-sanfermines/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚀</b><span>Chupinazo el 6</span></div><div><b>🐂</b><span>Encierro a las 8:00</span></div><div><b>🧣</b><span>Pañuelo rojo</span></div><div><b>🎆</b><span>Fiestas de noche</span></div><div><b>🛏️</b><span>Reserva ya</span></div></div>
 

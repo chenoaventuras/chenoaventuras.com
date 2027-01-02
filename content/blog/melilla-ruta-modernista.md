@@ -45,6 +45,8 @@ Te propongo una ruta a pie por el llamado **Triángulo de Oro**, edificio a edif
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde empieza:</strong> En la <strong>Plaza de España</strong>, junto al puerto y a Melilla la Vieja. <strong>Tiempo:</strong> Entre <strong>hora y media y dos horas</strong>, a pie y en llano. <strong>Precio:</strong> <strong>Gratis</strong>: casi todo se ve desde la calle. También hay tours guiados.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour por la Melilla modernista. <a class="btn" href="https://www.civitatis.com/es/melilla/tour-melilla-modernista/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Palacio de la Asamblea</span></div><div><b>🏘️</b><span>Plaza de España</span></div><div><b>🏠</b><span>Casa Melul</span></div><div><b>🏗️</b><span>Enrique Nieto</span></div><div><b>🥾</b><span>Ruta a pie</span></div></div>
 

@@ -71,6 +71,8 @@ Te cuento por qué se llama así, qué queda de la torre romana y si se puede su
 
 <div class="article__callout">⚠️ <strong>La torre está cerrada por dentro.</strong> La <a href="https://www.torredeherculesacoruna.com/torre/es?argIdioma=es" target="_blank" rel="noopener">web oficial</a> avisa de que sigue cerrada <strong>hasta nuevo aviso</strong> por obras en la instalación eléctrica (consultada el 29 de diciembre de 2026). El parque, las esculturas y las vistas siguen abiertos. Mira la web antes de ir.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por el Parque Escultórico de la Torre de Hércules. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/la-coruna/free-tour-torre-hercules/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la península de A Coruña, a unos <strong>2 km del centro</strong>, rodeada por un gran parque junto al mar. <strong>Tiempo:</strong> el parque, <strong>una hora</strong>; subir a la torre, cuando abre, otra más. <strong>Precio:</strong> el parque es <strong>gratis</strong>. La torre cuesta <strong>3 €</strong> (1,50 € reducida) y es gratis los lunes.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

@@ -44,6 +44,8 @@ Te cuento qué ver, cuánto cuestan los museos y cómo montarte el día 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> lo imprescindible de <strong>Sitges</strong> es la iglesia de Sant Bartomeu sobre el mar, el <strong>Cau Ferrat</strong> y el Maricel (entrada conjunta, <strong>12 €</strong>), el casco antiguo, la playa de Sant Sebastià y las casas de los «americanos». Se ve en <strong>un día</strong>. En tren son unos 35-45 minutos desde Barcelona.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Sitges. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/sitges/free-tour-sitges/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Una iglesia sobre el mar</span></div><div><b>🎨</b><span>Dos cuadros de El Greco</span></div><div><b>🏖️</b><span>Playas al lado del tren</span></div><div><b>🏛️</b><span>Casas de indianos</span></div><div><b>🍷</b><span>Vino de malvasía</span></div></div>
 

@@ -44,6 +44,8 @@ Las **cuevas de Sorbas** están en Almería, entre el desierto de Tabernas y Moj
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la visita normal a las <strong>cuevas de Sorbas</strong> es la <strong>Ruta Básica</strong>: <strong>1 h 30 a 2 horas</strong>, con guía, casco y luz. Cuesta <strong>22 €</strong> los adultos y <strong>15 €</strong> los niños de 3 a 11 años. Hay visitas <strong>todos los días</strong>, pero <strong>siempre con reserva</strong> (950 364 704).</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita a las cuevas de Sorbas. <a class="btn" href="https://www.civitatis.com/es/almeria/espeleologia-cuevas-sorbas/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>💎</b><span>Paredes de cristales</span></div><div><b>⛑️</b><span>Casco y luz</span></div><div><b>🕳️</b><span>Más de 1.000 cuevas</span></div><div><b>👨‍👩‍👧</b><span>Apta para familias</span></div><div><b>🌡️</b><span>Fresquita en verano</span></div></div>
 

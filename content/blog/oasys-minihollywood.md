@@ -44,6 +44,8 @@ Antes de ir hay algo que tienes que saber: **no abre todo el año** 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> según su calendario oficial, Oasys MiniHollywood está <strong>cerrado del 31 de diciembre de 2026 al 26 de febrero de 2027</strong>. Reabre el sábado <strong>27 de febrero</strong>. La entrada en taquilla cuesta <strong>30 € (adulto) y 20 € (de 4 a 12 años)</strong>, y 27 y 17 € en su web sin posibilidad de devolución. Los shows del Oeste son a las <strong>12:00 y a las 17:00</strong>. Reserva el <strong>día entero</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada a Oasys MiniHollywood. <a class="btn" href="https://www.civitatis.com/es/tabernas/entrada-oasys-minihollywood/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🤠</b><span>Tiroteo en la plaza</span></div><div><b>💃</b><span>Cancán en el saloon</span></div><div><b>🦁</b><span>Más de 800 animales</span></div><div><b>🎬</b><span>Decorado de cine</span></div><div><b>💦</b><span>Piscinas en verano</span></div></div>
 

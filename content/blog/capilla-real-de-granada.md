@@ -42,6 +42,8 @@ Entradas, horario y las leyendas de los sepulcros 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> cuesta <strong>7 €</strong> (estudiantes, 5 €) con audioguía en el móvil. Abre de <strong>lunes a sábado de 10:00 a 18:30</strong> y los <strong>domingos de 11:30 a 18:30</strong>. La <strong>catedral</strong>, pegada, se paga aparte: otros <strong>7 €</strong>. No se pueden hacer <strong>fotos</strong>. Cierra el 25 de diciembre y el 1 de enero.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la catedral y la Capilla Real. <a class="btn" href="https://www.civitatis.com/es/granada/visita-catedral-capilla-real/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Los Reyes Católicos</span></div><div><b>⚰️</b><span>La cripta</span></div><div><b>🖼️</b><span>Los cuadros de Isabel</span></div><div><b>⚔️</b><span>La espada</span></div><div><b>⛪</b><span>La catedral, al lado</span></div></div>
 

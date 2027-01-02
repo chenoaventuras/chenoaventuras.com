@@ -61,6 +61,8 @@ Te cuento qué ver, horarios y precios 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en Monforte no te pierdas el <strong>Colegio de la Antigua</strong> y sus dos cuadros de El Greco (5 €), el <strong>monte de San Vicente</strong>, la <strong>Ponte Vella</strong> y el <strong>Museo de las Clarisas</strong> (5 €). Con <strong>un día</strong> lo ves todo, y es la mejor base para el Cañón del Sil: los catamaranes de Doade salen a unos 16 km.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Monforte de Lemos. <a class="btn" href="https://www.civitatis.com/es/monforte-de-lemos/visita-guiada-monforte-lemos/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Monforte de Lemos</h2></div>

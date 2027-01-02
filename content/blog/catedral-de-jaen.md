@@ -42,6 +42,8 @@ Precio, horario y a qué hora se ve el Santo Rostro 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada cuesta <strong>10 €</strong>, con audioguía, y los menores de 12 años no pagan. Abre de lunes a viernes de <strong>10:00 a 13:30</strong> y de <strong>16:30 a 18:30</strong>, los sábados seguido y los domingos desde las 14:00. El <strong>Santo Rostro</strong> se enseña los <strong>viernes de 10:30 a 12:00</strong>.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Jaén. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/jaen/free-tour-jaen/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Renacimiento puro</span></div><div><b>🖼️</b><span>El Santo Rostro</span></div><div><b>📐</b><span>La sacristía</span></div><div><b>🌄</b><span>Galerías altas</span></div><div><b>🥽</b><span>Vuelo virtual</span></div></div>
 

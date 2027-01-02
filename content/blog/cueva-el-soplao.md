@@ -56,6 +56,8 @@ Se descubrió excavando una **mina de plomo y zinc**, y hoy la visita empieza su
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Entre <strong>Celis y Rábago</strong>, en la sierra de Arnero, a unos 45 minutos de Santander y 20 de San Vicente de la Barquera. <strong>Tiempo:</strong> La visita turística dura <strong>alrededor de una hora</strong>. Suma media hora más para el centro de visitantes y el mirador. <strong>Precio:</strong> Visita turística: <strong>15 €</strong> adulto, 12,50 € niños de 4 a 16 años y 12 € reducida. Menores de 4, gratis. Visita espeleológica (aventura), <strong>36 €</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la Cueva El Soplao. <a class="btn" href="https://www.civitatis.com/es/san-vicente-de-la-barquera/visita-guiada-cueva-soplao/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦴</b><span>Helictitas</span></div><div><b>🚂</b><span>Tren minero</span></div><div><b>🕳️</b><span>Galería</span></div><div><b>🎟️</b><span>Precio y horario</span></div><div><b>♿</b><span>Accesibilidad</span></div></div>
 

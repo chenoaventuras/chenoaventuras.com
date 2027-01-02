@@ -44,6 +44,8 @@ Te cuento qué ver, qué hace un cementerio dentro del castillo y cómo llegar �
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> A unos 75 km de Salamanca. Aparca a la entrada y recorre el pueblo a pie. <strong>Cuándo ir:</strong> Primavera y otoño; en agosto hay fiestas y mucha gente.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por San Martín del Castañar. <a class="btn" href="https://www.civitatis.com/es/san-martin-del-castanar/visita-guiada-san-martin-castanar/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo del siglo XV</span></div><div><b>🐂</b><span>Plaza de toros en el patio de armas</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>⛪</b><span>Ermita del Socorro</span></div><div><b>🌳</b><span>Sierra de Francia</span></div></div>
 

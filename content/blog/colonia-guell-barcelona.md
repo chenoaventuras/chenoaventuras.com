@@ -42,6 +42,8 @@ Es la **cripta de la Colònia Güell**, es Patrimonio de la Humanidad y casi nad
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Colònia Güell</strong> está en <strong>Santa Coloma de Cervelló</strong>, a 20-25 minutos en tren de Plaza de España. La entrada con audioguía cuesta <strong>10 €</strong>. Abre de lunes a viernes de 10:00 a 17:00, y fines de semana y festivos de <strong>10:00 a 15:00</strong>. Calcula dos horas.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada a la Colònia Güell. <a class="btn" href="https://www.civitatis.com/es/barcelona/entrada-colonia-guell/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌲</b><span>Una cripta en un pinar</span></div><div><b>🧪</b><span>El laboratorio de Gaudí</span></div><div><b>🧵</b><span>Un pueblo obrero</span></div><div><b>🚆</b><span>20 minutos en tren</span></div><div><b>🏅</b><span>Patrimonio de la Humanidad</span></div></div>
 

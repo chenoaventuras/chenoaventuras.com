@@ -52,6 +52,8 @@ Te cuento qué ver, cómo visitar la cueva y cuándo ir 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Ribadesella</strong> está en el oriente de Asturias, a unos 83 km de Oviedo. La cueva de <strong>Tito Bustillo</strong> (Patrimonio de la Humanidad) solo abre de marzo a octubre y con reserva (4,14 € en 2026). El Descenso del Sella se celebra el primer sábado después del 2 de agosto.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour privado por Ribadesella. <a class="btn" href="https://www.civitatis.com/es/ribadesella/tour-privado-ribadesella/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎨</b><span>Tito Bustillo</span></div><div><b>🏖️</b><span>Santa Marina</span></div><div><b>🛶</b><span>Descenso del Sella</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🍎</b><span>Sidra</span></div></div>
 

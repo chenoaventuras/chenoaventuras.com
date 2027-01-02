@@ -42,6 +42,8 @@ Qué ver, cuánto cuesta y qué excursiones hacer 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en una mañana ves la <strong>Ciudadela</strong> (9 €), la <strong>catedral</strong> y el <strong>Museo Diocesano</strong> (6 €), con pinturas románicas de primera. Por la tarde, el <strong>puente de San Miguel</strong> o la subida a <strong>Peña Oroel</strong>. Con otro día, <strong>San Juan de la Peña</strong> y <strong>Canfranc</strong>, a media hora larga en coche.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Jaca. <a class="btn" href="https://www.civitatis.com/es/jaca/visita-guiada-jaca/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⭐</b><span>Ciudadela en estrella</span></div><div><b>🦌</b><span>Ciervos en el foso</span></div><div><b>⛪</b><span>Catedral románica</span></div><div><b>🏔️</b><span>Peña Oroel</span></div><div><b>⛷️</b><span>Esquí a media hora</span></div></div>
 

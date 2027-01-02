@@ -59,6 +59,8 @@ Está a solo 17 km de Santander y es, con diferencia, el plan más famoso de Can
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el municipio de <strong>Penagos</strong>, a unos <strong>17 km de Santander</strong> y 25-30 minutos de Santillana del Mar. <strong>Tiempo:</strong> Un <strong>día entero</strong>. Hay más de 20 km de carreteras dentro del parque y conviene parar en cada recinto. <strong>Precio 2026:</strong> Adulto <strong>25 € / 35 € / 45 €</strong> según temporada (baja, media, alta). Niños de 4 a 12 años, 15 € / 20 € / 25 €. Menores de 4, gratis. La <strong>telecabina va incluida</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada al Parque de la Naturaleza de Cabárceno. <a class="btn" href="https://www.getyourguide.es/santander-l95/obregon-ticket-de-entrada-al-parque-de-la-naturaleza-de-cabarceno-t485562/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐘</b><span>Elefantes</span></div><div><b>🦁</b><span>Animales</span></div><div><b>🚠</b><span>Teleférico</span></div><div><b>🚗</b><span>Visita en coche</span></div><div><b>🎟️</b><span>Entradas</span></div></div>
 

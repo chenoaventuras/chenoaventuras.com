@@ -55,6 +55,8 @@ Te cuento qué ver, el prerrománico del Naranco (Patrimonio de la Humanidad), l
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Luces, mercados, pistas de hielo y belenes en mi post de <a href="/blog/navidad-en-asturias-2026.html">Navidad en Asturias 2026</a>.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Oviedo. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/oviedo/free-tour-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el centro de <strong>Asturias</strong>, a 30 km de Gijón y de Avilés, y a unos 450 km de Madrid. <strong>Tiempo:</strong> <strong>Un día</strong> para la ciudad y el Naranco. Úsala de base para la costa y los Picos. <strong>Precio:</strong> Pasear es gratis. Catedral y Naranco tienen entrada (unos 5 € la visita del Naranco).</div>
 
 <p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-oviedo.html">qué reservar en Oviedo</a> antes de ir.</p>

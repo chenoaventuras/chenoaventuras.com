@@ -48,6 +48,8 @@ Qué ver, cuánto cuesta y cómo no acabar con las piernas rotas de tanta cuesta
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> empieza por arriba, en la <strong>Casa de los Balcones</strong> y la calle San Francisco, y baja hacia la <strong>plaza del Ayuntamiento</strong>, los <strong>Jardines Victoria</strong> (gratis) y la <strong>iglesia de la Concepción</strong>. En <strong>2 o 3 horas</strong> lo tienes. El gran día son las <strong>alfombras del Corpus</strong>, que en 2027 caerían el <strong>jueves 3 de junio</strong>.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por La Orotava. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/la-orotava/free-tour-orotava/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪵</b><span>Balcones de madera</span></div><div><b>🌺</b><span>Jardines con vistas</span></div><div><b>🎨</b><span>Alfombras de arena</span></div><div><b>🗻</b><span>El Teide detrás</span></div><div><b>🦵</b><span>Muchas cuestas</span></div></div>
 

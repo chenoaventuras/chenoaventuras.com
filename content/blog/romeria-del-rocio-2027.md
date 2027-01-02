@@ -65,6 +65,8 @@ En **2027**, Pentecostés cae el **domingo 16 de mayo**, así que la romería es
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Romería del Rocío 2027</strong> es del <strong>viernes 14 al lunes 17 de mayo</strong>, ocho días antes que en 2026. Las hermandades se presentan entre el viernes y el sábado; el domingo 16 hay misa por la mañana y rosario a medianoche; y en la <strong>madrugada del lunes 17</strong> llega el <strong>salto de la reja</strong>, sin hora fija. El programa con horas sale en primavera.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Paseo en calesa por Doñana y El Rocío. <a class="btn" href="https://www.civitatis.com/es/rocio/paseo-calesa-donana-rocio/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="article__callout"><strong>⚠️ Ojo si vas antes de mayo de 2027:</strong> la <strong>Virgen del Rocío no está en la aldea</strong>. Desde el 20 de agosto de 2026 está en <strong>Almonte</strong>, en la parroquia de la Asunción, a unos 15 km. Se puede visitar todos los días, más o menos de 7:30 a 21:30. Vuelve antes de la romería; el día aún no es oficial, pero las dos últimas veces fue el domingo anterior a Pentecostés, que en 2027 sería el 9 de mayo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

@@ -48,6 +48,8 @@ Te cuento por qué el agua es así, cómo llegar (en bici, bus o coche, y lo que
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>norte de Formentera</strong>, a unos <strong>5 km del puerto de La Savina</strong>, dentro del Parque Natural de Ses Salines. <strong>Tiempo:</strong> <strong>Un día de playa</strong>. Si vas solo a verla, medio día con un paseo hasta la punta de Es Trucadors. <strong>Precio:</strong> Andando o en bici, <strong>gratis</strong>. Coches y motos pagan acceso en temporada.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Paseo en barco por las calas de Formentera desde La Savina. <a class="btn" href="https://www.civitatis.com/es/formentera/barco-calas-formentera/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Ses Illetes</span></div><div><b>🏖️</b><span>Playa de Llevant</span></div><div><b>🏝️</b><span>Espalmador</span></div><div><b>💧</b><span>Agua turquesa</span></div><div><b>🌅</b><span>Es Trucadors</span></div></div>
 

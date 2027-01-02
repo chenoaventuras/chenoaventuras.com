@@ -36,7 +36,7 @@ faq:
   - q: "¿Se puede visitar el Castillo de Butrón?"
     a: "Por fuera sí, gratis y sin horario. Por dentro no: es una casa particular y, tras acabar la restauración en 2026, los dueños no han abierto visitas."
   - q: "¿Quién es el dueño del Castillo de Butrón?"
-    a: "Un matrimonio ruso que lo compró a finales de 2021 para uso personal y lo ha restaurado."
+    a: "Un matrimonio que lo compró a finales de 2021 para uso personal y lo ha restaurado."
   - q: "¿Dónde está el Castillo de Butrón?"
     a: "En Gatika (Bizkaia), en la comarca de Uribe, a 22 km de Bilbao, unos 25 minutos en coche."
   - q: "¿De qué época es el Castillo de Butrón?"

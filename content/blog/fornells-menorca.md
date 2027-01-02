@@ -48,6 +48,8 @@ Se ve en una mañana, pero si lo juntas con la torre, un kayak por la bahía y e
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> qué ver en <strong>Fornells</strong>: el <strong>paseo del puerto</strong>, la plaza de la iglesia, los restos del <strong>castillo de Sant Antoni</strong> y la <strong>Torre de Fornells</strong>, con vistas a toda la costa norte. Está a unos <strong>35 minutos en coche de Mahón</strong> y su plato es la <strong>caldereta de langosta</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Kayak por la bahía de Fornells. <a class="btn" href="https://www.civitatis.com/es/fornells/excursion-kayak/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛵</b><span>Una bahía de 5 km</span></div><div><b>🗼</b><span>La torre inglesa</span></div><div><b>🦞</b><span>Caldereta de langosta</span></div><div><b>🛶</b><span>Kayak y vela</span></div><div><b>💡</b><span>El faro de Cavalleria</span></div></div>
 

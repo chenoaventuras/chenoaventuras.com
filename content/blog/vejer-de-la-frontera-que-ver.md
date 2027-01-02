@@ -50,6 +50,8 @@ Y lo mejor: en 20 minutos estás en la arena de **El Palmar**. Te dejo la ruta a
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el casco antiguo se recorre en <strong>medio día</strong>: Mirador de la Cobijada, Puerta Cerrada, <strong>castillo</strong> (solo abre <strong>sábados y domingos, de 11:00 a 14:00</strong>), Arco de las Monjas, iglesia y plaza de España. Los museos cuestan <strong>1 € y 4 €</strong>. Aparca gratis en <strong>Los Remedios</strong> y sube andando. Está a 59 km de Cádiz y 50 de Tarifa.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Vejer de la Frontera. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/vejer-de-la-frontera/free-tour-vejer-frontera/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧱</b><span>Muralla del siglo XV</span></div><div><b>👁️</b><span>La Cobijada</span></div><div><b>🏰</b><span>Castillo árabe</span></div><div><b>🐸</b><span>Fuente de azulejos</span></div><div><b>🌬️</b><span>Molinos de viento</span></div><div><b>🏖️</b><span>Playa de El Palmar</span></div></div>
 

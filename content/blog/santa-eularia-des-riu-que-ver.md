@@ -44,6 +44,8 @@ Ibiza también es esto: un pueblo blanco en lo alto de un cerro, un río (sí, u
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> qué ver en <strong>Santa Eulària des Riu</strong>: el <strong>Puig de Missa</strong>, con su iglesia fortificada del siglo XVI; el <strong>paseo del río</strong> y el molino de <strong>Can Planetes</strong> (gratis); el museo de <strong>Can Ros</strong> y el <strong>paseo marítimo</strong>. Se hace andando en medio día. Está a <strong>16 km de Ibiza ciudad</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Ferry de Santa Eulària a Formentera. <a class="btn" href="https://www.civitatis.com/es/santa-eulalia-del-rio/ferry-formentera/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>El Puig de Missa</span></div><div><b>🏞️</b><span>El único río de Baleares</span></div><div><b>🏖️</b><span>Playa con servicios</span></div><div><b>📿</b><span>Mercadillos hippies</span></div><div><b>⛴️</b><span>Ferry a Formentera</span></div></div>
 

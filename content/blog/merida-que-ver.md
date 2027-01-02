@@ -61,6 +61,8 @@ guiaTitulo: 'Guía Badajoz en PDF'
 ---
 <div class="article__callout"><strong>🎄 ¿Vas en Navidad?</strong> Mira el programa de <a href="/blog/navidad-en-merida.html">Navidad en Mérida 2026</a>: luces, Navilandia, mercado y Cabalgata de Reyes.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Mérida. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/merida/visita-guiada-merida/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 Hace más de 2.000 años, los romanos fundaron aquí **Augusta Emerita**, una de las ciudades más importantes de Hispania. Hoy **Mérida** conserva tantos monumentos romanos que es **Patrimonio de la Humanidad** y se recorre como un museo al aire libre.
 
 El teatro romano, con su escena de columnas, es de esos sitios que te dejan sin palabras. Te cuento qué ver 👇

@@ -42,6 +42,8 @@ Las **islas Medas**, frente a **L’Estartit**, llevan protegidas **desde 1983**
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> a las <strong>islas Medas</strong> se va <strong>en barco desde L’Estartit</strong> (Girona), en unos <strong>10 minutos</strong>. Puedes hacer <strong>snorkel, buceo, kayak</strong> o un paseo en <strong>barco con fondo de cristal</strong>. <strong>No se puede bajar a las islas.</strong> La temporada fuerte va de <strong>Semana Santa a octubre</strong> y en verano hay que reservar.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Snorkel en las islas Medas. <a class="btn" href="https://www.civitatis.com/es/estartit/snorkel-islas-medas/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐟</b><span>Meros enormes</span></div><div><b>🤿</b><span>Snorkel con guía</span></div><div><b>🛶</b><span>Kayak</span></div><div><b>🚤</b><span>Fondo de cristal</span></div><div><b>🏴‍☠️</b><span>Historia de piratas</span></div></div>
 

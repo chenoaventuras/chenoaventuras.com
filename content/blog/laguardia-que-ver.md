@@ -61,6 +61,8 @@ Te cuento qué ver, desde el pórtico que conserva sus colores medievales hasta 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Laguardia</strong> está en la Rioja Alavesa, a 15-20 minutos de Logroño y unos 45 de Vitoria. Su casco histórico es peatonal: deja el coche en los aparcamientos junto a la muralla. Con medio día ves el pueblo y una bodega; con un día entero, suma lagunas, dólmenes y miradores. Bajo sus calles hay una red de bodegas subterráneas (los «calados»).</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour por Laguardia + visita a una bodega con cata. <a class="btn" href="https://www.civitatis.com/es/laguardia/tour-laguardia-visita-bodega-cata/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍷</b><span>Bodegas bajo las casas</span></div><div><b>🧱</b><span>Muralla</span></div><div><b>⛪</b><span>Santa María de los Reyes</span></div><div><b>🏘️</b><span>Casco sin coches</span></div><div><b>🎨</b><span>Pórtico policromado</span></div></div>
 

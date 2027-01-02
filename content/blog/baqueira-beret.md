@@ -42,6 +42,8 @@ Te cuento las fechas de esta temporada, cuánto cuesta y cómo organizarte 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Baqueira Beret</strong> es la estación más grande de España, en el Valle de Arán. El forfait de día para adulto cuesta 71,50 € y el cierre previsto es el 4 de abril de 2027. Está <strong>abierta desde el 19 de diciembre</strong>: el 24 tenía 101 km esquiables, con previsión de llegar a 133.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Clase de esquí o snowboard en Baqueira Beret. <a class="btn" href="https://www.civitatis.com/es/baqueira/clase-esqui-snowboard-baqueira-beret/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛷️</b><span>La más grande de España</span></div><div><b>🏔️</b><span>4 zonas</span></div><div><b>🎟️</b><span>71,50 € el día</span></div><div><b>📅</b><span>19 dic - 4 abr</span></div><div><b>🧀</b><span>Cocina aranesa</span></div></div>
 

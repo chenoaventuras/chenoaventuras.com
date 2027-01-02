@@ -38,6 +38,8 @@ Te cuento qué ver y cómo organizarte 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Arucas</strong> (Gran Canaria): su iglesia de San Juan Bautista es la «Catedral de Arucas» (aunque no lo es), la destilería de ron Arehucas hace visitas guiadas entre semana por la mañana (confirma horarios y precios) y la Montaña de Arucas da vistas panorámicas.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Arucas. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/arucas/free-tour-arucas/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Catedral neogótica</span></div><div><b>🥃</b><span>Ron Arehucas</span></div><div><b>🌄</b><span>Montaña de Arucas</span></div><div><b>🌸</b><span>Flores</span></div><div><b>🕰️</b><span>Torre del reloj</span></div></div>
 

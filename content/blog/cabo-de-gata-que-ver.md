@@ -63,6 +63,8 @@ En la playa de **Mónsul** rodaron una escena de *Indiana Jones*, y en el faro h
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Almería</strong>, en el Parque Natural Cabo de Gata-Níjar, a unos <strong>40 minutos de Almería</strong> capital. <strong>Tiempo:</strong> Mínimo <strong>un día</strong>. Para ver bien sus calas, <strong>2-3 días</strong>. <strong>Precio:</strong> Las playas son gratis. En <strong>verano</strong>, el acceso en coche a Mónsul y Genoveses está regulado y el aparcamiento es de pago.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Excursión por Cabo de Gata. <a class="btn" href="https://www.civitatis.com/es/almeria/excursion-cabo-gata/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Playa de Mónsul</span></div><div><b>🏝️</b><span>Los Genoveses</span></div><div><b>🧜</b><span>Arrecife de las Sirenas</span></div><div><b>🗼</b><span>Faro</span></div><div><b>🏘️</b><span>San José</span></div></div>
 

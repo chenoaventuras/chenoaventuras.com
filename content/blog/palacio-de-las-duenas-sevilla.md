@@ -42,6 +42,8 @@ Es la casa sevillana de los duques de Alba, y no parece un museo: parece que la 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada con audioguía cuesta <strong>15 €</strong>. Los <strong>lunes no festivos desde las 16:00 es gratis</strong>, con reserva en su web. Abre todos los días de <strong>10:00 a 18:00</strong> en invierno y hasta las <strong>19:00</strong> de abril a septiembre. Calcula una hora y media. Está a <strong>5 minutos de las Setas</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada al palacio de las Dueñas. <a class="btn" href="https://www.civitatis.com/es/sevilla/visita-guiada-palacio-duenas/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🍋</b><span>El patio de Machado</span></div><div><b>🌺</b><span>Buganvillas</span></div><div><b>🖼️</b><span>1.400 obras</span></div><div><b>💃</b><span>Recuerdos de Cayetana</span></div><div><b>🆓</b><span>Lunes por la tarde</span></div></div>
 

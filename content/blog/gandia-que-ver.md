@@ -46,6 +46,8 @@ Aquí tienes qué ver, qué está cerrado por obras y cómo pagar menos 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> lo imprescindible de <strong>Gandia</strong> es el <strong>Palacio Ducal de los Borja</strong> (8 €), la <strong>Colegiata</strong>, la <strong>Cova del Parpalló</strong> y la <strong>playa de l’Auir</strong>, con dunas y sin edificios. El centro se ve en medio día; con playa y cueva, <strong>un fin de semana</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Gandia. <a class="btn" href="https://www.civitatis.com/es/gandia/visita-guiada-gandia/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="article__callout">⚠️ <strong>Aviso:</strong> el <strong>Salón de Coronas</strong>, la <strong>Capilla Neogótica</strong> y el <strong>Oratorio</strong> del Palacio Ducal están <strong>cerrados por obras hasta el segundo trimestre de 2027</strong>. El resto se visita, incluida la Galería Dorada.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

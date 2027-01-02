@@ -53,6 +53,8 @@ Te cuento dónde bañarte, qué actividades hacer y qué rincones no te puedes p
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> Las <strong>Lagunas de Ruidera</strong> son quince lagunas entre Ciudad Real y Albacete, a unas 2 h 30 min de Madrid. En verano el <strong>baño está permitido solo en zonas autorizadas</strong>: respeta la señalización. Se alquilan kayaks, paddle surf y barcas sin motor.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por las Lagunas de Ruidera. <a class="btn" href="https://www.civitatis.com/es/ruidera/visita-guiada-lagunas-ruidera/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏊</b><span>Baño</span></div><div><b>🛶</b><span>Kayak</span></div><div><b>💧</b><span>Lagunas</span></div><div><b>🥾</b><span>Rutas</span></div><div><b>📖</b><span>El Quijote</span></div></div>
 

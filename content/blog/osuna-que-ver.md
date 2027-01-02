@@ -40,6 +40,8 @@ Todo eso está en **Osuna**, a una hora de Sevilla, y casi nadie la pone en la r
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> no te pierdas la <strong>colegiata</strong> (con guía, unos 5 o 6 €), la <strong>antigua universidad</strong>, el <strong>Coto de las Canteras</strong> (5 €) y la <strong>calle San Pedro</strong> (gratis). Con <strong>un día</strong> basta. Ve por la mañana: el Coto cierra a las <strong>14:00</strong> casi todos los días. Los lunes, la colegiata no abre.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Osuna. <a class="btn" href="https://www.civitatis.com/es/osuna/visita-guiada-osuna/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏛️</b><span>Calle de palacios</span></div><div><b>⛪</b><span>Tumbas de duques</span></div><div><b>🪨</b><span>La Petra andaluza</span></div><div><b>🐉</b><span>Juego de Tronos</span></div><div><b>🍪</b><span>Dulces de convento</span></div></div>
 

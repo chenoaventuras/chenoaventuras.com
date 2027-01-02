@@ -48,6 +48,8 @@ Atención, que esto es nuevo: **desde el 15 de diciembre de 2026** ya no vale co
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> para hacer los <strong>cuatro senderos que salen de Cruz del Carmen</strong> necesitas <strong>reserva gratis en Tenerife ON</strong> y llegar en <strong>transporte público</strong>. Hay una guagua lanzadera nueva, la <strong>673</strong>, desde La Laguna por <strong>1,45 €</strong>. El bosque de <strong>El Pijaral</strong> necesita además su propio permiso, también gratis. A los pueblos y playas se puede ir en coche.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Senderismo guiado por Anaga. <a class="btn" href="https://www.civitatis.com/es/san-cristobal-de-la-laguna/senderismo-parque-rural-anaga/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌳</b><span>Bosque de laurisilva</span></div><div><b>🌫️</b><span>Niebla y musgo</span></div><div><b>🚌</b><span>Lanzadera nueva</span></div><div><b>🏖️</b><span>Playas negras</span></div><div><b>🏚️</b><span>Casas-cueva</span></div></div>
 

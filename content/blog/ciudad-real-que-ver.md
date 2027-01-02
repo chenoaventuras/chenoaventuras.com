@@ -44,6 +44,8 @@ Todo lo que merece la pena, a un paseo 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> lo imprescindible de <strong>Ciudad Real</strong> es la <strong>plaza Mayor</strong> con su reloj carrillón, la <strong>Puerta de Toledo</strong>, la <strong>catedral</strong> y el <strong>Museo del Quijote</strong>. Los museos municipales son <strong>gratis</strong>. El carrillón suena a las <strong>12:00, 13:00, 18:00 y 20:00</strong> en invierno. En <strong>AVE</strong> estás a menos de una hora de Madrid. Con <strong>un día</strong> tienes de sobra.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Ciudad Real. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/ciudad-real/free-tour-ciudad-real/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕛</b><span>El reloj de don Quijote</span></div><div><b>🏰</b><span>La Puerta de Toledo</span></div><div><b>⛪</b><span>La catedral</span></div><div><b>📖</b><span>Museo del Quijote</span></div><div><b>🍺</b><span>Tapa gratis</span></div></div>
 

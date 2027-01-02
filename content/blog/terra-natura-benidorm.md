@@ -44,6 +44,8 @@ Qué cuesta, cuándo abre y cómo organizar el día 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada de <strong>Terra Natura Benidorm</strong> cuesta <strong>38 €</strong> (adultos) y <strong>32 €</strong> (niños de 4 a 12 años y mayores de 60). Los <strong>menores de 4 años</strong> entran gratis. En invierno suele abrir solo <strong>fines de semana, festivos y Navidad</strong>; desde mediados de marzo, a diario. El parque acuático, <strong>Aqua Natura</strong>, reabre el <strong>18 de marzo de 2027</strong>. Parking, 7 €.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada a Terra Natura. <a class="btn" href="https://www.civitatis.com/es/benidorm/entrada-terra-natura/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐘</b><span>Elefantes asiáticos</span></div><div><b>🐅</b><span>Tigres</span></div><div><b>🦏</b><span>Rinocerontes indios</span></div><div><b>🦅</b><span>Vuelo de rapaces</span></div><div><b>🐍</b><span>Un volcán con serpientes</span></div></div>
 

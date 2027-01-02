@@ -46,6 +46,8 @@ Cuánto cuesta, qué se ve y el tubo secreto que escondía san Jorge 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la visita libre cuesta <strong>10 €</strong> (reducida, 7,50 €) y la guiada, que sube al <strong>ático y al torreón</strong>, <strong>13 €</strong> (10,50 €). Menores de 7 años, gratis. Abre lunes, jueves y domingo de <strong>10:00 a 19:00</strong>; viernes y sábado, hasta las <strong>20:00</strong>; miércoles, solo de <strong>15:00 a 19:00</strong>. El <strong>martes cierra</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada a la Casa Botines con audioguía. <a class="btn" href="https://www.civitatis.com/es/leon/entrada-casa-botines-audioguia/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo de Gaudí</span></div><div><b>🐉</b><span>San Jorge</span></div><div><b>🏠</b><span>Vivienda de época</span></div><div><b>🎨</b><span>Sorolla y Goya</span></div><div><b>🗼</b><span>El torreón</span></div></div>
 

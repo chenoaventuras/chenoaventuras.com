@@ -44,6 +44,8 @@ La **isla de San Simón**, al fondo de la **ría de Vigo**, es preciosa por fuer
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> a la <strong>isla de San Simón</strong> solo se entra <strong>en barco y con guía</strong>. Hay salidas desde <strong>Vigo</strong> (alrededor de una hora de travesía) y desde <strong>Cesantes</strong>, en Redondela (unos <strong>10 minutos</strong>). La mayoría van de <strong>mayo a octubre</strong>, en fin de semana. La visita dura unas <strong>dos horas</strong>. Precio orientativo: <strong>10 a 20 €</strong>. No admiten <strong>perros</strong>, salvo guía.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Ferry y visita a la isla de San Simón. <a class="btn" href="https://www.civitatis.com/es/vigo/ferry-isla-san-simon/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚢</b><span>Barco bajo Rande</span></div><div><b>🌿</b><span>Paseo de bojes</span></div><div><b>⛪</b><span>Capilla de San Pedro</span></div><div><b>🕯️</b><span>Memoria de la cárcel</span></div><div><b>🌉</b><span>Dos islas y un puente</span></div></div>
 

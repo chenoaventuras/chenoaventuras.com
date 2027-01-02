@@ -65,6 +65,8 @@ Ver el **acueducto**, el **Alcázar** y la **catedral de Segovia** desde el aire
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Vuelo en globo en Segovia</strong>: los precios van de unos <strong>120 € a más de 300 €</strong> según lo que incluya; a octubre de 2026, Spain.info muestra uno desde 205 €. El vuelo dura alrededor de 1 h y la experiencia completa unas 3 h. Se vuela <strong>al amanecer</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Segovia: vuelo en globo con picnic y cava. <a class="btn" href="https://www.getyourguide.es/segovia-l1694/segovia-vuelo-en-globo-aerostatico-con-comida-y-cava-t406164/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎈</b><span>Vuelo en globo</span></div><div><b>🏛️</b><span>Acueducto</span></div><div><b>🏰</b><span>Alcázar</span></div><div><b>⛪</b><span>Catedral</span></div><div><b>🌅</b><span>Amanecer</span></div></div>
 

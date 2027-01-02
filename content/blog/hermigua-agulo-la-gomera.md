@@ -54,6 +54,8 @@ Te cuento qué ver en los dos pueblos, cómo es el Mirador de Abrante y qué rut
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la <strong>costa norte</strong>, a media hora de San Sebastián de La Gomera. <strong>Tiempo:</strong> <strong>Medio día o un día</strong>, con una ruta a pie.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada al Parque Etnográfico de La Gomera (Hermigua). <a class="btn" href="https://www.civitatis.com/es/hermigua/tour-parque-etnografico-gomera/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌄</b><span>Mirador de Abrante</span></div><div><b>🌴</b><span>Bancales</span></div><div><b>🏘️</b><span>Agulo</span></div><div><b>🌊</b><span>Costa norte</span></div><div><b>🏞️</b><span>Valle de Hermigua</span></div></div>
 

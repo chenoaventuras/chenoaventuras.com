@@ -45,6 +45,8 @@ Lo que tiene **Agafay** es otra cosa: colinas de piedra que parecen la Luna, jai
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>desierto de Agafay</strong> está a unos <strong>30 km</strong> de Marrakech, entre 40 minutos y una hora en coche. Es un desierto de <strong>piedra</strong>, sin dunas grandes. Lo más habitual es ir por la tarde: <strong>camello, atardecer y cena con espectáculo</strong>, desde unos <strong>45 €</strong> con transporte. Dormir en una jaima cuesta desde <strong>60 €</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Camello, cena y espectáculo en Agafay. <a class="btn" href="https://www.civitatis.com/es/marrakech/paseo-camello-desierto-cena/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Desierto de piedra</span></div><div><b>🐪</b><span>Paseo en camello</span></div><div><b>🏍️</b><span>Rutas en quad</span></div><div><b>🏕️</b><span>Dormir en jaima</span></div><div><b>🏔️</b><span>El Atlas de fondo</span></div></div>
 

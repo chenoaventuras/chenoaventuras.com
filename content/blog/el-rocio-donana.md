@@ -54,6 +54,8 @@ Te cuento qué ver en la aldea, cómo visitar el Parque Nacional (que no se pued
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el término de <strong>Almonte (Huelva)</strong>, a unos 85 km de Sevilla y 15 km de la playa de Matalascañas. <strong>Tiempo:</strong> <strong>Medio día</strong> para la aldea y la marisma. <strong>Un día</strong> con la ruta en 4x4 por el Parque Nacional. <strong>Precio:</strong> La aldea y los senderos son <strong>gratis</strong>. Las rutas guiadas por el interior del parque se pagan.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por el Parque Nacional de Doñana. <a class="btn" href="https://www.civitatis.com/es/almonte/visita-guiada-donana/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="article__callout"><strong>⚠️ Ojo si vas antes de mayo de 2027:</strong> la <strong>Virgen del Rocío no está en la aldea</strong>. Desde el 20 de agosto de 2026 está en <strong>Almonte</strong>, en la parroquia de la Asunción, a unos 15 km. Se puede visitar todos los días, más o menos de 7:30 a 21:30. Vuelve antes de la romería; el día aún no es oficial, pero las dos últimas veces fue el domingo anterior a Pentecostés, que en 2027 sería el 9 de mayo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

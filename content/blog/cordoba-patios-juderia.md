@@ -59,6 +59,8 @@ En este post te cuento todo lo que ver en Córdoba además de la Mezquita (que t
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> La judería rodea la Mezquita, junto al Guadalquivir. A <strong>menos de 2 horas de Madrid en AVE</strong> y a 45 minutos de Sevilla. <strong>Tiempo:</strong> <strong>Dos días</strong> para ver Córdoba con calma. En mayo, súmale uno más para los patios. <strong>Cuándo:</strong> <strong>Primera quincena de mayo</strong> para los patios. Evita julio y agosto: Córdoba roza los 45 grados.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por los patios de Córdoba. <a class="btn" href="https://www.civitatis.com/es/cordoba/visita-guiada-patios-cordoba/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌺</b><span>Patios de San Basilio</span></div><div><b>🏛️</b><span>Palacio de Viana</span></div><div><b>🏘️</b><span>Calleja de las Flores</span></div><div><b>🕍</b><span>Sinagoga</span></div><div><b>🎉</b><span>Festival de los Patios</span></div></div>
 

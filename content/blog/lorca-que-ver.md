@@ -42,6 +42,8 @@ Para un día perfecto, sigue este orden 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> lo imprescindible de <strong>Lorca</strong> es el <strong>castillo</strong>, la <strong>plaza de España</strong> con la colegiata de San Patricio, el <strong>palacio de Guevara</strong> y los <strong>museos de bordados</strong>. Entrar al recinto del castillo es <strong>gratis</strong>, de 10:00 a 16:30; las torres y la sinagoga cuestan <strong>4,50 €</strong> cada una y tienen <strong>horas fijas</strong>. Está a una hora de Murcia. Con <strong>un día</strong> basta.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada al castillo de Lorca. <a class="btn" href="https://www.civitatis.com/es/lorca/entrada-castillo-lorca/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>La Fortaleza del Sol</span></div><div><b>✡️</b><span>Una sinagoga única</span></div><div><b>🧵</b><span>Bordados de seda y oro</span></div><div><b>🏛️</b><span>Palacios barrocos</span></div><div><b>⛪</b><span>La colegiata</span></div></div>
 

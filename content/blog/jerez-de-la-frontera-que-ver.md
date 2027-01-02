@@ -56,6 +56,8 @@ El truco está en los horarios: el Alcázar cierra a primera hora de la tarde y 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> En <strong>un día</strong> te da tiempo al <strong>Alcázar</strong> (5 €, solo por la mañana), la <strong>catedral</strong> (8 €), una <strong>bodega</strong> y una noche de <strong>flamenco</strong>. El <strong>espectáculo de caballos</strong> es a las <strong>12:00</strong>, normalmente <strong>martes y jueves</strong>, desde 27 €. Está a 32 km de Cádiz y 92 de Sevilla.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por el Alcázar y la Catedral de Jerez. <a class="btn" href="https://www.civitatis.com/es/jerez/visita-guiada-alcazar-catedral/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🐴</b><span>Caballos que bailan</span></div><div><b>🍷</b><span>Bodegas centenarias</span></div><div><b>💃</b><span>Cuna del flamenco</span></div><div><b>🏰</b><span>Alcázar almohade</span></div><div><b>⛪</b><span>Catedral con torre</span></div><div><b>🍢</b><span>Tabancos y tapas</span></div></div>
 

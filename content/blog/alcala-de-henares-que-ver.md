@@ -46,6 +46,8 @@ Qué ver, qué se paga y cómo organizar el día 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> en un día te da tiempo a la <strong>Universidad</strong> (6 €, con guía), la <strong>casa natal de Cervantes</strong> (gratis), la <strong>Calle Mayor</strong>, la <strong>plaza de Cervantes</strong>, la <strong>Catedral Magistral</strong> (8 €, con el monasterio de San Bernardo) y la ciudad romana de <strong>Complutum</strong> (gratis). Mejor <strong>de martes a domingo</strong>: los lunes cierra casi todo.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Alcalá de Henares. <a class="btn" href="https://www.civitatis.com/es/alcala-de-henares/visita-guiada-alcala-de-henares/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>📖</b><span>La casa de Cervantes</span></div><div><b>🎓</b><span>Universidad de 1499</span></div><div><b>🏺</b><span>Ciudad romana</span></div><div><b>🕊️</b><span>Cigüeñas</span></div><div><b>🍰</b><span>Costrada y rosquillas</span></div></div>
 

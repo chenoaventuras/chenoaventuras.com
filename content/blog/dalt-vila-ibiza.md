@@ -46,6 +46,8 @@ guiaTitulo: 'Guía Ibiza en PDF'
 ---
 <div class="article__callout"><strong>🎄 ¿Vas en Navidad?</strong> Mira el programa de <a href="/blog/navidad-en-ibiza.html">Navidad en Ibiza 2026</a>: mercado, feria, Nochevieja y Cabalgata de Reyes.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Ibiza Ciudad y Dalt Vila. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/ibiza-ciudad/free-tour-ibiza/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 Ibiza tiene fama de fiesta, pero su capital esconde una de las ciudades amuralladas mejor conservadas del Mediterráneo. **Dalt Vila**, la «ciudad de arriba», es un laberinto de calles blancas encerrado por siete baluartes del siglo XVI, con una catedral en lo más alto y vistas al puerto, a Formentera y al mar. Y lleva más de 2.500 años habitada.
 
 Te cuento cómo recorrerla paso a paso, qué no perderte, su historia fenicia y los barrios de alrededor 👇

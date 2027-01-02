@@ -64,6 +64,8 @@ Una villa marinera con su castillo, una iglesia gótica en lo alto y un puente d
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En la costa occidental de Cantabria, a <strong>60 km de Santander</strong> y muy cerca de Asturias. <strong>Tiempo:</strong> <strong>Medio día</strong> para la villa; un día si sumas playa o la cueva El Soplao. <strong>Precio:</strong> Pasear es <strong>gratis</strong>. El castillo tiene una entrada simbólica.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por San Vicente de la Barquera. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/san-vicente-de-la-barquera/free-tour-san-vicente-barquera/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente de la Maza</span></div><div><b>🏰</b><span>Castillo del Rey</span></div><div><b>🏖️</b><span>Playas</span></div><div><b>🎉</b><span>Fiesta</span></div><div><b>⚓</b><span>Puerto</span></div></div>
 

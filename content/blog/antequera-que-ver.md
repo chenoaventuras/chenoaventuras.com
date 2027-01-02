@@ -52,6 +52,8 @@ Te cuento cómo organizar el día, qué es gratis y a qué hora abre cada sitio 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> Con <strong>un día</strong> tienes tiempo para los dólmenes (<strong>gratis</strong>), la Alcazaba con la Colegiata (<strong>8 € las dos</strong>) y el centro. El <strong>Torcal</strong> pide medio día más. Los <strong>lunes cierran los dólmenes</strong>. Está a unos 50 km de Málaga y a algo más de 100 de Granada y Córdoba.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por el Torcal y los Dólmenes de Antequera. <a class="btn" href="https://www.civitatis.com/es/antequera/visita-guiada-torcal-dolmenes-antequera/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🗿</b><span>Dólmenes de 6.000 años</span></div><div><b>🏰</b><span>Alcazaba y miradores</span></div><div><b>⛰️</b><span>El Torcal</span></div><div><b>😴</b><span>La montaña con cara</span></div><div><b>⛪</b><span>Iglesias barrocas</span></div><div><b>🥪</b><span>Molletes y porra</span></div></div>
 

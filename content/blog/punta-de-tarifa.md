@@ -75,6 +75,8 @@ Te cuento cómo llegar al cartel de los dos mares. Y si vas a pasar el día, aqu
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Punta de Tarifa</strong> (Isla de las Palomas) es el punto más al sur de la Europa continental, a 36° de latitud norte. El camino hasta el cartel de los dos mares (Atlántico y Mediterráneo) es <strong>gratis</strong>; al interior de la isla no se puede pasar por libre, y en diciembre de 2026 las visitas organizadas están canceladas. En días claros se ve Marruecos.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Tarifa, con final en la isla. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/tarifa/free-tour-tarifa/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🧭</b><span>Punto más al sur</span></div><div><b>🌍</b><span>África enfrente</span></div><div><b>🌬️</b><span>Capital del viento</span></div><div><b>🏖️</b><span>Playa de los Lances</span></div><div><b>🌊</b><span>Dos mares</span></div></div>
 

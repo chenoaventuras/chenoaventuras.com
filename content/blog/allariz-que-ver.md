@@ -46,6 +46,8 @@ Te cuento qué ver, en qué orden y cómo combinarlo con Ourense 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Allariz</strong> está a 20 min en coche de Ourense; puedes aparcar en el Campo da Barreira, junto al centro. Los museos del Parque Etnográfico del Arnoia abren sobre todo sábados, domingos y festivos, con bono de varios museos por unos 3 € (confirma en el 988 440 859).</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Allariz. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/allariz/free-tour-allariz/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🌉</b><span>Puente medieval</span></div><div><b>⛪</b><span>Convento de Santa Clara</span></div><div><b>🌳</b><span>Parque etnográfico</span></div><div><b>🛍️</b><span>Outlets</span></div></div>
 

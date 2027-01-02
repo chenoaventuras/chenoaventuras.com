@@ -51,6 +51,8 @@ Te cuento qué ver, el porqué de su fama de ciudad sin coches, la historia del 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> Al fondo de la <strong>ría de Pontevedra</strong>, en las Rías Baixas. A 30 km de Vigo y 60 de Santiago. <strong>Tiempo:</strong> <strong>Un día</strong> para el casco histórico. Úsala de base para la ría y las islas. <strong>Precio:</strong> Pasear y el <strong>Museo de Pontevedra</strong> son <strong>gratis</strong>.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Pontevedra. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/pontevedra/free-tour-pontevedra/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🚶</b><span>Ciudad sin coches</span></div><div><b>⛪</b><span>La Peregrina</span></div><div><b>🏘️</b><span>Plaza de la Leña</span></div><div><b>🏛️</b><span>Ferrería</span></div><div><b>⛪</b><span>Santa María la Mayor</span></div></div>
 

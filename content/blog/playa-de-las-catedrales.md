@@ -72,6 +72,8 @@ Además, en temporada alta **hay que reservar**. Te explico cómo organizar la v
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Playa de las Catedrales</strong> (Ribadeo, Lugo) solo se recorre entre sus arcos con <strong>marea baja</strong>. La reserva es <strong>gratis pero obligatoria</strong> en Semana Santa y del 1 de julio al 30 de septiembre, en la web de la Xunta y hasta 30 días antes. El resto del año no hace falta reservar.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Paseo en lancha por la playa de las Catedrales. <a class="btn" href="https://www.civitatis.com/es/foz/paseo-lancha-playa-catedrales-rinlo/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Arcos de roca</span></div><div><b>🕳️</b><span>Cuevas</span></div><div><b>🌊</b><span>Mareas</span></div><div><b>🎟️</b><span>Reserva</span></div><div><b>🧑‍🏫</b><span>Visita guiada</span></div></div>
 

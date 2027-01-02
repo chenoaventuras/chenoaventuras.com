@@ -48,6 +48,8 @@ Precio, la Cámara Santa y cómo subir a la torre 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> cuesta <strong>8 €</strong> (mayores de 65, 7 €) con la <strong>Cámara Santa</strong>, el museo y el claustro. Los <strong>martes</strong> sale 1 € menos. De noviembre a febrero abre de <strong>lunes a sábado de 10:00 a 13:00 y de 16:00 a 17:00</strong>. Los <strong>domingos no hay visitas</strong>. La <strong>torre</strong> va aparte: <strong>10 €</strong>, con guía.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la catedral de Oviedo. <a class="btn" href="https://www.civitatis.com/es/oviedo/visita-guiada-catedral-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>✝️</b><span>Las cruces de Asturias</span></div><div><b>🩸</b><span>El Santo Sudario</span></div><div><b>🔔</b><span>La campana Wamba</span></div><div><b>🗼</b><span>Una sola torre</span></div><div><b>🥾</b><span>Camino Primitivo</span></div></div>
 

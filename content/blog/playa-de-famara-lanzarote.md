@@ -44,6 +44,8 @@ La **playa de Famara** no es la más cómoda de Lanzarote. Hay viento, hay olas 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Famara</strong> está en el noroeste de Lanzarote, a unos <strong>25 minutos en coche de Arrecife</strong>. Entrar y aparcar es <strong>gratis</strong>. Es la mejor playa de la isla para aprender <strong>surf</strong> y para ver el atardecer. Para nadar no: hay <strong>corrientes</strong> fuertes.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Curso de surf en Famara. <a class="btn" href="https://www.civitatis.com/es/caleta-de-famara/curso-surf/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>Kilómetros de arena</span></div><div><b>🪞</b><span>El espejo de la marea baja</span></div><div><b>🏄</b><span>Olas para aprender</span></div><div><b>⛰️</b><span>El risco de Famara</span></div><div><b>🐟</b><span>Un pueblo pescador</span></div></div>
 

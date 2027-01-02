@@ -70,6 +70,8 @@ En **Puerto de la Cruz**, al norte de Tenerife, el arte y el Atlántico se junta
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Lago Martiánez</strong> (Puerto de la Cruz, Tenerife): abre de <strong>10:00 a 19:00</strong> del 1 de julio al 30 de septiembre y de 10:00 a 18:00 el resto del año (último acceso una hora antes). Entrada desde enero de 2025: <strong>7 € adultos y 4 € niños</strong>, con tumbona incluida. Los precios cambian: mira la web oficial.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Puerto de la Cruz: tour a pie de 1,5 horas. <a class="btn" href="https://www.getyourguide.es/puerto-de-la-cruz-espagne-l4994/1-a-2-heures-de-marche-a-travers-puerto-de-la-cruz-tenerife-t795398/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏊</b><span>Piscinas de agua salada</span></div><div><b>🎨</b><span>César Manrique</span></div><div><b>🌊</b><span>Frente al mar</span></div><div><b>🌴</b><span>Jardines</span></div><div><b>🎟️</b><span>Entrada</span></div></div>
 

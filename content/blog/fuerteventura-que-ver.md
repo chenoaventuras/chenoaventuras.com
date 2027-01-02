@@ -67,6 +67,8 @@ Es **Reserva de la Biosfera** y se recorre de norte a sur en unas dos horas de c
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Fuerteventura</strong> se recorre de norte a sur en unas dos horas de coche. A Cofete se llega por pistas de tierra (mira las condiciones del seguro) y en la costa oeste hay corrientes peligrosas: báñate en playas del este o con bandera. El viento sopla casi siempre, ideal para kitesurf y windsurf.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour en 4x4 por el norte de Fuerteventura. <a class="btn" href="https://www.civitatis.com/es/corralejo/jeep-safari-fuerteventura/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏜️</b><span>Dunas de Corralejo</span></div><div><b>🏖️</b><span>Playas infinitas</span></div><div><b>🌋</b><span>Calderón Hondo</span></div><div><b>🏘️</b><span>Betancuria</span></div><div><b>🌬️</b><span>Viento</span></div></div>
 

@@ -44,6 +44,8 @@ Y arriba te espera un comité de bienvenida con cola 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> se sale de <strong>Lajares</strong>, al norte de la isla. Son unos <strong>5 km ida y vuelta</strong>, con unos 140 metros de subida, y se hace en <strong>hora y media</strong>. Es <strong>gratis</strong>, sin permiso ni horario, y hay un aparcamiento pequeño al empezar. <strong>No hay sombra ni agua</strong>, y arriba casi siempre sopla viento.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Senderismo por el Calderón Hondo. <a class="btn" href="https://www.civitatis.com/es/corralejo/senderismo-volcan-calderon-hondo/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌋</b><span>Un cráter entero</span></div><div><b>🥾</b><span>Ruta fácil</span></div><div><b>🏝️</b><span>Vistas a Lobos</span></div><div><b>🐿️</b><span>Ardillas descaradas</span></div><div><b>🌅</b><span>Atardecer redondo</span></div></div>
 

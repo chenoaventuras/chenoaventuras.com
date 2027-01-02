@@ -42,6 +42,8 @@ El **castillo de Bellver** cuesta 4 €, y **los domingos es gratis** 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada son <strong>4 €</strong> y los <strong>domingos es gratis</strong>. Abre de martes a sábado de <strong>10:00 a 18:00</strong> (hasta las 19:00 de abril a septiembre) y domingos y festivos de <strong>10:00 a 15:00</strong>. <strong>Lunes cerrado</strong>. Ve en <strong>autobús</strong>: el aparcamiento está en obras desde noviembre de 2026.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por el castillo de Bellver. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/palma-mallorca/free-tour-castillo-bellver/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⭕</b><span>Castillo redondo</span></div><div><b>🌊</b><span>Vistas a la bahía</span></div><div><b>🆓</b><span>Domingos gratis</span></div><div><b>🌲</b><span>Un bosque alrededor</span></div><div><b>🏛️</b><span>Museo dentro</span></div></div>
 

@@ -40,6 +40,8 @@ El **Museo Fernando Alonso** está en **Llanera**, entre Oviedo y Gijón, y la a
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Museo y Circuito Fernando Alonso</strong> abre <strong>todos los días de 10:00 a 19:00</strong>, con última entrada a las <strong>18:00</strong>. Cuesta <strong>15 €</strong>, y <strong>10 €</strong> para niños de 4 a 12 años y mayores de 65. La <strong>audioguía</strong>, con la voz de Alonso, son <strong>3 €</strong> más. Está a <strong>15 minutos de Oviedo</strong> en coche.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada al Museo Fernando Alonso. <a class="btn" href="https://www.civitatis.com/es/oviedo/entrada-museo-fernando-alonso/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏎️</b><span>Coches de Fórmula 1</span></div><div><b>🏆</b><span>Trofeos y cascos</span></div><div><b>🎧</b><span>Audioguía con su voz</span></div><div><b>🏁</b><span>Circuito de karting</span></div><div><b>👨‍👩‍👧</b><span>Plan con niños</span></div></div>
 

@@ -55,6 +55,8 @@ Te cuento qué ver, su historia, dónde tapear y cómo combinarla con Cabo de Ga
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sureste de <strong>Andalucía</strong>, junto al Mediterráneo, a unos 165 km de Granada. <strong>Tiempo:</strong> <strong>Un día</strong> para la ciudad. Dos o tres más para Cabo de Gata y Tabernas.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por el centro histórico de Almería. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/almeria/free-tour-almeria/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Alcazaba</span></div><div><b>⛪</b><span>Catedral-fortaleza</span></div><div><b>🕳️</b><span>Refugios guerra civil</span></div><div><b>🍤</b><span>Tapas</span></div><div><b>🎬</b><span>Plató de cine</span></div></div>
 

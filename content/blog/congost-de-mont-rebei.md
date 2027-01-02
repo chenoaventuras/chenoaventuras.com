@@ -26,6 +26,8 @@ Te cuento la ruta, cómo reservar parking, cómo hacerlo en kayak y la situació
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Mont-rebei</strong>: parking de La Masieta (lado catalán) unos <strong>5 €</strong>, con reserva online en temporada alta y fines de semana. Ruta clásica de <strong>8-10 km y 3-4 h</strong> ida y vuelta. Las pasarelas de Montfalcó (lado aragonés) están <strong>cerradas desde agosto de 2026</strong> por un desprendimiento.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Alquiler de kayak en el Congost de Mont-rebei. <a class="btn" href="https://www.getyourguide.es/barcelona-l45/barcelona-kayak-rental-in-the-mont-rebei-gorge-t1017662/?partner_id=PEUGCO9&utm_medium=online_publisher" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🥾</b><span>Camino tallado</span></div><div><b>🌉</b><span>Puente colgante</span></div><div><b>🛶</b><span>Kayak</span></div><div><b>🏞️</b><span>Desfiladero</span></div><div><b>🅿️</b><span>Parking</span></div></div>
 

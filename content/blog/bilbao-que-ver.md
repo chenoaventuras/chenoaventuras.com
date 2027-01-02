@@ -54,6 +54,8 @@ Te cuento qué ver, cuánto cuesta el Guggenheim, dónde comer pintxos, cómo su
 
 <div class="article__callout">🎄 <strong>¿Vas en Navidad?</strong> Las luces se encendieron el 30 de noviembre en la Gran Vía. Horarios, pista de hielo y mercado en mi post de <a href="/blog/navidad-en-bilbao.html">Navidad en Bilbao 2026</a>.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Bilbao. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/bilbao/free-tour-bilbao/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Bizkaia</strong>, a orillas de la ría del Nervión, a unos 14 km del mar. <strong>Tiempo:</strong> <strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> con museos, Getxo o Gaztelugatxe. <strong>Precio:</strong> Guggenheim unos <strong>18 €</strong>; funicular unos <strong>3 €</strong>. Pasear la ría y el Casco Viejo, gratis.</div>
 
 <p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-bilbao.html">qué reservar en Bilbao</a> antes de ir.</p>

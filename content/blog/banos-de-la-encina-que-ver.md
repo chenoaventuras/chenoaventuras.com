@@ -50,6 +50,8 @@ Te cuento a qué hora se entra al castillo, qué visita te compensa y qué hacer
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> Con <strong>medio día</strong> ves el castillo, la ermita y la iglesia de San Mateo; con un día entero añades el embalse del Rumblar o el poblado de Peñalosa. Al castillo se entra por <strong>pases con hora</strong>, todos los días por la mañana y de miércoles a domingo también por la tarde. Está a unos <strong>45 km de Jaén</strong> y a 22 de Linares.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por Baños de la Encina: castillo, ermita e iglesia. <a class="btn" href="https://www.civitatis.com/es/banos-encina/visita-guiada-banos-encina/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo de 15 torres</span></div><div><b>✨</b><span>Camarín barroco</span></div><div><b>⛪</b><span>Iglesia de San Mateo</span></div><div><b>🏺</b><span>Poblado de Peñalosa</span></div><div><b>🛶</b><span>Embalse del Rumblar</span></div><div><b>🫒</b><span>Mar de olivos</span></div></div>
 

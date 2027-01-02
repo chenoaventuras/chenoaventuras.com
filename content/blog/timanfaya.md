@@ -60,6 +60,8 @@ Y la tierra sigue caliente: a pocos metros de profundidad hay cientos de grados.
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el suroeste de Lanzarote, entre Yaiza y Tinajo. La entrada a las Montañas del Fuego está en la carretera LZ-67. <strong>Entrada:</strong> La entrada incluye la <strong>Ruta de los Volcanes</strong> en autobús y las demostraciones en el Islote de Hilario. Cuesta <strong>30 €</strong> (gratis de 0 a 6 años) y <strong>solo se compra online</strong>, con hora. <strong>Horario:</strong> todos los días de 9:00 a 15:45.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Timanfaya, Jameos del Agua y Charco de los Clicos. <a class="btn" href="https://www.civitatis.com/es/arrecife/excursion-timanfaya-jameos-agua/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌋</b><span>Montañas del Fuego</span></div><div><b>🍗</b><span>Pollo cocinado con el calor</span></div><div><b>🚌</b><span>Ruta de los Volcanes</span></div><div><b>🐪</b><span>Camellos</span></div><div><b>🏜️</b><span>Paisajes</span></div></div>
 

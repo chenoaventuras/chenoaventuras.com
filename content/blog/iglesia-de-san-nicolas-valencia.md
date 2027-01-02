@@ -44,6 +44,8 @@ La **iglesia de San Nicolás** es la «**Capilla Sixtina valenciana**», y la ve
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> la entrada con audioguía y espectáculo de luz cuesta <strong>16 € por internet</strong> (18 € en taquilla) y <strong>13 € la reducida</strong>. Los menores de <strong>12 años</strong> entran gratis. Se visita de <strong>martes a domingo</strong>; el lunes es solo para el culto. Calcula <strong>una hora</strong>.</div>
 
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada a San Nicolás. <a class="btn" href="https://www.civitatis.com/es/valencia/entrada-iglesia-san-nicolas/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎨</b><span>Techo pintado entero</span></div><div><b>✨</b><span>Proyección de luz</span></div><div><b>🎧</b><span>Audioguía incluida</span></div><div><b>🕯️</b><span>Lunes de San Nicolás</span></div><div><b>📍</b><span>En pleno centro</span></div></div>
 

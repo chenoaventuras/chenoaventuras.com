@@ -69,6 +69,8 @@ Te cuento qué ver y qué rutas hacer por el Valle del Ambroz 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el <strong>Valle del Ambroz</strong>, al norte de Cáceres, junto a la A-66 (Ruta de la Plata), casi en el límite con Salamanca. <strong>Tiempo:</strong> El barrio judío se ve en un par de horas. Quédate un día o un fin de semana para hacer rutas y visitar los valles vecinos. <strong>Cuándo ir:</strong> En <strong>otoño</strong>, cuando los castaños se ponen dorados, o en primavera. En invierno, con nieve en la sierra, es precioso.</div>
 
+<div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour nocturno por Hervás. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/hervas/free-tour-nocturno-hervas/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🕍</b><span>Barrio judío</span></div><div><b>🏠</b><span>Casas de castaño</span></div><div><b>🏍️</b><span>Museo de motos</span></div><div><b>🥾</b><span>Entorno</span></div><div><b>🌳</b><span>Castaños</span></div></div>
 
