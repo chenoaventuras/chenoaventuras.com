@@ -1,13 +1,13 @@
 ---
 title: 'Park Güell: entradas, qué ver y la urbanización de lujo que fracasó'
 seoTitle: 'Park Güell: precio de la entrada (18 €), horario y qué ver'
-seoDescription: 'Park Güell: la entrada a la Zona Monumental cuesta 18 € en 2026 y se reserva con hora. Qué ver, horario de invierno y cómo llegar en metro o bus.'
+seoDescription: 'Park Güell: la entrada a la Zona Monumental cuesta 18 € también en 2027 y se reserva con hora. Qué ver, horario de invierno y cómo llegar en metro o bus.'
 date: 2026-11-18T13:00:00.000Z
 lugar: 'Park Güell'
 provincia: 'Barcelona'
 lat: 41.4145
 lng: 2.1527
-excerpt: 'El Park Güell iba a ser una urbanización de lujo y acabó siendo el parque más famoso de Gaudí. Cuánto cuesta la entrada en 2026, qué ver dentro, horarios y cómo llegar.'
+excerpt: 'El Park Güell iba a ser una urbanización de lujo y acabó siendo el parque más famoso de Gaudí. Cuánto cuesta la entrada en 2027, qué ver dentro, horarios y cómo llegar.'
 cover: /assets/img/blog/park-guell/portada.webp
 tags:
   - Spots
@@ -23,7 +23,7 @@ actividades:
 actividadesTitulo: 'Visitas guiadas y planes de Gaudí'
 faqTitulo: "Dudas sobre el Park Güell"
 faq:
-  - q: "¿Cuánto cuesta la entrada al Park Güell en 2026?"
+  - q: "¿Cuánto cuesta la entrada al Park Güell en 2027?"
     a: "La entrada general a la Zona Monumental cuesta 18 €. Los niños de 7 a 12 años y los mayores de 65 pagan 13,50 €, y los menores de 7 años entran gratis (también necesitan reserva)."
   - q: "¿Se puede entrar gratis al Park Güell?"
     a: "Solo a la zona de bosque y jardines que rodea la Zona Monumental. El dragón, el banco ondulante, la Sala Hipóstila y los pabellones están dentro de la zona de pago."
@@ -37,22 +37,23 @@ faq:
     a: "No. La casa donde vivió Gaudí está dentro del parque, pero se visita con una entrada aparte."
 guia: /assets/guias/guia-barcelona-chenoaventuras.pdf
 guiaTitulo: 'Guía Barcelona en PDF'
+updated: 2027-01-02
 ---
 El **Park Güell** iba a ser una **urbanización de lujo**: el empresario Eusebi Güell encargó a Gaudí, en 1900, una ciudad jardín para la burguesía de Barcelona en lo alto de una colina. Se planearon unas 60 parcelas… y solo se construyeron **dos casas**. El negocio fracasó, el Ayuntamiento compró los terrenos y hoy es uno de los parques más visitados del mundo y **Patrimonio de la Humanidad** desde 1984.
 
-Te cuento cuánto cuesta en 2026, qué ver dentro y cómo organizarte para no quedarte sin entrada 👇
+Te cuento cuánto cuesta en 2027, qué ver dentro y cómo organizarte para no quedarte sin entrada 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Park Güell</strong>: la Zona Monumental cuesta <strong>18 €</strong> (7-12 años y mayores de 65, 13,50 €; menores de 7 gratis) y se entra con <strong>hora reservada</strong>: compra online, que se agota. Abre desde las 9:30. Los jardines y el bosque que la rodean son gratis.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦎</b><span>El dragón</span></div><div><b>🪑</b><span>Banco ondulante</span></div><div><b>🏛️</b><span>86 columnas</span></div><div><b>🏙️</b><span>Vistas de Barcelona</span></div><div><b>🎟️</b><span>18 €</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Entradas y horarios 2026</h2></div>
+<div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Entradas y horarios 2027</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🎟️ Entradas</h3><p>La <strong>Zona Monumental</strong> es de pago y con <strong>hora reservada</strong>. Cómprala online: se agota.</p>
 <ul class="guide__prices"><li><span>General</span><b>18 €</b></li><li><span>7-12 años y mayores de 65</span><b>13,50 €</b></li><li><span>Menores de 7 años</span><b>Gratis</b></li></ul>
 </div>
-<div class="guide__tip"><h3>🕒 Horario</h3><p>Abre todos los días desde las <strong>9:30</strong>. En invierno cierra hacia las <strong>17:30-18:00</strong> y en verano, más tarde. La última entrada es una hora antes.</p></div>
+<div class="guide__tip"><h3>🕒 Horario</h3><p>Abre todos los días. En enero, las entradas son para franjas de <strong>9:30 a 15:30</strong>: esa es la última hora para entrar. Una vez dentro puedes quedarte lo que quieras, pero si sales no puedes volver. En verano se alarga.</p></div>
 <div class="guide__tip"><h3>🆓 Lo gratis</h3><p>Los <strong>jardines y el bosque</strong> que rodean la zona de pago son de acceso libre, incluido el mirador del Turó de les Tres Creus.</p></div>
 </div>
 
@@ -76,7 +77,7 @@ Te cuento cuánto cuesta en 2026, qué ver dentro y cómo organizarte para no qu
 
 <p>Completa el día con la <a href="/blog/sagrada-familia.html">Sagrada Familia</a>, a unos 25 minutos en autobús, o sube a los <a href="/blog/bunkers-del-carmel.html">Búnkers del Carmel</a>, a unos 20-30 minutos andando (en invierno cierran a las 17:30). Tienes más ideas en mi guía de <a href="/blog/barcelona-que-ver.html">qué ver en Barcelona</a>.</p>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Primera hora</b>: a las 9:30 hay menos gente y mejor luz para el dragón.</li><li><b>Compra en la web oficial</b>: evita reventas más caras.</li><li><b>Sube después al Turó de les Tres Creus</b>: es gratis y tiene la mejor vista.</li><li><b>Calzado cómodo</b>: todo son cuestas.</li><li><b>Llega puntual</b>: entras en la franja horaria que has reservado.</li></ul></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Primera hora</b>: a las 9:30 hay menos gente y mejor luz para el dragón.</li><li><b>Compra con antelación</b>: los fines de semana se agota.</li><li><b>Sube después al Turó de les Tres Creus</b>: es gratis y tiene la mejor vista.</li><li><b>Calzado cómodo</b>: todo son cuestas.</li><li><b>Llega puntual</b>: entras en la franja horaria que has reservado.</li></ul></div>
 
 <p>🐉 <strong>Más Gaudí:</strong> la <a href="/blog/casa-batllo.html">Casa Batlló</a>.</p>
 
@@ -84,4 +85,4 @@ Te cuento cuánto cuesta en 2026, qué ver dentro y cómo organizarte para no qu
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en noviembre de 2026. Los precios y horarios cambian por temporadas: confírmalos en parkguell.barcelona antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Park_G%C3%BCell_-_50030738311.jpg" target="_blank" rel="noopener">Jorge Franganillo</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Barcelona_Parc_G%C3%BCell_el_drac.jpg" target="_blank" rel="noopener">Isiwal</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Barcelona_parc_G%C3%BCell_la_placa_2013_04.jpg" target="_blank" rel="noopener">Isiwal</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Barcelona_parc_G%C3%BCell_la_placa_benches.jpg" target="_blank" rel="noopener">Isiwal</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Park_G%C3%BCell_02.jpg" target="_blank" rel="noopener">Bernard Gagnon</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Mosaics_of_Park_G%C3%BCell_Barcelona_28.jpg" target="_blank" rel="noopener">ABruszik</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Park_G%C3%BCell_-_panoramio.jpg" target="_blank" rel="noopener">Manuel pino</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Precios y horario de enero consultados el 2 de enero de 2027 en la web oficial. Los precios y horarios cambian por temporadas: confírmalos en parkguell.barcelona antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Park_G%C3%BCell_-_50030738311.jpg" target="_blank" rel="noopener">Jorge Franganillo</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Barcelona_Parc_G%C3%BCell_el_drac.jpg" target="_blank" rel="noopener">Isiwal</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Barcelona_parc_G%C3%BCell_la_placa_2013_04.jpg" target="_blank" rel="noopener">Isiwal</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Barcelona_parc_G%C3%BCell_la_placa_benches.jpg" target="_blank" rel="noopener">Isiwal</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Park_G%C3%BCell_02.jpg" target="_blank" rel="noopener">Bernard Gagnon</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Mosaics_of_Park_G%C3%BCell_Barcelona_28.jpg" target="_blank" rel="noopener">ABruszik</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Park_G%C3%BCell_-_panoramio.jpg" target="_blank" rel="noopener">Manuel pino</a> (CC BY-SA 3.0).</p>

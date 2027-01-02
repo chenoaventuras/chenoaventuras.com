@@ -8,7 +8,7 @@ lugar: 'Alcázar de Segovia'
 lat: 40.9529
 lng: -4.1323
 provincia: 'Segovia'
-excerpt: 'El Alcázar de Segovia: precios de 2026, horario de invierno y verano, entrada gratis los martes para ciudadanos de la UE, la Torre de Juan II, las salas que no te puedes perder, su historia y cómo llegar desde Madrid.'
+excerpt: 'El Alcázar de Segovia: precios, horario de invierno y verano, entrada gratis los martes para ciudadanos de la UE, la Torre de Juan II, las salas que no te puedes perder, su historia y cómo llegar desde Madrid.'
 cover: /assets/img/blog/alcazar-de-segovia/portada.webp
 tags:
   - Spots
@@ -31,7 +31,7 @@ faq:
   - q: "¿Cuándo es gratis el Alcázar de Segovia?"
     a: "Los martes de 14:00 a 16:00, la entrada a Palacio + Museo es gratis para ciudadanos de la Unión Europea que la saquen en taquilla, salvo festivos y según aforo. La torre no entra."
   - q: "¿Qué horario tiene el Alcázar de Segovia?"
-    a: "Del 1 de noviembre al 31 de marzo, de 10:00 a 18:00; del 1 de abril al 31 de octubre, de 10:00 a 19:30. Abre todos los días; la venta termina 30 minutos antes. El 31 de diciembre de 2026 cierra a las 14:30."
+    a: "Del 1 de noviembre al 31 de marzo, de 10:00 a 18:00; del 1 de abril al 31 de octubre, de 10:00 a 19:30. Abre todos los días; la venta termina 30 minutos antes."
   - q: "¿Qué días cierra el Alcázar de Segovia en 2027?"
     a: "El 1, el 6 y el 21 de enero y el 18 de junio está cerrado todo el día. El 5 de enero abre solo de 10:00 a 14:30. Puede haber algún cierre más por actos oficiales."
   - q: "¿Cuántos escalones tiene la Torre de Juan II?"

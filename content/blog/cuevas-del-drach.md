@@ -7,7 +7,7 @@ lugar: 'Cuevas del Drach'
 lat: 39.5355
 lng: 3.3303
 provincia: 'Islas Baleares'
-excerpt: 'Las Cuevas del Drach, en Porto Cristo (Mallorca): precios de 2026, horarios de los pases, cómo es la visita de una hora, el concierto de música clásica frente al lago Martel, el paseo en barca, su historia y cómo llegar.'
+excerpt: 'Las Cuevas del Drach, en Porto Cristo (Mallorca): precios, horarios de los pases, cómo es la visita de una hora, el concierto de música clásica frente al lago Martel, el paseo en barca, su historia y cómo llegar.'
 cover: /assets/img/blog/cuevas-del-drach/portada.webp
 tags:
   - Spots
@@ -41,6 +41,7 @@ faq:
     a: "No: hay escalones para entrar y durante el recorrido. Las instalaciones exteriores (bar, tienda, aseos) sí tienen rampas."
 guia: /assets/guias/guia-mallorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Mallorca en PDF'
+updated: 2027-01-02
 ---
 Un kilómetro de galerías llenas de estalactitas, un lago subterráneo de agua transparente y, en mitad de la oscuridad, un cuarteto tocando música clásica. Las **Cuevas del Drach**, en **Porto Cristo**, son la visita más famosa del este de **Mallorca**.
 
@@ -92,4 +93,4 @@ Te cuento cuánto cuestan, los horarios, cómo es el concierto y cómo llegar �
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en noviembre de 2026 en la web oficial de las Cuevas del Drach. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Coves_del_Drac_21.jpg" target="_blank" rel="noopener">Rudolphous</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cueva_del_Drach_Mallorca_03.jpg" target="_blank" rel="noopener">Javier Pérez Montes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cuevas_del_Drach_(35752895672).jpg" target="_blank" rel="noopener">Sergiy Galyonkin</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Cuevas_del_Drach_(35882086116).jpg" target="_blank" rel="noopener">Sergiy Galyonkin</a> · <a href="https://commons.wikimedia.org/wiki/File:Cuevas_del_Drach_(35922692685).jpg" target="_blank" rel="noopener">Sergiy Galyonkin</a> · <a href="https://commons.wikimedia.org/wiki/File:Coves_del_Drac_01.jpg" target="_blank" rel="noopener">Rudolphous</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Coves_del_Drac_10.jpg" target="_blank" rel="noopener">Rudolphous</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Precios y horarios consultados el 2 de enero de 2027 en la web oficial de las Cuevas del Drach. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Coves_del_Drac_21.jpg" target="_blank" rel="noopener">Rudolphous</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cueva_del_Drach_Mallorca_03.jpg" target="_blank" rel="noopener">Javier Pérez Montes</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cuevas_del_Drach_(35752895672).jpg" target="_blank" rel="noopener">Sergiy Galyonkin</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Cuevas_del_Drach_(35882086116).jpg" target="_blank" rel="noopener">Sergiy Galyonkin</a> · <a href="https://commons.wikimedia.org/wiki/File:Cuevas_del_Drach_(35922692685).jpg" target="_blank" rel="noopener">Sergiy Galyonkin</a> · <a href="https://commons.wikimedia.org/wiki/File:Coves_del_Drac_01.jpg" target="_blank" rel="noopener">Rudolphous</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Coves_del_Drac_10.jpg" target="_blank" rel="noopener">Rudolphous</a> (CC BY-SA 4.0).</p>

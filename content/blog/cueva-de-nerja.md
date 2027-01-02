@@ -1,13 +1,13 @@
 ---
 title: 'Cueva de Nerja: horario, precio de las entradas y cómo es la visita'
 seoTitle: 'Cueva de Nerja: horario, precio, entradas y cómo llegar'
-seoDescription: 'Cueva de Nerja: entrada desde 16 € online con audioguía y museo, horario, cuánto dura la visita, parking y cómo llegar.'
+seoDescription: 'Cueva de Nerja: entrada 16 € online (18 € en verano, Navidad y Semana Santa), cómo entrar gratis, horario, parking y cómo llegar.'
 date: 2026-11-22T20:30:00.000Z
 lugar: 'Cueva de Nerja'
 lat: 36.7621
 lng: -3.8445
 provincia: 'Málaga'
-excerpt: 'La Cueva de Nerja, en Maro (Málaga): horario de 2026, precio de las entradas con audioguía y Museo de Nerja incluidos, cómo es la visita, cómo la descubrieron cinco chicos en 1959, el parking y cómo llegar desde Málaga y Nerja.'
+excerpt: 'La Cueva de Nerja, en Maro (Málaga): horario, precio de las entradas según la época, cómo entrar gratis, cómo es la visita, cómo la descubrieron cinco chicos en 1959, el parking y cómo llegar desde Málaga y Nerja.'
 cover: /assets/img/blog/cueva-de-nerja/portada.webp
 tags:
   - Spots
@@ -23,10 +23,12 @@ actividades:
     u: "https://www.civitatis.com/es/nerja/tour-privado-tuk-tuk-nerja/"
 faqTitulo: "Dudas sobre la Cueva de Nerja"
 faq:
-  - q: "¿Qué horario tiene la Cueva de Nerja en 2026?"
+  - q: "¿Qué horario tiene la Cueva de Nerja?"
     a: "Según la web oficial, casi todo el año de 9:15 a 16:30 (última entrada a las 15:30). En verano (junio-septiembre), Navidad, puentes y Semana Santa, de 9:15 a 17:30 (última entrada, 16:30). Cierra el 1 y el 6 de enero, el 15 de mayo y el 25 de diciembre."
   - q: "¿Cuánto cuesta la entrada a la Cueva de Nerja?"
-    a: "En la web oficial de venta, la visita a la cueva cuesta desde 16 € online. Incluye audioguía (en el móvil), la visita al Museo de Nerja en los 10 días siguientes y la Sala de Realidad Virtual."
+    a: "Online, 16 € casi todo el año y 18 € en verano (junio-septiembre), Navidad, puentes y Semana Santa. En taquilla, 2 € más en esas fechas. Niños de 6 a 11 años, 12 o 13 €. Incluye audioguía (en el móvil), la visita al Museo de Nerja en los 10 días siguientes y la Sala de Realidad Virtual."
+  - q: "¿Cuándo es gratis la Cueva de Nerja?"
+    a: "De lunes a viernes laborables en el turno de las 9:15, con 60 entradas al día para ciudadanos de la Unión Europea. Se reservan solo online, 48 horas antes, a las 9:15, y como mucho dos por persona."
   - q: "¿Cuánto dura la visita a la Cueva de Nerja?"
     a: "Unos 45-60 minutos, a tu ritmo. Dentro hay dos zonas con bancos para descansar."
   - q: "¿Quién descubrió la Cueva de Nerja?"
@@ -34,28 +36,34 @@ faq:
   - q: "¿Cómo llegar a la Cueva de Nerja desde Málaga?"
     a: "En coche, unos 58 km por la A-7 (unos 50 minutos). En autobús, ALSA tiene servicio de Málaga a «Nerja (Cuevas)», que para en la propia cueva."
   - q: "¿El parking de la Cueva de Nerja es de pago?"
-    a: "Sí, se paga por minutos y solo abre en el horario de la cueva. Hasta el 3 de enero de 2027, 0,030 €/minuto los primeros 90 minutos."
+    a: "Sí, se paga por minutos y solo abre en el horario de la cueva. Desde el 4 de enero de 2027, 0,035 € por minuto hasta los 90 minutos y 0,025 € después: hora y media sale por unos 3,15 €."
   - q: "¿Se ven pinturas rupestres en la Cueva de Nerja?"
     a: "El arte rupestre está en zonas que no se visitan por conservación. Se puede ver en la Sala de Realidad Virtual y en las reproducciones del Museo de Nerja."
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
+updated: 2027-01-02
 ---
 Salas enormes llenas de estalactitas, columnas que van del suelo al techo y casi cinco kilómetros de galerías bajo la sierra. La **Cueva de Nerja**, en **Maro**, es de las cuevas más espectaculares de España, y la descubrieron por casualidad **cinco chicos en 1959**.
 
-Te cuento el horario de 2026, cuánto cuesta, cómo es la visita y cómo llegar 👇
+Te cuento el horario, cuánto cuesta, cómo entrar gratis y cómo llegar 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Horario 2026:</strong> Casi todo el año, <strong>9:15-16:30</strong> (última entrada 15:30). En verano, Navidad, puentes y Semana Santa, hasta las <strong>17:30</strong>. Cierra el 1 y 6 de enero, 15 de mayo y 25 de diciembre. <strong>Precio:</strong> Desde <strong>16 € online</strong> en la web oficial, con <strong>audioguía</strong>, <strong>Museo de Nerja</strong> (en 10 días) y <strong>Sala de Realidad Virtual</strong>. <strong>Duración:</strong> Unos <strong>45-60 minutos</strong> dentro de la cueva, a tu ritmo.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Horario:</strong> Casi todo el año, <strong>9:15-16:30</strong> (última entrada 15:30). En verano, Navidad, puentes y Semana Santa, hasta las <strong>17:30</strong>. Cierra el 1 y 6 de enero, 15 de mayo y 25 de diciembre. <strong>Precio:</strong> <strong>16 € online</strong>, o <strong>18 €</strong> en verano, Navidad, puentes y Semana Santa, con <strong>audioguía</strong>, <strong>Museo de Nerja</strong> (en 10 días) y <strong>Sala de Realidad Virtual</strong>. <strong>Duración:</strong> Unos <strong>45-60 minutos</strong> dentro de la cueva, a tu ritmo.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦇</b><span>Salas gigantes</span></div><div><b>🎧</b><span>Audioguía incluida</span></div><div><b>🏛️</b><span>Museo de Nerja incluido</span></div><div><b>🥽</b><span>Realidad virtual</span></div><div><b>🅿️</b><span>Parking propio</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de la Cueva de Nerja</h2></div>
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🕘 Horario 2026</h3><p>Casi todo el año, <strong>9:15-16:30</strong> (última entrada 15:30). En verano, Navidad, puentes y Semana Santa, hasta las <strong>17:30</strong>. Cierra el 1 y 6 de enero, 15 de mayo y 25 de diciembre.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Desde <strong>16 € online</strong> en la web oficial, con <strong>audioguía</strong>, <strong>Museo de Nerja</strong> (en 10 días) y <strong>Sala de Realidad Virtual</strong>.</p></div>
+<div class="guide__tip"><h3>🕘 Horario</h3><p>Casi todo el año, <strong>9:15-16:30</strong> (última entrada 15:30). En verano, Navidad, puentes y Semana Santa, hasta las <strong>17:30</strong>. Cierra el 1 y 6 de enero, 15 de mayo y 25 de diciembre.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>16 € online</strong>, o <strong>18 €</strong> en verano, Navidad, puentes y Semana Santa, con <strong>audioguía</strong>, <strong>Museo de Nerja</strong> (en 10 días) y <strong>Sala de Realidad Virtual</strong>.</p></div>
 <div class="guide__tip"><h3>⏱️ Duración</h3><p>Unos <strong>45-60 minutos</strong> dentro de la cueva, a tu ritmo.</p></div>
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Maro</strong>, a unos 3 km de Nerja y 58 km de Málaga.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Entradas</span><h2>Precio de la Cueva de Nerja según la época</h2><p>Precios comprando online en la web oficial.</p></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Entrada</th><th>Casi todo el año</th><th>Temporada alta</th></tr></thead><tbody><tr><td><strong>General</strong> (desde 14 años)</td><td>16 €</td><td>18 €</td></tr><tr><td>Más de 65, familia numerosa o Carné Joven</td><td>14 €</td><td>15 €</td></tr><tr><td>De 12 a 13 años</td><td>13 €</td><td>14 €</td></tr><tr><td>De 6 a 11 años</td><td>12 €</td><td>13 €</td></tr><tr><td>De 3 a 5 años</td><td>5 €</td><td>6 €</td></tr><tr><td>De 0 a 2 años</td><td>Gratis</td><td>Gratis</td></tr></tbody></table></div>
+<p><strong>Temporada alta:</strong> de junio a septiembre, Navidad, puentes y Semana Santa (en 2027, del 19 al 28 de marzo). En taquilla, la general de temporada alta cuesta 20 €.</p>
+<div class="article__callout">🎁 <strong>Cómo entrar gratis:</strong> cada día laborable, de lunes a viernes, hay <strong>60 entradas gratuitas</strong> para ciudadanos de la UE en el turno de las <strong>9:15</strong>. Se reservan online <strong>48 horas antes, a las 9:15 en punto</strong>, dos por persona. Para entrar un miércoles, conéctate el lunes.</div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Cómo es la visita a la Cueva de Nerja</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
@@ -76,7 +84,7 @@ Te cuento el horario de 2026, cuánto cuesta, cómo es la visita y cómo llegar 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Cueva de Nerja</h2></div>
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>🚗 En coche</h3><p>Desde Málaga, unos <strong>58 km por la A-7</strong>; desde Granada, unos 91 km. Desde Nerja, 3 km por la N-340 hacia Maro.</p></div>
-<div class="guide__tip"><h3>🅿️ Parking</h3><p>Propio, de pago por minutos y abierto solo en el horario de la cueva.</p></div>
+<div class="guide__tip"><h3>🅿️ Parking</h3><p>Propio y abierto solo en el horario de la cueva. Desde el <strong>4 de enero de 2027</strong> cuesta 0,035 € por minuto hasta los 90 minutos y 0,025 € después: hora y media, unos <strong>3,15 €</strong>.</p></div>
 <div class="guide__tip"><h3>🚌 En autobús</h3><p>ALSA desde Málaga hasta «Nerja (Cuevas)», en la misma cueva. Desde Nerja también hay <strong>tren turístico</strong>.</p></div>
 <div class="guide__tip"><h3>🧭 Con excursión</h3><p>Desde Málaga: <a href="https://www.civitatis.com/es/malaga/tour-frigiliana-cuevas-nerja/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Nerja y Frigiliana</a> o con <a href="https://www.civitatis.com/es/malaga/excursion-nerja-frigiliana-acebuchal/?aid=110968" target="_blank" rel="noopener sponsored">El Acebuchal</a>.</p></div>
 </div>
@@ -95,4 +103,4 @@ Te cuento el horario de 2026, cuánto cuesta, cómo es la visita y cómo llegar 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en noviembre de 2026 en la web oficial de la Fundación Cueva de Nerja y su web de venta de entradas. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_2020.jpg" target="_blank" rel="noopener">Fernando</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Sala_de_la_Cueva_de_Nerja.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_(Maro)._Nerja.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_9.jpg" target="_blank" rel="noopener">Luzzyacentillo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Nerja_cave.jpg" target="_blank" rel="noopener">Ped</a> (CC BY-SA 2.5) · <a href="https://commons.wikimedia.org/wiki/File:Nerja,_the_cave-1.jpg" target="_blank" rel="noopener">Dguendel</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_drain.jpg" target="_blank" rel="noopener">Luzzyacentillo</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Información consultada el 2 de enero de 2027 (las tarifas son las publicadas para 2026) en la web oficial de la Fundación Cueva de Nerja y su web de venta de entradas. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_2020.jpg" target="_blank" rel="noopener">Fernando</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Sala_de_la_Cueva_de_Nerja.jpg" target="_blank" rel="noopener">Jl FilpoC</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_(Maro)._Nerja.jpg" target="_blank" rel="noopener">José Luis Filpo Cabana</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_9.jpg" target="_blank" rel="noopener">Luzzyacentillo</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Nerja_cave.jpg" target="_blank" rel="noopener">Ped</a> (CC BY-SA 2.5) · <a href="https://commons.wikimedia.org/wiki/File:Nerja,_the_cave-1.jpg" target="_blank" rel="noopener">Dguendel</a> (CC BY 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Cueva_de_Nerja_drain.jpg" target="_blank" rel="noopener">Luzzyacentillo</a> (CC BY-SA 3.0).</p>
