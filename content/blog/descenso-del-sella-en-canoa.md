@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
   - t: "💦 Barranquismo en Arriondas"
     u: "https://www.civitatis.com/es/arriondas/barranquismo-arriondas/"
+  - t: "Descenso del Sella en canoa desde Arriondas"
+    u: "https://www.civitatis.com/es/arriondas/descenso-sella-canoa/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta el descenso del Sella en canoa?"

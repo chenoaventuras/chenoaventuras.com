@@ -22,6 +22,10 @@ actividades:
     u: "https://www.civitatis.com/es/la-coruna/free-tour-torre-hercules/"
   - t: "Tour de comida gallega"
     u: "https://www.civitatis.com/es/la-coruna/tour-coruna-comida-gallega/"
+  - t: "Visita guiada por A Coruña en grupo reducido"
+    u: "https://www.civitatis.com/es/la-coruna/visita-guiada-la-coruna/"
+  - t: "Paseo en barco por A Coruña"
+    u: "https://www.civitatis.com/es/la-coruna/paseo-barco-coruna/"
 faqTitulo: "Dudas sobre A Coruña"
 faq:
   - q: "¿Quién fue María Pita?"

@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/san-vicente-de-la-barquera/free-tour-san-vicente-barquera/"
   - t: "Excursión a la cueva de El Soplao"
     u: "https://www.civitatis.com/es/santander/excursion-cueva-soplao/"
+  - t: "Excursión a Comillas, Santillana del Mar y el Bosque de Secuoyas"
+    u: "https://www.civitatis.com/es/santillana-del-mar/comillas-santillana-mar-bosque-secuoyas/"
 faqTitulo: "Dudas sobre el bosque de secuoyas"
 updated: 2027-01-02
 faq:

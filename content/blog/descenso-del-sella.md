@@ -32,6 +32,8 @@ actividades:
     u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
   - t: "💦 Barranquismo en Arriondas"
     u: "https://www.civitatis.com/es/arriondas/barranquismo-arriondas/"
+  - t: "Descenso del Sella en canoa desde Arriondas"
+    u: "https://www.civitatis.com/es/arriondas/descenso-sella-canoa/"
 faqTitulo: "Dudas sobre el Descenso del Sella"
 faq:
   - q: "¿Cuándo es el Descenso del Sella 2027?"

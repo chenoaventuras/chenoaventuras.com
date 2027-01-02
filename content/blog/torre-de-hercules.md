@@ -36,6 +36,10 @@ actividades:
     u: "https://www.civitatis.com/es/la-coruna/tour-coruna-comida-gallega/"
   - t: "Free tour por Betanzos"
     u: "https://www.civitatis.com/es/betanzos/free-tour-betanzos/"
+  - t: "Visita guiada por A Coruña en grupo reducido"
+    u: "https://www.civitatis.com/es/la-coruna/visita-guiada-la-coruna/"
+  - t: "Paseo en barco por A Coruña"
+    u: "https://www.civitatis.com/es/la-coruna/paseo-barco-coruna/"
 comer:
   - n: "O Rueiro"
     r: 4.7

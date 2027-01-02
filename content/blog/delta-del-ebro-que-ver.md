@@ -24,6 +24,8 @@ actividades:
     u: "https://www.civitatis.com/es/tarragona/free-tour-tarragona/"
   - t: "Visita guiada por la Tarragona romana"
     u: "https://www.civitatis.com/es/tarragona/visita-guiada-tarragona-romana/"
+  - t: "Paseo en barco por el Delta del Ebro desde Deltebre"
+    u: "https://www.civitatis.com/es/deltebre/paseo-barco-delta-ebro/"
 faqTitulo: "Dudas sobre el Delta del Ebro"
 faq:
   - q: "¿En qué provincia está el Delta del Ebro?"

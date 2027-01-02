@@ -44,6 +44,8 @@ actividades:
     u: "https://www.civitatis.com/es/alicante/excursion-isla-tabarca-palmeral-elche/"
   - t: "Paseo en velero por Alicante"
     u: "https://www.civitatis.com/es/alicante/paseo-velero-alicante/"
+  - t: "Excursión a Tabarca en barco desde Santa Pola"
+    u: "https://www.civitatis.com/es/santa-pola/excursion-tabarca-barco/"
 comer:
   - n: "Restaurante La Muralla"
     r: 4.3

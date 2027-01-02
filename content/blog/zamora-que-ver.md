@@ -23,6 +23,10 @@ actividades:
     u: "https://www.civitatis.com/es/zamora/tour-zamora-medieval/"
   - t: "Tour por la Zamora modernista"
     u: "https://www.civitatis.com/es/zamora/tour-zamora-modernista/"
+  - t: "Tour de luces y leyendas de Zamora"
+    u: "https://www.civitatis.com/es/zamora/tour-misterios-leyendas-zamora/"
+  - t: "Tour nocturno por Zamora y su castillo"
+    u: "https://www.civitatis.com/es/zamora/tour-nocturno-zamora/"
 faqTitulo: "Dudas sobre Zamora"
 faq:
   - q: "¿Qué ver en Zamora en un día?"

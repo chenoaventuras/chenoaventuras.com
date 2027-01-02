@@ -45,6 +45,12 @@ actividades:
     u: "https://www.civitatis.com/es/santander/excursion-santona-laredo/"
   - t: "Santoña con visita a fábrica de anchoas"
     u: "https://www.civitatis.com/es/santander/tour-fabrica-anchoas-santona/"
+  - t: "Visita guiada por Santoña"
+    u: "https://www.civitatis.com/es/santona/visita-guiada-santona/"
+  - t: "Paseo en barco hasta el Faro del Caballo"
+    u: "https://www.civitatis.com/es/santona/paseo-barco-costa-santona/"
+  - t: "Tour en kayak por el Faro del Caballo"
+    u: "https://www.civitatis.com/es/santona/tour-kayak-faro-caballo/"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 ---

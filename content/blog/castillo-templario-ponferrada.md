@@ -38,6 +38,8 @@ actividades:
     u: "https://www.civitatis.com/es/ponferrada/tour-vinos-tapas-ponferrada/"
   - t: "Free tour por Ponferrada"
     u: "https://www.civitatis.com/es/ponferrada/free-tour-ponferrada/"
+  - t: "Tour de los misterios y leyendas de Ponferrada"
+    u: "https://www.civitatis.com/es/ponferrada/tour-misterios-leyendas-ponferrada/"
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
 updated: 2026-12-28

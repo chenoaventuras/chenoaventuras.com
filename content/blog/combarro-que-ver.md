@@ -24,6 +24,8 @@ actividades:
     u: "https://www.civitatis.com/es/pontevedra/free-tour-pontevedra/"
   - t: "Tour gastronómico por Pontevedra"
     u: "https://www.civitatis.com/es/pontevedra/tour-gastronomico-pontevedra/"
+  - t: "Tour teatralizado por Combarro"
+    u: "https://www.civitatis.com/es/combarro/tour-teatralizado-combarro/"
 faqTitulo: "Dudas sobre Combarro"
 faq:
   - q: "¿Cuántos hórreos hay en Combarro?"

@@ -43,6 +43,8 @@ actividades:
     u: "https://www.civitatis.com/es/ribadesella/tour-privado-ribadesella/"
   - t: "Excursión a los Lagos de Covadonga desde Cangas de Onís"
     u: "https://www.civitatis.com/es/cangas-onis/excursion-covadonga/"
+  - t: "Degustación de sidra y quesos en Cuevas del Agua"
+    u: "https://www.civitatis.com/es/ribadesella/degustacion-sidra-quesos-cuevas-agua/"
 ---
 Un pueblo al que solo se entra **atravesando una cueva**: la carretera pasa por dentro de una cavidad natural de unos **300 metros**. **La Cuevona**, en Cuevas del Agua (Ribadesella), es una de las curiosidades más sorprendentes del oriente asturiano.
 

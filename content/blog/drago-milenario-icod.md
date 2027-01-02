@@ -36,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/tour-isla-baja/"
   - t: "Entrada al Drago Milenario"
     u: "https://www.civitatis.com/es/icod-de-los-vinos/entrada-drago-milenario/"
+  - t: "Free tour por Icod de los Vinos"
+    u: "https://www.civitatis.com/es/icod-de-los-vinos/free-tour-icod-vinos/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

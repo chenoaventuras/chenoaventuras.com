@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-volcan-tajogaite/"
   - t: "Excursión al Roque de los Muchachos y Caldera de Taburiente"
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-roque-muchachos-caldera-taburiente/"
+  - t: "Excursión al Charco Azul y a una destilería de ron"
+    u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-tilos-charco-azul-destileria/"
 faqTitulo: "Dudas sobre el Charco Azul"
 faq:
   - q: "¿Dónde está el Charco Azul?"

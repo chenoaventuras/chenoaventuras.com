@@ -27,6 +27,10 @@ actividades:
     u: "https://www.civitatis.com/es/baeza/free-tour-baeza/"
   - t: "Baeza y Úbeda al completo con entradas"
     u: "https://www.civitatis.com/es/baeza/oferta-ubeda-baeza-completo/"
+  - t: "Tour panorámico por Úbeda"
+    u: "https://www.civitatis.com/es/ubeda/tour-panoramico-ubeda/"
+  - t: "Tour nocturno por Úbeda"
+    u: "https://www.civitatis.com/es/ubeda/tour-nocturno-ubeda/"
 faqTitulo: "Dudas sobre Úbeda y Baeza"
 faq:
   - q: "¿Qué distancia hay entre Úbeda y Baeza?"

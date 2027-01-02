@@ -24,6 +24,10 @@ actividades:
     u: "https://www.civitatis.com/es/fornells/paseo-barco-costa-norte-menorca/"
   - t: "Free tour por Ciudadela"
     u: "https://www.civitatis.com/es/ciudadela/free-tour-ciudadela/"
+  - t: "Visita a una finca de setas menorquinas"
+    u: "https://www.civitatis.com/es/mahon/visita-finca-setas-menorquinas/"
+  - t: "Paseo en barco con visión submarina por el puerto de Mahón"
+    u: "https://www.civitatis.com/es/mahon/barco-vision-submarina-mahon/"
 faqTitulo: "Dudas sobre Mahón"
 faq:
   - q: "¿Hay free tour en Mahón?"

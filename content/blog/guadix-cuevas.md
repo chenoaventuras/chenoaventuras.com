@@ -27,6 +27,8 @@ actividades:
     u: "https://www.civitatis.com/es/granada/free-tour-albaicin/"
   - t: "Tour de la Alhambra y los Palacios Nazaríes"
     u: "https://www.civitatis.com/es/granada/tour-alhambra-palacios-nazaries/"
+  - t: "Free tour por Guadix"
+    u: "https://www.civitatis.com/es/guadix/free-tour-guadix/"
 actividadesTitulo: 'Actividades en Guadix'
 faqTitulo: "Dudas sobre Guadix"
 faq:

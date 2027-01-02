@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
   - t: "Paseo en el barco La Leyenda del Pisuerga"
     u: "https://www.civitatis.com/es/valladolid/paso-barco-leyenda-pisuerga/"
+  - t: "Circuito termal en el balneario de Olmedo"
+    u: "https://www.civitatis.com/es/olmedo/circuito-contrastes-castilla-termal-olmedo/"
 actividadesTitulo: 'Actividades en Valladolid'
 faqTitulo: "Dudas sobre el Parque Mudéjar"
 faq:

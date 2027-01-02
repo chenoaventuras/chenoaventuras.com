@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/fuente-de/entrada-teleferico-fuente-de/"
   - t: "Entrada al balneario de La Hermida"
     u: "https://www.civitatis.com/es/la-hermida/entrada-balneario-la-hermida/"
+  - t: "Tour en jeep y Ruta del Cares desde Cangas de Onís"
+    u: "https://www.civitatis.com/es/cangas-onis/tour-jeep-ruta-cares/"
 faqTitulo: "Dudas sobre la Ruta del Cares"
 faq:
   - q: "¿Está abierta la Ruta del Cares?"

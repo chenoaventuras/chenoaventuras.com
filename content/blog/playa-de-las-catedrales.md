@@ -40,6 +40,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/excursion-playa-catedrales-tapia-ribadeo/"
   - t: "Paseo en lancha por la playa de las Catedrales"
     u: "https://www.civitatis.com/es/foz/paseo-lancha-playa-catedrales-rinlo/"
+  - t: "Excursión a la playa de Las Catedrales y Lugo desde A Coruña"
+    u: "https://www.civitatis.com/es/la-coruna/excursion-playa-catedrales-lugo/"
 comer:
   - n: "Restaurante O Piano"
     r: 4.6

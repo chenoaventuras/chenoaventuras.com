@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/santiago-de-compostela/visita-guiada-santiago-compostela/"
   - t: "Excursión a Finisterre, Muxía y Costa da Morte desde Santiago"
     u: "https://www.civitatis.com/es/santiago-de-compostela/excursion-finisterre-costa-morte/"
+  - t: "Queimada en Santiago de Compostela"
+    u: "https://www.civitatis.com/es/santiago-de-compostela/queimada-santiago-compostela/"
 faqTitulo: "Dudas sobre la Catedral de Santiago"
 faq:
   - q: "¿Cuánto cuesta entrar a la Catedral de Santiago?"

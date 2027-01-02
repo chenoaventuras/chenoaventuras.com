@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/rincon-de-la-victoria/entrada-villa-antiopa/"
   - t: "Excursión a Nerja, Frigiliana y El Acebuchal"
     u: "https://www.civitatis.com/es/malaga/excursion-nerja-frigiliana-acebuchal/"
+  - t: "Entrada a la Cueva del Tesoro"
+    u: "https://www.civitatis.com/es/rincon-de-la-victoria/entrada-cueva-tesoro/"
 actividadesTitulo: 'Entradas y planes cerca'
 faqTitulo: "Dudas sobre la Cueva del Tesoro"
 faq:

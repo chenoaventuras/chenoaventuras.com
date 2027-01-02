@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/malaga/tour-malaga-completo/"
   - t: "🛁 Baño árabe en el Hammam Al Ándalus"
     u: "https://www.civitatis.com/es/malaga/hammam-al-andalus-malaga/"
+  - t: "Visita a la Alcazaba con gafas de realidad virtual"
+    u: "https://www.civitatis.com/es/malaga/visita-alcazaba-realidad-virtual/"
 actividadesTitulo: 'Visitas guiadas a la Alcazaba'
 faqTitulo: "Dudas sobre la Alcazaba de Málaga"
 faq:

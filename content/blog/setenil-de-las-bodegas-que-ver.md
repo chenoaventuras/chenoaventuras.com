@@ -23,6 +23,10 @@ actividades:
     u: "https://www.civitatis.com/es/malaga/excursion-ronda-setenil/"
   - t: "Excursión a los pueblos blancos y Ronda"
     u: "https://www.civitatis.com/es/sevilla/excursion-pueblos-blancos-ronda/"
+  - t: "Visita guiada por Setenil de las Bodegas"
+    u: "https://www.civitatis.com/es/setenil-bodegas/visita-guiada-setenil-bodegas/"
+  - t: "Free tour por los miradores de Setenil"
+    u: "https://www.civitatis.com/es/setenil-bodegas/free-tour-miradores-setenil-bodegas/"
 faq:
   - q: "¿Cuándo se conquistó Setenil?"
     a: "El 21 de septiembre de 1484, por los Reyes Católicos."

@@ -46,6 +46,8 @@ actividades:
     u: "https://www.civitatis.com/es/guijo-de-granadilla/paseo-barco-meandro-melero/"
   - t: "Excursión a Monfragüe"
     u: "https://www.civitatis.com/es/plasencia/excursion-monfrague/"
+  - t: "Excursión en 4x4 a Granadilla desde Hervás"
+    u: "https://www.civitatis.com/es/hervas/excursion-granadilla/"
 comer:
   - n: "Versátil"
     r: 4.9

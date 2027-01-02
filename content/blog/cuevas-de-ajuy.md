@@ -21,6 +21,10 @@ actividades:
     u: "https://www.civitatis.com/es/corralejo/excursion-cuevas-ajuy-playa-sotavento/"
   - t: "Excursión a las cuevas de Ajuy, Betancuria y el Museo del Queso (desde Costa Calma)"
     u: "https://www.civitatis.com/es/costa-calma/cuevas-ajuy-betancuria-museo-queso/"
+  - t: "Excursión a las Cuevas de Ajuy al atardecer"
+    u: "https://www.civitatis.com/es/antigua/excursion-cuevas-ajuy-atardecer/"
+  - t: "Excursión a las Cuevas de Ajuy, Betancuria y el Museo del Queso"
+    u: "https://www.civitatis.com/es/morro-jable/cuevas-ajuy-betancuria-museo-queso/"
 faqTitulo: "Dudas sobre las cuevas de Ajuy"
 faq:
   - q: "¿Qué tienen de especial las cuevas de Ajuy?"

@@ -3,7 +3,7 @@ title: 'Castillo de Colomares: el castillo «loco» dedicado a Colón'
 seoTitle: 'Castillo de Colomares: entradas, horario y cómo llegar'
 seoDescription: 'Castillo de Colomares (Benalmádena): entrada 3,50 € sin reserva, abierto de martes a domingo. Horario, cómo llegar y la historia del médico que lo levantó.'
 date: 2026-10-10T11:10:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Castillo de Colomares'
 lat: 36.5932
 lng: -4.5507
@@ -28,12 +28,18 @@ faq:
   - q: "¿Cuánto se tarda en visitar el Castillo de Colomares?"
     a: "Unos 45 minutos."
   - q: "¿Cuánto cuesta la entrada al Castillo de Colomares?"
-    a: "3,50 € los adultos y 2,50 € los niños y pensionistas, según su web oficial. Se compra en la taquilla, sin reserva."
+    a: "3,50 € los adultos y 2,50 € los niños y pensionistas, según su web oficial (enero de 2027). Se compra en la taquilla, sin reserva. Hay también visitas guiadas de 40 minutos desde 9 €."
   - q: "¿Qué horario tiene el Castillo de Colomares?"
     a: "En invierno abre de martes a domingo de 10:00 a 18:00, según su web oficial, y los lunes cierra. El 24 y el 31 de diciembre abre hasta las 14:00 y el 25 de diciembre y el 1 de enero cierra. En verano el horario cambia: míralo antes de ir."
   - q: "¿Cómo llegar al Castillo de Colomares en transporte público?"
     a: "No hay transporte público hasta la puerta. Según las guías, se puede llegar con el autobús M-121 (parada de Las Mimosas) o en cercanías desde Fuengirola hasta Arroyo de la Miel y enlazar con esa línea. Está en la Finca La Carraca, carretera de la Costa del Sol, y a unos 5 minutos de Benalmádena pueblo."
 actividades:
+  - t: "Visita guiada por el Castillo de Colomares"
+    u: "https://www.civitatis.com/es/benalmadena/visita-guiada-castillo-colomares/"
+  - t: "Free tour por Benalmádena"
+    u: "https://www.civitatis.com/es/benalmadena/free-tour-benalmadena/"
+  - t: "Entrada al teleférico de Benalmádena"
+    u: "https://www.civitatis.com/es/benalmadena/entrada-teleferico-benalmadena/"
   - t: "Benalmádena: tour por el Castillo de Colomares con entrada"
     u: "https://www.getyourguide.es/benalmadena-l429/zamek-colomares-wejscie-i-interpretacja-t470967/"
   - t: "Free tour por Málaga"
@@ -64,6 +70,8 @@ Románico, gótico, mudéjar y bizantino, todo mezclado en el mismo edificio. El
 Te cuento su historia y cómo visitarlo 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Castillo de Colomares</strong> está en Benalmádena (Málaga), a 20 km de Málaga. Se ve en unos 45 minutos, <strong>solo por fuera</strong>, y la entrada cuesta <strong>3,50 €</strong> (2,50 € niños y pensionistas), sin reserva. En invierno abre de martes a domingo de 10:00 a 18:00. Lo levantó el médico Esteban Martín entre 1987 y 1994 como homenaje a Colón.</div>
+
+<div class="article__callout article__callout--booking">🎟️ <strong>¿Con guía?</strong> Hay una visita guiada de 40 minutos, desde 9 €, que explica los símbolos de Colón escondidos en cada fachada. Mira en la ficha si la entrada va incluida. <a class="btn" href="https://www.civitatis.com/es/benalmadena/visita-guiada-castillo-colomares/?aid=110968" target="_blank" rel="noopener sponsored">Ver disponibilidad</a></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Castillo de Colón</span></div><div><b>⛪</b><span>Iglesia más pequeña</span></div><div><b>🗼</b><span>Torres</span></div><div><b>🧱</b><span>Detalles</span></div><div><b>🕌</b><span>Estupa</span></div></div>

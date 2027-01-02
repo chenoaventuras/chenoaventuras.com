@@ -50,6 +50,8 @@ actividades:
     u: "https://www.civitatis.com/es/caceres/excursion-monfrague-plasencia-yuste/"
   - t: "Excursión al Valle del Jerte"
     u: "https://www.civitatis.com/es/caceres/excursion-valle-jerte/"
+  - t: "Entrada al monasterio de Yuste"
+    u: "https://www.civitatis.com/es/cuacos-de-yuste/entrada-monasterio-yuste/"
 comer:
   - n: "Restaurante La Fuente"
     r: 4.8

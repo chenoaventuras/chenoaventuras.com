@@ -44,6 +44,8 @@ actividades:
     u: "https://www.civitatis.com/es/tarifa/paseo-barco-isla-palomas/"
   - t: "Ferry de ida y vuelta de Tarifa a Tánger"
     u: "https://www.civitatis.com/es/tarifa/ferry-tanger/"
+  - t: "Tour por Tarifa, Vejer y Baelo Claudia desde Jerez"
+    u: "https://www.civitatis.com/es/jerez/tarifa-zahara-atunes-baelo-claudia/"
 comer:
   - n: "Restaurante Los Argentinos"
     r: 4.9
