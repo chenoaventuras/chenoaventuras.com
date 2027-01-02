@@ -56,6 +56,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
+updated: 2027-01-02
 ---
 La llaman la **«Nueva York del Mediterráneo»**, y no es exagerado: **Benidorm** es la **ciudad con más rascacielos por habitante del mundo** y la segunda con más rascacielos por kilómetro cuadrado, solo detrás de Nueva York.
 
@@ -80,7 +81,7 @@ Te cuento por qué un pueblo de pescadores acabó así y dónde ver su skyline �
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/benidorm-rascacielos/balcon.webp" alt="Balcón del Mediterráneo en Benidorm" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Balcón del Mediterráneo</h3><p>El mirador blanco entre las dos playas, en el casco antiguo. ⚠️ <strong>Cerrado por obras</strong> desde noviembre de 2026, sin fecha de reapertura.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/benidorm-rascacielos/portada.webp" alt="Skyline de Benidorm al atardecer" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El skyline al atardecer</h3><p>Desde lejos, al caer el sol, parece Manhattan.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/benidorm-rascacielos/playa.webp" alt="Mirador junto al mar en Benidorm" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Cruz de Benidorm</h3><p>Sube a la cruz de la Serra Gelada: la mejor vista de todo el skyline y las playas.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/benidorm-que-ver/cruz.webp" alt="La Cruz de Benidorm, en la Serra Gelada" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Cruz de Benidorm</h3><p>Sube a la cruz de la Serra Gelada: la mejor vista de todo el skyline y las playas.</p></div></li>
 </ol>
 
 
@@ -103,4 +104,4 @@ Te cuento por qué un pueblo de pescadores acabó así y dónde ver su skyline �
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Horarios y precios pueden cambiar: consúltalos en la web oficial antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ABenidorm%2C_skyline_al_atardecer.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASkyline_Benidorm_-_18_Planta_-_Port_Benidorm_Hotel_%26_Spa.jpg" target="_blank" rel="noopener">Francesc Fort</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABenidorm_-_Balc%C3%B3n_del_Mediterr%C3%A1neo_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3ABenidorm_%282023-02-17%29_03.jpg" target="_blank" rel="noopener">Simon Cobb</a> (CC0).</p>
+<p class="guide__note">Información consultada en octubre de 2026. Horarios y precios pueden cambiar: consúltalos en la web oficial antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ABenidorm%2C_skyline_al_atardecer.jpg" target="_blank" rel="noopener">Rodelar</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASkyline_Benidorm_-_18_Planta_-_Port_Benidorm_Hotel_%26_Spa.jpg" target="_blank" rel="noopener">Francesc Fort</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABenidorm_-_Balc%C3%B3n_del_Mediterr%C3%A1neo_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File%3ABenidorm_%282023-02-17%29_03.jpg" target="_blank" rel="noopener">Simon Cobb</a> (CC0) · <a href="https://commons.wikimedia.org/wiki/File:The_cross_on_top_of_Mirador_de_la_Cruz_in_Benidorm,_Alicante,_Spain,_2024_January.jpg" target="_blank" rel="noopener">Ximonic (Simo Räsänen)</a> (CC BY-SA 4.0).</p>

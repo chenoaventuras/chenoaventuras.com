@@ -43,6 +43,7 @@ faq:
     a: "Temprano, antes de las 10:30 en fin de semana de verano, y entre semana si puedes."
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
+updated: 2027-01-02
 ---
 Cinco calas de **arena dorada y aguas turquesas** al sur de Lanzarote, dentro del **Monumento Natural de Los Ajaches**. Las **playas de Papagayo** son de las más bonitas de Canarias, pero también de las más concurridas: te cuento cómo llegar, cuánto cuesta y cómo evitar las masas 👇
 
@@ -64,7 +65,7 @@ Cinco calas de **arena dorada y aguas turquesas** al sur de Lanzarote, dentro de
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué vas a ver</h2><p>Arena clara, acantilados oscuros y aguas transparentes.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-papagayo/portada.webp" alt="Cala de arena clara con acantilados oscuros en Papagayo, Lanzarote" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las calas de Papagayo</h3><p>Arena dorada, un mar transparente y acantilados de roca oscura. Cada cala tiene un carácter distinto.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-papagayo/playa.webp" alt="Olas llegando a una playa de arena clara en Papagayo" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Aguas turquesas</h3><p>El agua es clara y de temperaturas suaves; con mar en calma es ideal para nadar y para snorkel.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-papagayo/playa.webp" alt="Olas llegando a una playa de arena clara en Papagayo" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El baño</h3><p>El agua es clara y de temperaturas suaves; con mar en calma es ideal para nadar y para snorkel.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-papagayo/calas.webp" alt="Sendero de tierra entre las calas de Papagayo" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El sendero entre calas</h3><p>Un camino de tierra recorre la costa y une las cinco playas. Es la mejor forma de buscar una cala más tranquila.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-papagayo/aerea.webp" alt="Vista aérea de la costa de Papagayo en Lanzarote" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Vista desde arriba</h3><p>La punta sur de Lanzarote vista desde el aire, con las calas y los acantilados de Los Ajaches.</p></div></li>
 </ol>

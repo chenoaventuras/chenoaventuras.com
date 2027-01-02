@@ -1,9 +1,9 @@
 ---
 title: 'Qué ver en Valderrobres: puente medieval, castillo e iglesia gótica (Matarraña, Teruel)'
 seoTitle: 'Qué ver en Valderrobres (Teruel): puente, castillo e iglesia'
-seoDescription: 'Qué ver en Valderrobres (Teruel): el puente medieval sobre el Matarraña, el castillo-palacio, Santa María la Mayor y su casco histórico.'
+seoDescription: 'Qué ver en Valderrobres (Teruel) en un día: puente medieval, castillo con horario y precio de 2027, iglesia gótica, cómo llegar y qué hay cerca.'
 date: 2026-12-06T18:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Valderrobres'
 lat: 40.8833
 lng: 0.15
@@ -42,6 +42,8 @@ faq:
     a: "8 € la entrada general y 6 € la reducida, con castillo, iglesia y museo. En 2027 la visita guiada cuesta 4 € más. Los niños de hasta 3 años entran gratis. Son las tarifas de la web oficial del castillo."
   - q: "¿Por qué es famoso Valderrobres en Navidad?"
     a: "Porque fue el primer pueblo elegido por Ferrero Rocher para su iluminación navideña, en 2013, en el origen de la campaña «Juntos Brillamos Más»."
+  - q: "¿Dónde está Valderrobres y cómo se llega?"
+    a: "En la comarca del Matarraña, en el noreste de Teruel, junto a Tarragona y Castellón. En coche está a 35-40 minutos de Alcañiz, 1 hora de Tortosa, 2 horas de Zaragoza y unas 3 horas de Barcelona o Valencia."
   - q: "¿Cuánto tiempo hace falta para ver Valderrobres?"
     a: "Con medio día es suficiente para el puente, el casco histórico, el castillo y la iglesia. Si además quieres comer y pasear junto al río, cuenta con un día entero."
   - q: "¿Se puede aparcar en el casco histórico de Valderrobres?"
@@ -54,6 +56,8 @@ guiaTitulo: 'Guía Teruel en PDF'
 Te cuento qué ver y cómo llegar 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cómo llegar:</strong> En coche. Está en el Matarraña (Teruel), cerca de Cataluña y de Castellón. <strong>Entradas:</strong> castillo, iglesia y museo, <strong>8 €</strong> (6 € reducida). <strong>Horario:</strong> todo el año a partir de las 10:00; en invierno, los domingos solo por la mañana. <strong>Cuándo ir:</strong> Primavera y otoño. En fin de semana largo hay mucha gente.</div>
+
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> tour por el castillo y la iglesia de Valderrobres. <a class="btn" href="https://www.civitatis.com/es/valderrobres/tour-castillo-iglesia-santa-maria/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente medieval</span></div><div><b>🏰</b><span>Castillo-palacio</span></div><div><b>⛪</b><span>Iglesia gótica</span></div><div><b>🏘️</b><span>Casco histórico</span></div><div><b>🎄</b><span>Primer pueblo Ferrero</span></div></div>
@@ -90,7 +94,8 @@ Te cuento qué ver y cómo llegar 👇
 
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Valderrobres</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> desde Teruel, entre una hora y media y dos horas. <strong>Consejo:</strong> combínalo con otros pueblos del Matarraña. Fue el primer pueblo iluminado por Ferrero Rocher, en 2013: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">mira el concurso de 2026</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Valderrobres, Teruel" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>En coche</th></tr></thead><tbody><tr><td>Alcañiz</td><td>37 km</td><td>35-40 min</td></tr><tr><td>Tortosa</td><td>54 km</td><td>1 h</td></tr><tr><td>Morella</td><td>82 km</td><td>1 h 35 min</td></tr><tr><td>Peñíscola</td><td>122 km</td><td>1 h 50 min</td></tr><tr><td>Tarragona</td><td>124 km</td><td>2 h</td></tr><tr><td>Zaragoza</td><td>140 km</td><td>2 h</td></tr><tr><td>Castellón</td><td>150 km</td><td>2 h 20 min</td></tr><tr><td>Teruel</td><td>180 km</td><td>2 h 30 min</td></tr><tr><td>Barcelona</td><td>218 km</td><td>3 h</td></tr><tr><td>Valencia</td><td>218 km</td><td>3 h</td></tr></tbody></table></div>
+<div class="guide__howto"><p>En coche: no hay tren ni autovía hasta aquí, y los últimos kilómetros son por carretera de curvas. <strong>Consejo:</strong> combínalo con otros pueblos del Matarraña. Fue el primer pueblo iluminado por Ferrero Rocher, en 2013: <a href="/blog/pueblo-navidad-ferrero-rocher-2026.html">mira el concurso de 2026</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Valderrobres, Teruel" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Cerca</span><h2>Qué ver cerca de Valderrobres</h2></div>
 <ul style="margin:0 0 1rem;"><li><strong>El Salt de La Portellada</strong> (7 km): una cascada natural del río Tastavins.</li><li><strong>Embalse de Pena</strong> (5 km): un lago entre montañas, con senda.</li><li><strong>El Parrizal de Beceite</strong> (12 km): pasarelas de madera sobre el río Matarraña.</li><li>Tienes la ruta completa en <a href="/blog/que-ver-en-matarrana.html">qué ver en el Matarraña</a>.</li></ul>
