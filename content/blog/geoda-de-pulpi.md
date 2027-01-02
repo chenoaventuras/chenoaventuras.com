@@ -29,8 +29,6 @@ faq:
   - q: "¿Cuándo se descubrió la Geoda de Pulpí?"
     a: "En diciembre de 1999, durante una exploración de la Mina Rica a unos 60 metros de profundidad."
 actividades:
-  - t: "🫒 Visita a una finca de olivos con cata, en Pulpí"
-    u: "https://www.civitatis.com/es/pulpi/visita-finca-oleo-almanzora-cata-aceite/"
   - t: "🤿 Snorkel en la isla del Fraile (Águilas)"
     u: "https://www.civitatis.com/es/aguilas/snorkel-isla-fraile/"
   - t: "Excursión a Cabo de Gata"
