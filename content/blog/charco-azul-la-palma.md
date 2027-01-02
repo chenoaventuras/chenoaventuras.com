@@ -1,7 +1,7 @@
 ---
 title: "Charco Azul, La Palma: las piscinas naturales de San Andrés y Sauces entre plataneras y lava"
 seoTitle: "Charco Azul (La Palma): piscinas naturales, cómo llegar y normas"
-seoDescription: 'Charco Azul (La Palma): piscinas naturales entre roca volcánica y plataneras. Cómo llegar, normas, cuándo ir y qué ver cerca.'
+seoDescription: 'Charco Azul (La Palma): piscinas naturales entre roca volcánica y plataneras. Cómo llegar desde Santa Cruz (30 min), si es gratis, normas y qué ver cerca.'
 date: 2026-11-11T12:00:00.000Z
 lugar: "Charco Azul (La Palma)"
 provincia: Santa Cruz de Tenerife
@@ -27,6 +27,8 @@ faqTitulo: "Dudas sobre el Charco Azul"
 faq:
   - q: "¿Dónde está el Charco Azul?"
     a: "En San Andrés y Sauces, en la costa noreste de La Palma, a poca distancia del pueblo y del pequeño puerto de Puerto Espíndola. Se llega por un camino corto desde el aparcamiento."
+  - q: "¿Cómo llegar al Charco Azul desde Santa Cruz de La Palma?"
+    a: "En coche, por la LP-1 hacia el norte: 26 km y una media hora. En Los Sauces, baja hacia la costa siguiendo los carteles. Desde el aparcamiento son unos cinco minutos a pie."
   - q: "¿Es gratis?"
     a: "El acceso a la zona recreativa suele ser libre y gratuito, sin reserva. Aun así, comprueba en el Ayuntamiento de San Andrés y Sauces si hay horarios o cierres vigentes."
   - q: "¿Se puede bañar siempre?"
@@ -41,12 +43,13 @@ faq:
     a: "Hay lo básico (aseos y papeleras). Si quieres comer o beber algo, tendrás que bajar al pueblo o al puerto, así que lleva agua."
 guia: /assets/guias/guia-la-palma-chenoaventuras.pdf
 guiaTitulo: 'Guía La Palma en PDF'
+updated: 2027-01-02
 ---
 Piscinas de agua de mar encajadas en la lava negra, con el Atlántico rompiendo a pocos metros y plataneras a ambos lados. El **Charco Azul** es el baño más famoso del norte de **La Palma** y uno de esos sitios que parecen sacados de un anuncio.
 
 Te cuento cómo llegar, cuándo bañarte con seguridad y qué ver por los alrededores 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Charco Azul</strong> está en San Andrés y Sauces (noreste de La Palma). <strong>Con mar gruesa el acceso se cierra</strong>: respeta carteles y banderas. Lleva <strong>escarpines</strong>, porque la roca volcánica resbala.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> El <strong>Charco Azul</strong> está en San Andrés y Sauces (noreste de La Palma). Son piscinas de agua de mar, a media hora en coche de Santa Cruz de La Palma, y el acceso suele ser <strong>gratis</strong>. <strong>Con mar gruesa se cierra</strong>: respeta carteles y banderas. Lleva <strong>escarpines</strong>, porque la roca volcánica resbala.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Excursión al Charco Azul y a una destilería de ron. <a class="btn" href="https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-tilos-charco-azul-destileria/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
 
@@ -82,7 +85,7 @@ Te cuento cómo llegar, cuándo bañarte con seguridad y qué ver por los alrede
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Charco Azul</h2></div>
 
-<div class="guide__howto"><p><strong>En coche:</strong> desde Santa Cruz de La Palma, por la <strong>LP-1</strong> hacia el norte hasta San Andrés y Sauces (unos 35-40 minutos), y de ahí hacia la costa, siguiendo los carteles del Charco Azul. Hay aparcamiento cerca.</p><p><strong>A pie:</strong> desde el aparcamiento, unos cinco minutos por un camino cuidado hasta las piscinas.</p><p><strong>Combínalo:</strong> con el <a href="/blog/bosque-de-los-tilos.html">Bosque de Los Tilos</a>, a unos minutos tierra adentro, para un día completo en San Andrés y Sauces.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Charco%20Azul%2C%20San%20Andr%C3%A9s%20y%20Sauces%2C%20La%20Palma" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Los Sauces</td><td>2 km</td><td>5 min</td></tr><tr><td>Barlovento</td><td>10 km</td><td>17 min</td></tr><tr><td>Los Tilos</td><td>11 km</td><td>22 min</td></tr><tr><td>Santa Cruz de La Palma</td><td>26 km</td><td>30 min</td></tr><tr><td>Aeropuerto</td><td>32 km</td><td>35 min</td></tr><tr><td>Los Llanos de Aridane</td><td>54 km</td><td>1 h 05</td></tr></tbody></table></div><p><strong>En coche:</strong> desde Santa Cruz de La Palma, por la <strong>LP-1</strong> hacia el norte hasta San Andrés y Sauces, y de ahí hacia la costa, siguiendo los carteles del Charco Azul. Hay aparcamiento cerca.</p><p><strong>A pie:</strong> desde el aparcamiento, unos cinco minutos por un camino cuidado hasta las piscinas.</p><p><strong>Combínalo:</strong> con el <a href="/blog/bosque-de-los-tilos.html">Bosque de Los Tilos</a>, a unos minutos tierra adentro, para un día completo en San Andrés y Sauces.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Charco%20Azul%2C%20San%20Andr%C3%A9s%20y%20Sauces%2C%20La%20Palma" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>Más planes de la isla en <a href="/blog/que-hacer-en-la-palma.html">qué hacer en La Palma</a>, junto al cercano <a href="/blog/bosque-de-los-tilos.html">Bosque de Los Tilos</a> y la <a href="/blog/playa-de-nogales-la-palma.html">playa de Nogales</a>.</p>
 
