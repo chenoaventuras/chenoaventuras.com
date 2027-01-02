@@ -78,6 +78,8 @@ En **2027** el carnaval va del **5 al 14 de febrero**. Te cuento las fechas, qu�
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Qué hay</th><th>Hora y lugar</th></tr></thead><tbody><tr><td>1, 2 y 3 feb</td><td>Semifinales de murgas (COMBA)</td><td>Teatro López de Ayala; hora por confirmar</td></tr><tr><td><strong>Viernes 5</strong></td><td>Desfile infantil</td><td>16:00, avenida de Europa</td></tr><tr><td><strong>Viernes 5</strong></td><td>Pregón inaugural</td><td>20:30, Plaza de España</td></tr><tr><td><strong>Viernes 5</strong></td><td>Gran Final de murgas</td><td>22:00, Teatro López de Ayala</td></tr><tr><td><strong>Sábado 6</strong></td><td>Carnaval de calle: disfraces y actuaciones</td><td>Todo el día, por el centro</td></tr><tr><td><strong>Domingo 7</strong></td><td><strong>Gran Desfile de Comparsas</strong></td><td>12:00, avenida de Santa Marina</td></tr><tr><td><strong>Martes 9</strong></td><td>Entierro de la Sardina</td><td>12:00, avenida Ricardo Carapeto (San Roque)</td></tr><tr><td><strong>Sábado 13</strong></td><td>Gran Gala, con la entrega de premios</td><td>12:00, antiguo recinto ferial (Valdepasillas)</td></tr><tr><td><strong>Domingo 14</strong></td><td>Desfile de despedida</td><td>12:00, Valdepasillas</td></tr></tbody></table></div>
 <p>Antes del carnaval se encienden las <strong>Candelas</strong> de San Fernando y de Santa Marina, que hacen de calentamiento. Aún no tienen fecha.</p>
 
+<div class="article__callout">🎭 <strong>¿Y en el resto de Extremadura?</strong> Mérida, Navalmoral y el Peropalo caen en las mismas fechas. Las tienes en <a href="/blog/carnavales-extremadura-2027.html">carnavales de Extremadura 2027</a>.</div>
+
 <div class="guide__head"><span class="eyebrow">Murgas 2027</span><h2>COMBA 2027: orden de actuación de las murgas</h2></div>
 <p>El concurso de murgas de Badajoz se llama <strong>COMBA</strong> y es en el <strong>Teatro López de Ayala</strong>. Este año actúan <strong>19 murgas</strong> en tres noches de semifinales. En negrita, las seis cabezas de serie.</p>
 <div class="guide__tips">
@@ -127,8 +129,6 @@ En **2027** el carnaval va del **5 al 14 de febrero**. Te cuento las fechas, qu�
 <p>Si quieres comparar con otros carnavales, mira los <a href="/blog/carnavales-espana-2027.html">mejores carnavales de España en 2027</a>, el <a href="/blog/carnaval-de-cadiz.html">Carnaval de Cádiz</a> o el <a href="/blog/carnaval-de-tenerife-2027.html">de Tenerife</a>. Y si te quedas más días, tienes <a href="/blog/merida-que-ver.html">Mérida</a> y <a href="/blog/olivenza-que-ver.html">Olivenza</a> cerca.</p>
 
 <!--actividades-->
-
-<p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-extremadura-2027.html">carnavales de Extremadura</a> en 2027.</p>
 
 <!--faq-->
 

@@ -3,7 +3,7 @@ title: 'Feria de Málaga 2027: fechas, Feria del Centro y Cortijo de Torres'
 seoTitle: 'Feria de Málaga 2027: cuándo es, festivo y programa'
 seoDescription: 'Feria de Málaga 2027: prevista del 14 al 21 de agosto, con festivo el jueves 19. Fuegos, programa por días, Feria del Centro o Real y cómo llegar.'
 date: 2026-12-24T23:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Málaga'
 provincia: 'Málaga'
 lat: 36.7213
@@ -20,7 +20,7 @@ eventoInfo:
   organizador: 'Ayuntamiento de Málaga'
   web: 'https://www.malaga.eu/'
   precioMin: 0
-excerpt: 'La Feria de Málaga 2027 sería a mediados de agosto. Feria del Centro, Cortijo de Torres y consejos.'
+excerpt: 'Prevista del 14 al 21 de agosto de 2027. De día, la Feria del Centro; de noche, el Real del Cortijo de Torres.'
 cover: /assets/img/blog/feria-de-malaga-2027/portada.webp
 tags:
   - Actividades
