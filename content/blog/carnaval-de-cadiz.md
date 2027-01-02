@@ -59,7 +59,7 @@ Te cuento las fechas de 2027, cómo funciona el famoso concurso del Falla y cóm
 
 <div class="guide__head"><span class="eyebrow">Fechas 2027</span><h2>Calendario del Carnaval de Cádiz 2027</h2><p>Fechas previstas por el Ayuntamiento de Cádiz para el concurso y para la calle.</p></div>
 <ol class="guide__timeline">
-<li><b>8-21 ene</b><span>Preliminares del concurso en el Falla</span></li>
+<li><b>8-21 ene</b><span>Preliminares del concurso en el Falla: <a href="/blog/final-falla-coac-2027.html">quién canta cada noche</a></span></li>
 <li><b>24-29 ene</b><span>Cuartos de final</span></li>
 <li><b>1-3 feb</b><span>Semifinales</span></li>
 <li><b>Jue 4 feb</b><span>Empieza el carnaval en la calle</span></li>
