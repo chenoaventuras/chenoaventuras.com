@@ -1,9 +1,9 @@
 ---
 title: 'Río Tinto: el río rojo de Huelva que parece Marte'
 seoTitle: 'Río Tinto: mapa, tren minero y qué ver en Minas de Riotinto'
-seoDescription: 'Río Tinto (Huelva), el río rojo que la NASA estudia para buscar vida en Marte: cómo visitarlo, el tren minero, Corta Atalaya y Peña de Hierro.'
+seoDescription: 'Río Tinto (Huelva): mapa del río rojo, cómo llegar desde Sevilla y Huelva, dónde verlo gratis y precios del tren minero, Corta Atalaya y Peña de Hierro.'
 date: 2026-10-10T11:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Río Tinto'
 lat: 37.6955
 lng: -6.5927
@@ -24,6 +24,10 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/excursion-sierra-aracena/"
 faqTitulo: "Dudas sobre el Río Tinto"
 faq:
+  - q: "¿Cómo llegar al Río Tinto?"
+    a: "En coche hasta Minas de Riotinto: 1 hora desde Huelva (70 km) y 1 hora y 20 minutos desde Sevilla (85 km). Hay autobuses de Damas desde las dos ciudades, pero para moverte entre el museo, el tren y Peña de Hierro necesitas coche."
+  - q: "¿Dónde se puede ver el Río Tinto gratis?"
+    a: "En el puente romano de Niebla, en la Vía Verde de Río Tinto (5,85 km junto al agua, desde la antigua estación de Berrocal) y en el sendero del nacimiento, en Nerva."
   - q: "¿Por qué el Río Tinto es rojo?"
     a: "Porque el agua disuelve el hierro de los minerales de la zona y se vuelve muy ácida y rojiza."
   - q: "¿Por qué la NASA estudia el Río Tinto?"
@@ -64,7 +68,7 @@ Agua roja como el vino, orillas naranjas y ocres, y ni un pez. El **Río Tinto**
 
 Te cuento por qué es así y cómo verlo de cerca 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Río Tinto</strong> (Huelva) es rojo porque atraviesa una zona minera con minerales de hierro que lo vuelven muy ácido; la NASA lo ha estudiado como modelo de Marte. <strong>Ver el río es gratis</strong>; el tren minero, el museo y las minas del Parque Minero de Riotinto son de pago. Para el parque, cuenta un día entero.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Río Tinto</strong> (Huelva) es rojo porque atraviesa una zona minera con minerales de hierro que lo vuelven muy ácido; la NASA lo ha estudiado como modelo de Marte. <strong>Ver el río es gratis</strong> (en Niebla o en la Vía Verde, por ejemplo); el tren minero, el museo y las minas del Parque Minero de Riotinto son de pago. Para el parque, cuenta un día entero.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🔴</b><span>Río rojo</span></div><div><b>🚂</b><span>Tren minero</span></div><div><b>⛏️</b><span>Corta Atalaya</span></div><div><b>🪐</b><span>Aspecto de Marte</span></div><div><b>⚽</b><span>Cuna del fútbol</span></div></div>
@@ -75,6 +79,13 @@ Te cuento por qué es así y cómo verlo de cerca 👇
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>En el Parque Minero de Riotinto, <strong>un día entero</strong>.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p>Ver el río es gratis. El <strong>tren minero</strong>, el museo y las minas son de pago.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Mapa</span><h2>Mapa del Río Tinto: dónde nace y por dónde pasa</h2></div>
+<p>El río está entero en la provincia de <strong>Huelva</strong>, en el suroeste de España. Nace junto a <strong>Peña de Hierro</strong> (Nerva), baja unos <strong>100 km</strong> hacia el sur por Berrocal y Niebla, y se une al Odiel en la ría de Huelva. El pueblo se escribe junto, <strong>Minas de Riotinto</strong>, y el río, separado.</p>
+<figure style="margin:0 auto 1.4rem;max-width:620px"><img src="/assets/img/blog/rio-tinto/mapa.webp" alt="Mapa del Río Tinto en la provincia de Huelva, con Peña de Hierro, Minas de Riotinto, el tren minero, Berrocal y Niebla" width="1350" height="1680" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Trazado del río: © colaboradores de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</figcaption></figure>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Río Tinto</h2></div>
+<div class="guide__howto"><p>El punto de partida es <strong>Minas de Riotinto</strong>, donde está el museo (plaza Ernest Lluch). <strong>Ojo:</strong> el tren no sale del pueblo, sino de la estación de <strong>Talleres Mina</strong>, en la carretera hacia Nerva, y Peña de Hierro queda a unos <strong>10 km</strong> del museo. Necesitas coche para moverte entre los tres.</p><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>En coche</th><th>En autobús (Damas)</th></tr></thead><tbody><tr><td>Huelva</td><td>70 km · 1 h</td><td>1 h 15 – 1 h 45</td></tr><tr><td>Sevilla</td><td>85 km · 1 h 20</td><td>1 h 30 – 2 h</td></tr><tr><td>Aracena</td><td>31 km · 35 min</td><td>Pocas salidas</td></tr><tr><td>Badajoz</td><td>176 km · 2 h 25</td><td>—</td></tr><tr><td>Cádiz</td><td>202 km · 2 h 40</td><td>—</td></tr><tr><td>Madrid</td><td>514 km · 5 h 50</td><td>—</td></tr></tbody></table></div><p>El billete de autobús ronda los <strong>8 a 10 €</strong>. Los fines de semana hay menos salidas: mira la vuelta en la web de Damas antes de ir. Para llegar a <strong>Peña de Hierro</strong>, en Nerva, necesitas coche o la visita del Parque Minero.</p><p>Las actividades del Parque Minero (tren, Corta Atalaya, Peña de Hierro) se reservan con antelación.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Parque%20Minero%20de%20Riotinto" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">La curiosidad</span><h2>Por qué el río es rojo (y qué tiene que ver Marte)</h2></div>
 <p>El río atraviesa una de las zonas mineras más antiguas del mundo: aquí se saca cobre, plata y hierro desde hace <strong>5.000 años</strong>. El agua disuelve los minerales de hierro y se vuelve muy <strong>ácida</strong>, casi como el zumo de limón, y de ese color rojizo.</p><p>Parecería que nada puede vivir así, pero hay microorganismos que sí. Como en Marte hay minerales parecidos, la <strong>NASA</strong> y el Centro de Astrobiología han estudiado el Río Tinto para entender qué tipo de vida podría existir allí.</p><div class="guide__legend"><h3>⚽ El fútbol llegó por aquí</h3><p>En el siglo XIX una compañía británica, la Rio Tinto Company, explotó las minas. Sus trabajadores trajeron el fútbol, y en Huelva nació el club más antiguo de España: el Recreativo.</p></div>
@@ -89,15 +100,16 @@ Te cuento por qué es así y cómo verlo de cerca 👇
 
 <div class="guide__howto"><h3>El Museo Minero</h3><p>En <strong>Minas de Riotinto</strong> está el Museo Minero, con una reconstrucción de una mina romana y el vagón del maharajá, un lujoso vagón de tren de época. Es el punto de partida del Parque Minero.</p></div>
 
+<div class="guide__head"><span class="eyebrow">Sin entrada</span><h2>Dónde ver el río rojo gratis</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Sitio</th><th>Qué verás</th><th>Mapa</th></tr></thead><tbody><tr><td><strong>Vía Verde de Río Tinto</strong></td><td>5,85 km junto al agua, entre las antiguas estaciones de Los Frailes y Berrocal. A pie o en bici.</td><td><a href="https://www.google.com/maps/search/?api=1&query=37.588397,-6.552106" target="_blank" rel="noopener">Berrocal</a></td></tr><tr><td><strong>Niebla</strong></td><td>El puente romano cruza el río, a 25 min de Huelva.</td><td><a href="https://www.google.com/maps/search/?api=1&query=Puente+Romano+Niebla+Huelva" target="_blank" rel="noopener">Puente</a></td></tr><tr><td><strong>Nerva</strong></td><td>El sendero que une el nacimiento del río con Peña de Hierro. La mina sí es de pago.</td><td><a href="https://www.google.com/maps/search/?api=1&query=37.7225,-6.5560" target="_blank" rel="noopener">Sendero</a></td></tr></tbody></table></div>
+<p>Para la vía verde, lo más fácil es dejar el coche en el cruce con la carretera de Berrocal (HU-5104). Es <strong>ida y vuelta por el mismo sitio</strong>, casi 12 km en total si la haces entera. En verano, lleva agua y ve temprano. Según <a href="https://viasverdes.com/itinerarios/rio-tinto/" target="_blank" rel="noopener">Vías Verdes</a>, es de tierra compactada y apta para movilidad reducida. Si vas a Niebla, mira <a href="/blog/niebla-que-ver.html">qué ver en el pueblo</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">Visita</span><h2>Entradas y horarios del Parque Minero de Riotinto</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Qué incluye</th><th>Adulto</th><th>Reducida</th></tr></thead><tbody><tr><td>Museo Minero y Casa 21</td><td>5 €</td><td>4 €</td></tr><tr><td>Museo, Casa 21 y <strong>tren</strong></td><td>16 €</td><td>14 €</td></tr><tr><td>Museo, Casa 21 y <strong>una mina</strong></td><td>11 €</td><td>10 €</td></tr><tr><td><strong>Visita completa</strong>, los cinco puntos</td><td>26 €</td><td>22 €</td></tr></tbody></table></div>
 <p>Es la tabla de tarifas de <strong>2025</strong> que enlaza el parque, así que confírmalas al comprar. La reducida es para niños de 4 a 12 años y mayores de 65. Las entradas <strong>no se devuelven</strong>, pero puedes cambiar la fecha avisando 48 horas antes.</p>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Sitio</th><th>Horario</th></tr></thead><tbody><tr><td>Museo Minero</td><td>Todos los días, 10:30–15:00 y 16:00–19:00</td></tr><tr><td>Peña de Hierro</td><td>Pases a las 11:30, 12:00, 12:30, 13:00 y 13:30</td></tr><tr><td>Tren minero</td><td>Según el día: se elige al comprar</td></tr><tr><td>Corta Atalaya</td><td>Por la tarde, saliendo del museo</td></tr><tr><td>Casa 21</td><td>16:30–19:00</td></tr></tbody></table></div>
 <p>El parque cierra solo el <strong>24 y 25 de diciembre y el 1 y 6 de enero</strong>. El plan que recomiendan para verlo todo en un día (unas seis horas): <strong>museo a las 10:30</strong>, Peña de Hierro a las 11:30 o 12:00, <strong>tren a las 13:30</strong>, y por la tarde Corta Atalaya y Casa 21.</p>
 <p>Dos extras: de noviembre a abril, el <strong>primer domingo de mes</strong> sale un tren con <strong>locomotora de vapor</strong>, con un recorrido más corto. Y en verano está el <strong>Tren de la Luna</strong>, de noche: en 2026 fue el 24 y 25 de julio y el 28 y 29 de agosto, y se agotó.</p>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Río Tinto</h2></div>
-<div class="guide__howto"><p>El punto de partida es <strong>Minas de Riotinto</strong>, donde está el museo (plaza Ernest Lluch). <strong>Ojo:</strong> el tren no sale del pueblo, sino de la estación de <strong>Talleres Mina</strong>, en la carretera hacia Nerva, y Peña de Hierro queda a unos <strong>10 km</strong> del museo. Necesitas coche para moverte entre los tres.</p><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>En coche</th><th>En autobús (Damas)</th></tr></thead><tbody><tr><td>Huelva</td><td>Algo más de 1 h, por la N-435</td><td>1 h 15 – 1 h 45</td></tr><tr><td>Sevilla</td><td>1 h 15, por la A-66 y la A-461</td><td>1 h 30 – 2 h</td></tr><tr><td>Aracena</td><td>40 min</td><td>Pocas salidas</td></tr></tbody></table></div><p>El billete de autobús ronda los <strong>8 a 10 €</strong>. Los fines de semana hay menos salidas: mira la vuelta en la web de Damas antes de ir. Para llegar a <strong>Peña de Hierro</strong>, en Nerva, necesitas coche o la visita del Parque Minero.</p><p>Las actividades del Parque Minero (tren, Corta Atalaya, Peña de Hierro) se reservan con antelación.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Parque%20Minero%20de%20Riotinto" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva el tren</b>: sobre todo los fines de semana y en primavera.</li><li><b>No te bañes ni bebas</b>: el agua es muy ácida.</li><li><b>Ve en primavera u otoño</b>: en verano el calor en la zona minera es durísimo.</li><li><b>Combínalo con Aracena</b>: la Gruta de las Maravillas está a 40 minutos.</li></ul></div>
 
