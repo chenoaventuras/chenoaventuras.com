@@ -1,7 +1,7 @@
 ---
 title: 'Guía del Monte Igueldo: las 19 atracciones y sus precios'
-seoTitle: 'Monte Igueldo: parque de atracciones, precios y funicular'
-seoDescription: 'Atracciones del Monte Igueldo una a una, con precios, el funicular, la Montaña Suiza, el Paseo de la Risa, dónde comer y las mejores vistas de la Concha.'
+seoTitle: 'Monte Igueldo: horarios, precios del funicular y atracciones'
+seoDescription: 'Monte Igueldo en enero de 2027: qué días abren las atracciones, horario del funicular (6 € ida y vuelta) y precio de las 19 atracciones.'
 date: 2026-10-06T10:00:00.000Z
 lugar: 'Monte Igueldo'
 lat: 43.3228
@@ -19,7 +19,7 @@ igPermalink: 'https://www.instagram.com/p/DeM_bJkRRM8/'
 faqTitulo: "Dudas sobre el Monte Igueldo"
 faq:
   - q: "¿Cuánto cuesta subir al Monte Igueldo?"
-    a: "En funicular, 5,50 € ida y vuelta para adultos y 2,50 € para niños hasta 7 años. En coche o a pie pagas 3 € por persona por entrar al recinto."
+    a: "En funicular, 6 € ida y vuelta para adultos y 2,50 € para niños hasta 7 años (tarifas de enero de 2027). En coche o a pie pagas 3 € por persona por entrar al recinto."
   - q: "¿Se puede subir al Monte Igueldo en coche?"
     a: "Sí, por el Paseo de Igueldo hasta el final (número 183). Arriba hay parking gratis."
   - q: "¿Dónde se coge el funicular del Monte Igueldo?"
@@ -27,7 +27,7 @@ faq:
   - q: "¿Cuánto cuestan las atracciones del Monte Igueldo?"
     a: "No hay pulsera: cada atracción se paga aparte y casi todas cuestan entre 1 y 3 €."
   - q: "¿Está abierto el Monte Igueldo en enero y febrero?"
-    a: "El calendario de 2027 solo está publicado hasta el 5 de enero. En 2026, las atracciones cerraron del 6 al 30 de enero y casi todo febrero, y volvieron los fines de semana de marzo. Consulta la web oficial antes de ir."
+    a: "En enero de 2027 las atracciones abren los días 2, 3, 4 y 5 y los fines de semana del 9-10, 16-17 y 23-24. El funicular funciona hasta el 24, menos los días 1, 6 y 20, y para del 25 al 31. Febrero aún no está publicado."
   - q: "¿Está abierto el Monte Igueldo entre semana?"
     a: "Las atracciones abren fines de semana, festivos y vacaciones; en verano, a diario. Los días de lluvia fuerte cierran."
   - q: "¿Se compran las entradas del Monte Igueldo por internet?"
@@ -65,13 +65,13 @@ comer:
     t: "Restaurante"
     d: "Easo Kalea, 6"
 comerFecha: "diciembre de 2026"
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 Hay parques de atracciones más grandes, más rápidos y más modernos. Pero ninguno tiene **la bahía de La Concha a tus pies** mientras te subes a una montaña suiza de hace casi un siglo. El Monte Igueldo lleva más de un siglo divirtiendo a familias y sigue teniendo ese encanto de parque de toda la vida que ya cuesta encontrar.
 
 Aquí no se paga una pulsera: **cada atracción tiene su propio precio**, casi todas entre 1 y 3 €. Así que te dejo la lista completa para que calcules el plan a tu medida 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> al <strong>Monte Igueldo</strong> se sube en <strong>funicular (5,50 € ida y vuelta; 2,50 € los niños)</strong> o en coche, pagando 3 € por persona. Las atracciones se pagan aparte, casi todas <strong>entre 1 y 3 €</strong>, sin reserva previa. En invierno, ojo: el calendario oficial solo tiene fechas <strong>hasta el 5 de enero de 2027</strong>, y el año pasado las atracciones cerraron casi todo enero y febrero.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> al <strong>Monte Igueldo</strong> se sube en <strong>funicular (6 € ida y vuelta; 2,50 € los niños)</strong> o en coche, pagando 3 € por persona. Las atracciones se pagan aparte, casi todas <strong>entre 1 y 3 €</strong>, sin reserva previa. En <strong>enero de 2027</strong> las atracciones solo abren hasta el día 5 y los fines de semana del 9, el 16 y el 23, y el <strong>funicular para del 25 al 31</strong>.</div>
 
 <div class="guide__story">
 <span class="eyebrow">Un poco de historia</span>
@@ -100,10 +100,10 @@ Aquí no se paga una pulsera: **cada atracción tiene su propio precio**, casi t
 <h3>🚞 Sube en funicular</h3>
 <p>Es la forma más bonita de llegar: vagones de madera con más de 100 años. <strong>El billete incluye la entrada al recinto.</strong></p>
 <ul class="guide__prices">
-<li><span>Ida y vuelta adulto</span><b>5,50 €</b></li>
+<li><span>Ida y vuelta adulto</span><b>6,00 €</b></li>
 <li><span>Ida y vuelta niño (hasta 7 años)</span><b>2,50 €</b></li>
-<li><span>Solo ida adulto / niño</span><b>4,00 € / 1,50 €</b></li>
-<li><span>Con San Sebastián Card (i/v)</span><b>4,50 €</b></li>
+<li><span>Solo ida adulto / niño</span><b>4,50 € / 2,00 €</b></li>
+<li><span>Con San Sebastián Card (i/v)</span><b>5,00 €</b></li>
 </ul>
 </div>
 <div class="guide__tip">
@@ -120,18 +120,19 @@ Aquí no se paga una pulsera: **cada atracción tiene su propio precio**, casi t
 </div>
 <div class="guide__info">
 <div class="guide__tip">
-<h3>🕒 Horarios de Navidad y de 2027</h3>
-<p>Datos del calendario oficial, consultado el 28 de diciembre de 2026.</p>
+<h3>🕒 Horarios de enero de 2027</h3>
+<p>Datos del calendario oficial, consultado el 2 de enero de 2027.</p>
 <ul class="guide__prices">
-<li><span>Atracciones · hasta el 30 de diciembre</span><b>11:00–14:00 · 15:30–18:00</b></li>
-<li><span>Atracciones · 31 dic y 5 ene</span><b>Solo 11:00–14:00</b></li>
-<li><span>Atracciones · 2, 3 y 4 de enero</span><b>11:00–14:00 · 15:30–18:00</b></li>
-<li><span>Funicular (cada 15 min)</span><b>11:00–19:00</b></li>
-<li><span>Funicular · 31 dic y 5 ene</span><b>11:00–18:00</b></li>
+<li><span>Atracciones · 2, 3 y 4, y fines de semana del 9, 16 y 23</span><b>11:00–14:00 · 15:30–18:00</b></li>
+<li><span>Atracciones · 5 de enero</span><b>Solo 11:00–14:00</b></li>
+<li><span>Atracciones · resto de enero</span><b>Cerradas</b></li>
+<li><span>Funicular · 2, 3 y 4, y esos fines de semana</span><b>11:00–19:00</b></li>
+<li><span>Funicular · entre semana, hasta el 22</span><b>11:00–18:00</b></li>
+<li><span>Funicular · del 25 al 31</span><b>No funciona</b></li>
 <li><span>Recinto / mirador</span><b>Desde las 10:00</b></li>
-<li><span>1 de enero</span><b>Todo cerrado</b></li>
+<li><span>1, 6 y 20 de enero</span><b>Todo cerrado</b></li>
 </ul>
-<p class="guide__small"><strong>¿Y después de Reyes?</strong> El calendario a partir del 6 de enero de 2027 aún no está publicado. Como pista, en 2026 las atracciones cerraron del 6 al 30 de enero y casi todo febrero, y desde marzo abrieron los fines de semana. Míralo antes de subir con niños.</p>
+<p class="guide__small">Del 25 al 31 de enero puedes subir en coche o a pie: el mirador sigue abierto. El calendario de febrero aún no está publicado; en 2026 las atracciones cerraron casi todo ese mes y volvieron los fines de semana de marzo.</p>
 <a class="btn guide__mapbtn guide__hoursbtn" href="https://www.monteigueldo.es/organiza-tu-visita" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg> Ver horarios oficiales</a>
 </div>
 <div class="guide__tip">
@@ -154,7 +155,7 @@ Aquí no se paga una pulsera: **cada atracción tiene su propio precio**, casi t
 <p>Precios por persona salvo que se indique otra cosa, IVA incluido.</p>
 </div>
 <ol class="guide__grid">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monte-igueldo/rio-misterioso.webp" alt="Río Misterioso en el parque del Monte Igueldo" width="400" height="300" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Río Misterioso</h3><p class="gcard__meta"><span class="gcard__price">2,50 €</span><span class="gcard__age">Desde 2 años</span></p><p>Un paseo en barca por las tripas de la montaña… con un cocodrilo que te mira con hambre. El clásico que todo el mundo recuerda.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monte-igueldo/rio-misterioso.webp" alt="Río Misterioso en el parque del Monte Igueldo" width="400" height="300" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Río Misterioso</h3><p class="gcard__meta"><span class="gcard__price">3,00 €</span><span class="gcard__age">Desde 2 años</span></p><p>Un paseo en barca por las tripas de la montaña… con un cocodrilo que te mira con hambre. El clásico que todo el mundo recuerda.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monte-igueldo/montana-suiza.webp" alt="Montaña Suiza en el parque del Monte Igueldo" width="400" height="300" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Montaña Suiza</h3><p class="gcard__meta"><span class="gcard__price">3,00 €</span><span class="gcard__age">Desde 6 años</span></p><p>Suiza, no rusa. Sube y baja como las olas del Cantábrico y tiene el mar justo delante. Pequeña pero intensa: no te vayas sin montarte.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monte-igueldo/casa-del-terror.webp" alt="Casa del Terror en el parque del Monte Igueldo" width="400" height="300" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Casa del Terror</h3><p class="gcard__meta"><span class="gcard__price">3,00 €</span><span class="gcard__age">Recomendada desde 7 años</span></p><p>Oscuridad, sustos y bichos que aparecen de la nada. Miedo del bueno, del que acaba en carcajada.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/monte-igueldo/torreon.webp" alt="Torreón en el parque del Monte Igueldo" width="400" height="300" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Torreón</h3><p class="gcard__meta"><span class="gcard__price">3,00 € adulto · 1,50 € niño</span><span class="gcard__age">Todas las edades</span></p><p>Un antiguo faro con una pequeña exposición sobre las costumbres de aquí. Lo mejor, la terraza de arriba: vistas de toda la costa.</p></div></li>
@@ -179,16 +180,16 @@ Aquí no se paga una pulsera: **cada atracción tiene su propio precio**, casi t
 <div class="gcal__intro">
 <span class="eyebrow">Calendario</span>
 <h2>¿Qué días abren las atracciones?</h2>
-<p>Fuera del verano las atracciones abren <strong>fines de semana, festivos y Navidad</strong>. El funicular y el mirador abren también entre semana, pero cierran el 25 de diciembre y el 1 de enero.</p>
+<p>Fuera del verano las atracciones abren <strong>fines de semana, festivos y Navidad</strong>. El funicular y el mirador abren también entre semana, pero no todos los días: en enero de 2027 cierran el 1, el 6 y el 20, y el funicular para del 25 al 31.</p>
 </div>
 <div class="gcal__months">
 <div class="gcal__m"><h4>Diciembre 2026</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i>1</i><i>2</i><i>3</i><i>4</i><i class="t-d" title="11:00–18:30 seguido">5</i><i class="t-d" title="11:00–18:30 seguido">6</i><i class="t-d" title="11:00–18:30 seguido">7</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">8</i><i>9</i><i>10</i><i>11</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">12</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">19</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">20</i><i>21</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">22</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">23</i><i class="t-e" title="Solo mañana, 11:00–14:00">24</i><i class="t-x" title="Todo cerrado">25</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">26</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">27</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">28</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">29</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">30</i><i class="t-e" title="Solo mañana, 11:00–14:00">31</i><i></i><i></i><i></i></div></div>
-<div class="gcal__m"><h4>Enero 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i></i><i></i><i></i><i class="t-x" title="Todo cerrado">1</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">2</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">3</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">4</i><i class="t-e" title="Solo mañana, 11:00–14:00">5</i><i style="opacity:.35" title="Sin publicar">6</i><i style="opacity:.35" title="Sin publicar">7</i><i style="opacity:.35" title="Sin publicar">8</i><i style="opacity:.35" title="Sin publicar">9</i><i style="opacity:.35" title="Sin publicar">10</i><i style="opacity:.35" title="Sin publicar">11</i><i style="opacity:.35" title="Sin publicar">12</i><i style="opacity:.35" title="Sin publicar">13</i><i style="opacity:.35" title="Sin publicar">14</i><i style="opacity:.35" title="Sin publicar">15</i><i style="opacity:.35" title="Sin publicar">16</i><i style="opacity:.35" title="Sin publicar">17</i><i style="opacity:.35" title="Sin publicar">18</i><i style="opacity:.35" title="Sin publicar">19</i><i style="opacity:.35" title="Sin publicar">20</i><i style="opacity:.35" title="Sin publicar">21</i><i style="opacity:.35" title="Sin publicar">22</i><i style="opacity:.35" title="Sin publicar">23</i><i style="opacity:.35" title="Sin publicar">24</i><i style="opacity:.35" title="Sin publicar">25</i><i style="opacity:.35" title="Sin publicar">26</i><i style="opacity:.35" title="Sin publicar">27</i><i style="opacity:.35" title="Sin publicar">28</i><i style="opacity:.35" title="Sin publicar">29</i><i style="opacity:.35" title="Sin publicar">30</i><i style="opacity:.35" title="Sin publicar">31</i></div></div>
+<div class="gcal__m"><h4>Enero 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i></i><i></i><i></i><i class="t-x" title="Todo cerrado">1</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">2</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">3</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">4</i><i class="t-e" title="Solo mañana, 11:00–14:00">5</i><i class="t-x" title="Todo cerrado">6</i><i title="Atracciones cerradas">7</i><i title="Atracciones cerradas">8</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">9</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">10</i><i title="Atracciones cerradas">11</i><i title="Atracciones cerradas">12</i><i title="Atracciones cerradas">13</i><i title="Atracciones cerradas">14</i><i title="Atracciones cerradas">15</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">16</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">17</i><i title="Atracciones cerradas">18</i><i title="Atracciones cerradas">19</i><i class="t-x" title="Todo cerrado">20</i><i title="Atracciones cerradas">21</i><i title="Atracciones cerradas">22</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">23</i><i class="t-c" title="11:00–14:00 · 15:30–18:00">24</i><i title="Atracciones y funicular cerrados; mirador abierto">25</i><i title="Atracciones y funicular cerrados; mirador abierto">26</i><i title="Atracciones y funicular cerrados; mirador abierto">27</i><i title="Atracciones y funicular cerrados; mirador abierto">28</i><i title="Atracciones y funicular cerrados; mirador abierto">29</i><i title="Atracciones y funicular cerrados; mirador abierto">30</i><i title="Atracciones y funicular cerrados; mirador abierto">31</i></div></div>
 </div>
-<ul class="gcal__legend"><li><i class="t-c"></i>11:00–14:00 · 15:30–18:00</li><li><i class="t-d"></i>11:00–18:30 seguido</li><li><i class="t-e"></i>Solo mañana, 11:00–14:00</li><li><i class="t-x"></i>Todo cerrado</li><li><i></i>Atracciones cerradas (funicular y mirador abiertos)</li><li><i style="opacity:.35"></i>Sin publicar</li></ul>
+<ul class="gcal__legend"><li><i class="t-c"></i>11:00–14:00 · 15:30–18:00</li><li><i class="t-d"></i>11:00–18:30 seguido</li><li><i class="t-e"></i>Solo mañana, 11:00–14:00</li><li><i class="t-x"></i>Todo cerrado</li><li><i></i>Atracciones cerradas (mirador abierto; funicular también, menos del 25 al 31 de enero)</li></ul>
 <div class="gcal__next">
 <h3>2027</h3>
-<p>De momento el parque solo ha publicado hasta el 5 de enero. En cuanto salga el resto, lo añado aquí. Mientras, puedes consultarlo en su calendario oficial.</p>
+<p>De momento el parque solo ha publicado enero. En cuanto salga el resto, lo añado aquí. Mientras, puedes consultarlo en su calendario oficial.</p>
 <div class="gcal__months gcal__months--small">
 <div class="gcal__m gcal__m--pending"><h4>Febrero 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i></div></div><div class="gcal__m gcal__m--pending"><h4>Marzo 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i>31</i><i></i><i></i><i></i><i></i></div></div><div class="gcal__m gcal__m--pending"><h4>Abril 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i></i><i></i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i></i><i></i></div></div><div class="gcal__m gcal__m--pending"><h4>Mayo 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i></i><i></i><i></i><i></i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i>31</i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="gcal__m gcal__m--pending"><h4>Junio 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i></i><i></i><i></i><i></i></div></div><div class="gcal__m gcal__m--pending"><h4>Julio 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i></i><i></i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i>31</i><i></i></div></div><div class="gcal__m gcal__m--pending"><h4>Agosto 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i></i><i></i><i></i><i></i><i></i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i>31</i><i></i><i></i><i></i><i></i><i></i></div></div><div class="gcal__m gcal__m--pending"><h4>Septiembre 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i></i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i></i><i></i><i></i></div></div><div class="gcal__m gcal__m--pending"><h4>Octubre 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i></i><i></i><i></i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i>31</i></div></div><div class="gcal__m gcal__m--pending"><h4>Noviembre 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i></i><i></i><i></i><i></i><i></i></div></div><div class="gcal__m gcal__m--pending"><h4>Diciembre 2027</h4><div class="gcal__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i></i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i>31</i><i></i><i></i></div></div>
 </div>
@@ -207,7 +208,7 @@ Aquí no se paga una pulsera: **cada atracción tiene su propio precio**, casi t
 <li><b>Río Misterioso</b> — el clásico para toda la familia (saluda al cocodrilo).</li>
 <li><b>Carrera de tortugas</b> — elige tortuga, empújala hasta la meta y a por el premio.</li>
 </ul>
-<p>Funicular + mis tres favoritas: <strong>13,50 € por adulto</strong>. Un planazo de tarde por menos de lo que cuesta una entrada de cine con palomitas 🍿</p>
+<p>Funicular + mis tres favoritas: <strong>14,50 € por adulto</strong>. Un planazo de tarde por menos de lo que cuesta una entrada de cine con palomitas 🍿</p>
 </div>
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/isla-de-los-faisanes.html">Isla de los Faisanes</a>, <a href="/blog/pasaia-que-ver.html">qué ver en Pasaia</a> y <a href="/blog/hondarribia-que-ver.html">qué ver en Hondarribia</a>.</p>
 
@@ -225,4 +226,4 @@ Ver vídeo
 <a class="btn btn--ghost guide__dl guide__dl--cta" href="#guia-gratis"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg> Recibir la guía PDF</a>
 <p class="guide__follow">Y si te gustan estos planes, sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>.</p>
 </div>
-<p class="guide__note">Precios y datos consultados en la <a href="https://www.monteigueldo.es/organiza-tu-visita" target="_blank" rel="noopener">web oficial del Monte Igueldo</a> en octubre de 2026. Pueden cambiar, así que confirma horarios allí antes de subir. Fotos: Parque de Atracciones Monte Igueldo.</p>
+<p class="guide__note">Precios y datos consultados en la <a href="https://www.monteigueldo.es/organiza-tu-visita" target="_blank" rel="noopener">web oficial del Monte Igueldo</a> el 2 de enero de 2027. Pueden cambiar, así que confirma horarios allí antes de subir. Fotos: Parque de Atracciones Monte Igueldo.</p>
