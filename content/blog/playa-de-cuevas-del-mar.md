@@ -3,7 +3,7 @@ title: 'Playa de Cuevas del Mar (Nueva, Llanes): cómo llegar, mareas y qué ver
 seoTitle: 'Playa de Cuevas del Mar: cómo llegar y mareas (Llanes)'
 seoDescription: 'Cómo llegar a la playa de Cuevas del Mar (Llanes, Asturias), cuándo ir según la marea para ver sus cuevas y arcos de roca y qué ver cerca.'
 date: 2026-10-24T10:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Playa de Cuevas del Mar'
 lat: 43.443
 lng: -4.936
@@ -55,6 +55,9 @@ Te cuento cómo llegar, cómo cambia con la marea y qué ver cerca 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏖️</b><span>125 metros</span></div><div><b>🪨</b><span>Acantilados</span></div><div><b>🕳️</b><span>Cuevas</span></div><div><b>🌊</b><span>Mareas</span></div><div><b>🥾</b><span>Acceso</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la playa de Cuevas del Mar</h2></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Ribadesella</strong></span><b>15 km · 15-20 min</b></li><li><span>Desde <strong>Llanes</strong></span><b>24 km · 20-25 min</b></li><li><span>Desde <strong>Cangas de Onís</strong></span><b>34 km · 30 min</b></li><li><span>Desde <strong>Gijón</strong></span><b>73 km · 1 h</b></li><li><span>Desde <strong>Oviedo</strong></span><b>91 km · 1 h 10 min</b></li><li><span>Desde <strong>Santander</strong></span><b>111 km · 1 h 20 min</b></li><li><span>Desde <strong>Bilbao</strong></span><b>200 km · 2 h 20 min</b></li></ul><p><strong>En coche:</strong> por la A-8 hasta la salida de <strong>Nueva de Llanes</strong>. Cruza el pueblo y sigue las señales: la carretera acaba en la playa, a unos 2 km.</p><p><strong>Dónde aparcar:</strong> hay más de cien plazas al lado de la arena, pero en verano se llenan. Llega <strong>antes de las 11:00</strong> o ve a última hora de la tarde.</p><p><strong>En tren:</strong> la línea de vía estrecha entre Llanes y Ribadesella para en Nueva. Desde allí, media hora de paseo casi llano. Pasan pocos trenes al día: mira antes el de vuelta en Renfe.</p><p><strong>¿Con perro?</strong> No se puede del 1 de junio al 30 de septiembre.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa+de+Cuevas+del+Mar" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Playa de Cuevas del Mar: lo básico</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la desembocadura del río Nueva, concejo de Llanes.</p></div>
@@ -84,9 +87,6 @@ Te cuento cómo llegar, cómo cambia con la marea y qué ver cerca 👇
 <div class="guide__head"><span class="eyebrow">Aparcar</span><h2>Dónde aparcar y a qué hora ir</h2></div>
 <p>El problema de Cuevas del Mar no es llegar, sino <strong>aparcar</strong>. El aparcamiento junto a la playa tiene <strong>unas 100 plazas</strong> y en verano se llena pronto, a veces antes de las 11:00 o las 12:00. Lo más práctico es ir <strong>a primera hora de la mañana o a última de la tarde</strong>, y si coincide con marea baja, mejor. Las guías no coinciden en el precio (hay quien lo da gratuito y quien habla de unos 2,5 €), así que lleva suelto por si acaso. Aparcar en el borde de la carretera de acceso puede acabar en multa.</p>
 <p>Desde <strong>Llanes</strong> se llega por la N-634 hasta <strong>Nueva</strong> y de ahí a la playa. No hay autobús directo. Si vienes en tren, la estación de Nueva queda a unos 2 km a pie según una de las guías. En temporada alta hay <strong>socorrismo y duchas</strong>; no hay acceso adaptado según una de las fuentes.</p>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la playa de Cuevas del Mar</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> por la A-8 hasta la salida de <strong>Nueva de Llanes</strong>. Cruza el pueblo y sigue las señales: la carretera acaba en la playa, a unos 2 km. Desde Llanes son unos 20 minutos, y desde Ribadesella, 15.</p><p><strong>Dónde aparcar:</strong> hay más de cien plazas al lado de la arena, pero en verano se llenan. Llega <strong>antes de las 11:00</strong> o ve a última hora de la tarde.</p><p><strong>En tren:</strong> la línea de vía estrecha entre Llanes y Ribadesella para en Nueva. Desde allí, media hora de paseo casi llano. Pasan pocos trenes al día: mira antes el de vuelta en Renfe.</p><p><strong>¿Con perro?</strong> No se puede del 1 de junio al 30 de septiembre.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa+de+Cuevas+del+Mar" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Cuevas del Mar con cabeza</h2><ul><li><b>Mareas</b>: Mira la tabla antes de ir.</li><li><b>Calzado</b>: Cómodo.</li><li><b>Servicios</b>: Pocos o ninguno: lleva agua.</li><li><b>Combínalo</b>: con Llanes y Torimbia.</li></ul></div>
 
