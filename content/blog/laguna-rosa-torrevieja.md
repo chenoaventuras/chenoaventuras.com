@@ -114,6 +114,10 @@ Lo primero que todo el mundo pregunta es si se puede bañar. Te lo cuento 👇
 
 <p>🌴 A unos 40 minutos tienes <a href="/blog/elche-que-ver.html">Elche y el palmeral más grande de Europa</a>.</p>
 
+<p>🎭 En febrero de 2027, combínala con el <a href="/blog/carnaval-de-torrevieja-2027.html">Carnaval de Torrevieja</a>.</p>
+
+<p>🎭 En febrero de 2027, combínala con el <a href="/blog/carnaval-de-torrevieja-2027.html">Carnaval de Torrevieja</a>.</p>
+
 <!--faq-->
 
 <p>🚢 ¿Pasas el día? Aquí tienes <a href="/blog/torrevieja-que-ver.html">qué ver en Torrevieja</a>: un submarino por 2 € y un paseo mar adentro.</p>

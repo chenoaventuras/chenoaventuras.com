@@ -39,6 +39,7 @@ faq:
     a: "La Mata, por amplia y natural. En el centro, la playa del Cura."
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
+updated: 2027-01-02
 ---
 **Torrevieja** no es un pueblo blanco de postal, y mejor saberlo antes. Lo que tiene no lo tiene casi nadie: un **lago rosa** a las afueras, un **submarino** en el que te puedes meter y un paseo de más de un kilómetro **mar adentro**.
 
@@ -86,6 +87,10 @@ Y sol: más de 300 días al año. Te cuento qué ver, precios y cómo organizar 
 <div class="guide__howto"><p><strong>En coche:</strong> a 45 minutos de Alicante por la N-332 o la AP-7, y a menos de una hora de Murcia.</p><p><strong>En autobús:</strong> hay línea desde el aeropuerto de Alicante-Elche y desde el centro de Alicante. No hay tren.</p><p><strong>Aparcar:</strong> en verano, lejos del paseo y andando.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Puerto+de+Torrevieja" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Ven de martes a sábado</b>: es cuando abre el submarino.</li><li><b>No te metas en la laguna rosa</b>: está prohibido y hay multas.</li><li><b>Escarpines</b>: para las piscinas de roca.</li><li><b>Aprovecha el viaje</b>: los barcos a <a href="/blog/isla-de-tabarca.html">Tabarca</a> salen de Santa Pola, a media hora.</li></ul></div>
+
+<p>🎭 <strong>¿Vienes en febrero?</strong> El <a href="/blog/carnaval-de-torrevieja-2027.html">Carnaval de Torrevieja 2027</a> es del 29 de enero al 21 de febrero, con gran desfile el domingo 7.</p>
+
+<p>🎭 <strong>¿Vienes en febrero?</strong> El <a href="/blog/carnaval-de-torrevieja-2027.html">Carnaval de Torrevieja 2027</a> es del 29 de enero al 21 de febrero, con gran desfile el domingo 7.</p>
 
 <!--faq-->
 
