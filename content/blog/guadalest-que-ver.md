@@ -17,7 +17,7 @@ faq:
   - q: "¿Cuándo fue declarado conjunto histórico Guadalest?"
     a: "En 1974."
   - q: "¿Cómo llegar a Guadalest?"
-    a: "En coche es lo más cómodo: desde Benidorm son unos 25 km por la CV-70 (media hora) y desde Altea, un tiempo similar por la CV-755. En autobús, la línea 16 sale de la Cala de Finestrat a las 9:45, pasa por Benidorm y vuelve de Guadalest a las 13:30, de lunes a viernes no festivos y a diario en verano."
+    a: "En coche es lo más cómodo: desde Benidorm son unos 25 km por la CV-70 (media hora) y desde Altea, un tiempo similar por la CV-715 y la CV-70, pasando por Polop. En autobús, la línea 16 sale de la Cala de Finestrat a las 9:45, pasa por Benidorm y vuelve de Guadalest a las 13:30, de lunes a viernes no festivos y a diario en verano."
   - q: "¿Qué autobús va de Benidorm a Guadalest?"
     a: "La línea 16 de Llorente Bus, con un viaje al día en cada sentido. Los fines de semana de invierno no circula, según la oficina de turismo de Benidorm."
   - q: "¿Cómo ir de Alicante a Guadalest?"
@@ -67,7 +67,7 @@ comer:
     t: "Bar restaurante"
     d: "Avenida de Alicante, 5"
 comerFecha: "diciembre de 2026"
-updated: 2026-12-28
+updated: 2027-01-02
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
 ---
@@ -79,6 +79,22 @@ Hay pueblos bonitos, y luego está Guadalest, que parece dibujado a propósito p
 <div class="etiles"><div><b>🏰</b><span>Castillo del siglo XI</span></div><div><b>💧</b><span>Embalse turquesa</span></div><div><b>🏘️</b><span>Casco antiguo</span></div><div><b>📸</b><span>Miradores</span></div><div><b>🚗</b><span>Cómo llegar</span></div></div>
 
 Puedes ver el vídeo completo en [este reel de Instagram](https://www.instagram.com/p/Db_YXJ8xcVo/).
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Guadalest</h2><p>En coche, en autobús o en excursión.</p></div>
+<figure><img src="/assets/img/blog/guadalest-que-ver/mapa.webp" width="1350" height="1035" alt="Mapa de cómo llegar a Guadalest desde Benidorm, Altea, las Fuentes del Algar y Alcoy" loading="lazy" decoding="async" /><figcaption>Las carreteras para llegar a Guadalest. Datos: © OpenStreetMap contributors.</figcaption></figure>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>En coche</th><th>Carretera</th></tr></thead><tbody><tr><td><b>Benidorm</b></td><td>20-25 km</td><td>unos 30 min</td><td>CV-70, por La Nucía y Polop</td></tr><tr><td><b>Altea</b></td><td>21 km</td><td>unos 30 min</td><td>CV-715 y CV-70, por Polop</td></tr><tr><td><b>Fuentes del Algar</b></td><td>19 km</td><td>unos 25 min</td><td>CV-715 y CV-70, por Polop</td></tr><tr><td><b>Alcoy</b></td><td>37 km</td><td>unos 45 min</td><td>CV-70, carretera de montaña</td></tr><tr><td><b>Alicante</b></td><td>62 km</td><td>1 h</td><td>AP-7 y CV-70</td></tr><tr><td><b>Valencia</b></td><td>134 km</td><td>1 h 50 min</td><td>AP-7</td></tr></tbody></table></div>
+<div class="article__callout"><strong>⚠️ Ojo con el atajo por Callosa (CV-755):</strong> esa carretera se dañó con las lluvias de 2017. La Generalitat presentó en 2024 un proyecto para arreglarla, con 12 meses de obra y corte de tráfico, y el alcalde de Guadalest contaba que se cortaba cada vez que llovía. No hemos podido confirmar cómo está hoy: la ruta segura es la <strong>CV-70 por Polop</strong>, unos 10 km más desde Callosa. <a href="https://comunica.gva.es/es/detalle?id=385679965&site=373428693" target="_blank" rel="noopener">Nota de la Generalitat</a>.</div>
+<p>Al llegar, deja el coche en los <strong>aparcamientos de pago</strong> de la entrada: dentro del casco antiguo no se puede circular. Los fines de semana y festivos se llenan pronto.</p>
+
+### 🚌 En autobús desde Benidorm: la línea 16
+
+<p>La <strong>línea 16</strong> (Llorente Bus, del grupo Avanza) une Benidorm con Guadalest pasando por La Nucía y Polop. Solo hay <strong>un viaje al día en cada sentido</strong>:</p>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Trayecto</th><th>Sale</th><th>Desde</th></tr></thead><tbody><tr><td><b>Ida</b></td><td><b>9:45</b></td><td>Cala de Finestrat; después recorre Benidorm (Jaime I, avenida Mediterráneo, Rincón de Loix, estación del tren)</td></tr><tr><td><b>Vuelta</b></td><td><b>13:30</b></td><td>Aparcamiento de Guadalest</td></tr></tbody></table></div>
+<p>El plano de la oficina de turismo de Benidorm de 2026 indica que circula <strong>de lunes a viernes no festivos</strong>, y <strong>a diario en verano</strong>. Las paradas de Benidorm se hacen más tarde de las 9:45, así que mira la tuya y confirma el día en la <a href="https://alicante.avanzagrupo.com/es/lineas-y-horarios/todas-las-lineas/016-cala-finestrat-bali-perez-devesa-jaime-i-a-puchades-bnd-centro-mediterraneo-rincon-loix-s-ochoa-la-nucia-polop-guadalest" target="_blank" rel="noopener">página de la línea 16</a> o en el 965 854 322. Desde Callosa d’en Sarrià también pasa la línea 55, la que va a Confrides.</p>
+
+<p>¿Sin coche y en fin de semana? Lo más práctico es una <a href="https://www.civitatis.com/es/benidorm/excursion-guadalest-altea/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Guadalest, Altea y Fuentes del Algar</a> desde Benidorm, o <a href="https://www.civitatis.com/es/alicante/excursion-guadalest-fuentes-algar/?aid=110968" target="_blank" rel="noopener sponsored">la que sale de Alicante</a>.</p>
+
+📍 [Abrir Guadalest en Google Maps](https://www.google.com/maps/search/?api=1&query=Guadalest+Alicante) para llevar la ruta lista desde el móvil.
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Guadalest</h2></div>
 <div class="guide__tips guide__tips--2">
@@ -119,18 +135,6 @@ Puedes ver el vídeo completo en [este reel de Instagram](https://www.instagram.
 <p>Guadalest era ya una fortaleza musulmana en el <strong>siglo XI</strong>, y los restos que se ven hoy son sobre todo del XII. Su <strong>castillo de San José</strong> y la torre de la <strong>Alcozaiba</strong> se levantaron sobre una roca casi inaccesible, que daba al pueblo una defensa natural. Los cristianos lo conquistaron a mediados del <strong>siglo XIII</strong> (con el rey Jaime I, hacia 1245) y en <strong>1293</strong> Jaime II lo cedió como feudo a Bernat de Sarrià.</p>
 <p>El castillo fue perdiendo piedra con los siglos: lo dañó un <strong>terremoto en 1644</strong>, la <strong>voladura de 1708</strong> durante la guerra de Sucesión lo dejó en ruinas y otro seísmo, en <strong>1748</strong>, acabó de arruinar el casco antiguo. En 1974 se declaró el pueblo <strong>conjunto histórico-artístico</strong>. Con la llegada del turismo y la construcción del embalse, que da color turquesa al valle, Guadalest se convirtió en uno de los pueblos más visitados de la Costa Blanca interior, con museos curiosos y tiendas.</p>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Guadalest</h2><p>En coche, en autobús o en excursión.</p></div><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>En coche</th><th>Carretera</th></tr></thead><tbody><tr><td><b>Benidorm</b></td><td>20-25 km</td><td>unos 30 min</td><td>CV-70, por La Nucía y Polop</td></tr><tr><td><b>Altea</b></td><td>21 km</td><td>unos 30 min</td><td>CV-755, por Callosa d’en Sarrià</td></tr><tr><td><b>Fuentes del Algar</b></td><td>18 km</td><td>unos 25 min</td><td>CV-755, por Callosa</td></tr><tr><td><b>Alcoy</b></td><td>37 km</td><td>unos 45 min</td><td>CV-70, carretera de montaña</td></tr><tr><td><b>Alicante</b></td><td>62 km</td><td>1 h</td><td>AP-7 y CV-70</td></tr><tr><td><b>Valencia</b></td><td>134 km</td><td>1 h 50 min</td><td>AP-7</td></tr></tbody></table></div>
-<p>Al llegar, deja el coche en los <strong>aparcamientos de pago</strong> de la entrada: dentro del casco antiguo no se puede circular. Los fines de semana y festivos se llenan pronto.</p>
-
-### 🚌 En autobús desde Benidorm: la línea 16
-
-<p>La <strong>línea 16</strong> (Llorente Bus, del grupo Avanza) une Benidorm con Guadalest pasando por La Nucía y Polop. Solo hay <strong>un viaje al día en cada sentido</strong>:</p>
-<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Trayecto</th><th>Sale</th><th>Desde</th></tr></thead><tbody><tr><td><b>Ida</b></td><td><b>9:45</b></td><td>Cala de Finestrat; después recorre Benidorm (Jaime I, avenida Mediterráneo, Rincón de Loix, estación del tren)</td></tr><tr><td><b>Vuelta</b></td><td><b>13:30</b></td><td>Aparcamiento de Guadalest</td></tr></tbody></table></div>
-<p>El plano de la oficina de turismo de Benidorm de 2026 indica que circula <strong>de lunes a viernes no festivos</strong>, y <strong>a diario en verano</strong>. Las paradas de Benidorm se hacen más tarde de las 9:45, así que mira la tuya y confirma el día en la <a href="https://alicante.avanzagrupo.com/es/lineas-y-horarios/todas-las-lineas/016-cala-finestrat-bali-perez-devesa-jaime-i-a-puchades-bnd-centro-mediterraneo-rincon-loix-s-ochoa-la-nucia-polop-guadalest" target="_blank" rel="noopener">página de la línea 16</a> o en el 965 854 322. Desde Callosa d’en Sarrià también pasa la línea 55, la que va a Confrides.</p>
-
-<p>¿Sin coche y en fin de semana? Lo más práctico es una <a href="https://www.civitatis.com/es/benidorm/excursion-guadalest-altea/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Guadalest, Altea y Fuentes del Algar</a> desde Benidorm, o <a href="https://www.civitatis.com/es/alicante/excursion-guadalest-fuentes-algar/?aid=110968" target="_blank" rel="noopener sponsored">la que sale de Alicante</a>.</p>
-
-📍 [Abrir Guadalest en Google Maps](https://www.google.com/maps/search/?api=1&query=Guadalest+Alicante) para llevar la ruta lista desde el móvil.
 
 ## ¿Cuándo ir y cuánto tiempo hace falta?
 

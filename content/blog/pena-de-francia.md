@@ -37,6 +37,7 @@ faq:
     a: "Sí, la Hospedería del Santuario. El teléfono de contacto oficial es 923 164 000."
 guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
 guiaTitulo: 'Guía Salamanca en PDF'
+updated: 2027-01-02
 ---
 La **Peña de Francia** es la cumbre más emblemática de la **Sierra de Francia** (Salamanca), con un **santuario dominico** en lo alto, a **unos 1.723 metros**, y un **mirador a 360 grados**. Se sube en coche hasta un gran aparcamiento y la visita lleva una hora.
 
@@ -46,6 +47,9 @@ Te cuento cómo subir, horarios y qué ver 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛰️</b><span>1.723 m aprox.</span></div><div><b>⛪</b><span>Santuario dominico</span></div><div><b>🔭</b><span>Mirador 360º</span></div><div><b>🅿️</b><span>Aparcamiento en la cima</span></div><div><b>🆓</b><span>Entrada gratuita</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Peña de Francia</h2></div>
+<div class="guide__howto"><p>Se sube <strong>en coche hasta arriba del todo</strong>, por una carretera asfaltada (SA-203) con muchas curvas y miradores.</p><ul class="guide__prices"><li><span>Desde La Alberca</span><b>unos 25 min</b></li><li><span>Desde Ciudad Rodrigo</span><b>unos 50 min</b></li><li><span>Desde Béjar</span><b>cerca de 1 h</b></li><li><span>Desde Salamanca</span><b>1 h 20 min</b></li></ul><p>Tiempos aproximados. No hay autobús hasta la cima.</p><p><strong>En invierno:</strong> estás a más de 1.700 metros y la carretera puede cerrarse por <strong>nieve o hielo</strong>. Mira el estado en la web de la DGT antes de salir y lleva abrigo aunque abajo haga sol.</p><p><strong>Consejo:</strong> sube por la mañana, con buena luz, y combina la visita con La Alberca o Mogarraz.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Santuario de Nuestra Señora de la Peña de Francia" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Peña de Francia: lo básico</h2></div>
 <div class="guide__tips">
@@ -62,8 +66,6 @@ Te cuento cómo subir, horarios y qué ver 👇
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Miradores:</strong> el mirador principal tiene vistas a 360º; a veces se para también en el mirador de Lobos.</li><li><strong>Hospedería del Santuario:</strong> alojamiento y comida junto a la cima.</li><li><strong><a href="/blog/la-alberca-que-ver.html">La Alberca</a>:</strong> el pueblo de entramado más famoso, a poca distancia.</li><li><strong><a href="/blog/mogarraz-que-ver.html">Mogarraz</a>:</strong> el pueblo de los retratos en las fachadas.</li></ul>
 
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Peña de Francia</h2></div>
-<div class="guide__howto"><p>Se sube <strong>en coche hasta arriba del todo</strong>, por una carretera asfaltada (SA-203) con muchas curvas y miradores.</p><ul class="guide__prices"><li><span>Desde La Alberca</span><b>unos 25 min</b></li><li><span>Desde Ciudad Rodrigo</span><b>unos 50 min</b></li><li><span>Desde Béjar</span><b>cerca de 1 h</b></li><li><span>Desde Salamanca</span><b>1 h 20 min</b></li></ul><p>Tiempos aproximados. No hay autobús hasta la cima.</p><p><strong>En invierno:</strong> estás a más de 1.700 metros y la carretera puede cerrarse por <strong>nieve o hielo</strong>. Mira el estado en la web de la DGT antes de salir y lleva abrigo aunque abajo haga sol.</p><p><strong>Consejo:</strong> sube por la mañana, con buena luz, y combina la visita con La Alberca o Mogarraz.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Santuario de Nuestra Señora de la Peña de Francia" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <!--actividades-->
 
