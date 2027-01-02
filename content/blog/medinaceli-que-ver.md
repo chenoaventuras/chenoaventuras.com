@@ -96,6 +96,8 @@ Te cuento qué ver en uno de los pueblos más bonitos de Castilla 👇
 
 <p>📍 A unos 40 km, <a href="/blog/molina-de-aragon-que-ver.html">Molina de Aragón</a> y su castillo.</p>
 
+<p>🥾 De camino a Sigüenza, para en <a href="/blog/barranco-del-rio-dulce.html">el Barranco del Río Dulce</a>: 4 km fáciles entre paredes de roca.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

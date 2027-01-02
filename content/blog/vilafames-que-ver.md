@@ -39,6 +39,7 @@ faq:
     a: "Medio día para verlo con calma."
 guia: /assets/guias/guia-castellon-chenoaventuras.pdf
 guiaTitulo: 'Guía Castellón en PDF'
+updated: 2027-01-02
 ---
 Un pueblo que parece colgar de una **roca imposible**, un castillo en lo alto, un museo de arte contemporáneo en un palacio gótico y calles estrechas con buganvillas. **Vilafamés**, en Castellón, es uno de los **pueblos más bonitos de España** y está a solo 25 km de la capital. Se visita en **medio día**.
 
@@ -79,6 +80,8 @@ Te cuento qué ver, qué calzado llevar y cómo organizarlo 👇
 <div class="guide__howto"><p><strong>En coche:</strong> desde Castellón, unos 25 km. Aparca en la parte baja del pueblo y sube a pie.</p><p><strong>Consejo:</strong> combínalo con otros pueblos de la zona y la Vall d'Uixó.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Vilafamés" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Vilafamés en medio día</h2><ul><li><b>Mañana</b>: Casco antiguo, Roca Grossa y Iglesia de la Sangre.</li><li><b>Mediodía</b>: Comida en el pueblo.</li><li><b>Tarde</b>: MACVAC y castillo.</li><li><b>Atardecer</b>: Vistas del valle desde el castillo.</li><li><b>Si tienes más días</b>: Peñíscola, Morella y la Vall d'Uixó.</li></ul></div>
+
+<p>🏛️ Completa el día en la capital: <a href="/blog/castellon-que-ver.html">qué ver en Castellón de la Plana</a>, con refugio antiaéreo incluido.</p>
 
 <!--faq-->
 

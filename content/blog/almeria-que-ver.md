@@ -48,6 +48,7 @@ actividades:
     u: "https://www.civitatis.com/es/almeria/free-tour-misterios-leyendas-almeria/"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
+updated: 2027-01-02
 ---
 Una fortaleza árabe enorme sobre la ciudad, una catedral con almenas para defenderse de los piratas, kilómetros de túneles bajo las calles y una tapa gratis con cada caña. **Almería** es la gran desconocida de las capitales andaluzas, y sorprende a casi todo el que la visita.
 
@@ -106,6 +107,8 @@ Te cuento qué ver, su historia, dónde tapear y cómo combinarla con Cabo de Ga
 <div class="article__callout">📌 <strong>Te puede interesar:</strong> <a href="/blog/palomares-bombas.html">Palomares: el día que cayeron cuatro bombas atómicas</a></div>
 
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-andalucia-2027.html">carnavales de Andalucía</a> en 2027.</p>
+
+<p>🦩 A 20 minutos tienes <a href="/blog/roquetas-de-mar-que-ver.html">Roquetas de Mar</a>, con flamencos en Punta Entinas y un castillo junto al faro.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

@@ -43,6 +43,7 @@ faq:
     a: "El mercado medieval se celebra en septiembre, igual que las Fiestas de los Esclavos. Mira las fechas exactas en la web municipal."
 guia: /assets/guias/guia-jaen-chenoaventuras.pdf
 guiaTitulo: 'Guía Jaén en PDF'
+updated: 2027-01-02
 ---
 Un castillo ovalado de color tierra, con **quince torres**, plantado sobre un cerro entre olivos y Sierra Morena. **Baños de la Encina**, en el norte de **Jaén**, es uno de esos pueblos que se ven desde lejos y te hacen desviarte de la carretera. Y dentro guarda una sorpresa que casi nadie espera: una ermita con un camarín cubierto por **miles de adornos de yeso**.
 
@@ -99,6 +100,8 @@ Te cuento a qué hora se entra al castillo, qué visita te compensa y qué hacer
 <div class="guide__howto"><p><strong>En coche:</strong> por la autovía A-4, con salida hacia Bailén y Baños de la Encina. Desde Jaén son unos 47 km (40 minutos); desde Linares, 22 km; desde Úbeda, 49 km; desde Córdoba, 115 km.</p><p><strong>Desde Madrid:</strong> unos 290 km, algo más de tres horas. Es una parada muy buena de camino a Andalucía.</p><p><strong>Aparcar:</strong> deja el coche en la parte baja y sube andando. Las calles junto al castillo son estrechas.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Castillo%20de%20Ba%C3%B1os%20de%20la%20Encina" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva la hora</b> del castillo si vas en puente o en fin de semana.</li><li><b>No te saltes la ermita</b>: es lo que más sorprende.</li><li><b>Lleva agua y gorra</b> en verano, porque dentro del castillo no hay sombra.</li><li><b>Quédate al atardecer</b> para verlo encenderse.</li><li><b>Pregunta en la oficina</b> por la entrada combinada de castillo y ermita (desde 10 €).</li></ul></div>
+
+<p>⚓ Cruzando Despeñaperros está el <a href="/blog/palacio-viso-del-marques.html">palacio del Viso del Marqués</a>, una rareza que casi nadie conoce.</p>
 
 <!--faq-->
 

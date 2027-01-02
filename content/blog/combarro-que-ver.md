@@ -48,6 +48,7 @@ faq:
     a: "El monasterio de Poio con uno de los hórreos más largos de Galicia, la ciudad de Pontevedra, Sanxenxo y las playas de O Grove, y las Islas Cíes."
 guia: /assets/guias/guia-pontevedra-chenoaventuras.pdf
 guiaTitulo: 'Guía Pontevedra en PDF'
+updated: 2027-01-02
 ---
 Hórreos de piedra con los pies metidos en el agua, cruceiros mirando a la ría, casas de pescadores con balcones de madera y callejuelas de granito que bajan hasta la playa. **Combarro** es una de las postales más bonitas de Galicia, y lo mejor es que es pequeño, se recorre a pie y está a 10 minutos de Pontevedra.
 
@@ -111,6 +112,8 @@ Te cuento qué ver, cuándo ir para tener las mejores fotos (la marea importa, y
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mira la tabla de mareas</b>: es lo que más cambia la visita.</li><li><b>Ve temprano o al atardecer</b>: a mediodía en verano es un hormiguero.</li><li><b>Calzado que agarre</b>: el granito mojado resbala mucho.</li><li><b>Combina con Poio y Pontevedra</b>: en un mismo día te da tiempo a las tres cosas.</li><li><b>Prueba antes de comprar licor</b>: en todas las tiendas te dejan.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/isla-de-san-simon.html">isla de San Simón</a> y <a href="/blog/isla-de-ons.html">isla de Ons</a>.</p>
+
+<p>🏖️ ¿Te apetece playa después? A un paso está <a href="/blog/sanxenxo-que-ver.html">Sanxenxo</a>, con la de Silgar y A Lanzada.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

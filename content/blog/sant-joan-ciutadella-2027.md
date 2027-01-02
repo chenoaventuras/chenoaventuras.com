@@ -49,6 +49,7 @@ faq:
     a: "Las zonas del jaleo se llenan mucho y los caballos se alzan muy cerca de la gente. Si vas con niños, mejor mirar desde un lateral o desde un sitio elevado, y siempre a distancia prudencial."
   - q: "¿Cuándo son los fuegos artificiales?"
     a: "Según la información consultada, el día 25 hay fuegos artificiales, que suelen verse desde las rocas del Passeig Marítim, y marcan el final de la fiesta."
+updated: 2027-01-02
 ---
 Las <strong>fiestas de Sant Joan de Ciutadella</strong> son las más conocidas de Menorca. Durante unos días, la ciudad se llena de <strong>caballos negros</strong> que se alzan sobre las patas traseras en medio de una multitud, al ritmo de una música tradicional. El origen está en la ermita medieval de Sant Joan de Missa y la fiesta sigue los mismos rituales desde hace siglos.
 
@@ -83,6 +84,8 @@ En <strong>2027</strong>, los días 23 y 24 de junio caen en <strong>miércoles 
 <p>📅 Más fiestas de 2027: <a href="/blog/fiestas-santa-tecla-tarragona-2027.html">Santa Tecla</a> · <a href="/blog/la-merce-barcelona-2027.html">La Mercè</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <!--actividades-->
+
+<p>🐎 ¿No llegas a junio? En septiembre hay otra con caballos: <a href="/blog/fiestas-de-gracia-mahon-2027.html">las fiestas de Gràcia de Mahón</a>.</p>
 
 <!--faq-->
 

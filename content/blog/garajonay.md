@@ -47,6 +47,7 @@ faq:
     a: "Sí, en ferry desde Los Cristianos a San Sebastián de La Gomera (alrededor de una hora) y alquilando coche, o con una excursión organizada de día completo."
 guia: /assets/guias/guia-la-gomera-chenoaventuras.pdf
 guiaTitulo: 'Guía La Gomera en PDF'
+updated: 2027-01-02
 ---
 Árboles retorcidos cubiertos de musgo, líquenes colgando de las ramas como barbas, una niebla que se mueve entre los troncos y un silencio que solo rompe el canto de las palomas. Entrar en el **Parque Nacional de Garajonay** es como meterte en un bosque de cuento, y no es una exageración: es uno de los bosques más antiguos de Europa, un superviviente de hace millones de años.
 
@@ -109,6 +110,8 @@ Te cuento qué es la laurisilva, las mejores rutas (de la más fácil a la más 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Lleva abrigo e impermeable</b>: puedes pasar de 25 grados en la costa a 10 con niebla arriba.</li><li><b>Botas con buena suela</b>: el suelo de la laurisilva siempre está húmedo.</li><li><b>Sube al Alto temprano</b>: más posibilidades de cielo despejado y ver el Teide.</li><li><b>Haz la ruta de El Cedro</b>: es la que te mete de verdad en el bosque.</li><li><b>No salgas de los senderos</b>: el ecosistema es muy frágil.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/los-organos-la-gomera.html">Los Órganos</a>.</p>
+
+<p>👄 En la isla se habla silbando. Te cuento dónde oírlo: <a href="/blog/silbo-gomero.html">el silbo gomero</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

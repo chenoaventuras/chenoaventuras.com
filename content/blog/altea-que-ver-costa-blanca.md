@@ -52,6 +52,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
+updated: 2027-01-02
 ---
 Hoy toca escapada a uno de los pueblos más fotografiados de la Costa Blanca: **Altea**. Casas blancas, calles empedradas que suben y bajan sin avisar, y el Mediterráneo asomando por cada esquina. Es de esos sitios que parecen sacados de una postal y que, aun así, merecen la pena en persona.
 
@@ -123,6 +124,8 @@ Y si te sobra media mañana, a media hora en coche tienes [Guadalest](/blog/guad
 <p>👉 Justo al lado, el contraste total: <a href="/blog/benidorm-que-ver.html">Benidorm y sus rascacielos</a>. Y hacia el norte, <a href="/blog/denia-que-ver.html">Dénia</a>, a la que llegas en el mismo TRAM.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/benidorm-fest-2027.html">Benidorm Fest 2027</a>, <a href="/blog/terra-mitica-benidorm.html">Terra Mítica</a> y <a href="/blog/aqualandia-benidorm.html">Aqualandia, el parque acuático de Benidorm</a>.</p>
+
+<p>🪨 A 10 km está <a href="/blog/calpe-que-ver.html">Calpe y el Peñón de Ifach</a>. Ojo: para subir hay que reservar (es gratis).</p>
 
 <!--faq-->
 

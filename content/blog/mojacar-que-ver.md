@@ -39,6 +39,7 @@ faq:
     a: "En coche por la A-7 (autovía del Mediterráneo): está a algo más de una hora de Almería y a hora y media de Murcia."
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
+updated: 2027-01-02
 ---
 Desde la carretera, **Mojácar** parece un montón de cubos blancos apilados en lo alto de un cerro, con el mar detrás. Es uno de los pueblos más bonitos de Almería: calles empinadas llenas de buganvillas, miradores sobre la costa y una historia que mezcla moros, cristianos, artistas y hasta una leyenda que dice que **Walt Disney nació aquí**.
 
@@ -83,6 +84,8 @@ Te cuento qué ver, de dónde viene el famoso **indalo** y cómo organizar la vi
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/playa-de-los-muertos.html">Playa de los Muertos</a>, <a href="/blog/cuevas-de-sorbas.html">Cuevas de Sorbas</a>, <a href="/blog/alcazaba-de-almeria.html">Alcazaba de Almería</a> y <a href="/blog/oasys-minihollywood.html">Oasys MiniHollywood: calendario y precios</a>.</p>
 
 <!--actividades-->
+
+<p>🏰 Si te gustan los castillos, apunta <a href="/blog/castillo-de-velez-blanco.html">el de Vélez-Blanco</a>: es gratis y su patio de mármol está en Nueva York.</p>
 
 <!--faq-->
 

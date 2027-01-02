@@ -47,6 +47,7 @@ faq:
     a: "La gamba roja, el arròs a banda, el pulpo seco y las cocas. Dénia es Ciudad Creativa de la Gastronomía de la UNESCO desde 2015."
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
+updated: 2027-01-02
 ---
 Un castillo en medio de la ciudad, con el mar a un lado y una montaña de 753 metros al otro. Un barrio de pescadores pintado de colores, con un **Playmobil de bronce a tamaño real** en la calle. Y una cueva que no hizo el mar, sino gente con picos.
 
@@ -123,6 +124,8 @@ Un castillo en medio de la ciudad, con el mar a un lado y una montaña de 753 me
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Empieza con el <a href="https://www.civitatis.com/es/denia/free-tour-denia/?aid=110968" target="_blank" rel="noopener sponsored" style="color:inherit">free tour</a></b>: sale de la plaza de Sant Antoni y dura dos horas.</li><li><b>Ve en mayo, junio o septiembre</b>: agua buena y sitio para aparcar.</li><li><b>Escarpines en la mochila</b>: en Les Rotes todo es roca.</li><li><b>Si quieres la Cova Tallada en verano</b>, reserva en cuanto se abra el plazo.</li></ul></div>
 
 Para seguir por la costa: la [Cala Granadella](/blog/cala-granadella.html), [Jávea](/blog/javea-que-ver.html), [Altea](/blog/altea-que-ver-costa-blanca.html), [Benidorm](/blog/benidorm-que-ver.html), [Gandia](/blog/gandia-que-ver.html), [Guadalest](/blog/guadalest-que-ver.html), los [rascacielos de Benidorm](/blog/benidorm-rascacielos.html) y [Alicante](/blog/alicante-que-ver.html).
+
+<p>🪨 ¿Te gusta caminar con vistas? Sube al <a href="/blog/calpe-que-ver.html">Peñón de Ifach, en Calpe</a>.</p>
 
 <!--faq-->
 

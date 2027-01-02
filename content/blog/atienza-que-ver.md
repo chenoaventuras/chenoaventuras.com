@@ -33,6 +33,7 @@ actividades:
   - t: "Visita guiada por Brihuega"
     u: "https://www.civitatis.com/es/brihuega/visita-guiada-brihuega/"
 actividadesTitulo: 'Actividades cerca de Atienza'
+updated: 2027-01-02
 ---
 Un **castillo en ruinas** con vistas a toda la comarca, una plaza porticada, una veintena de iglesias románicas y una fiesta con **caballos** que lleva más de 800 años. **Atienza**, en la Sierra Norte de Guadalajara, es una joya medieval a unos 45 minutos de Sigüenza, y se ve bien en **un día**.
 
@@ -79,6 +80,10 @@ Te cuento qué ver, la historia de La Caballada y cómo organizarlo 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Atienza en un día</h2><ul><li><b>Mañana</b>: Plaza del Trigo, arco de Arrebatacapas e iglesias.</li><li><b>Mediodía</b>: Comida en el pueblo con platos de la sierra.</li><li><b>Tarde</b>: Castillo y vistas.</li><li><b>Pentecostés</b>: si coincide, vive La Caballada y reserva con tiempo.</li><li><b>Si tienes más días</b>: Sigüenza y los pueblos negros.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/guadalajara-que-ver.html">qué ver en Guadalajara capital</a>.</p>
+
+<p>🥾 Para estirar las piernas: <a href="/blog/barranco-del-rio-dulce.html">el Barranco del Río Dulce</a>, una ruta circular de 4 km.</p>
+
+<p>⚔️ Otro pueblo medieval de la provincia se llena de torneos en julio: <a href="/blog/festival-medieval-de-hita-2027.html">Festival Medieval de Hita</a>.</p>
 
 <!--faq-->
 

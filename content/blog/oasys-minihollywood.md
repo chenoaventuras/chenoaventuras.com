@@ -37,6 +37,7 @@ faq:
     a: "El poblado nació para los western de Sergio Leone, como La muerte tenía un precio."
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
+updated: 2027-01-02
 ---
 Un sheriff, tres forajidos y un tiroteo en mitad de la plaza. A media hora de Almería hay un **poblado del Oeste de verdad**, construido para el cine en los años 60, y hoy es un parque con espectáculos, un zoo con más de 800 animales y una zona de agua en verano.
 
@@ -78,6 +79,8 @@ Antes de ir hay algo que tienes que saber: **no abre todo el año** 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Llega a las 10:00</b>: sube primero al zoo, con fresco, y baja al show de las 12:00.</li><li><b>Gorra y agua</b>: es el desierto. En julio se pasa mucho calor.</li><li><b>Zapatillas</b>: hay cuestas y tierra.</li><li><b>Quédate por la zona</b>: al anochecer, el cielo de Tabernas es de los más limpios de Andalucía.</li></ul></div>
 
 Para completar el viaje: [el desierto de Tabernas](/blog/desierto-de-tabernas.html), [Mojácar](/blog/mojacar-que-ver.html) y [Cabo de Gata](/blog/cabo-de-gata-que-ver.html).
+
+<p>🏖️ Si duermes en la costa, aquí tienes <a href="/blog/roquetas-de-mar-que-ver.html">qué ver en Roquetas de Mar</a>.</p>
 
 <!--faq-->
 

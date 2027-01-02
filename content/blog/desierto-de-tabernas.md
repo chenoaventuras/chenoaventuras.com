@@ -56,7 +56,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
-updated: 2026-12-15
+updated: 2027-01-02
 ---
 Cárcavas peladas, ramblas secas, un sol que no perdona… y de repente, un poblado del Far West con su saloon y su banco. No estás en Arizona: estás en el **Desierto de Tabernas**, a media hora de Almería capital, el sitio donde se rodaron los grandes *spaghetti western* de Sergio Leone.
 
@@ -107,6 +107,8 @@ Te cuento qué tiene de especial, qué ver y cómo exprimir una escapada al «sa
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Agua, gorra y crema</b>: no hay sombra y apenas hay servicios fuera de los pueblos.</li><li><b>Ve con guía si te adentras</b>: las ramblas se parecen mucho entre sí y es fácil desorientarse.</li><li><b>Cuidado con las tormentas</b>: las ramblas pueden llevar agua de golpe si llueve fuerte en la sierra.</li><li><b>Combínalo con la costa</b>: a una hora tienes las calas del Cabo de Gata.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/cuevas-de-sorbas.html">Cuevas de Sorbas</a> y <a href="/blog/alcazaba-de-almeria.html">Alcazaba de Almería</a>.</p>
+
+<p>🏖️ ¿Del desierto a la playa el mismo día? Mira <a href="/blog/roquetas-de-mar-que-ver.html">qué ver en Roquetas de Mar</a>.</p>
 
 <!--faq-->
 

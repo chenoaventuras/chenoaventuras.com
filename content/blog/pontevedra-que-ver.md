@@ -44,6 +44,7 @@ faq:
     a: "Combarro y sus hórreos, el monasterio de Poio, Sanxenxo, O Grove, la isla de Ons y las Islas Cíes."
 guia: /assets/guias/guia-pontevedra-chenoaventuras.pdf
 guiaTitulo: 'Guía Pontevedra en PDF'
+updated: 2027-01-02
 ---
 Imagina una ciudad donde los niños van solos al colegio, donde puedes cruzar el centro sin oír un motor y donde las plazas de piedra son de la gente. **Pontevedra** quitó los coches de su centro hace más de 25 años, y el resultado es uno de los cascos históricos más agradables de España: granito, soportales, cruceiros, terrazas y una iglesia con forma de concha de peregrino.
 
@@ -104,6 +105,8 @@ Te cuento qué ver, el porqué de su fama de ciudad sin coches, la historia del 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Aparca fuera y olvídate del coche</b>: la ciudad está hecha para caminar.</li><li><b>Tapea en la Verdura</b>: al caer la tarde se llena de ambiente.</li><li><b>Entra al museo</b>: es gratis y muy completo.</li><li><b>Lleva paraguas</b>: en las Rías Baixas llueve con frecuencia.</li><li><b>Ve en septiembre</b>: Feira Franca, buen tiempo y menos gente.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/isla-de-san-simon.html">isla de San Simón</a> y <a href="/blog/isla-de-ons.html">isla de Ons</a>.</p>
+
+<p>🏖️ La playa de los pontevedreses está a media hora: <a href="/blog/sanxenxo-que-ver.html">qué ver en Sanxenxo</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

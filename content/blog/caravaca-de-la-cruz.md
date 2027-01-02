@@ -52,6 +52,7 @@ comer:
     t: "Bar de tapas"
     d: "Av. Miguel Espinosa, 14"
 comerFecha: "diciembre de 2026"
+updated: 2027-01-02
 ---
 Un castillo en lo alto de un cerro con una basílica barroca dentro, un casco antiguo de calles empinadas y una de las fiestas más espectaculares de España, con **caballos enjaezados con mantos bordados** subiendo a toda velocidad la cuesta del castillo. **Caravaca de la Cruz** es una de las cinco **ciudades santas** del cristianismo y el gran tesoro del noroeste de Murcia.
 
@@ -106,6 +107,8 @@ Te cuento qué ver y cuándo ir 👇
 <p>🛡️ A un paso tienes <a href="/blog/cehegin-que-ver.html">Cehegín</a>, con su casco de los cien escudos y participante en el concurso de Ferrero Rocher 2026.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/lorca-que-ver.html">qué ver en Lorca y su castillo</a>.</p>
+
+<p>🏰 A menos de una hora y media, <a href="/blog/castillo-de-velez-blanco.html">el castillo de Vélez-Blanco</a>, renacentista y gratis.</p>
 
 <!--faq-->
 

@@ -39,6 +39,7 @@ faq:
     a: "Sí, en el camping, que abre en temporada, y en algunos alojamientos. Hay que reservar."
 guia: /assets/guias/guia-pontevedra-chenoaventuras.pdf
 guiaTitulo: 'Guía Pontevedra en PDF'
+updated: 2027-01-02
 ---
 Las Cíes se llevan la fama. La **isla de Ons** tiene playas igual de blancas, un pueblo con vecinos, pulpo recién hecho y un **agujero por el que, dicen, se oyen las almas del infierno**. Y bastante menos gente.
 
@@ -74,6 +75,8 @@ Cómo ir, el permiso y qué ruta hacer 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Haz la ruta primero</b>: y deja la playa para la tarde.</li><li><b>Agua y comida</b>: lejos del muelle no hay nada.</li><li><b>Basura</b>: te la llevas de vuelta.</li><li><b>Quédate a dormir</b>: el camping abre en temporada y hay que reservar. Cuando se va el último barco, la isla es otra.</li></ul></div>
 
 Si dudas entre las dos, mira también las [islas Cíes](/blog/islas-cies.html). Y de vuelta a tierra, [Combarro](/blog/combarro-que-ver.html).
+
+<p>⛴️ ¿Coges el barco desde allí? Aprovecha el día con <a href="/blog/sanxenxo-que-ver.html">qué ver en Sanxenxo</a>.</p>
 
 <!--faq-->
 

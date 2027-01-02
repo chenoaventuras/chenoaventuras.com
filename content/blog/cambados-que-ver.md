@@ -46,6 +46,7 @@ actividades:
     u: "https://www.civitatis.com/es/santiago-de-compostela/rias-baixas-isla-arosa-combarro/"
   - t: "Visita a la bodega Granbazán"
     u: "https://www.civitatis.com/es/cambados/visita-bodega-granbazan/"
+updated: 2027-01-02
 ---
 Una plaza de granito enorme cerrada por un pazo señorial, viñedos que llegan casi hasta el mar, una iglesia gótica sin techo convertida en cementerio y una torre en ruinas sobre un islote de la ría. **Cambados**, en la **ría de Arousa**, es la capital del vino **Albariño** y uno de los pueblos más bonitos de las Rías Baixas.
 
@@ -96,6 +97,8 @@ Te cuento qué ver, su historia, cuándo es la Fiesta del Albariño y dónde com
 <p>Muy cerca tienes <a href="/blog/combarro-que-ver.html">Combarro</a> y sus hórreos, la ciudad de <a href="/blog/pontevedra-que-ver.html">Pontevedra</a> y las <a href="/blog/islas-cies.html">islas Cíes</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva una visita a bodega</b> con cata.</li><li><b>Atardecer en San Sadurniño</b>.</li><li><b>Marisco en la ría</b>: pregunta por lo de temporada.</li><li><b>Fiesta del Albariño</b> a finales de julio o principios de agosto.</li><li><b>Combínalo con A Toxa y O Grove</b>.</li></ul></div>
+
+<p>🌅 Para el atardecer, baja a la ermita de A Lanzada: te lo cuento en <a href="/blog/sanxenxo-que-ver.html">qué ver en Sanxenxo</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

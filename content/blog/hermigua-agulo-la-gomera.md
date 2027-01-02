@@ -47,6 +47,7 @@ faq:
     a: "Hermigua está a unos 20 km y Agulo a unos 24 km, alrededor de media hora en coche por carreteras de curvas."
 guia: /assets/guias/guia-la-gomera-chenoaventuras.pdf
 guiaTitulo: 'Guía La Gomera en PDF'
+updated: 2027-01-02
 ---
 Un valle verdísimo lleno de plataneras que baja hasta un mar bravo, pilares de piedra que salen del agua, un pueblo de tejados rojos colgado sobre el océano y un mirador de cristal suspendido sobre el vacío con el Teide de frente. El **norte de La Gomera**, con **Hermigua** y **Agulo**, es la cara más verde y salvaje de la isla.
 
@@ -95,6 +96,8 @@ Te cuento qué ver en los dos pueblos, cómo es el Mirador de Abrante y qué rut
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Mirador de Abrante con cielo despejado</b> para ver el Teide.</li><li><b>Respeta el mar del norte</b>: corrientes fuertes.</li><li><b>Pasea Agulo sin prisas</b>.</li><li><b>Haz la ruta a Juego de Bolas</b> si te gusta caminar.</li><li><b>Conduce con calma</b>: muchas curvas.</li></ul></div>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/los-organos-la-gomera.html">Los Órganos</a>.</p>
+
+<p>👄 En los restaurantes de Las Rosas, en Agulo, puedes oír <a href="/blog/silbo-gomero.html">el silbo gomero</a> mientras comes.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

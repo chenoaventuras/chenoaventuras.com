@@ -35,6 +35,7 @@ faq:
     a: "Medio día para las iglesias y el monasterio."
 guia: /assets/guias/guia-palencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Palencia en PDF'
+updated: 2027-01-02
 ---
 Una villa del **Camino de Santiago** con un monasterio plateresco, una iglesia románica del siglo XII y la leyenda de las **Cien Doncellas**. **Carrión de los Condes**, en Palencia, es una parada obligada para peregrinos y viajeros, y se ve bien en **medio día**.
 
@@ -74,6 +75,8 @@ Te cuento qué ver, la leyenda y cómo organizarlo 👇
 <div class="guide__howto"><p><strong>En coche:</strong> Carrión queda en el Camino Francés, a unos 40 km de Palencia capital. Aparca cerca del centro y recorre la villa a pie.</p><p><strong>Consejo:</strong> llama a San Zoilo (979 88 09 02) para confirmar horarios, sobre todo en sábado e invierno.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Carrión de los Condes" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Carrión en medio día</h2><ul><li><b>Mañana</b>: Santa María del Camino, Santiago y casco antiguo.</li><li><b>Mediodía</b>: Comida castellana: cocido, lechazo o platos de la zona.</li><li><b>Tarde</b>: Puente Mayor y Real Monasterio de San Zoilo.</li><li><b>Si eres peregrino</b>: misa del peregrino por la tarde.</li><li><b>Si tienes más tiempo</b>: Frómista y Villalcázar de Sirga.</li></ul></div>
+
+<p>✨ De vuelta a Palencia, para en <a href="/blog/san-pedro-cultural-becerril.html">San Pedro Cultural de Becerril</a>.</p>
 
 <!--faq-->
 

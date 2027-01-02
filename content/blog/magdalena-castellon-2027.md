@@ -3,7 +3,7 @@ title: 'Fiestas de la Magdalena 2027 en Castellón: fechas, romería y gaiatas'
 seoTitle: 'Magdalena 2027: del 27 de febrero al 7 de marzo en Castellón'
 seoDescription: 'Magdalena 2027 en Castellón: del 27 de febrero al 7 de marzo. Romería el 28 de febrero, programa día a día, gaiatas y mascletàs.'
 date: 2026-12-19T12:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Castellón de la Plana'
 provincia: 'Castellón'
 lat: 39.9864
@@ -120,6 +120,8 @@ En **2027** van del **27 de febrero al 7 de marzo**. Te cuento las fechas y qué
 <p>📅 Más fiestas de 2027: <a href="/blog/fallas-valencia-2027.html">Fallas de Valencia</a> · <a href="/blog/la-tomatina-bunol-2027.html">La Tomatina</a> y el <a href="/blog/puentes-y-festivos-2027.html">calendario de puentes y festivos</a>.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/castillo-de-peniscola.html">castillo de Peñíscola</a>.</p>
+
+<p>🏛️ ¿Primera vez en la ciudad? Mira <a href="/blog/castellon-que-ver.html">qué ver en Castellón de la Plana</a> entre acto y acto.</p>
 
 <!--faq-->
 

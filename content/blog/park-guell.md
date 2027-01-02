@@ -83,6 +83,8 @@ Te cuento cuánto cuesta en 2027, qué ver dentro y cómo organizarte para no qu
 
 <p>🐉 <strong>Más Gaudí:</strong> la <a href="/blog/casa-batllo.html">Casa Batlló</a>.</p>
 
+<p>🎡 Más arriba está <a href="/blog/tibidabo-barcelona.html">el Tibidabo</a>: ver las vistas no cuesta nada, el parque sí.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

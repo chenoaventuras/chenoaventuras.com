@@ -36,7 +36,7 @@ faq:
     a: "En coche, en unos 15 minutos por la Me-8."
 guia: /assets/guias/guia-menorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Menorca en PDF'
-updated: 2026-10-31
+updated: 2027-01-02
 ---
 Un **pueblo blanco** de callejones laberínticos, arcos bajos y puertas de madera frente al mar. **Binibeca Vell**, en el sur de Menorca, parece un pueblo de pescadores de siempre, aunque en realidad es una urbanización privada y habitada. Se ve bien en **un par de horas**.
 
@@ -80,6 +80,8 @@ Te cuento cuándo ir, cómo aparcar y cómo comportarte 👇
 <div class="guide__howto"><p><strong>En coche:</strong> desde Mahón, unos 15 minutos por la Me-8. Aparca en el parking de la parte alta.</p><p><strong>En autobús:</strong> la línea L93 Mahón–Sant Lluís–Binibeca funciona en temporada (mayo a octubre); consulta horarios.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Binibeca Vell, Menorca" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Binibeca en un par de horas</h2><ul><li><b>Mañana temprano</b>: visita al pueblo con poca gente.</li><li><b>Mediodía</b>: baño en una cala cercana.</li><li><b>Tarde</b>: paseo marítimo y cena en un restaurante.</li><li><b>Atardecer</b>: luz cálida sobre las casas blancas.</li><li><b>Respeto</b>: silencio y sin entrar en propiedades privadas.</li></ul></div>
+
+<p>🌅 A 10 km está <a href="/blog/cova-den-xoroi-menorca.html">Cova d’en Xoroi</a>, el atardecer más famoso de la isla.</p>
 
 <!--faq-->
 

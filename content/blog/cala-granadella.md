@@ -38,7 +38,7 @@ faq:
     a: "Temprano por la mañana y fuera de julio y agosto si puedes: hay menos gente y menos restricciones."
 guia: /assets/guias/guia-alicante-chenoaventuras.pdf
 guiaTitulo: 'Guía Alicante en PDF'
-updated: 2026-12-15
+updated: 2027-01-02
 ---
 Una cala de **cantos rodados y agua turquesa** encajada entre acantilados blancos, a pocos minutos de Xàbia (Jávea). La **Cala Granadella** es considerada una de las más bonitas de la Costa Blanca y uno de los mejores sitios de la zona para hacer **snorkel**.
 
@@ -79,6 +79,8 @@ Te cuento cómo llegar (ojo con las restricciones de verano) y cómo aprovecharl
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llega pronto</b>: el aparcamiento se llena a primera hora en verano y, cuando no hay plazas, la barrera no deja pasar.</li><li><b>Lleva calzado de agua</b>: los cantos rodados pinchan.</li><li><b>Sin sombra</b>: no hay mucha: lleva sombrilla, agua y protector.</li><li><b>Alternativas cercanas</b>: si está llena, prueba <strong>Cala Portitxol</strong> o <strong>Cala Blanca</strong>, también en Xàbia. Las tienes en <a href="/blog/javea-que-ver.html" style="color:inherit">qué ver en Jávea</a>.</li><li><b>Cuida el entorno</b>: no dejes basura ni toques los fondos marinos.</li></ul></div>
 
 <p>Al otro lado del cabo está <a href="/blog/denia-que-ver.html">Dénia</a>, con su castillo, las calas de Les Rotes y la Cova Tallada. No te pierdas tampoco <a href="/blog/guadalest-que-ver.html">qué ver en Guadalest</a>, <a href="/blog/playa-de-daimus.html">Playa de Daimús</a> y <a href="/blog/benidorm-rascacielos.html">Benidorm</a>.</p>
+
+<p>🪨 Muy cerca puedes subir al <a href="/blog/calpe-que-ver.html">Peñón de Ifach, en Calpe</a>. Se reserva gratis.</p>
 
 <!--faq-->
 

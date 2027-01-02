@@ -49,6 +49,7 @@ faq:
     a: "Villalcázar de Sirga, Carrión de los Condes, la villa romana La Olmeda, Palencia capital y Medina de Rioseco, donde termina un ramal del canal."
 guia: /assets/guias/guia-palencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Palencia en PDF'
+updated: 2027-01-02
 ---
 En mitad de los campos de cereal de Tierra de Campos, donde el horizonte es una línea recta, hay un pueblo con una de las iglesias románicas más bonitas de Europa y, al lado, un canal de agua por el que en el siglo XIX navegaban barcazas cargadas de trigo tiradas por mulas. **Frómista** y el **Canal de Castilla** son dos de las sorpresas más bonitas de Palencia.
 
@@ -109,6 +110,8 @@ Te cuento qué ver en San Martín, la historia del canal, cómo navegarlo en bar
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Reserva el barco</b>: las plazas son pocas.</li><li><b>Mira los canecillos con calma</b>: hay figuras muy divertidas.</li><li><b>Lleva bici</b> o alquílala: el canal se disfruta pedaleando.</li><li><b>Atardecer en el canal</b>: el cielo de Tierra de Campos es enorme.</li><li><b>Combina con La Olmeda</b>: está a media hora.</li></ul></div>
 
 <p>📍 <strong>Cerca:</strong> a unos 30 km está Palencia. Te cuento todo lo que ver en mi <a href="/blog/palencia-que-ver.html">guía de Palencia</a>.</p>
+
+<p>✨ Cerca queda <a href="/blog/san-pedro-cultural-becerril.html">San Pedro Cultural</a>, donde el sol cruza una línea del suelo a mediodía.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

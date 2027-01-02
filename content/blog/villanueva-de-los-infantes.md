@@ -36,6 +36,7 @@ faq:
     a: "En coche: a 1 hora y cuarto de Ciudad Real y a unas 2 horas y tres cuartos de Madrid."
 guia: /assets/guias/guia-ciudad-real-chenoaventuras.pdf
 guiaTitulo: 'Guía Ciudad Real en PDF'
+updated: 2027-01-02
 ---
 **Villanueva de los Infantes** es uno de esos pueblos que sorprenden. En mitad del **Campo de Montiel**, en Ciudad Real, tiene una **plaza mayor** con balcones de madera, iglesias y palacios de piedra rojiza, y casonas con escudo en cada esquina. Aquí murió **Quevedo**, y hay quien defiende que este es el **«lugar de La Mancha»** con el que empieza el Quijote. Forma parte de **los pueblos más bonitos de España**.
 
@@ -79,6 +80,8 @@ Te cuento qué ver 👇
 <!--actividades-->
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-real-que-ver.html">qué ver en Ciudad Real</a>.</p>
+
+<p>⚓ También en Ciudad Real, el <a href="/blog/palacio-viso-del-marques.html">palacio del Viso del Marqués</a>, lleno de frescos y con visita guiada.</p>
 
 <!--faq-->
 

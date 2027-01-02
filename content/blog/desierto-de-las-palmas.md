@@ -36,6 +36,7 @@ faq:
     a: "Por la carretera CV-147, que sube desde Benicàssim. Está a unos 20 minutos de Benicàssim y a media hora de Castellón. El centro de información La Bartola está en el kilómetro 8."
 guia: /assets/guias/guia-castellon-chenoaventuras.pdf
 guiaTitulo: 'Guía Castellón en PDF'
+updated: 2027-01-02
 ---
 Con ese nombre, cualquiera esperaría arena y dunas. Pero el **Desierto de las Palmas** es lo contrario: un **parque natural de montañas rojas**, pinares y barrancos a un paso de las playas de **Benicàssim**. Los frailes carmelitas eligieron este sitio para retirarse del mundo, y dejaron un monasterio, ermitas escondidas y uno de los mejores miradores del Mediterráneo: el **Bartolo**.
 
@@ -75,6 +76,8 @@ Te cuento qué ver y qué rutas hacer 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Sube al Bartolo andando</b>: unas 2 horas de ida, con las mejores vistas del parque.</li><li><b>Calzado de montaña</b>: hay tramos pedregosos.</li><li><b>Combínalo con la playa</b> de Benicàssim el mismo día.</li><li><b>Mira los avisos de incendio</b> en verano antes de ir.</li></ul></div>
 
 <!--actividades-->
+
+<p>🏛️ Está a las puertas de la capital. Aquí tienes <a href="/blog/castellon-que-ver.html">qué ver en Castellón de la Plana</a>.</p>
 
 <!--faq-->
 

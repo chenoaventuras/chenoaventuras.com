@@ -3,7 +3,7 @@ title: 'Qué ver en Cehegín: el casco histórico de los cien escudos y Begastri
 seoTitle: 'Qué ver en Cehegín: casco antiguo, Begastri y Ferrero 2026'
 seoDescription: 'Qué ver en Cehegín (Murcia): casco antiguo con más de cien escudos, la Magdalena, el Museo Arqueológico, Begastri y las Maravillas.'
 date: 2026-11-23T17:00:00.000Z
-updated: 2026-12-08
+updated: 2027-01-02
 lugar: 'Cehegín'
 lat: 38.0925
 lng: -1.7986
@@ -79,6 +79,8 @@ Te cuento qué ver, sus fiestas y cómo llegar 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Calzado cómodo</b>: el casco es de cuestas.</li><li><b>Busca los escudos</b> en las fachadas: hay más de cien.</li><li><b>En septiembre</b> (del 8 al 14) son las fiestas de la Virgen de las Maravillas, cuyo santuario está en el pueblo.</li><li><b>Ve en fin de semana</b> para visitar Begastri.</li><li><b>Combínalo con</b> <a href="/blog/caravaca-de-la-cruz.html">Caravaca de la Cruz</a> o el <a href="/blog/rafting-canon-de-almadenes.html">Cañón de Almadenes</a>.</li></ul></div>
 
 <p>⛪ Más cerca de la costa, no te saltes la capital: <a href="/blog/murcia-que-ver.html">qué ver en Murcia</a>.</p>
+
+<p>🐎 ¿Vienes en el puente de mayo? Al lado corren <a href="/blog/caballos-del-vino-2027.html">los Caballos del Vino de Caravaca</a>.</p>
 
 <!--faq-->
 
