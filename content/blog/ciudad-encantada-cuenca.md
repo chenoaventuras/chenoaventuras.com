@@ -1,7 +1,7 @@
 ---
 title: 'Ciudad Encantada de Cuenca: precio, horario y qué ver'
 seoTitle: 'Ciudad Encantada de Cuenca: horario, precio y cuánto se tarda'
-seoDescription: 'Ciudad Encantada de Cuenca: precio de la entrada (5 €), horario, cuánto se tarda en verla (1,5 h), sus formaciones más famosas y cómo llegar desde Cuenca.'
+seoDescription: 'Ciudad Encantada de Cuenca: entrada 7 € (6 € la reducida), horario de 2027 mes a mes, cuánto se tarda en verla (1,5 h) y cómo llegar desde Cuenca.'
 date: 2026-10-08T12:00:00.000Z
 destino: cuenca
 lugar: 'Ciudad Encantada'
@@ -19,13 +19,13 @@ wide: true
 faqTitulo: "Dudas sobre la Ciudad Encantada"
 faq:
   - q: "¿Cuánto cuesta la entrada a la Ciudad Encantada?"
-    a: "La entrada general cuesta 5 €. Los niños de 8 a 12 años, jubilados y familias numerosas pagan 4 €, y los menores de 7 años entran gratis."
+    a: "La entrada general cuesta 7 €. Los niños de 8 a 12 años, jubilados, personas con discapacidad y familias numerosas pagan 6 €, y los niños pequeños entran gratis. Son las tarifas publicadas a 2 de enero de 2027."
   - q: "¿Se pueden comprar las entradas online?"
-    a: "No. Las entradas se compran directamente en la taquilla; no hay venta online ni reserva."
+    a: "No. Las entradas se compran directamente en la taquilla; no hay venta online ni reserva. Lleva efectivo: no garantizan el pago con tarjeta por la mala cobertura."
   - q: "¿Cuánto se tarda en ver la Ciudad Encantada?"
     a: "El recorrido circular mide 3 km y se hace en aproximadamente una hora y media."
   - q: "¿Qué horario tiene la Ciudad Encantada?"
-    a: "Abre todos los días a las 10:00. La taquilla cierra entre las 16:30 en invierno y las 19:30 en verano, y el parque cierra hora y media después."
+    a: "Abre todos los días a las 10:00. La taquilla cierra a las 16:30 hasta el 7 de febrero de 2027, a las 17:00 o 17:30 hasta el 27 de marzo, a las 18:30 en primavera y a las 19:30 en pleno verano. El parque cierra hora y media después."
   - q: "¿Es apta para carritos de bebé o sillas de ruedas?"
     a: "No. El recorrido no está adaptado para carritos, sillas de ruedas ni personas con movilidad reducida."
   - q: "¿A cuánto está la Ciudad Encantada de Cuenca?"
@@ -47,30 +47,33 @@ comer:
     o: 2270
     d: "C. Egido, 23"
 comerFecha: "diciembre de 2026"
-updated: 2026-12-15
+updated: 2027-01-02
 ---
 Imagina un bosque de pinos donde, entre los árboles, aparecen setas gigantes, barcos, osos y caras humanas… pero todo de piedra. Eso es la **Ciudad Encantada de Cuenca**: un laberinto de rocas que el agua, el viento y el hielo llevan millones de años esculpiendo, a media hora de la ciudad.
 
 Es una de las visitas imprescindibles de la **Serranía de Cuenca** y se hace en hora y media, así que encaja en cualquier escapada. Aquí te cuento cuánto cuesta, el horario, qué formaciones no te puedes perder y cómo llegar 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Ciudad Encantada</strong> cuesta 5 € (adultos) y 4 € (niños de 8 a 12 años, jubilados y familia numerosa); menores de 7 años, gratis. La entrada se compra solo en taquilla (sin venta online). Abre todos los días a las 10:00. La ruta circular es de 3 km, unos 90 minutos, y no es apta para carritos ni sillas de ruedas.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> la <strong>Ciudad Encantada</strong> cuesta <strong>7 €</strong> (adultos) y <strong>6 €</strong> (niños de 8 a 12 años, jubilados y familia numerosa); los más pequeños, gratis. La entrada se compra solo en taquilla, sin venta online, y conviene llevar <strong>efectivo</strong>. Abre todos los días a las 10:00. La ruta circular es de 3 km, unos 90 minutos, y no es apta para carritos ni sillas de ruedas.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Formaciones de roca</span></div><div><b>🥾</b><span>Ruta de 3 km</span></div><div><b>🐘</b><span>Tormo Alto</span></div><div><b>🛝</b><span>El Tobogán</span></div><div><b>🌲</b><span>Pinares</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Ciudad Encantada: precio y horario</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>🎟️ Precio de la entrada</h3><p>Se compra <strong>solo en taquilla</strong>: no hay venta online ni reserva.</p>
-<ul class="guide__prices"><li><span>Adultos</span><b>5 €</b></li><li><span>Niños de 8 a 12 años</span><b>4 €</b></li><li><span>Jubilados y familia numerosa</span><b>4 €</b></li><li><span>Menores de 7 años</span><b>Gratis</b></li></ul>
+<div class="guide__tip"><h3>🎟️ Precio de la entrada</h3><p>Se compra <strong>solo en taquilla</strong>: no hay venta online ni reserva. Lleva efectivo: no garantizan el pago con tarjeta por la cobertura.</p>
+<ul class="guide__prices"><li><span>Adultos</span><b>7 €</b></li><li><span>Niños de 8 a 12 años</span><b>6 €</b></li><li><span>Jubilados, discapacidad y familia numerosa</span><b>6 €</b></li><li><span>Menores de 7 años</span><b>Gratis</b></li></ul>
 </div>
 <div class="guide__tip"><h3>🕒 Horario</h3><p>Abre <strong>todos los días del año a las 10:00</strong>, sin cerrar a mediodía. La taquilla cierra según la época y el parque, hora y media después.</p>
-<ul class="guide__prices"><li><span>Otoño (hasta el 8 nov)</span><b>Taquilla 17:00</b></li><li><span>Invierno (10 nov – 8 feb)</span><b>Taquilla 16:30</b></li><li><span>Primavera</span><b>17:00 – 18:30</b></li><li><span>Verano</span><b>Hasta 19:30</b></li></ul>
 </div>
 <div class="guide__tip"><h3>🥾 La ruta</h3><p>Recorrido circular señalizado de <strong>3 km</strong>, unos <strong>90 minutos</strong> sin prisa. Parking gratis. No es apta para carritos ni sillas de ruedas.</p>
 </div>
 </div>
 
 <!--guia-->
+
+<div class="guide__head"><span class="eyebrow">Horario</span><h2>Horario de la Ciudad Encantada en 2027</h2><p>Abre a las 10:00 salvo cuatro días de Navidad. Lo que cambia es la hora de cierre.</p></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Fechas de 2027</th><th>Cierra la taquilla</th><th>Cierra el parque</th></tr></thead><tbody><tr><td>Hasta el 7 de febrero</td><td><strong>16:30</strong></td><td>18:00</td></tr><tr><td>8 de febrero – 7 de marzo</td><td><strong>17:00</strong></td><td>18:30</td></tr><tr><td>8 – 27 de marzo (Semana Santa)</td><td><strong>17:30</strong></td><td>19:00</td></tr><tr><td>28 de marzo – 13 de junio</td><td><strong>18:30</strong></td><td>20:00</td></tr><tr><td>14 de junio – 15 de agosto</td><td><strong>19:30</strong></td><td>21:00</td></tr><tr><td>16 de agosto – 5 de septiembre</td><td><strong>19:00</strong></td><td>20:30</td></tr><tr><td>6 – 19 de septiembre</td><td><strong>18:30</strong></td><td>20:00</td></tr><tr><td>20 de septiembre – 24 de octubre</td><td><strong>18:00</strong></td><td>19:30</td></tr><tr><td>25 de octubre – 7 de noviembre</td><td><strong>17:00</strong></td><td>18:30</td></tr><tr><td>Desde el 8 de noviembre</td><td><strong>16:30</strong></td><td>18:00</td></tr></tbody></table></div>
+<p>El <strong>24, 25 y 31 de diciembre y el 1 de enero</strong>, la taquilla abre solo de 11:00 a 15:30. Con mal tiempo el horario puede cambiar: el teléfono es el 634 909 952.</p>
 
 <div class="guide__head"><span class="eyebrow">Un poco de historia</span><h2>90 millones de años esculpiendo piedra</h2></div>
 <p>Durante el <strong>Cretácico</strong>, hace unos 90 millones de años, todo esto era el fondo del mar de Tetis. Allí se fueron acumulando capas de carbonato cálcico que, al retirarse el agua, quedaron convertidas en roca caliza. Desde entonces, la lluvia, el viento y el hielo han ido disolviendo y desgastando la roca de forma desigual: las partes más blandas desaparecen antes y quedan esas formas imposibles. Es lo que se llama un <strong>paisaje kárstico</strong>.</p>
@@ -97,7 +100,7 @@ Es una de las visitas imprescindibles de la **Serranía de Cuenca** y se hace en
 
 <p>😈 Del 1 al 4 de febrero de 2027 es <a href="/blog/endiablada-almonacid-del-marquesado-2027.html">La Endiablada</a> de Almonacid del Marquesado (Cuenca): más de cien diablos con cencerros gigantes.</p>
 
-<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Ve a primera hora</b> — a las 10:00 hay poca gente y la luz entre los pinos es preciosa.</li><li><b>Calzado cómodo</b> — el camino es fácil, pero hay tramos de piedra y alguna escalera.</li><li><b>Junta varios sitios</b> — de camino tienes el Ventano del Diablo y a 15 minutos la Laguna de Uña.</li><li><b>Lleva efectivo por si acaso</b> — y agua en verano: dentro del recorrido no hay dónde comprar.</li></ul><p>Mi plan ideal: Ventano del Diablo, Ciudad Encantada por la mañana y comer en Uña junto a la laguna 😋</p></div>
+<div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarla al máximo</h2><ul><li><b>Ve a primera hora</b> — a las 10:00 hay poca gente y la luz entre los pinos es preciosa.</li><li><b>Calzado cómodo</b> — el camino es fácil, pero hay tramos de piedra y alguna escalera.</li><li><b>Junta varios sitios</b> — de camino tienes el Ventano del Diablo y a 15 minutos la Laguna de Uña.</li><li><b>Lleva efectivo</b> — en la taquilla no garantizan la tarjeta. Y agua en verano: dentro del recorrido no hay dónde comprar.</li></ul><p>Mi plan ideal: Ventano del Diablo, Ciudad Encantada por la mañana y comer en Uña junto a la laguna 😋</p></div>
 
 <p>Si estás por la zona, no te pierdas también: <a href="/blog/laguna-de-una-cuenca.html">Uña</a>, <a href="/blog/mirador-ventano-del-diablo.html">Ventano del Diablo</a> y <a href="/blog/nacimiento-rio-cuervo.html">Vega del Codorno</a>.</p>
 
@@ -105,4 +108,4 @@ Es una de las visitas imprescindibles de la **Serranía de Cuenca** y se hace en
 
 <div class="guide__cta"><h2>¿Te vas a Cuenca?</h2><p>En mi guía tienes todo lo que ver y hacer en la ciudad y la Serranía, con precios y una ruta de 3 días.</p><a class="btn guide__btn" href="/blog/guia-cuenca.html">Ver la guía de Cuenca</a><a class="btn btn--ghost guide__dl guide__dl--cta" href="#guia-gratis">📱 Recibir la guía PDF</a><p class="guide__follow">Y si te gustan estos planes, sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>.</p></div>
 
-<p class="guide__note">Datos consultados en octubre de 2026 en fuentes oficiales; pueden cambiar, así que confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ciudad-encantada-cuenca-sep-2019-c-las-naves.jpg" target="_blank" rel="noopener">MottaW</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad-encantada-cuenca-sep-2019-h-mar-de-piedra.jpg" target="_blank" rel="noopener">MottaW</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad-encantada-cuenca-sep-2019-k-los-osos-y-panel.jpg" target="_blank" rel="noopener">MottaW</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad-encantada-cuenca-sep-2019-i-lucha-elefante-cocodrilo-detalle.jpg" target="_blank" rel="noopener">MottaW</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad_Encantada_cara_de_hombre.JPG" target="_blank" rel="noopener">Cruccone</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad_Encantada_Amantes_de_Teruel.JPG" target="_blank" rel="noopener">Cruccone</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad-encantada-cuenca-sep-2019-j-convento.jpg" target="_blank" rel="noopener">MottaW</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Precios y horarios consultados el 2 de enero de 2027 en la <a href="https://www.ciudadencantada.es/es/tarifas" target="_blank" rel="noopener">web oficial</a>; pueden cambiar, así que confírmalos antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ciudad-encantada-cuenca-sep-2019-c-las-naves.jpg" target="_blank" rel="noopener">MottaW</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad-encantada-cuenca-sep-2019-h-mar-de-piedra.jpg" target="_blank" rel="noopener">MottaW</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad-encantada-cuenca-sep-2019-k-los-osos-y-panel.jpg" target="_blank" rel="noopener">MottaW</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad-encantada-cuenca-sep-2019-i-lucha-elefante-cocodrilo-detalle.jpg" target="_blank" rel="noopener">MottaW</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad_Encantada_cara_de_hombre.JPG" target="_blank" rel="noopener">Cruccone</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad_Encantada_Amantes_de_Teruel.JPG" target="_blank" rel="noopener">Cruccone</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Ciudad-encantada-cuenca-sep-2019-j-convento.jpg" target="_blank" rel="noopener">MottaW</a> (CC BY-SA 4.0).</p>
