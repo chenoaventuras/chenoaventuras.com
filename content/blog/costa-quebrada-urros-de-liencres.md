@@ -3,7 +3,7 @@ title: 'Urros de Liencres: cómo llegar, mirador y ruta por la Costa Quebrada'
 seoTitle: 'Urros de Liencres: cómo llegar, mirador y ruta a pie'
 seoDescription: 'Urros de Liencres (Cantabria): dónde están, cómo llegar, dónde aparcar, el mejor mirador y la ruta fácil hasta la playa de la Arnía. Gratis.'
 date: 2026-10-17T10:00:00.000Z
-updated: 2027-01-01
+updated: 2027-01-02
 lugar: 'la Costa Quebrada'
 provincia: Cantabria
 lat: 43.463
@@ -66,6 +66,9 @@ Se ven **gratis** y sin caminar mucho. Aquí tienes dónde aparcar, desde dónde
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Urros de Liencres</span></div><div><b>🏖️</b><span>Playa de la Arnía</span></div><div><b>🌍</b><span>Geoparque UNESCO</span></div><div><b>🌊</b><span>Mareas</span></div><div><b>📸</b><span>La foto</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a los Urros de Liencres</h2></div>
+<div class="guide__howto"><p>En <strong>coche</strong> desde Santander son unos 20 minutos: sigue hacia Liencres y Soto de la Marina. Hay aparcamientos junto a la <strong>Arnía</strong>, <strong>Portío</strong> y <strong>Somocuevas</strong>, que se llenan en verano. El de la Arnía está junto al bar El Cazurro; desde ahí se baja andando a la playa.</p><p>Otra forma de verla es en <strong>barco</strong>: hay excursiones de unas 2 horas desde Puerto Chico, en Santander, que pasan frente a los Urros y la Arnía.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa%20de%20la%20Arn%C3%ADa%2C%20Liencres" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de los Urros de Liencres</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Entre la bahía de Santander y Puerto Calderón, sobre todo en <strong>Liencres (Piélagos)</strong>, a unos 15 km de Santander.</p></div>
@@ -97,9 +100,6 @@ Se ven **gratis** y sin caminar mucho. Aquí tienes dónde aparcar, desde dónde
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/costa-quebrada-urros-de-liencres/panorama.webp" alt="Panorámica de la playa de la Arnía" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Portío y Somocuevas</h3><p>Calas más pequeñas y escondidas entre la Arnía y Liencres, muy tranquilas fuera de agosto.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/costa-quebrada-urros-de-liencres/islotes.webp" alt="Islotes de los Urros frente a Liencres" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>Las Dunas de Liencres</h3><p>En la desembocadura del Pas: playas de Valdearenas y Canallave, dunas móviles y un pinar. Parque natural desde 1986.</p></div></li>
 </ol>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a los Urros de Liencres</h2></div>
-<div class="guide__howto"><p>En <strong>coche</strong> desde Santander son unos 20 minutos: sigue hacia Liencres y Soto de la Marina. Hay aparcamientos junto a la <strong>Arnía</strong>, <strong>Portío</strong> y <strong>Somocuevas</strong>, que se llenan en verano. El de la Arnía está junto al bar El Cazurro; desde ahí se baja andando a la playa.</p><p>Otra forma de verla es en <strong>barco</strong>: hay excursiones de unas 2 horas desde Puerto Chico, en Santander, que pasan frente a los Urros y la Arnía.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa%20de%20la%20Arn%C3%ADa%2C%20Liencres" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Deja el coche en una playa</b>: y camina por la senda hasta las demás: es la mejor forma de verla.</li><li><b>Ve con marea baja</b>: se abren las calas y se ven las capas de roca.</li><li><b>Atardecer en la Arnía</b>: el sol cae detrás de las rocas y la luz es increíble.</li><li><b>No te bañes sin socorrista</b>: las corrientes de esta costa son peligrosas.</li></ul></div>
 

@@ -3,7 +3,7 @@ title: 'San Millán de la Cogolla: los monasterios de Yuso y Suso, la cuna del c
 seoTitle: 'San Millán de la Cogolla: horarios, precios y obras en Suso'
 seoDescription: 'Suso está cerrado por obras hasta el verano de 2027. Horarios y precios de Yuso, visitas especiales a Suso los fines de semana y cómo llegar a San Millán.'
 date: 2026-10-12T13:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'San Millán de la Cogolla'
 provincia: La Rioja
 lat: 42.3270
@@ -58,6 +58,9 @@ Te cuento qué ver en Suso y Yuso, la historia de las Glosas, la leyenda de los 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛪</b><span>Monasterio de Suso</span></div><div><b>⛪</b><span>Monasterio de Yuso</span></div><div><b>🌍</b><span>Patrimonio de la Humanidad</span></div><div><b>📖</b><span>Cuna del castellano</span></div><div><b>🏘️</b><span>Pueblo</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a San Millán de la Cogolla</h2></div>
+<div class="guide__howto"><p><strong>En coche:</strong> desde Logroño, unos 45 minutos por la A-12 o la N-120 hasta Nájera y después hacia el sur. Desde Haro o Santo Domingo de la Calzada, alrededor de media hora.</p><p><strong>Aparcar:</strong> hay aparcamiento junto al monasterio de Yuso. </p><p><strong>En autobús:</strong> la línea VLR-108 (Logroño–Estollo) tarda unos 55 minutos. Según la web del monasterio, sale de Logroño de lunes a viernes a las 13:00 y 18:40, los sábados a las 8:00 y los domingos a las 8:30; para volver, de lunes a viernes a las 8:50, 15:05 y 19:45, los sábados a las 9:05 y 20:10, y los domingos a las 19:15. Da tiempo a ir y volver en el día, pero no vayas en lunes: Yuso cierra.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Monasterio%20de%20Yuso%2C%20San%20Mill%C3%A1n%20de%20la%20Cogolla" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de San Millán</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En el valle del Cárdenas, en <strong>La Rioja</strong>, a unos 45 km de Logroño.</p></div>
@@ -93,9 +96,6 @@ Te cuento qué ver en Suso y Yuso, la historia de las Glosas, la leyenda de los 
 <!--cerca-->
 <div class="guide__head"><span class="eyebrow">Qué ver cerca</span><h2>Para completar la escapada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/ezcaray-que-ver.html">Ezcaray</a>:</strong> plazas, mantas y esquí (a unos 30 minutos en coche).</li><li><strong><a href="/blog/santo-domingo-de-la-calzada-que-ver.html">Santo Domingo de la Calzada</a>:</strong> catedral con gallinero (a unos 30 minutos en coche).</li><li><strong><a href="/blog/haro-que-ver.html">Haro</a>:</strong> capital del vino de Rioja (a menos de una hora en coche).</li><li><strong><a href="/blog/cuzcurrita-rio-tiron-que-ver.html">Cuzcurrita de Río Tirón</a>:</strong> castillo-bodega (a menos de una hora en coche).</li></ul>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a San Millán de la Cogolla</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> desde Logroño, unos 45 minutos por la A-12 o la N-120 hasta Nájera y después hacia el sur. Desde Haro o Santo Domingo de la Calzada, alrededor de media hora.</p><p><strong>Aparcar:</strong> hay aparcamiento junto al monasterio de Yuso. </p><p><strong>En autobús:</strong> la línea VLR-108 (Logroño–Estollo) tarda unos 55 minutos. Según la web del monasterio, sale de Logroño de lunes a viernes a las 13:00 y 18:40, los sábados a las 8:00 y los domingos a las 8:30; para volver, de lunes a viernes a las 8:50, 15:05 y 19:45, los sábados a las 9:05 y 20:10, y los domingos a las 19:15. Da tiempo a ir y volver en el día, pero no vayas en lunes: Yuso cierra.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Monasterio%20de%20Yuso%2C%20San%20Mill%C3%A1n%20de%20la%20Cogolla" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>En La Rioja tienes también <a href="/blog/logrono-que-ver.html">Logroño</a> y sus tapas en la calle Laurel, las bodegas de <a href="/blog/haro-que-ver.html">Haro</a> y el pueblo de <a href="/blog/cuzcurrita-rio-tiron-que-ver.html">Cuzcurrita de Río Tirón</a>.</p>
 
