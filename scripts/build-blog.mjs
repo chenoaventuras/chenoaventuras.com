@@ -590,6 +590,15 @@ function actMid(p, items) {
   const a = items[1] || items[0];
   return `<a class="actmid" href="${esc(a.href)}" target="_blank" rel="sponsored noopener"><span class="actmid__k">🎟️ ¿Te apetece ir con guía?</span><span class="actmid__t">${esc(a.t)}</span><span class="actmid__row"><span class="actbox__plat actbox__plat--${a.plat === "Civitatis" ? "civ" : "gyg"}">${esc(a.plat)}</span><span class="actmid__btn">Ver disponibilidad &rarr;</span></span></a>\n`;
 }
+// Final de la lista (<ol> o <ul>) que contiene la posición i de su etiqueta de apertura
+function finDeLista(html, i) {
+  const tag = html.slice(html.lastIndexOf("<", i) + 1, i).split(/\s/)[0];
+  if (tag !== "ol" && tag !== "ul") return -1;
+  const re = new RegExp(`<(/?)${tag}\\b[^>]*>`, "g");
+  re.lastIndex = html.lastIndexOf("<", i);
+  for (let n = 0, m; (m = re.exec(html)); ) if ((n += m[1] ? -1 : 1) === 0) return re.lastIndex;
+  return -1;
+}
 function spreadActivities(html, p) {
   if (!p.actividades.length || p.actividadesSoloFinal) return html;
   const items = p.actividades.map((a) => ({ ...a, ...affLink(a.u) }));
@@ -602,9 +611,8 @@ function spreadActivities(html, p) {
   }
   // tarjeta en medio
   const g = html.indexOf('class="guide__grid');
-  let pos = g > -1 ? html.indexOf("</ol>", g) : -1;
-  if (pos > -1) pos += 5;
-  else {
+  let pos = g > -1 ? finDeLista(html, g) : -1;
+  if (pos === -1) {
     const heads = [...html.matchAll(/<div class="guide__head"/g)].map((m) => m.index);
     if (heads.length >= 3) pos = heads[Math.floor(heads.length / 2)];
   }

@@ -49,10 +49,13 @@ faq:
     a: "Un reparto gratuito de cartuchos de boquerones fritos en la plaza de la Constitución. En 2027 es el domingo 7 de febrero, a las 13:00."
   - q: "¿Dónde se compran las entradas del concurso de Málaga?"
     a: "Las de semifinales, final y Gala de la Cantera, en la taquilla y la web del Teatro Cervantes y en unientradas.es. Las de preliminares, en MálagaEntradas."
+  - q: "¿Cuándo es el COAC de Málaga 2027?"
+    a: "Las preliminares, del 16 al 22 de enero en el Teatro de la ESAD. Las semifinales, del 24 al 27, y la Gran Final, el viernes 29, en el Teatro Cervantes."
   - q: "¿Hay que pagar por el Carnaval de Málaga?"
     a: "Los actos de la calle son gratis. Solo se paga por el concurso de agrupaciones, que es en teatros."
   - q: "¿Por qué el Carnaval de Málaga empieza antes que el de Cádiz?"
     a: "Málaga coloca su fiesta en la calle una semana antes: acaba el 7 de febrero, justo el domingo grande de muchos otros carnavales. Así puedes ir a los dos."
+updated: 2027-01-02
 ---
 En Málaga el carnaval no entierra una sardina: entierra un **boquerón**. Lo lleva un cortejo desde la calle Larios hasta la playa y allí le prende fuego. Y antes, para que nadie pase pena, se reparten **boquerones fritos gratis** en la plaza.
 
@@ -88,6 +91,20 @@ El programa de 2027 ya tiene días y horas. Aquí lo tienes ordenado 👇
 <div class="guide__tip"><h3>👶 Con niños</h3><p>La <strong>Gala de la Cantera</strong> cuesta 4 € y es por la mañana. La noticia de las entradas dice 11:00 y la agenda, 11:30: ve a la primera hora o confírmalo.</p></div>
 <div class="guide__tip"><h3>🆓 Coplas sin pagar</h3><p>El <strong>jueves 4</strong>, a las 20:00, hay concurso de presentación y pasodoble en la plaza de la Constitución.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Quién canta</span><h2>Orden de actuación del COAC de Málaga 2027</h2></div>
+<p>Las preliminares son en el <strong>Teatro de la ESAD</strong>, del 16 al 22 de enero, siempre a las <strong>20:00</strong>. Toca una noche para ver los grupos por orden:</p>
+<div class="faq" data-sin-enlaces>
+<details data-noche="2027-01-16"><summary>Sábado 16 de enero</summary><ol style="margin:.3rem 0 0;padding-left:1.4rem"><li>Los Malagueitors (infantil)</li><li>No está el horno para bollos… (romancero apto para celíacos) (infantil)</li><li>Tú hazme caso a mí (murga)</li><li>La Espinita (comparsa)</li><li>Este año pinchamos (murga)</li><li>Los Capitanes (comparsa)</li><li>A vuestra pxta caza (murga)</li></ol></details>
+<details data-noche="2027-01-17"><summary>Domingo 17 de enero</summary><ol style="margin:.3rem 0 0;padding-left:1.4rem"><li>¡Felicidades carnavalero! (infantil)</li><li>Tranquilo… con las bullas (murga)</li><li>Los Migajas (comparsa)</li><li>Te espero en casa (murga)</li><li>La Eclíptica (comparsa)</li><li>Si queréis venir, venid (murga)</li><li>Los renglones torcidos de Dios (comparsa)</li></ol></details>
+<details data-noche="2027-01-18"><summary>Lunes 18 de enero</summary><ol style="margin:.3rem 0 0;padding-left:1.4rem"><li>Los Punkitos (infantil)</li><li>Remedio para tus males (juvenil)</li><li>Los Mudos (comparsa)</li><li>Vaya lío (murga)</li><li>La Enmienda (comparsa)</li><li>No tenemos efectivo (murga)</li></ol></details>
+<details data-noche="2027-01-19"><summary>Martes 19 de enero</summary><ol style="margin:.3rem 0 0;padding-left:1.4rem"><li>Venimos enflechaos (infantil)</li><li>Los Janeiros (murga)</li><li>El artesano de los sueños (comparsa)</li><li>A mi bola (murga)</li><li>Los Piezas (comparsa)</li><li>Así canto en Málaga por Carnaval (murga)</li><li>Mentiras (comparsa)</li></ol></details>
+<details data-noche="2027-01-20"><summary>Miércoles 20 de enero</summary><ol style="margin:.3rem 0 0;padding-left:1.4rem"><li>Las Peritas (infantil)</li><li>Los Merdellones (juvenil)</li><li>¡Al final me lío! (murga)</li><li>Los Pepito Grillao (comparsa)</li><li>Los Tiritirán (murga)</li><li>Los mozos de espada (murga)</li><li>Los hijos del pueblo (comparsa)</li></ol></details>
+<details data-noche="2027-01-21"><summary>Jueves 21 de enero</summary><ol style="margin:.3rem 0 0;padding-left:1.4rem"><li>Los Descendientes (infantil)</li><li>Las Romeras de la Manquita (murga)</li><li>El peso de la corona (comparsa)</li><li>El saber no ocupa lugar… ¡Si no, no cabríamos! (cuarteto)</li><li>Entretenidos (murga)</li><li>El disparate (comparsa)</li><li>Me llega hasta el cuello (murga)</li></ol></details>
+<details data-noche="2027-01-22"><summary>Viernes 22 de enero</summary><ol style="margin:.3rem 0 0;padding-left:1.4rem"><li>El botiquín de la alegría (infantil)</li><li>¡¡¡Ya está bien, cohones!!! (murga)</li><li>La última en pie (comparsa)</li><li>Haz conmigo lo que quieras (murga)</li><li>La Quema (comparsa)</li><li>Chimpón (murga)</li></ol></details>
+</div>
+<script>(function(){var h=new Date(Date.now()-5*36e5).toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'}),l=document.querySelectorAll('[data-noche]'),e=document.querySelector('[data-noche="'+h+'"]');if(e){e.open=true;e.querySelector('summary').insertAdjacentHTML('afterbegin','<strong>HOY · </strong>')}else if(l.length&&h<l[0].dataset.noche)l[0].open=true})()</script>
+<p>El orden salió del sorteo del 13 de diciembre y lo publicó <a href="https://www.elespanol.com/malaga/cultura/carnaval/20261217/arrancara-coac-carnaval-malaga-grupos-preliminares-abonos-baratos/1003744494746_0.html" target="_blank" rel="noopener">El Español de Málaga</a>. Puede haber cambios de última hora.</p>
 
 <div class="guide__head"><span class="eyebrow">En los barrios</span><h2>Potaje, paella y fideos</h2></div>
 <p>El Carnaval también sale del centro, con agrupaciones y comida popular:</p>

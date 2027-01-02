@@ -41,9 +41,10 @@ faq:
   - q: "¿Cuándo es el Entierro de la Sardina?"
     a: "El miércoles 10 de febrero, Miércoles de Ceniza."
   - q: "¿Hay que pagar?"
-    a: "La cabalgata y la fiesta en la calle son gratis. Para el concurso en el teatro hace falta entrada."
+    a: "La cabalgata y la fiesta en la calle son gratis. Para el concurso en el teatro hace falta entrada: las de grada se venden en tickentradas.com."
 guia: /assets/guias/guia-huelva-chenoaventuras.pdf
 guiaTitulo: 'Guía Huelva en PDF'
+updated: 2027-01-02
 ---
 Un pueblo pesquero de 21.000 habitantes que cada febrero se vuelve loco. El **Carnaval de Isla Cristina** es uno de los más antiguos de Andalucía: tiene su propio concurso de coplas, y ya va por la **edición 59**.
 
@@ -62,6 +63,17 @@ En **2027 cae pronto**: las coplas empiezan en enero y la gran cabalgata es el *
 <figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/carnaval-de-isla-cristina-2027/comparsa.webp" alt="Grupo con sombreros dorados y banderas en la cabalgata de Isla Cristina" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">La cabalgata pasa entre miles de personas.</figcaption></figure>
 <div class="guide__tips"><div class="guide__tip"><h3>El concurso</h3><p>Comparsas, murgas, coros y cuartetos en el teatro <strong>Horacio Noguera</strong>. Es la forma de oír las letras bien.</p></div><div class="guide__tip"><h3>La Gran Cabalgata</h3><p>Domingo por la tarde. Carrozas y trajes enormes que se cosen en el pueblo durante meses.</p></div><div class="guide__tip"><h3>Los días de disfraces</h3><p>Lunes y martes no hay desfile: el espectáculo es <strong>la gente</strong> por la calle, con humor y poca vergüenza.</p></div><div class="guide__tip"><h3>El Entierro de la Sardina</h3><p>En un pueblo que vive de la pesca, esto va en serio. Viudas, llantos y fuego el Miércoles de Ceniza.</p></div></div>
 <figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/carnaval-de-isla-cristina-2027/cabalgata.webp" alt="Traje gigante de flores de colores en la cabalgata de Isla Cristina" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Los trajes de fantasía son la marca de la casa.</figcaption></figure>
+
+<div class="guide__head"><span class="eyebrow">El concurso</span><h2>Quién actúa en las preliminares</h2></div>
+<p>Son en el <strong>Teatro Horacio Noguera</strong>. Toca una noche para ver el orden que salió en el sorteo del 19 de diciembre:</p>
+<div class="faq" data-sin-enlaces>
+<details data-noche="2027-01-26"><summary>Martes 26 de enero</summary><ol style="margin:.3rem 0 0;padding-left:1.4rem"><li>La Candela (comparsa)</li><li>Los que fuimos pa Jerez y terminamos en el Peret (murga)</li><li>El Barón del Mar (comparsa)</li><li>¡Ha visto pelea! (murga)</li><li>El Santuario (coro)</li><li>Reformatorio de Murgas sin Risas y con Lágrimas (murga)</li><li>Onuba (comparsa)</li></ol></details>
+<details data-noche="2027-01-27"><summary>Miércoles 27 de enero</summary><ol style="margin:.3rem 0 0;padding-left:1.4rem"><li>La Misión (coro)</li><li>Este año me quedo en casita (murga)</li><li>La Muralla (comparsa)</li><li>Mucho médico especialista y el gerente pasando lista (murga)</li><li>Los Desencarnaos (comparsa)</li><li>Supermercados La Higuerita, 20 años de tradición (murga)</li><li>Te encontré (comparsa)</li></ol></details>
+<details data-noche="2027-01-28"><summary>Jueves 28 de enero</summary><ol style="margin:.3rem 0 0;padding-left:1.4rem"><li>La Vieja Guardia (comparsa)</li><li>The Animals (murga)</li><li>Coser y cantar (comparsa)</li><li>Las Perry Woman (murga)</li><li>El Juicio (comparsa)</li><li>Desolientate (murga)</li></ol></details>
+</div>
+<script>(function(){var h=new Date(Date.now()-5*36e5).toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'}),l=document.querySelectorAll('[data-noche]'),e=document.querySelector('[data-noche="'+h+'"]');if(e){e.open=true;e.querySelector('summary').insertAdjacentHTML('afterbegin','<strong>HOY · </strong>')}else if(l.length&&h<l[0].dataset.noche)l[0].open=true})()</script>
+<p>Los grupos pudieron pedir cambios hasta el día 20, así que puede haber variado alguno. Lo publicó <a href="https://canalcostatv.es/isla-cristina-ya-conoce-el-orden-de-actuacion-de-las-preliminares-del-lix-concurso-de-agrupaciones-del-carnaval-2027/" target="_blank" rel="noopener">Canalcosta</a>.</p>
+<div class="article__callout">🎟️ <strong>Entradas:</strong> las de grada para las preliminares están a la venta desde el 29 de diciembre en <strong>tickentradas.com</strong>. Esa noticia habla de seis jornadas, del 26 al 31 de enero, y el sorteo solo reparte tres: mira bien el día antes de pagar.</div>
 
 <!--actividades-->
 
