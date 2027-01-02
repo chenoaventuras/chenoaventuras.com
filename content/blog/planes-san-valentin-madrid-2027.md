@@ -40,6 +40,7 @@ faq:
   - q: "¿Qué escapadas se pueden hacer desde Madrid en un día?"
     a: "Toledo, Segovia y El Escorial son las más habituales, con excursiones organizadas de un día."
 updated: 2027-01-02
+hasta: '2027-02-14'
 ---
 El **14 de febrero de 2027 cae en domingo**, así que muchas parejas lo celebrarán el fin de semana. Si buscas **planes de San Valentín en Madrid**, aquí tienes ideas para todos los presupuestos: gratis, baratas y para darse un capricho. Casi todas valen para cualquier otro día del año 👇
 

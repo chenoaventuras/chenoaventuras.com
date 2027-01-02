@@ -63,6 +63,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-salamanca-chenoaventuras.pdf
 guiaTitulo: 'Guía Salamanca y Ciudad Rodrigo en PDF'
+hasta: '2027-01-07'
 ---
 **Ciudad Rodrigo** ha ganado el pueblo de Navidad de **Ferrero Rocher 2026**. Se impuso a **Cazorla** en la final del concurso «Juntos brillamos más», y el resultado se conoció el **lunes 14 de diciembre**. Si estás pensando en ir a ver sus luces, aquí tienes todo lo que sé 👇
 

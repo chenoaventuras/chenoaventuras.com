@@ -55,6 +55,7 @@ relacionados:
   - getavoli-getafe-2026
   - pistas-de-hielo-navidad-2026
 updated: 2026-12-24
+hasta: '2027-01-06'
 ---
 Toledo ya brilla: el **28 de noviembre** encendió sus luces en **Zocodover** con fuegos artificiales, y la plaza tiene un **espectáculo de luz y sonido** hasta el 7 de enero. El plato fuerte llega en el puente: un **videomapping en la Puerta de Bisagra** el **4 y 5 de diciembre**.
 

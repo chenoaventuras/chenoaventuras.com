@@ -42,6 +42,7 @@ relacionados:
   - navidad-en-jaen
   - navidad-en-cordoba
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-06'
 ---
 Cada Navidad, **calle Larios** se convierte en uno de los sitios más visitados de España: miles de personas esperan a que las luces se enciendan al ritmo de la música. En 2026 el **encendido fue el viernes 27 de noviembre a las 18:30**, con un **concierto gratis de El Kanka**, y al día siguiente se estrenó un **videomapping nuevo en la Catedral**. En total, **2,8 millones de luces LED** repartidas por unas 500 calles.
 

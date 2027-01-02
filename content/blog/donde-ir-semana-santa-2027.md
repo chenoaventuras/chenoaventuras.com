@@ -37,6 +37,7 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/free-tour-toledo/"
   - t: "Visita guiada por Zamora y el castillo"
     u: "https://www.civitatis.com/es/zamora/visita-guiada-zamora-castillo/"
+hasta: '2027-03-29'
 ---
 La **Semana Santa de 2027** cae pronto: del **21 al 28 de marzo**. Si quieres escaparte, aquí tienes ideas según tu plan (procesiones, pueblos, sol, naturaleza o nieve) y lo que conviene **reservar ya** 👇
 

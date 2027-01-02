@@ -42,6 +42,7 @@ relacionados:
   - navidad-en-palencia
   - navidad-en-zamora
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-07'
 ---
 León ya está iluminada: el **26 de noviembre** encendió unas **2,6 millones de luces** en más de un centenar de calles y plazas, con concierto de **Café Quijano** en Santo Domingo. Las luces siguen hasta el **6 de enero**.
 

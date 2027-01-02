@@ -36,6 +36,7 @@ faq:
     a: "No. En 2027 cae entera en marzo, del 21 al 28."
   - q: "¿Hay puente en abril de 2027?"
     a: "Solo en Aragón y en Castilla y León, del viernes 23 al domingo 25. El 1 de mayo cae en sábado, así que no da puente."
+hasta: '2027-04-30'
 ---
 Abril de 2027 es el mes de las <strong>ferias</strong>. La Semana Santa ya ha pasado y Andalucía cambia las velas por los farolillos: Sevilla, Jerez y Córdoba, casi seguidas.
 

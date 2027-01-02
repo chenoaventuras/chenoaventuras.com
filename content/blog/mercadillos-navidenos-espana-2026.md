@@ -42,6 +42,7 @@ relacionados:
   - belenes-de-madrid-2026
   - planes-gratis-madrid-navidad-2026
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-06'
 ---
 Pocas cosas huelen más a Navidad que un **mercadillo**: castañas asadas, figuritas de belén, turrón y luces. Te dejo los **mejores mercadillos navideños de España en 2026**, con sus **fechas, horarios y casetas**, para que no llegues cuando ya han cerrado.
 

@@ -51,6 +51,7 @@ faq:
     a: "Del 22 de enero al 28 de febrero de 2027, con la temática «La música». La Gala de la Reina es el lunes 8 de febrero, la Gala Drag Queen, el viernes 19 y la Gran Cabalgata, el sábado 20."
   - q: "¿Cuándo son Los Indianos 2027?"
     a: "El lunes 8 de febrero, en Santa Cruz de La Palma. Es la fecha oficial del Ayuntamiento. El domingo 7 son Los Indianitos, la versión para niños."
+hasta: '2027-03-14'
 ---
 En febrero media España se disfraza, pero no hay dos carnavales iguales. En Cádiz se va a escuchar coplas, en Tenerife y Las Palmas se baila hasta el amanecer, en La Palma todo el mundo viste de blanco y en Ciudad Rodrigo el protagonista es el toro.
 

@@ -37,6 +37,7 @@ faq:
     a: "El Carnaval de Toro es el de la ciudad de Toro, en Zamora, y su acto más conocido es la boda tradicional. El Carnaval del Toro es el de Ciudad Rodrigo, en Salamanca, con encierros y capeas."
   - q: "¿Qué son los cucurrumachos?"
     a: "Los personajes del carnaval de Navalosa, en Ávila: llevan máscaras de crines, mantas y cencerros. Salen el Domingo de Carnaval; el acto central es por la tarde, en la plaza."
+hasta: '2027-02-28'
 ---
 Castilla y León tiene algunos de los carnavales más curiosos de España: encierros en una plaza de madera, bodas de broma, personajes cubiertos de mantas y cencerros, y una noche dedicada a los sombreros más originales.
 

@@ -47,6 +47,7 @@ faq:
     a: "La chirigota es la agrupación de humor: letras pícaras y críticas, con disfraces divertidos. La comparsa es más poética y seria, con letras sobre Cádiz, el amor o temas sociales, y voces muy cuidadas."
   - q: "¿Dónde dormir en Carnaval en Cádiz?"
     a: "Reserva con mucha antelación: la ciudad se llena. Si no encuentras sitio, busca en San Fernando, El Puerto de Santa María o Puerto Real, conectados con Cádiz en tren de Cercanías."
+hasta: '2027-02-21'
 ---
 En febrero, **Cádiz** entera se disfraza. Durante diez días, cientos de agrupaciones cantan por las calles letras que se burlan de todo: de los políticos, del tiempo, de los vecinos y hasta de ellos mismos. El **Carnaval de Cádiz** es una fiesta de Interés Turístico Internacional y uno de los más famosos del mundo, pero lo que lo hace único no son las carrozas: es el **ingenio de sus coplas**.
 

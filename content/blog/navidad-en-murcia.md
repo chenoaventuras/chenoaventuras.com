@@ -48,6 +48,7 @@ relacionados:
   - navidad-en-elche
   - navidad-en-alicante
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-06'
 ---
 Murcia vive la Navidad a lo grande. Las luces se encendieron el **21 de noviembre** en la plaza de Belluga, **Cortylandia** ya funciona frente a El Corte Inglés y el plato fuerte llegó en el puente: el **Gran Árbol de la plaza Circular**, que celebra su **décimo aniversario** y se encendió el **6 de diciembre a las 19:00**.
 

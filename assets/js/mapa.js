@@ -6,7 +6,10 @@
   const el = document.getElementById("mapa"), panel = document.getElementById("mapa-panel"), dataEl = document.getElementById("mapa-data");
   if (!el || !panel || !dataEl) return;
   const todos = JSON.parse(dataEl.textContent), extra = JSON.parse(document.getElementById("mapa-extra").textContent);
-  const posts = todos.filter((p) => p.region !== "Otros destinos");
+  // los planes de temporada desaparecen al día siguiente de acabar
+  const hoy = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Madrid" });
+  const posts = todos.filter((p) => p.region !== "Otros destinos" && !(p.hasta && p.hasta < hoy));
+  document.querySelectorAll(".maplist [data-hasta]").forEach((n) => { if (n.dataset.hasta < hoy) n.remove(); });
   const COLORS = { Actividades: "#274c78", Pueblos: "#77854f", Spots: "#d9a406", Curiosidades: "#8a5a9e" };
   const TODO = { Canarias: "Todas las islas", "Islas Baleares": "Todas las islas", "Aragón": "Todo Aragón", "País Vasco": "Todo el País Vasco", Marruecos: "Todo Marruecos" };
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;

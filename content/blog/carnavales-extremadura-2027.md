@@ -38,6 +38,7 @@ faq:
 guia: /assets/guias/guia-badajoz-chenoaventuras.pdf
 guiaTitulo: 'Guía Badajoz en PDF'
 updated: 2027-01-02
+hasta: '2027-02-28'
 ---
 Más de cien comparsas en Badajoz, coplas delante de un templo romano en Mérida y un muñeco al que juzgan y ejecutan en un pueblo de La Vera. **Extremadura** vive el Carnaval a su manera.
 

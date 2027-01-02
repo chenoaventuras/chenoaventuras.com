@@ -54,6 +54,7 @@ relacionados:
   - planes-gratis-madrid-navidad-2026
   - cortylandia-2026
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-06'
 ---
 Madrid en Navidad tiene **más de 14 millones de bombillas**, muñecos que cantan en la fachada de unos grandes almacenes, un mercado de belenes en la Plaza Mayor y, a media hora en tren, un parque donde **Papá Noel vuela cada noche**.
 

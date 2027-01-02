@@ -48,6 +48,7 @@ relacionados:
   - planes-gratis-madrid-navidad-2026
   - navidad-en-madrid
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-06'
 ---
 La **Cabalgata de los Reyes Magos** es el gran plan del **5 de enero de 2027** (martes). Aquí tienes la **fecha, la hora y el recorrido** en **más de 130 ciudades y pueblos** de España, sacados de los programas de cada Ayuntamiento y de la prensa local. Donde el recorrido aún no se ha publicado, lo digo.
 

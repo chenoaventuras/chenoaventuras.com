@@ -44,6 +44,7 @@ relacionados:
   - belenes-de-madrid-2026
   - planes-gratis-madrid-navidad-2026
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-06'
 ---
 ¿Cuándo se encienden las luces de Navidad en tu ciudad? Aquí tienes el **calendario de encendidos de 2026** en España, con **fecha, hora y lugar**. Lo voy actualizando a medida que los ayuntamientos confirman sus programas.
 

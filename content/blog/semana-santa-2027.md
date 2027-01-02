@@ -49,6 +49,7 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/free-tour-toledo/"
   - t: "Visita guiada por Zamora y el castillo"
     u: "https://www.civitatis.com/es/zamora/visita-guiada-zamora-castillo/"
+hasta: '2027-03-29'
 ---
 En 2027 la Semana Santa cae pronto: del **21 al 28 de marzo**. Aquí tienes las **fechas**, las ciudades con **Semana Santa de Interés Turístico Internacional** y cómo elegir según lo que busques 👇
 

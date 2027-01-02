@@ -36,6 +36,7 @@ faq:
     a: "Butifarra de huevo, tortilla y coca de chicharrones el Dijous Gras. En Sitges y Vilanova, xató: escarola con bacalao, anchoas y una salsa parecida al romesco."
   - q: "¿Dónde es la Merengada?"
     a: "En Vilanova i la Geltrú, el Dijous Gras. Es una batalla de merengue, así que no lleves nada que te importe. También hay una en Cunit."
+hasta: '2027-02-28'
 ---
 
 Un burro colgado de una torre, toneladas de caramelos volando por una plaza, gente rebozada en merengue y carrozas de plumas al lado del mar. **En Cataluña cada pueblo tiene su Carnaval**, y no se parecen en nada.

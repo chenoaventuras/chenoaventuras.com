@@ -44,6 +44,7 @@ relacionados:
   - navidad-en-segovia
   - navidad-en-alcobendas
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-07'
 ---
 Pocas cosas son tan navideñas como un **belén viviente**: un pueblo entero vestido de pastores, herreros y lavanderas, con hogueras y animales de verdad. En la **Comunidad de Madrid** hay **13** en la Navidad de 2026 y casi todos son **gratis**. A fecha del **29 de diciembre** la mayoría ya se ha representado, pero **todavía quedan cuatro** antes de Reyes.
 

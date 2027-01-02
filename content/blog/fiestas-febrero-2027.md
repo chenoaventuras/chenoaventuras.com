@@ -35,6 +35,7 @@ faq:
   - q: "¿Cuáles son gratis?"
     a: "Casi todas: los desfiles, los festivales de luz, Los Indianos y La Endiablada se ven en la calle sin pagar. Sí se compra entrada para ver la final del Falla en el teatro, aunque por la tele es gratis."
 updated: 2027-01-02
+hasta: '2027-02-28'
 ---
 Febrero es corto, pero no para. Hay <strong>carnavales</strong> por todas partes, diablos con cencerros, ciudades llenas de luces y hasta una boda medieval.
 

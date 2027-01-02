@@ -37,6 +37,7 @@ faq:
   - q: "¿Cuándo cambia la hora en marzo de 2027?"
     a: "En la madrugada del domingo 28 de marzo, Domingo de Resurrección. A las 2:00 serán las 3:00, así que esa noche se duerme una hora menos."
 updated: 2027-01-02
+hasta: '2027-03-31'
 ---
 Marzo de 2027 viene muy cargado: <strong>fuego en Valencia</strong>, cerezos en flor, el último gran carnaval del año y, este año, también la <strong>Semana Santa entera</strong>.
 

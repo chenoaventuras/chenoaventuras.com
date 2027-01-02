@@ -40,6 +40,7 @@ faq:
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 updated: 2027-01-02
+hasta: '2027-03-14'
 ---
 En Canarias el Carnaval **no cabe en una semana**. Empieza en enero, sigue en febrero y hay pueblos que lo celebran en marzo, o incluso después de Semana Santa.
 

@@ -41,6 +41,7 @@ actividades:
     u: "https://www.civitatis.com/es/benidorm/excursion-guadalest-altea/"
   - t: "Excursión a Teror, el Roque Nublo y la caldera de Bandama"
     u: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-teror-roque-nublo-bandama/"
+hasta: '2027-03-31'
 ---
 Entre finales de enero y marzo, los campos se llenan de **flores blancas y rosadas**: es la **floración de los almendros**, un plan perfecto para una escapada de invierno. Te cuento dónde verlos en 2027 y cuándo ir 👇
 

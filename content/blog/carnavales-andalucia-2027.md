@@ -40,6 +40,7 @@ faq:
 guia: /assets/guias/guia-cadiz-chenoaventuras.pdf
 guiaTitulo: 'Guía Cádiz en PDF'
 updated: 2027-01-02
+hasta: '2027-02-28'
 ---
 En Andalucía el Carnaval se **canta**. Hay plumas y carrozas, sí, pero lo que manda es la copla: letras que se ríen de todo lo que ha pasado en el año.
 

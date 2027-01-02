@@ -50,6 +50,7 @@ relacionados:
   - navidad-en-murcia
   - navidad-en-cartagena
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-07'
 ---
 Alicante ya está iluminada: el **20 de noviembre** encendió más de **2,5 millones de luces** y un **árbol de 19 metros** en la avenida de la Constitución. Y en diciembre llega su gran símbolo navideño: el **Belén Gigante** de la plaza del Ayuntamiento.
 

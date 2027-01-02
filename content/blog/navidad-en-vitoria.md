@@ -48,6 +48,7 @@ relacionados:
   - navidad-en-bilbao
   - navidad-en-san-sebastian
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-06'
 ---
 Vitoria ya está iluminada: el **26 de noviembre** encendió sus luces en la **plaza de España** y estrenó un **árbol luminoso de 13 metros**. En la **Virgen Blanca** vuelven la **noria de 30 metros** y un **carrusel de época**, hasta el 6 de enero.
 

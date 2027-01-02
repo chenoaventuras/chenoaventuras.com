@@ -44,6 +44,7 @@ relacionados:
   - belenes-de-madrid-2026
   - planes-gratis-madrid-navidad-2026
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-06'
 ---
 La Navidad de **2026** llena de luces, mercados y pistas de hielo casi todas las ciudades de España. Aquí tienes una guía con **66 destinos**, ordenados por comunidad, con enlace a la guía de cada uno: **encendido de luces, horarios, mercados, belenes, cabalgatas y qué ver**. Cada post está hecho con los programas oficiales y la prensa local del año.
 

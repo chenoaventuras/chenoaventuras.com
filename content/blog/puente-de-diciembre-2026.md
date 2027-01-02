@@ -38,6 +38,7 @@ relacionados:
   - navidad-en-teruel
   - navidad-en-cuenca
   - pistas-de-hielo-navidad-2026
+hasta: '2026-12-08'
 ---
 <div class="article__callout">📅 <strong>Actualizado el 1 de enero:</strong> este puente ya pasó. Las ideas de escapada te sirven para otras fechas. ¿Buscas el siguiente? El <strong>6 de enero (miércoles)</strong> es festivo en toda España, y en <a href="/blog/puentes-y-festivos-2027.html">puentes y festivos de 2027</a> tienes el calendario completo del año.</div>
 

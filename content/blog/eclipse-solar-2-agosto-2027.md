@@ -52,6 +52,7 @@ faq:
     a: "El 26 de enero de 2028, al atardecer. Será anular, con un anillo de Sol alrededor de la Luna, y cruzará la Península de suroeste a noreste."
 guia: /assets/guias/guia-cadiz-chenoaventuras.pdf
 guiaTitulo: 'Guía Cádiz en PDF'
+hasta: '2027-08-02'
 ---
 El **lunes 2 de agosto de 2027**, a las **10:45 de la mañana**, se hará de noche en el sur de España. Bajará la temperatura, se verán planetas y las estrellas más brillantes y el Sol se convertirá en un agujero negro con una corona blanca. En **Ceuta** y **Tarifa** durará **más de cuatro minutos y medio**: muchísimo más que el eclipse de 2026.
 

@@ -37,6 +37,7 @@ faq:
     a: "El Umbra Light Festival de Vitoria es gratis y cae justo del 12 al 14 de febrero. Y el atardecer en el mirador de San Nicolás de Granada tampoco cuesta nada."
   - q: "¿Con cuánto tiempo hay que reservar?"
     a: "Mejor en enero. Los hoteles pequeños con encanto y los baños árabes son lo primero que se agota."
+hasta: '2027-02-14'
 ---
 En 2027, **San Valentín cae en domingo**: 14 de febrero. O sea, que no hay excusa de «mañana madrugo» el viernes ni el sábado, y tienes un fin de semana entero.
 

@@ -72,6 +72,7 @@ relacionados:
   - navidad-en-teruel
   - navidad-en-cuenca
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-07'
 ---
 Cada Navidad, **Ferrero Rocher** elige un pueblo de España para llenarlo de luces con su campaña **«Juntos Brillamos Más»**. En 2026 empezaron **34 candidatos**, dos por comunidad autónoma, y el **7 de diciembre** se conocieron los **2 finalistas**: **[Ciudad Rodrigo](/blog/ciudad-rodrigo-que-ver.html)** (Salamanca) y **[Cazorla](/blog/cazorla-que-ver.html)** (Jaén). Se quedaron a las puertas [Potes](/blog/potes-santo-toribio-de-liebana.html), [Olivenza](/blog/olivenza-que-ver.html) y [Betanzos](/blog/betanzos-que-ver.html). El ganador, **Ciudad Rodrigo**, se anunció el **14 de diciembre** y las luces se encendieron el **16**.
 

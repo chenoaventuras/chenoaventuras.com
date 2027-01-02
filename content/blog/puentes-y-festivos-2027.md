@@ -42,6 +42,7 @@ faq:
     a: "No. Caen en sábado y, según el BOE, ninguna comunidad los pasa al lunes."
   - q: "¿Dónde consulto mis festivos locales?"
     a: "En el boletín oficial de tu comunidad o provincia y en la web de tu ayuntamiento: cada municipio fija dos festivos locales."
+hasta: '2027-12-31'
 ---
 El calendario laboral de **2027** ya está publicado en el BOE. Estas son las fechas que más interesan para organizar **puentes y escapadas**, con los festivos nacionales y algunas diferencias entre comunidades 👇
 

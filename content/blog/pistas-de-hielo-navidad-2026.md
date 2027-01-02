@@ -42,6 +42,7 @@ relacionados:
   - belenes-de-madrid-2026
   - planes-gratis-madrid-navidad-2026
   - mercadillos-navidenos-espana-2026
+hasta: '2027-01-07'
 ---
 Patinar sobre hielo es uno de los planes más navideños que hay, y este año muchas ciudades vuelven a montar su **pista de hielo**, algunas de **hielo natural**. Te dejo las de **2026** ciudad por ciudad, con **fechas y precios**.
 

@@ -222,6 +222,12 @@ ${FOOTER}
 }
 
 /* ---------- leer artículos ---------- */
+// Posts de temporada (Navidad, fiestas…): al acabar dejan de ofrecerse en el blog, el mapa, el buscador de la
+// portada, las guías y los enlaces automáticos. La página sigue viva para quien llegue por Google o por un enlace.
+// El último día es «hasta» (AAAA-MM-DD) o, si falta, el fin de eventoInfo. HOY=2027-01-11 npm run build → probar otra fecha.
+const HOY = process.env.HOY || new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Madrid" });
+const isoDia = (v) => (v instanceof Date ? v.toISOString() : String(v || "")).slice(0, 10);
+
 function readPosts() {
   if (!existsSync(CONTENT_DIR)) return [];
   const posts = [];
@@ -264,6 +270,7 @@ function readPosts() {
       // eventoInfo: { nombre, inicio, fin, lugar, localidad, cp, region, precioMin, precioMax, entradas, organizador, web, artista?, ventaDesde? }
       // → Event en el JSON-LD (fechas en resultados de Google)
       eventoInfo: data.eventoInfo && data.eventoInfo.inicio && data.eventoInfo.lugar ? data.eventoInfo : null,
+      hasta: isoDia(data.hasta || (data.evento && data.eventoInfo && data.eventoInfo.fin)),
       guiaTitulo: data.guiaTitulo ? String(data.guiaTitulo) : "",
       excerpt: excerpt || title,
       cover: data.cover ? String(data.cover) : "",
@@ -305,6 +312,7 @@ function readPosts() {
       url: `${SITE}/blog/${slug}.html`,
     });
   }
+  for (const p of posts) p.pasado = Boolean(p.hasta) && p.hasta < HOY;
   posts.sort((a, b) => {
     const ap = a.pinnedOrder, bp = b.pinnedOrder;
     if (ap !== null && bp !== null) return ap - bp;
@@ -404,7 +412,7 @@ function hubOf(p) {
 
 function blogCard(p, { level = 2, search = false, eager = false } = {}) {
   const attrs = search
-    ? ` data-hub="${esc(hubOf(p))}" data-tags="${esc(p.tags.join("|"))}" data-prov="${esc(provOf(p))}" data-search="${esc(norm([p.title, p.excerpt, p.tags.map((x) => REGION_LABEL[x] || x).join(" "), provOf(p)].join(" ")))}"`
+    ? ` data-hub="${esc(hubOf(p))}" data-tags="${esc(p.tags.join("|"))}" data-prov="${esc(provOf(p))}" data-search="${esc(norm([p.title, p.excerpt, p.tags.map((x) => REGION_LABEL[x] || x).join(" "), provOf(p)].join(" ")))}"${p.hasta ? ` data-hasta="${p.hasta}"` : ""}${p.pasado ? " hidden" : ""}`
     : "";
   return `          <a class="blogcard reveal" href="/blog/${p.slug}.html"${attrs}>
             ${
@@ -480,9 +488,10 @@ function withNearby(body, box) {
 }
 
 function relacionadosBox(slugs, posts) {
-  const list = slugs.map((sl) => posts.find((q) => q.slug === sl)).filter(Boolean);
+  const list = slugs.map((sl) => posts.find((q) => q.slug === sl)).filter((q) => q && !q.pasado);
   if (!list.length) return "";
-  return `<div class="guide__head"><span class="eyebrow"><span class="eyebrow__emoji" aria-hidden="true">🎄</span><span>Sigue explorando</span></span><h2>Más planes de Navidad</h2></div>
+  const navidad = list.every((q) => /navid|reyes|nochevieja|belen|cortylandia|pistas-de-hielo|ferrero/.test(q.slug));
+  return `<div class="guide__head"><span class="eyebrow"><span class="eyebrow__emoji" aria-hidden="true">${navidad ? "🎄" : "🧭"}</span><span>Sigue explorando</span></span><h2>${navidad ? "Más planes de Navidad" : "Más planes que te pueden gustar"}</h2></div>
 <ul class="nearby" style="--n:${list.length}">${list
     .map((q) => `<li><a href="/blog/${q.slug}.html"><img src="${esc(thumbOf(q.cover))}" alt="${esc(q.title.split(":")[0])}" loading="lazy" decoding="async" /><span>${esc(q.title.split(":")[0])}</span></a></li>`)
     .join("")}</ul>
@@ -669,7 +678,7 @@ const CALLE = "(?<!\\b(?:[Cc]alles?|[Aa]venidas?|[Aa]vda\\.|[Aa]v\\.|[Pp]laza|[P
 function loadLinkMap(posts) {
   const f = join(ROOT, "content", "enlaces.json");
   if (!existsSync(f)) return [];
-  const published = new Set(posts.map((p) => p.slug));
+  const published = new Set(posts.filter((p) => !p.pasado).map((p) => p.slug));
   const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return Object.entries(JSON.parse(readFileSync(f, "utf8")))
     .filter(([slug]) => published.has(slug))
@@ -725,6 +734,16 @@ function enlazarFotos(html, self, published, pies) {
         .replace("</figcaption>", `<span class="foto-guia__ver">Ver la guía →</span></figcaption>`);
     })
   );
+}
+
+// Aviso arriba del post cuando la temporada ya ha terminado, con enlace a lo que hay ahora en esa zona.
+function avisoPasado(p) {
+  if (!p.hasta) return "";
+  const r = p.tags.find((t) => !TAG_TYPES.includes(t)), prov = r ? provOf(p) : "";
+  const url = "/blog.html" + (r ? `?comunidad=${encodeURIComponent(r)}${prov ? `&provincia=${encodeURIComponent(prov)}` : ""}` : "");
+  return `          <div class="article__callout" id="aviso-pasado"${p.pasado ? "" : " hidden"}>📅 <strong>Esta edición ya ha terminado.</strong> Dejamos la información como referencia para la próxima. <a href="${url}">Mira los planes que hay ahora${r ? ` en ${esc(prov || REGION_LABEL[r] || r)}` : ""}</a>.</div>
+          <script>if(new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Madrid"})>"${p.hasta}")document.getElementById("aviso-pasado").hidden=false</script>
+`;
 }
 
 function renderPost(p, tagColorMap, nextPost, related = [], destino = null, nearby = []) {
@@ -874,7 +893,7 @@ function renderPost(p, tagColorMap, nextPost, related = [], destino = null, near
 
       <section class="section">
         <div class="container">
-${guideBox(p)}          <div class="article__body${p.wide ? " article__body--wide" : ""}">
+${avisoPasado(p)}${guideBox(p)}          <div class="article__body${p.wide ? " article__body--wide" : ""}">
 ${withIg(p, withNearby(spreadActivities(p.html.includes("<!--faq-->") ? p.html : p.html + "<!--faq-->", p).replace("<!--guia-->", "").replace("<!--actividades-->", () => activitiesBox(p)).replace("<!--faq-->", () => (p.html.includes("<!--actividades-->") ? "" : activitiesBox(p)) + carBox(p) + eatBox(p) + faqBox(p)), p.relBox || nearbyBox(nearby, p)))}
           </div>
 ${authorBox()}${
@@ -906,7 +925,10 @@ ${related.map((r) => blogCard(r, { level: 3 })).join("\n")}
 
 /* ---------- índice del blog ---------- */
 function renderIndex(posts, destinos = []) {
-  const cards = posts.map((p, i) => blogCard(p, { search: true, eager: i < 2 })).join("\n");
+  // las de temporada que ya han pasado van al final y ocultas: solo sirven para sugerir otros planes de su zona
+  const todas = [...posts.filter((p) => !p.pasado), ...posts.filter((p) => p.pasado)];
+  posts = posts.filter((p) => !p.pasado);
+  const cards = todas.map((p, i) => blogCard(p, { search: true, eager: i < 2 })).join("\n");
 
   const empty = `<p class="lead center" style="margin-inline:auto;">Todavía no hay artículos publicados. Vuelve pronto.</p>`;
 
@@ -967,7 +989,13 @@ ${filterBar}${posts.length ? `        <div class="bloglist" id="bloglist">\n${ca
         var typ = document.getElementById("blog-type");
         var q = document.getElementById("blog-search");
         if (!reg && !typ && !q) return;
-        var cards = Array.prototype.slice.call(document.querySelectorAll("#bloglist .blogcard"));
+        var hoy = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Madrid" });
+        var pasadas = [];
+        var cards = Array.prototype.slice.call(document.querySelectorAll("#bloglist .blogcard")).filter(function (c) {
+          var h = c.getAttribute("data-hasta");
+          if (!h || h >= hoy) return true;
+          c.hidden = true; pasadas.push(c); return false;
+        });
         cards.forEach(function (c, i) { c._i = i; });
         var emptyMsg = document.getElementById("blogfilter-empty");
         var countEl = document.getElementById("blog-count");
@@ -1011,6 +1039,19 @@ ${filterBar}${posts.length ? `        <div class="bloglist" id="bloglist">\n${ca
             c.hidden = !show;
             if (show) visible++;
           });
+          // solo coincide algo que ya ha pasado (p. ej. una Navidad): se ofrecen los planes de su provincia
+          var aviso = "";
+          if (!visible && terms.length) {
+            var ya = pasadas.filter(function (c) {
+              var hay = c.getAttribute("data-search") || "";
+              return c.getAttribute("data-prov") && has(c, r) && (!pv || c.getAttribute("data-prov") === pv) && terms.every(function (x) { return hay.indexOf(x) !== -1; });
+            })[0];
+            if (ya) {
+              var zona = ya.getAttribute("data-prov");
+              cards.forEach(function (c) { if (has(c, t) && c.getAttribute("data-prov") === zona) { c.hidden = false; visible++; } });
+              if (visible) aviso = "Ahora no hay nada de «" + q.value.trim() + "». Aquí tienes otros planes en " + zona + ":";
+            }
+          }
           // si hay búsqueda o provincia/isla elegida, el «Qué ver en…» de ese destino va el primero
           var need = (q ? norm(q.value).trim() : "") || (pv ? norm(pv) : "");
           if (need) {
@@ -1031,7 +1072,7 @@ ${filterBar}${posts.length ? `        <div class="bloglist" id="bloglist">\n${ca
           counts(reg, typ);
           counts(typ, reg);
           if (emptyMsg) emptyMsg.hidden = visible !== 0;
-          if (countEl) countEl.textContent = (r || t || pv || terms.length) ? visible + (visible === 1 ? " artículo" : " artículos") : "";
+          if (countEl) countEl.textContent = aviso ? aviso : (r || t || pv || terms.length) ? visible + (visible === 1 ? " artículo" : " artículos") : "";
           if (updateUrl && window.history && history.replaceState) {
             var ps = new URLSearchParams();
             if (q && q.value.trim()) ps.set("q", q.value.trim());
@@ -1146,7 +1187,7 @@ const MAPA_PROY = (() => {
 })();
 
 async function renderMap(posts, destinos = []) {
-  const located = posts.filter((p) => p.lat !== null && p.lng !== null && p.tags.length && !p.tags.includes("Descuentos"));
+  const located = posts.filter((p) => !p.pasado && p.lat !== null && p.lng !== null && p.tags.length && !p.tags.includes("Descuentos"));
   const data = located.map((p) => ({
     slug: p.slug,
     title: p.title,
@@ -1162,6 +1203,7 @@ async function renderMap(posts, destinos = []) {
     lat: p.lat,
     lng: p.lng,
     xy: MAPA_PROY(p.lat, p.lng, regionOf(p)),
+    ...(p.hasta ? { hasta: p.hasta } : {}),
   }));
   const guias = (await listaGuias(posts)).map((g) => ({ k: g.key, t: g.title, r: g.region, p: g.provs }));
   const jsonSafe = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
@@ -1183,7 +1225,7 @@ async function renderMap(posts, destinos = []) {
   const byRegion = regions
     .map((r) => {
       const items = data.filter((d) => d.region === r).sort((a, b) => a.title.localeCompare(b.title, "es"));
-      const li = (d) => `<li><a href="${d.url}" title="${esc(d.title)}">${esc(shortTitle(d.title))}</a></li>`;
+      const li = (d) => `<li${d.hasta ? ` data-hasta="${d.hasta}"` : ""}><a href="${d.url}" title="${esc(d.title)}">${esc(shortTitle(d.title))}</a></li>`;
       const list = (arr) => `<ul class="regioncard__list">${arr.map(li).join("")}</ul>`;
       if (ISLAS[r]) {
         // islas en orden geográfico y el post «Qué ver en…» de cada isla el primero
@@ -1275,7 +1317,7 @@ ${byRegion}
         </div>
       </div>
     </section>
-    <script src="/assets/js/mapa.js?v=20270102b"></script>`;
+    <script src="/assets/js/mapa.js?v=20270102c"></script>`;
 
   return shell({
     title: "Mapa de aventuras por España y Marruecos | Chenoaventuras",
@@ -1318,14 +1360,15 @@ async function listaGuias(posts) {
   // una guía por PDF; su comunidad es la más frecuente entre los posts que incluye
   const byFile = new Map();
   for (const [slug, g] of Object.entries(ZONE_GUIDES)) {
-    const e = byFile.get(g.file) || { key: slug, title: g.title, regions: {}, provs: {}, n: 0 };
+    const e = byFile.get(g.file) || { key: slug, title: g.title, regions: {}, provs: {}, n: 0, vivos: 0 };
+    if (!postBySlug[slug]?.pasado) e.vivos++; // la guía de un evento que ya pasó no se ofrece
     const r = postBySlug[slug] && regionOf(postBySlug[slug]);
     const pv = postBySlug[slug] && provOf(postBySlug[slug]);
     if (pv) { e.provs[pv] = (e.provs[pv] || 0) + 1; e.n++; }
     if (r) e.regions[r] = (e.regions[r] || 0) + 1;
     byFile.set(g.file, e);
   }
-  const guides = [...byFile.values()].map((e) => ({
+  const guides = [...byFile.values()].filter((e) => e.vivos).map((e) => ({
     key: e.key,
     title: e.title,
     region: Object.entries(e.regions).sort((a, b) => b[1] - a[1])[0]?.[0] || "Otros destinos",
@@ -1588,10 +1631,10 @@ for (let i = 0; i < posts.length; i++) {
   const p = posts[i];
   p.html = enlazarFotos(p.html, p.slug, slugsPublicados, piesFotos);
   p.html = autoLink(p.html, p.slug, linkMap);
-  const nextPost = posts[i + 1] || null;
-  const fijos = p.relacionados.length > 0;
+  const nextPost = posts.slice(i + 1).find((q) => !q.pasado) || null;
+  p.relBox = p.relacionados.length ? relacionadosBox(p.relacionados, posts) : "";
+  const fijos = Boolean(p.relBox); // si todos los relacionados ya han pasado, salen los planes cercanos
   const nearby = fijos ? [] : nearbyPosts(p, posts);
-  p.relBox = fijos ? relacionadosBox(p.relacionados, posts) : "";
   writeFileSync(join(OUT_DIR, `${p.slug}.html`), renderPost(p, tagColorMap, nextPost, fijos ? [] : relatedPosts(p, posts, 3, nearby.map((x) => x.q.slug)), destinoOf(p), nearby));
 }
 rmSync(DEST_DIR, { recursive: true, force: true });
@@ -1602,10 +1645,11 @@ writeFileSync(join(ROOT, "blog.html"), renderIndex(posts, destinos));
 mkdirSync(join(ROOT, "assets", "data"), { recursive: true });
 {
   const visibles = posts.filter((p) => p.tags.length && !p.tags.includes("Descuentos"));
-  const count = (tag) => visibles.filter((p) => p.tags.includes(tag)).length;
-  const zonas = [...new Set(visibles.flatMap((p) => p.tags).filter((t) => !TAG_TYPES.includes(t)))]
+  const actuales = visibles.filter((p) => !p.pasado);
+  const count = (tag) => actuales.filter((p) => p.tags.includes(tag)).length;
+  const zonas = [...new Set(actuales.flatMap((p) => p.tags).filter((t) => !TAG_TYPES.includes(t)))]
     .map((t) => {
-      const ps = visibles.filter((p) => p.tags.includes(t));
+      const ps = actuales.filter((p) => p.tags.includes(t));
       const provs = [...new Set(ps.map(provOf).filter(Boolean))]
         .map((v) => ({ v, n: ps.filter((p) => provOf(p) === v).length }))
         .sort((a, b) => (ISLAS_ORDEN[t] ? ISLAS_ORDEN[t].indexOf(a.v) - ISLAS_ORDEN[t].indexOf(b.v) : a.v.localeCompare(b.v, "es")));
@@ -1618,7 +1662,7 @@ mkdirSync(join(ROOT, "assets", "data"), { recursive: true });
   const ciudades = CIUDADES.filter(([, c, p]) => zonas.some((z) => z.v === c && z.provs.some((x) => x.v === p)))
     .map(([l, c, p]) => ({ l, c, p })).sort((a, b) => a.l.localeCompare(b.l, "es"));
   const tipos = TAG_TYPES.filter((t) => t !== "Descuentos").map((t) => ({ v: t, n: count(t) })).filter((x) => x.n);
-  writeFileSync(join(ROOT, "assets", "data", "zonas.json"), JSON.stringify({ zonas, ciudades, tipos, total: visibles.length }));
+  writeFileSync(join(ROOT, "assets", "data", "zonas.json"), JSON.stringify({ zonas, ciudades, tipos, total: actuales.length }));
   // Cobertura por provincia/isla (la usa scripts/zona-del-dia.mjs para los posts diarios automáticos).
   const cobertura = {};
   for (const p of visibles) {

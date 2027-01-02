@@ -44,6 +44,7 @@ relacionados:
   - navidad-en-santander
   - navidad-en-lugo
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-06'
 ---
 Asturias ya está iluminada. **Gijón** y **Oviedo** encendieron sus luces el **27 de noviembre**, **Avilés** lo hace el **4 de diciembre** y **Cangas de Onís** el **5**, con un espectáculo de **120 drones** junto al Puente Romano.
 

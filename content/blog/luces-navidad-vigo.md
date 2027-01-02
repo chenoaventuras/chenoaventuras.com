@@ -51,6 +51,7 @@ relacionados:
   - navidad-en-ourense
   - navidad-en-santiago-de-compostela
   - pistas-de-hielo-navidad-2026
+hasta: '2027-01-17'
 ---
 **Doce millones de luces LED**, un árbol que cada año intenta ser el más alto de España y una ciudad entera que sale a la calle para verlo encender. La **Navidad de Vigo** es ya una escapada en sí misma, y este año empieza antes que casi ninguna.
 

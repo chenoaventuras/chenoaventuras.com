@@ -35,6 +35,7 @@ faq:
   - q: "¿Son gratis?"
     a: "Casi todas son en la calle y gratis. FITUR sí tiene entrada, y en la Calçotada de Valls se paga la degustación."
 updated: 2027-01-02
+hasta: '2027-01-31'
 ---
 Enero no se acaba con los Reyes. Es el mes de las <strong>máscaras, las hogueras y los diablos</strong>: fiestas antiguas, en pueblos pequeños, de las que no se parecen a nada.
 
