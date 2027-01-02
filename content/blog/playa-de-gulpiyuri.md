@@ -25,7 +25,7 @@ actividades:
 faqTitulo: "Dudas sobre Gulpiyuri"
 faq:
   - q: "¿Cómo llegar a la playa de Gulpiyuri?"
-    a: "Por la A-8, salida 306 (Naves-Villahormes). Deja el coche en Naves o en la playa de San Antolín y camina unos 10-15 minutos. Está a 15 km de Llanes y 19 de Ribadesella."
+    a: "Por la A-8, salida 306 (Naves-Villahormes). Deja el coche en Naves o en la playa de San Antolín y camina unos 10-15 minutos: no se puede llegar en coche hasta la playa. Está a 15 km de Llanes y 19 de Ribadesella."
   - q: "¿Cómo se formó la playa de Gulpiyuri?"
     a: "Por el hundimiento del techo de una cueva marina, que dejó una dolina por la que entra el agua del mar a través de un túnel."
   - q: "¿Por qué Gulpiyuri tiene agua si no está junto al mar?"
@@ -34,8 +34,6 @@ faq:
     a: "Con marea alta, sobre todo en mareas vivas. En marea baja se queda casi sin agua."
   - q: "¿A qué hora hay marea alta en Gulpiyuri?"
     a: "Cambia cada día: hay dos pleamares, separadas unas 12 horas y media. En días de luna llena o nueva suele caer entre las 17:30 y las 19:45 en horario de verano, y una hora antes en invierno. Confirma la hora en la tabla de mareas de Llanes."
-  - q: "¿Cómo se llega a la playa de Gulpiyuri?"
-    a: "Por la A-8, salida 306 (Naves – Villahormes). Aparca en Naves o en la playa de San Antolín y sigue a pie unos 10-15 minutos. No se puede llegar en coche hasta la playa."
   - q: "¿Se puede ir a Gulpiyuri en tren?"
     a: "Sí. El apeadero más cercano es Villahormes, de la línea de vía estrecha de Renfe, a unos 2 km a pie. Hay pocos trenes al día, así que mira antes la vuelta."
   - q: "¿Dónde aparcar para ir a Gulpiyuri?"

@@ -2,7 +2,7 @@
 title: 'Hoces del Duratón: buitres, la ermita de San Frutos y kayak'
 seoTitle: 'Hoces del Duratón: San Frutos, buitres y cómo llegar'
 seoDescription: 'Hoces del Duratón (Segovia): la ermita de San Frutos y sus buitres, a hora y media de Madrid. Cómo llegar, cuánto se anda, kayak y qué ver en Sepúlveda.'
-updated: 2026-12-15
+updated: 2027-01-02
 date: 2026-10-20T08:00:00.000Z
 lugar: 'Hoces del Duratón'
 lat: 41.3246
@@ -17,8 +17,6 @@ faqTitulo: "Dudas sobre las Hoces del Duratón"
 faq:
   - q: "¿Cuándo es parque natural las Hoces del Duratón?"
     a: "Desde 1989."
-  - q: "¿Cuántos buitres hay en las Hoces del Duratón?"
-    a: "Los censos citados hablan de más de 700 parejas de buitre leonado."
   - q: "¿Cómo se llega a la ermita de San Frutos?"
     a: "Desde Villaseca, por una pista de unos 4 km hasta el aparcamiento de San Frutos, y desde allí unos 20 minutos andando."
   - q: "¿Se puede hacer kayak en las Hoces del Duratón?"
@@ -28,7 +26,7 @@ faq:
   - q: "¿Qué es La Cuchillada?"
     a: "Una grieta en la roca junto a la ermita. Según la leyenda, la abrió San Frutos con su cayado para escapar de sus perseguidores."
   - q: "¿Hay buitres en las Hoces del Duratón?"
-    a: "Sí, una de las mayores colonias de buitres leonados de Europa."
+    a: "Sí, una de las mayores colonias de buitres leonados de Europa: los censos hablan de más de 700 parejas."
   - q: "¿Dónde están las Hoces del Duratón?"
     a: "En el nordeste de Segovia, entre Sepúlveda y el embalse de Burgomillodo, a hora y media de Madrid."
   - q: "¿Cuánto cuesta visitar las Hoces del Duratón?"

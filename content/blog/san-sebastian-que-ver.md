@@ -27,8 +27,6 @@ actividades:
 actividadesTitulo: 'Actividades en San Sebastián'
 faqTitulo: "Dudas sobre San Sebastián"
 faq:
-  - q: "¿Cuándo empezó el Festival de Cine de San Sebastián?"
-    a: "En 1953."
   - q: "¿Por qué el centro de San Sebastián parece tan ordenado?"
     a: "Porque tras el incendio de 1813 se reconstruyó con calles rectas."
   - q: "¿Qué ver en San Sebastián en un día?"
@@ -46,9 +44,10 @@ faq:
   - q: "¿Cuántas playas tiene San Sebastián?"
     a: "Tres principales: la Concha, Ondarreta (a continuación, más tranquila) y la Zurriola, en Gros, la playa de los surfistas."
   - q: "¿Cuándo es el Festival de Cine de San Sebastián?"
-    a: "En septiembre, con proyecciones en el Kursaal y el Teatro Victoria Eugenia y estrellas de cine por la ciudad."
+    a: "En septiembre, cada año desde 1953, con proyecciones en el Kursaal y el Teatro Victoria Eugenia y estrellas de cine por la ciudad."
 guia: /assets/guias/guia-gipuzkoa-chenoaventuras.pdf
 guiaTitulo: 'Guía Gipuzkoa en PDF'
+updated: 2027-01-02
 ---
 Una bahía en forma de concha, con una isla en medio y dos montes a los lados, una playa urbana considerada de las más bonitas de Europa, una Parte Vieja donde cada bar compite por el mejor pintxo y una ciudad elegante de balnearios de la Belle Époque. **San Sebastián** (Donostia) es de esas ciudades que enamoran en el primer paseo.
 

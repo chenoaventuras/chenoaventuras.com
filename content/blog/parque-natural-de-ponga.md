@@ -25,10 +25,8 @@ actividades:
 actividadesTitulo: 'Planes cerca de Ponga'
 faqTitulo: "Dudas sobre Ponga"
 faq:
-  - q: "¿Cuándo es parque natural Ponga?"
-    a: "Desde la Ley 4/2003; ocupa casi todo el concejo, con unas 20.500 hectáreas."
   - q: "¿Qué es el Parque Natural de Ponga?"
-    a: "Un parque natural y Reserva de la Biosfera en el oriente de Asturias."
+    a: "Un espacio protegido y Reserva de la Biosfera en el oriente de Asturias. Es parque natural desde 2003 y ocupa casi todo el concejo: unas 20.500 hectáreas."
   - q: "¿Cuánto mide?"
     a: "Unas 20.533 hectáreas."
   - q: "¿Qué ver?"
@@ -39,6 +37,7 @@ faq:
     a: "En San Juan de Beleño."
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
+updated: 2027-01-02
 ---
 Un parque de **más de 20.000 hectáreas** de bosque, caliza y valles verdes en el corazón de la Cordillera Cantábrica. El **Parque Natural de Ponga** protege uno de los hayedos mejor conservados de Asturias y tiene pueblos de montaña casi intactos.
 
