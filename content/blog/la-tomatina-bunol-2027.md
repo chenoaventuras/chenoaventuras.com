@@ -49,6 +49,7 @@ faq:
     a: "En tren de Cercanías, que suele reforzarse ese día. Aparcar en el pueblo es muy difícil."
   - q: "¿Qué hay que llevar?"
     a: "Gafas de buceo o protección ocular, ropa que no te importe tirar y calzado cerrado. Protege el móvil con una funda estanca."
+updated: 2027-01-02
 ---
 La **Tomatina de Buñol** es una de las fiestas más divertidas de España: una batalla de tomates en la que participan decenas de miles de personas. Se celebra cada año el **último miércoles de agosto** en **Buñol**, a unos 40 km de Valencia.
 
@@ -86,6 +87,8 @@ En **2027**, ese día sería el **miércoles 25 de agosto**. Te cuento cómo fun
 <p>Si te gustan las fiestas, mira también las <a href="/blog/fallas-valencia-2027.html">Fallas de Valencia 2027</a>, <a href="/blog/san-fermin-pamplona-2027.html">San Fermín</a> o <a href="/blog/hogueras-san-juan-alicante-2027.html">las Hogueras de San Juan</a>.</p>
 
 <!--actividades-->
+
+<p>🍷 Siguiendo la A-3 hacia Madrid llegas a <a href="/blog/requena-que-ver.html">Requena</a>, con cuevas bajo la plaza y bodegas.</p>
 
 <!--faq-->
 

@@ -48,6 +48,7 @@ actividades:
     u: "https://www.civitatis.com/es/valencia/taller-paella-valenciana/"
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
+updated: 2027-01-02
 ---
 Un río que ya no tiene agua y se ha convertido en un parque de 9 kilómetros, unos edificios blancos que parecen naves espaciales, una torre gótica con 207 escalones, el mercado más bonito de España y un lago de arrozales donde el sol se pone sobre el agua. **Valencia** lo tiene todo, y además a pie de playa.
 
@@ -141,6 +142,8 @@ Te cuento qué ver en Valencia, cómo organizarte, dónde comer una **paella de 
 <p>🏰 A 35 minutos en Cercanías: <a href="/blog/cullera-que-ver.html">Cullera</a>, con castillo, playa y arroces.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/ciudad-de-las-artes-y-las-ciencias-valencia.html">Ciudad de las Artes y las Ciencias</a> y <a href="/blog/iglesia-de-san-nicolas-valencia.html">la iglesia de San Nicolás</a>.</p>
+
+<p>🍷 A 50 minutos por la A-3 tienes <a href="/blog/requena-que-ver.html">Requena</a>: cuevas medievales por 4 € y cata de vinos.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

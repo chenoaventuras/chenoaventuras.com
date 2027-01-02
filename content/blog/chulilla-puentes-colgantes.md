@@ -43,6 +43,7 @@ faq:
     a: "A unos 60 km, alrededor de una hora en coche por la A-3 o por la CV-35."
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
+updated: 2027-01-02
 ---
 Un pueblo blanco encaramado en lo alto de un cañón, un castillo árabe vigilando desde arriba, un río verde turquesa que corre entre paredes de roca de más de cien metros y dos **puentes colgantes** que se balancean sobre el agua. **Chulilla**, a una hora de Valencia, tiene una de las rutas de senderismo más espectaculares y fáciles de la Comunidad Valenciana.
 
@@ -97,6 +98,8 @@ Te cuento cómo es la ruta paso a paso, cuánto miden los puentes, el Charco Azu
 <p>Si te gustan las rutas con puentes y pasarelas, apúntate también las <a href="/blog/pasarelas-de-alquezar.html">pasarelas de Alquézar</a> o el <a href="/blog/caminito-del-rey.html">Caminito del Rey</a>. Y si estás por Valencia, te cuento la ciudad en <a href="/blog/valencia-que-ver.html">qué ver en Valencia</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Madruga o ve entre semana</b>: la ruta es otra sin gente.</li><li><b>Agua y gorra</b>: hay tramos largos al sol.</li><li><b>Cruza los puentes de uno en uno</b> si hay mucha gente, y sin saltar.</li><li><b>Guarda fuerzas para la subida</b>: volver al pueblo cuesta.</li><li><b>Mira hacia arriba</b>: verás escaladores en las paredes del cañón.</li></ul></div>
+
+<p>🍷 ¿Tienes más días? A 45 minutos en coche está <a href="/blog/requena-que-ver.html">Requena</a>, con 22 cuevas bajo la plaza y bodegas.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

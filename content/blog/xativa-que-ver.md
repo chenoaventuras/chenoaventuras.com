@@ -50,6 +50,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
+updated: 2027-01-02
 ---
 Un castillo gigantesco que recorre la cresta de una sierra, una ciudad con casi mil fuentes y un museo donde un **rey cuelga boca abajo** desde hace décadas. **Xàtiva** tiene historia de sobra: aquí nacieron dos papas Borja y aquí se fabricó el primer papel de Europa.
 
@@ -100,6 +101,8 @@ Te cuento qué ver y cómo organizar la subida al castillo 👇
 <p>🎬 El castillo aparece en la serie «Andor»: mira <a href="/blog/star-wars-en-espana.html">los lugares de Star Wars en España</a>.</p>
 
 <p>🏖️ ¿Castillo y playa el mismo día? <a href="/blog/cullera-que-ver.html">Cullera</a> tiene las dos cosas.</p>
+
+<p>🕳️ Otra escapada de interior desde Valencia: <a href="/blog/requena-que-ver.html">las cuevas y bodegas de Requena</a>.</p>
 
 <!--faq-->
 
