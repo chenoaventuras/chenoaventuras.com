@@ -36,7 +36,7 @@ faq:
     a: "Potaje de berzas, frixuelos y queso de Genestoso."
   - q: "¿A qué distancia está de Oviedo?"
     a: "A unos 84-91 km."
-updated: 2026-11-01
+updated: 2027-01-02
 guia: /assets/guias/guia-asturias-occidente-chenoaventuras.pdf
 guiaTitulo: 'Guía Occidente de Asturias en PDF'
 ---
@@ -73,8 +73,8 @@ Te cuento qué ver, qué comer y qué fiestas no te puedes perder 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cangas-del-narcea-que-ver/ayto.webp" alt="Ayuntamiento de Cangas del Narcea" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El ayuntamiento</h3><p>Un edificio señorial en el centro.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cangas-del-narcea-que-ver/rios.webp" alt="Confluencia de ríos en Cangas del Narcea" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Entre dos ríos</h3><p>La villa se asienta entre ríos.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cangas-del-narcea-que-ver/regla.webp" alt="Regla de Naviego en Cangas del Narcea" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Regla de Naviego</h3><p>Un paisaje de valles verdes y aldeas.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cangas-del-narcea-que-ver/corias.webp" alt="Fachada del Parador de Corias" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El Monasterio de Corias</h3><p>Hoy es Parador, con una fachada monumental.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cangas-del-narcea-que-ver/corias2.webp" alt="Entrada del Parador de Corias" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La entrada</h3><p>Con vagonetas de mina como recuerdo.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cangas-del-narcea-que-ver/corias2.webp" alt="Fachada del Monasterio de Corias, hoy Parador" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El Monasterio de Corias</h3><p>Hoy es Parador, con una fachada monumental.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cangas-del-narcea-que-ver/corias.webp" alt="Entrada del Parador de Corias" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La entrada</h3><p>Con vagonetas de mina como recuerdo.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cangas-del-narcea-que-ver/corias3.webp" alt="Interior de la iglesia del monasterio de Corias" loading="lazy" decoding="async" /><span class="gcard__n">07</span></div><div class="gcard__body"><h3>La sacristía</h3><p>Un interior de piedra y madera.</p></div></li>
 </ol>
 

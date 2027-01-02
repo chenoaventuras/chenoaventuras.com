@@ -3,7 +3,7 @@ title: 'Reserva de Muniellos: cómo visitar el mayor robledal de España (permis
 seoTitle: 'Bosque de Muniellos: cómo pedir el permiso para 2027 y ruta'
 seoDescription: 'El plazo para visitar el bosque de Muniellos en 2027 ya está abierto: cómo pedir el permiso paso a paso, cuándo confirmarlo, qué días cierra y cómo es la ruta.'
 date: 2026-10-24T10:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Reserva de Muniellos'
 lat: 43.0356
 lng: -6.6817
@@ -85,10 +85,10 @@ Te cuento cómo conseguir el permiso, qué ver y cómo prepararte 👇
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Muniellos</h2><p>Bosque, lagunas y silencio.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/muniellos-que-ver/portada.webp" alt="Bosque de Muniellos en Asturias" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>El bosque</h3><p>Robles centenarios en la reserva.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/muniellos-que-ver/m2.webp" alt="Camino en el bosque de Muniellos" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Un camino</h3><p>Un sendero entre árboles.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/muniellos-que-ver/m3.webp" alt="Interior del robledal de Muniellos" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El robledal</h3><p>Uno de los bosques más grandes de roble de España.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/muniellos-que-ver/m4.webp" alt="Bosque de Muniellos con luz" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>La luz</h3><p>La luz del bosque cambia con las estaciones.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/muniellos-que-ver/m5.webp" alt="Robles en Muniellos" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>Los robles</h3><p>Árboles de gran porte.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/muniellos-que-ver/m2.webp" alt="Salto de agua en un arroyo de Muniellos, con hojas de otoño" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Los arroyos</h3><p>El agua baja por todo el bosque y acompaña buena parte de la ruta.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/muniellos-que-ver/m3.webp" alt="Pequeña cascada entre rocas con musgo en Muniellos" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las cascadas y el musgo</h3><p>Saltos pequeños entre piedras cubiertas de musgo, señal de la humedad del lugar.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/muniellos-que-ver/m4.webp" alt="Laguna de aguas oscuras rodeada de bosque en Muniellos" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Las lagunas</h3><p>Aguas oscuras y quietas en la parte alta de la reserva.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/muniellos-que-ver/m5.webp" alt="Camino y río entre árboles en Muniellos" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El camino junto al río</h3><p>El sendero avanza a la sombra, pegado al agua.</p></div></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
