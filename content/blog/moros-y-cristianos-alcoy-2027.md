@@ -98,6 +98,8 @@ En **2027** son el **24, 25 y 26 de abril**, de sábado a lunes. Te cuento qué 
 
 <p>📅 Todas las fechas, en el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a>.</p>
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-abril-2027.html">las fiestas de abril de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas de 2027 según el <a href="https://www.elperiodic.com/alcoi/pleno-extraordinario-alcoy-aprueba-festivos-locales-para-2027_1084760" target="_blank" rel="noopener">acuerdo del Pleno de Alcoy</a> (consultado el 29 de diciembre de 2026). Otros datos, del Ayuntamiento y la Asociación de San Jorge; las horas pueden cambiar. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:MOROS_Y_CRISTIANOS_ALCOI_(1).jpg" target="_blank" rel="noopener">Pacodonderis</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:MOROS_Y_CRISTIANOS_ALCOI_(10).jpg" target="_blank" rel="noopener">Pacodonderis</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Moros_y_Cristianos_2014_(14125670595).jpg" target="_blank" rel="noopener">Enrique Blasco</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Moros_y_Cristianos_2014_(14145723963).jpg" target="_blank" rel="noopener">Enrique Blasco</a> (CC BY 2.0).</p>

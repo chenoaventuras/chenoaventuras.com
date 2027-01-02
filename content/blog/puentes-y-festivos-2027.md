@@ -118,6 +118,8 @@ El calendario laboral de **2027** ya está publicado en el BOE. Estas son las fe
 
 <p>📅 Más planes del mes, en <a href="/blog/fiestas-marzo-2027.html">las fiestas de marzo de 2027</a>.</p>
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-abril-2027.html">las fiestas de abril de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Festivos según la resolución de la Dirección General de Trabajo con el calendario laboral de 2027, publicada en el <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254" target="_blank" rel="noopener">BOE</a> (consultada el 1 de enero de 2027). No incluye fiestas locales, salvo las que se citan. En la Val d'Aran, el festivo del 29 de marzo se cambia por el 17 de junio.</p>

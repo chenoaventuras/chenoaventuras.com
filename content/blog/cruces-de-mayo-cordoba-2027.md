@@ -102,6 +102,8 @@ En **2027** son del **28 de abril al 2 de mayo**. Dónde verlas y cómo no agobi
 
 <!--faq-->
 
+<p>📅 Más planes del mes, en <a href="/blog/fiestas-abril-2027.html">las fiestas de abril de 2027</a>.</p>
+
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
 <p class="guide__note">Fechas según el calendario de fiestas populares del Ayuntamiento de Córdoba (acuerdo 1215/26 de la Junta de Gobierno Local), que admite cambios puntuales. Horarios y número de cruces, de 2026. Consultado el 29 de diciembre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cruces_de_mayo_2007_(481702023).jpg" target="_blank" rel="noopener">pedronchi from Madrid, España</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Cruces_de_mayo_2007_(481701689).jpg" target="_blank" rel="noopener">pedronchi from Madrid, España</a> (CC BY 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Batalla_de_las_flores_02.jpg" target="_blank" rel="noopener">Edmundo Sáez</a> (CC BY-SA 4.0).</p>

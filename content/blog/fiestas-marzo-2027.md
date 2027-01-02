@@ -36,6 +36,7 @@ faq:
     a: "No, pero van pegadas: la cremà es el viernes 19 y el Domingo de Ramos, el 21. Puedes ver las dos en el mismo viaje."
   - q: "¿Cuándo cambia la hora en marzo de 2027?"
     a: "En la madrugada del domingo 28 de marzo, Domingo de Resurrección. A las 2:00 serán las 3:00, así que esa noche se duerme una hora menos."
+updated: 2027-01-02
 ---
 Marzo de 2027 viene muy cargado: <strong>fuego en Valencia</strong>, cerezos en flor, el último gran carnaval del año y, este año, también la <strong>Semana Santa entera</strong>.
 
@@ -83,7 +84,7 @@ Aquí tienes el <strong>calendario de marzo de 2027</strong> y las fiestas que m
 
 <!--faq-->
 
-<p>📅 ¿Otro mes? Mira las <a href="/blog/fiestas-febrero-2027.html">fiestas de febrero</a>, el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a> y los <a href="/blog/puentes-y-festivos-2027.html">puentes y festivos del año</a>.</p>
+<p>📅 ¿Otro mes? Mira las <a href="/blog/fiestas-febrero-2027.html">fiestas de febrero</a>, las <a href="/blog/fiestas-abril-2027.html">fiestas de abril</a>, el <a href="/blog/fiestas-espana-2027.html">calendario de fiestas de España 2027</a> y los <a href="/blog/puentes-y-festivos-2027.html">puentes y festivos del año</a>.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
