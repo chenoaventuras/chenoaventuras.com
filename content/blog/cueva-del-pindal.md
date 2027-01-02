@@ -36,7 +36,7 @@ faq:
     a: "Bisontes, caballos, ciervos y un mamut, entre otras."
   - q: "¿Se puede visitar toda?"
     a: "Solo se abre al público el sector oriental."
-updated: 2026-12-29
+updated: 2027-01-02
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---
@@ -74,7 +74,7 @@ Te cuento qué se ve, cómo visitarla y qué hay cerca 👇
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-del-pindal/portada.webp" alt="Entrada a la cueva del Pindal" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La entrada</h3><p>La boca de la cueva, cerca del acantilado.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-del-pindal/interior.webp" alt="Interior de la cueva del Pindal" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El interior</h3><p>Una galería con formaciones de caliza.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-del-pindal/interior2.webp" alt="Pinturas en la cueva del Pindal" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las pinturas</h3><p>Los paneles de arte rupestre se ven en un recorrido guiado.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-del-pindal/interior2.webp" alt="Boca de la cueva del Pindal vista desde la entrada" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El camino a las pinturas</h3><p>Pasada la entrada, la galería se adentra en la roca. Los paneles de arte rupestre están dentro y se ven con guía.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-del-pindal/bajada.webp" alt="Camino hacia la cueva del Pindal" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El camino</h3><p>Un sendero lleva a la cueva desde Pimiango.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/cueva-del-pindal/capilla.webp" alt="Capilla de Santu Medé en Pimiango" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La capilla de Santu Medé</h3><p>Un lugar tranquilo cerca de la cueva.</p></div></li>
 </ol>

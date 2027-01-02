@@ -36,6 +36,7 @@ faq:
     a: "Gaviotas, ánades y otras aves; se han visto nutrias."
 guia: /assets/guias/guia-asturias-occidente-chenoaventuras.pdf
 guiaTitulo: 'Guía Occidente de Asturias en PDF'
+updated: 2027-01-02
 ---
 Una playa de **arena fina oscura**, con **dunas, marismas y un estuario**, protegida como **reserva natural parcial**. **Barayo** está entre Navia y Valdés, en la costa occidental de Asturias, y es de las más salvajes de la región.
 
@@ -61,8 +62,8 @@ Te cuento cómo llegar, qué ver y las normas del lugar 👇
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-barayo/portada.webp" alt="Playa de Barayo con dunas" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La playa de Barayo</h3><p>Una playa muy abierta, con dunas y poca gente.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-barayo/playa2.webp" alt="Playa de Barayo vista desde lo alto" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Desde lo alto</h3><p>La bahía y el arenal entre montañas.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-barayo/playa3.webp" alt="Arena y rocas con marea baja en Barayo" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Con marea baja</h3><p>Al bajar el mar aparecen rocas y charcos.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-barayo/playa4.webp" alt="Oleaje y roca en la playa de Barayo" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El oleaje</h3><p>El Cantábrico llega con fuerza a esta costa.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-barayo/playa3.webp" alt="Arenal y vegetación de duna en la playa de Barayo" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El arenal y la duna</h3><p>Arena ancha, plantas de duna y un monte verde que cierra la playa.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/playa-de-barayo/playa4.webp" alt="Canales y charcos en la arena de Barayo con marea baja" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Con marea baja</h3><p>Al bajar el mar quedan canales y charcos dibujados en la arena.</p></div></li>
 </ol>
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
