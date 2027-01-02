@@ -429,6 +429,7 @@ export const POST_GUIDES = {
   "luarca-que-ver": {"title":"Guía Occidente de Asturias","file":"/assets/guias/guia-asturias-occidente-chenoaventuras.pdf"},
   "lugares-colombinos-huelva": {"title":"Guía Huelva","file":"/assets/guias/guia-huelva-chenoaventuras.pdf"},
   "lugo-que-ver": {"title":"Guía Lugo y Ourense","file":"/assets/guias/guia-lugo-ourense-chenoaventuras.pdf"},
+  "luminarias-san-bartolome-de-pinares-2027": {"title":"Guía Ávila","file":"/assets/guias/guia-avila-chenoaventuras.pdf"},
   "madrid-fantasmas-leyendas": {"title":"Guía Madrid curioso","file":"/assets/guias/guia-madrid-curioso-chenoaventuras.pdf"},
   "magicas-navidades-torrejon": {"title":"Guía Mágicas Navidades de Torrejón 2026","file":"/assets/guias/guia-magicas-navidades-torrejon-chenoaventuras.pdf"},
   "mahon-menorca": {"title":"Guía Menorca","file":"/assets/guias/guia-menorca-chenoaventuras.pdf"},

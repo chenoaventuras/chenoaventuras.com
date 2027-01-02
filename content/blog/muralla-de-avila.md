@@ -39,6 +39,7 @@ faq:
     a: "En invierno, no. De finales de marzo a finales de octubre, sí."
 guia: /assets/guias/guia-avila-chenoaventuras.pdf
 guiaTitulo: 'Guía Ávila en PDF'
+updated: 2027-01-02
 ---
 Dos kilómetros y medio de piedra, 87 torres y ni un hueco. La **muralla de Ávila** es la muralla medieval mejor conservada de España, y no solo se mira: **se camina por arriba**, entre las almenas, con la ciudad a un lado y la sierra al otro.
 
@@ -77,6 +78,8 @@ Cuánto cuesta, por dónde se sube y la hora en la que es gratis 👇
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Abrígate</b>: Ávila está a más de 1.100 metros y arriba siempre corre el aire.</li><li><b>Con carrito</b>: hay escaleras y suelo irregular. Mejor mochila.</li><li><b>Guarda la entrada</b>: la necesitas para el segundo tramo.</li><li><b>Después</b>: unas yemas de Santa Teresa o un chuletón, que para eso has andado.</li></ul></div>
 
 Sigue con [qué ver en Ávila](/blog/avila-que-ver.html) y, si vas en primavera, con su [Semana Santa](/blog/semana-santa-avila-2027.html).
+
+<p>🐎 El sábado 16 de enero de 2027, a 27 km, cien caballos cruzan las hogueras en <a href="/blog/luminarias-san-bartolome-de-pinares-2027.html">las Luminarias de San Bartolomé de Pinares</a>.</p>
 
 <!--faq-->
 
