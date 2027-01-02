@@ -106,7 +106,7 @@ Te cuento qué ver en Vitoria, cómo organizarte, dónde está el mejor ambiente
 <div class="guide__head"><span class="eyebrow">Cerca</span><h2>Escapadas desde Vitoria</h2></div>
 <ul>
 <li><strong>El Valle Salado de Añana</strong> (a unos 30 km): unas salinas de interior con miles de años de historia, terrazas de madera y manantiales de agua unas seis veces más salada que el mar. Se visitan con guía e incluso puedes meter los pies en las balsas.</li>
-<li><strong>Laguardia y la Rioja Alavesa</strong> (unos 45 km): pueblo amurallado sobre bodegas subterráneas. Te lo cuento en <a href="/blog/laguardia-que-ver.html">qué ver en Laguardia</a>.</li>
+<li><strong>Laguardia y la Rioja Alavesa</strong> (unos 45 km): pueblo amurallado sobre bodegas subterráneas. Te lo cuento en <a href="/blog/laguardia-que-ver.html">qué ver en Laguardia</a>. Al lado tienes las <a href="/blog/elciego-que-ver.html">bodegas de Elciego</a>, con Marqués de Riscal y el hotel de Gehry.</li>
 <li><strong>El Condado de Treviño</strong> (unos 15 km): un trozo de Burgos rodeado por Álava. Te cuento por qué en <a href="/blog/condado-de-trevino.html">el post del Condado de Treviño</a>.</li>
 <li><strong>El Salto del Nervión</strong>: la cascada más alta de la península, en el límite con Burgos. Aquí tienes <a href="/blog/salto-del-nervion.html">cuándo ir y cómo llegar</a>.</li>
 <li><strong>Los embalses de Ullíbarri-Gamboa</strong>: a 15 minutos, con playas de interior para el verano.</li>
