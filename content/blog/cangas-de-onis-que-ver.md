@@ -1,7 +1,7 @@
 ---
-title: 'Qué ver en Cangas de Onís: el puente «romano», la capilla de la Santa Cruz y la capital del primer reino'
-seoTitle: 'Cangas de Onís: qué ver, el puente y cómo llegar'
-seoDescription: 'Cómo llegar a Cangas de Onís y qué ver: el puente «romano» sobre el Sella, la capilla de la Santa Cruz, sus fiestas y la subida a Covadonga.'
+title: 'Cangas de Onís: cómo llegar y qué ver en la primera capital de Asturias'
+seoTitle: 'Cómo llegar a Cangas de Onís y qué ver: coche y autobús'
+seoDescription: 'Cómo llegar a Cangas de Onís en coche, autobús o tren desde Oviedo, Gijón, Santander o Madrid: km, tiempos y carreteras. Y qué ver: el puente y la Santa Cruz.'
 date: 2026-10-24T10:00:00.000Z
 lugar: 'Cangas de Onís'
 lat: 43.3513
@@ -23,7 +23,7 @@ actividades:
   - t: "🛶 Descenso del Sella en canoa"
     u: "https://www.civitatis.com/es/cangas-onis/descenso-sella/"
 faqTitulo: "Dudas sobre Cangas de Onís"
-updated: 2026-12-28
+updated: 2027-01-02
 faq:
   - q: "¿Cuánto tiempo fue capital Cangas de Onís?"
     a: "Según varias fuentes, hasta el año 774, cuando la corte se trasladó a Pravia; después Oviedo se convertiría en la capital definitiva. Los historiadores recuerdan que la corte fue itinerante en los primeros tiempos."
@@ -36,9 +36,11 @@ faq:
   - q: "¿Por qué es importante Cangas de Onís?"
     a: "Fue capital del Reino de Asturias hasta el año 774, tras la batalla de Covadonga."
   - q: "¿A qué distancia está de Oviedo?"
-    a: "A unos 75 km por carretera, aproximadamente una hora en coche. Desde Gijón hay unos 70 km y desde Santander, unos 135 km."
+    a: "A unos 75 km por carretera, algo más de una hora en coche por la A-64, la N-634 y la N-625. Desde Gijón hay unos 70 km y desde Santander, unos 135 km."
   - q: "¿Cómo llegar a Cangas de Onís en autobús?"
     a: "Con ALSA desde Oviedo: 16 conexiones al día de lunes a viernes y otro horario en fin de semana, entre 1 h 15 min y 1 h 45 min. Hay tres exprés en laborables, a las 9:30, 11:15 y 14:30."
+  - q: "¿Cómo ir de Cangas de Onís a Covadonga?"
+    a: "Son 11 km, unos 15 minutos: AS-114 hasta Soto de Cangas y AS-262 hasta el santuario."
   - q: "¿Hay tren a Cangas de Onís?"
     a: "No. La estación más cercana es Arriondas, en la línea de vía estrecha de Oviedo a Llanes; desde allí se sigue en autobús, unos 15 minutos."
   - q: "¿Cuánto tiempo hace falta?"
@@ -52,19 +54,31 @@ La **primera capital del reino de Asturias**, con un puente en arco sobre el rí
 
 Te cuento qué ver, su historia y qué hacer alrededor 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cangas de Onís</strong> se visita en un par de horas: el puente «romano» (medieval en realidad), la capilla de la Santa Cruz sobre un dolmen y el casco antiguo. Está a 11 km de Covadonga, 25 km de Ribadesella, 70 km de Gijón y 75 km de Oviedo, por lo que es la mejor base para los Picos de Europa.</div>
+<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Cangas de Onís está a <strong>75 km de Oviedo</strong> y a <strong>70 de Gijón</strong>, algo más de una hora en coche. Pasas por Arriondas y de ahí son 8 km por la N-625. <strong>Sin coche:</strong> autobús de ALSA desde Oviedo, 16 al día de lunes a viernes. No hay estación de tren: la más cercana es Arriondas.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Excursión a los lagos de Covadonga y Cangas de Onís. <a class="btn" href="https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
-
-<div class="article__callout"><strong>Cómo llegar, en corto:</strong> Cangas de Onís está a 25 km de Ribadesella, 70 km de Gijón y 75 km de Oviedo (alrededor de 1 h por la A-8 hasta Arriondas y luego la N-634). Desde aquí, Covadonga queda a 11 km por la AS-114. <strong>Sin coche:</strong> autobús de ALSA desde Oviedo, 16 al día de lunes a viernes y entre 1 h 15 y 1 h 45 de viaje.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌉</b><span>Puente «romano»</span></div><div><b>⛪</b><span>Capilla de la Santa Cruz</span></div><div><b>🏞️</b><span>Río Sella</span></div><div><b>🏔️</b><span>Picos de Europa</span></div><div><b>🍎</b><span>Sidra</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Cangas de Onís</h2><p>Distancias y tiempos aproximados en coche.</p></div>
+<div class="guide__howto"><ul class="guide__prices">
+<li><span>Desde <strong>Covadonga</strong></span><b>11 km · 15 min</b></li>
+<li><span>Desde <strong><a href="/blog/ribadesella-que-ver.html">Ribadesella</a></strong></span><b>25 km · 25 min</b></li>
+<li><span>Desde <strong>Gijón</strong></span><b>70 km · 1 h 5 min</b></li>
+<li><span>Desde <strong>Oviedo</strong></span><b>75 km · 1 h 5 min</b></li>
+<li><span>Desde <strong><a href="/blog/llanes-que-ver.html">Llanes</a></strong></span><b>50 km · 40 min</b></li>
+<li><span>Desde el <strong>aeropuerto de Asturias</strong></span><b>110 km · 1 h 30 min</b></li>
+<li><span>Desde <strong>Santander</strong></span><b>135 km · 1 h 40 min</b></li>
+<li><span>Desde <strong>Bilbao</strong></span><b>225 km · 2 h 45 min</b></li>
+<li><span>Desde <strong>León</strong></span><b>180 km · 2 h 20 min</b></li>
+<li><span>Desde <strong>Madrid</strong></span><b>500 km · 5 h 30 min</b></li>
+</ul><h3>🚗 En coche</h3><ul class="checklist" style="margin:0 0 1rem"><li><strong>Desde Oviedo, León o Madrid:</strong> A-64 (desde León y Madrid se llega por la A-66) y después N-634 hasta Arriondas.</li><li><strong>Desde Gijón:</strong> A-8 y luego la AS-260 por el mirador del Fito. Tiene curvas, pero también vistas al mar.</li><li><strong>Desde Santander o Bilbao:</strong> A-8 hasta Ribadesella y N-634 hasta Arriondas.</li></ul><p>Desde Arriondas, todos hacen lo mismo: <strong>8 km por la N-625</strong>, unos 10 minutos.</p><h3>🅿️ Dónde aparcar</h3><p>El sitio amplio es <strong>El Lleráu</strong>, a un paseo del puente. Suele ser gratis, pero en Semana Santa, verano y algunos fines de semana piden un pago. En agosto, llega temprano.</p><h3>🚌 En autobús y en tren</h3><p><strong>En autobús desde Oviedo:</strong> lo lleva ALSA. Desde el 3 de noviembre de 2026 hay <strong>16 conexiones al día de lunes a viernes</strong>. El primero sale hacia las 6:30 y el último, sobre las 21:35; de Cangas a Oviedo, entre las 6:15 y las 22:00. Los fines de semana el horario es otro: míralo antes. Tarda entre 1 h 15 min y 1 h 45 min, según las paradas, y el billete ronda los 7-11 €.</p><div style="overflow-x:auto;margin:1rem 0 1.6rem"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Autobús exprés (laborables)</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Salidas</th></tr></thead><tbody><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Oviedo → Cangas de Onís</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">9:30 · 11:15 · 14:30</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Cangas de Onís → Oviedo</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">11:15 · 13:15 · 17:15</td></tr></tbody></table></div><p>Los exprés solo paran en Nava, Infiesto, el Hospital del Oriente y Arriondas.</p><p><strong>En tren:</strong> Cangas de Onís no tiene estación. La más cercana es <strong>Arriondas</strong>, en la línea de vía estrecha Oviedo-Llanes (cerca de 1 h 45 min desde Oviedo), y desde allí hay autobús, unos 15 minutos.</p><p><strong>Desde Madrid:</strong> hay autobuses de ALSA con transbordo, de entre 7 y 8 horas y media.</p><p><strong>De Cangas a Covadonga y los lagos:</strong> en las fechas con la carretera cortada sale un autobús desde la estación de Cangas. Te cuento precio, aparcamientos y calendario en <a href="/blog/lagos-de-covadonga.html">cómo subir a los Lagos de Covadonga</a>. Y si prefieres no organizar nada, hay una <a href="https://www.civitatis.com/es/oviedo/excursion-covadonga/?aid=110968" target="_blank" rel="noopener sponsored">excursión desde Oviedo a Covadonga, Cangas de Onís y Lastres</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cangas+de+Onís" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Cangas de Onís: lo básico</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>🏛️ Historia</h3><p>Fue capital del Reino de Asturias hasta el año 774. Pelayo se estableció aquí y la batalla de Covadonga (722) tuvo lugar dentro de su término municipal.</p></div>
-<div class="guide__tip"><h3>🚗 Distancias</h3><p>Está a unos 75 km de Oviedo (1 h en coche) y a 11 km de Covadonga. Es el punto de partida para subir a Covadonga y a los lagos.</p></div>
+<div class="guide__tip"><h3>🚗 Distancias</h3><p>Está a unos 75 km de Oviedo (algo más de 1 h en coche) y a 11 km de Covadonga. Es el punto de partida para subir a Covadonga y a los lagos.</p></div>
 <div class="guide__tip"><h3>🧀 Qué probar</h3><p>Quesos de los Picos de Europa, miel y sidra. En octubre se celebran el Certamen del Queso de los Picos y la Feria de la Miel (confirma fechas).</p></div>
 </div>
 
@@ -88,18 +102,6 @@ Te cuento qué ver, su historia y qué hacer alrededor 👇
 
 <div class="guide__head"><span class="eyebrow">Fiestas</span><h2>Cuándo ir</h2></div>
 <p>La fiesta de <strong>San Antonio</strong> (junio) es la del patrón de la villa; el <strong>8 de septiembre</strong> es el día de Nuestra Señora de Covadonga, patrona de Asturias, con gran afluencia de peregrinos; y el <strong>25 de julio</strong> se celebra la Fiesta del Pastor en la Vega de Enol. <strong>Confirma fechas</strong> en el ayuntamiento.</p>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Cangas de Onís</h2><p>Distancias y tiempos aproximados en coche.</p></div>
-<div class="guide__howto"><ul class="guide__prices">
-<li><span>Desde <strong>Covadonga</strong></span><b>11 km · 15 min</b></li>
-<li><span>Desde <strong><a href="/blog/ribadesella-que-ver.html">Ribadesella</a></strong></span><b>25 km · 20 min</b></li>
-<li><span>Desde <strong>Gijón</strong></span><b>70 km · 1 h</b></li>
-<li><span>Desde <strong>Oviedo</strong></span><b>75 km · 1 h</b></li>
-<li><span>Desde el <strong>aeropuerto de Asturias</strong></span><b>110 km · 1 h 30 min</b></li>
-<li><span>Desde <strong>Santander</strong></span><b>135 km · 1 h 40 min</b></li>
-<li><span>Desde <strong>León</strong></span><b>180 km · 2 h 20 min</b></li>
-<li><span>Desde <strong>Madrid</strong></span><b>500 km · 5 h</b></li>
-</ul><p><strong>En coche:</strong> desde Oviedo, Gijón o Santander se va por la autovía del Cantábrico (A-8) hasta Arriondas o Ribadesella y desde allí por la N-634 o la AS-263. Cangas está en el cruce con la <strong>AS-114</strong>, la carretera que sigue hacia Covadonga y Panes.</p><p><strong>En autobús desde Oviedo:</strong> lo lleva ALSA. Desde el 3 de noviembre de 2026 hay <strong>16 conexiones al día de lunes a viernes</strong>. El primero sale hacia las 6:30 y el último, sobre las 21:35; de Cangas a Oviedo, entre las 6:15 y las 22:00. Los fines de semana el horario es otro: míralo antes. Tarda entre 1 h 15 min y 1 h 45 min, según las paradas, y el billete ronda los 7-11 €.</p><div style="overflow-x:auto;margin:1rem 0 1.6rem"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Autobús exprés (laborables)</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Salidas</th></tr></thead><tbody><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Oviedo → Cangas de Onís</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">9:30 · 11:15 · 14:30</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Cangas de Onís → Oviedo</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">11:15 · 13:15 · 17:15</td></tr></tbody></table></div><p>Los exprés solo paran en Nava, Infiesto, el Hospital del Oriente y Arriondas.</p><p><strong>En tren:</strong> Cangas de Onís no tiene estación. La más cercana es <strong>Arriondas</strong>, en la línea de vía estrecha Oviedo-Llanes (cerca de 1 h 45 min desde Oviedo), y desde allí hay autobús, unos 15 minutos.</p><p><strong>Desde Madrid:</strong> hay autobuses de ALSA con transbordo, de entre 7 y 8 horas y media.</p><p><strong>De Cangas a Covadonga y los lagos:</strong> en las fechas con la carretera cortada sale un autobús desde la estación de Cangas. Te cuento precio, aparcamientos y calendario en <a href="/blog/lagos-de-covadonga.html">cómo subir a los Lagos de Covadonga</a>. Y si prefieres no organizar nada, hay una <a href="https://www.civitatis.com/es/oviedo/excursion-covadonga/?aid=110968" target="_blank" rel="noopener sponsored">excursión desde Oviedo a Covadonga, Cangas de Onís y Lastres</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Cangas+de+Onís" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <p>👉 Para encajarlo todo: la ruta de <a href="/blog/asturias-en-4-dias.html">Asturias en 4 días</a>.</p>
 
