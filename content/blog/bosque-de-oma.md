@@ -54,6 +54,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
+updated: 2027-01-02
 ---
 Árboles con ojos, rayas de colores y figuras que solo aparecen si te colocas en el sitio justo. El **Bosque de Oma**, en Urdaibai, es una obra de arte **pintada sobre un bosque** por el escultor vasco **Agustín Ibarrola**.
 
@@ -77,7 +78,7 @@ El bosque original murió, pero hay uno nuevo. Te cuento cómo visitarlo 👇
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en el Bosque de Oma</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/bosque-de-oma/colores.webp" alt="Árboles pintados de colores en el Bosque de Oma" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Las rayas de colores</h3><p>Bandas de colores que cruzan varios árboles a la vez.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/bosque-de-oma/figuras.webp" alt="Figuras pintadas en el Bosque de Oma" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Las figuras</h3><p>Colócate en el punto marcado y verás cómo se forman.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/bosque-de-oma/circulo.webp" alt="Círculo blanco pintado en varios troncos del Bosque de Oma, que se completa desde un punto" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Las figuras</h3><p>Colócate en el punto marcado y verás cómo se forman.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/bosque-de-oma/santimamine.webp" alt="Cueva de Santimamiñe en Kortezubi" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Cueva de Santimamiñe</h3><p>Al lado del bosque: arte rupestre de hace más de 13.000 años (se visita con reserva).</p></div></li>
 </ol>
 
@@ -93,4 +94,4 @@ El bosque original murió, pero hay uno nuevo. Te cuento cómo visitarlo 👇
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Información consultada en octubre de 2026. Consulta las reservas en la web de la Diputación Foral de Bizkaia. Algunas fotos son del bosque original. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ABosque_de_Oma_%2810%29.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABosque_de_Oma_%2811%29.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABosque_de_Oma_%2815%29.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABosque_de_Oma_%2833%29.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASantimamine-Santimami%C3%B1e.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0).</p>
+<p class="guide__note">Información consultada en octubre de 2026. Consulta las reservas en la web de la Diputación Foral de Bizkaia. Algunas fotos son del bosque original. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Bosque_de_Oma_%2830%29.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABosque_de_Oma_%2810%29.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABosque_de_Oma_%2811%29.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABosque_de_Oma_%2815%29.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ABosque_de_Oma_%2833%29.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ASantimamine-Santimami%C3%B1e.JPG" target="_blank" rel="noopener">Simoncio</a> (CC BY-SA 4.0).</p>
