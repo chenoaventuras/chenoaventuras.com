@@ -406,7 +406,7 @@ function provOf(p) {
 
 // Post «Qué ver en X…»: su «hub» es X (sirve para que, al buscar X, salga el primero)
 function hubOf(p) {
-  const m = /^(?:qu[eé] (?:ver|hacer) en)\s+(.+?)(?:\s*[:–—-]\s|$)/i.exec(p.title.trim());
+  const m = /^(?:qu[eé] (?:ver|hacer) en|gu[ií]a de)\s+(.+?)(?:\s*[:–—-]\s|$)/i.exec(p.title.trim());
   return m ? norm(m[1]) : "";
 }
 
