@@ -35,7 +35,7 @@ faq:
   - q: "¿De dónde viene el nombre de Setenil?"
     a: "Según la leyenda, de «septem nihil» («siete veces nada»): los cristianos intentaron conquistarla siete veces sin éxito antes de tomarla en 1484."
   - q: "¿Cómo llegar a Setenil de las Bodegas?"
-    a: "En coche: está a 19 km de Ronda (unos 25 minutos), a unos 115 km de Sevilla (1 h 45 min) y a unos 100 km de Málaga (1 h 40 min). En autobús, desde Ronda, de lunes a sábado. Deja el coche en los aparcamientos de la entrada y entra andando, porque las calles bajo la roca son muy estrechas."
+    a: "En coche: está a 19 km de Ronda (unos 25 minutos), a unos 115 km de Sevilla (1 h 50 min) y a unos 100 km de Málaga (1 h 45 min). En autobús, desde Ronda, de lunes a sábado. Deja el coche en los aparcamientos de la entrada y entra andando, porque las calles bajo la roca son muy estrechas."
   - q: "¿A cuánto está Setenil de las Bodegas de Ronda?"
     a: "A 19 km: unos 25 minutos en coche o 45 en autobús."
   - q: "¿Hay autobús de Ronda a Setenil de las Bodegas?"
@@ -66,7 +66,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cadiz-chenoaventuras.pdf
 guiaTitulo: 'Guía Cádiz en PDF'
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 Hay pueblos blancos bonitos… y luego está **Setenil de las Bodegas**. Aquí, en vez de construir casas en una ladera, la gente aprovechó el tajo que abrió el río Trejo y **metió las casas debajo de la roca**: la propia piedra hace de tejado. Pasear por algunas calles es literalmente caminar por debajo de una montaña.
 
@@ -77,6 +77,36 @@ Te cuento qué ver, el origen de su curioso nombre y cómo llegar 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏠</b><span>Casas bajo la roca</span></div><div><b>🕳️</b><span>Cuevas de la Sombra</span></div><div><b>☀️</b><span>Cuevas del Sol</span></div><div><b>🗼</b><span>Torre del Homenaje</span></div><div><b>🌄</b><span>Miradores</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Setenil</h2></div>
+<div class="guide__howto"><p>Lo más práctico es ir en <strong>coche</strong>; desde Ronda se llega por Arriate. Distancias y tiempos aproximados:</p><ul class="guide__prices">
+<li><span>Desde <strong>Olvera</strong></span><b>15 km · 25 min</b></li>
+<li><span>Desde <strong><a href="/blog/ronda-que-ver.html">Ronda</a></strong></span><b>19 km · 25 min</b></li>
+<li><span>Desde <strong><a href="/blog/marbella-que-ver.html">Marbella</a></strong></span><b>78 km · 1 h 30 min</b></li>
+<li><span>Desde <strong>Málaga</strong></span><b>100 km · 1 h 45 min</b></li>
+<li><span>Desde <strong>Jerez</strong></span><b>105 km · 1 h 40 min</b></li>
+<li><span>Desde <strong>Sevilla</strong></span><b>115 km · 1 h 50 min</b></li>
+<li><span>Desde <strong>Cádiz</strong></span><b>135 km · 2 h</b></li>
+<li><span>Desde <strong>Granada</strong></span><b>170 km · 2 h 30 min</b></li>
+</ul><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Setenil+de+las+Bodegas" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
+<h3>🚗 Por qué carretera ir</h3>
+<ul class="checklist" style="margin:0 0 1rem"><li><strong>Desde Ronda:</strong> por Arriate y la CA-9122. Son curvas y campo, sin autovía.</li><li><strong>Desde Málaga:</strong> A-357 y luego A-367, en dirección a Ronda.</li><li><strong>Desde Marbella:</strong> A-397 hasta Ronda y de ahí por Arriate.</li><li><strong>Desde Sevilla:</strong> A-92 y después hacia Olvera. Setenil queda a 15 km.</li><li><strong>Desde Cádiz y Jerez:</strong> A-382 y A-384, por Arcos de la Frontera.</li><li><strong>Desde Granada:</strong> A-92 y después A-384, por Campillos.</li></ul>
+<p>Los últimos kilómetros son siempre por <strong>carretera comarcal</strong>. Cuenta con ello si vas de noche.</p>
+
+<h3>🚌 En autobús desde Ronda</h3>
+<p>La <strong>línea 66</strong> del Grupo Paco Pepe une Ronda y Setenil en <strong>45 minutos</strong>, pasando por Arriate. El billete cuesta <strong>2,32 €</strong> (tarifa de mayo de 2026). <strong>Los domingos y festivos no hay servicio.</strong></p>
+<div style="overflow-x:auto;margin:1rem 0 1.6rem"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Ronda → Setenil</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Setenil → Ronda</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Días</th></tr></thead><tbody><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">8:45 → 9:30</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">7:15 → 8:00</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Lunes a sábado</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">—</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">9:30 → 10:15</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Lunes a sábado</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">11:30 → 12:15</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">12:15 → 13:00</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Solo lunes a viernes</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">13:10 → 13:55</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">13:55 → 14:40</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Lunes a sábado</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">16:30 → 17:15</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">—</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Lunes a sábado</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">18:00 → 18:45</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">18:45 → 19:30</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Solo lunes a viernes</td></tr></tbody></table></div>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Plan de mañana, de lunes a sábado:</strong> sales de Ronda a las 8:45 y vuelves a las 13:55. Tienes más de cuatro horas en el pueblo.</li><li><strong>Plan de tarde, de lunes a viernes:</strong> sales a las 11:30, comes bajo la roca y vuelves a las 18:45.</li></ul>
+<p><strong>Desde Málaga</strong> hay un autobús directo de lunes a sábado laborable: sale a las <strong>14:00</strong> y llega a las <strong>17:15</strong> (13,88 €). El de vuelta sale de Setenil a las <strong>7:15</strong>, así que solo sirve si duermes allí. Mira tu fecha en los <a href="https://lineas.grupopacopepe.com/" target="_blank" rel="noopener">horarios de la compañía</a> antes de ir.</p>
+<h3>🚆 En tren</h3>
+<p>Setenil tiene estación, pero está a unos <strong>5 km del pueblo</strong>, en pleno campo, y paran muy pocos trenes al día. Es más práctico bajarse en <strong>Ronda</strong> y seguir en autobús, taxi o coche.</p>
+<h3>🧭 Sin coche y sin transbordos</h3>
+<p>Desde la costa o desde Sevilla, lo más cómodo es una excursión de un día que lo junta con Ronda: <a href="https://www.civitatis.com/es/malaga/excursion-ronda-setenil/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Ronda y Setenil desde Málaga</a>. Si ya estás allí, hay un <a href="https://www.civitatis.com/es/setenil-bodegas/free-tour-setenil-bodegas/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Setenil</a> que cuenta la historia de las casas bajo la roca.</p>
+<h3>🅿️ Dónde aparcar</h3>
+<p>No intentes llegar con el coche hasta las Cuevas del Sol o de la Sombra. Estas son las zonas más usadas, a unos <strong>10 minutos andando</strong> del centro:</p>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Entrada desde Ronda y Arriate, junto al colegio Virgen del Carmen:</strong> la más fácil si llegas por la CA-9122.</li><li><strong>Junto al campo de fútbol:</strong> gratis y solo de día. Es una buena segunda opción si la entrada está llena.</li><li><strong>Calle Ancha:</strong> otro aparcamiento municipal gratuito.</li></ul>
+<p>Ten en cuenta que la vuelta es <strong>cuesta arriba</strong>. En días de mucha gente, algunos visitantes cuentan que les cobraron unos euros en la zona de la entrada: mira la señalización. <strong>En autocaravana</strong>, no entres en el casco: el Camping El Nogalejo está a 1,2 km.</p>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Setenil</h2></div>
 <div class="guide__tips">
@@ -106,32 +136,6 @@ Te cuento qué ver, el origen de su curioso nombre y cómo llegar 👇
 <!--cerca-->
 <div class="guide__head"><span class="eyebrow">Qué ver cerca</span><h2>Para completar la escapada</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/ronda-que-ver.html">Ronda</a>:</strong> Puente Nuevo y el Tajo (a unos 25 minutos en coche).</li><li><strong><a href="/blog/grazalema.html">Grazalema</a>:</strong> el pinsapar y las mantas (a menos de una hora en coche).</li><li><strong><a href="/blog/juzcar-pueblo-pitufo.html">Júzcar</a>:</strong> el pueblo azul (a menos de una hora en coche).</li><li><strong><a href="/blog/caminito-del-rey.html">Caminito del Rey</a>:</strong> el camino sobre el desfiladero (a poco más de una hora en coche).</li></ul>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Setenil</h2></div>
-<div class="guide__howto"><p>Lo más práctico es ir en <strong>coche</strong>; desde Ronda se llega por Arriate. Distancias y tiempos aproximados:</p><ul class="guide__prices">
-<li><span>Desde <strong>Olvera</strong></span><b>17 km · 20 min</b></li>
-<li><span>Desde <strong><a href="/blog/ronda-que-ver.html">Ronda</a></strong></span><b>19 km · 25 min</b></li>
-<li><span>Desde <strong><a href="/blog/marbella-que-ver.html">Marbella</a></strong></span><b>75 km · 1 h 20 min</b></li>
-<li><span>Desde <strong>Málaga</strong></span><b>100 km · 1 h 40 min</b></li>
-<li><span>Desde <strong>Jerez</strong></span><b>105 km · 1 h 40 min</b></li>
-<li><span>Desde <strong>Sevilla</strong></span><b>115 km · 1 h 45 min</b></li>
-<li><span>Desde <strong>Cádiz</strong></span><b>135 km · 2 h</b></li>
-<li><span>Desde <strong>Granada</strong></span><b>170 km · 2 h 20 min</b></li>
-</ul><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Setenil+de+las+Bodegas" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
-
-<h3>🚌 En autobús desde Ronda</h3>
-<p>La <strong>línea 66</strong> del Grupo Paco Pepe une Ronda y Setenil en <strong>45 minutos</strong>, pasando por Arriate. El billete cuesta <strong>2,32 €</strong> (tarifa de mayo de 2026). <strong>Los domingos y festivos no hay servicio.</strong></p>
-<div style="overflow-x:auto;margin:1rem 0 1.6rem"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Ronda → Setenil</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Setenil → Ronda</th><th style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Días</th></tr></thead><tbody><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">8:45 → 9:30</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">7:15 → 8:00</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Lunes a sábado</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">—</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">9:30 → 10:15</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Lunes a sábado</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">11:30 → 12:15</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">12:15 → 13:00</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Solo lunes a viernes</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">13:10 → 13:55</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">13:55 → 14:40</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Lunes a sábado</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">16:30 → 17:15</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">—</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Lunes a sábado</td></tr><tr><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">18:00 → 18:45</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">18:45 → 19:30</td><td style="padding:.55rem .7rem;border-bottom:1px solid #e5e0d5;text-align:left">Solo lunes a viernes</td></tr></tbody></table></div>
-<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Plan de mañana, de lunes a sábado:</strong> sales de Ronda a las 8:45 y vuelves a las 13:55. Tienes más de cuatro horas en el pueblo.</li><li><strong>Plan de tarde, de lunes a viernes:</strong> sales a las 11:30, comes bajo la roca y vuelves a las 18:45.</li></ul>
-<p><strong>Desde Málaga</strong> hay un autobús directo de lunes a sábado laborable: sale a las <strong>14:00</strong> y llega a las <strong>17:15</strong> (13,88 €). El de vuelta sale de Setenil a las <strong>7:15</strong>, así que solo sirve si duermes allí. Mira tu fecha en los <a href="https://lineas.grupopacopepe.com/" target="_blank" rel="noopener">horarios de la compañía</a> antes de ir.</p>
-<h3>🚆 En tren</h3>
-<p>Setenil tiene estación, pero está a unos <strong>5 km del pueblo</strong>, en pleno campo, y paran muy pocos trenes al día. Es más práctico bajarse en <strong>Ronda</strong> y seguir en autobús, taxi o coche.</p>
-<h3>🧭 Sin coche y sin transbordos</h3>
-<p>Desde la costa o desde Sevilla, lo más cómodo es una excursión de un día que lo junta con Ronda: <a href="https://www.civitatis.com/es/malaga/excursion-ronda-setenil/?aid=110968" target="_blank" rel="noopener sponsored">excursión a Ronda y Setenil desde Málaga</a>. Si ya estás allí, hay un <a href="https://www.civitatis.com/es/setenil-bodegas/free-tour-setenil-bodegas/?aid=110968" target="_blank" rel="noopener sponsored">free tour por Setenil</a> que cuenta la historia de las casas bajo la roca.</p>
-<h3>🅿️ Dónde aparcar</h3>
-<p>No intentes llegar con el coche hasta las Cuevas del Sol o de la Sombra. Estas son las zonas más usadas, a unos <strong>10 minutos andando</strong> del centro:</p>
-<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Entrada desde Ronda y Arriate, junto al colegio Virgen del Carmen:</strong> la más fácil si llegas por la CA-9122.</li><li><strong>Junto al campo de fútbol:</strong> gratis y solo de día. Es una buena segunda opción si la entrada está llena.</li><li><strong>Calle Ancha:</strong> otro aparcamiento municipal gratuito.</li></ul>
-<p>Ten en cuenta que la vuelta es <strong>cuesta arriba</strong>. En días de mucha gente, algunos visitantes cuentan que les cobraron unos euros en la zona de la entrada: mira la señalización. <strong>En autocaravana</strong>, no entres en el casco: el Camping El Nogalejo está a 1,2 km.</p>
 
 <p>🌑 ¿Vienes en verano de 2027? El 2 de agosto hay <a href="/blog/eclipse-solar-2-agosto-2027.html">eclipse total de Sol</a> y Ronda, a un paso, está dentro de la franja.</p>
 
