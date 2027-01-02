@@ -1,7 +1,7 @@
 ---
 title: 'Lago Martiánez: las piscinas de César Manrique frente al Atlántico'
 date: 2025-02-23T19:49:25.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 destino: tenerife
 lugar: 'Lago Martiánez'
 seoTitle: 'Lago Martiánez: piscinas de César Manrique en Tenerife'
@@ -17,7 +17,11 @@ igPermalink: 'https://www.instagram.com/reel/DGbXoV2Iaq6/'
 faqTitulo: "Dudas sobre el Lago Martiánez"
 faq:
   - q: "¿Cuánto cuesta el Lago Martiánez?"
-    a: "7 € adultos y 4 € niños desde enero de 2025 (antes 5,50 € y 2,50 €), con tarifas reducidas para residentes. Todas las entradas incluyen tumbona."
+    a: "7 € desde los 11 años y 4 € de 4 a 10 años. Los menores de 4 no pagan. Con carné de residente en Puerto de la Cruz, 3 € y 2 €. La tumbona va incluida; la sombrilla cuesta 3 € más."
+  - q: "¿Se compran las entradas del Lago Martiánez por internet?"
+    a: "Lo habitual es comprarlas en la taquilla el mismo día. No hemos encontrado una venta online oficial activa."
+  - q: "¿Está abierto el Lago Martiánez en invierno?"
+    a: "Sí, abre todo el año: en invierno, de 10:00 a 18:00. Puede haber alguna zona cerrada por mantenimiento."
   - q: "¿Qué horario tiene el Lago Martiánez?"
     a: "De 10:00 a 19:00 h del 1 de julio al 30 de septiembre, y de 10:00 a 18:00 h el resto del año."
   - q: "¿Dónde está el Lago Martiánez?"
@@ -87,8 +91,12 @@ Puedes ver cómo es en [este reel de Instagram](https://www.instagram.com/reel/D
 
 - **Dónde:** en el paseo marítimo de **Puerto de la Cruz**, a 5 minutos andando del centro.
 - **Horario:** de **10:00 a 19:00** del 1 de julio al 30 de septiembre, y de **10:00 a 18:00** el resto del año (último acceso una hora antes).
-- **Precio:** desde enero de 2025, **7 € adultos** y **4 € niños**, con tarifas reducidas para residentes. Cuando lo grabé costaba 5,50 €: los precios cambian, mira la web oficial.
-- **Incluye:** acceso a las piscinas y **tumbona**.
+- **Entradas:** en la **taquilla**, el mismo día. No hemos encontrado una venta online oficial activa.
+- **Obras:** está abierto, pero en 2026 había una zona del lago cerrada por el desgaste del mar. Pregunta en taquilla qué piscinas funcionan.
+
+<div class="guide__head"><span class="eyebrow">Precios</span><h2>Cuánto cuesta el Lago Martiánez</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Entrada</th><th>General</th><th>Residentes*</th></tr></thead><tbody><tr><td><strong>Desde 11 años</strong></td><td>7 €</td><td>3 €</td></tr><tr><td><strong>De 4 a 10 años</strong></td><td>4 €</td><td>2 €</td></tr><tr><td><strong>Menores de 4</strong></td><td>Gratis</td><td>Gratis</td></tr><tr><td><strong>Sombrilla</strong></td><td>3 €</td><td>—</td></tr><tr><td><strong>Hidromasaje</strong></td><td>2 €</td><td>—</td></tr><tr><td><strong>Bono de 15 entradas</strong></td><td>80 € (niños, 50 €)</td><td>—</td></tr></tbody></table></div>
+<p>La <strong>tumbona va incluida</strong>. *Residentes en Puerto de la Cruz con su carné. Son las últimas tarifas publicadas que hemos encontrado, de enero de 2025, recogidas por <a href="https://queverentenerife.es/lago-martianez/" target="_blank" rel="noopener">Qué ver en Tenerife</a> y consultadas el 2 de enero de 2027.</p>
 
 ## Por qué es especial: el sello de César Manrique
 
@@ -110,7 +118,7 @@ Es un planazo con niños: hay **zonas poco profundas**, socorristas y nada de ol
 
 ## Qué llevar
 
-Toalla, **crema solar** (aunque esté nublado, en Tenerife quema), gorra y agua. Hay bares y restaurantes dentro, así que no hace falta llevar comida.
+Toalla, **crema solar** (aunque esté nublado, en Tenerife quema), gorra y agua. Hay bares y restaurantes dentro. Si quieres llevar tu comida, pregunta antes en taquilla: alguna guía dice que no se permite.
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Lo que más me gustó fue verlo desde arriba: las piscinas de César Manrique encajadas entre la lava y el mar parecen de mentira.</p></div>
 

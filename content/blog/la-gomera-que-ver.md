@@ -16,7 +16,13 @@ faq:
   - q: "¿Qué ver en La Gomera en un día?"
     a: "El Parque Nacional de Garajonay, el Roque de Agando, un mirador sobre Valle Gran Rey y San Sebastián de La Gomera."
   - q: "¿Cómo se llega a La Gomera?"
-    a: "En ferry desde Los Cristianos (Tenerife), en menos de una hora."
+    a: "En ferry desde Los Cristianos (Tenerife), en unos 50 minutos. Hay barcos todos los días."
+  - q: "¿Cuánto cuesta el ferry de Tenerife a La Gomera?"
+    a: "Desde unos 28 € por persona y trayecto sin descuento de residente, según Ferryhopper. Cambia con la fecha y si llevas coche."
+  - q: "¿Cuántos días hacen falta para ver La Gomera?"
+    a: "Dos o tres. En un día da tiempo a Garajonay, Agulo y un mirador; para Valle Gran Rey y el barco a Los Órganos, mejor dormir en la isla."
+  - q: "¿Se puede ir a La Gomera desde Tenerife sin coche?"
+    a: "Sí. Hay excursiones de un día con ferry, autobús y guía; algunas incluyen la comida y la recogida en el hotel."
   - q: "¿Qué es el silbo gomero?"
     a: "Un lenguaje silbado tradicional de La Gomera, declarado Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO."
   - q: "¿Cómo ver Los Órganos de La Gomera?"
@@ -59,7 +65,8 @@ relacionados:
   - tenerife-que-ver
   - el-hierro-que-ver
   - que-hacer-en-la-palma
-  - pistas-de-hielo-navidad-2026
+  - los-organos-la-gomera
+updated: 2027-01-02
 ---
 Un bosque húmedo y lleno de musgo que parece sacado de un cuento, barrancos enormes, pueblos colgados en terrazas y un idioma silbado que se oye de un lado a otro del valle. **La Gomera** es la isla más verde y montañosa de Canarias.
 
@@ -67,7 +74,7 @@ Está a menos de una hora en ferry desde Tenerife, así que se puede ver incluso
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>La Gomera</strong> está a menos de una hora en ferry desde Los Cristianos (Tenerife), así que se puede ver en una excursión de un día. Necesitas <strong>coche de alquiler</strong> y más tiempo del que marca el mapa por las curvas. En Garajonay suele haber niebla: lleva abrigo.</div>
 
-<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Entrada al Parque Etnográfico de La Gomera. <a class="btn" href="https://www.civitatis.com/es/hermigua/tour-parque-etnografico-gomera/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
+<div class="article__callout article__callout--booking">🎟️ <strong>¿Solo un día y sin coche?</strong> Excursión desde el sur de Tenerife con ferry, guía, comida y recogida. <a class="btn" href="https://www.civitatis.com/es/los-cristianos/excursion-la-gomera/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌲</b><span>Garajonay</span></div><div><b>🪨</b><span>Los Órganos</span></div><div><b>🏞️</b><span>Valle Gran Rey</span></div><div><b>🗣️</b><span>Silbo gomero</span></div><div><b>⚓</b><span>Última parada de Colón</span></div></div>
@@ -106,7 +113,19 @@ Está a menos de una hora en ferry desde Tenerife, así que se puede ver incluso
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a La Gomera</h2></div>
-<div class="guide__howto"><p>En <strong>ferry</strong> desde el puerto de Los Cristianos, en el sur de Tenerife. Hay varias salidas al día.</p><p>Puedes llevar el coche en el ferry o alquilar uno en San Sebastián.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=La+Gomera" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> La Gomera en Google Maps</a></div></div>
+<div class="guide__howto"><p>En <strong>ferry</strong> desde el puerto de Los Cristianos, en el sur de Tenerife. Tarda unos <strong>50 minutos</strong>, hay barcos todos los días y cuesta <strong>desde unos 28 €</strong> por trayecto (<a href="https://www.ferryhopper.com/en/ferries/spain/la-gomera" target="_blank" rel="noopener">Ferryhopper</a>, 2 de enero de 2027). Los operan Fred. Olsen y Baleària.</p><p>Puedes llevar el coche en el ferry o alquilar uno en San Sebastián. Si vas y vuelves en el día, compra <strong>los dos billetes a la vez</strong> y coge el primer barco.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=La+Gomera" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> La Gomera en Google Maps</a></div></div>
+
+<div class="guide__head"><span class="eyebrow">Distancias</span><h2>Cuánto se tarda desde San Sebastián</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde el puerto a</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Hermigua</td><td>14 km</td><td>20 min</td></tr><tr><td>Roque de Agando</td><td>19 km</td><td>25 min</td></tr><tr><td>Agulo</td><td>23 km</td><td>35 min</td></tr><tr><td>Playa de Santiago</td><td>31 km</td><td>40 min</td></tr><tr><td>Aeropuerto</td><td>33 km</td><td>40 min</td></tr><tr><td>Vallehermoso</td><td>38 km</td><td>55 min</td></tr><tr><td>Valle Gran Rey</td><td>42 km</td><td>55 min</td></tr></tbody></table></div>
+<p>Son tiempos sin parar. Con niebla en Garajonay o detrás de una guagua se tarda más.</p>
+
+<div class="guide__head"><span class="eyebrow">Sin coche</span><h2>La Gomera en un día desde Tenerife</h2></div>
+<p>Si no quieres conducir, hay excursiones organizadas que salen por la mañana y vuelven por la tarde:</p>
+<ul>
+<li><a href="https://www.civitatis.com/es/los-cristianos/excursion-la-gomera/?aid=110968" target="_blank" rel="noopener sponsored">Desde el sur de Tenerife</a>: ferry, autobús, guía, comida y recogida en varios hoteles. Dura entre 9 y 12 horas.</li>
+<li><a href="https://www.civitatis.com/es/puerto-de-la-cruz/excursion-la-gomera-norte-tenerife/?aid=110968" target="_blank" rel="noopener sponsored">Desde el norte de Tenerife</a>: para quien se aloja en Puerto de la Cruz.</li>
+<li><a href="https://www.civitatis.com/es/playa-de-las-americas/excursion-la-gomera-tour-4x4/?aid=110968" target="_blank" rel="noopener sponsored">Con tour en 4x4</a>: el recorrido por la isla es en todoterreno.</li>
+</ul>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>La Gomera en 2 días</h2><ul><li><b>Día 1 · Norte</b>: San Sebastián, Hermigua, Agulo, Vallehermoso y los Chorros de Epina.</li><li><b>Día 2 · Centro y oeste</b>: Roque de Agando, ruta por Garajonay y tarde en Valle Gran Rey (barco a Los Órganos).</li><li><b>Si solo tienes un día</b>: Garajonay, Agando, Agulo y un mirador sobre Valle Gran Rey.</li><li><b>Mi consejo</b>: las carreteras tienen muchas curvas: calcula el doble de tiempo.</li></ul></div>
 
@@ -117,4 +136,4 @@ Está a menos de una hora en ferry desde Tenerife, así que se puede ver incluso
 
 <p class="navhub">🏝️ <strong>Más islas Canarias:</strong> <a href="/blog/gran-canaria-que-ver.html">Gran Canaria</a> · <a href="/blog/tenerife-que-ver.html">Tenerife</a> · <a href="/blog/lanzarote-que-ver.html">Lanzarote</a> · <a href="/blog/fuerteventura-que-ver.html">Fuerteventura</a> · <a href="/blog/que-hacer-en-la-palma.html">La Palma</a> · <a href="/blog/el-hierro-que-ver.html">El Hierro</a> · <a href="/blog/playa-de-las-conchas-la-graciosa.html">La Graciosa</a>.</p>
 
-<p class="guide__note">Información consultada en octubre de 2026. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ARoque_de_Agando_04.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ARoque_Agando%2C_Parque_nacional_de_Garajonay%2C_La_Gomera%2C_Espa%C3%B1a%2C_2012-12-14%2C_DD_01.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALos_%C3%93rganos%2C_La_Gomera_XIV.jpg" target="_blank" rel="noopener">GerritR</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AHermigua_-_La_Gomera.jpg" target="_blank" rel="noopener">LG Nyqvist</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACamino_natural_de_las_costas_de_la_gomera3_258.jpg" target="_blank" rel="noopener">DivulgacionCCNN</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Bosque_Encantado,_Parque_nacional_de_Garajonay,_La_Gomera,_Espa%C3%B1a,_2012-12-14,_DD_19.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Valle_Gran_Rey_-_La_Gomera_01.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Agulo_-_La_Gomera_01.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Roque_Cano_-_La_Gomera_-_02.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:La_Playa_-_Valle_Gran_Rey_-_La_Gomera_01.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Información revisada el 2 de enero de 2027. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File%3ARoque_de_Agando_04.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ARoque_Agando%2C_Parque_nacional_de_Garajonay%2C_La_Gomera%2C_Espa%C3%B1a%2C_2012-12-14%2C_DD_01.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File%3ALos_%C3%93rganos%2C_La_Gomera_XIV.jpg" target="_blank" rel="noopener">GerritR</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3AHermigua_-_La_Gomera.jpg" target="_blank" rel="noopener">LG Nyqvist</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File%3ACamino_natural_de_las_costas_de_la_gomera3_258.jpg" target="_blank" rel="noopener">DivulgacionCCNN</a> (CC BY-SA 4.0) · <a href="https://commons.wikimedia.org/wiki/File:Bosque_Encantado,_Parque_nacional_de_Garajonay,_La_Gomera,_Espa%C3%B1a,_2012-12-14,_DD_19.jpg" target="_blank" rel="noopener">Diego Delso</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Valle_Gran_Rey_-_La_Gomera_01.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Agulo_-_La_Gomera_01.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Roque_Cano_-_La_Gomera_-_02.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:La_Playa_-_Valle_Gran_Rey_-_La_Gomera_01.jpg" target="_blank" rel="noopener">Llez</a> (CC BY-SA 3.0).</p>
