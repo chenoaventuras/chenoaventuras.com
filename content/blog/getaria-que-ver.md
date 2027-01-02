@@ -50,7 +50,7 @@ Te cuento qué ver y dónde comer 👇
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En la costa de <strong>Gipuzkoa</strong>, a 30 minutos de San Sebastián, entre Zarautz y Zumaia.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p>Medio día para el pueblo y el Ratón. Un día entero con comida larga y museo.</p></div>
-<div class="guide__tip"><h3>⛵ 2026</h3><p>Se cumplen <strong>500 años de la muerte de Elcano</strong>: el pueblo lo celebra con actos durante todo el año.</p></div>
+<div class="guide__tip"><h3>⛵ Elcano</h3><p>De aquí era <strong>Juan Sebastián Elcano</strong>, el primero que completó la vuelta al mundo. En 2026 se cumplieron 500 años de su muerte.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Getaria</h2></div>

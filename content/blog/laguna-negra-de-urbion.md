@@ -3,11 +3,11 @@ title: 'Laguna Negra de Urbión: la laguna sin fondo de Machado'
 seoTitle: 'Laguna Negra (Soria): cómo llegar, Senda del Bosque y leyenda'
 seoDescription: 'Laguna Negra de Soria: cuánto cuesta el aparcamiento, cuándo hay autobús y la Senda del Bosque. Cuenta 2,5-3 horas; mirador, cascada y leyenda.'
 date: 2026-10-11T08:00:00.000Z
-updated: 2026-10-21T08:00:00.000Z
+updated: 2027-01-02
 lugar: 'Laguna Negra'
 lat: 41.9969
 lng: -2.8475
-excerpt: 'Laguna Negra de Urbión (Soria): la Senda del Bosque desde el Paso de la Serrá, precio del aparcamiento y autobús en 2026, la cascada, el mirador y la leyenda de la laguna sin fondo de Machado.'
+excerpt: 'Laguna Negra de Urbión (Soria): la Senda del Bosque desde el Paso de la Serrá, precio del aparcamiento y del autobús, la cascada, el mirador y la leyenda de la laguna sin fondo de Machado.'
 cover: /assets/img/blog/laguna-negra-de-urbion/portada.webp
 tags:
   - Spots

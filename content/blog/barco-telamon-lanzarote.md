@@ -1,9 +1,9 @@
 ---
 title: 'Barco Telamon: el barco fantasma de Lanzarote'
 seoTitle: 'Barco Telamon (Temple Hall): el barco encallado de Lanzarote'
-seoDescription: 'El Telamon, el barco encallado de Lanzarote desde 1981: su historia (antes Temple Hall), dónde está en Las Caletas, cómo verlo y por qué sigue allí en 2026.'
+seoDescription: 'El Telamon, el barco encallado de Lanzarote desde 1981: su historia (antes Temple Hall), dónde está en Las Caletas, cómo verlo y por qué sigue allí.'
 date: 2026-10-10T09:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Barco Telamon, Costa Teguise'
 lat: 28.9758
 lng: -13.5226

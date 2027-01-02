@@ -9,7 +9,7 @@ provincia: 'Granada'
 lat: 37.0947
 lng: -3.3964
 coche: true
-excerpt: 'Sierra Nevada es la estación de esquí más al sur de Europa y la más alta de España, a 45 minutos de Granada. Cuándo abre en 2026, cuánto cuesta el forfait, cómo llegar y qué hacer aunque no esquíes.'
+excerpt: 'Sierra Nevada es la estación de esquí más al sur de Europa y la más alta de España, a 45 minutos de Granada. Hasta cuándo abre, cuánto cuesta el forfait, cómo llegar y qué hacer aunque no esquíes.'
 cover: /assets/img/blog/sierra-nevada-esqui/portada.webp
 tags:
   - Actividades

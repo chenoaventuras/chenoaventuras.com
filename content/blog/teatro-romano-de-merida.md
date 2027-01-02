@@ -41,6 +41,7 @@ faq:
     a: "Hasta los 12 años entran gratis."
 guia: /assets/guias/guia-badajoz-chenoaventuras.pdf
 guiaTitulo: 'Guía Badajoz en PDF'
+updated: 2027-01-02
 ---
 Te sientas en una grada de piedra de hace **2.000 años**, miras al frente y ahí siguen las columnas del escenario. El **teatro romano de Mérida** no es una ruina que haya que imaginar: en verano todavía se estrenan obras.
 
@@ -53,7 +54,7 @@ Qué entrada coger, qué horario tiene y cómo ver también lo demás 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>El teatro</span></div><div><b>🏟️</b><span>El anfiteatro</span></div><div><b>🏺</b><span>El museo romano</span></div><div><b>🏛️</b><span>Más monumentos</span></div><div><b>🌙</b><span>Teatro de noche</span></div></div>
 
-<div class="guide__head"><span class="eyebrow">Entradas</span><h2>Precios de 2026</h2></div>
+<div class="guide__head"><span class="eyebrow">Entradas</span><h2>Precios de las entradas</h2></div>
 <ul class="guide__prices"><li><span>Conjunto monumental completo</span><b>17 €</b></li><li><span>Conjunto completo, reducida</span><b>8 €</b></li><li><span>Solo teatro y anfiteatro</span><b>13 €</b></li><li><span>Teatro y anfiteatro, reducida</span><b>6 €</b></li><li><span>Cualquier otro monumento suelto</span><b>6 €</b></li><li><span>Hasta 12 años</span><b>Gratis</b></li></ul>
 <p><strong>¿Cuál cojo?</strong> La completa. Por cuatro euros más añades el Circo, la Alcazaba árabe, la Casa del Mitreo, la cripta de Santa Eulalia y varios sitios más, y puedes usarla en días distintos.</p>
 <p>La reducida vale de 13 a 17 años, con carnet joven, para estudiantes hasta 25, mayores de 65, personas con discapacidad y familias numerosas, siempre de la Unión Europea.</p>

@@ -53,6 +53,7 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-cantabria-interior-chenoaventuras.pdf
 guiaTitulo: 'Guía Cantabria interior en PDF'
+updated: 2027-01-02
 ---
 Calles empedradas, casas de piedra con balcones de madera llenos de flores y un río que pasa bajo un puente de piedra. Y nada más, porque aquí **termina la carretera**. **Bárcena Mayor** es el único pueblo dentro del **Parque Natural Saja-Besaya** y uno de los más bonitos de España.
 
@@ -83,7 +84,7 @@ Es también el sitio al que todo el mundo va a comer **cocido montañés**. Te c
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/barcena-mayor-que-ver/puente.webp" alt="Puente de piedra sobre el río Argoza en Bárcena Mayor" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El puente sobre el Argoza</h3><p>Un puente de piedra sobre el río, con pozas de agua cristalina. Es la foto más bonita del pueblo.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/barcena-mayor-que-ver/iglesia.webp" alt="Iglesia de Bárcena Mayor entre la niebla" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>Iglesia de Santa María</h3><p>Iglesia del siglo XVII con retablo barroco, en la parte alta del pueblo.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/barcena-mayor-que-ver/calle.webp" alt="Calle principal de Bárcena Mayor" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>La Casa del Pasadizo</h3><p>Una de las casas más curiosas, con un paso que la atraviesa, en la plaza de Santiago, junto a la casa rectoral con su reloj de sol.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/barcena-mayor-que-ver/paisaje.webp" alt="Montes del Parque Natural Saja-Besaya junto a Bárcena Mayor" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El Parque Natural Saja-Besaya</h3><p>Bosques de robles y hayas alrededor del pueblo, con rutas de senderismo de todos los niveles.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/barcena-mayor-que-ver/paisaje.webp" alt="Casas de Bárcena Mayor con los montes del Saja detrás" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>El Parque Natural Saja-Besaya</h3><p>Bosques de robles y hayas alrededor del pueblo, con rutas de senderismo de todos los niveles.</p></div></li>
 </ol>
 
 <!--cerca-->

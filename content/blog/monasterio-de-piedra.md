@@ -1,12 +1,12 @@
 ---
 title: 'Monasterio de Piedra: cascadas, grutas y un monasterio entre el agua'
 seoTitle: 'Monasterio de Piedra: entradas, precio y horario del parque'
-seoDescription: 'Monasterio de Piedra: precio de las entradas en 2026 (20 € adulto), horario del parque y del monasterio, la ruta de unos 4 km por sus cascadas y cómo llegar.'
+seoDescription: 'Monasterio de Piedra: precio de las entradas (20 € adulto), horario del parque y del monasterio, la ruta de unos 4 km por sus cascadas y cómo llegar.'
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Monasterio de Piedra'
 lat: 41.192
 lng: -1.783
-excerpt: 'Monasterio de Piedra (Zaragoza): precio de la entrada en 2026, horario, la ruta de unos 4 km por sus cascadas como la Cola de Caballo, la Gruta Iris por dentro de la roca y el monasterio cisterciense.'
+excerpt: 'Monasterio de Piedra (Zaragoza): precio de la entrada, horario, la ruta de unos 4 km por sus cascadas como la Cola de Caballo, la Gruta Iris por dentro de la roca y el monasterio cisterciense.'
 cover: /assets/img/blog/monasterio-de-piedra/portada.webp
 tags:
   - Spots
