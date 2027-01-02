@@ -21,7 +21,7 @@ eventoInfo:
   precioMin: 0
 excerpt: 'El Carnaval de Badajoz 2027 va del 5 al 14 de febrero: Gran Desfile de Comparsas el domingo 7, Entierro de la Sardina el martes 9 y Gran Gala el sábado 13. Fechas, qué ver y cómo llegar.'
 cover: /assets/img/blog/carnaval-de-badajoz-2027/portada.webp
-updated: 2026-12-28
+updated: 2027-01-02
 tags:
   - Actividades
   - Extremadura
@@ -52,6 +52,10 @@ faq:
     a: "El martes 9 de febrero de 2027 a las 12:00, en la avenida Ricardo Carapeto, en el barrio de San Roque. Es festivo local en Badajoz."
   - q: "¿Cuándo son las murgas del Carnaval de Badajoz?"
     a: "Las semifinales del COMBA son el 1, 2 y 3 de febrero, y la Gran Final, el viernes 5 a las 22:00, en el Teatro López de Ayala. Hace falta entrada; la venta aún no se ha anunciado."
+  - q: "¿Cuál es el orden de actuación del COMBA 2027?"
+    a: "El lunes 1 abren Murguer Queen y cierran Marwan Chilliqui; el martes 2, de Los Mirinda a Somos lo que a ti te falta; y el miércoles 3, de Los Mini-Folk a Los Camballotas. El orden de la final se sortea el jueves 4."
+  - q: "¿Es festivo el Martes de Carnaval en Badajoz?"
+    a: "Sí, el martes 9 de febrero de 2027 es festivo local en Badajoz. El lunes 8 no lo es."
   - q: "¿Es gratis el Carnaval de Badajoz?"
     a: "Sí: la fiesta en la calle, los desfiles y los pasacalles son gratuitos. El concurso de murgas del Teatro López de Ayala es con entrada."
   - q: "¿Se puede ir en autocaravana al Carnaval de Badajoz?"
@@ -65,14 +69,24 @@ Cuando llega febrero, **Badajoz** cambia de ritmo: miles de personas desfilan co
 
 En **2027** el carnaval va del **5 al 14 de febrero**. Te cuento las fechas, qué ver y cómo planear la escapada 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Carnaval de Badajoz 2027</strong> va del <strong>5 al 14 de febrero</strong>. El <strong>Gran Desfile de Comparsas</strong> es el <strong>domingo 7 a las 12:00</strong>, desde la avenida de Santa Marina; el <strong>Entierro de la Sardina</strong>, el <strong>martes 9 a las 12:00</strong> en San Roque (festivo local), y la <strong>Gran Gala</strong>, el <strong>sábado 13</strong>. Los desfiles son gratis. <em>Horas del programa provisional de la web oficial, consultado el 28 de diciembre: confírmalas antes de ir.</em></div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Carnaval de Badajoz 2027</strong> va del <strong>5 al 14 de febrero</strong>. El <strong>Gran Desfile de Comparsas</strong> es el <strong>domingo 7 a las 12:00</strong>, desde la avenida de Santa Marina; el <strong>Entierro de la Sardina</strong>, el <strong>martes 9 a las 12:00</strong> en San Roque (festivo local), y la <strong>Gran Gala</strong>, el <strong>sábado 13</strong>. Los desfiles son gratis. <em>Horas del programa provisional de la web oficial, consultado el 2 de enero: confírmalas antes de ir.</em></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🎭</b><span>Comparsas</span></div><div><b>🥁</b><span>Percusión</span></div><div><b>🎤</b><span>Murgas</span></div><div><b>🐟</b><span>Entierro de la Sardina</span></div><div><b>🏛️</b><span>Museo del Carnaval</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Programa 2027</span><h2>Programa del Carnaval de Badajoz 2027: días y horas</h2><p>Es el programa que da la web oficial, que todavía lo marca como provisional.</p></div>
-<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Qué hay</th><th>Hora y lugar</th></tr></thead><tbody><tr><td>1, 2 y 3 feb</td><td>Semifinales de murgas (COMBA)</td><td>Teatro López de Ayala; hora por confirmar</td></tr><tr><td><strong>Viernes 5</strong></td><td>Desfile infantil</td><td>16:00, avenida de Europa</td></tr><tr><td><strong>Viernes 5</strong></td><td>Pregón inaugural</td><td>20:30, Plaza de España</td></tr><tr><td><strong>Viernes 5</strong></td><td>Gran Final de murgas</td><td>22:00, Teatro López de Ayala</td></tr><tr><td><strong>Sábado 6</strong></td><td>Carnaval de calle: disfraces y actuaciones</td><td>Todo el día, por el centro</td></tr><tr><td><strong>Domingo 7</strong></td><td><strong>Gran Desfile de Comparsas</strong></td><td>12:00, avenida de Santa Marina</td></tr><tr><td><strong>Martes 9</strong></td><td>Entierro de la Sardina</td><td>12:00, avenida Ricardo Carapeto (San Roque)</td></tr><tr><td><strong>Sábado 13</strong></td><td>Gran Gala, con la entrega de premios</td><td>Antiguo recinto ferial (Valdepasillas)</td></tr><tr><td><strong>Domingo 14</strong></td><td>Desfile de despedida</td><td>12:00, Valdepasillas</td></tr></tbody></table></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Día</th><th>Qué hay</th><th>Hora y lugar</th></tr></thead><tbody><tr><td>1, 2 y 3 feb</td><td>Semifinales de murgas (COMBA)</td><td>Teatro López de Ayala; hora por confirmar</td></tr><tr><td><strong>Viernes 5</strong></td><td>Desfile infantil</td><td>16:00, avenida de Europa</td></tr><tr><td><strong>Viernes 5</strong></td><td>Pregón inaugural</td><td>20:30, Plaza de España</td></tr><tr><td><strong>Viernes 5</strong></td><td>Gran Final de murgas</td><td>22:00, Teatro López de Ayala</td></tr><tr><td><strong>Sábado 6</strong></td><td>Carnaval de calle: disfraces y actuaciones</td><td>Todo el día, por el centro</td></tr><tr><td><strong>Domingo 7</strong></td><td><strong>Gran Desfile de Comparsas</strong></td><td>12:00, avenida de Santa Marina</td></tr><tr><td><strong>Martes 9</strong></td><td>Entierro de la Sardina</td><td>12:00, avenida Ricardo Carapeto (San Roque)</td></tr><tr><td><strong>Sábado 13</strong></td><td>Gran Gala, con la entrega de premios</td><td>12:00, antiguo recinto ferial (Valdepasillas)</td></tr><tr><td><strong>Domingo 14</strong></td><td>Desfile de despedida</td><td>12:00, Valdepasillas</td></tr></tbody></table></div>
 <p>Antes del carnaval se encienden las <strong>Candelas</strong> de San Fernando y de Santa Marina, que hacen de calentamiento. Aún no tienen fecha.</p>
+
+<div class="guide__head"><span class="eyebrow">Murgas 2027</span><h2>COMBA 2027: orden de actuación de las murgas</h2></div>
+<p>El concurso de murgas de Badajoz se llama <strong>COMBA</strong> y es en el <strong>Teatro López de Ayala</strong>. Este año actúan <strong>19 murgas</strong> en tres noches de semifinales. En negrita, las seis cabezas de serie.</p>
+<div class="guide__tips">
+<div class="guide__tip"><h3>🎤 Lunes 1 de febrero</h3><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Murguer Queen</li><li>Se Mace Tarde</li><li>Los Turutas desde 1827</li><li><strong>Al Maridi</strong> <em>(y descanso)</em></li><li>Las Chimixurris</li><li>Los Resbalizos</li><li><strong>Marwan Chilliqui</strong></li></ol></div>
+<div class="guide__tip"><h3>🎤 Martes 2 de febrero</h3><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Los Mirinda</li><li>Sa Tersiao</li><li><strong>A Contragolpe</strong> <em>(y descanso)</em></li><li>Los Lingartos</li><li>Los Chungos</li><li><strong>Somos lo que a ti te falta</strong></li></ol></div>
+<div class="guide__tip"><h3>🎤 Miércoles 3 de febrero</h3><ol style="margin:.3rem 0 0;padding-left:1.2rem"><li>Los Mini-Folk</li><li>Las Cachorras</li><li><strong>Los Water Closet</strong> <em>(y descanso)</em></li><li>Los Escusaos</li><li>Los Deskaraos</li><li><strong>Los Camballotas</strong></li></ol></div>
+<div class="guide__tip"><h3>🏆 Viernes 5: la Gran Final</h3><p>A las <strong>22:00</strong>, con las seis mejores. El orden se sortea el día antes. <strong>Los Camballotas</strong> defienden el título de 2026.</p></div>
+</div>
+<p>La hora de las semifinales y la venta de entradas <strong>aún no se han anunciado</strong>: saldrán en la <a href="https://carnavaldebadajoz.org/comba" target="_blank" rel="noopener">web oficial del COMBA</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">Domingo 7 de febrero</span><h2>Recorrido del Gran Desfile 2027: dónde verlo</h2><p>Este año cambia por las obras del aparcamiento de Circunvalación. Son 1.030 metros.</p></div>
 <ol class="guide__timeline">
@@ -82,7 +96,7 @@ En **2027** el carnaval va del **5 al 14 de febrero**. Te cuento las fechas, qu�
 <li><b>4</b><span>Plaza de la Constitución</span></li>
 <li><b>Final</b><span>Avenida de Pardaleras, en el cruce con la calle El Cordero</span></li>
 </ol>
-<p>Hay inscritas <strong>57 comparsas</strong>, que suman 10.394 personas de 29 localidades, además de 43 artefactos y 15 grupos de animación. Con tanta gente, el desfile dura varias horas: lleva calzado cómodo y algo de abrigo. El orden de salida se publicará después del sorteo.</p>
+<p>Hay inscritas <strong>57 comparsas</strong>, que suman 10.394 personas de 29 localidades, además de 43 artefactos y 15 grupos de animación. Entre ellas está <strong>Los Lingotes</strong>, primer premio en 2026. Con tanta gente, el desfile dura varias horas: lleva calzado cómodo y algo de abrigo. El orden de salida se publicará después del sorteo.</p>
 <div class="article__callout">📱 <strong>Truco:</strong> en la web oficial hay una herramienta, <strong>«Sigue el desfile»</strong>, que dice en tiempo real qué comparsa está pasando y a qué hora saldrá la que esperas.</div>
 
 <div class="guide__head"><span class="eyebrow">¿Solo un día?</span><h2>Qué día ir al Carnaval de Badajoz</h2></div>
@@ -124,4 +138,4 @@ En **2027** el carnaval va del **5 al 14 de febrero**. Te cuento las fechas, qu�
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Fechas, horas, recorrido e inscritos según la <a href="https://carnavaldebadajoz.org/programacion" target="_blank" rel="noopener">web oficial</a> del Carnaval de Badajoz (consultada el 28 de diciembre de 2026); el programa de 2027 es todavía provisional y puede cambiar. Reconocimientos según el BOE y la web del Carnaval. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Desfile-comparsas-badajoz.jpg" target="_blank" rel="noopener">https://www.flickr.com/photos/pacovila/</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Badajoz_2018.jpg" target="_blank" rel="noopener">Ansotiti</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Badajoz2_2018.jpg" target="_blank" rel="noopener">Ansotiti</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Badajoz_-_Museo_del_Carnaval_de_Badajoz_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_2009_(3309088842).jpg" target="_blank" rel="noopener">Paco from Badajoz, España</a> (CC BY-SA 2.0).</p>
+<p class="guide__note">Fechas, horas, recorrido e inscritos según la <a href="https://carnavaldebadajoz.org/programacion" target="_blank" rel="noopener">web oficial</a> del Carnaval de Badajoz (consultada el 2 de enero de 2027); el programa de 2027 es todavía provisional y puede cambiar. Reconocimientos según el BOE y la web del Carnaval. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Desfile-comparsas-badajoz.jpg" target="_blank" rel="noopener">https://www.flickr.com/photos/pacovila/</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Badajoz_2018.jpg" target="_blank" rel="noopener">Ansotiti</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Badajoz2_2018.jpg" target="_blank" rel="noopener">Ansotiti</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Badajoz_-_Museo_del_Carnaval_de_Badajoz_1.jpg" target="_blank" rel="noopener">Zarateman</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Carnaval_2009_(3309088842).jpg" target="_blank" rel="noopener">Paco from Badajoz, España</a> (CC BY-SA 2.0).</p>
