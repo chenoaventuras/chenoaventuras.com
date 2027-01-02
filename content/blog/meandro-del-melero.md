@@ -12,7 +12,7 @@ tags:
   - Spots
   - Extremadura
 wide: true
-updated: 2026-12-15
+updated: 2027-01-02
 faq:
   - q: "¿Cómo se formó el Meandro del Melero?"
     a: "Por la erosión del río Alagón sobre rocas paleozoicas muy plegadas y fracturadas, que obligan al río a cambiar de dirección."
@@ -54,8 +54,13 @@ Está en **Las Hurdes**, en la frontera con Salamanca, y se ve desde un mirador 
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> el <strong>Meandro del Melero</strong> está junto a Riomalo de Abajo (Caminomorisco, norte de Cáceres) y se ve gratis. El mirador más famoso es el de La Antigua, al que se sube por una pista desde Riomalo. Mejor en primavera, con el embalse lleno y todo verde; en verano baja el nivel del agua.</div>
 
+<div class="article__callout"><strong>Cómo llegar, en corto:</strong> ve hasta <strong>Riomalo de Abajo</strong>, a 1 h 10 min de Plasencia y casi 2 h de Salamanca. Desde allí sube una pista de unos 3 km hasta el mirador de La Antigua, en coche con calma o andando.</div>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏞️</b><span>Casi isla</span></div><div><b>🌄</b><span>Mirador de La Antigua</span></div><div><b>🌿</b><span>Las Hurdes</span></div><div><b>🥾</b><span>Paseo</span></div><div><b>📸</b><span>Panorámica</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Meandro del Melero</h2></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Plasencia</strong></span><b>61 km · 1 h 10 min</b></li><li><span>Desde <strong>Béjar</strong></span><b>56 km</b></li><li><span>Desde <strong>Ciudad Rodrigo</strong></span><b>60 km</b></li><li><span>Desde <strong>Salamanca</strong></span><b>130 km · 1 h 50 min</b></li><li><span>Desde <strong>Cáceres</strong></span><b>133 km · 2 h</b></li><li><span>Desde <strong>Madrid</strong></span><b>271 km · 3 h 50 min</b></li></ul><p>Distancias en coche hasta el mirador de La Antigua; los últimos kilómetros son de carretera de montaña, así que calcula con calma.</p><p>Ve hasta <strong>Riomalo de Abajo</strong>: desde Plasencia se tarda algo más de una hora y desde Salamanca, casi dos. Desde allí, una pista sube hasta el mirador de La Antigua.</p><p>La pista es estrecha y de tierra en algunos tramos: si no te convence, súbela andando (unos 3 km, con subida).</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Mirador+de+La+Antigua+Meandro+del+Melero" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al mirador</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Meandro</h2></div>
 <div class="guide__tips">
@@ -78,9 +83,6 @@ Está en **Las Hurdes**, en la frontera con Salamanca, y se ve desde un mirador 
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/meandro-del-melero/aerea.webp" alt="Vista panorámica del Meandro del Melero" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La panorámica</h3><p>Con el embalse lleno, el agua forma un anillo casi perfecto alrededor del monte.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/meandro-del-melero/rio.webp" alt="Río Alagón en el Meandro del Melero" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El río Alagón</h3><p>Desde Riomalo de Abajo puedes bajar a la orilla del río y ver el meandro desde abajo.</p></div></li>
 </ol>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al Meandro del Melero</h2></div>
-<div class="guide__howto"><ul class="guide__prices"><li><span>Desde Plasencia</span><b>61 km</b></li><li><span>Desde Béjar</span><b>56 km</b></li><li><span>Desde Ciudad Rodrigo</span><b>60 km</b></li><li><span>Desde Salamanca</span><b>129 km</b></li><li><span>Desde Cáceres</span><b>133 km</b></li><li><span>Desde Madrid</span><b>271 km</b></li></ul><p>Distancias en coche hasta el mirador de La Antigua; los últimos kilómetros son de carretera de montaña, así que calcula con calma.</p><p>Ve hasta <strong>Riomalo de Abajo</strong>: desde Plasencia o desde Salamanca, algo más de una hora en coche. Desde allí, una pista sube hasta el mirador de La Antigua.</p><p>La pista es estrecha y de tierra en algunos tramos: si no te convence, súbela andando (unos 3 km, con subida).</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Mirador+de+La+Antigua+Meandro+del+Melero" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar al mirador</a></div></div>
 
 <p>👉 Con más tiempo, sube al santuario de la <a href="/blog/pena-de-francia.html">Peña de Francia</a>. En la sierra de al lado está <a href="/blog/mogarraz-que-ver.html">Mogarraz</a>, el pueblo de los retratos.</p>
 

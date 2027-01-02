@@ -27,7 +27,7 @@ actividades:
   - t: "Excursión a la cueva de El Soplao"
     u: "https://www.civitatis.com/es/santander/excursion-cueva-soplao/"
 faqTitulo: "Dudas sobre el bosque de secuoyas"
-updated: 2026-12-09
+updated: 2027-01-02
 faq:
   - q: "¿Se puede ir al bosque de secuoyas en tren?"
     a: "Sí, hasta Cabezón de la Sal, con la línea C-2 de Cercanías desde Santander (una hora, más o menos). Desde la estación quedan unos 3 km hasta el bosque."
@@ -69,6 +69,9 @@ Es gratis, fácil de visitar y está al lado de la autovía. Te cuento todo 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌲</b><span>848 secuoyas</span></div><div><b>📏</b><span>35 metros</span></div><div><b>🥾</b><span>Senderos</span></div><div><b>🎟️</b><span>Entrada</span></div><div><b>🚫</b><span>No abrazarlas</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al bosque de secuoyas</h2></div>
+<div class="guide__howto"><ul class="guide__prices"><li><span>Desde <strong>Cabezón de la Sal</strong></span><b>2 km</b></li><li><span>Desde <strong>Comillas</strong></span><b>13 km · 10-15 min</b></li><li><span>Desde <strong>San Vicente de la Barquera</strong></span><b>20 km</b></li><li><span>Desde <strong>Torrelavega</strong></span><b>23 km · 20 min</b></li><li><span>Desde <strong>Santander</strong></span><b>47 km · 40 min</b></li><li><span>Desde <strong>Bilbao</strong></span><b>136 km · 1 h 45 min</b></li><li><span>Desde <strong>Oviedo</strong></span><b>154 km · 1 h 50 min</b></li></ul><p>Por la <strong>A-8</strong>, salida de Cabezón de la Sal / Comillas. El aparcamiento está junto a la carretera CA-135, a la entrada del bosque, y está señalizado.</p><p>Desde Santander son unos 40 minutos; desde Comillas, 10.</p><p><strong>En tren:</strong> la línea <strong>C-2 de Cercanías</strong> une Santander con Cabezón de la Sal en una hora, más o menos. Desde la estación quedan unos <strong>3 km</strong> hasta el bosque, en parte cuesta arriba y por carretera. Si no te apetece andarlos, coge un taxi en el pueblo.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Bosque%20de%20Secuoyas%20del%20Monte%20Cabez%C3%B3n" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del bosque de secuoyas</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Cabezón de la Sal (Cantabria)</strong>, junto a la autovía A-8, a unos <strong>45 km de Santander</strong>.</p></div>
@@ -88,9 +91,6 @@ Es gratis, fácil de visitar y está al lado de la autovía. Te cuento todo 👇
 </ol>
 
 <div class="guide__howto"><h3>🗺️ Si estás por la zona</h3><p>A unos 30 minutos tienes <a href="/blog/barcena-mayor-que-ver.html">Bárcena Mayor</a>, el pueblo de piedra donde termina la carretera, y la <a href="/blog/cueva-el-soplao.html">cueva El Soplao</a>. Hacia la costa, <a href="/blog/comillas-que-ver.html">Comillas</a> y <a href="/blog/san-vicente-de-la-barquera.html">San Vicente de la Barquera</a> están a un cuarto de hora.</p></div>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar al bosque de secuoyas</h2></div>
-<div class="guide__howto"><ul class="guide__prices"><li><span>Desde Cabezón de la Sal</span><b>2 km</b></li><li><span>Desde Comillas</span><b>13 km</b></li><li><span>Desde San Vicente de la Barquera</span><b>20 km</b></li><li><span>Desde Torrelavega</span><b>23 km</b></li><li><span>Desde Santander</span><b>47 km</b></li><li><span>Desde Bilbao</span><b>136 km</b></li><li><span>Desde Oviedo</span><b>154 km</b></li></ul><p>Por la <strong>A-8</strong>, salida de Cabezón de la Sal / Comillas. El aparcamiento está junto a la carretera CA-135, a la entrada del bosque, y está señalizado.</p><p>Desde Santander son unos 40 minutos; desde Comillas, 10.</p><p><strong>En tren:</strong> la línea <strong>C-2 de Cercanías</strong> une Santander con Cabezón de la Sal en una hora, más o menos. Desde la estación quedan unos <strong>3 km</strong> hasta el bosque, en parte cuesta arriba y por carretera. Si no te apetece andarlos, coge un taxi en el pueblo.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Bosque%20de%20Secuoyas%20del%20Monte%20Cabez%C3%B3n" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve temprano</b>: los fines de semana el aparcamiento se llena.</li><li><b>Mejor tras la lluvia</b>: con niebla o el suelo húmedo, el bosque parece de película.</li><li><b>No te salgas del camino</b>: las raíces son superficiales y se dañan al pisarlas.</li><li><b>Combínalo con Comillas</b>: el Capricho de Gaudí está a 10 minutos.</li></ul></div>
 
