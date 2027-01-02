@@ -25,6 +25,8 @@ actividades:
 actividadesTitulo: 'Actividades en la provincia de León'
 faqTitulo: "Dudas sobre Riaño"
 faq:
+  - q: "¿Cómo llegar a Riaño y a los fiordos leoneses?"
+    a: "En coche: desde León, 93 km por la N-621; desde Cangas de Onís, 65 km por la N-625 y los Beyos; desde Potes, 56 km por el puerto de San Glorio. No hay transporte público práctico."
   - q: "¿Por qué llaman a Riaño los fiordos leoneses?"
     a: "Porque el embalse llena varios valles estrechos rodeados de montañas calizas, y desde los miradores el paisaje recuerda a los fiordos de Noruega."
   - q: "¿Qué pueblos quedaron bajo el embalse de Riaño?"
@@ -42,7 +44,7 @@ En el norte de León, entre picos calizos de más de 2.000 metros, un embalse de
 
 Te cuento qué ver, dónde están los mejores miradores y lo que pasó con los pueblos sumergidos 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Riaño</strong> (León) es famoso por los <strong>«fiordos leoneses»</strong>, el embalse entre picos calizos. Lo mejor: el <strong>mirador de Las Hazas</strong> (junto al pueblo) y el del <strong>Alto de Valcayo</strong>, las iglesias trasladadas y los paseos en barco o kayak en temporada. En <strong>1987</strong> el embalse inundó <strong>nueve pueblos</strong>, entre ellos el Riaño antiguo.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Riaño</strong> (León) es famoso por los <strong>«fiordos leoneses»</strong>, el embalse entre picos calizos. Lo mejor: el <strong>mirador de Las Hazas</strong> (junto al pueblo) y el del <strong>Alto de Valcayo</strong>, las iglesias trasladadas y los paseos en barco o kayak en temporada. En <strong>1987</strong> el embalse inundó <strong>nueve pueblos</strong>, entre ellos el Riaño antiguo. Está a <strong>93 km de León</strong> (1 h 25) y a 65 de Cangas de Onís.</div>
 
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>

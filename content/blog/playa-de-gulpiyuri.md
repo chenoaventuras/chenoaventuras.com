@@ -24,6 +24,8 @@ actividades:
     u: "https://www.civitatis.com/es/llanes/excursion-covadonga-cangas-onis/"
 faqTitulo: "Dudas sobre Gulpiyuri"
 faq:
+  - q: "¿Cómo llegar a la playa de Gulpiyuri?"
+    a: "Por la A-8, salida 306 (Naves-Villahormes). Deja el coche en Naves o en la playa de San Antolín y camina unos 10-15 minutos. Está a 15 km de Llanes y 19 de Ribadesella."
   - q: "¿Cómo se formó la playa de Gulpiyuri?"
     a: "Por el hundimiento del techo de una cueva marina, que dejó una dolina por la que entra el agua del mar a través de un túnel."
   - q: "¿Por qué Gulpiyuri tiene agua si no está junto al mar?"

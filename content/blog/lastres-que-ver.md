@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/gijon/visita-llagar-sidra-jr/"
 faqTitulo: "Dudas sobre Lastres"
 faq:
+  - q: "¿Cómo llegar a Lastres?"
+    a: "En coche, por la A-8 hasta la salida 337 (Colunga) y después la AS-257. Está a 42 km de Gijón, 63 de Oviedo y 25 de Ribadesella. En autobús, con ALSA desde Gijón, Oviedo y Colunga; no hay tren."
   - q: "¿Qué serie se rodó en Lastres?"
     a: "«Doctor Mateo» (Antena 3, 2009-2011), con Gonzalo de Castro. En la ficción el pueblo se llamaba San Martín del Sella, pero casi todas las escenas se grabaron en Lastres; hay una ruta turística por sus escenarios."
   - q: "¿Qué ver cerca de Lastres?"
@@ -52,7 +54,7 @@ Un pueblo colgado sobre el mar, con calles empinadas, casas que bajan hasta el p
 
 Te cuento qué ver, de qué es famoso y cómo organizar la visita 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Lastres</strong> (Colunga, Asturias) es Pueblo Ejemplar de Asturias (2010) y uno de Los Pueblos Más Bonitos de España desde 2014; aquí se rodó la serie <em>Doctor Mateo</em>. Tiene muchas cuestas: lleva calzado cómodo, y en temporada alta el aparcamiento se llena, así que llega pronto.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Lastres</strong> (Colunga, Asturias) es Pueblo Ejemplar de Asturias (2010) y uno de Los Pueblos Más Bonitos de España desde 2014; aquí se rodó la serie <em>Doctor Mateo</em>. Tiene muchas cuestas: lleva calzado cómodo, y en temporada alta el aparcamiento se llena, así que llega pronto. Está a <strong>42 km de Gijón</strong> (35 minutos) y a 25 de Ribadesella.</div>
 
 <div class="article__callout"><strong>Cómo llegar, en corto:</strong> Lastres está a 4 km de Colunga, 42 de Gijón y 63 de Oviedo: A-8, salida 337, y AS-257. Sin coche, hay autobuses desde Oviedo y Gijón.</div>
 

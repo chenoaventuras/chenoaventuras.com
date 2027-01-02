@@ -13,6 +13,8 @@ tags:
   - Canarias
 wide: true
 faq:
+  - q: "¿Cómo llegar a las Dunas de Maspalomas?"
+    a: "En coche, por la GC-1 hacia el sur: 45-50 minutos desde Las Palmas y 30 desde el aeropuerto. En guagua, hasta Playa del Inglés o Maspalomas. Se entra por el mirador de Playa del Inglés o por el Faro."
   - q: "¿Cuánto mide la Reserva Natural de Maspalomas?"
     a: "Unas 400 hectáreas (403,9, según el Gobierno de Canarias)."
   - q: "¿De dónde viene la arena de Maspalomas?"
@@ -54,12 +56,13 @@ comer:
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
+updated: 2027-01-02
 ---
 Montañas de arena dorada que se mueven con el viento, el océano a un lado y una laguna con aves al otro. Las **Dunas de Maspalomas** son un pequeño desierto en el sur de Gran Canaria y una **Reserva Natural Especial**.
 
 Se recorren andando, gratis, y al atardecer son espectaculares. Te cuento cómo visitarlas 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de Gran Canaria, entre <strong>Playa del Inglés</strong> y el <strong>Faro de Maspalomas</strong>. <strong>Precio:</strong> <strong>Gratis</strong>. Hay un mirador junto a Playa del Inglés con vistas a todo el campo de dunas.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En el sur de Gran Canaria, entre <strong>Playa del Inglés</strong> y el <strong>Faro de Maspalomas</strong>. <strong>Precio:</strong> <strong>Gratis</strong>. Hay un mirador junto a Playa del Inglés con vistas a todo el campo de dunas. Están a <strong>56 km de Las Palmas</strong> (45-50 minutos) y a 36 del aeropuerto.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏜️</b><span>Campo de dunas</span></div><div><b>💧</b><span>La Charca</span></div><div><b>🦆</b><span>Aves</span></div><div><b>🗼</b><span>Faro</span></div><div><b>🐪</b><span>Paseos</span></div></div>
