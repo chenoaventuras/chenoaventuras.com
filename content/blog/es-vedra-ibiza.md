@@ -2,7 +2,7 @@
 title: 'Es Vedrà: dónde verlo ahora que el mirador está cerrado, leyendas y Cala d''Hort'
 seoTitle: 'Es Vedrà (Ibiza): mirador cerrado y dónde verlo ahora'
 seoDescription: 'El mirador de Es Vedrà está cerrado desde 2025. Dónde ver el islote gratis ahora, aparcamiento en Cala d''Hort, barcos al atardecer y leyendas.'
-updated: 2026-12-29
+updated: 2027-01-02
 date: 2026-10-12T13:00:00.000Z
 lugar: 'Es Vedrà'
 provincia: Islas Baleares
@@ -58,6 +58,10 @@ Ojo, que muchas guías no lo cuentan: **el mirador de siempre está cerrado**. A
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏝️</b><span>Islote de 382 m</span></div><div><b>🧲</b><span>Leyendas</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>⛔</b><span>Mirador cerrado</span></div><div><b>🏖️</b><span>Cala d'Hort</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Es Vedrà</h2></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Sant Josep</td><td>11 km</td><td>15-20 min</td></tr><tr><td>Aeropuerto de Ibiza</td><td>18 km</td><td>30 min</td></tr><tr><td>Sant Antoni</td><td>18 km</td><td>30 min</td></tr><tr><td>Ibiza ciudad</td><td>21 km</td><td>35 min</td></tr><tr><td>Santa Eulària</td><td>36 km</td><td>50 min</td></tr><tr><td>Portinatx</td><td>49 km</td><td>1 h</td></tr></tbody></table></div>
+<div class="guide__howto"><p><strong>En coche</strong>: desde Sant Josep, sigue la carretera hacia Es Cubells y las indicaciones a <strong>Cala d'Hort</strong>. No hay autobús de línea hasta la playa, así que toca coche o taxi con la vuelta hablada. <strong>En barco</strong>: desde Sant Antoni y otros puertos salen excursiones que rodean Es Vedrà y paran en calas cercanas.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Cala%20d%27Hort%2C%20Ibiza" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de Es Vedrà</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>Frente a la costa suroeste de <strong>Ibiza</strong>, en el municipio de Sant Josep, junto a <strong>Cala d'Hort</strong>.</p></div>
@@ -99,9 +103,6 @@ Ojo, que muchas guías no lo cuentan: **el mirador de siempre está cerrado**. A
 
 <div class="guide__head"><span class="eyebrow">Con cuidado</span><h2>Sa Pedrera (Atlantis)</h2></div>
 <div class="guide__howto"><h3>⚠️ Antes de bajar, lee esto</h3><p><strong>Sa Pedrera</strong>, conocida como <strong>Atlantis</strong>, es una antigua cantera junto al mar de la que se sacó la piedra (marés) para las murallas de Ibiza. Hoy tiene piscinas naturales y tallas en la roca hechas por visitantes. Se ha hecho muy famosa en redes, pero <strong>la bajada es dura</strong>: unos 30 minutos por un sendero empinado con unos <strong>200 metros de desnivel</strong>, piedras sueltas y tramos expuestos, y otros tantos de subida. Ha habido muchos rescates, y los que se deben a una imprudencia <strong>se cobran</strong>. Además, hoy se llega cruzando las <strong>mismas fincas cerradas</strong> del mirador. Te lo cuento para que sepas qué es, no para que vayas.</p></div>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Es Vedrà</h2></div>
-<div class="guide__howto"><p><strong>En coche</strong>: desde Sant Josep, sigue la carretera hacia Es Cubells y las indicaciones a <strong>Cala d'Hort</strong> (unos 20 minutos). Desde Ibiza ciudad, unos 30-35 minutos; desde Sant Antoni, unos 25. No hay autobús de línea hasta la playa, así que toca coche o taxi con la vuelta hablada. <strong>En barco</strong>: desde Sant Antoni y otros puertos salen excursiones que rodean Es Vedrà y paran en calas cercanas.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/search/?api=1&query=Cala%20d%27Hort%2C%20Ibiza" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Mi plan</span><h2>Una tarde perfecta en Es Vedrà</h2></div>
 <div class="guide__howto"><p>Llega a <strong>Cala d'Hort</strong> a media tarde, báñate y come o merienda en uno de sus restaurantes. Quédate en la arena para la puesta de sol, con el islote delante. ¿Prefieres verlo de cerca? Cambia la playa por un <strong>barco al atardecer</strong> desde Sant Antoni.</p></div>

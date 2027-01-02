@@ -3,7 +3,7 @@ title: 'Piscinas naturales de Canarias: las mejores, isla por isla'
 seoTitle: 'Piscinas naturales de Canarias: las mejores por islas'
 seoDescription: 'Las mejores piscinas naturales de Canarias, isla por isla: cuáles van bien con niños, cuáles solo con el mar en calma y cómo saber si es seguro bañarse.'
 date: 2026-12-29T17:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Piscinas naturales de Canarias'
 excerpt: 'Charcos de lava llenos de agua de mar, casi todos gratis. Las mejores piscinas naturales de las siete islas, cuál elegir con niños y cuáles dejar para días de calma.'
 cover: /assets/img/blog/piscinas-naturales-canarias/portada.webp
@@ -66,7 +66,7 @@ Hay decenas. Aquí tienes las que merecen la pena en cada isla, y cuáles dejar 
 
 <div class="guide__head"><span class="eyebrow">Gran Canaria</span><h2>Piscinas naturales de Gran Canaria</h2></div>
 <figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/piscinas-naturales-agaete/salinas.webp" alt="Piscinas naturales de Las Salinas de Agaete con escaleras y muros de piedra" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Las Salinas, en Agaete.</figcaption></figure>
-<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Las Salinas (Agaete):</strong> tres pozas unidas por túneles. <a href="/blog/piscinas-naturales-agaete.html">Cómo llegar y qué saber antes</a>.</li><li><strong>La Laja (Las Palmas):</strong> tres piscinas, una para niños, con solárium y aseos. Reabrió en septiembre de 2026 tras quitarle la arena.</li><li><strong>Los Charcones (Arucas):</strong> muy grandes y a un cuarto de hora de la capital. Combínalas con <a href="/blog/arucas.html">Arucas</a>.</li><li><strong>Roque Prieto (Guía):</strong> dos piscinas en la costa norte.</li><li><strong>El Altillo (Moya):</strong> ambiente de familias de la zona.</li><li><strong>El Agujero (Gáldar):</strong> cerca del <a href="/blog/faro-de-sardina.html">faro de Sardina</a>.</li></ul>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Las Salinas (Agaete):</strong> tres pozas unidas por túneles. Cerraron en abril de 2026 y no consta el aviso de reapertura: llama antes (928 554 382). <a href="/blog/piscinas-naturales-agaete.html">Cómo llegar y qué saber antes</a>.</li><li><strong>La Laja (Las Palmas):</strong> tres piscinas, una para niños, con solárium y aseos. Reabrió en septiembre de 2026 tras quitarle la arena.</li><li><strong>Los Charcones (Arucas):</strong> muy grandes y a un cuarto de hora de la capital. Combínalas con <a href="/blog/arucas.html">Arucas</a>.</li><li><strong>Roque Prieto (Guía):</strong> dos piscinas en la costa norte.</li><li><strong>El Altillo (Moya):</strong> ambiente de familias de la zona.</li><li><strong>El Agujero (Gáldar):</strong> cerca del <a href="/blog/faro-de-sardina.html">faro de Sardina</a>.</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Lanzarote</span><h2>Piscinas naturales de Lanzarote</h2></div>
 <figure style="margin:0 0 1.2rem"><img src="/assets/img/blog/piscinas-naturales-canarias/punta-mujeres.webp" alt="Escalera de baño entre las rocas junto al paseo de Punta Mujeres, en Lanzarote" loading="lazy" decoding="async" style="width:100%;border-radius:14px" /><figcaption style="font-size:.85rem;opacity:.75;margin-top:.4rem">Punta Mujeres: se baja del paseo al agua.</figcaption></figure>

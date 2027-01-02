@@ -1,13 +1,13 @@
 ---
 title: 'Piscinas naturales de Agaete (Las Salinas): cómo llegar y qué saber antes de bañarte'
-seoTitle: 'Piscinas naturales de Agaete: gratis, cómo llegar y aparcar'
-seoDescription: 'Piscinas naturales de Las Salinas de Agaete (Gran Canaria): cómo llegar, dónde aparcar, cuántas piscinas hay, qué calzado llevar y la mejor hora para ir.'
+seoTitle: 'Piscinas naturales de Agaete: ¿están abiertas? Cómo llegar'
+seoDescription: 'Agaete cortó el acceso a Las Salinas en abril de 2026; en noviembre el agua salió apta. Qué se sabe de la reapertura, cómo llegar y aparcar.'
 date: 2026-10-20T10:00:00.000Z
 lugar: 'Piscinas naturales de Agaete'
 provincia: Las Palmas
 lat: 28.1067
 lng: -15.7112
-excerpt: 'Piscinas naturales de Agaete (Las Salinas, Gran Canaria): tres piscinas de agua de mar junto a Puerto de las Nieves, cómo llegar, dónde aparcar y qué llevar.'
+excerpt: 'Piscinas naturales de Agaete (Las Salinas, Gran Canaria): qué se sabe del cierre de 2026, cómo son las tres piscinas de agua de mar, cómo llegar y dónde aparcar.'
 cover: /assets/img/blog/piscinas-naturales-agaete/portada.webp
 tags:
   - Spots
@@ -46,20 +46,23 @@ faq:
     a: "Cerca de Puerto de las Nieves; hay un aparcamiento a unos 200 metros de las piscinas."
 guia: /assets/guias/guia-gran-canaria-chenoaventuras.pdf
 guiaTitulo: 'Guía Gran Canaria en PDF'
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 Tres piscinas de agua de mar encajadas en la roca volcánica, a pocos pasos del pueblo marinero de **Puerto de las Nieves**. Las **piscinas naturales de Agaete** (Las Salinas) están en el noroeste de Gran Canaria y son uno de los mejores sitios de la isla para bañarte sin olas.
 
 Te cuento cómo llegar y qué saber antes de meterte 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>piscinas naturales de Agaete</strong> (Las Salinas) son <strong>tres piscinas de agua de mar gratis</strong> y sin horario en la roca volcánica de Puerto de las Nieves, en el noroeste de Gran Canaria. El mar las renueva con las mareas y cada una tiene una profundidad distinta, así que ojo con los niños. Lleva <strong>calzado de agua</strong>: el fondo es de piedras. Mejor con <strong>marea baja o media</strong>.</div>
-
 <div class="article__callout"><strong>¿Están abiertas ahora?</strong> El <strong>11 de abril de 2026</strong> el Ayuntamiento cortó el acceso por agua contaminada. No he encontrado un aviso oficial de reapertura, pero el control sanitario del <strong>10 de noviembre de 2026</strong> salió bien y Sanidad las da como aptas para el baño. Antes de ir, llama al Ayuntamiento (928 554 382) y, si ves una valla o un cartel, no te bañes.</div>
+
+<div class="article__callout"><strong>Respuesta rápida:</strong> las <strong>piscinas naturales de Agaete</strong> (Las Salinas) son <strong>tres piscinas de agua de mar gratis</strong> y sin horario en la roca volcánica de Puerto de las Nieves, en el noroeste de Gran Canaria. El mar las renueva con las mareas y cada una tiene una profundidad distinta, así que ojo con los niños. Lleva <strong>calzado de agua</strong>: el fondo es de piedras. Mejor con <strong>marea baja o media</strong>.</div>
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Excursión al Valle de Agaete. <a class="btn" href="https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-valle-agaete/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏊</b><span>Tres piscinas</span></div><div><b>🌊</b><span>Agua de mar</span></div><div><b>🧴</b><span>Servicios</span></div><div><b>👟</b><span>Calzado de agua</span></div><div><b>🆓</b><span>Gratis</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a las piscinas naturales de Agaete</h2></div>
+<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Gáldar</td><td>10 km</td><td>12 min</td></tr><tr><td>Las Palmas de G. C.</td><td>34 km</td><td>35 min</td></tr><tr><td>Aeropuerto</td><td>55 km</td><td>55 min</td></tr><tr><td>Maspalomas</td><td>87 km</td><td>1 h 15 min</td></tr></tbody></table></div><p>Las piscinas están junto a <strong>Puerto de las Nieves</strong>, en el municipio de Agaete. Se puede <strong>aparcar cerca del puerto</strong> y caminar por el paseo marítimo; hay un aparcamiento a unos 200 metros de las piscinas.</p><p>Desde Las Palmas de Gran Canaria se llega por la carretera del norte hacia Agaete. Aprovecha para ver <strong>Puerto de las Nieves</strong>, pueblo pesquero con restaurantes de pescado y marisco en el paseo marítimo.</p><p><strong>En guagua:</strong> desde Las Palmas, las líneas <strong>103</strong> y <strong>130</strong> (semidirecta) de Global llegan a Puerto de las Nieves. Mira los horarios en <a href="https://guaguasglobal.com/lineas-horarios/linea/?id=103" target="_blank" rel="noopener">guaguasglobal.com</a>. Desde allí se va andando.</p><p><strong>Con todo organizado:</strong> hay una <a href="https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-valle-agaete/?aid=110968" target="_blank" rel="noopener sponsored">excursión al Valle de Agaete</a> y un <a href="https://www.civitatis.com/es/las-palmas-de-gran-canaria/tour-oeste-gran-canaria/?aid=110968" target="_blank" rel="noopener sponsored">tour por el oeste de Gran Canaria en grupo reducido</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Piscinas+Naturales+Las+Salinas+Agaete" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Las piscinas de Agaete: lo esencial</h2></div>
 <div class="guide__tips">
@@ -89,9 +92,6 @@ Te cuento cómo llegar y qué saber antes de meterte 👇
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/piscinas-naturales-agaete/dedo-de-dios.webp" alt="Acantilado del Roque Partido o Dedo de Dios en la costa de Agaete" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El Dedo de Dios</h3><p>El <strong>Roque Partido</strong>, símbolo de Agaete. Perdió la punta en la tormenta Delta de 2005, pero sigue impresionando.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/piscinas-naturales-agaete/ermita.webp" alt="Ermita blanca de Nuestra Señora de las Nieves entre palmeras en Agaete" loading="lazy" decoding="async" /><span class="gcard__n">06</span></div><div class="gcard__body"><h3>La ermita de las Nieves</h3><p>La pequeña ermita blanca del puerto, entre palmeras. Merece la pena asomarse.</p></div></li>
 </ol>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a las piscinas naturales de Agaete</h2></div>
-<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Gáldar</td><td>10 km</td><td>12 min</td></tr><tr><td>Las Palmas de G. C.</td><td>34 km</td><td>35 min</td></tr><tr><td>Aeropuerto</td><td>55 km</td><td>55 min</td></tr><tr><td>Maspalomas</td><td>87 km</td><td>1 h 15 min</td></tr></tbody></table></div><p>Las piscinas están junto a <strong>Puerto de las Nieves</strong>, en el municipio de Agaete. Se puede <strong>aparcar cerca del puerto</strong> y caminar por el paseo marítimo; hay un aparcamiento a unos 200 metros de las piscinas.</p><p>Desde Las Palmas de Gran Canaria se llega por la carretera del norte hacia Agaete. Aprovecha para ver <strong>Puerto de las Nieves</strong>, pueblo pesquero con restaurantes de pescado y marisco en el paseo marítimo.</p><p><strong>En guagua:</strong> desde Las Palmas, las líneas <strong>103</strong> y <strong>130</strong> (semidirecta) de Global llegan a Puerto de las Nieves. Mira los horarios en <a href="https://guaguasglobal.com/lineas-horarios/linea/?id=103" target="_blank" rel="noopener">guaguasglobal.com</a>. Desde allí se va andando.</p><p><strong>Con todo organizado:</strong> hay una <a href="https://www.civitatis.com/es/las-palmas-de-gran-canaria/excursion-valle-agaete/?aid=110968" target="_blank" rel="noopener sponsored">excursión al Valle de Agaete</a> y un <a href="https://www.civitatis.com/es/las-palmas-de-gran-canaria/tour-oeste-gran-canaria/?aid=110968" target="_blank" rel="noopener sponsored">tour por el oeste de Gran Canaria en grupo reducido</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Piscinas+Naturales+Las+Salinas+Agaete" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Ve con marea y mar tranquilos</b>: con oleaje fuerte no es buen plan para bañarse.</li><li><b>Llega temprano en verano</b>: cuanto antes, más tranquilidad.</li><li><b>Come en Puerto de las Nieves</b>: el pescado del día en el paseo marítimo.</li><li><b>Alarga la excursión</b>: el Valle de Agaete queda a unos 10 minutos en coche.</li></ul></div>
 
