@@ -16,7 +16,7 @@ tags:
 wide: true
 faq:
   - q: '¿Dónde están los Urros de Liencres?'
-    a: 'Frente a la costa de Liencres, en el municipio de Piélagos, a unos 15 km de Santander, dentro de la Costa Quebrada.'
+    a: 'Frente a la costa de Liencres, en el municipio de Piélagos, a unos 11 km de Santander, dentro de la Costa Quebrada.'
   - q: '¿Qué son los urros?'
     a: 'Así se llama en Cantabria a los islotes y agujas de roca que quedan en pie en el mar cuando las olas se comen el acantilado.'
   - q: '¿Cómo llegar a los Urros de Liencres?'
@@ -61,17 +61,17 @@ Agujas de piedra que salen del mar, a un paso del acantilado. Los **Urros de Lie
 
 Se ven **gratis** y sin caminar mucho. Aquí tienes dónde aparcar, desde dónde mirarlos y cómo alargar el paseo 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> los <strong>Urros de Liencres</strong> son islotes de roca frente a la costa de Liencres, en <strong>Piélagos (Cantabria)</strong>, a unos 15 km de Santander. Aparca en la <strong>playa de la Arnía</strong> o en <strong>Portío</strong> y camina por la senda del acantilado. La ruta corta son unos <strong>4 km</strong>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> los <strong>Urros de Liencres</strong> son islotes de roca frente a la costa de Liencres, en <strong>Piélagos (Cantabria)</strong>, a unos 11 km de Santander. Aparca en la <strong>playa de la Arnía</strong> o en <strong>Portío</strong> y camina por la senda del acantilado. La ruta corta son unos <strong>4 km</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🪨</b><span>Urros de Liencres</span></div><div><b>🏖️</b><span>Playa de la Arnía</span></div><div><b>🌍</b><span>Geoparque UNESCO</span></div><div><b>🌊</b><span>Mareas</span></div><div><b>📸</b><span>La foto</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a los Urros de Liencres</h2></div>
-<div class="guide__howto"><p>En <strong>coche</strong> desde Santander son unos 20 minutos: sigue hacia Liencres y Soto de la Marina. Hay aparcamientos junto a la <strong>Arnía</strong>, <strong>Portío</strong> y <strong>Somocuevas</strong>, que se llenan en verano. El de la Arnía está junto al bar El Cazurro; desde ahí se baja andando a la playa.</p><p>Otra forma de verla es en <strong>barco</strong>: hay excursiones de unas 2 horas desde Puerto Chico, en Santander, que pasan frente a los Urros y la Arnía.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa%20de%20la%20Arn%C3%ADa%2C%20Liencres" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Santander</td><td>11 km</td><td>20 min</td></tr><tr><td>Torrelavega</td><td>21 km</td><td>25 min</td></tr><tr><td>Santillana del Mar</td><td>25 km</td><td>30 min</td></tr><tr><td>Bilbao</td><td>109 km</td><td>1 h 30</td></tr><tr><td>Oviedo</td><td>189 km</td><td>2 h 15</td></tr></tbody></table></div><p>En <strong>coche</strong> desde Santander son unos 20 minutos: sigue hacia Liencres y Soto de la Marina. Hay aparcamientos junto a la <strong>Arnía</strong>, <strong>Portío</strong> y <strong>Somocuevas</strong>, que se llenan en verano. El de la Arnía está junto al bar El Cazurro; desde ahí se baja andando a la playa.</p><p>Otra forma de verla es en <strong>barco</strong>: hay excursiones de unas 2 horas desde Puerto Chico, en Santander, que pasan frente a los Urros y la Arnía.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa%20de%20la%20Arn%C3%ADa%2C%20Liencres" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de los Urros de Liencres</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📍 Dónde está</h3><p>Entre la bahía de Santander y Puerto Calderón, sobre todo en <strong>Liencres (Piélagos)</strong>, a unos 15 km de Santander.</p></div>
+<div class="guide__tip"><h3>📍 Dónde está</h3><p>Entre la bahía de Santander y Puerto Calderón, sobre todo en <strong>Liencres (Piélagos)</strong>, a unos 11 km de Santander.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Medio día</strong> para la ruta por los acantilados entre Liencres y la Arnía.</p></div>
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Gratis</strong>.</p></div>
 <div class="guide__tip"><h3>🌊 Mareas</h3><p>Mira la tabla de mareas: la Arnía y Portío se disfrutan mucho más con la <strong>marea baja</strong>.</p></div>
