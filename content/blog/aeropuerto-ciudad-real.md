@@ -36,6 +36,7 @@ faq:
     a: "4.200 metros, una de las más largas de Europa, preparada para los aviones más grandes del mundo."
 guia: /assets/guias/guia-ciudad-real-chenoaventuras.pdf
 guiaTitulo: 'Guía Ciudad Real en PDF'
+updated: 2027-01-02
 ---
 Una pista de **4.200 metros**, una de las más largas de Europa. Una inversión de unos **1.100 millones de euros**. Y apenas **tres años** con vuelos de pasajeros. El **aeropuerto de Ciudad Real** es uno de los símbolos más famosos de los años de la burbuja.
 
@@ -58,7 +59,7 @@ Te cuento su historia y en qué se ha convertido 👇
 
 <div class="guide__head"><span class="eyebrow">Fotos</span><h2>El aeropuerto desde fuera</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/aeropuerto-ciudad-real/pista.webp" alt="Aviones aparcados en el aeropuerto de Ciudad Real" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Los aviones aparcados</h3><p>Aviones de varias aerolíneas en la plataforma, junto al pueblo de Villar del Pozo.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/aeropuerto-ciudad-real/pista.webp" alt="Vista aérea de Villar del Pozo y la pista del aeropuerto de Ciudad Real" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La pista, junto al pueblo</h3><p>Villar del Pozo visto desde el aire, con la pista y la plataforma de aviones justo al lado.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/aeropuerto-ciudad-real/torre.webp" alt="Torre de control del aeropuerto de Ciudad Real" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>La torre de control</h3><p>Se ve desde lejos, en medio de los campos manchegos.</p></div></li>
 </ol>
 

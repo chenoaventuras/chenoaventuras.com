@@ -41,6 +41,7 @@ faq:
     a: "Los Arribes del Duero, Zamora capital y Toro."
 guia: /assets/guias/guia-zamora-chenoaventuras.pdf
 guiaTitulo: 'Guía Zamora en PDF'
+updated: 2027-01-02
 ---
 El **pueblo de las mil bodegas**, un casco histórico de piedra sobre un cerro y los **miradores de los Arribes del Duero** a pocos pasos. **Fermoselle**, en Zamora, es la puerta de entrada al cañón desde el lado zamorano y se ve bien en **medio día**.
 
@@ -71,7 +72,7 @@ Te cuento qué ver, las bodegas y los miradores 👇
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Fermoselle: los imprescindibles</h2><p>Medio día entre bodegas, calles y miradores.</p></div>
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fermoselle-que-ver/portada.webp" alt="Vista del pueblo de Fermoselle sobre el cerro con casas de piedra" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>Fermoselle</h3><p>Un pueblo de piedra sobre un cerro, con la iglesia en lo alto.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fermoselle-que-ver/pueblo.webp" alt="Calle de Fermoselle con casas de piedra y balcones" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>Las calles del casco antiguo</h3><p>Calles empedradas con casas de piedra, algunas con entrada a una bodega subterránea.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fermoselle-que-ver/pueblo.webp" alt="Fermoselle en lo alto, visto desde el campo" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El pueblo desde lejos</h3><p>Así se ve, subido a su loma. Dentro te esperan calles empedradas con casas de piedra, algunas con entrada a una bodega subterránea.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fermoselle-que-ver/casa.webp" alt="Casa del Parque Natural de Arribes del Duero en Fermoselle" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>La Casa del Parque</h3><p>El centro de interpretación del Parque Natural de Arribes del Duero.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fermoselle-que-ver/arribes.webp" alt="Río Duero entre laderas de los Arribes cerca de Fermoselle" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El Duero entre laderas</h3><p>Las laderas de los Arribes se ven desde varios miradores del pueblo.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/fermoselle-que-ver/camino.webp" alt="Meandro del río Duero entre Fermoselle y Pinilla en los Arribes" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El meandro del Duero</h3><p>Un gran meandro del Duero entre Fermoselle y Pinilla, visto desde un mirador.</p></div></li>

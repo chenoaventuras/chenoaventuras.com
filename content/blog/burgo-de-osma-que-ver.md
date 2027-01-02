@@ -13,7 +13,7 @@ tags:
   - Pueblos
   - Castilla y León
 igPermalink: 'https://www.instagram.com/reel/DVnhTcgjD7C/'
-updated: 2026-12-15
+updated: 2027-01-02
 faq:
   - q: "¿Cuándo se empezó a construir la catedral de El Burgo de Osma?"
     a: "En 1232, con un proyecto gótico."
@@ -72,7 +72,7 @@ Puedes ver el vídeo completo en [este reel de Instagram](https://www.instagram.
 <ol class="guide__grid guide__grid--cuenca">
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/burgo-de-osma-que-ver/catedral.webp" alt="Fachada de la catedral de El Burgo de Osma con su portada gótica y la torre" loading="lazy" decoding="async" /><span class="gcard__n">01</span></div><div class="gcard__body"><h3>La Catedral de la Asunción</h3><p>Mezcla <strong>románico, gótico y barroco</strong>. Entrada general a 8 €; los miércoles no festivos por la tarde es gratis.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/burgo-de-osma-que-ver/arco.webp" alt="Torre de la catedral de El Burgo de Osma vista a través de un arco de piedra" loading="lazy" decoding="async" /><span class="gcard__n">02</span></div><div class="gcard__body"><h3>El casco histórico</h3><p>Calles de piedra, la <strong>Plaza Mayor porticada</strong> y rincones como el Hospital de San Agustín, con una de las farmacias más antiguas de España.</p></div></li>
-<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/burgo-de-osma-que-ver/rio.webp" alt="Río junto a las antiguas murallas de El Burgo de Osma en otoño" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>Las murallas</h3><p>Parte de las <strong>antiguas murallas</strong> sigue en pie junto al río. En otoño, el paseo es precioso.</p></div></li>
+<li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/burgo-de-osma-que-ver/rio.webp" alt="Río junto a las antiguas murallas de El Burgo de Osma en otoño" loading="lazy" decoding="async" /><span class="gcard__n">03</span></div><div class="gcard__body"><h3>El paseo del río</h3><p>Parte de las <strong>antiguas murallas</strong> sigue en pie junto al río. En otoño, el paseo es precioso.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/burgo-de-osma-que-ver/castillo.webp" alt="Ruinas del castillo de Osma sobre el cerro, vistas desde el aire" loading="lazy" decoding="async" /><span class="gcard__n">04</span></div><div class="gcard__body"><h3>El castillo de Osma</h3><p>Sube andando para tener <strong>las mejores vistas</strong>. La subida es gratuita.</p></div></li>
 <li class="gcard reveal"><div class="gcard__media"><img src="/assets/img/blog/burgo-de-osma-que-ver/noche.webp" alt="La catedral de El Burgo de Osma iluminada de noche vista desde el aire" loading="lazy" decoding="async" /><span class="gcard__n">05</span></div><div class="gcard__body"><h3>El Burgo de noche</h3><p>Con la catedral iluminada, el pueblo cambia por completo. <strong>Quédate a cenar</strong> y date una vuelta.</p></div></li>
 </ol>
