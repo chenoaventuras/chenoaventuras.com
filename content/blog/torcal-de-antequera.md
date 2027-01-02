@@ -86,6 +86,8 @@ Te cuento las rutas, cómo llegar (ojo con el coche los fines de semana) y qué 
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Madruga o ve por la tarde</b> los fines de semana para poder subir en coche.</li><li><b>Botas de montaña</b>: la roca es pedregosa y resbala con humedad.</li><li><b>Mira el tiempo</b>: con niebla el Torcal es mágico, pero te puedes desorientar.</li><li><b>No apiles piedras ni dejes basura</b>; los drones están prohibidos sin permiso.</li><li><b>Combínalo con</b> los Dólmenes de Antequera, el <a href="/blog/caminito-del-rey.html">Caminito del Rey</a> o <a href="/blog/malaga-que-ver.html">Málaga</a>.</li></ul></div>
 
+<p>🔭 ¿Te van las vistas? Aquí tienes <a href="/blog/mejores-miradores-de-espana.html">los mejores miradores de España</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

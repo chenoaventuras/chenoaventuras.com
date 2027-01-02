@@ -72,6 +72,8 @@ Te dejo los que **de verdad merecen la pena**, cuánto se camina en cada uno y u
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para no fallar con los miradores</h2><ul><li><b>Pon el nombre exacto en el GPS</b>: hay varios «mirador do Castro» y no están cerca.</li><li><b>Llena el depósito antes</b>: en el cañón apenas hay gasolineras.</li><li><b>Lleva calzado cerrado</b>: en Vilouxe y Pena do Castelo hay roca suelta.</li><li><b>Aparca donde toca</b>: las carreteras son estrechas y pasan tractores.</li></ul></div>
 
+<p>🔭 ¿Te van las vistas? Aquí tienes <a href="/blog/mejores-miradores-de-espana.html">los mejores miradores de España</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

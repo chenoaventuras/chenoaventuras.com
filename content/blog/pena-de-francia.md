@@ -71,6 +71,8 @@ Te cuento cómo subir, horarios y qué ver 👇
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/granadilla-pueblo-abandonado.html">Granadilla, el pueblo abandonado</a>.</p>
 
+<p>🔭 ¿Te van las vistas? Aquí tienes <a href="/blog/mejores-miradores-de-espana.html">los mejores miradores de España</a>.</p>
+
 <!--faq-->
 
 <!--te-puede-interesar-->

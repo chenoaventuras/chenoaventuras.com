@@ -115,6 +115,8 @@ Desde **La Laguna**, sube por la **TF-24** hacia La Esperanza y el Teide. Hacia 
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/siam-park-tenerife.html">Siam Park</a>, <a href="/blog/san-cristobal-de-la-laguna-que-ver.html">qué ver en La Laguna</a> y <a href="/blog/la-orotava-que-ver.html">qué ver en La Orotava</a>.</p>
 
+<p>🔭 ¿Te van las vistas? Aquí tienes <a href="/blog/mejores-miradores-de-espana.html">los mejores miradores de España</a>.</p>
+
 <!--faq-->
 
 ¿Conocías el Mirador de Chipeque? Sígueme en Instagram como [@chenoaventuras](https://www.instagram.com/chenoaventuras/) para descubrir más rincones de Canarias, y échale un vistazo al resto del blog.

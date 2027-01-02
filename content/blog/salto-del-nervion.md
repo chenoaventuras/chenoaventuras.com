@@ -89,6 +89,8 @@ Pero tiene truco: no siempre lleva agua. Te cuento cuándo ir y cómo llegar al 
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/condado-de-trevino.html">Condado de Treviño</a>.</p>
 
+<p>🔭 ¿Te van las vistas? Aquí tienes <a href="/blog/mejores-miradores-de-espana.html">los mejores miradores de España</a>.</p>
+
 <!--faq-->
 
 <div class="article__callout">📍 <strong>Cerca de aquí:</strong> <a href="/blog/merindades-burgos-que-ver.html">Las Merindades de Burgos</a>.</div>

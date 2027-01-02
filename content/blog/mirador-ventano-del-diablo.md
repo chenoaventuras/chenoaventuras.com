@@ -84,6 +84,8 @@ Lo mejor: está junto a la carretera, a 20 minutos de Cuenca, y se llega en 2 mi
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Madruga el finde</b> — el aparcamiento es pequeño y se llena rápido los fines de semana.</li><li><b>Al atardecer</b> — la roca se tiñe de naranja y la luz sobre el cañón es preciosa.</li><li><b>Con niños, de la mano</b> — hay barandillas, pero el desnivel impone.</li><li><b>Haz la ruta completa</b> — Ventano, Ciudad Encantada y Laguna de Uña están en la misma carretera.</li></ul><p>Si te va la adrenalina, mira la vía ferrata desde arriba… y luego atrévete a hacerla 😉</p></div>
 
+<p>🔭 ¿Te van las vistas? Aquí tienes <a href="/blog/mejores-miradores-de-espana.html">los mejores miradores de España</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te vas a Cuenca?</h2><p>En mi guía tienes todo lo que ver y hacer en la ciudad y la Serranía, con precios y una ruta de 3 días.</p><a class="btn guide__btn" href="/blog/guia-cuenca.html">Ver la guía de Cuenca</a><a class="btn btn--ghost guide__dl guide__dl--cta" href="#guia-gratis">📱 Recibir la guía PDF</a><p class="guide__follow">Y si te gustan estos planes, sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>.</p></div>
