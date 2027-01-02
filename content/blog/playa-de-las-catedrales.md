@@ -2,7 +2,7 @@
 title: 'Playa de las Catedrales: reserva, mareas y cómo visitarla'
 seoTitle: 'Playa de las Catedrales: reserva, mareas y cómo llegar'
 seoDescription: 'Playa de las Catedrales (Ribadeo): cuándo hay que reservar el acceso gratis, cómo mirar la tabla de mareas, cómo llegar, dónde aparcar y qué ver en sus arcos.'
-updated: 2026-12-15
+updated: 2027-01-02
 date: 2026-10-10T08:00:00.000Z
 lugar: 'Playa de las Catedrales'
 lat: 43.554
@@ -15,6 +15,8 @@ tags:
 wide: true
 faqTitulo: "Dudas sobre la Playa de las Catedrales"
 faq:
+  - q: "¿Qué días es mejor ir a la playa de las Catedrales en 2027?"
+    a: "Los de luna llena o nueva y los tres siguientes: hay mareas vivas, el agua baja más y la bajamar cae hacia el mediodía. Por ejemplo, del 22 al 25 de marzo, del 18 al 21 de julio, del 2 al 5 de agosto o del 17 al 20 de agosto."
   - q: "¿Por qué hay arcos en la Playa de las Catedrales?"
     a: "Porque el mar ha excavado la roca fracturada (pizarras y cuarcitas) y ha dejado cuevas, túneles y arcos."
   - q: "¿Hay que reservar para ir a la Playa de las Catedrales?"
@@ -84,6 +86,11 @@ Además, en temporada alta **hay que reservar**. Te explico cómo organizar la v
 <div class="guide__tip"><h3>🧭 Visita guiada</h3><p>No hace falta guía, pero si no quieres conducir hay <strong>excursiones de un día desde Lugo, Santiago o A Coruña</strong> que ya llevan la reserva y llegan con la marea baja. Otra opción: verla <strong>desde el mar en lancha</strong>.</p></div>
 <div class="guide__tip"><h3>👥 Aforo</h3><p>En los días con reserva hay un <strong>cupo diario</strong> de visitantes y en verano se agota rápido: reserva en cuanto sepas la fecha.</p></div>
 </div>
+
+<div class="guide__head"><span class="eyebrow">Calendario</span><h2>Los mejores días de 2027 según la marea</h2></div>
+<p>Cuanto más baja el agua, más arcos y cuevas puedes recorrer. Eso pasa con <strong>mareas vivas</strong>, y aquí tienes suerte: esos días la bajamar cae <strong>hacia el mediodía</strong>, entre las 10:15 y las 12:30 en invierno y entre las 11:15 y las 13:30 en verano. Cada día se retrasa unos 45 minutos.</p>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Mes de 2027</th><th>Mareas vivas</th></tr></thead><tbody><tr><td>Enero</td><td>7-10 y 22-25</td></tr><tr><td>Febrero</td><td>6-9 y 21-24</td></tr><tr><td>Marzo</td><td>8-11 y 22-25</td></tr><tr><td>Abril</td><td>7-10 y 21-24</td></tr><tr><td>Mayo</td><td>6-9 y 20-23</td></tr><tr><td>Junio</td><td>4-7 y 19-22</td></tr><tr><td>Julio</td><td>4-7 y 18-21</td></tr><tr><td>Agosto</td><td>2-5, 17-20 y 31 ago - 3 sep</td></tr><tr><td>Septiembre</td><td>16-19 y 30 sep - 3 oct</td></tr><tr><td>Octubre</td><td>15-18 y 29 oct - 1 nov</td></tr><tr><td>Noviembre</td><td>14-17 y 28 nov - 1 dic</td></tr><tr><td>Diciembre</td><td>13-16 y 27-30</td></tr></tbody></table></div><p style="font-size:.9rem;opacity:.8">Calculado a partir de las lunas nuevas y llenas de 2027: las mareas más grandes llegan ese día y los tres siguientes. Las horas son orientativas; mira la exacta en una tabla de mareas antes de salir.</p>
+<div class="article__callout">🌙 <strong>Semana Santa 2027:</strong> del 22 al 25 de marzo (Lunes a Jueves Santo) hay mareas vivas y la bajamar cae por la mañana. Son días muy buenos, pero necesitas la <strong>reserva gratuita</strong>.</div>
 
 <div class="guide__head"><span class="eyebrow">Curiosidades</span><h2>Por qué se llama «de las Catedrales»</h2></div>
 <p>Su nombre oficial es <strong>praia de Augas Santas</strong>, pero todo el mundo la llama de las Catedrales por sus arcos de roca, que recuerdan a los <strong>arbotantes de una catedral gótica</strong>. Los ha ido tallando el mar durante miles de años en las pizarras y esquistos del acantilado.</p><div class="guide__legend"><h3>⚠️ Ojo con la marea</h3><p>Con la marea alta el agua llega hasta los acantilados y no hay playa. Es muy fácil quedarse aislado en una cueva si te despistas: <strong>mira la tabla de mareas</strong> y no apures.</p></div>

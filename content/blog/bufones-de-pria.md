@@ -38,7 +38,7 @@ faq:
     a: "Sí, si te acercas. No te asomes a los agujeros ni al borde del acantilado y no vayas con aviso por fenómenos costeros."
   - q: "¿Son Monumento Natural?"
     a: "No, aunque se lee mucho. Los que lo son desde 2001 son los bufones de Arenillas y Santiuste, también en Llanes."
-updated: 2026-12-28
+updated: 2027-01-02
 guia: /assets/guias/guia-asturias-oriente-chenoaventuras.pdf
 guiaTitulo: 'Guía Oriente de Asturias en PDF'
 ---
@@ -52,7 +52,7 @@ Te cuento qué son, cuándo funcionan y cómo verlos sin riesgos 👇
 <div class="etiles"><div><b>🌊</b><span>Bufones</span></div><div><b>⏳</b><span>Marea alta</span></div><div><b>🪨</b><span>Acantilado</span></div><div><b>⚠️</b><span>Seguridad</span></div><div><b>🏖️</b><span>Costa de Llanes</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Cuándo ir</span><h2>¿Soplarán el día que vayas?</h2><p>Hacen falta dos cosas a la vez: marea alta y olas.</p></div><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Cómo está el mar</th><th>Qué verás</th><th>¿Merece la pena?</th></tr></thead><tbody><tr><td><b>En calma</b></td><td>Agujeros en un prado. Como mucho, un silbido de aire</td><td>Por el paseo y las vistas</td></tr><tr><td><b>Olas, pero marea baja</b></td><td>Bufidos y poca agua</td><td>Espera a que suba</td></tr><tr><td><b>Olas y marea alta</b></td><td><b>Chorros de más de 10 metros</b> y un rugido que se nota en el pecho</td><td><b>Sí. Es el momento</b></td></tr><tr><td><b>Aviso costero de AEMET</b></td><td>Lo más bestia, pero el mar arrastra hasta piedras</td><td><b>No vayas</b></td></tr></tbody></table></div>
-<ol class="guide__timeline"><li><b>1. Mira la marea</b><span>Busca la hora de la <strong>pleamar</strong> en la tabla de mareas de Ribadesella o Llanes.</span></li><li><b>2. Mira las olas</b><span>En la <a href="https://www.aemet.es/es/eltiempo/prediccion/playas" target="_blank" rel="noopener">predicción de AEMET</a> o en una web de surf. Si dan mar de fondo, buena señal.</span></li><li><b>3. Mira los avisos</b><span>Con <a href="https://www.aemet.es/es/eltiempo/prediccion/avisos" target="_blank" rel="noopener">aviso por fenómenos costeros</a>, déjalo para otro día.</span></li><li><b>4. Llega una hora antes</b><span>Hay que aparcar y andar 20 minutos. Así los ves ir a más.</span></li></ol>
+<ol class="guide__timeline"><li><b>1. Mira la marea</b><span>Busca la hora de la <strong>pleamar</strong> en la tabla de mareas de Ribadesella o Llanes. En los días de <a href="/blog/playa-de-gulpiyuri.html">mareas vivas de 2027</a>, la de la tarde suele caer entre las 16:30 y las 18:45 en invierno.</span></li><li><b>2. Mira las olas</b><span>En la <a href="https://www.aemet.es/es/eltiempo/prediccion/playas" target="_blank" rel="noopener">predicción de AEMET</a> o en una web de surf. Si dan mar de fondo, buena señal.</span></li><li><b>3. Mira los avisos</b><span>Con <a href="https://www.aemet.es/es/eltiempo/prediccion/avisos" target="_blank" rel="noopener">aviso por fenómenos costeros</a>, déjalo para otro día.</span></li><li><b>4. Llega una hora antes</b><span>Hay que aparcar y andar 20 minutos. Así los ves ir a más.</span></li></ol>
 <p>La mejor época va de <strong>octubre a marzo</strong>. En verano el Cantábrico suele estar tranquilo y mucha gente se marcha sin ver nada. En los pueblos de alrededor los usaban para saber el tiempo que venía: <em>«Cuando sientas sonar el pozo Pría, coge leña para otro día»</em>.</p>
 
 <div class="guide__head"><span class="eyebrow">Muy importante</span><h2>Cómo verlos sin riesgo</h2></div>

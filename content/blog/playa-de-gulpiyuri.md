@@ -1,7 +1,7 @@
 ---
 title: 'Playa de Gulpiyuri: la playa sin mar de Asturias'
 seoTitle: 'Playa de Gulpiyuri: cómo llegar, mareas y consejos'
-seoDescription: 'La playa sin mar de Asturias está en Naves (Llanes). Cómo llegar andando en 10 minutos, con qué marea tiene agua y dónde aparcar. Es gratis.'
+seoDescription: 'La playa sin mar de Asturias: cómo llegar andando en 10 minutos, los mejores días de marea de 2027 para verla con agua y dónde aparcar. Gratis.'
 date: 2026-10-20T08:00:00.000Z
 updated: 2027-01-02
 lugar: 'Playa de Gulpiyuri'
@@ -30,6 +30,8 @@ faq:
     a: "Porque el mar entra por túneles y cuevas excavados en la roca caliza, a unos 100 metros de la costa."
   - q: "¿Cuándo es mejor ir a Gulpiyuri?"
     a: "Con marea alta, sobre todo en mareas vivas. En marea baja se queda casi sin agua."
+  - q: "¿A qué hora hay marea alta en Gulpiyuri?"
+    a: "Cambia cada día: hay dos pleamares, separadas unas 12 horas y media. En días de luna llena o nueva suele caer entre las 17:30 y las 19:45 en horario de verano, y una hora antes en invierno. Confirma la hora en la tabla de mareas de Llanes."
   - q: "¿Cómo se llega a la playa de Gulpiyuri?"
     a: "Por la A-8, salida 306 (Naves – Villahormes). Aparca en Naves o en la playa de San Antolín y sigue a pie unos 10-15 minutos. No se puede llegar en coche hasta la playa."
   - q: "¿Se puede ir a Gulpiyuri en tren?"
@@ -84,6 +86,10 @@ El truco está en la marea. Te cuento cuándo ir para verla con agua 👇
 <div class="guide__head"><span class="eyebrow">La marea</span><h2>A qué hora ir: lo que cambia con la marea</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Momento</th><th>Qué te encuentras</th></tr></thead><tbody><tr><td><b>Marea alta</b></td><td>Agua hasta los prados y poca arena. <strong>La foto que buscas.</strong></td></tr><tr><td><b>Bajando</b></td><td>Se vacía por el túnel. Ese «desagüe» tiene fuerza: no te bañes entonces.</td></tr><tr><td><b>Marea baja</b></td><td>Arena y, como mucho, un charco.</td></tr></tbody></table></div>
 <p>📅 Busca «mareas Llanes» para tu día y llega <strong>un rato antes de la pleamar</strong>. Con luna llena o nueva las mareas son más vivas y entra más agua. No esperes nadar: es más bien para <strong>remojarse</strong>.</p>
+
+<h3>📅 Los mejores días de 2027 para ver Gulpiyuri llena</h3>
+<p>Con <strong>mareas vivas</strong> entra más agua, y además en esta costa la pleamar cae a buena hora: <strong>entre las 16:30 y las 18:45 en invierno</strong> y <strong>entre las 17:30 y las 19:45 en verano</strong>. Cada día se retrasa unos 45 minutos.</p>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Mes de 2027</th><th>Mareas vivas</th></tr></thead><tbody><tr><td>Enero</td><td>7-10 y 22-25</td></tr><tr><td>Febrero</td><td>6-9 y 21-24</td></tr><tr><td>Marzo</td><td>8-11 y 22-25</td></tr><tr><td>Abril</td><td>7-10 y 21-24</td></tr><tr><td>Mayo</td><td>6-9 y 20-23</td></tr><tr><td>Junio</td><td>4-7 y 19-22</td></tr><tr><td>Julio</td><td>4-7 y 18-21</td></tr><tr><td>Agosto</td><td>2-5, 17-20 y 31 ago - 3 sep</td></tr><tr><td>Septiembre</td><td>16-19 y 30 sep - 3 oct</td></tr><tr><td>Octubre</td><td>15-18 y 29 oct - 1 nov</td></tr><tr><td>Noviembre</td><td>14-17 y 28 nov - 1 dic</td></tr><tr><td>Diciembre</td><td>13-16 y 27-30</td></tr></tbody></table></div><p style="font-size:.9rem;opacity:.8">Calculado a partir de las lunas nuevas y llenas de 2027: las mareas más grandes llegan ese día y los tres siguientes. Las horas son orientativas; mira la exacta en una tabla de mareas antes de salir.</p>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Gulpiyuri</h2></div>
 <ol class="guide__grid guide__grid--cuenca">
