@@ -83,6 +83,8 @@ Además, en una punta sobrevive el **puerto de pescadores** del que salió todo.
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>Elige bien la zona</b>: cerca de El Varadero hay más pueblo; en la avenida, más ruido.</li><li><b>Coche dos o tres días</b>: la isla se recorre rápido y desde aquí todo queda a menos de una hora.</li><li><b>Viento</b>: Playa Chica y El Varadero son lo más resguardado.</li><li><b>Mira otra opción</b>: si quieres silencio, <a href="/blog/playa-blanca-lanzarote-que-ver.html">Playa Blanca</a>.</li></ul></div>
 
+<p>🎭 <strong>¿Vienes en febrero?</strong> Su carnaval es del 12 al 14 de febrero de 2027, con desfile junto al mar el sábado 13. Aquí están los <a href="/blog/carnavales-canarias-2027.html">carnavales de Canarias</a>.</p>
+
 <!--faq-->
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>

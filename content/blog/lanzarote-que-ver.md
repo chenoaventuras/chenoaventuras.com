@@ -124,7 +124,7 @@ Es **Reserva de la Biosfera** y se recorre fácil en coche. Te dejo los 13 sitio
 
 <div class="guide__howto guide__exp"><h3>Mi experiencia</h3><p>Para alquilar coche comparé en DiscoverCars y la mejor opción, y además la más barata, fue PaylessCar: cuando fui, 3 días completos por 78 € con todo incluido, seguro a todo riesgo y sin fianza. En Lanzarote el coche es imprescindible.</p></div>
 
-<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Arrecife está previsto del 29 de enero al 10 de febrero. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
+<p>🎭 ¿Vienes en Carnaval? En 2027, el Carnaval de Arrecife es del 28 de enero al 10 de febrero, y después van Puerto del Carmen, Costa Teguise y Playa Blanca: aquí tienes las <a href="/blog/carnavales-canarias-2027.html">fechas de cada pueblo</a>. Mira <a href="/blog/carnavales-espana-2027.html">las fechas de 45 carnavales</a>.</p>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Lanzarote en 3 días</h2><ul><li><b>Día 1 · Sur</b>: Timanfaya por la mañana, El Golfo, Los Hervideros y Salinas de Janubio, y atardecer en Papagayo.</li><li><b>Día 2 · Centro</b>: La Geria con parada en una bodega, Fundación César Manrique, Teguise y cena en Arrecife.</li><li><b>Día 3 · Norte</b>: Jardín de Cactus, Jameos del Agua, Cueva de los Verdes y Mirador del Río. Si tienes otro día, ferry a La Graciosa.</li><li><b>Mi consejo</b>: compra el bono de los centros turísticos si vas a ver tres o más.</li></ul></div>
 
