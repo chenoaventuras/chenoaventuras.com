@@ -19,7 +19,7 @@ faq:
   - q: "¿Qué hay que reservar antes de ir a Bilbao?"
     a: "El Guggenheim si quieres evitar colas y Gaztelugatxe, que exige reserva."
   - q: "¿Cuánto cuesta el Guggenheim?"
-    a: "15 € adultos y gratis para menores de 18 años, según su web oficial."
+    a: "17 € adultos en 2027 y gratis para menores de 18 años, según su web oficial."
   - q: "¿Qué excursiones se hacen desde Bilbao?"
     a: "Gaztelugatxe con Guernica y Bermeo, y San Sebastián con Hondarribia y Getaria."
   - q: "¿Hay que reservar Gaztelugatxe?"
@@ -27,7 +27,7 @@ faq:
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
 ---
-<div class="article__callout"><strong>Respuesta rápida:</strong> en Bilbao, la entrada del <strong>Museo Guggenheim</strong> cuesta <strong>15 €</strong> para adultos según su web oficial (menores de 18, gratis). Para <strong>San Juan de Gaztelugatxe</strong> hace falta reservar el acceso, y una excursión organizada evita complicarse con el transporte.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> en Bilbao, la entrada del <strong>Museo Guggenheim</strong> cuesta <strong>17 €</strong> para adultos según su web oficial (menores de 18, gratis). Para <strong>San Juan de Gaztelugatxe</strong> hace falta reservar el acceso, y una excursión organizada evita complicarse con el transporte.</div>
 
 Bilbao se disfruta caminando: el Casco Viejo, la ría y el Guggenheim están a un paseo unos de otros. Lo que conviene reservar es la entrada del museo en los días de más afluencia y, si quieres salir de la ciudad, las excursiones a la costa o a Gaztelugatxe, que piden planificación.
 
@@ -37,7 +37,7 @@ Bilbao se ve en un día y las mejores escapadas salen desde aquí. Esto es lo qu
 
 <div class="guide__head"><span class="eyebrow">De un vistazo</span><h2>Precios y horarios de Bilbao</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
-<li><strong>Museo Guggenheim:</strong> 15 € adultos; 7,50 € estudiantes (18-25) y mayores de 65; menores de 18, gratis. Abre de martes a domingo de 10:00 a 19:00 y el lunes cierra salvo excepciones. No tiene parking propio</li>
+<li><strong>Museo Guggenheim:</strong> 17 € adultos; 8,50 € estudiantes (18-25) y mayores de 65; menores de 18, gratis. Abre de martes a domingo de 10:00 a 19:00 y el lunes cierra salvo excepciones. No tiene parking propio</li>
 <li><strong>San Juan de Gaztelugatxe:</strong> entrar es gratis, pero hay que reservar en la web de la Diputación de Bizkaia en Semana Santa, puentes, fines de semana de primavera y otoño y todos los días de verano. Son casi 3 km y unos 75 minutos entre ida y vuelta, con fuerte desnivel</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>

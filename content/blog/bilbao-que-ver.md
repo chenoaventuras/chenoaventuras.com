@@ -30,7 +30,7 @@ actividades:
 faqTitulo: "Dudas sobre Bilbao"
 faq:
   - q: "¿Cuánto cuesta la entrada al Guggenheim de Bilbao?"
-    a: "La entrada general ronda los 18 €, con reducida para estudiantes y mayores y gratis para menores de 18 años. Comprarla online te ahorra colas."
+    a: "En 2027, 17 € la general, 8,50 € para estudiantes de 18 a 25 años y mayores de 65, y gratis para menores de 18. Comprarla online te ahorra colas."
   - q: "¿El Guggenheim abre los lunes?"
     a: "Normalmente cierra los lunes, salvo en verano y en algunos periodos festivos. Consulta el horario antes de ir."
   - q: "¿Qué ver en Bilbao en un día?"
@@ -47,6 +47,7 @@ faq:
     a: "El Puente de Bizkaia en Getxo y Portugalete, San Juan de Gaztelugatxe, el castillo de Butrón y la costa de Urdaibai."
 guia: /assets/guias/guia-bizkaia-chenoaventuras.pdf
 guiaTitulo: 'Guía Bizkaia en PDF'
+updated: 2027-01-02
 ---
 Hace cuarenta años Bilbao era una ciudad gris de astilleros y altos hornos. Hoy, a orillas de su ría, brilla un museo de titanio que cambió la arquitectura del siglo XX, un perro gigante de flores vigila la entrada y el Casco Viejo sigue lleno de bares donde los pintxos son casi una religión. **Bilbao** es la gran sorpresa del norte.
 
@@ -56,7 +57,7 @@ Te cuento qué ver, cuánto cuesta el Guggenheim, dónde comer pintxos, cómo su
 
 <div class="article__callout article__callout--booking">🚶 <strong>Con guía:</strong> Free tour por Bilbao. Reservas gratis y al final das la propina que quieras. <a class="btn" href="https://www.civitatis.com/es/bilbao/free-tour-bilbao/?aid=110968" target="_blank" rel="noopener sponsored">Ver horarios</a></div>
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Bizkaia</strong>, a orillas de la ría del Nervión, a unos 14 km del mar. <strong>Tiempo:</strong> <strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> con museos, Getxo o Gaztelugatxe. <strong>Precio:</strong> Guggenheim unos <strong>18 €</strong>; funicular unos <strong>3 €</strong>. Pasear la ría y el Casco Viejo, gratis.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Dónde está:</strong> En <strong>Bizkaia</strong>, a orillas de la ría del Nervión, a unos 14 km del mar. <strong>Tiempo:</strong> <strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> con museos, Getxo o Gaztelugatxe. <strong>Precio:</strong> Guggenheim <strong>17 €</strong>; funicular unos <strong>3 €</strong>. Pasear la ría y el Casco Viejo, gratis.</div>
 
 <p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-bilbao.html">qué reservar en Bilbao</a> antes de ir.</p>
 
@@ -67,7 +68,7 @@ Te cuento qué ver, cuánto cuesta el Guggenheim, dónde comer pintxos, cómo su
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En <strong>Bizkaia</strong>, a orillas de la ría del Nervión, a unos 14 km del mar.</p></div>
 <div class="guide__tip"><h3>⏱️ Tiempo</h3><p><strong>Un día</strong> para lo imprescindible. <strong>Dos</strong> con museos, Getxo o Gaztelugatxe.</p></div>
-<div class="guide__tip"><h3>🎟️ Precio</h3><p>Guggenheim unos <strong>18 €</strong>; funicular unos <strong>3 €</strong>. Pasear la ría y el Casco Viejo, gratis.</p></div>
+<div class="guide__tip"><h3>🎟️ Precio</h3><p>Guggenheim <strong>17 €</strong>; funicular unos <strong>3 €</strong>. Pasear la ría y el Casco Viejo, gratis.</p></div>
 </div>
 
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El «efecto Guggenheim»</h2></div>
@@ -76,7 +77,7 @@ Te cuento qué ver, cuánto cuesta el Guggenheim, dónde comer pintxos, cómo su
 <div class="guide__head"><span class="eyebrow">La joya</span><h2>El Museo Guggenheim</h2></div>
 <p><img src="/assets/img/blog/bilbao-que-ver/puppy.webp" alt="Puppy de Jeff Koons cubierto de flores frente al Guggenheim" loading="lazy" decoding="async" /></p>
 <p>El edificio de Gehry, con sus curvas de <strong>titanio</strong>, cristal y piedra, es una obra de arte en sí mismo: vale la pena rodearlo entero, por fuera, aunque no entres. Alrededor hay esculturas famosas: el <strong>Puppy</strong> de Jeff Koons, un perro de 12 metros cubierto de miles de flores que se cambian dos veces al año; <strong>Mamá</strong>, la araña gigante de Louise Bourgeois junto a la ría; y los <strong>Tulipanes</strong> de Koons. Dentro, la obra estrella es <strong>La materia del tiempo</strong>, las enormes espirales de acero de Richard Serra.</p>
-<div class="guide__howto"><h3>🎫 Visita</h3><p>Entrada general unos <strong>18 €</strong>, reducida para estudiantes y mayores, y <strong>gratis para menores de 18 años</strong>. Normalmente cierra los lunes (salvo verano y algunos festivos). Compra online para evitar colas. Hay días gratuitos puntuales, como el fin de semana del aniversario en octubre.</p></div>
+<div class="guide__howto"><h3>🎫 Visita</h3><p>Entrada general <strong>17 €</strong> (2027), reducida para estudiantes y mayores, y <strong>gratis para menores de 18 años</strong>. Normalmente cierra los lunes (salvo verano y algunos festivos). Compra online para evitar colas. Hay días gratuitos puntuales, como el fin de semana del aniversario en octubre.</p></div>
 
 <div class="guide__head"><span class="eyebrow">Qué ver</span><h2>Qué ver en Bilbao</h2></div>
 <ol class="guide__grid guide__grid--cuenca">

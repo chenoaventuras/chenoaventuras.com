@@ -35,6 +35,10 @@ faq:
     a: "En invierno (del 1 de noviembre al 31 de marzo), de 9:00 a 18:00. En verano (del 1 de abril al 31 de octubre), de 9:00 a 20:00. Se puede entrar hasta una hora antes del cierre."
   - q: "¿Cuánto se tarda en ver la Alcazaba?"
     a: "Calcula entre una hora y hora y media para recorrerla con calma. Si sumas Gibralfaro, deja media mañana."
+  - q: "¿Se puede visitar la Alcazaba de noche?"
+    a: "Todavía no. El Ayuntamiento quiere estrenar las visitas nocturnas en diciembre de 2027. Aún no se conocen ni el precio ni los días."
+  - q: "¿Quién paga la entrada reducida?"
+    a: "Estudiantes, mayores de 65, jubilados y desempleados de la Unión Europea, carné joven, familia numerosa y personas con una discapacidad del 33 % o más."
   - q: "¿El Teatro Romano de Málaga es gratis?"
     a: "Sí. La entrada al Teatro Romano es gratuita, con aforo limitado. Abre de martes a sábado de 10:00 a 18:00 y domingos y festivos de 10:00 a 16:00; los lunes cierra. Además, se ve entero desde la calle Alcazabilla."
   - q: "¿Hay ascensor para subir a la Alcazaba?"
@@ -43,12 +47,15 @@ faq:
     a: "Sí, pero no por dentro: hay que salir y subir por el camino de Gibralfaro, una cuesta de unos 20-30 minutos. También se puede subir en autobús y bajar andando."
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
+updated: 2027-01-02
 ---
 Una fortaleza árabe del siglo XI, con patios, fuentes y miradores sobre el puerto, y a sus pies un **teatro romano** de hace 2.000 años que estuvo enterrado hasta 1951. La **Alcazaba de Málaga** es lo primero que hay que ver en la ciudad, y además los domingos por la tarde es gratis.
 
 Estas fotos son de mi visita en noviembre de 2026. Te cuento cuánto cuesta la entrada, cuándo no se paga, qué ver dentro y cómo subir 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Alcazaba de Málaga</strong>: entrada general <strong>7 €</strong> (Alcazaba + Gibralfaro 10 €, reducida 3 €); <strong>domingos desde las 14:00 es gratis</strong>. Horario: 9:00-18:00 (1 nov-31 mar) y 9:00-20:00 (1 abr-31 oct). Calcula 1-1,5 h; con Teatro Romano y Gibralfaro, media mañana.</div>
+
+<div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Visita guiada por la Alcazaba y el Teatro Romano. <a class="btn" href="https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/?aid=110968" target="_blank" rel="noopener sponsored">Ver fechas y precio</a></div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🏰</b><span>Fortaleza árabe</span></div><div><b>⛲</b><span>Patios y fuentes</span></div><div><b>🌅</b><span>Vistas al puerto</span></div><div><b>🏛️</b><span>Teatro romano</span></div><div><b>🎟️</b><span>Gratis el domingo</span></div></div>
@@ -89,7 +96,7 @@ Estas fotos son de mi visita en noviembre de 2026. Te cuento cuánto cuesta la e
 
 <!--cuando-->
 <div class="guide__head"><span class="eyebrow">Cuándo ir</span><h2>Mejor momento para la visita</h2></div>
-<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Gratis:</strong> el domingo desde las 14:00, pero es cuando más gente hay.</li><li><strong>Más tranquilo:</strong> a primera hora (abre a las 9:00) entre semana.</li><li><strong>Evita:</strong> el mediodía en verano: hay muchas rampas al sol.</li></ul>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Gratis:</strong> el domingo desde las 14:00, pero es cuando más gente hay.</li><li><strong>Más tranquilo:</strong> a primera hora (abre a las 9:00) entre semana.</li><li><strong>De noche:</strong> se estrenará en <strong>diciembre de 2027</strong>, si se cumplen los plazos del Ayuntamiento, con un recorrido iluminado desde la entrada hasta la Plaza de Armas.</li><li><strong>Evita:</strong> el mediodía en verano: hay muchas rampas al sol.</li></ul>
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la Alcazaba</h2></div>
 <div class="guide__howto"><p>Está en pleno centro, a <strong>5 minutos andando</strong> de la catedral y de la calle Larios. La <strong>entrada principal</strong> está en la <strong>calle Alcazabilla</strong>, junto al Teatro Romano. Si no quieres subir rampas, hay un <strong>ascensor</strong> en la calle Guillén Sotelo, detrás del Ayuntamiento.</p><p>En coche, lo mejor es dejarlo en un aparcamiento subterráneo del centro o del puerto (el de la Alcazaba está justo debajo) y moverse andando.</p><p><strong>Con guía:</strong> si quieres que te lo cuenten todo, hay una <a href="https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/?aid=110968" target="_blank" rel="noopener sponsored">visita guiada por la Alcazaba y el Teatro Romano</a> y un <a href="https://www.civitatis.com/es/malaga/free-tour-alcazaba-teatro-romano/?aid=110968" target="_blank" rel="noopener sponsored">free tour</a>.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=36.7210,-4.4159" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a><a class="btn guide__mapbtn btn--ghost" href="https://alcazabaygibralfaro.malaga.eu/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg> Web oficial</a></div></div>
@@ -104,4 +111,4 @@ Estas fotos son de mi visita en noviembre de 2026. Te cuento cuánto cuesta la e
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Precios y horarios consultados en noviembre de 2026 en la web oficial de la Alcazaba y Gibralfaro (Ayuntamiento de Málaga) y en la de la Junta de Andalucía para el Teatro Romano; pueden cambiar, así que confírmalos antes de ir. Fotos de @chenoaventuras.</p>
+<p class="guide__note">Precios y horarios de la Alcazaba, revisados el 2 de enero de 2027 en la web oficial de la Alcazaba y Gibralfaro (Ayuntamiento de Málaga) y en la de la Junta de Andalucía para el Teatro Romano (noviembre de 2026). Visitas nocturnas, según <a href="https://www.malagaes.com/alcazaba-malaga-visitas-nocturnas-2027/" target="_blank" rel="noopener">Malagaes</a>. Todo puede cambiar, así que confírmalo antes de ir. Fotos de @chenoaventuras.</p>
