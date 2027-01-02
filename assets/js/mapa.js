@@ -12,11 +12,12 @@
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const movil = () => innerWidth <= 860;
   const label = (r) => extra.labels[r] || r;
+  const chico = () => el.clientWidth < 560; // mapa pequeño (móvil)
   const planes = (n) => n + (n === 1 ? " plan" : " planes");
   const orden = (a, b) => a.localeCompare(b, "es");
 
   const svgTxt = await fetch("/assets/data/mapa-espana.svg?v=4").then((r) => r.text());
-  el.innerHTML = svgTxt + '<div class="mapa__capa"></div><button type="button" class="mapback" hidden></button><div class="mapa__tag" aria-live="polite"></div><div class="mapa__dedo" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38" fill="#fff" stroke="#23231f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14V4a2 2 0 0 1 4 0v5a2 2 0 0 1 4 0v1a2 2 0 0 1 4 0v1a2 2 0 0 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L6 14.5z"/><path fill="none" d="M10 9v2.5M14 10v2M18 11v1.5"/></svg></div><div class="mcard" hidden></div>';
+  el.innerHTML = svgTxt + '<div class="mapa__capa"></div><button type="button" class="mapback" hidden></button><div class="mapa__tag" aria-live="polite"></div><div class="mapa__dedo" aria-hidden="true">👆🏻</div><div class="mcard" hidden></div>';
   const map = el.querySelector("svg.esmap"), capa = el.querySelector(".mapa__capa"), back = el.querySelector(".mapback"), tag = el.querySelector(".mapa__tag"), card = el.querySelector(".mcard");
   const regionSel = document.getElementById("map-region"), provSel = document.getElementById("map-prov");
   const noticeEl = document.getElementById("map-notice"), countEl = document.getElementById("map-count");
@@ -93,16 +94,16 @@
     capa.textContent = "";
     if (verPuntos()) return puntos();
     if (!state.region) {
-      if (el.clientWidth < 560) return; // en el móvil no caben los números: se toca la comunidad
-      [...new Set(formas.map((f) => f.c))].forEach((c) => {
-        const n = filtra(c).length; if (!n) return;
-        const fs = formas.filter((f) => f.c === c), a = fs.reduce((s, f) => s + f.area, 0);
-        let xy = aPx([0, 1].map((i) => fs.reduce((s, f) => s + f.centro[i] * f.area, 0) / a));
-        const fuera = fs[0].fuera;
-        if (fuera) { const q = aPx([205, 700]); xy = [q[0], Math.min(el.clientHeight - 24, q[1])]; }
-        const b = boton(fuera ? "mnum mnum--nombre" : "mnum", xy, fuera ? `${label(c)}<b>${n}</b>` : n, `${label(c)}: ${planes(n)}`, () => elige(c, ""));
-        b.dataset.c = c;
+      if (chico()) return; // en el móvil no caben los números: se toca la comunidad y luego la provincia
+      formas.forEach((f) => {
+        const n = filtra(f.c, f.p).length; if (!n) return;
+        let xy = aPx(f.centro);
+        if (f.fuera) { const q = aPx([205, 700]); xy = [q[0], Math.min(el.clientHeight - 24, q[1])]; }
+        const nombre = f.p || label(f.c);
+        const b = boton(f.fuera ? "mnum mnum--nombre" : "mnum", xy, f.fuera ? `${nombre}<b>${n}</b>` : n, `${nombre}: ${planes(n)}`, () => directo(f));
+        b.dataset.c = f.c; if (f.p) b.dataset.p = f.p;
       });
+      separa();
       return;
     }
     formas.filter((f) => f.c === state.region).forEach((f) => {
@@ -237,7 +238,7 @@
   }
   function etiqueta(c, p) {
     const r = c || state.region, q = c ? p : state.prov;
-    tag.textContent = state.destino ? `${planes(filtra().length)}` : r ? `📍 ${q || label(r)} · ${planes(filtra(r, q).length)}` : "Toca una comunidad";
+    tag.textContent = state.destino ? `${planes(filtra().length)}` : r ? `📍 ${q || label(r)} · ${planes(filtra(r, q).length)}` : chico() ? "Toca una comunidad" : "Toca una provincia";
   }
   function fillProv() {
     const ps = state.region ? provsDe(state.region) : [];
@@ -276,6 +277,8 @@
     // en el móvil la lista de zonas va debajo: se vuelve a subir al mapa para ver el acercamiento
     if (desdePanel && el.getBoundingClientRect().top < 70) { const y = el.getBoundingClientRect().top + scrollY - 90; scrollTo({ top: y, behavior: reduce ? "auto" : "smooth" }); }
   }
+  // En el ordenador se entra directamente en la provincia o isla tocada.
+  const directo = (f) => elige(f.c, provsDe(f.c).length > 1 && provsDe(f.c).includes(f.p) ? f.p : "");
   back.addEventListener("click", () => { if (state.prov && provsDe(state.region).length > 1) elige(state.region, ""); else elige("", ""); });
   regionSel.addEventListener("change", () => { const o = regionSel.selectedOptions[0]; elige(o.value, o.dataset.prov || ""); });
   provSel.addEventListener("change", () => elige(state.region, provSel.value));
@@ -285,12 +288,12 @@
     if (!card.hidden) return cierra();
     if (!f) return;
     if (f.c === state.region && f.p && provsDe(f.c).length > 1) { if (f.p !== state.prov && provsDe(f.c).includes(f.p)) elige(f.c, f.p); }
-    else if (f.c !== state.region) elige(f.c, "");
+    else if (f.c !== state.region) { if (chico()) elige(f.c, ""); else directo(f); }
   });
   if (matchMedia("(hover: hover)").matches) {
     map.addEventListener("mousemove", (e) => {
       const f = forma(e); if (!f) { resalta(""); etiqueta(); return; }
-      if (f.c === state.region && f.p) { resalta(f.c, f.p); etiqueta(f.c, f.p); } else { resalta(f.c); etiqueta(f.c, ""); }
+      if (f.p && (f.c === state.region || !chico())) { resalta(f.c, f.p); etiqueta(f.c, f.p); } else { resalta(f.c); etiqueta(f.c, ""); }
     });
     map.addEventListener("mouseleave", () => { resalta(""); etiqueta(); });
   }

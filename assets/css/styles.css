@@ -1556,7 +1556,7 @@ main::after {
 .mapa__capa.on { opacity: 1; }
 .mapa__capa > button { position: absolute; transform: translate(-50%, -50%); pointer-events: auto; cursor: pointer; font-family: var(--font-head); }
 .mapa__capa:not(.on) > button { pointer-events: none; }
-.mnum { border: 2px solid #fff; border-radius: 99px; background: var(--night); color: #fff; font-weight: 700; font-size: .78rem; line-height: 1; padding: 6px 8px; min-width: 30px; text-align: center; box-shadow: 0 2px 6px rgba(20,35,60,.3); }
+.mnum { border: 2px solid #fff; border-radius: 99px; background: var(--night); color: #fff; font-weight: 700; font-size: .7rem; line-height: 1; padding: 4px 5px; min-width: 24px; text-align: center; box-shadow: 0 2px 6px rgba(20,35,60,.3); }
 .mnum--nombre { background: #fff; color: var(--night); border: 0; padding: 6px 10px; font-size: .78rem; white-space: nowrap; }
 .mnum--nombre b { color: var(--olive-dark); margin-left: 4px; }
 .mnum:hover, .mnum.is-hover { background: var(--gold); color: var(--ink); z-index: 3; }
@@ -1574,7 +1574,7 @@ main::after {
 .mapback:hover { background: var(--night); color: #fff; }
 .mapa__tag { position: absolute; left: 12px; bottom: 12px; z-index: 3; max-width: calc(100% - 24px); padding: 7px 13px; border-radius: 99px; background: var(--ink); color: #fff; font: 600 .82rem/1.2 var(--font-head); pointer-events: none; }
 .mapa .esmap path.is-demo { fill: var(--gold); transition-duration: .12s; }
-.mapa__dedo { position: absolute; left: 0; top: 0; z-index: 5; width: 38px; margin: -4px 0 0 -13px; line-height: 0; transform-origin: 13px 4px; pointer-events: none; opacity: 0; transition: opacity .3s; filter: drop-shadow(0 3px 4px rgba(20,35,60,.4)); will-change: transform; }
+.mapa__dedo { position: absolute; left: 0; top: 0; z-index: 5; width: 40px; margin: -2px 0 0 -18px; font-size: 34px; line-height: 1; text-align: center; transform-origin: 18px 2px; pointer-events: none; opacity: 0; transition: opacity .3s; filter: saturate(1.7) hue-rotate(-9deg) drop-shadow(0 3px 4px rgba(20,35,60,.4)); will-change: transform; }
 .mapa__dedo.on { opacity: 1; }
 .mcard { position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 6; max-width: 380px; max-height: calc(100% - 70px); overflow-y: auto; background: #fff; border-radius: 14px; padding: 12px; box-shadow: 0 10px 30px rgba(20,35,60,.35); }
 .mcard--arriba { bottom: auto; top: 58px; max-height: calc(50% - 76px); min-height: 92px; }

@@ -1267,7 +1267,7 @@ ${byRegion}
         </div>
       </div>
     </section>
-    <script src="/assets/js/mapa.js?v=20270102a"></script>`;
+    <script src="/assets/js/mapa.js?v=20270102b"></script>`;
 
   return shell({
     title: "Mapa de aventuras por España y Marruecos | Chenoaventuras",
