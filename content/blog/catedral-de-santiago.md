@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/santiago-de-compostela/excursion-finisterre-costa-morte/"
   - t: "Queimada en Santiago de Compostela"
     u: "https://www.civitatis.com/es/santiago-de-compostela/queimada-santiago-compostela/"
+  - t: "Free tour de los misterios y leyendas de Santiago"
+    u: "https://www.civitatis.com/es/santiago-de-compostela/tour-teatralizado-misterios-leyendas/"
 faqTitulo: "Dudas sobre la Catedral de Santiago"
 faq:
   - q: "¿Cuánto cuesta entrar a la Catedral de Santiago?"

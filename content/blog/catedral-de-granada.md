@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/granada/free-tour-granada/"
   - t: "🌙 Free tour de misterios y leyendas"
     u: "https://www.civitatis.com/es/granada/free-tour-misterios-leyendas-granada/"
+  - t: "Free tour nocturno por Granada"
+    u: "https://www.civitatis.com/es/granada/free-tour-nocturno-granada/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta la catedral de Granada?"

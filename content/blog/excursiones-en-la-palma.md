@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/los-llanos-de-aridane/espeleologia-cueva-palomas/"
   - t: "🐬 Delfines y ballenas desde Tazacorte"
     u: "https://www.civitatis.com/es/tazacorte/paseo-catamaran-palma/"
+  - t: "Excursión a La Palma y al Tajogaite desde Tenerife"
+    u: "https://www.civitatis.com/es/los-cristianos/excursion-volcan-palma/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuál es la mejor excursión en La Palma?"

@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/burgos/free-tour-burgos/"
   - t: "Tour de los misterios y leyendas de Burgos"
     u: "https://www.civitatis.com/es/burgos/tour-misterios-leyendas/"
+  - t: "Free tour de los misterios y leyendas de Burgos"
+    u: "https://www.civitatis.com/es/burgos/free-tour-misterios-leyendas/"
 faqTitulo: "Dudas sobre la Catedral de Burgos"
 faq:
   - q: "¿Cuánto cuesta la entrada a la Catedral de Burgos?"

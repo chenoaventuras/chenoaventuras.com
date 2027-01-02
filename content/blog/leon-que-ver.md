@@ -44,6 +44,10 @@ actividades:
     u: "https://www.civitatis.com/es/leon/excursion-medulas-ponferrada/"
   - t: "Tour de los misterios y leyendas de León"
     u: "https://www.civitatis.com/es/leon/tour-misterios-leyendas-leon/"
+  - t: "Free tour por la judería de León"
+    u: "https://www.civitatis.com/es/leon/free-tour-juderia-leon/"
+  - t: "Visita guiada por el convento de San Marcos"
+    u: "https://www.civitatis.com/es/leon/visita-guiada-convento-san-marcos/"
 guia: /assets/guias/guia-leon-chenoaventuras.pdf
 guiaTitulo: 'Guía León en PDF'
 ---

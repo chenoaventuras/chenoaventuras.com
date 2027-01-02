@@ -38,6 +38,8 @@ actividades:
     u: "https://www.civitatis.com/es/la-graciosa/tour-4x4-graciosa/"
   - t: "Excursión a La Graciosa + paseo en velero"
     u: "https://www.civitatis.com/es/orzola/excursion-isla-graciosa/"
+  - t: "Ferry entre Lanzarote y La Graciosa"
+    u: "https://www.civitatis.com/es/arrecife/ferry-isla-la-graciosa/"
 guia: /assets/guias/guia-lanzarote-chenoaventuras.pdf
 guiaTitulo: 'Guía Lanzarote y La Graciosa en PDF'
 relacionados:

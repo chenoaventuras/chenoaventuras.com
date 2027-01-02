@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/logrono/excursion-laguardia-visita-bodega-cata/"
   - t: "🗺️ Free tour por Logroño"
     u: "https://www.civitatis.com/es/logrono/free-tour-logrono/"
+  - t: "Visita a la bodega Hoplita"
+    u: "https://www.civitatis.com/es/logrono/visita-bodega-hoplita/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuál es el pincho más famoso de la calle Laurel?"

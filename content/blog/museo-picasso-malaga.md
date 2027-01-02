@@ -25,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/malaga/tour-pablo-picasso-malaga/"
   - t: "🏛️ Free tour por Málaga"
     u: "https://www.civitatis.com/es/malaga/free-tour-malaga/"
+  - t: "Free tour de los misterios y leyendas de Málaga"
+    u: "https://www.civitatis.com/es/malaga/freetour-misterios-leyendas-malaga/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuándo es gratis el Museo Picasso de Málaga?"

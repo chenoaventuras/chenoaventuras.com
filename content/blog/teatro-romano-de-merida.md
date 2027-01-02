@@ -25,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/merida/visita-guiada-museo-arte-romano/"
   - t: "🗺️ Free tour de los orígenes de Mérida"
     u: "https://www.civitatis.com/es/merida/free-tour-origenes-merida/"
+  - t: "Tour de los fantasmas romanos de Mérida"
+    u: "https://www.civitatis.com/es/merida/tour-fantasmas-romanos-merida/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta entrar al teatro romano de Mérida?"

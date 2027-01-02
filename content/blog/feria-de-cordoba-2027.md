@@ -39,6 +39,8 @@ actividades:
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-patios-cordoba/"
   - t: "Visita guiada a Medina Azahara"
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-medina-azahara/"
+  - t: "Free tour por la Córdoba de las tres culturas"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-cordoba-3-culturas/"
 faqTitulo: "Dudas sobre la Feria de Córdoba"
 faq:
   - q: "¿Cuándo es la Feria de Córdoba 2027?"

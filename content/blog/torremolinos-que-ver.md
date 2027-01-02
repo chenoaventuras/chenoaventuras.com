@@ -27,6 +27,8 @@ actividades:
     u: "https://www.civitatis.com/es/benalmadena/visita-guiada-castillo-colomares/"
   - t: "Avistamiento de delfines en Benalmádena"
     u: "https://www.civitatis.com/es/benalmadena/avistamiento-delfines-benalmadena/"
+  - t: "Excursión al Caminito del Rey desde la Costa del Sol"
+    u: "https://www.civitatis.com/es/benalmadena/excursion-caminito-rey/"
 faqTitulo: "Dudas sobre Torremolinos"
 faq:
   - q: "¿Qué ver en Torremolinos en un día?"

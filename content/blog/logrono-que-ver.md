@@ -24,6 +24,10 @@ actividades:
     u: "https://www.civitatis.com/es/logrono/tour-bodegas-franco-espanolas/"
   - t: "Free tour de las brujas de Logroño"
     u: "https://www.civitatis.com/es/logrono/free-tour-brujas-logrono/"
+  - t: "Visita a la bodega Hoplita"
+    u: "https://www.civitatis.com/es/logrono/visita-bodega-hoplita/"
+  - t: "Visita a Bodegas Riojanas con degustación"
+    u: "https://www.civitatis.com/es/cenicero/tour-bodegas-riojanas/"
 faqTitulo: "Dudas sobre Logroño"
 faq:
   - q: "¿Qué fue lo primero que hizo Logroño famoso?"

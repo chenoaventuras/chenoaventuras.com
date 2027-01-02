@@ -36,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/hervas/free-tour-hervas/"
   - t: "🚶 Free tour por Plasencia"
     u: "https://www.civitatis.com/es/plasencia/free-tour-plasencia/"
+  - t: "Free tour por la judería de Hervás"
+    u: "https://www.civitatis.com/es/hervas/free-tour-judios-conversos-hervas/"
 comer:
   - n: "Restaurante Más Que Parrilla"
     r: 4.9

@@ -51,6 +51,8 @@ actividades:
     u: "https://www.getyourguide.es/el-chorro-l143817/caminito-del-rey-tour-guiado-con-guias-oficiales-y-entrada-t569659/"
   - t: "Tour por el Caminito del Rey"
     u: "https://www.civitatis.com/es/alora/tour-caminito-rey/"
+  - t: "Excursión al Caminito del Rey desde la Costa del Sol"
+    u: "https://www.civitatis.com/es/benalmadena/excursion-caminito-rey/"
 comer:
   - n: "La Garganta Hotel y Restaurante"
     r: 4.4

@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/costa-adeje/snorkel-pared-palmar/"
   - t: "🪂 Parapente biplaza"
     u: "https://www.civitatis.com/es/costa-adeje/vuelo-parapente/"
+  - t: "Paseo en catamarán por Costa Adeje"
+    u: "https://www.civitatis.com/es/los-cristianos/paseo-catamaran-tenerife/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Qué ver en Costa Adeje?"

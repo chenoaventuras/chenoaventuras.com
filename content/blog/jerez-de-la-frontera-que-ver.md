@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/jerez/visita-bodegas-alvaro-domecq/"
   - t: "Bodegas Osborne en El Puerto de Santa María"
     u: "https://www.civitatis.com/es/el-puerto-de-santa-maria/visita-bodegas-osborne/"
+  - t: "Visita guiada por Jerez de la Frontera"
+    u: "https://www.civitatis.com/es/jerez/visita-guiada-jerez/"
 actividadesTitulo: 'Bodegas, flamenco y visitas en Jerez'
 faqTitulo: "Dudas sobre Jerez"
 faq:

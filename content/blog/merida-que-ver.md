@@ -32,6 +32,10 @@ actividades:
     u: "https://www.civitatis.com/es/merida/visita-teatro-anfiteatro/"
   - t: "Tour de los misterios y leyendas de Mérida"
     u: "https://www.civitatis.com/es/merida/tour-misterios-leyendas-merida/"
+  - t: "Tour de los fantasmas romanos de Mérida"
+    u: "https://www.civitatis.com/es/merida/tour-fantasmas-romanos-merida/"
+  - t: "Free tour mitológico por Mérida"
+    u: "https://www.civitatis.com/es/merida/free-tour-mitologico-merida/"
 comer:
   - n: "Restaurante Agallas Gastro & Food"
     r: 4.7

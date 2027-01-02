@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/jaen/banos-arabes-palacio-villardompardo/"
   - t: "🚶 Free tour por Jaén"
     u: "https://www.civitatis.com/es/jaen/free-tour-jaen/"
+  - t: "Free tour por el Jaén de las tres culturas"
+    u: "https://www.civitatis.com/es/jaen/free-tour-jaen-tres-culturas/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuestan los Baños Árabes de Jaén?"

@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/leon/free-tour-leon/"
   - t: "👑 Visita al museo de San Isidoro"
     u: "https://www.civitatis.com/es/leon/visita-museo-san-isidoro-leon/"
+  - t: "Free tour por la judería de León"
+    u: "https://www.civitatis.com/es/leon/free-tour-juderia-leon/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta entrar?"

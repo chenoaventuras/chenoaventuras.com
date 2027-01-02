@@ -60,6 +60,8 @@ actividades:
     u: "https://www.civitatis.com/es/santa-cruz-de-la-palma/excursion-volcan-tajogaite/"
   - t: "Espeleología en la Cueva de las Palomas"
     u: "https://www.civitatis.com/es/los-llanos-de-aridane/espeleologia-cueva-palomas/"
+  - t: "Excursión a La Palma y al Tajogaite desde Tenerife"
+    u: "https://www.civitatis.com/es/los-cristianos/excursion-volcan-palma/"
 comerFecha: "diciembre de 2026"
 guia: /assets/guias/guia-la-palma-chenoaventuras.pdf
 guiaTitulo: 'Guía La Palma en PDF'

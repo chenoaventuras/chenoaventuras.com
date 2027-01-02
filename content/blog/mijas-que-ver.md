@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/mijas/tour-quad-sierra-mijas/"
   - t: "👥 Tour privado por Mijas"
     u: "https://www.civitatis.com/es/mijas/tour-privado-mijas/"
+  - t: "Free tour por Mijas"
+    u: "https://www.civitatis.com/es/mijas/free-tour-mijas/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto tiempo hace falta para ver Mijas?"

@@ -23,6 +23,10 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/paseo-barco-bilbao-portugalete/"
   - t: "Entradas al Museo Guggenheim"
     u: "https://www.civitatis.com/es/bilbao/entradas-museo-guggenheim/"
+  - t: "Free tour por el Bilbao moderno"
+    u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao-moderno/"
+  - t: "Excursión a San Sebastián y Biarritz desde Bilbao"
+    u: "https://www.civitatis.com/es/bilbao/excursion-san-sebastian-biarritz/"
 faqTitulo: "Dudas sobre Bilbao"
 faq:
   - q: "¿Cuánto cuesta la entrada al Guggenheim de Bilbao?"

@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/vitoria/tour-pinchos-vitoria/"
   - t: "Cata de vinos en Eguren Ugarte"
     u: "https://www.civitatis.com/es/vitoria/cata-vinos-eguren-ugarte/"
+  - t: "Free tour de los misterios y leyendas de Vitoria"
+    u: "https://www.civitatis.com/es/vitoria/free-tour-misterios-leyendas/"
 faqTitulo: "Dudas sobre Vitoria-Gasteiz"
 faq:
   - q: "¿Quién fundó Vitoria?"

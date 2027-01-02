@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/vitoria/cata-vinos-eguren-ugarte/"
   - t: "Visita guiada por la Torre de Murga"
     u: "https://www.civitatis.com/es/murga/visita-guiada-torre-murga/"
+  - t: "Free tour de los misterios y leyendas de Vitoria"
+    u: "https://www.civitatis.com/es/vitoria/free-tour-misterios-leyendas/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta la catedral de Santa María de Vitoria?"

@@ -36,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/cordoba/entradas-mezquita-cordoba/"
   - t: "Free tour por Córdoba"
     u: "https://www.civitatis.com/es/cordoba/free-tour-cordoba/"
+  - t: "Free tour por los patios de Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-patios-cordoba/"
 faqTitulo: "Dudas sobre el Festival de los Patios"
 faq:
   - q: "¿Cuándo es el Festival de los Patios de Córdoba 2027?"

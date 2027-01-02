@@ -43,6 +43,8 @@ actividades:
     u: "https://www.civitatis.com/es/palma-mallorca/tour-misterios-leyendas-palma/"
   - t: "Entrada a Palma Aquarium"
     u: "https://www.civitatis.com/es/palma-mallorca/entrada-palma-aquarium/"
+  - t: "Free tour de los piratas y corsarios de Palma"
+    u: "https://www.civitatis.com/es/palma-mallorca/free-tour-piratas-corsarios/"
 guia: /assets/guias/guia-mallorca-chenoaventuras.pdf
 guiaTitulo: 'Guía Mallorca en PDF'
 ---

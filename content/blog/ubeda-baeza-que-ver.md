@@ -31,6 +31,8 @@ actividades:
     u: "https://www.civitatis.com/es/ubeda/tour-panoramico-ubeda/"
   - t: "Tour nocturno por Úbeda"
     u: "https://www.civitatis.com/es/ubeda/tour-nocturno-ubeda/"
+  - t: "Free tour por la Úbeda de las tres culturas"
+    u: "https://www.civitatis.com/es/ubeda/free-tour-ubeda-tres-culturas/"
 faqTitulo: "Dudas sobre Úbeda y Baeza"
 faq:
   - q: "¿Qué distancia hay entre Úbeda y Baeza?"

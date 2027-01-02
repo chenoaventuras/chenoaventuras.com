@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/granada/espectaculo-flamenco-cueva-rocio/"
   - t: "Excursión a los pueblos de la Alpujarra desde Granada"
     u: "https://www.civitatis.com/es/granada/excursion-alpujarra/"
+  - t: "Alhambra, Albaicín y Sacromonte en un día"
+    u: "https://www.civitatis.com/es/granada/tour-completo-granada/"
 faqTitulo: "Dudas sobre la Alhambra"
 faq:
   - q: "¿Quién fundó la Alhambra?"

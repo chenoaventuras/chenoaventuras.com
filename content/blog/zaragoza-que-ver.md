@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/zaragoza/visita-guiada-palacio-aljaferia/"
   - t: "Free tour de misterios y leyendas de Zaragoza"
     u: "https://www.civitatis.com/es/zaragoza/free-tour-misterios-leyendas-zaragoza/"
+  - t: "Visita guiada por el Pilar y la Seo"
+    u: "https://www.civitatis.com/es/zaragoza/visita-guiada-zaragoza/"
 actividadesTitulo: 'Actividades en Zaragoza'
 faqTitulo: "Dudas sobre Zaragoza"
 faq:

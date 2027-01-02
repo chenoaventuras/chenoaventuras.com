@@ -35,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/laguardia/tour-casco-medieval-laguardia/"
   - t: "🍷 Visita a las bodegas Solar de Samaniego"
     u: "https://www.civitatis.com/es/laguardia/visita-bodegas-solar-samaniego/"
+  - t: "Free tour de los misterios y leyendas de Vitoria"
+    u: "https://www.civitatis.com/es/vitoria/free-tour-misterios-leyendas/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuándo es Umbra 2027?"

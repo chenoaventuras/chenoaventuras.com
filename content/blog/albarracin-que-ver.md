@@ -46,6 +46,10 @@ actividades:
     u: "https://www.civitatis.com/es/albarracin/visita-guiada-castillo-albarracin/"
   - t: "Albarracín: secretos y leyendas"
     u: "https://www.getyourguide.es/albarracin-l144270/albarracin-secrets-and-legends-t474783/"
+  - t: "Free tour de los misterios y leyendas de Albarracín"
+    u: "https://www.civitatis.com/es/albarracin/free-tour-misterios-leyendas-albarracin/"
+  - t: "Visita guiada por Albarracín y su catedral"
+    u: "https://www.civitatis.com/es/albarracin/visita-guiada-albarracin-catedral/"
 comer:
   - n: "Alizia Casa de Comidas"
     r: 4.9

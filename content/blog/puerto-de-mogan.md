@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/mogan/kayak-snorkel-cuevas-taurito/"
   - t: "Excursión a Puerto de Mogán y su mercadillo desde Maspalomas"
     u: "https://www.civitatis.com/es/maspalomas/excursion-puerto-mogan/"
+  - t: "Avistamiento de delfines y ballenas con fondo de cristal"
+    u: "https://www.civitatis.com/es/mogan/avistamiento-delfines-ballenas/"
 faqTitulo: "Dudas sobre Puerto de Mogán"
 faq:
   - q: "¿Cómo llegar a Puerto de Mogán en guagua?"

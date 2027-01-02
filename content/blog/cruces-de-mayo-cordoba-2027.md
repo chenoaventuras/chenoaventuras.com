@@ -37,6 +37,8 @@ actividades:
     u: "https://www.civitatis.com/es/cordoba/espectaculo-flamenco/"
   - t: "🏛️ Visita guiada a Medina Azahara"
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-medina-azahara/"
+  - t: "Free tour por los patios de Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-patios-cordoba/"
 faqTitulo: "Dudas sobre las Cruces de Mayo"
 faq:
   - q: "¿Cuándo son las Cruces de Mayo de Córdoba 2027?"

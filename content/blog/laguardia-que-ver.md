@@ -34,6 +34,8 @@ actividades:
     u: "https://www.civitatis.com/es/vitoria/tour-pinchos-vitoria/"
   - t: "Excursión a Laguardia + Visita a una bodega con cata desde Logroño"
     u: "https://www.civitatis.com/es/logrono/excursion-laguardia-visita-bodega-cata/"
+  - t: "Cueva-bodega Dorretxe y cata de aceite"
+    u: "https://www.civitatis.com/es/laguardia/cueva-bodega-dorretxe-cata-aceite/"
 comer:
   - n: "Restaurante SVGAR carnes a la brasa"
     r: 4.8

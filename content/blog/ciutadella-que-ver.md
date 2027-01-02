@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/mahon/free-tour-mahon/"
   - t: "Free tour por Ciudadela"
     u: "https://www.civitatis.com/es/ciudadela/free-tour-ciudadela/"
+  - t: "Observación de estrellas en Ciutadella"
+    u: "https://www.civitatis.com/es/ciudadela/observacion-estrellas-ciudadela/"
 faqTitulo: "Dudas sobre Ciutadella"
 faq:
   - q: "¿Qué es mejor, Ciutadella o Mahón?"

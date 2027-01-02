@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/agua-amarga/kayak-snorkel-cabo-gata/"
   - t: "Paseo en velero al atardecer por Carboneras"
     u: "https://www.civitatis.com/es/carboneras/paseo-yate-atardecer/"
+  - t: "Catamarán a Cala de Enmedio desde Carboneras"
+    u: "https://www.civitatis.com/es/carboneras/paseo-catamaran-cala-enmedio/"
 faqTitulo: "Dudas sobre la Playa de los Muertos"
 faq:
   - q: "¿Dónde está la Playa de los Muertos?"

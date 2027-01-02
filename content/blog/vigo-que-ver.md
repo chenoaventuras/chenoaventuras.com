@@ -20,6 +20,10 @@ actividades:
     u: "https://www.civitatis.com/es/vigo/free-tour-vigo/"
   - t: "Paseo en barco por la ría de Vigo con degustación de mejillones"
     u: "https://www.civitatis.com/es/vigo/paseo-barco-ria-degustacion-mejillones/"
+  - t: "Free tour por Baiona"
+    u: "https://www.civitatis.com/es/baiona/free-tour-baiona/"
+  - t: "Puerto de Vigo y visita a un vivero de marisco"
+    u: "https://www.civitatis.com/es/vigo/tour-puerto-vigo-vivero-marisco/"
 faqTitulo: "Dudas sobre Vigo"
 faq:
   - q: "¿Qué fue la batalla de Rande?"

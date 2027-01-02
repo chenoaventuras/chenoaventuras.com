@@ -38,6 +38,8 @@ actividades:
     u: "https://www.civitatis.com/es/icod-de-los-vinos/entrada-drago-milenario/"
   - t: "Free tour por Icod de los Vinos"
     u: "https://www.civitatis.com/es/icod-de-los-vinos/free-tour-icod-vinos/"
+  - t: "Masca y los miradores del norte de Tenerife"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/tour-masca-miradores-norte-tenerife/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

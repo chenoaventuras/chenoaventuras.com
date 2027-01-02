@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/sevilla/excursion-italica/"
   - t: "Audioguía de Itálica"
     u: "https://www.civitatis.com/es/santiponce/audioguia-italica/"
+  - t: "Visita guiada por Itálica"
+    u: "https://www.civitatis.com/es/sevilla/visita-guiada-italica/"
 actividadesTitulo: 'Visitas guiadas a Itálica'
 faqTitulo: "Dudas sobre Itálica"
 faq:

@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/san-cristobal-de-la-laguna/senderismo-parque-rural-anaga/"
   - t: "🚌 Santa Cruz, La Laguna y Taganana desde el sur"
     u: "https://www.civitatis.com/es/costa-adeje/excursion-santa-cruz-laguna-taganana/"
+  - t: "Free tour de los misterios y leyendas de La Laguna"
+    u: "https://www.civitatis.com/es/san-cristobal-de-la-laguna/free-tour-leyendas-folclore-laguna/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto tiempo hace falta para ver La Laguna?"

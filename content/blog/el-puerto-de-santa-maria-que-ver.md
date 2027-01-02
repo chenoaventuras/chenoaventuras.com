@@ -27,6 +27,8 @@ actividades:
     u: "https://www.civitatis.com/es/el-puerto-de-santa-maria/ruta-colombina-puerto-santa-maria/"
   - t: "Excursión a los pueblos blancos"
     u: "https://www.civitatis.com/es/el-puerto-de-santa-maria/excursion-pueblos-blancos/"
+  - t: "Visita guiada por El Puerto de Santa María"
+    u: "https://www.civitatis.com/es/el-puerto-de-santa-maria/visita-guiada-puerto-santa-maria/"
 faqTitulo: "Dudas sobre El Puerto de Santa María"
 faq:
   - q: "¿Qué ver en El Puerto de Santa María en un día?"

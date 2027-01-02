@@ -36,6 +36,10 @@ actividades:
     u: "https://www.civitatis.com/es/playa-blanca/excursion-velero-playas-papagayo/"
   - t: "Free tour por Teguise"
     u: "https://www.civitatis.com/es/teguise/free-tour-teguise/"
+  - t: "Ferry entre Lanzarote y La Graciosa"
+    u: "https://www.civitatis.com/es/arrecife/ferry-isla-la-graciosa/"
+  - t: "Senderismo por el Parque Natural de los Volcanes"
+    u: "https://www.civitatis.com/es/costa-teguise/senderismo-parque-natural-volcanes/"
 comer:
   - n: "Bar Andalucía 1960"
     r: 4.7

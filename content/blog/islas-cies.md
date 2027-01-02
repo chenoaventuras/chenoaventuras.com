@@ -45,6 +45,10 @@ actividades:
     u: "https://www.civitatis.com/es/vigo/barco-isla-ons/"
   - t: "Free tour por Vigo"
     u: "https://www.civitatis.com/es/vigo/free-tour-vigo/"
+  - t: "Excursión a las Islas Cíes desde Santiago"
+    u: "https://www.civitatis.com/es/santiago-de-compostela/excursion-islas-cies/"
+  - t: "Barco a las Islas Cíes desde Baiona"
+    u: "https://www.civitatis.com/es/baiona/barco-islas-cies/"
 guia: /assets/guias/guia-pontevedra-chenoaventuras.pdf
 guiaTitulo: 'Guía Pontevedra en PDF'
 ---

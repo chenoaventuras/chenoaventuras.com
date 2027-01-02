@@ -36,6 +36,8 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/paseo-barco-bilbao/"
   - t: "Excursión a San Juan de Gaztelugatxe, Guernica y Bermeo"
     u: "https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe/"
+  - t: "Free tour por el Bilbao moderno"
+    u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao-moderno/"
 faqTitulo: "Dudas sobre la Aste Nagusia"
 faq:
   - q: "¿Los conciertos de la Aste Nagusia son gratis?"

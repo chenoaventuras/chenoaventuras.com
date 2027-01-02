@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/burgos/free-tour-burgos/"
   - t: "👻 Tour de misterios y leyendas"
     u: "https://www.civitatis.com/es/burgos/tour-misterios-leyendas/"
+  - t: "Free tour de los misterios y leyendas de Burgos"
+    u: "https://www.civitatis.com/es/burgos/free-tour-misterios-leyendas/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Qué ver en Burgos en un día?"

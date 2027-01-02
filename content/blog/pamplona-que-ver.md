@@ -24,6 +24,8 @@ actividades:
     u: "https://www.civitatis.com/es/pamplona/excursion-valle-baztan/"
   - t: "Excursión a Olite y Ujué"
     u: "https://www.civitatis.com/es/pamplona/olite-leyre-castillo-javier-ujue/"
+  - t: "Free tour de los misterios y leyendas de Pamplona"
+    u: "https://www.civitatis.com/es/pamplona/free-tour-misterios-leyendas-pamplona/"
 faqTitulo: "Dudas sobre Pamplona"
 faq:
   - q: "¿Cuándo son los Sanfermines?"

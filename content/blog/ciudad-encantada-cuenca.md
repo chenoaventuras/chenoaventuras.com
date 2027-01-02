@@ -41,6 +41,8 @@ actividades:
     u: "https://www.civitatis.com/es/cuenca/free-tour-cuenca/"
   - t: "Tirolina de Cuenca"
     u: "https://www.civitatis.com/es/cuenca/tirolina-cuenca/"
+  - t: "Free tour de los misterios y leyendas de Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/free-tour-misterios-leyendas/"
 comer:
   - n: "Restaurante Agua-Riscas"
     r: 4.5

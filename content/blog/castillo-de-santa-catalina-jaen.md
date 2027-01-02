@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/jaen/free-tour-jaen/"
   - t: "🛁 Baños Árabes y palacio de Villardompardo"
     u: "https://www.civitatis.com/es/jaen/banos-arabes-palacio-villardompardo/"
+  - t: "Free tour nocturno por Jaén"
+    u: "https://www.civitatis.com/es/jaen/free-tour-nocturno-jaen/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta el castillo de Santa Catalina?"

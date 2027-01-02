@@ -26,6 +26,10 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/tirolina-toledo/"
   - t: "Entrada a Puy du Fou España"
     u: "https://www.civitatis.com/es/toledo/entrada-puy-du-fou/"
+  - t: "Tour por el Toledo de los templarios"
+    u: "https://www.civitatis.com/es/toledo/tour-toledo-templario/"
+  - t: "Tour de la Inquisición y las brujas de Toledo"
+    u: "https://www.civitatis.com/es/toledo/tour-brujas-toledo/"
 faqTitulo: "Dudas sobre Toledo"
 faq:
   - q: "¿Qué ver en Toledo en un día?"

@@ -37,6 +37,10 @@ actividades:
     u: "https://www.civitatis.com/es/aranjuez/free-tour-aranjuez/"
   - t: "Paseo en barco por Aranjuez"
     u: "https://www.civitatis.com/es/aranjuez/paseo-barco-aranjuez/"
+  - t: "Visita guiada por Aranjuez"
+    u: "https://www.civitatis.com/es/aranjuez/visita-guiada-aranjuez/"
+  - t: "Tour de los misterios y leyendas de Aranjuez"
+    u: "https://www.civitatis.com/es/aranjuez/tour-misterios-leyendas-aranjuez/"
 guia: /assets/guias/guia-escapadas-madrid-chenoaventuras.pdf
 guiaTitulo: 'Guía Escapadas desde Madrid en PDF'
 comer:

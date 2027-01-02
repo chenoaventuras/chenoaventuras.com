@@ -44,6 +44,10 @@ actividades:
     u: "https://www.civitatis.com/es/malaga/excursion-caminito-rey/"
   - t: "🛁 Baño árabe en el Hammam Al Ándalus"
     u: "https://www.civitatis.com/es/malaga/hammam-al-andalus-malaga/"
+  - t: "Free tour de los misterios y leyendas de Málaga"
+    u: "https://www.civitatis.com/es/malaga/freetour-misterios-leyendas-malaga/"
+  - t: "Tour teatralizado nocturno por el Cementerio Inglés"
+    u: "https://www.civitatis.com/es/malaga/tour-teatralizado-cementerio-ingles/"
 guia: /assets/guias/guia-malaga-chenoaventuras.pdf
 guiaTitulo: 'Guía Málaga en PDF'
 ---

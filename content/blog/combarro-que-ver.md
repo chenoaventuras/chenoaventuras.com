@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/pontevedra/tour-gastronomico-pontevedra/"
   - t: "Tour teatralizado por Combarro"
     u: "https://www.civitatis.com/es/combarro/tour-teatralizado-combarro/"
+  - t: "Excursión a las Rías Baixas desde Santiago"
+    u: "https://www.civitatis.com/es/santiago-de-compostela/rias-baixas-isla-arosa-combarro/"
 faqTitulo: "Dudas sobre Combarro"
 faq:
   - q: "¿Cuántos hórreos hay en Combarro?"

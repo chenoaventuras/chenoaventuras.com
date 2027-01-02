@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/laguardia/visita-bodegas-campillo/"
   - t: "Visita a las bodegas Solar de Samaniego"
     u: "https://www.civitatis.com/es/laguardia/visita-bodegas-solar-samaniego/"
+  - t: "Visita a Bodegas Riojanas con degustación"
+    u: "https://www.civitatis.com/es/cenicero/tour-bodegas-riojanas/"
 actividadesTitulo: 'Bodegas y visitas cerca de Elciego'
 faqTitulo: "Dudas sobre Elciego"
 faq:

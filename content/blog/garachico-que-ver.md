@@ -25,6 +25,10 @@ actividades:
     u: "https://www.civitatis.com/es/garachico/senderismo-volcan-chinyero/"
   - t: "Entrada al Drago Milenario"
     u: "https://www.civitatis.com/es/icod-de-los-vinos/entrada-drago-milenario/"
+  - t: "Masca y los miradores del norte de Tenerife"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/tour-masca-miradores-norte-tenerife/"
+  - t: "Tour por la Isla Baja de Tenerife"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/tour-isla-baja/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuestan las piscinas naturales de Garachico?"

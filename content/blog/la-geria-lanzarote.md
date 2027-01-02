@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/tias/visita-bodega-vega-yuco/"
   - t: "Excursión al sur de Lanzarote"
     u: "https://www.civitatis.com/es/arrecife/excursion-sur-lanzarote/"
+  - t: "Senderismo por el Parque Natural de los Volcanes"
+    u: "https://www.civitatis.com/es/costa-teguise/senderismo-parque-natural-volcanes/"
 faqTitulo: 'Dudas sobre La Geria'
 faq:
   - q: "¿Se paga por ver La Geria?"

@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/almeria/free-tour-almeria/"
   - t: "🕳️ Tour por los refugios de la Guerra Civil"
     u: "https://www.civitatis.com/es/almeria/tour-refugios-guerra-civil/"
+  - t: "Free tour nocturno por Almería"
+    u: "https://www.civitatis.com/es/almeria/free-tour-nocturno-almeria/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta la Alcazaba de Almería?"

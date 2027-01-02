@@ -34,6 +34,8 @@ actividades:
     u: "https://www.civitatis.com/es/mahon/free-tour-mahon/"
   - t: "Free tour por Ciudadela"
     u: "https://www.civitatis.com/es/ciudadela/free-tour-ciudadela/"
+  - t: "Menorca en velero desde Fornells, día completo"
+    u: "https://www.civitatis.com/es/fornells/excursion-velero-menorca/"
 comer:
   - n: "Cas Safrà Restaurant"
     r: 4.8

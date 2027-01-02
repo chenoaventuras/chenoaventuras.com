@@ -25,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/aviles/free-tour-aviles/"
   - t: "Entrada al Museo de Fernando Alonso"
     u: "https://www.civitatis.com/es/oviedo/entrada-museo-fernando-alonso/"
+  - t: "Free tour de los misterios y leyendas de Oviedo"
+    u: "https://www.civitatis.com/es/oviedo/free-tour-misterios-leyendas-oviedo/"
 faqTitulo: "Dudas sobre el Naranco"
 faq:
   - q: "¿Quién mandó construir Santa María del Naranco?"

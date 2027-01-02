@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/visita-torre-catedral-valladolid/"
   - t: "🗺️ Free tour por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/free-tour-valladolid/"
+  - t: "Free tour de los misterios y leyendas de Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/free-tour-misterios-leyendas-valladolid/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta el Museo Nacional de Escultura?"

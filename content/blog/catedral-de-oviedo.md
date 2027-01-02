@@ -25,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/oviedo/free-tour-oviedo/"
   - t: "Entrada al Museo de Fernando Alonso"
     u: "https://www.civitatis.com/es/oviedo/entrada-museo-fernando-alonso/"
+  - t: "Free tour de los misterios y leyendas de Oviedo"
+    u: "https://www.civitatis.com/es/oviedo/free-tour-misterios-leyendas-oviedo/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta la catedral de Oviedo?"

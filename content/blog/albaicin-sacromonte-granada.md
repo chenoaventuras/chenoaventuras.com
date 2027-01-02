@@ -25,6 +25,10 @@ actividades:
     u: "https://www.civitatis.com/es/granada/entrada-alhambra-audioguia/"
   - t: "👑 Visita guiada por la Alhambra"
     u: "https://www.civitatis.com/es/granada/visita-guiada-alhambra/"
+  - t: "Free tour nocturno por Granada"
+    u: "https://www.civitatis.com/es/granada/free-tour-nocturno-granada/"
+  - t: "Alhambra, Albaicín y Sacromonte en un día"
+    u: "https://www.civitatis.com/es/granada/tour-completo-granada/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto se tarda en ver el Albaicín?"

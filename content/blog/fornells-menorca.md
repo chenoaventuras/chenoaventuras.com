@@ -25,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/fornells/tour-4x4-atardecer-menorca/"
   - t: "Paseo en catamarán por el norte de Menorca"
     u: "https://www.civitatis.com/es/fornells/paseo-catamaran-menorca/"
+  - t: "Menorca en velero desde Fornells, día completo"
+    u: "https://www.civitatis.com/es/fornells/excursion-velero-menorca/"
 faqTitulo: 'Dudas sobre Fornells'
 faq:
   - q: "¿Merece la pena Fornells?"

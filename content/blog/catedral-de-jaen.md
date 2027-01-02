@@ -17,6 +17,10 @@ actividadesTitulo: 'Visitas y planes para reservar en Jaén'
 actividades:
   - t: "🚶 Free tour por Jaén"
     u: "https://www.civitatis.com/es/jaen/free-tour-jaen/"
+  - t: "Free tour nocturno por Baeza"
+    u: "https://www.civitatis.com/es/baeza/free-tour-nocturno-baeza/"
+  - t: "Free tour por el Jaén de las tres culturas"
+    u: "https://www.civitatis.com/es/jaen/free-tour-jaen-tres-culturas/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta la catedral de Jaén?"

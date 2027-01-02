@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/cadiz/excursion-pueblos-blancos/"
   - t: "Bodegas Osborne en El Puerto, con cata"
     u: "https://www.civitatis.com/es/el-puerto-de-santa-maria/visita-bodegas-osborne/"
+  - t: "Free tour de La Pepa por Cádiz"
+    u: "https://www.civitatis.com/es/cadiz/free-tour-la-pepa/"
 faqTitulo: "Dudas sobre Cádiz"
 faq:
   - q: "¿Qué ver en Cádiz en un día?"

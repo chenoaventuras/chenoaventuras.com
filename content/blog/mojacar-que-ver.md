@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/almeria/excursion-cabo-gata-mojacar/"
   - t: "Paseo en catamarán por Cabo de Gata"
     u: "https://www.civitatis.com/es/carboneras/paseo-catamaran-cabo-de-gata/"
+  - t: "Catamarán a Cala de Enmedio desde Carboneras"
+    u: "https://www.civitatis.com/es/carboneras/paseo-catamaran-cala-enmedio/"
 actividadesTitulo: 'Actividades en Mojácar'
 faqTitulo: "Dudas sobre Mojácar"
 faq:

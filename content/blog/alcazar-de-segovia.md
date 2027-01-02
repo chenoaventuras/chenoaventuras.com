@@ -24,6 +24,8 @@ actividades:
     u: "https://www.civitatis.com/es/segovia/tour-navidad-segovia/"
   - t: "Free tour por Segovia"
     u: "https://www.civitatis.com/es/segovia/free-tour-segovia/"
+  - t: "Free tour de los misterios y leyendas de Segovia"
+    u: "https://www.civitatis.com/es/segovia/free-tour-misterios-leyendas-segovia/"
 faqTitulo: "Dudas sobre el Alcázar de Segovia"
 faq:
   - q: "¿Cuánto cuesta entrar al Alcázar de Segovia?"

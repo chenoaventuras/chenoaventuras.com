@@ -21,6 +21,10 @@ actividades:
     u: "https://www.civitatis.com/es/alcala-de-henares/ruta-cervantes/"
   - t: "🎓 Visita guiada por Alcalá y su Universidad"
     u: "https://www.civitatis.com/es/alcala-de-henares/visita-guiada-alcala-henares-universidad/"
+  - t: "Tour de los misterios y leyendas de Alcalá de Henares"
+    u: "https://www.civitatis.com/es/alcala-de-henares/tour-misterios-leyendas-alcala-henares/"
+  - t: "Visita guiada por el yacimiento de Complutum"
+    u: "https://www.civitatis.com/es/alcala-de-henares/visita-guiada-yacimiento-complutum/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Qué ver en Alcalá de Henares en un día?"

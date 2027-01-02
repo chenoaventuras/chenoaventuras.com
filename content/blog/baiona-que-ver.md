@@ -22,6 +22,12 @@ actividades:
     u: "https://www.civitatis.com/es/vigo/barco-islas-cies/"
   - t: "Free tour por Tui"
     u: "https://www.civitatis.com/es/tui/free-tour-tui/"
+  - t: "Free tour por Baiona"
+    u: "https://www.civitatis.com/es/baiona/free-tour-baiona/"
+  - t: "Barco a las Islas Cíes desde Baiona"
+    u: "https://www.civitatis.com/es/baiona/barco-islas-cies/"
+  - t: "Free tour de los misterios y leyendas de Baiona"
+    u: "https://www.civitatis.com/es/baiona/free-tour-misterios-leyendas-baiona/"
 actividadesTitulo: 'Actividades en Vigo'
 faqTitulo: "Dudas sobre Baiona"
 faq:

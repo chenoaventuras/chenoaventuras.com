@@ -44,6 +44,12 @@ actividades:
     u: "https://www.civitatis.com/es/cordoba/entradas-mezquita-cordoba/"
   - t: "Visita guiada a la Mezquita y la Judería"
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-mezquita-juderia/"
+  - t: "Free tour de los misterios y leyendas de Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-misterios-leyendas-cordoba/"
+  - t: "Free tour por los patios de Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-patios-cordoba/"
+  - t: "Free tour por la Córdoba de las tres culturas"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-cordoba-3-culturas/"
 guia: /assets/guias/guia-cordoba-chenoaventuras.pdf
 guiaTitulo: 'Guía Córdoba en PDF'
 ---

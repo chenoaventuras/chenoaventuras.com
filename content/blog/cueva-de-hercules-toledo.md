@@ -35,6 +35,10 @@ actividades:
     u: "https://www.civitatis.com/es/toledo/free-tour-toledo/"
   - t: "Tour por los subterráneos de Toledo"
     u: "https://www.civitatis.com/es/toledo/ruta-subterranea-toledo/"
+  - t: "Tour por el Toledo de los templarios"
+    u: "https://www.civitatis.com/es/toledo/tour-toledo-templario/"
+  - t: "Tour de la Inquisición y las brujas de Toledo"
+    u: "https://www.civitatis.com/es/toledo/tour-brujas-toledo/"
 comer:
   - n: "Restaurante La Manuela Toledo"
     r: 4.8

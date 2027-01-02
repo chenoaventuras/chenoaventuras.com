@@ -36,6 +36,12 @@ actividades:
     u: "https://www.civitatis.com/es/costa-adeje/paseo-velero-avistamiento-cetaceos/"
   - t: "Tour astronómico por el Teide"
     u: "https://www.civitatis.com/es/costa-adeje/tour-astronomico-teide/"
+  - t: "Free tour por el Parque Nacional del Teide"
+    u: "https://www.civitatis.com/es/las-canadas-del-teide/free-tour-teide/"
+  - t: "Visita guiada por el observatorio del Teide"
+    u: "https://www.civitatis.com/es/las-canadas-del-teide/visita-observatorio-teide/"
+  - t: "Masca y los miradores del norte de Tenerife"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/tour-masca-miradores-norte-tenerife/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

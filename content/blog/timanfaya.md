@@ -37,6 +37,8 @@ actividades:
     u: "https://www.civitatis.com/es/arrecife/tour-lanzarote-completo/"
   - t: "Excursión al Parque Nacional de Timanfaya"
     u: "https://www.civitatis.com/es/arrecife/excursion-expres-sur-lanzarote/"
+  - t: "Senderismo por el Parque Natural de los Volcanes"
+    u: "https://www.civitatis.com/es/costa-teguise/senderismo-parque-natural-volcanes/"
 comer:
   - n: "Restaurante Majo Picón"
     r: 4.8

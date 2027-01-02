@@ -25,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/santona/free-tour-santona/"
   - t: "🚌 Excursión a Santoña y Laredo desde Santander"
     u: "https://www.civitatis.com/es/santander/excursion-santona-laredo/"
+  - t: "Museo de la Anchoa de Santoña con degustación"
+    u: "https://www.civitatis.com/es/santona/visita-guiada-museo-anchoa/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Está abierto el Faro del Caballo?"

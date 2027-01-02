@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/pontevedra/tour-gastronomico-pontevedra/"
   - t: "Barco a las islas Ons"
     u: "https://www.civitatis.com/es/pontevedra/barco-isla-ons/"
+  - t: "Free tour de los misterios y leyendas de Pontevedra"
+    u: "https://www.civitatis.com/es/pontevedra/free-tour-misterios-leyendas/"
 faqTitulo: "Dudas sobre Pontevedra"
 faq:
   - q: "¿Por qué Pontevedra es famosa por no tener coches?"

@@ -27,6 +27,10 @@ actividades:
     u: "https://www.civitatis.com/es/segovia/tour-misterios-leyendas-segovia/"
   - t: "🪙 Real Casa de Moneda"
     u: "https://www.civitatis.com/es/segovia/visita-real-casa-moneda-segovia/"
+  - t: "Free tour de los misterios y leyendas de Segovia"
+    u: "https://www.civitatis.com/es/segovia/free-tour-misterios-leyendas-segovia/"
+  - t: "Catedral de Segovia, su torre y el Palacio Episcopal"
+    u: "https://www.civitatis.com/es/segovia/tour-catedral-torre-palacio-episcopal/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Se puede ver Segovia en un día?"

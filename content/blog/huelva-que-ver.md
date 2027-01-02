@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/huelva/paseo-barco-muelle-carabelas/"
   - t: "🦌 Visita guiada a Doñana"
     u: "https://www.civitatis.com/es/almonte/visita-guiada-donana/"
+  - t: "Barco por la ría de Punta Umbría al atardecer"
+    u: "https://www.civitatis.com/es/huelva/barco-punta-umbria-atardecer/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Merece la pena Huelva capital?"

@@ -38,6 +38,8 @@ actividades:
     u: "https://www.civitatis.com/es/trujillo/tour-misterios-leyendas/"
   - t: "Tour de Juego de Tronos y La Casa del Dragón en Trujillo"
     u: "https://www.civitatis.com/es/trujillo/tour-juego-tronos/"
+  - t: "Tour por Trujillo al atardecer"
+    u: "https://www.civitatis.com/es/trujillo/tour-trujillo-atardecer/"
 comer:
   - n: "Meseguera"
     r: 4.7

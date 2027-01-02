@@ -23,6 +23,10 @@ actividades:
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-medina-azahara/"
   - t: "Free tour por Córdoba"
     u: "https://www.civitatis.com/es/cordoba/free-tour-cordoba/"
+  - t: "Free tour de los misterios y leyendas de Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-misterios-leyendas-cordoba/"
+  - t: "Free tour por los patios de Córdoba"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-patios-cordoba/"
 actividadesTitulo: 'Actividades en Córdoba'
 faqTitulo: "Dudas sobre Córdoba"
 faq:

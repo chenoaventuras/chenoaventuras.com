@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/cadiz/free-tour-cadiz/"
   - t: "🍤 Tour de tapas por Cádiz"
     u: "https://www.civitatis.com/es/cadiz/tour-tapas-cadiz/"
+  - t: "Free tour de La Pepa por Cádiz"
+    u: "https://www.civitatis.com/es/cadiz/free-tour-la-pepa/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta la Torre Tavira?"

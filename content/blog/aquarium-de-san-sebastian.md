@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/san-sebastian/tour-bicicleta-san-sebastian/"
   - t: "🗺️ Free tour por San Sebastián"
     u: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/"
+  - t: "Free tour de leyendas del Monte Urgull"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-misterios-leyendas-san-sebastian/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta el Aquarium de San Sebastián?"

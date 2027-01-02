@@ -35,6 +35,8 @@ actividades:
     u: "https://www.civitatis.com/es/granada/espectaculo-flamenco-cueva-rocio/"
   - t: "⛪ Catedral y Capilla Real"
     u: "https://www.civitatis.com/es/granada/visita-catedral-capilla-real/"
+  - t: "Free tour nocturno por Granada"
+    u: "https://www.civitatis.com/es/granada/free-tour-nocturno-granada/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuándo es el Corpus de Granada 2027?"

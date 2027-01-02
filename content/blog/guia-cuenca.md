@@ -36,6 +36,10 @@ actividades:
     u: "https://www.civitatis.com/es/cuenca/tour-misterios-leyendas/"
   - t: "Visita guiada por la Ciudad Encantada"
     u: "https://www.civitatis.com/es/cuenca/visita-guiada-ciudad-encantada/"
+  - t: "Free tour de los misterios y leyendas de Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/free-tour-misterios-leyendas/"
+  - t: "Free tour nocturno por Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/free-tour-nocturno-cuenca/"
 comer:
   - n: "Restaurante Casa Manzar"
     r: 4.8

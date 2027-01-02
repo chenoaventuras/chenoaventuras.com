@@ -52,6 +52,8 @@ actividades:
     u: "https://www.civitatis.com/es/orense/galaico-expreso/"
   - t: "Excursión a la Ribeira Sacra desde Lugo"
     u: "https://www.civitatis.com/es/lugo/excursion-ribeira-sacra/"
+  - t: "Excursión a la Ribeira Sacra y Ourense desde Santiago"
+    u: "https://www.civitatis.com/es/santiago-de-compostela/tour-ribeira-sacra-orense/"
 comer:
   - n: "Restaurante O Campanario"
     r: 4.7

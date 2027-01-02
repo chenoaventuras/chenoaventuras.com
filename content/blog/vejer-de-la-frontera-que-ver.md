@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/vejer-de-la-frontera/tour-4x4-costa-luz/"
   - t: "Eclipse solar 2027 con flamenco y tapas"
     u: "https://www.civitatis.com/es/vejer-de-la-frontera/eclipse-solar-2027-vejer/"
+  - t: "Excursión a Vejer y Conil en grupo reducido"
+    u: "https://www.civitatis.com/es/el-puerto-de-santa-maria/excursion-vejer-medina-sidonia/"
 actividadesTitulo: 'Planes y visitas en Vejer'
 faqTitulo: "Dudas sobre Vejer"
 faq:

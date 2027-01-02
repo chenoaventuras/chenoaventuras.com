@@ -45,6 +45,8 @@ actividades:
     u: "https://www.civitatis.com/es/san-sebastian/tour-pintxos-vinos-san-sebastian/"
   - t: "Excursión a Hondarribia, San Juan y San Pedro"
     u: "https://www.civitatis.com/es/san-sebastian/hondarribia-san-juan-san-pedro/"
+  - t: "Free tour de leyendas del Monte Urgull"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-misterios-leyendas-san-sebastian/"
 comer:
   - n: "Orburu"
     r: 4.9

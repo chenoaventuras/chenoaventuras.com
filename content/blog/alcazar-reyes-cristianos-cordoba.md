@@ -25,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/cordoba/espectaculo-ecuestre-caballerizas-reales/"
   - t: "🌸 Visita guiada por los patios"
     u: "https://www.civitatis.com/es/cordoba/visita-guiada-patios-cordoba/"
+  - t: "Free tour por la Córdoba de las tres culturas"
+    u: "https://www.civitatis.com/es/cordoba/free-tour-cordoba-3-culturas/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Está abierto el Alcázar de Córdoba?"

@@ -44,6 +44,10 @@ actividades:
     u: "https://www.civitatis.com/es/granada/espectaculo-flamenco-cueva-rocio/"
   - t: "Excursión a la Alpujarra"
     u: "https://www.civitatis.com/es/granada/excursion-alpujarra/"
+  - t: "Free tour nocturno por Granada"
+    u: "https://www.civitatis.com/es/granada/free-tour-nocturno-granada/"
+  - t: "Free tour de Federico García Lorca"
+    u: "https://www.civitatis.com/es/granada/free-tour-lorca/"
 guia: /assets/guias/guia-granada-chenoaventuras.pdf
 guiaTitulo: 'Guía Granada en PDF'
 ---

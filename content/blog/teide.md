@@ -50,6 +50,12 @@ actividades:
     u: "https://www.civitatis.com/es/costa-adeje/tour-astronomico-teide/"
   - t: "Senderismo nocturno por el Teide con observación de estrellas"
     u: "https://www.civitatis.com/es/las-canadas-del-teide/senderismo-nocturno-teide/"
+  - t: "Free tour por el Parque Nacional del Teide"
+    u: "https://www.civitatis.com/es/las-canadas-del-teide/free-tour-teide/"
+  - t: "Visita guiada por el observatorio del Teide"
+    u: "https://www.civitatis.com/es/las-canadas-del-teide/visita-observatorio-teide/"
+  - t: "Excursión al Teide con teleférico desde el norte"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/excursion-teide-entrada-teleferico-norte/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 updated: 2027-01-02

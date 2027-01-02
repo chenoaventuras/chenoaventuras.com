@@ -27,6 +27,10 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/tour-criptas-valladolid/"
   - t: "Visita a la torre de la catedral"
     u: "https://www.civitatis.com/es/valladolid/visita-torre-catedral-valladolid/"
+  - t: "Free tour de los misterios y leyendas de Valladolid"
+    u: "https://www.civitatis.com/es/valladolid/free-tour-misterios-leyendas-valladolid/"
+  - t: "Tour nocturno Ríos de Luz"
+    u: "https://www.civitatis.com/es/valladolid/tour-nocturno-rios-luz/"
 faqTitulo: "Dudas sobre Valladolid"
 faq:
   - q: "¿Qué ver en Valladolid en un día?"

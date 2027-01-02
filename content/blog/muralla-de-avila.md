@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/avila/taller-yemas-santa-teresa/"
   - t: "Tour en tuk tuk por Ávila"
     u: "https://www.civitatis.com/es/avila/tour-tuk-tuk-avila/"
+  - t: "Free tour de las leyendas de Ávila"
+    u: "https://www.civitatis.com/es/avila/free-tour-misterios-leyendas/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta subir a la muralla de Ávila?"

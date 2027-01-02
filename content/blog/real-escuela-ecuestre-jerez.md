@@ -25,6 +25,8 @@ actividades:
     u: "https://www.civitatis.com/es/jerez/visita-bodegas-alvaro-domecq/"
   - t: "🗺️ Free tour por Jerez"
     u: "https://www.civitatis.com/es/jerez/free-tour-jerez/"
+  - t: "Visita guiada por Jerez de la Frontera"
+    u: "https://www.civitatis.com/es/jerez/visita-guiada-jerez/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta el espectáculo de caballos de Jerez?"

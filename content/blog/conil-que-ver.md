@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/conil-de-la-frontera/tarifa-zahara-atunes-baelo-claudia/"
   - t: "Curso de surf en Conil"
     u: "https://www.civitatis.com/es/conil-de-la-frontera/curso-surf-conil-frontera/"
+  - t: "Excursión a Vejer y Conil en grupo reducido"
+    u: "https://www.civitatis.com/es/el-puerto-de-santa-maria/excursion-vejer-medina-sidonia/"
 faqTitulo: "Dudas sobre Conil de la Frontera"
 faq:
   - q: "¿Qué ver en Conil de la Frontera en un día?"

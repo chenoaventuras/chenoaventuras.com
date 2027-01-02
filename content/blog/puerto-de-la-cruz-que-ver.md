@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/tour-quad-puerto-cruz/"
   - t: "🌌 Estrellas en el Teide"
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/tour-astronomico-teide/"
+  - t: "Free tour de misterios y leyendas de Puerto de la Cruz"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/free-tour-misterios-leyendas/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Qué ver en Puerto de la Cruz en un día?"

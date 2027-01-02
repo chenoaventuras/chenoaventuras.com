@@ -21,6 +21,12 @@ actividades:
     u: "https://www.civitatis.com/es/la-orotava/free-tour-orotava/"
   - t: "🍌 Visita a una finca de plátanos"
     u: "https://www.civitatis.com/es/la-orotava/visita-finca-platanos-la-orotava/"
+  - t: "Free tour por el Parque Nacional del Teide"
+    u: "https://www.civitatis.com/es/las-canadas-del-teide/free-tour-teide/"
+  - t: "Excursión al Teide con teleférico desde el norte"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/excursion-teide-entrada-teleferico-norte/"
+  - t: "Masca y los miradores del norte de Tenerife"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/tour-masca-miradores-norte-tenerife/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta la Casa de los Balcones?"

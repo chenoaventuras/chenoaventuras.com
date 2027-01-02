@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/costa-adeje/excursion-santa-cruz-laguna-taganana/"
   - t: "🚶 Free tour por La Laguna"
     u: "https://www.civitatis.com/es/san-cristobal-de-la-laguna/free-tour-la-laguna/"
+  - t: "Free tour de los misterios y leyendas de La Laguna"
+    u: "https://www.civitatis.com/es/san-cristobal-de-la-laguna/free-tour-leyendas-folclore-laguna/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Hay que reservar para ir a Anaga?"

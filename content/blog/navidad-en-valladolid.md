@@ -33,6 +33,8 @@ actividades:
     u: "https://www.civitatis.com/es/valladolid/paso-barco-leyenda-pisuerga/"
   - t: "Visita guiada por Valladolid"
     u: "https://www.civitatis.com/es/valladolid/visita-guiada-valladolid/"
+  - t: "Tour nocturno Ríos de Luz"
+    u: "https://www.civitatis.com/es/valladolid/tour-nocturno-rios-luz/"
 faqTitulo: "Dudas sobre la Navidad en Valladolid"
 faq:
   - q: "¿Cuándo se encendieron las luces de Navidad de Valladolid en 2026?"

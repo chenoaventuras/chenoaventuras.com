@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/ye/senderismo-volcan-corona-risco-famara/"
   - t: "Free tour por Teguise"
     u: "https://www.civitatis.com/es/teguise/free-tour-teguise/"
+  - t: "Ferry entre Lanzarote y La Graciosa"
+    u: "https://www.civitatis.com/es/arrecife/ferry-isla-la-graciosa/"
 faqTitulo: 'Dudas sobre la playa de Famara'
 faq:
   - q: "¿Se puede uno bañar en la playa de Famara?"

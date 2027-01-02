@@ -40,6 +40,10 @@ actividades:
     u: "https://www.civitatis.com/es/carboneras/paseo-catamaran-cabo-de-gata/"
   - t: "Kayak y snorkel en Cabo de Gata"
     u: "https://www.civitatis.com/es/agua-amarga/kayak-snorkel-cabo-gata/"
+  - t: "Catamarán a Cala de Enmedio desde Carboneras"
+    u: "https://www.civitatis.com/es/carboneras/paseo-catamaran-cala-enmedio/"
+  - t: "Observación de estrellas en Cabo de Gata"
+    u: "https://www.civitatis.com/es/san-jose-espana/observacion-estrellas-cabo-gata/"
 comer:
   - n: "Restaurante Blanca Brisa Cabo de Gata"
     r: 4.7

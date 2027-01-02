@@ -22,6 +22,8 @@ actividades:
     u: "https://www.civitatis.com/es/san-sebastian/tour-pintxos-vinos-san-sebastian/"
   - t: "Paseo en barco por la bahía de la Concha"
     u: "https://www.civitatis.com/es/san-sebastian/paseo-barco-bahia-concha-pasajes/"
+  - t: "Free tour de leyendas del Monte Urgull"
+    u: "https://www.civitatis.com/es/san-sebastian/free-tour-misterios-leyendas-san-sebastian/"
 actividadesTitulo: 'Actividades en San Sebastián'
 faqTitulo: "Dudas sobre San Sebastián"
 faq:

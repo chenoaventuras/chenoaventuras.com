@@ -41,6 +41,8 @@ actividades:
     u: "https://www.civitatis.com/es/cuenca/tour-ciudad-encantada-rio-cuervo/"
   - t: "Free tour por Cuenca"
     u: "https://www.civitatis.com/es/cuenca/free-tour-cuenca/"
+  - t: "Free tour nocturno por Cuenca"
+    u: "https://www.civitatis.com/es/cuenca/free-tour-nocturno-cuenca/"
 comer:
   - n: "Restaurante Casa Manzar"
     r: 4.8

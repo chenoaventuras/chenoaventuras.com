@@ -21,6 +21,8 @@ actividades:
     u: "https://www.civitatis.com/es/merida/visita-teatro-anfiteatro/"
   - t: "🚶 Tour de Mérida al completo"
     u: "https://www.civitatis.com/es/merida/tour-merida-completo/"
+  - t: "Free tour mitológico por Mérida"
+    u: "https://www.civitatis.com/es/merida/free-tour-mitologico-merida/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuándo es gratis el Museo Romano de Mérida?"

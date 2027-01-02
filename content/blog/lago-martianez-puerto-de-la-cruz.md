@@ -39,6 +39,8 @@ actividades:
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/entrada-loro-parque/"
   - t: "Excursión a Masca, Garachico e Icod de los Vinos desde Puerto de la Cruz"
     u: "https://www.civitatis.com/es/puerto-de-la-cruz/excursion-masca-garachico-icod-vinos/"
+  - t: "Free tour de misterios y leyendas de Puerto de la Cruz"
+    u: "https://www.civitatis.com/es/puerto-de-la-cruz/free-tour-misterios-leyendas/"
 guia: /assets/guias/guia-tenerife-chenoaventuras.pdf
 guiaTitulo: 'Guía Tenerife en PDF'
 comer:

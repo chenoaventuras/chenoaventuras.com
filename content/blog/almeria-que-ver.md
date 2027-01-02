@@ -42,6 +42,10 @@ actividades:
     u: "https://www.civitatis.com/es/almeria/free-tour-almeria/"
   - t: "Espeleología en las Cuevas de Sorbas"
     u: "https://www.civitatis.com/es/almeria/espeleologia-cuevas-sorbas/"
+  - t: "Free tour nocturno por Almería"
+    u: "https://www.civitatis.com/es/almeria/free-tour-nocturno-almeria/"
+  - t: "Free tour de los misterios y leyendas de Almería"
+    u: "https://www.civitatis.com/es/almeria/free-tour-misterios-leyendas-almeria/"
 guia: /assets/guias/guia-almeria-chenoaventuras.pdf
 guiaTitulo: 'Guía Almería en PDF'
 ---

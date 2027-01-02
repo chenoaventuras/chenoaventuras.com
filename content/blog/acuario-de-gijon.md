@@ -20,6 +20,8 @@ actividades:
     u: "https://www.civitatis.com/es/gijon/free-tour-gijon/"
   - t: "Tour de quesos y sidra por Gijón"
     u: "https://www.civitatis.com/es/gijon/tour-gastronomico-gijon/"
+  - t: "Free tour de los misterios y leyendas de Gijón"
+    u: "https://www.civitatis.com/es/gijon/free-tour-misterios-leyendas-gijon/"
 faqTitulo: "Dudas sobre el Acuario de Gijón"
 faq:
   - q: "¿Cuándo abrió el Acuario de Gijón?"

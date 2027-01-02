@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/santander/excursion-cabarceno/"
   - t: "🎨 Excursión a Altamira, Santillana y Comillas"
     u: "https://www.civitatis.com/es/santander/altamira-santillana-mar-comillas-capricho-gaudi/"
+  - t: "Free tour de los misterios y leyendas de Santander"
+    u: "https://www.civitatis.com/es/santander/free-tour-misterios-leyendas-santander/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta entrar al palacio de la Magdalena?"

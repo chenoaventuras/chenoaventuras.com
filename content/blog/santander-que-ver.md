@@ -75,6 +75,10 @@ actividades:
     u: "https://www.civitatis.com/es/santander/excursion-picos-europa/"
   - t: "Excursión a Cabárceno"
     u: "https://www.civitatis.com/es/santander/excursion-cabarceno/"
+  - t: "Tour de los crímenes de Santander"
+    u: "https://www.civitatis.com/es/santander/tour-misterios-leyendas/"
+  - t: "Free tour de los misterios y leyendas de Santander"
+    u: "https://www.civitatis.com/es/santander/free-tour-misterios-leyendas-santander/"
 guia: /assets/guias/guia-santander-chenoaventuras.pdf
 guiaTitulo: 'Guía Santander y alrededores en PDF'
 ---

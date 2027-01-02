@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/zaragoza/free-tour-zaragoza/"
   - t: "🍢 Tour de tapas por Zaragoza"
     u: "https://www.civitatis.com/es/zaragoza/tour-tapas-zaragoza/"
+  - t: "Visita guiada por el Pilar y la Seo"
+    u: "https://www.civitatis.com/es/zaragoza/visita-guiada-zaragoza/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta entrar en el Pilar?"

@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/pamplona/tour-hemingway-pamplona/"
   - t: "🗺️ Free tour por Pamplona"
     u: "https://www.civitatis.com/es/pamplona/free-tour-pamplona/"
+  - t: "Free tour de los misterios y leyendas de Pamplona"
+    u: "https://www.civitatis.com/es/pamplona/free-tour-misterios-leyendas-pamplona/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuántos metros tiene el recorrido del encierro?"

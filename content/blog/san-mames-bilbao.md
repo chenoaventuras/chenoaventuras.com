@@ -23,6 +23,8 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/visita-guiada-bilbao/"
   - t: "🍢 Tour de pintxos por Bilbao"
     u: "https://www.civitatis.com/es/bilbao/tour-pinchos-bilbao/"
+  - t: "Free tour por el Bilbao moderno"
+    u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao-moderno/"
 faqTitulo: 'Dudas frecuentes'
 faq:
   - q: "¿Cuánto cuesta el tour de San Mamés?"

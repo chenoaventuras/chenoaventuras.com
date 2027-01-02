@@ -26,6 +26,8 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/excursion-san-juan-gaztelugatxe/"
   - t: "Free tour de las leyendas de Bilbao"
     u: "https://www.civitatis.com/es/bilbao/tour-misterios-leyendas-bilbao/"
+  - t: "Free tour por el Bilbao moderno"
+    u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao-moderno/"
 faqTitulo: "Dudas sobre el Museo Guggenheim Bilbao"
 faq:
   - q: "¿Cuánto cuesta la entrada al Guggenheim Bilbao?"

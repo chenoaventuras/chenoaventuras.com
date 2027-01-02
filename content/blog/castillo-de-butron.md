@@ -19,6 +19,8 @@ actividades:
     u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/"
   - t: "Paseo en barco por Bilbao y Portugalete"
     u: "https://www.civitatis.com/es/bilbao/paseo-barco-bilbao-portugalete/"
+  - t: "Free tour por el Bilbao moderno"
+    u: "https://www.civitatis.com/es/bilbao/free-tour-bilbao-moderno/"
 faqTitulo: "Dudas sobre el Castillo de Butrón"
 faq:
   - q: "¿Cuándo se construyó el Castillo de Butrón?"
