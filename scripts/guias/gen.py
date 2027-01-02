@@ -591,17 +591,19 @@ def build(key, posts, tmp):
     # las guías muy pesadas (más de 12 MB) se recomprimen: fotos a ~100 ppp, para que se descarguen rápido en el móvil
     if out.stat().st_size > 12 * 1024 * 1024:
         try:
-            import fitz
-            fitz.TOOLS.mupdf_display_errors(False)
-            d = fitz.open(out)
-            d.rewrite_images(dpi_threshold=120, dpi_target=100, quality=62)
+            from comprime import comprime
             tmp_pdf = tmp / "small.pdf"
-            d.save(tmp_pdf, garbage=4, deflate=True, clean=True, deflate_images=True, deflate_fonts=True)
-            d.close()
+            comprime(out, tmp_pdf)
             if tmp_pdf.stat().st_size < out.stat().st_size:
                 shutil.copyfile(tmp_pdf, out)
         except Exception as ex:  # sin PyMuPDF o con un PDF raro, se deja como está
             print("  (no se pudo recomprimir:", ex, ")")
+    try:
+        from comprime import textos_invisibles
+        if textos_invisibles(out):
+            print("  AVISO texto blanco sin fondo en las páginas", textos_invisibles(out))
+    except ImportError:
+        pass
     print(f"  {key}: {len(places)} lugares, {len(acts)} actividades, {out.stat().st_size // 1024} KB, última página al {fill:.0%}")
     return out
 

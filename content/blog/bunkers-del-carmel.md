@@ -3,7 +3,7 @@ title: 'Búnkers del Carmel: las mejores vistas de Barcelona'
 seoDescription: 'Búnkers del Carmel: gratis, de 9:00 a 17:30 en invierno y hasta las 19:30 en verano. El bus 22 te deja al lado. Cómo ir desde el Park Güell.'
 seoTitle: 'Búnkers del Carmel: cómo llegar, horario y cuándo ir (atardecer)'
 date: 2026-10-10T09:40:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Búnkers del Carmel'
 lat: 41.4192
 lng: 2.1617
@@ -77,6 +77,10 @@ Pero no son búnkeres, y tienen horario. Te lo cuento 👇
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌇</b><span>Vistas de 360º</span></div><div><b>🏙️</b><span>Barcelona</span></div><div><b>💥</b><span>Antiaéreos</span></div><div><b>🌅</b><span>Atardecer</span></div><div><b>🆓</b><span>Gratis</span></div></div>
 
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a los Búnkers del Carmel</h2></div>
+<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Autobús 22 (el más fácil):</strong> sale de Plaça de Catalunya y termina en <strong>Gran Vista - Turó de la Rovira</strong>, justo debajo del mirador.</li><li><strong>Metro + autobús 119:</strong> baja en <strong>El Carmel</strong> (L5), salida Llobregós, y coge el 119.</li><li><strong>Autobús 24:</strong> también sale de Plaça de Catalunya, pero te quedan unos <strong>20 minutos andando cuesta arriba</strong>.</li><li><strong>Metro Alfons X (L4):</strong> 20-25 minutos de subida a pie.</li><li><strong>Andando desde el Park Güell:</strong> unos 20-30 minutos, saliendo por el lado del Carmel.</li></ul>
+<div class="guide__howto"><p>En coche no merece la pena: las calles son estrechas y no hay sitio para aparcar.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=B%C3%BAnkers%20del%20Carmel%2C%20Barcelona" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico de los Búnkers del Carmel</h2></div>
 <div class="guide__tips">
 <div class="guide__tip"><h3>📍 Dónde está</h3><p>En lo alto del <strong>Turó de la Rovira</strong> (262 m), en el barrio del Carmel.</p></div>
@@ -103,10 +107,6 @@ Pero no son búnkeres, y tienen horario. Te lo cuento 👇
 
 
 <!--actividades-->
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a los Búnkers del Carmel</h2></div>
-<ul class="checklist" style="margin:0 0 1rem;"><li><strong>Autobús 22 (el más fácil):</strong> sale de Plaça de Catalunya y termina en <strong>Gran Vista - Turó de la Rovira</strong>, justo debajo del mirador.</li><li><strong>Metro + autobús 119:</strong> baja en <strong>El Carmel</strong> (L5), salida Llobregós, y coge el 119.</li><li><strong>Autobús 24:</strong> también sale de Plaça de Catalunya, pero te quedan unos <strong>20 minutos andando cuesta arriba</strong>.</li><li><strong>Metro Alfons X (L4):</strong> 20-25 minutos de subida a pie.</li><li><strong>Andando desde el Park Güell:</strong> unos 20-30 minutos, saliendo por el lado del Carmel.</li></ul>
-<div class="guide__howto"><p>En coche no merece la pena: las calles son estrechas y no hay sitio para aparcar.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=B%C3%BAnkers%20del%20Carmel%2C%20Barcelona" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Llega con margen</b>: casi todo el año cierra con luz, así que sube al menos una hora antes.</li><li><b>Lleva agua</b>: arriba no hay bares y la subida tiene cuesta.</li><li><b>Respeta a los vecinos</b>: es un barrio residencial: sin música ni gritos.</li><li><b>Combínalo con el Park Güell</b>: está muy cerca, al otro lado del barrio.</li></ul></div>
 

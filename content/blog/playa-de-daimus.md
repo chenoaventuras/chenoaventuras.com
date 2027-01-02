@@ -37,7 +37,7 @@ faq:
     a: "No, forman parte de las Dunas de la Safor y hay que respetar la vegetación."
 guia: /assets/guias/guia-valencia-chenoaventuras.pdf
 guiaTitulo: 'Guía Valencia en PDF'
-updated: 2026-12-15
+updated: 2027-01-02
 ---
 Una playa larga de **arena dorada**, dunas protegidas, aguas tranquilas y amaneceres rojizos sobre el Mediterráneo. La **playa de Daimús**, en la Safor (Valencia), es una de las más agradables de la costa entre Gandia y Oliva, y se disfruta en **medio día** o en un día de playa completo.
 
@@ -47,6 +47,9 @@ Te cuento cómo es, cuándo ir y qué ver cerca 👇
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🌅</b><span>Amaneceres</span></div><div><b>🏖️</b><span>Dunas</span></div><div><b>🚶</b><span>Paseo marítimo</span></div><div><b>🏖️</b><span>Arena</span></div><div><b>🚗</b><span>Cómo llegar</span></div></div>
+
+<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la playa de Daimús</h2></div>
+<div class="guide__howto"><p><strong>En coche:</strong> desde Valencia, unos 70 km por la N-332 y la CV-670. Aparca cerca de la playa o en el aparcamiento.</p><p><strong>En bici:</strong> desde Gandia, unos 8 km por carril bici o carretera secundaria.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa de Daimús, Valencia" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Playa de Daimús: lo básico</h2></div>
 <div class="guide__tips">
@@ -80,9 +83,6 @@ Te cuento cómo es, cuándo ir y qué ver cerca 👇
 
 <div class="guide__head"><span class="eyebrow">Más paradas</span><h2>Otros lugares con encanto</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong><a href="/blog/gandia-que-ver.html">Gandia</a>:</strong> a unos 8 km, con el palacio de los Borja y una cueva con arte de hace 20.000 años.</li><li><strong>Vía Verde de la Safor:</strong> un carril bici que une Oliva y Gandia.</li><li><strong>Marjal Pego-Oliva:</strong> un parque natural a unos 15 km, para ver aves.</li><li><strong>Cuevas del Mondúver:</strong> con restos arqueológicos, a unos 18 km.</li><li><strong>Más Valencia:</strong> <a href="/blog/valencia-que-ver.html">Valencia</a>, <a href="/blog/albufera-valencia.html">La Albufera</a> y <a href="/blog/xativa-que-ver.html">Xàtiva</a>.</li></ul>
-
-<div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a la playa de Daimús</h2></div>
-<div class="guide__howto"><p><strong>En coche:</strong> desde Valencia, unos 70 km por la N-332 y la CV-670. Aparca cerca de la playa o en el aparcamiento.</p><p><strong>En bici:</strong> desde Gandia, unos 8 km por carril bici o carretera secundaria.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Playa de Daimús, Valencia" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Playa de Daimús en un día</h2><ul><li><b>Amanecer</b>: llega temprano para ver salir el sol.</li><li><b>Mañana</b>: baño tranquilo y paseo por la orilla.</li><li><b>Mediodía</b>: arroz o pescado en un chiringuito.</li><li><b>Tarde</b>: Gandia o la Vía Verde en bici.</li><li><b>Respeta</b>: las dunas: no las pisees.</li></ul></div>
 
