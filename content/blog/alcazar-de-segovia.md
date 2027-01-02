@@ -51,7 +51,7 @@ Una proa de piedra sobre la unión de dos ríos, torres con tejados de pizarra y
 
 Te cuento cuánto cuesta, cuándo es gratis, el horario y lo que no te puedes perder 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> <strong>Palacio + Museo + Torre: 10 €</strong> (reducida 8 €). <strong>Palacio + Museo: 7 €</strong> (reducida 5 €). Menores de 6 años, gratis. <strong>Horario:</strong> Noviembre-marzo, <strong>10:00-18:00</strong>; abril-octubre, <strong>10:00-19:30</strong>. Abre casi todos los días: <strong>en enero de 2027 cierra el 1, el 6 y el 21, y el día 5 solo abre de 10:00 a 14:30</strong>.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Precio:</strong> <strong>Palacio + Museo + Torre: 10 €</strong> (reducida 8 €). <strong>Palacio + Museo: 7 €</strong> (reducida 5 €). Menores de 6 años, gratis. <strong>Cuánto se tarda:</strong> unos 45 minutos el palacio y hora y media con la torre. <strong>Horario:</strong> Noviembre-marzo, <strong>10:00-18:00</strong>; abril-octubre, <strong>10:00-19:30</strong>. Abre casi todos los días: <strong>en enero de 2027 cierra el 1, el 6 y el 21, y el día 5 solo abre de 10:00 a 14:30</strong>.</div>
 
 <p>👉 Si ya tienes claro el plan, mira <a href="/blog/que-reservar-en-segovia.html">qué reservar en Segovia</a> antes de ir.</p>
 
@@ -61,7 +61,7 @@ Te cuento cuánto cuesta, cuándo es gratis, el horario y lo que no te puedes pe
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Lo básico del Alcázar de Segovia</h2></div>
 <div class="guide__tips guide__tips--2">
 <div class="guide__tip"><h3>🎟️ Precio</h3><p><strong>Palacio + Museo + Torre: 10 €</strong> (reducida 8 €). <strong>Palacio + Museo: 7 €</strong> (reducida 5 €). Menores de 6 años, gratis.</p></div>
-<div class="guide__tip"><h3>🕙 Horario</h3><p>Noviembre-marzo, <strong>10:00-18:00</strong>; abril-octubre, <strong>10:00-19:30</strong>. Abre todos los días.</p></div>
+<div class="guide__tip"><h3>🕙 Horario</h3><p>Noviembre-marzo, <strong>10:00-18:00</strong>; abril-octubre, <strong>10:00-19:30</strong>. Solo cierra unos pocos días al año.</p></div>
 <div class="guide__tip"><h3>🆓 Gratis</h3><p><strong>Martes de 14:00 a 16:00</strong>, Palacio + Museo, para ciudadanos de la UE que compren en taquilla (salvo festivos).</p></div>
 <div class="guide__tip"><h3>⚠️ La torre se agota</h3><p>Las entradas con <strong>Torre de Juan II</strong> suelen agotarse: compra con antelación. La hora punta es de 11:00 a 13:30.</p></div>
 </div>

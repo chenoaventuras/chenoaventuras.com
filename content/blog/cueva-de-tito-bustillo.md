@@ -1,8 +1,9 @@
 ---
 title: 'Cueva de Tito Bustillo (Ribadesella): cómo visitarla, entradas y horario'
 seoTitle: 'Cueva de Tito Bustillo: entradas, horario y cómo visitarla'
-seoDescription: 'Cueva de Tito Bustillo (Ribadesella): abre de marzo a octubre, 15 personas por pase, entrada desde 4,14 € y gratis los miércoles. Cómo reservar.'
+seoDescription: 'Cueva de Tito Bustillo (Ribadesella): las entradas de 2027 se anuncian el 15 de febrero. Precio (4,14 €), horario, miércoles gratis y cómo conseguir plaza.'
 date: 2026-11-29T20:15:00.000Z
+updated: 2027-01-02
 lugar: 'Cueva de Tito Bustillo'
 lat: 43.4585
 lng: -5.0680
@@ -16,7 +17,11 @@ actividadesTitulo: 'Más planes en Ribadesella'
 faqTitulo: "Dudas sobre la Cueva de Tito Bustillo"
 faq:
   - q: "¿Cuándo se puede visitar la Cueva de Tito Bustillo?"
-    a: "Solo una parte del año para protegerla: en 2026 abrió del 4 de marzo al 30 de octubre, de miércoles a domingo, con pases de 10:15 a 17:00. En invierno la cueva está cerrada, pero el Centro de Arte Rupestre sigue abierto."
+    a: "Solo una parte del año para protegerla: en 2026 abrió del 4 de marzo al 30 de octubre, de miércoles a domingo, con pases de 10:15 a 17:00. El calendario de 2027 se publica el 15 de febrero. En invierno la cueva está cerrada, pero el Centro de Arte Rupestre abre todos los meses menos enero."
+  - q: "¿Cuándo salen a la venta las entradas de Tito Bustillo para 2027?"
+    a: "La web oficial publicará a partir del 15 de febrero de 2027 el calendario, las plazas y la fecha de venta."
+  - q: "¿Está abierto Tito Bustillo en enero?"
+    a: "No. En enero cierran la cueva y el Centro de Arte Rupestre. El Centro vuelve a abrir en febrero, de miércoles a domingo."
   - q: "¿Cuánto cuesta la entrada a Tito Bustillo?"
     a: "La cueva cuesta 4,14 € (2,12 € reducida) y el Centro de Arte Rupestre 5,45 € (3,29 € reducida). Son entradas separadas. Los miércoles la entrada es gratuita en los dos."
   - q: "¿Hay que reservar para entrar en la cueva?"
@@ -45,15 +50,15 @@ En la orilla del Sella, en plena **Ribadesella**, está una de las cuevas con ar
 
 Eso sí: se visita **pocos meses al año** y con **muy pocas plazas**. Te cuento cuándo abre, cómo conseguir entrada y qué ver si vas en invierno 👇
 
-<div class="article__callout">🗓️ <strong>Ahora mismo (invierno):</strong> la cueva está <strong>cerrada</strong> hasta la próxima temporada (en 2026 abrió del 4 de marzo al 30 de octubre). El <strong>Centro de Arte Rupestre</strong>, a unos metros, sí abre en noviembre y diciembre de miércoles a domingo.</div>
+<div class="article__callout">🗓️ <strong>Ahora mismo:</strong> en <strong>enero está todo cerrado</strong>, la cueva y el Centro de Arte Rupestre. El <strong>Centro</strong> reabre en <strong>febrero</strong>. Para la <strong>cueva</strong>, apunta el <strong>15 de febrero</strong>: ese día se publica el calendario de 2027 y cuándo salen las entradas.</div>
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cuándo abre:</strong> <strong>Cueva:</strong> de marzo a octubre, de miércoles a domingo, pases de 10:15 a 17:00. <strong>Centro:</strong> todo el año menos enero; en noviembre y diciembre, de miércoles a viernes de 10:00 a 14:30 y fines de semana de 10:30 a 18:00. <strong>Precios:</strong> <strong>Cueva:</strong> 4,14 € (reducida 2,12 €). <strong>Centro:</strong> 5,45 € (reducida 3,29 €). Son entradas aparte. <strong>Miércoles, gratis</strong> en los dos.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Cuándo abre:</strong> <strong>Cueva:</strong> de marzo a octubre, de miércoles a domingo, pases de 10:15 a 17:00. <strong>Centro:</strong> todo el año menos enero; en febrero, noviembre y diciembre, de miércoles a viernes de 10:00 a 14:30 y fines de semana de 10:30 a 18:00. <strong>Precios:</strong> <strong>Cueva:</strong> 4,14 € (reducida 2,12 €). <strong>Centro:</strong> 5,45 € (reducida 3,29 €). Son entradas aparte. <strong>Miércoles, gratis</strong> en los dos.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>🦌</b><span>Pinturas paleolíticas</span></div><div><b>🌍</b><span>Patrimonio Mundial</span></div><div><b>👥</b><span>15 personas por pase</span></div><div><b>🎟️</b><span>Desde 4,14 €</span></div><div><b>🆓</b><span>Gratis los miércoles</span></div><div><b>🏛️</b><span>Centro de Arte Rupestre</span></div></div>
 
 <div class="guide__tips guide__tips--2">
-<div class="guide__tip"><h3>🕒 Cuándo abre</h3><p><strong>Cueva:</strong> de marzo a octubre, de miércoles a domingo, pases de 10:15 a 17:00. <strong>Centro:</strong> todo el año menos enero; en noviembre y diciembre, de miércoles a viernes de 10:00 a 14:30 y fines de semana de 10:30 a 18:00.</p></div>
+<div class="guide__tip"><h3>🕒 Cuándo abre</h3><p><strong>Cueva:</strong> de marzo a octubre, de miércoles a domingo, pases de 10:15 a 17:00. <strong>Centro:</strong> todo el año menos enero; en febrero, noviembre y diciembre, de miércoles a viernes de 10:00 a 14:30 y fines de semana de 10:30 a 18:00.</p></div>
 <div class="guide__tip"><h3>💶 Precios</h3><p><strong>Cueva:</strong> 4,14 € (reducida 2,12 €). <strong>Centro:</strong> 5,45 € (reducida 3,29 €). Son entradas aparte. <strong>Miércoles, gratis</strong> en los dos.</p></div>
 </div>
 
@@ -69,7 +74,7 @@ Eso sí: se visita **pocos meses al año** y con **muy pocas plazas**. Te cuento
 <!--actividades-->
 
 <div class="guide__head"><span class="eyebrow">Cómo llegar</span><h2>Cómo llegar a Tito Bustillo</h2></div>
-<div class="guide__howto"><p>Está en la <strong>avenida de Tito Bustillo</strong>, en Ribadesella, al otro lado del puente sobre el Sella. Por la <strong>A-8</strong>, salida 326 si vienes del oeste o 319 si vienes del este; cruza el puente y sigue por la avenida. También llegan autobuses de Alsa y el tren de vía estrecha Oviedo-Santander.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=43.458475,-5.068049" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
+<div class="guide__howto"><p>Está en la <strong>avenida de Tito Bustillo</strong>, en Ribadesella, al otro lado del puente sobre el Sella. Por la <strong>A-8</strong>, salida 326 si vienes del oeste o 319 si vienes del este; cruza el puente y sigue por la avenida. También llegan autobuses de Alsa y el tren de vía estrecha Oviedo-Santander.</p><div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Desde</th><th>Distancia</th><th>Coche (aprox.)</th></tr></thead><tbody><tr><td>Lastres</td><td>25 km</td><td>25 min</td></tr><tr><td>Cangas de Onís</td><td>26 km</td><td>25 min</td></tr><tr><td>Llanes</td><td>32 km</td><td>30 min</td></tr><tr><td>Gijón</td><td>63 km</td><td>50 min</td></tr><tr><td>Oviedo</td><td>83 km</td><td>1 h</td></tr><tr><td>Santander</td><td>119 km</td><td>1 h 30</td></tr><tr><td>Bilbao</td><td>208 km</td><td>2 h 30</td></tr></tbody></table></div><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=43.458475,-5.068049" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para no quedarte sin ver la cueva</h2><ul><li><b>Compra con tiempo</b>: con 150 plazas al día, en verano y puentes vuelan.</li><li><b>Llega 30 minutos antes</b> a la recepción del Centro o pierdes la entrada.</li><li><b>Abrígate y lleva buen calzado</b>: dentro hay 13 ºC y el suelo resbala.</li><li><b>Combínalo</b> con la <a href="/blog/cueva-del-pindal.html">Cueva del Pindal</a>, también Patrimonio Mundial, y un paseo por <a href="/blog/ribadesella-que-ver.html">Ribadesella</a>.</li></ul></div>
 
@@ -81,4 +86,4 @@ Eso sí: se visita **pocos meses al año** y con **muy pocas plazas**. Te cuento
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Horarios, precios y condiciones de la <a href="https://www.centrotitobustillo.com/" target="_blank" rel="noopener">web oficial del Centro de Arte Rupestre Tito Bustillo</a>, consultada el 29 de noviembre de 2026. Las fechas de la temporada 2027 aún no están publicadas. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Tito_Bustillo_entrada.JPG" target="_blank" rel="noopener">Falconaumanni</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Tito_Bustillo_Centro_de_interpretaci%C3%B3n.JPG" target="_blank" rel="noopener">Falconaumanni</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Cueva_Tito_Bustillo_(03)_Arqueoloxicu.jpg" target="_blank" rel="noopener">Xuliu Pombar</a> (CC0).</p>
+<p class="guide__note">Horarios, precios y condiciones de la <a href="https://www.centrotitobustillo.com/" target="_blank" rel="noopener">web oficial del Centro de Arte Rupestre Tito Bustillo</a>, consultada el 2 de enero de 2027. Los horarios de la cueva son los de 2026: los de 2027 se publican el 15 de febrero. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Tito_Bustillo_entrada.JPG" target="_blank" rel="noopener">Falconaumanni</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Tito_Bustillo_Centro_de_interpretaci%C3%B3n.JPG" target="_blank" rel="noopener">Falconaumanni</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:Cueva_Tito_Bustillo_(03)_Arqueoloxicu.jpg" target="_blank" rel="noopener">Xuliu Pombar</a> (CC0).</p>
