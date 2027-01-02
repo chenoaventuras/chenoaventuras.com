@@ -1,14 +1,14 @@
 ---
 title: 'Termas de Ourense: cuáles están abiertas este invierno, precio y cómo llegar a Outariz'
 seoTitle: 'Termas de Ourense abiertas en invierno: Outariz y precios'
-seoDescription: 'Qué termas de Ourense están abiertas este invierno y cuáles cerradas: Outariz (6,95 €), A Chavasqueira, Burga de Canedo gratis, horarios y Nochevieja.'
+seoDescription: 'Qué termas de Ourense están abiertas este invierno y cuáles cerradas: Outariz (6,95 €), A Chavasqueira, Burga de Canedo gratis, horarios y qué cambia en 2027.'
 date: 2026-10-20T10:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Pozas de Outariz'
 lat: 42.3477
 lng: -7.9171
 provincia: 'Ourense'
-excerpt: 'Termas de Ourense: cuáles están abiertas este invierno, cuáles cierran, qué cuestan las de pago, horarios de Nochevieja y cómo llegar a Outariz.'
+excerpt: 'Termas de Ourense: cuáles están abiertas este invierno, cuáles cierran, qué cuestan las de pago, horarios, qué cambia en 2027 y cómo llegar a Outariz.'
 cover: /assets/img/blog/pozas-de-outariz-ourense/portada.webp
 tags:
   - Spots
@@ -45,10 +45,11 @@ Te cuento cómo llegar, cuándo ir y cómo evitar sorpresas 👇
 
 <div class="article__callout"><strong>Respuesta rápida:</strong> este invierno solo hay una zona gratis abierta, y en parte: <strong>Burga de Canedo</strong> (10:00-19:00). De pago abren las <strong>Termas de Outariz</strong> (6,95 € por dos horas) y las de <strong>A Chavasqueira</strong>. Las pozas gratuitas de Outariz, A Chavasqueira y Muíño da Veiga están <strong>cerradas</strong>.</div>
 
-<div class="guide__head"><span class="eyebrow">Actualizado el 29 de diciembre de 2026</span><h2>Qué termas de Ourense están abiertas ahora</h2></div>
+<div class="guide__head"><span class="eyebrow">Actualizado el 2 de enero de 2027</span><h2>Qué termas de Ourense están abiertas ahora</h2></div>
 <table><thead><tr><th>Termas</th><th>Precio</th><th>Ahora</th></tr></thead><tbody><tr><td>Termas de Outariz</td><td>6,95 € (2 horas)</td><td>✅ Abiertas</td></tr><tr><td>Termas de A Chavasqueira</td><td>De pago</td><td>✅ Abiertas; lunes cierran</td></tr><tr><td>Burga de Canedo</td><td>Gratis</td><td>🟡 En parte, 10:00–19:00</td></tr><tr><td>Pozas de Outariz</td><td>Gratis</td><td>⛔ Cerradas</td></tr><tr><td>Pozas de A Chavasqueira</td><td>Gratis</td><td>⛔ Cerradas</td></tr><tr><td>Muíño da Veiga</td><td>Gratis</td><td>⛔ Cerradas</td></tr><tr><td>Piscina de As Burgas</td><td>—</td><td>⛔ Cerrada</td></tr></tbody></table>
 <p>Es el parte de Turismo de Ourense del 1 de diciembre, el último publicado, según <a href="https://www.laregion.es/ourense/termas-ourense-abriran-navidad-horarios_1_20261220-4538465.html" target="_blank" rel="noopener">La Región</a>. Las pozas de la orilla suelen cerrar en invierno, porque el Miño las inunda.</p>
-<p>🎆 <strong>En Nochevieja y Reyes:</strong> las dos de pago abren el 31 de diciembre de 10:00 a 18:00 y cierran el 1 de enero. Burga de Canedo cierra el 31 de diciembre y el 1 y el 6 de enero.</p>
+<p>👑 <strong>El día de Reyes</strong> (6 de enero) cierra Burga de Canedo, la única gratuita.</p>
+<p>📅 <strong>Qué cambia en 2027:</strong> el contrato que el Ayuntamiento sacó a concurso prevé abrir <strong>Outariz y Burga de Canedo todo el año</strong>, y las pozas gratuitas de <strong>A Chavasqueira y Muíño da Veiga solo de abril a octubre</strong>. Baño de 10:00 a 19:00 en invierno, hasta las 20:00 en abril y septiembre y hasta las 22:00 de mayo a agosto. Debía empezar en enero, pero no hemos encontrado confirmación: lo cuenta <a href="https://www.laregion.es/ourense/termas-chavasqueira-muino-da-veiga_1_20260901-4398160.html" target="_blank" rel="noopener">La Región</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>♨️</b><span>Termas junto al río</span></div><div><b>🏊</b><span>Pozas de Outariz</span></div><div><b>🏘️</b><span>Burga de Canedo</span></div><div><b>🚂</b><span>Tren de las termas</span></div><div><b>⚠️</b><span>Ojo con el río</span></div></div>

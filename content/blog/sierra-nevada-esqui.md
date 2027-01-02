@@ -3,7 +3,7 @@ title: 'Sierra Nevada: esquiar en la estación más al sur de Europa (y qué hac
 seoTitle: 'Esquiar en Sierra Nevada: forfait, pistas abiertas y cómo llegar'
 seoDescription: 'Esquiar en Sierra Nevada 2026-2027: pistas abiertas, precio del forfait, cómo subir en coche o en bus, Pradollano y qué hacer si no esquías.'
 date: 2026-11-18T10:00:00.000Z
-updated: 2026-12-28
+updated: 2027-01-02
 lugar: 'Sierra Nevada'
 provincia: 'Granada'
 lat: 37.0947
@@ -32,7 +32,7 @@ actividadesTitulo: 'Planes en la nieve y en Granada'
 faqTitulo: "Dudas sobre Sierra Nevada"
 faq:
   - q: "¿Cuándo abre Sierra Nevada en la temporada 2026-2027?"
-    a: "Está abierta. Empezó el 28 de noviembre de 2026 solo con telecabina y trineos, y el esquí arrancó a primeros de diciembre. A 28 de diciembre tenía unos 11 km esquiables de 112,5. El cierre previsto es el 18 de abril de 2027. Confírmalo en sierranevada.es."
+    a: "Está abierta. Empezó el 28 de noviembre de 2026 solo con telecabina y trineos, y el esquí arrancó a primeros de diciembre. A 1 de enero de 2027 tenía 11,3 km esquiables de 112,5. El cierre previsto es el 18 de abril de 2027. Confírmalo en sierranevada.es."
   - q: "¿Cuánto cuesta el forfait de un día en Sierra Nevada?"
     a: "El forfait de día de adulto cuesta aproximadamente entre 50 y 72 €, según la fecha: es más barato entre semana en temporada baja y llega al máximo en Navidad, puentes y fines de semana. Comprarlo online con antelación suele salir algo mejor."
   - q: "¿Se puede ir a Sierra Nevada sin esquiar?"
@@ -52,14 +52,14 @@ guiaTitulo: 'Guía Granada en PDF'
 
 Te cuento cuándo abre esta temporada, cuánto cuesta, cómo llegar y qué hacer aunque no hayas esquiado nunca 👇
 
-<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Sierra Nevada</strong> está a 45 minutos de Granada y sus pistas suben hasta unos 3.300 m. <strong>Ya se puede esquiar</strong>, aunque con pocas pistas: a 28 de diciembre, unos 11 km de 112,5. Cierre previsto: 18 de abril de 2027. El forfait de un día cuesta aproximadamente entre 50 y 72 € según la fecha: compra online y confirma el estado de las pistas en su web antes de ir.</div>
+<div class="article__callout"><strong>Respuesta rápida:</strong> <strong>Sierra Nevada</strong> está a 45 minutos de Granada y sus pistas suben hasta unos 3.300 m. <strong>Ya se puede esquiar</strong>, aunque con pocas pistas: a 1 de enero, 11,3 km de 112,5. Cierre previsto: 18 de abril de 2027. El forfait de un día cuesta aproximadamente entre 50 y 72 € según la fecha: compra online y confirma el estado de las pistas en su web antes de ir.</div>
 
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>⛷️</b><span>Más de 100 km de pistas</span></div><div><b>🏔️</b><span>Hasta 3.300 m</span></div><div><b>🛷</b><span>Trineos y raquetas</span></div><div><b>🚡</b><span>Telecabina para peatones</span></div><div><b>🌊</b><span>Playa a 1 h 30</span></div></div>
 
 <div class="guide__head"><span class="eyebrow">Antes de ir</span><h2>Temporada 2026-2027: fechas y precios</h2></div>
 <div class="guide__tips">
-<div class="guide__tip"><h3>📅 Apertura</h3><p><strong>Abierta</strong>, con unos <strong>11 km</strong> y entre 14 y 15 pistas a 28 de diciembre. Los aparcamientos y Pradollano rozan el lleno estos días. El cierre previsto es el <strong>18 de abril de 2027</strong> (otros años se ha alargado hasta mayo). Mira las <a href="/blog/apertura-estaciones-esqui-2026.html">fechas de apertura de todas las estaciones</a>.</p></div>
+<div class="guide__tip"><h3>📅 Apertura</h3><p><strong>Abierta</strong>, con <strong>11,3 km</strong> y 14 pistas a 1 de enero. Los aparcamientos y Pradollano rozan el lleno estos días. El cierre previsto es el <strong>18 de abril de 2027</strong> (otros años se ha alargado hasta mayo). Mira las <a href="/blog/apertura-estaciones-esqui-2026.html">fechas de apertura de todas las estaciones</a>.</p></div>
 <div class="guide__tip"><h3>🎟️ Forfait</h3><p>El de un día cuesta <strong>aproximadamente entre 50 y 72 €</strong> para adultos, según la fecha. En puentes y Navidad es más caro: cómpralo online con antelación.</p></div>
 <div class="guide__tip"><h3>📆 Cuándo ir</h3><p>Entre semana y en <strong>enero y marzo</strong> hay menos gente. Los días más llenos son el <strong>puente de diciembre</strong>, Navidad y los fines de semana de febrero.</p></div>
 </div>

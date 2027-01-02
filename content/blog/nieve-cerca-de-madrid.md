@@ -3,7 +3,7 @@ title: 'Dónde ver nieve cerca de Madrid: puertos, estaciones y consejos para ir
 seoTitle: 'Nieve cerca de Madrid: dónde verla y qué estaciones abren'
 seoDescription: 'Dónde ver nieve cerca de Madrid y cómo están Valdesquí, Navacerrada y La Pinilla esta temporada. Cómo subir en coche o en el bus 691, aparcamiento y normas.'
 date: 2026-11-19T17:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Sierra de Guadarrama'
 provincia: 'Madrid'
 lat: 40.7856
@@ -30,17 +30,17 @@ actividadesTitulo: 'Actividades en la nieve de Madrid'
 faqTitulo: "Dudas sobre la nieve cerca de Madrid"
 faq:
   - q: "¿Dónde hay nieve cerca de Madrid?"
-    a: "En la Sierra de Guadarrama: el Puerto de Navacerrada, el Puerto de Cotos (junto a Peñalara) y la estación de Valdesquí, a algo más de una hora de Madrid."
+    a: "En la Sierra de Guadarrama: el Puerto de Navacerrada, el Puerto de Cotos (junto a Peñalara) y la estación de Valdesquí, a algo más de una hora de Madrid. Ahora hay poca: a 2 de enero de 2027, el parte de Valdesquí marca 0 cm a 1.800 metros."
   - q: "¿Qué pueblos con nieve hay cerca de Madrid?"
     a: "Los que más opciones tienen son los más altos: Somosierra (1.433 m), Cercedilla (1.214 m), Navacerrada (1.203 m), La Granja (1.193 m), Riaza (1.190 m), Rascafría y Puebla de la Sierra (1.163 m). La nieve suele durar poco en los pueblos, así que ve al día siguiente de una nevada."
   - q: "¿Abre La Pinilla en la temporada 2026-2027?"
     a: "No. La estación lleva cerrada desde marzo de 2026: la empresa que la gestionaba está en concurso de acreedores y el Ayuntamiento de Riaza intenta recuperarla en los tribunales."
   - q: "¿Está abierta Valdesquí?"
-    a: "A 29 de diciembre de 2026, las pistas siguen cerradas. El fin de semana del 26 y 27 abrió la cafetería y el aparcamiento. Mira el parte de su web el mismo día antes de subir."
+    a: "Las pistas siguen cerradas a 2 de enero de 2027. La cafetería y el aparcamiento abren el 2 y el 3 de enero, cierran del 4 al 6 y desde el jueves 7 abren todos los días. Mira el parte de su web antes de subir."
   - q: "¿Dónde esquiar en Madrid si no hay nieve?"
     a: "En Madrid SnowZone, la pista cubierta del centro comercial Xanadú, en Arroyomolinos. Abre todo el año y no depende del tiempo."
   - q: "¿Está abierta la estación de esquí de Navacerrada?"
-    a: "Su futuro está en el aire: en 2026 el Tribunal Supremo avaló desmantelar las pistas de la vertiente segoviana y, a finales de diciembre, la estación no había dado fecha de apertura. Consulta su web antes de ir a esquiar. El puerto, en cualquier caso, sigue siendo un buen sitio para ver la nieve."
+    a: "Su futuro está en el aire: en 2026 el Tribunal Supremo avaló desmantelar las pistas de la vertiente segoviana y, a 1 de enero de 2027, la estación seguía cerrada y sin fecha de apertura. Consulta su web antes de ir a esquiar. El puerto, en cualquier caso, sigue siendo un buen sitio para ver la nieve."
   - q: "¿Funciona el tren de Cotos?"
     a: "La línea C-9 de Cercanías (Cercedilla-Cotos) está cerrada por obras desde mayo de 2024. La previsión de Adif era terminarlas a finales de 2026, pero no hemos encontrado fecha de reapertura. Mientras tanto, hay un autobús sustitutivo que puede suspenderse con nieve. Consulta Renfe antes de ir."
   - q: "¿Cómo ir a la nieve de Madrid sin coche?"
@@ -66,9 +66,12 @@ Cuando nieva en la sierra, medio Madrid quiere subir a verla. La buena noticia: 
 
 <div class="guide__head"><span class="eyebrow">Temporada 2026-2027</span><h2>Cómo están las estaciones cerca de Madrid</h2></div>
 
-<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Sitio</th><th>Cómo está</th><th>Para qué ir</th></tr></thead><tbody><tr><td><strong>Valdesquí</strong></td><td>Pistas cerradas (29 dic); cafetería abierta el fin de semana</td><td>Ver nieve; esquiar cuando abra</td></tr><tr><td><strong>Navacerrada</strong></td><td>Sin fecha de apertura de pistas</td><td>Pasear y ver nieve</td></tr><tr><td><strong>Cotos y Peñalara</strong></td><td>Es un puerto, no una estación</td><td>Rutas con nieve y raquetas</td></tr><tr><td><strong>La Pinilla</strong></td><td>No abre esta temporada</td><td>—</td></tr><tr><td><strong>Madrid SnowZone</strong></td><td>Pista cubierta en Arroyomolinos, todo el año</td><td>Esquiar sin nieve en la sierra</td></tr></tbody></table></div>
+<div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Sitio</th><th>Cómo está</th><th>Para qué ir</th></tr></thead><tbody><tr><td><strong>Valdesquí</strong></td><td>Pistas cerradas. Cafetería y parking: 2 y 3 ene sí; <strong>4, 5 y 6 ene no</strong>; desde el 7, a diario</td><td>Ver nieve; esquiar cuando abra</td></tr><tr><td><strong>Navacerrada</strong></td><td>Pistas cerradas, sin fecha</td><td>Pasear y ver nieve</td></tr><tr><td><strong>Cotos y Peñalara</strong></td><td>Es un puerto, no una estación</td><td>Rutas con nieve y raquetas</td></tr><tr><td><strong>La Pinilla</strong></td><td>No abre esta temporada</td><td>—</td></tr><tr><td><strong>Madrid SnowZone</strong></td><td>Pista cubierta en Arroyomolinos, todo el año</td><td>Esquiar sin nieve en la sierra</td></tr></tbody></table></div>
 
-<p><strong>Situación del 29 de diciembre de 2026.</strong> Cambia con cada nevada: mira el <a href="https://valdesqui.es/valdesqui-hoy/" target="_blank" rel="noopener">parte oficial de Valdesquí</a> y la <a href="https://puertonavacerrada.com/" target="_blank" rel="noopener">web del Puerto de Navacerrada</a> el mismo día. En Valdesquí, el aparcamiento no se reserva: se entra hasta que se llena.</p>
+<div class="article__callout" data-hasta="2027-01-06">⚠️ <strong>¿Subes antes de Reyes?</strong> Valdesquí cierra también la cafetería y el aparcamiento el <strong>4, 5 y 6 de enero</strong>. Y ahora mismo hay <strong>muy poca nieve</strong>: el 2 de enero su parte marca 0 cm a 1.800 metros. Mira sus webcams antes de coger el coche.</div>
+<script>document.querySelectorAll('[data-hasta]').forEach(function(e){if(new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'})>e.dataset.hasta)e.remove()})</script>
+
+<p><strong>Situación del 2 de enero de 2027.</strong> Cambia con cada nevada: mira el <a href="https://valdesqui.es/valdesqui-hoy/" target="_blank" rel="noopener">parte oficial de Valdesquí</a> y la <a href="https://puertonavacerrada.com/" target="_blank" rel="noopener">web del Puerto de Navacerrada</a> el mismo día. En Valdesquí, el aparcamiento abre de 8:00 a 19:00 y no se reserva: se entra hasta que se llena.</p>
 
 <p>❄️ <strong>Si quieres ir a tiro hecho</strong>, la forma más fácil de disfrutar la sierra sin saber esquiar es un <a href="https://www.civitatis.com/es/navacerrada/paseo-raquetas-nieve-sierra-guadarrama/?aid=110968" target="_blank" rel="noopener sponsored">paseo guiado con raquetas de nieve</a>. Con niños, hay otro en el que se <a href="https://www.civitatis.com/es/navacerrada/paseo-raquetas-nieve-construccion-iglu/?aid=110968" target="_blank" rel="noopener sponsored">construye un iglú</a>.</p>
 
@@ -111,4 +114,4 @@ Cuando nieva en la sierra, medio Madrid quiere subir a verla. La buena noticia: 
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 
-<p class="guide__note">Estado de las estaciones consultado el 28 y el 29 de diciembre de 2026 en las webs de Valdesquí y Navacerrada y en <a href="https://www.nevasport.com/noticias/art/71290/la-pinilla-no-podra-abrir-la-proxima-temporada-de-esqui-2026-2027/" target="_blank" rel="noopener">Nevasport</a>; el tren, en Trenvista y Telemadrid. La situación de la estación de Navacerrada y del tren de Cotos puede cambiar en cualquier momento: confírmala antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Valdeski_(3378419091).jpg" target="_blank" rel="noopener">Daniel Lombraña González</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:MADRID_060122_MXALX_107_(5786452695).jpg" target="_blank" rel="noopener">PromoMadrid</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Cima_y_laguna_de_Pe%C3%B1alara.JPG" target="_blank" rel="noopener">Miguel303xm</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:P1271381.JPG" target="_blank" rel="noopener">Miguel303xm</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:La_Pinilla-Perif%C3%A9rico-Alto_de_las_Mesas.jpg" target="_blank" rel="noopener">Carlos Delgado</a> (CC BY-SA 3.0).</p>
+<p class="guide__note">Estado de las estaciones consultado el 2 de enero de 2027 en las webs de Valdesquí y Navacerrada, en <a href="https://www.infonieve.es/parte-de-nieve/" target="_blank" rel="noopener">Infonieve</a> y en <a href="https://www.nevasport.com/noticias/art/71290/la-pinilla-no-podra-abrir-la-proxima-temporada-de-esqui-2026-2027/" target="_blank" rel="noopener">Nevasport</a>; el tren, en Trenvista y Telemadrid. La situación de la estación de Navacerrada y del tren de Cotos puede cambiar en cualquier momento: confírmala antes de ir. Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Valdeski_(3378419091).jpg" target="_blank" rel="noopener">Daniel Lombraña González</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:MADRID_060122_MXALX_107_(5786452695).jpg" target="_blank" rel="noopener">PromoMadrid</a> (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Cima_y_laguna_de_Pe%C3%B1alara.JPG" target="_blank" rel="noopener">Miguel303xm</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:P1271381.JPG" target="_blank" rel="noopener">Miguel303xm</a> (CC BY 3.0) · <a href="https://commons.wikimedia.org/wiki/File:La_Pinilla-Perif%C3%A9rico-Alto_de_las_Mesas.jpg" target="_blank" rel="noopener">Carlos Delgado</a> (CC BY-SA 3.0).</p>
