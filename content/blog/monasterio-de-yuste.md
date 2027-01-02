@@ -20,7 +20,13 @@ faq:
   - q: "¿Quién vivió en el Monasterio de Yuste?"
     a: "El emperador Carlos V, que se retiró aquí en 1557 y murió en 1558."
   - q: "¿Dónde está enterrado Carlos V?"
-    a: "En el Monasterio de El Escorial: su cuerpo se trasladó desde Yuste en 1574."
+    a: "En el Panteón de Reyes del Monasterio de El Escorial (Madrid). Primero lo enterraron en la iglesia de Yuste y en 1574 su hijo Felipe II lo trasladó."
+  - q: "¿Dónde y de qué murió Carlos V?"
+    a: "En el Monasterio de Yuste (Cáceres), el 21 de septiembre de 1558, de paludismo. Además llevaba años con gota."
+  - q: "¿Cuál fue el último refugio de Carlos V? (crucigrama)"
+    a: "Yuste, con cinco letras."
+  - q: "¿Viven monjes en Yuste?"
+    a: "Sí, una pequeña comunidad de monjes paulinos. Los jerónimos, que lo habitaron en tiempos del emperador, se fueron en 2009."
   - q: "¿Dónde está Yuste?"
     a: "Junto a Cuacos de Yuste, en la comarca de La Vera (Cáceres)."
   - q: "¿Se puede visitar?"
@@ -67,6 +73,11 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 
 <div class="article__callout article__callout--booking">🎟️ <strong>Para reservar:</strong> Tour privado por el monasterio de Yuste. <a class="btn" href="https://www.civitatis.com/es/cuacos-de-yuste/tour-privado-monasterio-yuste/?aid=110968" target="_blank" rel="noopener sponsored">Ver actividad</a></div>
 
+<div class="guide__head"><span class="eyebrow">La pregunta del millón</span><h2>Dónde murió y dónde está enterrado Carlos V</h2></div>
+<p><strong>Murió en Yuste</strong>, en su dormitorio, el 21 de septiembre de 1558. <strong>Está enterrado en El Escorial</strong> (Madrid), en el Panteón de Reyes. Entre medias, su cuerpo se movió varias veces:</p>
+<ul class="guide__prices" style="margin:0 0 1.2rem"><li><span><strong>1558</strong> · Lo entierran en la iglesia de Yuste</span><b>Cáceres</b></li><li><span><strong>1574</strong> · Felipe II lleva a su padre a El Escorial, bajo el altar mayor de la basílica</span><b>Madrid</b></li><li><span><strong>1654</strong> · Felipe IV lo pasa al nuevo Panteón de Reyes, donde sigue</span><b>Madrid</b></li></ul>
+<p>👑 Carlos V y Carlos I son la misma persona: <strong>Carlos I</strong> como rey de España y <strong>Carlos V</strong> como emperador. Su tumba se ve con la entrada del <a href="/blog/monasterio-de-el-escorial.html">Monasterio de El Escorial</a>.</p>
+
 <div class="guide__head"><span class="eyebrow">En un vistazo</span><h2>Lo que vas a encontrar</h2></div>
 <div class="etiles"><div><b>👑</b><span>Carlos V</span></div><div><b>🏛️</b><span>Monasterio</span></div><div><b>🌳</b><span>Jardines</span></div><div><b>🏠</b><span>Casa del emperador</span></div><div><b>⚰️</b><span>Cementerio alemán</span></div></div>
 
@@ -98,7 +109,7 @@ Te cuento cómo vivía el emperador retirado y qué ver hoy 👇
 <!--enr-->
 <div class="guide__head"><span class="eyebrow">La historia</span><h2>El monasterio antes y después del emperador</h2></div>
 <p>El monasterio de <strong>San Jerónimo de Yuste</strong> se fundó a principios del <strong>siglo XV</strong> por unos ermitaños que se acogieron a la orden jerónima. Carlos V lo conoció pasando por la comarca y lo eligió para retirarse porque tenía <strong>buen clima, agua abundante y silencio</strong>. Llegó en <strong>febrero de 1557</strong> y vivió aquí menos de dos años.</p>
-<p>Su cuerpo estuvo enterrado en la iglesia hasta que, en <strong>1574</strong>, su hijo <strong>Felipe II</strong> lo trasladó al Monasterio de El Escorial. En <strong>1809</strong>, durante la Guerra de la Independencia, las tropas francesas incendiaron el edificio; en <strong>1835</strong> la desamortización lo dejó abandonado y en ruinas. Se fue recuperando poco a poco a lo largo del siglo XX y hoy se gestiona por <strong>Patrimonio Nacional</strong> y está habitado por una comunidad de monjes jerónimos.</p>
+<p>Su cuerpo estuvo enterrado en la iglesia hasta que, en <strong>1574</strong>, su hijo <strong>Felipe II</strong> lo trasladó al Monasterio de El Escorial. En <strong>1809</strong>, durante la Guerra de la Independencia, las tropas francesas incendiaron el edificio; en <strong>1835</strong> la desamortización lo dejó abandonado y en ruinas. Se fue recuperando poco a poco a lo largo del siglo XX y hoy lo gestiona <strong>Patrimonio Nacional</strong> y vive en él una pequeña comunidad de <strong>monjes paulinos</strong>: los jerónimos se marcharon en 2009.</p>
 <ul class="checklist" style="margin:0 0 1rem;"><li><strong>Una casa sencilla:</strong> el emperador quería austeridad, pero su casa tenía salas con chimenea, algo poco habitual entonces.</li><li><strong>El entorno:</strong> está en pleno valle de La Vera, famoso por su pimentón, los cerezos y las gargantas de agua.</li></ul>
 
 <p>⛪ Completa el viaje en <a href="/blog/plasencia-que-ver.html">Plasencia</a>, a unos 45 minutos: dos catedrales unidas, muralla y barrio judío.</p>
