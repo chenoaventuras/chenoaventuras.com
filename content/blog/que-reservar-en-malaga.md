@@ -3,7 +3,7 @@ title: 'Qué reservar en Málaga: Alcazaba, Caminito del Rey y excursiones'
 seoTitle: 'Qué reservar en Málaga: Alcazaba, Caminito del Rey y excursiones'
 seoDescription: 'Qué reservar en Málaga antes de ir: Alcazaba y Teatro Romano, free tours y excursiones al Caminito del Rey, Nerja, Frigiliana, Antequera y El Torcal.'
 date: 2026-12-11T12:00:00.000Z
-updated: 2026-12-11
+updated: 2027-01-02
 lugar: 'Málaga'
 provincia: 'Málaga'
 lat: 36.7213
@@ -46,6 +46,9 @@ Málaga se ve a pie, pero las mejores excursiones salen desde aquí. Esto es lo 
 <li><strong>Frigiliana:</strong> a unos 6 km de Nerja y una hora de Málaga; pasear es gratis</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
+<!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Málaga</h2></div>
+<div style="overflow-x:auto;margin:0 0 .8rem"><table><thead><tr><th>Plan</th><th>Desde</th><th>Nota</th></tr></thead><tbody><tr><td><a href="https://www.civitatis.com/es/malaga/free-tour-malaga/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Málaga</a></td><td>Gratis, con propina</td><td>8,9<br /><small>30.765 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/malaga/free-tour-alcazaba-teatro-romano/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por la Alcazaba y el Teatro Romano de Málaga</a></td><td>Gratis, con propina</td><td>9,0<br /><small>4.471 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/malaga/freetour-misterios-leyendas-malaga/?aid=110968" target="_blank" rel="noopener sponsored">Free tour de los misterios y leyendas de Málaga</a></td><td>Gratis, con propina</td><td>9,4<br /><small>3.565 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/malaga/tour-malaga-completo/?aid=110968" target="_blank" rel="noopener sponsored">Tour de Málaga al completo con entradas</a></td><td>48 €</td><td>9,3<br /><small>2.531 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/malaga/excursion-caminito-rey/?aid=110968" target="_blank" rel="noopener sponsored">Excursión al Caminito del Rey</a></td><td>58,65 €</td><td>8,9<br /><small>2.477 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/malaga/excursion-ronda-setenil/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Ronda y Setenil</a></td><td>22,99 €</td><td>8,9<br /><small>2.154 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la alcazaba y el teatro romano de Málaga</a></td><td>20 €</td><td>9,1<br /><small>1.875 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/malaga/visita-guiada-museo-picasso/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por el Museo Picasso de Málaga + Entrada sin colas</a></td><td>25 €</td><td>9,8<br /><small>737 opiniones</small></td></tr></tbody></table></div>
+<p class="guide__note">Ordenados por número de opiniones en Civitatis, con plazas abiertas el 2 de enero de 2027. Precio por adulto; la nota es sobre 10.</p><!--/top-->
 <div class="guide__head"><span class="eyebrow">En la ciudad</span><h2>Alcazaba y free tours</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Alcazaba y el Teatro Romano</a></strong>: más en el post de la <a href="/blog/alcazaba-de-malaga.html">Alcazaba de Málaga</a></li>

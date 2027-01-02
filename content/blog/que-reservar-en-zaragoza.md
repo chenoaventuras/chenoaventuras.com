@@ -3,7 +3,7 @@ title: 'Qué reservar en Zaragoza: Basílica del Pilar, tapas y Ordesa'
 seoTitle: 'Qué reservar en Zaragoza: Pilar, tapas y excursiones'
 seoDescription: 'Qué reservar en Zaragoza antes de ir: visita guiada por la Basílica del Pilar, free tours, tour de tapas y excursión a Ordesa y Monte Perdido.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2026-12-11
+updated: 2027-01-02
 lugar: 'Zaragoza'
 provincia: 'Zaragoza'
 lat: 41.6563
@@ -46,6 +46,9 @@ Zaragoza se ve a pie en un día. Esto es lo que yo reservaría. Para el itinerar
 <li><strong>Desde Madrid:</strong> en AVE tardas aproximadamente 1 hora y cuarto, y Zaragoza queda a mitad de camino entre Madrid y Barcelona</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
+<!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Zaragoza</h2></div>
+<div style="overflow-x:auto;margin:0 0 .8rem"><table><thead><tr><th>Plan</th><th>Desde</th><th>Nota</th></tr></thead><tbody><tr><td><a href="https://www.civitatis.com/es/zaragoza/free-tour-zaragoza/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Zaragoza</a></td><td>Gratis, con propina</td><td>9,2<br /><small>14.241 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/zaragoza/free-tour-misterios-leyendas-zaragoza/?aid=110968" target="_blank" rel="noopener sponsored">Free tour de los misterios y leyendas de Zaragoza</a></td><td>Gratis, con propina</td><td>9,1<br /><small>2.917 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-palacio-aljaferia/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por el palacio de la Aljafería</a></td><td>22 €</td><td>9,5<br /><small>1.349 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-zaragoza/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Basílica del Pilar y la Seo del Salvador de Zaragoza</a></td><td>30 €</td><td>9,3<br /><small>849 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-basilica-pilar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Basílica del Pilar de Zaragoza</a></td><td>11 €</td><td>9,7<br /><small>504 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-cartuja-aula-dei/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Cartuja Aula Dei de Zaragoza</a></td><td>8 €</td><td>8,8<br /><small>272 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-catedral-salvador/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Catedral del Salvador</a></td><td>20 €</td><td>9,4<br /><small>208 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/zaragoza/tour-zaragoza-romana/?aid=110968" target="_blank" rel="noopener sponsored">Tour por la Zaragoza romana</a></td><td>22 €</td><td>9,6<br /><small>55 opiniones</small></td></tr></tbody></table></div>
+<p class="guide__note">Ordenados por número de opiniones en Civitatis, con plazas abiertas el 2 de enero de 2027. Precio por adulto; la nota es sobre 10.</p><!--/top-->
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/zaragoza/visita-guiada-basilica-pilar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Basílica del Pilar</a></strong></li>

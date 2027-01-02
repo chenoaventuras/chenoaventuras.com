@@ -3,7 +3,7 @@ title: 'Qué reservar en Santander: Magdalena, Cabárceno, Altamira y Picos de E
 seoTitle: 'Qué reservar en Santander: tours y excursiones'
 seoDescription: 'Qué reservar en Santander antes de ir: Palacio de la Magdalena, paseo en barco, Cabárceno, Altamira y Santillana del Mar, El Soplao y Picos de Europa.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2026-12-11
+updated: 2027-01-02
 lugar: 'Santander'
 provincia: 'Cantabria'
 lat: 43.4623
@@ -45,6 +45,9 @@ Santander es una buena base para Cantabria. Esto es lo que yo reservaría. Para 
 <li><strong>Península de la Magdalena y playas:</strong> se recorren a pie y sin entrada</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
+<!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Santander</h2></div>
+<div style="overflow-x:auto;margin:0 0 .8rem"><table><thead><tr><th>Plan</th><th>Desde</th><th>Nota</th></tr></thead><tbody><tr><td><a href="https://www.civitatis.com/es/santander/free-tour-santander/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Santander</a></td><td>Gratis, con propina</td><td>8,6<br /><small>10.350 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/santander/excursion-picos-europa/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a los Picos de Europa: Potes, Santo Toribio y Fuente Dé desde Santander</a></td><td>72 €</td><td>9,4<br /><small>1.425 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/santander/tour-misterios-leyendas/?aid=110968" target="_blank" rel="noopener sponsored">Tour de los crímenes de Santander</a></td><td>10 €</td><td>9,4<br /><small>939 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/santander/excursion-cabarceno/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Cabárceno desde Santander</a></td><td>85 €</td><td>9,5<br /><small>862 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/santander/excursion-altamira-santillana-del-mar/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Altamira y Santillana del Mar desde Santander</a></td><td>52 €</td><td>9,6<br /><small>846 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por el Parque y el Palacio de la Magdalena</a></td><td>18 €</td><td>9,3<br /><small>702 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/santander/excursion-comillas-capricho-gaudi/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Comillas y el Capricho de Gaudí desde Santander</a></td><td>60 €</td><td>9,5<br /><small>543 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/santander/free-tour-misterios-leyendas-santander/?aid=110968" target="_blank" rel="noopener sponsored">Free tour de los misterios y leyendas de Santander</a></td><td>Gratis, con propina</td><td>9,4<br /><small>280 opiniones</small></td></tr></tbody></table></div>
+<p class="guide__note">Ordenados por número de opiniones en Civitatis, con plazas abiertas el 2 de enero de 2027. Precio por adulto; la nota es sobre 10.</p><!--/top-->
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/santander/free-tour-santander/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Santander</a></strong></li>

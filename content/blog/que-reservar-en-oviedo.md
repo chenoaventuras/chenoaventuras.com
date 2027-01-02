@@ -3,7 +3,7 @@ title: 'Qué reservar en Oviedo: catedral, free tour y excursiones por Asturias'
 seoTitle: 'Qué reservar en Oviedo: catedral, tours y excursiones'
 seoDescription: 'Qué reservar en Oviedo antes de ir: visita guiada con la catedral y excursiones a Covadonga, Llanes, Cudillero y Las Catedrales.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2026-12-11
+updated: 2027-01-02
 lugar: 'Oviedo'
 provincia: 'Asturias'
 lat: 43.3614
@@ -46,6 +46,9 @@ Oviedo es el mejor punto de partida para Asturias. Esto es lo que yo reservaría
 <li><strong>Ruta del Alba:</strong> sendero PR-AS 62 de unos 7 km; es muy popular, así que consulta normas y aforo en la web del parque antes de ir</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
+<!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Oviedo</h2></div>
+<div style="overflow-x:auto;margin:0 0 .8rem"><table><thead><tr><th>Plan</th><th>Desde</th><th>Nota</th></tr></thead><tbody><tr><td><a href="https://www.civitatis.com/es/oviedo/free-tour-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Oviedo</a></td><td>Gratis, con propina</td><td>9,3<br /><small>18.200 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/oviedo/excursion-covadonga/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a los lagos de Covadonga, Cangas de Onís y Lastres</a></td><td>39 €</td><td>8,8<br /><small>4.334 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/oviedo/free-tour-misterios-leyendas-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Free tour de los misterios y leyendas de Oviedo</a></td><td>Gratis, con propina</td><td>9,6<br /><small>2.834 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/oviedo/excursion-aviles-cudillero-luarca/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Avilés, Cudillero y Luarca</a></td><td>29 €</td><td>8,7<br /><small>1.661 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/oviedo/visita-guiada-catedral-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la catedral de Oviedo</a></td><td>10 €</td><td>9,6<br /><small>927 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/oviedo/excursion-llanes-ribadesella-santillana-mar/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Llanes, Ribadesella y Tazones + Mirador del Fitu</a></td><td>29 €</td><td>8,7<br /><small>739 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por Oviedo</a></td><td>12 €</td><td>9,4<br /><small>572 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/oviedo/picos-europa-cueva-queso-cabrales/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a los Picos de Europa + Cueva del Queso de Cabrales con degustación</a></td><td>69 €</td><td>8,9<br /><small>320 opiniones</small></td></tr></tbody></table></div>
+<p class="guide__note">Ordenados por número de opiniones en Civitatis, con plazas abiertas el 2 de enero de 2027. Precio por adulto; la nota es sobre 10.</p><!--/top-->
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/oviedo/free-tour-oviedo/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Oviedo</a></strong></li>

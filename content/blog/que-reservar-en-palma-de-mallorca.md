@@ -3,7 +3,7 @@ title: 'Qué reservar en Palma de Mallorca: catedral, Drach, Sóller y barco'
 seoTitle: 'Qué reservar en Palma: catedral, Drach, Sóller y barco'
 seoDescription: 'Qué reservar en Palma de Mallorca antes de ir: catedral, paseo en barco por la bahía, cuevas del Drach, excursión a Sóller y Valldemossa, y tour de tapas.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2027-01-01
+updated: 2027-01-02
 lugar: 'Palma de Mallorca'
 lat: 39.5675
 lng: 2.648
@@ -44,6 +44,9 @@ Palma se ve a pie, pero lo mejor de la isla queda fuera. Esto es lo que yo reser
 <li><strong>Valldemossa:</strong> a 20-25 minutos en coche de Palma; la Cartuja cuesta 12,50 € la entrada general (menores de 10 años, gratis)</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
+<!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Palma de Mallorca</h2></div>
+<div style="overflow-x:auto;margin:0 0 .8rem"><table><thead><tr><th>Plan</th><th>Desde</th><th>Nota</th></tr></thead><tbody><tr><td><a href="https://www.civitatis.com/es/palma-mallorca/free-tour-palma-mallorca/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Palma de Mallorca</a></td><td>Gratis, con propina</td><td>9,5<br /><small>24.877 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/palma-mallorca/tour-misterios-leyendas-palma/?aid=110968" target="_blank" rel="noopener sponsored">Free tour de misterios por Palma</a></td><td>Gratis, con propina</td><td>9,0<br /><small>1.651 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/palma-mallorca/visita-guiada-catedral-palma/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la catedral de Palma de Mallorca</a></td><td>29 €</td><td>9,4<br /><small>325 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/palma-mallorca/entrada-palma-aquarium/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a Palma Aquarium</a></td><td>30,5 €</td><td>9,0<br /><small>88 opiniones</small></td></tr></tbody></table></div>
+<p class="guide__note">Ordenados por número de opiniones en Civitatis, con plazas abiertas el 2 de enero de 2027. Precio por adulto; la nota es sobre 10.</p><!--/top-->
 <div class="guide__head"><span class="eyebrow">En Palma</span><h2>Catedral y tours</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/palma-mallorca/entradas-catedral-palma-museo-arte-sacro/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a la Catedral de Palma</a></strong></li>

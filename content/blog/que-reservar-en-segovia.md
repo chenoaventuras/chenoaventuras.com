@@ -3,7 +3,7 @@ title: 'Qué reservar en Segovia: Alcázar, catedral, La Granja y tours'
 seoTitle: 'Qué reservar en Segovia: Alcázar, La Granja y tours'
 seoDescription: 'Qué reservar en Segovia antes de ir: visita guiada con Catedral y Alcázar, Palacio Real de La Granja, free tours y rutas de misterio.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2027-01-01
+updated: 2027-01-02
 lugar: 'Segovia'
 provincia: 'Segovia'
 lat: 40.9529
@@ -43,6 +43,9 @@ Segovia se ve en un día desde Madrid. Esto es lo que yo reservaría. Mira tambi
 <li><strong>Desde Madrid:</strong> Segovia queda a menos de media hora en AVE</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
+<!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Segovia</h2></div>
+<div style="overflow-x:auto;margin:0 0 .8rem"><table><thead><tr><th>Plan</th><th>Desde</th><th>Nota</th></tr></thead><tbody><tr><td><a href="https://www.civitatis.com/es/segovia/free-tour-segovia/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Segovia</a></td><td>Gratis, con propina</td><td>8,8<br /><small>4.967 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por Segovia + Catedral y Alcázar</a></td><td>23 €</td><td>9,3<br /><small>3.519 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/segovia/visita-guiada-palacio-real-granja/?aid=110968" target="_blank" rel="noopener sponsored">Visita por el Palacio Real de La Granja de San Ildefonso</a></td><td>24 €</td><td>9,0<br /><small>757 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/segovia/free-tour-jardines-palacio-la-granja/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por los jardines del Palacio Real de La Granja</a></td><td>Gratis, con propina</td><td>8,9<br /><small>606 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/segovia/tour-misterios-leyendas-segovia/?aid=110968" target="_blank" rel="noopener sponsored">Tour de los misterios y leyendas de Segovia</a></td><td>14 €</td><td>8,9<br /><small>446 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/segovia/visita-guiada-juderia/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Judería de Segovia</a></td><td>10 €</td><td>9,3<br /><small>245 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/segovia/paseo-globo-segovia/?aid=110968" target="_blank" rel="noopener sponsored">Viaje en globo por Segovia</a></td><td>205 €</td><td>9,4<br /><small>193 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/segovia/visita-real-casa-moneda-segovia/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la Real Casa de Moneda de Segovia</a></td><td>6 €</td><td>9,2<br /><small>64 opiniones</small></td></tr></tbody></table></div>
+<p class="guide__note">Ordenados por número de opiniones en Civitatis, con plazas abiertas el 2 de enero de 2027. Precio por adulto; la nota es sobre 10.</p><!--/top-->
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Visitas guiadas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/segovia/visita-guiada-segovia-catedral-alcazar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por Segovia con Catedral y Alcázar</a></strong></li>

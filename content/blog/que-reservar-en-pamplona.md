@@ -3,7 +3,7 @@ title: 'Qué reservar en Pamplona: free tour, Sanfermines e Irati y Baztán'
 seoTitle: 'Qué reservar en Pamplona: tours, Irati y excursiones'
 seoDescription: 'Qué reservar en Pamplona antes de ir: free tour, tour de los Sanfermines, Selva de Irati, valle del Baztán, Olite, Leyre y Laguardia con cata.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2026-12-11
+updated: 2027-01-02
 lugar: 'Pamplona'
 provincia: 'Navarra'
 lat: 42.8169
@@ -44,6 +44,9 @@ Pamplona se ve en medio día; lo mejor de Navarra queda alrededor. Esto es lo qu
 <li><strong>Casco antiguo:</strong> la calle Estafeta, la plaza del Castillo y las murallas se recorren a pie sin entrada</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
+<!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Pamplona</h2></div>
+<div style="overflow-x:auto;margin:0 0 .8rem"><table><thead><tr><th>Plan</th><th>Desde</th><th>Nota</th></tr></thead><tbody><tr><td><a href="https://www.civitatis.com/es/pamplona/free-tour-pamplona/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por el Casco Viejo de Pamplona</a></td><td>Gratis, con propina</td><td>9,5<br /><small>6.198 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/pamplona/free-tour-misterios-leyendas-pamplona/?aid=110968" target="_blank" rel="noopener sponsored">Free tour de los misterios y leyendas de Pamplona</a></td><td>Gratis, con propina</td><td>9,1<br /><small>703 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/pamplona/excursion-valle-baztan/?aid=110968" target="_blank" rel="noopener sponsored">Excursión al Valle del Baztán y las cuevas de Zugarramurdi desde Pamplona</a></td><td>65 €</td><td>9,2<br /><small>186 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/pamplona/tour-sanfermines/?aid=110968" target="_blank" rel="noopener sponsored">Tour de los Sanfermines por Pamplona</a></td><td>13 €</td><td>9,6<br /><small>115 opiniones</small></td></tr></tbody></table></div>
+<p class="guide__note">Ordenados por número de opiniones en Civitatis, con plazas abiertas el 2 de enero de 2027. Precio por adulto; la nota es sobre 10.</p><!--/top-->
 <div class="guide__head"><span class="eyebrow">Ciudad</span><h2>Tours</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/pamplona/free-tour-pamplona/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Pamplona</a></strong></li>

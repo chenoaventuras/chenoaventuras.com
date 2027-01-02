@@ -3,7 +3,7 @@ title: 'Qué reservar en Madrid: entradas y tours que conviene comprar antes de 
 seoTitle: 'Qué reservar en Madrid: entradas, tours y excursiones'
 seoDescription: 'Qué reservar en Madrid antes de viajar: Palacio Real, Prado, tours a pie y excursiones a Toledo, Segovia y El Escorial. Y qué no hace falta.'
 date: 2026-12-11T12:00:00.000Z
-updated: 2027-01-01
+updated: 2027-01-02
 lugar: 'Madrid'
 provincia: 'Madrid'
 lat: 40.4168
@@ -44,6 +44,9 @@ Madrid tiene mucho que ver y no todo hace falta reservarlo. Esto es lo que yo co
 <li><strong>Toledo desde Madrid:</strong> unos 30-35 minutos en tren Avant desde Atocha; con autobús o coche, en torno a una hora</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
+<!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Madrid</h2></div>
+<div style="overflow-x:auto;margin:0 0 .8rem"><table><thead><tr><th>Plan</th><th>Desde</th><th>Nota</th></tr></thead><tbody><tr><td><a href="https://www.civitatis.com/es/madrid/free-tour-madrid/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Madrid</a></td><td>Gratis, con propina</td><td>9,5<br /><small>29.786 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/madrid/visita-guiada-palacio-real/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por el Palacio Real de Madrid sin colas</a></td><td>32,25 €</td><td>9,4<br /><small>8.261 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/madrid/excursion-toledo-segovia/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Toledo y Segovia desde Madrid</a></td><td>69 €</td><td>9,2<br /><small>7.510 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/madrid/free-tour-chueca-malasana/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Chueca y Malasaña</a></td><td>Gratis, con propina</td><td>9,2<br /><small>5.581 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/madrid/visita-guiada-museo-prado/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por el Museo del Prado</a></td><td>28,12 €</td><td>9,5<br /><small>5.181 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/madrid/tour-misterios-leyendas-madrid/?aid=110968" target="_blank" rel="noopener sponsored">Tour de los misterios y leyendas de Madrid</a></td><td>16 €</td><td>9,2<br /><small>5.019 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/madrid/tour-estadio-santiago-bernabeu/?aid=110968" target="_blank" rel="noopener sponsored">Tour del Estadio Santiago Bernabéu y Museo del Real Madrid</a></td><td>37 €</td><td>8,9<br /><small>4.863 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/madrid/excursion-toledo-dia-completo/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Toledo con entradas desde Madrid</a></td><td>56,05 €</td><td>8,7<br /><small>4.268 opiniones</small></td></tr></tbody></table></div>
+<p class="guide__note">Ordenados por número de opiniones en Civitatis, con plazas abiertas el 2 de enero de 2027. Precio por adulto; la nota es sobre 10.</p><!--/top-->
 <div class="guide__head"><span class="eyebrow">Imprescindibles</span><h2>Lo que conviene comprar online</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/madrid/entrada-palacio-real-madrid/?aid=110968" target="_blank" rel="noopener sponsored">Entrada al Palacio Real de Madrid</a></strong>: la visita más popular; mira antes si hay actos oficiales que cierren salas</li>

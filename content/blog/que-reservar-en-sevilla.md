@@ -3,7 +3,7 @@ title: 'Qué reservar en Sevilla: Alcázar, catedral, barco y excursiones'
 seoTitle: 'Qué reservar en Sevilla: Alcázar, catedral, tours y excursiones'
 seoDescription: 'Qué reservar en Sevilla antes de ir: visitas guiadas al Real Alcázar y la catedral, Plaza de España, paseo en barco y excursiones a Itálica, Carmona y Aracena.'
 date: 2026-12-11T12:00:00.000Z
-updated: 2026-12-11
+updated: 2027-01-02
 lugar: 'Sevilla'
 provincia: 'Sevilla'
 lat: 37.3891
@@ -47,6 +47,9 @@ Sevilla se ve a pie, pero algunas visitas son mejores con guía. Esto es lo que 
 <li><strong>Aracena:</strong> a 1 h 20 min en coche; la Gruta de las Maravillas se agota en temporada alta, así que reserva online</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
+<!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Sevilla</h2></div>
+<div style="overflow-x:auto;margin:0 0 .8rem"><table><thead><tr><th>Plan</th><th>Desde</th><th>Nota</th></tr></thead><tbody><tr><td><a href="https://www.civitatis.com/es/sevilla/visita-guiada-sevilla/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Sevilla</a></td><td>Gratis, con propina</td><td>9,0<br /><small>48.146 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/sevilla/free-tour-misterios-leyendas-sevilla/?aid=110968" target="_blank" rel="noopener sponsored">Free tour de los misterios y leyendas de Sevilla</a></td><td>Gratis, con propina</td><td>9,0<br /><small>3.696 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/sevilla/visita-guiada-alcazar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por el Alcázar de Sevilla</a></td><td>34 €</td><td>8,7<br /><small>3.301 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/sevilla/tour-nocturno-sevilla/?aid=110968" target="_blank" rel="noopener sponsored">Tour de los misterios y leyendas de Sevilla</a></td><td>10 €</td><td>9,2<br /><small>3.264 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/sevilla/visita-guiada-catedral-sevilla/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por la catedral de Sevilla y la Giralda</a></td><td>29 €</td><td>8,6<br /><small>1.446 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/sevilla/entrada-setas-sevilla/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a las Setas de Sevilla</a></td><td>16 €</td><td>8,7<br /><small>1.292 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/sevilla/excursion-italica/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a Itálica desde Sevilla</a></td><td>42 €</td><td>8,7<br /><small>1.006 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/sevilla/paseo-yate-sevilla/?aid=110968" target="_blank" rel="noopener sponsored">Paseo en barco por Sevilla con comida</a></td><td>15 €</td><td>8,6<br /><small>462 opiniones</small></td></tr></tbody></table></div>
+<p class="guide__note">Ordenados por número de opiniones en Civitatis, con plazas abiertas el 2 de enero de 2027. Precio por adulto; la nota es sobre 10.</p><!--/top-->
 <div class="guide__head"><span class="eyebrow">Monumentos</span><h2>Visitas guiadas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/sevilla/visita-guiada-alcazar/?aid=110968" target="_blank" rel="noopener sponsored">Visita guiada por el Real Alcázar de Sevilla</a></strong></li>

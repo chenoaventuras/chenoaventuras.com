@@ -3,7 +3,7 @@ title: 'Qué reservar en Valencia: Ciudad de las Artes, Oceanogràfic y excursio
 seoTitle: 'Qué reservar en Valencia: Oceanogràfic, Bioparc y excursiones'
 seoDescription: 'Qué reservar en Valencia antes de ir: Ciudad de las Artes y las Ciencias, Oceanogràfic, Bioparc, paseo por la Albufera, free tour y excursión a Bocairent.'
 date: 2026-12-11T23:00:00.000Z
-updated: 2026-12-29
+updated: 2027-01-02
 lugar: 'Valencia'
 provincia: 'Valencia'
 lat: 39.4699
@@ -45,6 +45,9 @@ Valencia combina ciudad, parques y naturaleza. Esto es lo que yo reservaría. Pa
 <li><strong>Bocairent:</strong> pueblo del interior, a un día de excursión para ver el casco, las Covetes y la plaza de toros</li>
 </ul>
 <p class="guide__note">Precios y horarios consultados en las webs oficiales en octubre-noviembre de 2026. Cambian por temporada y fiestas: confírmalos al comprar.</p>
+<!--top--><div class="guide__head"><span class="eyebrow">Comparativa</span><h2>Los planes más valorados en Valencia</h2></div>
+<div style="overflow-x:auto;margin:0 0 .8rem"><table><thead><tr><th>Plan</th><th>Desde</th><th>Nota</th></tr></thead><tbody><tr><td><a href="https://www.civitatis.com/es/valencia/free-tour-valencia/?aid=110968" target="_blank" rel="noopener sponsored">Free tour por Valencia</a></td><td>Gratis, con propina</td><td>9,3<br /><small>30.963 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/valencia/tour-misterios-leyendas-valencia/?aid=110968" target="_blank" rel="noopener sponsored">Free tour de los misterios y leyendas de Valencia</a></td><td>Gratis, con propina</td><td>9,2<br /><small>2.666 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/valencia/entrada-oceanografic/?aid=110968" target="_blank" rel="noopener sponsored">Entrada al Oceanogràfic de Valencia</a></td><td>40,95 €</td><td>9,2<br /><small>1.328 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/valencia/excursion-albufera/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a La Albufera desde Valencia</a></td><td>55 €</td><td>9,0<br /><small>948 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/valencia/entrada-ciudad-artes-ciencias/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a la Ciudad de las Artes y las Ciencias de Valencia</a></td><td>49,4 €</td><td>8,9<br /><small>544 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/valencia/excursion-cuevas-san-jose/?aid=110968" target="_blank" rel="noopener sponsored">Excursión a las cuevas de San José desde Valencia</a></td><td>69 €</td><td>9,1<br /><small>447 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/valencia/tour-estadio-mestalla/?aid=110968" target="_blank" rel="noopener sponsored">Tour del estadio de Mestalla</a></td><td>18 €</td><td>8,7<br /><small>299 opiniones</small></td></tr><tr><td><a href="https://www.civitatis.com/es/valencia/entrada-iglesia-san-nicolas/?aid=110968" target="_blank" rel="noopener sponsored">Entrada a la iglesia de San Nicolás</a></td><td>16 €</td><td>9,0<br /><small>280 opiniones</small></td></tr></tbody></table></div>
+<p class="guide__note">Ordenados por número de opiniones en Civitatis, con plazas abiertas el 2 de enero de 2027. Precio por adulto; la nota es sobre 10.</p><!--/top-->
 <div class="guide__head"><span class="eyebrow">Parques y museos</span><h2>Entradas</h2></div>
 <ul class="checklist" style="margin:0 0 1rem;">
 <li><strong><a href="https://www.civitatis.com/es/valencia/entrada-oceanografic/?aid=110968" target="_blank" rel="noopener sponsored">Entrada al Oceanogràfic</a></strong>: más en el post del <a href="/blog/oceanografic-valencia.html">Oceanogràfic</a></li>
