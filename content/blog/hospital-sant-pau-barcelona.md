@@ -37,6 +37,7 @@ faq:
     a: "Lluís Domènech i Montaner, y lo terminó su hijo Pere."
 guia: /assets/guias/guia-barcelona-chenoaventuras.pdf
 guiaTitulo: 'Guía Barcelona en PDF'
+updated: 2027-01-02
 ---
 Imagina que te operan en un edificio con cúpulas de colores, jardines y dragones en el tejado. Eso fue el **Hospital de Sant Pau** de Barcelona: un hospital de verdad hasta 2009, y uno de los conjuntos modernistas más grandes que existen.
 
@@ -95,6 +96,8 @@ Está a diez minutos andando de la Sagrada Família y tiene **mucha menos cola**
 Sigue el modernismo: [Sagrada Familia](/blog/sagrada-familia.html), [Casa Batlló](/blog/casa-batllo.html), [La Pedrera](/blog/la-pedrera-casa-mila.html) y [Park Güell](/blog/park-guell.html). Y para cuadrarlo todo, [qué ver en Barcelona en 3 días](/blog/barcelona-que-ver.html).
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/bunkers-del-carmel.html">Búnkers del Carmel</a>.</p>
+
+<p>🏛️ El mismo arquitecto ensayó antes esta idea en el Institut Pere Mata. Te lo cuento en <a href="/blog/reus-que-ver.html">qué ver en Reus</a>.</p>
 
 <!--faq-->
 

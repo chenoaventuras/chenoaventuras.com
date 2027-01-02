@@ -43,6 +43,7 @@ faq:
     a: "Andando o en bici por el paseo (unos 7 km), en autobús o, en temporada, en barco."
 guia: /assets/guias/guia-tarragona-chenoaventuras.pdf
 guiaTitulo: 'Guía Tarragona en PDF'
+updated: 2027-01-02
 ---
 A **siete kilómetros de Salou**, y parece otro mundo. **Cambrils** sigue siendo un puerto de pesca: las barcas vuelven cada tarde, el pescado se subasta y acaba en los restaurantes de enfrente.
 
@@ -85,6 +86,8 @@ Es el sitio de la Costa Daurada donde la gente de aquí va **a comer**. Pero hay
 <div class="guide__howto"><p><strong>En coche:</strong> AP-7 o A-7. A 20 minutos de Tarragona y hora y cuarto de Barcelona.</p><p><strong>En tren:</strong> hay estación, pero queda a las afueras, a unos 3 km del puerto. Mira antes cómo bajar en autobús.</p><p><strong>Desde Salou:</strong> autobús, bici por el paseo o barco en temporada.</p><div class="guide__maps"><a class="btn guide__mapbtn" href="https://www.google.com/maps/dir/?api=1&destination=Port+de+Cambrils" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></div></div>
 
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Consejos</h2><ul><li><b>No vengas a mediodía en lunes</b>: muchos restaurantes cierran.</li><li><b>Con parque</b>: <a href="/blog/portaventura-entradas.html">PortAventura</a> está a 15 minutos.</li><li><b>Combínalo</b>: por la mañana las calas de <a href="/blog/salou-que-ver.html">Salou</a> y por la tarde aquí.</li><li><b>Un día de interior</b>: <a href="/blog/montblanc-que-ver.html">Montblanc</a>, <a href="/blog/poblet-que-ver.html">Poblet</a> o el <a href="/blog/delta-del-ebro-que-ver.html">Delta del Ebro</a>.</li></ul></div>
+
+<p>🍸 Para un día sin playa: <a href="/blog/reus-que-ver.html">qué ver en Reus</a>, a 20 minutos.</p>
 
 <!--faq-->
 

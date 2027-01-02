@@ -642,6 +642,7 @@ export const POST_GUIDES = {
   "real-casino-de-murcia": {"title":"Guía Región de Murcia","file":"/assets/guias/guia-murcia-chenoaventuras.pdf"},
   "real-escuela-ecuestre-jerez": {"title":"Guía Cádiz","file":"/assets/guias/guia-cadiz-chenoaventuras.pdf"},
   "recorrido-del-encierro-pamplona": {"title":"Guía Navarra","file":"/assets/guias/guia-navarra-chenoaventuras.pdf"},
+  "reus-que-ver": {"title":"Guía Tarragona","file":"/assets/guias/guia-tarragona-chenoaventuras.pdf"},
   "riano": {"title":"Guía León","file":"/assets/guias/guia-leon-chenoaventuras.pdf"},
   "ribadavia-que-ver": {"title":"Guía Lugo y Ourense","file":"/assets/guias/guia-lugo-ourense-chenoaventuras.pdf"},
   "ribadeo-que-ver": {"title":"Guía Lugo y Ourense","file":"/assets/guias/guia-lugo-ourense-chenoaventuras.pdf"},

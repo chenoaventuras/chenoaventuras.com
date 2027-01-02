@@ -43,7 +43,7 @@ faq:
     a: "Montblanc, las cuevas de L'Espluga de Francolí, Santes Creus y Vallbona de les Monges."
 guia: /assets/guias/guia-tarragona-chenoaventuras.pdf
 guiaTitulo: 'Guía Tarragona en PDF'
-updated: 2026-11-21
+updated: 2027-01-02
 ---
 Un **monasterio cisterciense** con murallas, torres y un claustro de película, donde todavía viven **monjes** y donde descansan reyes de la Corona de Aragón. El **Monasterio de Poblet** es Patrimonio de la Humanidad, uno de los más visitados de la Ruta del Císter, y se ve bien en **una mañana**.
 
@@ -91,6 +91,8 @@ Te cuento qué ver, cuánto cuesta (orientativo) y cómo combinarlo con Montblan
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>.</p>
 
 <p>🏛️ Si te gusta la historia, no te pierdas la <a href="/blog/tarragona-romana.html">Tarragona romana</a>: circo, murallas y un museo recién reabierto.</p>
+
+<p>🏛️ De vuelta a la costa, para en <a href="/blog/reus-que-ver.html">Reus</a>, la ciudad del modernismo y el vermut.</p>
 
 <!--faq-->
 

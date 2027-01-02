@@ -23,7 +23,7 @@ actividades:
   - t: "Entrada a PortAventura"
     u: "https://www.civitatis.com/es/tarragona/entrada-portaventura/"
 faqTitulo: "Dudas sobre Tarragona"
-updated: 2026-12-29
+updated: 2027-01-02
 faq:
   - q: "¿Qué ruinas romanas hay en Tarragona?"
     a: "En la ciudad: anfiteatro, circo y Pretorio, murallas (Passeig Arqueològic), Foro de la Colonia y la Volta del Pallol del foro provincial. En los alrededores: el Pont del Diable, la Torre dels Escipions, la Pedrera del Mèdol, el Arco de Berà, la Villa dels Munts y Centcelles."
@@ -136,6 +136,8 @@ Te cuento qué ver, la entrada conjunta para los monumentos romanos, la tradici�
 <p>🎭 ¿Vienes en febrero? Mira las fechas de los <a href="/blog/carnavales-cataluna-2027.html">carnavales de Cataluña</a> en 2027.</p>
 
 <p>📍 Cerca de aquí también te pueden interesar: <a href="/blog/portaventura-entradas.html">PortAventura</a>, <a href="/blog/anfiteatro-romano-de-tarragona.html">anfiteatro romano de Tarragona</a> y <a href="/blog/catedral-de-tarragona.html">la catedral de Tarragona</a>.</p>
+
+<p>🏛️ A 14 km está <a href="/blog/reus-que-ver.html">Reus</a>, con la Casa Navàs y su torre recién recuperada, el Gaudí Centre y buen vermut.</p>
 
 <div class="guide__cta"><h2>¿Te gustan estos planes?</h2><p>Sígueme en Instagram como <a href="https://www.instagram.com/chenoaventuras/" target="_blank" rel="noopener">@chenoaventuras</a>: subo escapadas como esta cada semana.</p><a class="btn guide__btn" href="/blog.html">Ver más planes en el blog</a></div>
 

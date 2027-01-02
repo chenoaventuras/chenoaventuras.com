@@ -13,7 +13,7 @@ tags:
   - Cataluña
 wide: true
 faqTitulo: "Dudas sobre la Sagrada Familia"
-updated: 2026-11-23
+updated: 2027-01-02
 faq:
   - q: "¿Cuánto cuesta entrar a la Sagrada Familia?"
     a: "Según la web oficial: Basílica con app audioguía, 26 €; con visita guiada, 30 €; Basílica y Torres, 36 €; Torres con visita guiada, 40 €. Los menores de 11 años y las personas con discapacidad entran gratis, y hay descuentos para jubilados, estudiantes y menores de 30."
@@ -126,6 +126,8 @@ Te cuento cómo lo consiguió, sus curiosidades y cómo visitarla sin quedarte s
 <div class="guide__plan"><span class="eyebrow" style="color:var(--gold-soft)">Consejos de Cheno</span><h2>Para disfrutarlo al máximo</h2><ul><li><b>Entradas con tiempo</b>: en verano se agotan días antes.</li><li><b>Foto desde el estanque</b>: en la plaza de Gaudí, al otro lado, la Sagrada Familia se refleja en el agua.</li><li><b>Ve por la tarde</b>: la luz de las vidrieras es naranja y roja.</li></ul></div>
 
 <p>🐉 <strong>Más Gaudí:</strong> la <a href="/blog/casa-batllo.html">Casa Batlló</a>, en el paseo de Gràcia. Y para verla <strong>desde arriba y gratis</strong>, sube a los <a href="/blog/bunkers-del-carmel.html">Búnkers del Carmel</a>: las torres asoman justo en medio de la ciudad.</p>
+
+<p>👶 ¿Quieres entender a Gaudí desde el principio? Empieza por <a href="/blog/reus-que-ver.html">Reus</a>, donde lo bautizaron.</p>
 
 <!--faq-->
 

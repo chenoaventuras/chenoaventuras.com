@@ -43,6 +43,7 @@ faq:
     a: "Camino de ronda, faro y excursiones a Tarragona, Reus o Poblet. Muchos negocios cierran y el parque tiene pocos días de apertura."
 guia: /assets/guias/guia-tarragona-chenoaventuras.pdf
 guiaTitulo: 'Guía Tarragona en PDF'
+updated: 2027-01-02
 ---
 Mucha gente duerme en **Salou**, va a PortAventura y se marcha sin haber visto nada más. Y es una pena, porque a **diez minutos del paseo** empiezan unos acantilados con calas de agua verde que no parecen el mismo sitio.
 
@@ -77,7 +78,7 @@ Te cuento qué ver en Salou además del parque: el **camino de ronda**, el faro,
 
 <div class="guide__head"><span class="eyebrow">Excursiones</span><h2>Qué hacer en Salou y alrededores</h2></div>
 <div style="overflow-x:auto;margin:0 0 1.4rem"><table><thead><tr><th>Plan</th><th>Dura</th><th>Precio</th></tr></thead><tbody><tr><td><a href="/blog/portaventura-entradas.html">PortAventura y Ferrari Land</a></td><td>Día entero</td><td>Según fecha</td></tr><tr><td><a href="https://www.civitatis.com/es/salou/ferry-cambrils/?aid=110968" target="_blank" rel="noopener sponsored">Ferry a Cambrils</a></td><td>1 h</td><td>14 € ida y vuelta</td></tr><tr><td><a href="https://www.civitatis.com/es/cambrils/paseo-catamaran-cambrils/?aid=110968" target="_blank" rel="noopener sponsored">Catamarán desde Cambrils</a></td><td>3 h</td><td>44 €</td></tr><tr><td><a href="https://www.civitatis.com/es/salou/parasailing-salou/?aid=110968" target="_blank" rel="noopener sponsored">Parasailing</a></td><td>15 min de vuelo</td><td>70 €</td></tr><tr><td><a href="https://www.civitatis.com/es/salou/excursion-montblanc-monasterio-poblet/?aid=110968" target="_blank" rel="noopener sponsored">Montblanc y Poblet</a></td><td>Mira la ficha</td><td>53 €</td></tr></tbody></table></div>
-<p>Por tu cuenta, a un cuarto de hora tienes la <a href="/blog/tarragona-romana.html">Tarragona romana</a>, con anfiteatro frente al mar, y a 10 minutos <strong>Reus</strong>, la ciudad donde nació Gaudí. Con más tiempo, el <a href="/blog/delta-del-ebro-que-ver.html">Delta del Ebro</a>, <a href="/blog/montblanc-que-ver.html">Montblanc</a> o el <a href="/blog/poblet-que-ver.html">monasterio de Poblet</a>.</p>
+<p>Por tu cuenta, a un cuarto de hora tienes la <a href="/blog/tarragona-romana.html">Tarragona romana</a>, con anfiteatro frente al mar, y a 10 minutos <a href="/blog/reus-que-ver.html">Reus</a>, la ciudad donde nació Gaudí. Con más tiempo, el <a href="/blog/delta-del-ebro-que-ver.html">Delta del Ebro</a>, <a href="/blog/montblanc-que-ver.html">Montblanc</a> o el <a href="/blog/poblet-que-ver.html">monasterio de Poblet</a>.</p>
 
 <div class="guide__head"><span class="eyebrow">En un día</span><h2>Salou en un día, sin parque</h2></div>
 <ol class="guide__timeline"><li><b>9:30</b><span>Camí de Ronda desde el espigón, con el fresco.</span></li><li><b>12:00</b><span>Baño en Platja Llarga o Cala Font.</span></li><li><b>14:00</b><span>Comer en el puerto. Pide <strong>romesco</strong>, la salsa de aquí.</span></li><li><b>17:00</b><span>Torre Vella, chalets y paseo Jaume I.</span></li><li><b>Al atardecer</b><span>Mirador del faro.</span></li></ol>
